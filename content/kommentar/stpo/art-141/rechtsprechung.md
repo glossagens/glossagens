@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 141 StPO"
 weight: 99
 date: 2026-05-09
-lastmod: "2026-11-04"
+lastmod: "2026-11-30"
 description: "Erschöpfende Übersicht der Rechtsprechung zu Art. 141 StPO — Beweisverwertungsverbote bei rechtswidrig erlangten Beweisen"
 tags: ["Rechtsprechung", "Beweisverwertungsverbot", "StPO", "Art. 141", "Fernwirkung", "Aktenbereinigung", "Ordnungsvorschrift", "Gültigkeitsvorschrift"]
 revisions:
+  - date: 2026-11-30
+    by: "Antigravity Agent"
+    model: "gemini-3.8-flash"
+    note: "Aufnahme von BGer 6B_702/2025 vom 12.11.2026: Präzisierung der Schwelle zur schweren Straftat bei Art. 141 Abs. 2 StPO für private Videoaufnahmen bei SVG-Delikten (Grobe Verkehrsregelverletzung nach Art. 90 Abs. 2 SVG nur bei besonderen Umständen in Nähe zu Abs. 3 schwere Straftat; unverwertbar bei blossem Beschleunigen auf 63 km/h)."
   - date: 2026-11-04
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -124,6 +128,12 @@ Die Rechtsprechung wendet Art. 141 Abs. 2 StPO analog auf Beweise an, die von Pr
 
 **[BGer 6B_133/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-133-2025_2026-08-11.html)** (vom 11. August 2026) — *Private Observationsaufnahmen aus IV-Verfahren, abstrakter Beurteilungsmassstab*: Bestätigung und praktische Anwendung des abstrakten Beurteilungsmassstabes von BGE 151 IV 124 auf privat erhobene Observationsaufnahmen, die im Rahmen eines sozialversicherungsrechtlichen (IV-)Verfahrens entstanden waren und im nachfolgenden Strafverfahren wegen gewerbsmässigen Betrugs verwendet wurden. Bei der Prüfung der hypothetisch rechtmässigen Erlangbarkeit ist allein auf die abstrakte gesetzliche Zulässigkeit des Beweiserhebungsinstruments abzustellen; das Vorliegen eines Tatverdachts und Verhältnismässigkeitsgesichtspunkte sind nicht zu beurteilen. Konkrete Umstände der Beweiserhebung — wie die geringe Ärztedichte in ländlichen Gegenden oder die Kinderbetreuungssituation — sind unbeachtlich. Die Strafbehörden hätten entsprechendes Bildmaterial gestützt auf Art. 282 Abs. 1 StPO (verdeckte Beobachtung an allgemein zugänglichen Orten) abstrakt rechtmässig erheben können. Die Interessenabwägung nach Art. 141 Abs. 2 StPO ergibt, dass das öffentliche Interesse an der Verhinderung eines Versicherungsbetrugs den relativ bescheidenen Eingriff in die privaten Interessen überwiegt. → E. 5.3.1, E. 5.3.2, E. 5.4.
 
+### Private Videoaufnahmen von Strassenverkehrsdelikten: Schwelle zur schweren Straftat (Art. 90 Abs. 2 vs. Abs. 3 SVG)
+
+**[BGer 6B_702/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=12.11.2026_6B_702/2025)** (vom 12. November 2026) — *Schwelle zur schweren Straftat bei Art. 141 Abs. 2 StPO für private Videoaufnahmen bei Strassenverkehrsdelikten; grobe Verkehrsregelverletzung (Art. 90 Abs. 2 SVG) grundsätzlich unzureichend*
+- **Sachverhalt**: Ein Porsche 911 Turbo und ein BMW 328i beschleunigten innerorts nach einem Fussgängerstreifen parallel über eine Strecke von rund 75 Metern auf 63 bzw. 64 km/h statt der erlaubten 50 km/h. Ein Mitbeschuldigter filmte dieses Beschleunigungsmanöver aus einem nachfolgenden Fahrzeug mit seinem Smartphone.
+- **Kernaussage**: Von Privaten rechtswidrig erlangte Videoaufnahmen (Datenschutzverletzung im öffentlichen Raum) sind nach Art. 141 Abs. 2 StPO nur verwertbar, wenn sie zur Aufklärung einer schweren Straftat unerlässlich sind und von den Behörden hypothetisch rechtmässig hätten erlangt werden können. Während bei Raserdelikten im Sinne von Art. 90 Abs. 3 SVG regelmässig eine schwere Straftat vorliegt, genügt eine «blosse» grobe Verkehrsregelverletzung nach Art. 90 Abs. 2 SVG dieser Schwelle grundsätzlich nicht. Eine grobe Verkehrsregelverletzung nach Art. 90 Abs. 2 SVG stellt nur dann eine schwere Straftat i.S.v. Art. 141 Abs. 2 StPO dar, wenn besondere Begleitumstände vorliegen, die den Vorfall in die Nähe von Art. 90 Abs. 3 SVG rücken (z.B. massive Gefährdung des Gegenverkehrs bei unübersichtlicher Kurve). Ein blosses Beschleunigen auf 63 km/h innerorts erreicht diese Schwelle nicht; die private Videoaufnahme ist unverwertbar. → E. 1.2 ff.
+
 ---
 
 ## 4. Ordnungsvorschriften (Art. 141 Abs. 3) — mit Schutzzweck-Test
@@ -230,6 +240,7 @@ Die EMRK kennt keine eigenständige, mit Art. 141 StPO vergleichbare Doktrin der
 
 | Geschäftsnummer | Datum | Kurzinhalt |
 |---|---|---|
+| BGer 6B_702/2025 | 12.11.2026 | Private Smartphone-Aufnahme bei Beschleunigen auf 63 km/h innerorts unverwertbar; Schwelle der schweren Straftat bei Art. 90 Abs. 2 SVG grundsätzlich nicht erreicht (Art. 141 Abs. 2 StPO) |
 | BGer 6B_153/2026 | 22.09.2026 | Leitentscheid (5er-Besetzung): Vorwandskontrollen («fishing expeditions»), Racial Profiling, Interessenabwägung (Art. 141 Abs. 2 StPO); zwingende Aktenentfernung ohne finanzielles Surrogat (Art. 141 Abs. 5 StPO) |
 | BGer 6B_133/2025 | 11.08.2026 | Private Observationsaufnahmen aus IV-Verfahren, abstrakter Beurteilungsmassstab bei hypothetisch rechtmässiger Erlangbarkeit (Art. 141 Abs. 2 StPO) |
 | BGer 6B_206/2026 | 19.08.2026 | AIG-Delikte, Telefonüberwachung, Unterbrechung der Fernwirkung durch unabhängige Vorerkenntnisse der Fremdenpolizei, Rügeobliegenheit (Art. 141 Abs. 4 StPO) |

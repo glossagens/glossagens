@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 312 StGB"
 weight: 99
 date: 2026-10-06
-lastmod: 2026-10-06
+lastmod: 2026-11-30
 description: "Übersicht der massgeblichen Rechtsprechung des Bundesgerichts und kantonaler Gerichte zu Art. 312 StGB (Amtsmissbrauch)."
 tags: ["Rechtsprechung", "StGB", "Amtsdelikte", "Amtsmissbrauch"]
 revisions:
+  - date: 2026-11-30
+    by: "Antigravity Agent"
+    model: "gemini-3.8-flash"
+    note: "Aufnahme des Grundsatzurteils BGer 7B_537/2024 vom 02.11.2026 unter II. Weitere Entscheide: Amtsmissbrauch durch Unterlassen bei grundrechtswidriger nackter Inhaftierung in Sicherheitszelle ohne Suizidgefahr (Art. 3 EMRK); Schärfung des Vorsatzmassstabs bei Vollzugspersonal; Beschwerdelegitimation gestützt auf Art. 3 EMRK."
   - date: 2026-10-06
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -79,6 +83,17 @@ revisions:
 
 ## II. Weitere Entscheide (Bundesgericht und Kantone)
 
+### [BGer 7B_537/2024 vom 02.11.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.11.2026_7B_537/2024), E. 1.2, E. 3 ff.
+- **Thema**: Amtsmissbrauch durch Unterlassen bei grundrechtswidriger nackter Inhaftierung in Sicherheitszelle und Beschwerdelegitimation (Art. 3 EMRK)
+- **Sachverhalt**: Eine vorläufig festgenommene Person beschädigte Gegenstände in einer Sicherheitszelle. Drei Polizisten überwältigten ihn, zogen ihm gewaltsam die Kleidung aus und liessen ihn 1 Stunde und 45 Minuten lang vollständig nackt in einer videoüberwachten Sicherheitszelle («Gummizelle») eingesperrt. Die kantonale Vorinstanz stellte das Verfahren wegen Amtsmissbrauchs gegen die Beamten ein.
+- **Kernaussage**:
+  1. *Beschwerdelegitimation (Art. 81 Abs. 1 lit. b Ziff. 5 BGG)*: Obwohl nach kantonalem Haftungsrecht keine direkten Zivilansprüche gegen die Beamten bestehen, vermittelt Art. 3 EMRK einen prozessualen Anspruch auf wirksame amtliche Untersuchung bei vertretbarer Geltendmachung erniedrigender Behandlung durch Amtspersonen (E. 1.2).
+  2. *Amtsmissbrauch durch Unterlassen (Art. 312 i.V.m. Art. 11 StGB)*: Amtsmissbrauch kann durch Unterlassen begangen werden, wenn Amtspersonen als Garanten pflichtwidrig eine grundrechtsverletzende Zwangssituation aufrechterhalten. Eine vollständig nackte Unterbringung in einer Sicherheitszelle ohne konkrete Suizid- oder Selbstverletzungsgefahr verletzt Art. 3 EMRK (unter Verweis auf EGMR *Hellig v. Germany* und CPT-Standards) (E. 3 ff.).
+  3. *Subjektiver Tatbestand*: Der beabsichtigte Nachteil liegt in der unnötigen Demütigung und Entwürdigung. Bei professionell geschultem Vollzugspersonal gelten strenge Anforderungen; die Beamten können sich bei offensichtlicher Grundrechtswidrigkeit nicht auf vermeintlich pflichtgemässes Handeln berufen. Aufhebung der Verfahrenseinstellung (E. 3.4).
+- **Einschlägig für**: Unechtes Unterlassungsdelikt / Garantenstellung im Freiheitsentzug / Art. 3 EMRK / Vorsatz bei Vollzugspersonal / Beschwerdelegitimation
+
+---
+
 ### [BGer 6B_1212/2018 vom 5. Juli 2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1212-2018_2019-07-05.html#consideration_2.3), E. 2.3
 - **Thema**: Polizeiliche Festnahme und unverhältnismässiger Stoss gegen Hauswand
 - **Kernaussage**: Ein Gemeindepolizist, der eine Person wegen Hinderung einer Amtshandlung (Zerknüllen eines Bussenzettels) anhält und arretiert, handelt im Grundsatz rechtmässig. Stösst er den Festgenommenen jedoch vor dem Fesseln mit dem Kopf voran mit voller Wucht gegen eine Klingelanlage, überschreitet er das erlaubte Mass an Zwang. Der Missbrauch der Amtsgewalt liegt in dieser unverhältnismässigen Gewalthandlung; eine Verurteilung wegen einfacher Körperverletzung ist für Art. 312 StGB nicht erforderlich.
@@ -128,4 +143,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 6. Oktober 2026*
+*Letzte Aktualisierung: 30. November 2026*

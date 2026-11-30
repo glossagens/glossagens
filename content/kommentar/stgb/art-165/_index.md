@@ -2,10 +2,14 @@
 title: "Art. 165 StGB — Misswirtschaft"
 weight: 165
 date: 2026-09-03
-lastmod: 2026-10-15
+lastmod: 2026-11-30
 description: "Praxiskommentar zu Art. 165 StGB: Misswirtschaft durch ungenügende Kapitalausstattung, unverhältnismässigen Aufwand, Verschleudern von Vermögenswerten oder arge Nachlässigkeit in der Berufsausübung (Art. 725b OR) — mit der Grenzkasuistik der Gerichte (Verurteilungen vs. Freisprüche), Schwellenwert-Gegenüberstellungen und taktischen Merksätzen."
 tags: ["StGB", "Misswirtschaft", "Konkursdelikte", "Überschuldung", "Arge Nachlässigkeit", "Organhaftung", "Konkursverschleppung", "Zahlungsunfähigkeit", "Business Judgement Rule", "Kasuistik"]
 revisions:
+  - date: 2026-11-30
+    by: "Antigravity Agent"
+    model: "gemini-3.8-flash"
+    note: "Einarbeitung von BGer 6B_455/2026 vom 21.10.2026: Präzisierung der Kausalität bei Misswirtschaft (Mitursächlichkeit genügt für Herbeiführung oder Verschlimmerung der Zahlungsunfähigkeit/Überschuldung bei systematischer Aushöhlung) sowie echte Konkurrenz zu Art. 164 StGB als Gefährdungsdelikt."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -194,7 +198,7 @@ Misswirtschaft ist ein **Erfolgsdelikt**. Strafbar ist das Verhalten nur, wenn d
 - **Verschlimmerung**: Bei bereits bestehender Zahlungsunfähigkeit oder Überschuldung wird das Verhältnis zwischen Aktiven und Passiven zum Nachteil der Gläubiger weiter verschlechtert. Eine geringfügige oder vorübergehende Schwankung genügt nicht; erforderlich ist eine spürbare und dauerhafte Vertiefung des Defizits ([BGer 7B_135/2023 E. 2.3.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-135-2023_2026-08-14.html); [BGE 104 IV 160 E. 2a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-104-IV-160_1978-09-15.html)).
 
 #### 2. Anforderungen an den Kausalitätsnachweis
-- **Mitursächlichkeit genügt**: Die Misswirtschaftshandlung muss nicht die einzige Ursache des Zusammenbruchs sein. Es reicht aus, wenn das pflichtwidrige Verhalten mitursächlich für die Herbeiführung oder Verschlimmerung war ([BGer 6B_1104/2022 vom 19. April 2023, E. 1.1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1104-2022_2023-04-19.html)).
+- **Mitursächlichkeit genügt**: Die Misswirtschaftshandlung muss nicht die einzige oder ausschliessliche Ursache des Zusammenbruchs sein. Es reicht aus, wenn das pflichtwidrige Verhalten mitursächlich für die Herbeiführung oder Verschlimmerung der Überschuldung bzw. Zahlungsunfähigkeit war ([BGer 6B_1104/2022 vom 19. April 2023, E. 1.1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1104-2022_2023-04-19.html)). Das Bundesgericht hat dies namentlich bei der systematischen Aushöhlung einer Gesellschaft bekräftigt: Für den Kausalzusammenhang zwischen dem pflichtwidrigen Verhalten (arge Nachlässigkeit in der Geschäftsführung, Missachtung der aktienrechtlichen Pflichten nach Art. 725 ff. OR, Umleitung von Zahlungen und Kundenaufträgen auf eine Schwestergesellschaft) und der Verschlimmerung der Überschuldung genügt Mitursächlichkeit; es wird nicht verlangt, dass die Pflichtverletzungen die ausschliessliche oder überwiegende Ursache des Konkurses darstellen ([BGer 6B_455/2026 vom 21. Oktober 2026, E. 2.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=21.10.2026_6B_455/2026)).
 - **Gläubigerschaden durch Verschleppung**: Bei der Konkursverschleppung besteht die Vermögensverschlimmerung typischerweise darin, dass durch die Fortführung des Betriebs ohne Deckung neue Verbindlichkeiten angehäuft werden — namentlich auflaufende Mietzinse, Schuldzinsen, Lohnforderungen und Sozialversicherungsabgaben ([BGer 7B_135/2023 E. 2.12](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-135-2023_2026-08-14.html); [BGer 6B_774/2025 E. 3.1.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-774-2025_2026-02-04.html)).
 - **Konkursdividende schliesst Erfolg nicht aus**: Der Tatbestand ist auch dann erfüllt, wenn im Konkursverfahren eine Dividende resultiert, sofern diese ohne die pflichtwidrige Verschleppung höher ausgefallen wäre ([BGer 7B_135/2023 E. 2.14.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-135-2023_2026-08-14.html)).
 
@@ -237,7 +241,8 @@ Zwischen Misswirtschaft (Art. 165 StGB) und der Verletzung der Buchführungspfli
 
 #### 2. Abgrenzung zu Art. 158 StGB und Art. 163/164 StGB
 - **Ungetreue Geschäftsbesorgung (Art. 158 StGB)**: Schützt das Gesellschaftsvermögen vor treuwidriger Schädigung im Innenverhältnis. Bei aktiver Veruntreuung oder ungetreuer Verschiebung von Geldern greift Art. 158 StGB (echte Konkurrenz zu Art. 165 StGB möglich, sofern unterschiedliche Schutzrichtungen berührt sind).
-- **Betrügerischer Konkurs (Art. 163 StGB) / Gläubigerschädigung (Art. 164 StGB)**: Greifen bei vorsätzlicher Vermögensverminderung (Beiseiteschaffen von Vermögenswerten, Vortäuschen von Passiven). Art. 165 StGB ist subsidiär («in anderer Weise als nach Artikel 164»).
+- **Gläubigerschädigung durch Vermögensminderung (Art. 164 StGB)**: Art. 164 StGB erfasst als abstrakt-konkretes Gefährdungsdelikt die vorsätzliche Verminderung des Schuldnervermögens zum Nachteil der Gläubiger (z.B. durch das Beiseiteschaffen von Vermögenswerten oder das unberechtigte Umleiten von Zahlungen und Kundenaufträgen auf nahestehende Schwestergesellschaften) und ist bereits mit dieser vermögensmindernden Tathandlung vollendet. Demgegenüber sanktioniert Art. 165 StGB den Gesamtzusammenhang der pflichtwidrigen Geschäftsführung und Konkursverschleppung. Nach der Rechtsprechung stehen Art. 164 StGB und Art. 165 StGB in **echter Konkurrenz**, wenn neben der gezielten Vermögensverschiebung eigenständige misswirtschaftliche Handlungen vorliegen ([BGer 6B_455/2026 vom 21. Oktober 2026, E. 2.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=21.10.2026_6B_455/2026)). Die Subsidiaritätsklausel von Art. 165 StGB («in anderer Weise als nach Artikel 164») greift nur insoweit, als sich der gesamte Vorwurf der Misswirtschaft in der isolierten Vermögensverminderung erschöpft.
+- **Betrügerischer Konkurs (Art. 163 StGB)**: Greift bei vorsätzlicher Verheimlichung oder Beiseiteschaffen von Vermögenswerten im Hinblick auf den Konkurs oder bei vorgetäuschten Passiven.
 
 #### 3. Ne bis in idem bei Teileinstellungen
 Wird ein Strafverfahren wegen Betrugs oder Veruntreuung bezüglich bestimmter Geschäftsvorfälle rechtskräftig eingestellt, entfaltet diese Teileinstellung **Sperrwirkung nach Art. 11 StPO (ne bis in idem)** für dieselben Lebenssachverhalte. Sie hindert die Staatsanwaltschaft jedoch nicht daran, andere, sachverhaltlich abgrenzbare Komplexe (z.B. den verdeckten Eigenerwerb von Liegenschaften zum Nachteil der Konkursgesellschaft) unter dem Titel von Art. 165 StGB anzuklagen ([BGer 6B_775/2020 vom 23. November 2020, E. 2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-775-2020_2020-11-23.html)).

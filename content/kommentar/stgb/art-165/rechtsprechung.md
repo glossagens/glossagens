@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 165 StGB"
 weight: 99
 date: 2026-09-03
-lastmod: 2026-09-05
+lastmod: 2026-11-30
 description: "Übersicht der Rechtsprechung zu Art. 165 StGB — Misswirtschaft, Konkursverschleppung, Organhaftung und unternehmerisches Risiko."
 tags: ["Rechtsprechung", "StGB", "Misswirtschaft", "Konkursverschleppung", "Organhaftung"]
 revisions:
+  - date: 2026-11-30
+    by: "Antigravity Agent"
+    model: "gemini-3.8-flash"
+    note: "Einarbeitung von BGer 6B_455/2026 vom 21.10.2026: Präzisierung der Kausalitätsanforderungen (Mitursächlichkeit genügt) und echte Konkurrenz zu Art. 164 StGB."
   - date: 2026-09-05
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -51,6 +55,12 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 6B_455/2026 vom 21. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=21.10.2026_6B_455/2026), E. 2.1 ff.
+- **Thema**: Kausalitätsanforderungen bei Misswirtschaft (Mitursächlichkeit) und echte Konkurrenz zu Art. 164 StGB
+- **Sachverhalt**: Ein Alleinaktionär höhlte seine bereits überschuldete Aktiengesellschaft systematisch zugunsten einer Schwestergesellschaft aus, indem er Zahlungen und Kundenaufträge dorthin umleitete. Es erfolgte eine Verurteilung wegen Misswirtschaft (Art. 165 StGB) und Gläubigerschädigung durch Vermögensminderung (Art. 164 StGB).
+- **Kernaussage**: Für den Kausalzusammenhang zwischen dem pflichtwidrigen Verhalten (arge Nachlässigkeit in der Geschäftsführung, Verletzung von Art. 725 ff. OR, Aushöhlung) und der Herbeiführung bzw. Verschlimmerung der Überschuldung oder Zahlungsunfähigkeit genügt Mitursächlichkeit; es wird nicht verlangt, dass die Pflichtverletzungen die ausschliessliche oder überwiegende Ursache des Konkurses darstellen. Zwischen Art. 164 StGB (Gläubigerschädigung als Gefährdungsdelikt, vollendet mit der vermögensmindernden Umleitung) und Art. 165 StGB (Sanktionierung des Gesamtzusammenhangs der misswirtschaftlichen Handlungen) besteht echte Konkurrenz.
+- **Einschlägig für**: Abs. 1 (Kausalität, Aushöhlung, arge Nachlässigkeit, Konkurrenz zu Art. 164 StGB)
 
 ### [BGer 7B_135/2023 vom 14. August 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-135-2023_2026-08-14.html), E. 2.7–2.15
 - **Thema**: Konkursverschleppung durch unterlassene Zwischenbilanz; vage Sanierungshoffnungen
@@ -112,4 +122,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-05*
+*Letzte Aktualisierung: 2026-11-30*

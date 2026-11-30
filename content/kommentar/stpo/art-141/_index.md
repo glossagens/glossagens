@@ -2,10 +2,14 @@
 title: "Art. 141 — Verwertbarkeit rechtswidrig erlangter Beweise"
 weight: 141
 date: "2026-05-09"
-lastmod: 2026-11-04
+lastmod: 2026-11-30
 description: "Praxiskommentar zu Art. 141 StPO – Beweisverwertungsverbot: dreistufiges System und Fernwirkung mit ausführlicher Kasuistik zu Unterbrechung der Kausalkette, PIN-Erfragung, verdeckter Ermittlung, Dashcam, Gültigkeits- vs. Ordnungsvorschriften und Aktenbereinigung"
 tags: ["StPO", "Beweisverwertungsverbot", "Fernwirkung", "Beweisrecht", "Praxiskommentar", "nemo tenetur", "verdeckte Ermittlung", "Gültigkeitsvorschrift"]
 revisions:
+  - date: 2026-11-30
+    by: "Antigravity Agent"
+    model: "gemini-3.8-flash"
+    note: "Einarbeitung von BGer 6B_702/2025 vom 12.11.2026: Präzisierung der Schwelle zur schweren Straftat bei Art. 141 Abs. 2 StPO für private Videoaufnahmen bei SVG-Delikten (Grobe Verkehrsregelverletzung nach Art. 90 Abs. 2 SVG nur bei besonderen Umständen in Nähe zu Abs. 3 schwere Straftat; unverwertbar bei blossem Beschleunigen auf 63 km/h)."
   - date: 2026-11-04
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -163,6 +167,21 @@ Die Frage, wann eine Straftat «schwer» genug ist, um die Verwertung eines rech
 Der Vergleich zeigt eine **Spannung, die das Bundesgericht selbst nicht auflöst**: Der Cyclomotorist wurde real und unmittelbar gefährdet (Sturzgefahr, weniger als eine Armlänge Abstand zur Bordsteinkante), während dem Landfriedensbruch-Teilnehmer kein eigener Gewaltakt vorgeworfen wurde. Dennoch wiegt die kollektive Falschheit des einen Delikts abstrakt schwerer als die individuelle Gefährdung des anderen — eine Wertung, die sich aus dem institutionellen Zweck von Art. 260 StGB (Bekämpfung der Beweisnot bei Massendelikten) erklärt, nicht aus der tatsächlichen Gefährdungsintensität. Für die Praxis bedeutet dies: Die «Schwere der konkreten Tat» ist kein rein empirisches, sondern ein normativ mitbestimmtes Kriterium, bei dem der Deliktstyp (Kollektivdelikt vs. Individualdelikt) mindestens so stark wirkt wie die tatsächliche Gefährdung im Einzelfall.
 
 > **Merksatz.** Wer sich auf die Unverwertbarkeit privat erhobener Beweise beruft, sollte nicht allein mit der abstrakten Strafdrohung argumentieren — das Bundesgericht fragt nach der konkreten Tatschwere. Bei Kollektivdelikten (Landfriedensbruch, Raufhandel) ist die Hürde wegen des institutionellen Beweisnot-Arguments tendenziell tiefer als bei Individualdelikten mit vergleichbarer oder höherer abstrakter Strafdrohung.
+
+### Die Schwellenwert-Präzisierung bei Strassenverkehrsdelikten: Raserdelikte vs. grobe Verkehrsregelverletzung (BGer 6B_702/2025)
+
+Die in BGE 147 IV 16 begründete Praxis zu privaten Videoaufnahmen bei Verkehrsdelikten erfuhr durch [BGer 6B_702/2025 vom 12. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=12.11.2026_6B_702/2025) eine wesentliche dogmatische Präzisierung hinsichtlich der Schwelle zur «schweren Straftat» nach Art. 141 Abs. 2 StPO.
+
+**Der Beschleunigungsfall (Porsche vs. BMW).** Nach einem Fussgängerstreifen innerorts beschleunigten die Lenker eines Porsche 911 Turbo und eines BMW 328i ihre Fahrzeuge über eine Distanz von rund 75 Metern parallel auf 63 bzw. 64 km/h statt der signalisierten Höchstgeschwindigkeit von 50 km/h. Ein Mitbeschuldigter filmte dieses Kräftemessen aus einem nachfolgenden Personenwagen mit seinem Smartphone. Die kantonalen Instanzen sahen darin eine grobe Verkehrsregelverletzung nach Art. 90 Abs. 2 SVG und stützten den Schuldspruch massgeblich auf das Smartphone-Video.
+
+**Die Kriterien des Bundesgerichts (E. 1.2 ff.):**
+1. **Kumulative Voraussetzungen bei privaten Videoaufnahmen**: Eine von Privaten unter Verletzung des Datenschutzrechts im öffentlichen Raum erlangte Videoaufnahme ist gemäss Art. 141 Abs. 2 StPO nur dann verwertbar, wenn sie zur Aufklärung einer schweren Straftat unerlässlich ist und von den Strafverfolgungsbehörden hypothetisch rechtmässig hätte erlangt werden können (E. 1.2).
+2. **Differenzierung innerhalb des Strassenverkehrsrechts**: Bei der Beurteilung der Tatschwere differenziert das Bundesgericht strikt nach der Deliktsintensität:
+   - **Raserdelikte (Art. 90 Abs. 3 SVG)**: Bei qualifiziert groben Verkehrsregelverletzungen (Raserdelikten) liegt wegen der extremen Gefährdung von Leib und Leben Dritter regelmässig eine «schwere Straftat» im Sinne von Art. 141 Abs. 2 StPO vor; private Videoaufnahmen sind hier bei gegebener hypothetischer Erlangbarkeit grundsätzlich verwertbar.
+   - **Grobe Verkehrsregelverletzungen (Art. 90 Abs. 2 SVG)**: Eine «blosse» grobe Verkehrsregelverletzung nach Art. 90 Abs. 2 SVG genügt dieser Schwelle demgegenüber **grundsätzlich nicht**. Sie erreicht die Schwelle zur schweren Straftat nur dann ausnahmsweise, wenn **besondere Begleitumstände** vorliegen, die das Tatgeschehen in die unmittelbare Nähe eines Raserdelikts nach Art. 90 Abs. 3 SVG rücken — etwa eine massive, konkrete Gefährdung des Gegenverkehrs bei einem Überholmanöver in einer unübersichtlichen Kurve.
+3. **Anwendung auf den Einzelfall**: Ein blosses paralleles Beschleunigen zweier Fahrzeuge auf 63 bzw. 64 km/h auf einer geraden innerörtlichen Strecke weist keine solchen qualifizierenden Umstände auf. Die Schwelle der schweren Straftat ist nicht erreicht. Die private Smartphone-Aufnahme unterliegt folglich dem relativen Beweisverwertungsverbot nach Art. 141 Abs. 2 StPO und ist unverwertbar.
+
+> **Merksatz.** Bei Strassenverkehrsdelikten rechtfertigen privat (illegal) erlangte Videoaufnahmen die Verwertung nach Art. 141 Abs. 2 StPO nur bei **Raserdelikten** (Art. 90 Abs. 3 SVG) oder wenn eine grobe Verkehrsregelverletzung nach Art. 90 Abs. 2 SVG durch **besondere gefahrerhöhende Begleitumstände** faktisch in die Nähe von Abs. 3 rückt. Gewöhnliche Tempoverstösse oder innerörtliches Beschleunigen (hier: 63/64 km/h statt 50 km/h) erreichen die Schwelle zur schweren Straftat nie — das private Video ist unverwertbar.
 
 ### Vorgelagert bei privater Beweiserhebung: die Rechtfertigung nach Art. 13 DSG
 
@@ -343,7 +362,7 @@ In [BGer 6B_153/2026 vom 22. September 2026](http://relevancy.bger.ch/cgi-bin/Ju
 
 **Absolute Unverwertbarkeit (Abs. 1)**: Erfragung des Zugangscodes bei Hausdurchsuchung ohne Belehrung ([BGE 151 IV 73](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-73_2025.html)). Verdeckte Ermittlerin als Wahrsagerin zur Erpressung eines Geständnisses eingesetzt ([BGE 148 IV 205](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-148-IV-205_2022.html)). Polizeiliche Videoüberwachung ohne STA-Anordnung und ZMGER-Genehmigung (BGE 145 IV 42). Verletzung des Teilnahmerechts nach Art. 147 StPO (BGE 143 IV 457).
 
-**Relative Unverwertbarkeit (Abs. 2)**: GoPro-Aufnahme bei nicht schwerer Verkehrsregelverletzung ([BGE 147 IV 16](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-147-IV-16_2021.html)). Private Observationen ohne gesetzliche Grundlage (BGE 143 IV 387). AFV-Aufzeichnungen bei nicht schwerer Anlasstat (BGE 146 I 11). Diskriminierende Vorwandskontrolle / Fishing Expedition ohne Tatverdacht ([BGer 6B_153/2026 vom 22.09.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=22.09.2026_6B_153/2026) E. 2.8).
+**Relative Unverwertbarkeit (Abs. 2)**: GoPro-Aufnahme bei nicht schwerer Verkehrsregelverletzung ([BGE 147 IV 16](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-147-IV-16_2021.html)). Private Smartphone-Videoaufnahme bei Beschleunigen auf 63 km/h innerorts (Art. 90 Abs. 2 SVG ohne qualifizierende Raser-Nähe) unverwertbar ([BGer 6B_702/2025 vom 12.11.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=12.11.2026_6B_702/2025) E. 1.2 ff.). Private Observationen ohne gesetzliche Grundlage (BGE 143 IV 387). AFV-Aufzeichnungen bei nicht schwerer Anlasstat (BGE 146 I 11). Diskriminierende Vorwandskontrolle / Fishing Expedition ohne Tatverdacht ([BGer 6B_153/2026 vom 22.09.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=22.09.2026_6B_153/2026) E. 2.8).
 
 **Verwertbar trotz Rechtswidrigkeit (Abs. 2, schwere Straftat bejaht)**: Video eines Hotelbetriebs bei Landfriedensbruch ([BGE 147 IV 9](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-147-IV-9_2021.html)). Private Videoaufnahmen bei qualifiziertem Raub — abstrakter Massstab der hypothetisch rechtmässigen Erlangbarkeit ([BGE 151 IV 124](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-124_2025.html) E. 2.6). Private Videoaufnahmen (Bar-Aussenbereich) — Bestätigung des abstrakten Massstabes ([BGer 7B_80/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-80-2025_2026-05-29.html) E. 3.1.1–3.3). Private Observationsaufnahmen aus IV-Verfahren — abstrakter Massstab, konkrete Umstände unbeachtlich ([BGer 6B_133/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-133-2025_2026-08-11.html) E. 5.3.2, E. 5.4). Private Videoaufnahmen bei Sachbeschädigungsserie — Gesamtwürdigung zusammenhängender Delikte ([BGer 6B_978/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-978-2025_2026-07-14.html) E. 2.7.1–2.7.5).
 
