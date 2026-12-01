@@ -2,7 +2,7 @@
 title: "Rechtsprechung zu Art. 25 BV"
 weight: 99
 date: 2026-10-21
-lastmod: 2026-10-21
+lastmod: 2026-12-01
 description: "Übersicht der Rechtsprechung zu Art. 25 BV – Non-Refoulement, Ausweisungsschutz von Schweizern, Foltergefahr und EMRK-Garantien."
 tags: ["Rechtsprechung", "BV", "Non-Refoulement", "Grundrechte"]
 ---
@@ -77,3 +77,8 @@ tags: ["Rechtsprechung", "BV", "Non-Refoulement", "Grundrechte"]
 * [BGE 145 IV 455 E. 9](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-145-IV-455_2019.html#consideration_9.)
 * **Sachverhalt:** Im Rahmen eines Strafverfahrens wegen schwerer Vergehen stellte sich die Frage der obligatorischen Landesverweisung nach Art. 66a StGB sowie der Prüfung schwerer persönlicher Härtefälle (Art. 66a Abs. 2 StGB).
 * **Kernaussage:** Das Bundesgericht bekräftigte die fundamentale Trennung zwischen Staatsbürgern und Ausländern: Schweizerinnen und Schweizer (auch solche mit mehreren Staatsangehörigkeiten) sind nach Art. 25 Abs. 1 BV absolut vor jeder Form der Landesverweisung geschützt. Art. 66a StGB findet ausschliesslich auf Ausländer Anwendung, wobei bei diesen im Rahmen der Härtefallprüfung gesundheitliche Aspekte und Verhältnismässigkeitskriterien nach Art. 8 EMRK sorgfältig abzuwägen sind.
+
+### Beweismass und Mitwirkungspflicht bei geltend gemachter Zugehörigkeit zu den Rohingya aus Myanmar
+* [BVGer E-263/2022 vom 4. Dezember 2023 E. 8.1–8.2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_E-263-2022_2023-12-04.pdf)
+* **Sachverhalt:** Ein Asylsuchender gab an, ethnischer Rohingya aus Myanmar zu sein und als Kind nach Bangladesch geflohen zu sein. Das SEM erachtete seine Herkunft aus Myanmar sowie seine Zugehörigkeit zur Ethnie der Rohingya als unglaubhaft, wies das Asylgesuch ab und ordnete den Wegweisungsvollzug an.
+* **Kernaussage:** Das Bundesverwaltungsgericht bestätigte, dass beim Geltendmachen von Wegweisungsvollzugshindernissen derselbe Beweisstandard wie bei der Flüchtlingseigenschaft gilt (Beweis oder zumindest Glaubhaftmachung). Die behördliche Untersuchungspflicht findet ihre Grenze an der Mitwirkungspflicht der gesuchstellenden Person; es ist nicht Sache der Behörden, bei fehlenden glaubhaften Hinweisen nach etwaigen Vollzugshindernissen in hypothetischen Herkunftsländern zu forschen.

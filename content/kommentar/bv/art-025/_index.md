@@ -2,10 +2,14 @@
 title: "Art. 25 BV — Schutz vor Ausweisung, Auslieferung und Landesverweisung"
 weight: 25
 date: 2026-10-21
-lastmod: 2026-10-22
+lastmod: 2026-12-01
 description: "Kommentar zu Art. 25 BV: Schutz vor Ausweisung von Schweizer Bürgerinnen und Bürgern (Abs. 1), Flüchtlings-Non-Refoulement (Abs. 2) und absolutes Non-Refoulement bei Folter- und Misshandlungsgefahr (Abs. 3) sowie länderspezifische Gefährdungslagen und Schwellenwerte."
 tags: ["BV", "Bundesverfassung", "Grundrechte", "Ausweisung", "Auslieferung", "Non-Refoulement", "Flüchtlingsrecht", "Folterverbot", "EMRK 3", "Länderpraxis", "Landesverweisung"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity Agent"
+    model: "gemini-4-hydrogen-low"
+    note: "Ergänzung von Kapitel E.2 (N 27) um den Länderbericht zu Westmyanmar / Rakhine (Rohingya) unter Einbezug des IGH-Urteils vom 19. November 2026 sowie der BVGer-Rechtsprechung (E-263/2022); Anpassung der Randziffern N 27 bis N 34."
   - date: 2026-10-22
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -180,9 +184,13 @@ Während Abs. 2 den völkerrechtlich vorgesehenen Vorbehalten bei schweren Siche
 - *Türkei*: Wegweisungen in die Türkei verletzen Art. 25 Abs. 3 BV nur bei konkreter, individueller Verfolgungsdichte (z.B. exponierte PKK- oder Gülen-Aktivitäten; vgl. auch die Praxisänderung zu den Grenzprovinzen in [BVGer E-4103/2024](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_E-4103-2024_2024-11-08.pdf)).
 - *Brasilien / Lateinamerika (Schutz vor privater Gewalt)*: Droht Gefährdung von kriminellen Organisationen oder gesellschaftlichen Gruppen (z.B. trans Personen), greift Art. 25 Abs. 3 BV nur bei nachgewiesenem Schutzversagen der staatlichen Behörden und konkreter individueller Exponierung; allgemeine Kriminalitätsberichte reichen nicht aus ([BGer 2C_513/2025 E. 4.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_513_2025)).
 
+**N 27** **Myanmar / Westmyanmar (Rakhine – Rohingya):**
+- *Aktuelle Lage in Westmyanmar (2024–2026)*: Der Bundesstaat Rakhine ist Schauplatz schwerer bewaffneter Auseinandersetzungen zwischen der Militärjunta (Tatmadaw) und der ethnisch-rakhaingischen Rebellengruppe *Arakan Army* (AA), welche mittlerweile den Grossteil der Townships – einschliesslich der Grenzgebiete zu Bangladesch – faktisch kontrolliert. Internationale Berichte (u.a. UNHCR, Amnesty International, Human Rights Watch) dokumentieren für die staatenlose Minderheit der Rohingya systematische Menschenrechtsverletzungen durch beide Konfliktparteien, namentlich Zwangsrekrutierungen, Zwangsarbeit, willkürliche Verhaftungen, Zerstörung von Dörfern, massive Bewegungsbeschränkungen sowie eine akute humanitäre Versorgungskrise. Das UNHCR warnt ausdrücklich vor jeglicher zwangsweisen oder verfrühten Rückführung nach Rakhine. Mit Urteil vom 19. November 2026 (*The Gambia v. Myanmar*) stellte zudem der Internationale Gerichtshof (IGH) abschliessend die völkerrechtliche Verantwortung Myanmars für den Völkermord an den Rohingya fest.
+- *Rechtliche Einordnung unter Art. 25 BV*: Bei glaubhaft gemachter Zugehörigkeit zur verfolgten Minderheit der Rohingya aus Westmyanmar (Rakhine) ist eine Rückschiebung dorthin regelmässig sowohl flüchtlingsrechtlich (Art. 25 Abs. 2 BV, Art. 5 AsylG) als auch menschenrechtlich (Art. 25 Abs. 3 BV, Art. 3 EMRK) **unzulässig** und zudem unzumutbar ([Art. 83 Abs. 3 und 4 AIG](/kommentar/aig/art-083/)). Voraussetzung bleibt jedoch nach der Rechtsprechung des Bundesverwaltungsgerichts, dass die betroffene Person ihre Herkunft aus Myanmar und ihre Zugehörigkeit zu den Rohingya im Rahmen der Mitwirkungspflicht (Art. 8 AsylG) zumindest glaubhaft macht; gelingt dies nicht, besteht kein Anlass für die Annahme eines Wegweisungsvollzugshindernisses ([BVGer E-263/2022 vom 4. Dezember 2023 E. 8.1–8.2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_E-263-2022_2023-12-04.pdf)).
+
 #### 3. Sichere Herkunftsstaaten (Safe Countries) und gesetzliche Vermutung
 
-**N 27** **Gesetzliche Vermutung der Konformität mit Art. 25 Abs. 2 und 3 BV:** Bezeichnet der Bundesrat gestützt auf Art. 6a Abs. 2 AsylG einen Staat als sicheren Herkunftsstaat (*Safe Country*), begründet dies eine gesetzliche Vermutung, dass dort keine Verfolgung im Sinne des Flüchtlingsrechts (Art. 25 Abs. 2 BV) und keine Verletzung zwingenden Völkerrechts (Art. 25 Abs. 3 BV / Art. 3 EMRK) droht.
+**N 28** **Gesetzliche Vermutung der Konformität mit Art. 25 Abs. 2 und 3 BV:** Bezeichnet der Bundesrat gestützt auf Art. 6a Abs. 2 AsylG einen Staat als sicheren Herkunftsstaat (*Safe Country*), begründet dies eine gesetzliche Vermutung, dass dort keine Verfolgung im Sinne des Flüchtlingsrechts (Art. 25 Abs. 2 BV) und keine Verletzung zwingenden Völkerrechts (Art. 25 Abs. 3 BV / Art. 3 EMRK) droht.
 - Diese Vermutung wirkt unmittelbar im Asylverfahren, im Ausländerrecht ([Art. 83 Abs. 5 AIG](/kommentar/aig/art-083/#absätze-5-und-5bis-bestimmung-zumutbarer-herkunftsstaaten)) sowie bei der strafrechtlichen Landesverweisung ([Art. 66d Abs. 2 StGB](/kommentar/stgb/art-066d/#h-gesetzliche-vermutung-bei-sicheren-herkunftsstaaten-abs-2)).
 - Die gesetzliche Vermutung kann durch die betroffene Person umgestossen werden, wenn sie im Einzelfall stichhaltige und nachgewiesene Gründe beibringt, wonach sie im betreffenden Staat dennoch persönlich bedroht ist.
 
@@ -192,9 +200,9 @@ Während Abs. 2 den völkerrechtlich vorgesehenen Vorbehalten bei schweren Siche
 
 ### A. Praxisfrage 1: Koordination zwischen Asyl- und Ausländerverfahren bei Wegweisungen
 
-**N 28** In der Praxis stellt sich regelmässig die Frage, wie das Verhältnis zwischen kantonalen Ausländerbehörden und den Bundesasylbehörden ausgestaltet ist, wenn ein Ausländer mit anerkanntem Asylstatus straffällig wird oder ausländerrechtliche Widerrufsgründe setzt.
+**N 29** In der Praxis stellt sich regelmässig die Frage, wie das Verhältnis zwischen kantonalen Ausländerbehörden und den Bundesasylbehörden ausgestaltet ist, wenn ein Ausländer mit anerkanntem Asylstatus straffällig wird oder ausländerrechtliche Widerrufsgründe setzt.
 
-**N 29** In [BGE 139 II 65 E. 4–5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-139-II-65_2013.html#consideration_4.) klärte das Bundesgericht diese Koordinationsfrage:
+**N 30** In [BGE 139 II 65 E. 4–5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-139-II-65_2013.html#consideration_4.) klärte das Bundesgericht diese Koordinationsfrage:
 - Die kantonalen Behörden sind zuständig, über die Nichtverlängerung oder den Widerruf einer Anwesenheitsbewilligung (Aufenthalts- oder Niederlassungsbewilligung) zu entscheiden und die Wegweisung zu verfügen.
 - Die Ausländerbehörde muss für den Erlass der Wegweisung **nicht abwarten**, bis das Staatssekretariat für Migration (SEM) das Asyl widerrufen hat.
 - Sie ist jedoch von Verfassungs wegen verpflichtet, im Rahmen des Wegweisungsentscheids selbstständig zu prüfen, ob der Vollzug der Wegweisung mit Art. 25 Abs. 2 BV (Art. 65 AsylG, Art. 33 FK) sowie mit Art. 25 Abs. 3 BV / Art. 3 EMRK vereinbar ist.
@@ -202,18 +210,18 @@ Während Abs. 2 den völkerrechtlich vorgesehenen Vorbehalten bei schweren Siche
 
 ### B. Praxisfrage 2: Berücksichtigung von Non-Refoulement-Hindernissen bei der strafrechtlichen Landesverweisung
 
-**N 30** Mit Art. 66a und Art. 66d StGB wurde ein zweistufiges Modell für die strafrechtliche Landesverweisung geschaffen: Das Strafgericht ordnet die Landesverweisung an (Art. 66a StGB), während die ausführende Verwaltungsbehörde über den Vollzug entscheidet (Art. 66d StGB).
+**N 31** Mit Art. 66a und Art. 66d StGB wurde ein zweistufiges Modell für die strafrechtliche Landesverweisung geschaffen: Das Strafgericht ordnet die Landesverweisung an (Art. 66a StGB), während die ausführende Verwaltungsbehörde über den Vollzug entscheidet (Art. 66d StGB).
 
-**N 31** Das Bundesgericht präzisierte in [BGE 149 IV 231 E. 2.1–2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-149-IV-231_2023.html#consideration_2.1) das Zusammenspiel mit Art. 25 Abs. 3 BV:
+**N 32** Das Bundesgericht präzisierte in [BGE 149 IV 231 E. 2.1–2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-149-IV-231_2023.html#consideration_2.1) das Zusammenspiel mit Art. 25 Abs. 3 BV:
 - Vollzugshindernisse, die sich aus zwingendem Völkerrecht (Art. 25 Abs. 3 BV, Art. 3 EMRK) ergeben, müssen bereits vom Strafgericht bei der Urteilsfällung berücksichtigt werden, sofern die tatsächlichen Verhältnisse stabil sind und sich definitiv bestimmen lassen (vgl. auch [Art. 66d StGB](/kommentar/stgb/art-066d/#a-funktionelle-zuständigkeitsteilung-sachrichter-vs-vollzugsbehörde)).
 - Steht fest, dass dem Verurteilten im Herkunftsland Misshandlung droht (im beurteilten Fall ein tibetischer Staatsangehöriger mit Verweisungsverbot nach China), ist es unzulässig, eine Landesverweisung abstrakt «in einen Drittstaat» auszusprechen, solange kein gesichertes Aufenthaltsrecht in einem solchen Drittstaat besteht.
 - Sind die Verhältnisse hingegen volatil oder veränderlich, verbleibt die Prüfung des Vollzugshindernisses gemäss Art. 66d Abs. 1 StGB bei der kantonalen Vollzugsbehörde ([ZH VG VB.2024.00625 vom 31. Januar 2025 E. 3–4](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2024-00625_2025-01-31.html)).
 
 ### C. Praxisfrage 3: Beweiswert von behördlichen Amtsberichten (SEM) gegenüber NGO-Lageberichten
 
-**N 32** Ein wiederkehrender Streitpunkt in der kantonalen Gerichtspraxis betrifft die Würdigung divergierender Berichte zur Sicherheits- und Menschenrechtslage im Herkunftsstaat. Während Betroffene regelmässig Berichte von Nichtregierungsorganisationen (Amnesty International, Human Rights Watch) einreichen, stützen sich die Behörden bevorzugt auf offizielle Länderanalysen und Amtsberichte des SEM.
+**N 33** Ein wiederkehrender Streitpunkt in der kantonalen Gerichtspraxis betrifft die Würdigung divergierender Berichte zur Sicherheits- und Menschenrechtslage im Herkunftsstaat. Während Betroffene regelmässig Berichte von Nichtregierungsorganisationen (Amnesty International, Human Rights Watch) einreichen, stützen sich die Behörden bevorzugt auf offizielle Länderanalysen und Amtsberichte des SEM.
 
-**N 33** Die Gerichte anerkennen, dass einlässliche Amtsberichte des SEM eine qualifizierte Erkenntnisquelle darstellen, die nicht durch pauschale NGO-Berichte ohne individuellen Bezug entkräftet werden kann ([SG VG B 2024/99 vom 6. Dezember 2024 E. 4–5](https://entscheidsuche.ch/docs/SG_Gerichte/SG_VG_001_B-2024-99_2024-12-06.pdf)). Das Bundesgericht bestätigte in [BGer 2C_513/2025 E. 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_513_2025), dass NGO-Berichte zwar unverzichtbare Hinweise auf gravierende Missstände liefern, aber zur Begründung eines individuellen Vollzugshindernisses nach Art. 25 Abs. 3 BV zwingend auf die konkrete Region, den staatlichen Schutzwillen und die persönliche Situation der betroffenen Person heruntergebrochen werden müssen.
+**N 34** Die Gerichte anerkennen, dass einlässliche Amtsberichte des SEM eine qualifizierte Erkenntnisquelle darstellen, die nicht durch pauschale NGO-Berichte ohne individuellen Bezug entkräftet werden kann ([SG VG B 2024/99 vom 6. Dezember 2024 E. 4–5](https://entscheidsuche.ch/docs/SG_Gerichte/SG_VG_001_B-2024-99_2024-12-06.pdf)). Das Bundesgericht bestätigte in [BGer 2C_513/2025 E. 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_513_2025), dass NGO-Berichte zwar unverzichtbare Hinweise auf gravierende Missstände liefern, aber zur Begründung eines individuellen Vollzugshindernisses nach Art. 25 Abs. 3 BV zwingend auf die konkrete Region, den staatlichen Schutzwillen und die persönliche Situation der betroffenen Person heruntergebrochen werden müssen.
 
 ---
 
