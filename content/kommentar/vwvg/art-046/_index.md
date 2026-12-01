@@ -2,10 +2,14 @@
 title: "Art. 46 — Selbstständige Anfechtbarkeit von Zwischenverfügungen"
 weight: 46
 date: 2026-05-23
-lastmod: 2026-10-15
-description: "Kommentar zu Art. 46 VwVG – Selbstständige Anfechtbarkeit von Zwischenverfügungen"
-tags: ["VwVG", "Zwischenverfügung", "Anfechtung", "Verwaltungsverfahren"]
+lastmod: 2026-12-01
+description: "Praxiskommentar zu Art. 46 VwVG: Selbstständige Anfechtbarkeit anderer Zwischenverfügungen bei nicht wieder gutzumachendem Nachteil (Abs. 1 lit. a) oder Verfahrensökonomie (Abs. 1 lit. b), Anfechtung mit der Endverfügung (Abs. 2), Abgrenzung zu Art. 45 VwVG und Art. 93 BGG sowie zweiseitige Grenzkasuistik zu Gutachten, Akteneinsicht, Sistierung, vorsorglichen Massnahmen, Parteistellung und unentgeltlicher Rechtspflege."
+tags: ["VwVG", "Zwischenverfügung", "Nicht wieder gutzumachender Nachteil", "Verfahrensökonomie", "Anfechtung", "Verwaltungsverfahren", "Akteneinsicht", "Sistierung", "MEDAS-Gutachten", "Vorsorgliche Massnahmen"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "gemini-4-neon-medium"
+    note: "Umfassender Ausbau zum praxisorientierten Kommentar nach Skill praxisorientierter-kommentar: Prüfschema-Tabelle entlang der Tatbestandsmerkmale, Entstehungsgeschichte und Revisionsmotive anhand Botschaft BBl 2001 4202 S. 4408, Lehrmeinungen und Judikaturkritik (Schnittstelle VwVG/BGG, BGE 138 V 271), zweiseitige Grenzkasuistik mit ausführlichen Lebenssachverhalten und Vergleichstabellen, kantonale Praxisfragen (LU, ZH) sowie adressatenbezogene Praxishinweise. Gesetzeswortlaut unverändert über Shortcode `wortlaut` (Fedlex SR 172.021, Stand 2022-07-01, abgeglichen via fedlex-connector). Sämtliche neu integrierten und beibehaltenen Entscheide (10 BGE, 1 BGer, 7 BVGer/BVGE, 4 kantonale Urteile) im Volltext bzw. der einschlägigen Erwägung über entscheidsuche.ch und swiss-caselaw geprüft und auf entscheidsuche.ch verlinkt; BGE 123 II 534 als nicht einschlägig in Abschnitt «Entfernte Belege» verschoben."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -20,35 +24,322 @@ revisions:
 
 {{< wortlaut >}}
 
+## Überblick und Bedeutung
+
+### Systematische Stellung, Entstehungsgeschichte und Normzweck
+
+Art. 46 VwVG regelt die selbstständige Anfechtbarkeit von Zwischenverfügungen, die nicht die Zuständigkeit oder den Ausstand betreffen (dazu [Art. 45 VwVG](/kommentar/vwvg/art-045/)). Die Bestimmung konkretisiert den Grundsatz der Prozessökonomie im Bundesverwaltungsverfahren: Eine Beschwerdeinstanz soll sich mit einer Streitsache in der Regel nur einmal befassen und nicht laufend über verfahrensleitende Zwischenschritte entscheiden müssen, die durch einen späteren, für die betroffene Partei günstigen Endentscheid gegenstandslos werden ([BVGer C-2171/2022 vom 28. Juni 2023 E. 2.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf); [BVGE 2015/26 E. 3.2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2015-26_2015-02-12.pdf)). Umgekehrt soll die Durchbrechung der grundsätzlichen Nichtanfechtbarkeit Lücken im Individualrechtsschutz verhindern, wo ein Abwarten der Endverfügung einen nicht wieder gutzumachenden Schaden verursachen oder ein aufwendiges Beweisverfahren unnötig machen würde ([BGE 138 V 271 E. 3.1](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-271_2012.html#consideration_3.1)).
+
+Seine heutige Fassung erhielt Art. 46 VwVG im Rahmen der Totalrevision der Bundesrechtspflege (Anhang Ziff. 10 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Januar 2007; AS 2006 2197, 1069). Unter dem früheren Recht war die Anfechtbarkeit von Zwischenverfügungen in Art. 45 aVwVG geregelt; sie setzte durchgehend einen nicht wieder gutzumachenden Nachteil voraus und enthielt in Art. 45 Abs. 2 aVwVG eine beispielhafte Aufzählung anfechtbarer Zwischenverfügungen (Zuständigkeit, Ausstand, Sistierung, Akteneinsicht, vorsorgliche Massnahmen etc.), wobei die Rechtsprechung den Nachweis des nicht wieder gutzumachenden Nachteils auch in diesen Fällen verlangte ([BGE 120 Ib 97 E. 1c](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-120-IB-97_1994-05-09.html)).
+
+Mit der Totalrevision 2005/2007 spaltete der Gesetzgeber die Materie bewusst in zwei Normen auf und harmonisierte sie mit Art. 92 und Art. 93 BGG. In der [Botschaft zur Totalrevision der Bundesrechtspflege vom 28. Februar 2001 (BBl 2001 4202, S. 4408)](https://www.fedlex.admin.ch/eli/fga/2001/731/de) begründete der Bundesrat die Neuregelung von Art. 46 VwVG wie folgt:
+
+> «Andere (als die in Art. 45 genannten) selbständig eröffneten Zwischenverfügungen können nur unter folgenden alternativen Voraussetzungen angefochten werden: – Sie müssen einen nicht wiedergutzumachenden Nachteil bewirken können. Dieses Erfordernis wird vom geltenden Recht übernommen (vgl. Art. 45 Abs. 1 VwVG). – Durch die Gutheissung der Beschwerde könnte sofort ein Endentscheid herbeigeführt und damit einen bedeutenden Aufwand an Zeit und Kosten für ein weitläufiges Beweisverfahren erspart werden. Für diese alternative Voraussetzung sprechen Gründe der Prozessökonomie.»
+
+Gleichzeitig wurde die Beschwerdefrist gegen Zwischenverfügungen in [Art. 50 Abs. 1 VwVG](/kommentar/vwvg/art-050/) von ehemals zehn Tagen auf die einheitliche Frist von 30 Tagen angehoben ([BBl 2001 4202, S. 4409](https://www.fedlex.admin.ch/eli/fga/2001/731/de)). In der [Botschaft (BBl 2001 4202, S. 4408)](https://www.fedlex.admin.ch/eli/fga/2001/731/de) stellte der Bundesrat zudem klar, dass aufgrund der **Einheit des Prozesses** die Beschwerde gegen eine Zwischenverfügung ausgeschlossen bleibt, wenn die Beschwerde gegen die Endverfügung unzulässig ist.
+
+Über [Art. 37 VGG](https://www.fedlex.admin.ch/eli/cc/2006/352/de#art_37) gilt Art. 46 VwVG für das gesamte Verfahren vor dem Bundesverwaltungsgericht. Darüber hinaus strahlt die Bestimmung über Art. 55 Abs. 1 ATSG in Verbindung mit [Art. 5 Abs. 2 VwVG](/kommentar/vwvg/art-005/) direkt auf das gesamte eidgenössische Sozialversicherungsrecht aus, weshalb ein erheblicher Teil der Leitentscheide aus dem IV-, UV- und EL-Verfahren stammt ([BGE 138 V 271 E. 1.2.1](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-271_2012.html#consideration_1.2.1); [BGE 139 V 492 E. 3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html#consideration_3.1)).
+
+### Prüfschema (Merkmalskatalog)
+
+Die Zulässigkeit der Beschwerde gegen eine Zwischenverfügung nach Art. 46 VwVG prüft sich entlang der folgenden fünf Stufen. Jede Zeile entspricht dem nachfolgenden Abschnitt der Kommentierung:
+
+| Abschnitt | Tatbestandsmerkmal / Prüfungsstufe | Norm | Behauptungs- und Beweislast / Prüfung |
+|---|---|---|---|
+| **A** | Taugliches Anfechtungsobjekt: «andere selbständig eröffnete Zwischenverfügung» und Einheit des Prozesses | Art. 46 Abs. 1 Ingress i.V.m. Art. 5 Abs. 2, Art. 45 VwVG | Prüfung von Amtes wegen (Prozessvoraussetzung); Abgrenzung zu End-/Teilverfügung und Realakt |
+| **B** | Alternative 1: Nicht wieder gutzumachender Nachteil (tatsächlicher, wirtschaftlicher oder rechtlicher Natur) | Art. 46 Abs. 1 lit. a VwVG | Substanziierungsobliegenheit der beschwerdeführenden Partei, sofern Nachteil nicht offensichtlich |
+| **C** | Alternative 2: Sofortiger Endentscheid und Ersparnis eines bedeutenden Aufwands für ein weitläufiges Beweisverfahren (kumulativ) | Art. 46 Abs. 1 lit. b VwVG | Substanziierungsobliegenheit der beschwerdeführenden Partei; strenge richterliche Prüfung |
+| **D** | Aufgeschobene Anfechtung mit der Endverfügung (bei Unzulässigkeit oder Verzicht auf selbstständige Anfechtung) | Art. 46 Abs. 2 VwVG | Beschwerdeführende Partei muss darlegen, dass sich die Zwischenverfügung auf den Inhalt der Endverfügung auswirkt |
+| **E** | Prozessuale Realität: Substanziierung, 30-Tage-Frist, Rechtsmittelbelehrung und Schnittstelle zu Art. 93 BGG | Art. 46, 50 Abs. 1 VwVG; Art. 93 BGG | Beachtung der divergierenden Nachteilsbegriffe zwischen BVGer (VwVG) und BGer (BGG) |
+
+---
+
 ## Kommentierung
 
-### Bedeutung
+### A. Anwendungsbereich: «Andere selbständig eröffnete Zwischenverfügungen» (Abs. 1 Ingress)
 
-Art. 46 VwVG regelt die **selbstständige Anfechtbarkeit von Zwischenverfügungen**. Der Grundsatz lautet: Zwischenverfügungen können grundsätzlich nur **mit der Endverfügung** angefochten werden (Abs. 2). Ausnahmsweise ist die selbstständige Anfechtung zulässig, wenn eine der beiden Alternativen des Abs. 1 erfüllt ist. Mit rund 23'000 Zitaten ist Art. 46 VwVG von erheblicher Praxisbedeutung.
+Art. 46 Abs. 1 VwVG erfasst ausschliesslich **selbstständig eröffnete Zwischenverfügungen**, die nicht unter [Art. 45 VwVG](/kommentar/vwvg/art-045/) (Zuständigkeit und Ausstand) fallen. Eine Zwischenverfügung schliesst das Verfahren nicht ab, sondern stellt lediglich einen Schritt auf dem Weg zur Verfahrenserledigung dar; sie ist akzessorisch zu einem hängigen Hauptverfahren und fällt mit dem Entscheid in der Hauptsache dahin ([BGE 139 V 492 E. 3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html#consideration_3.1); [ZH SVG UV.2015.00094 vom 13. Oktober 2015 E. 1.3](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2015-00094_2015-10-13.html)). Massgebend für die verfahrensrechtliche Qualifikation ist nicht die formelle Bezeichnung durch die Behörde, sondern der materielle Inhalt der Anordnung ([ZH SVG AL.2010.00222 vom 11. Januar 2011 E. 1.3](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2010-00222_2011-01-10.html)).
 
-### Abs. 1 lit. a — Nicht wieder gutzumachender Nachteil
+#### 1. Abgrenzung zu End- und Teilverfügungen
 
-Ein **nicht wieder gutzumachender Nachteil** liegt vor, wenn die Zwischenverfügung:
-- Irreparable Rechtsgüterverletzungen bewirken kann
-- Den Rechtsschutz bei bloßem Abwarten der Endverfügung praktisch vereiteln würde
+Während End- und Teilverfügungen das Verfahren insgesamt oder hinsichtlich eines unabhängig beurteilbaren Teilbegehrens definitiv abschliessen und voraussetzungslos anfechtbar sind, regelt die Zwischenverfügung eine prozessuale oder materielle Vorfrage innerhalb eines weiterlaufenden Verfahrens. Die Abgrenzung ist in der Praxis bei **Grundsatzverfügungen**, **Rückweisungsentscheiden** und **vorläufigen Anordnungen** streitanfällig.
 
-Praxisrelevant: Kommt bei der Einholung eines MEDAS-Gutachtens keine Einigung über die Gutachterstelle zustande, ist die Anordnung in Form einer **selbstständig anfechtbaren Zwischenverfügung** zu erlassen ([BGE 137 V 210](https://mcp.opencaselaw.ch/entscheid/bge_BGE_137_V_210#e-3-4-2-6) E. 3.4.2.6). Kantonale Entscheide und solche des Bundesverwaltungsgerichts über Beschwerden gegen solche Gutachtensverfügungen sind ihrerseits nur dann an das Bundesgericht weiterziehbar, wenn Ausstandsgründe zu beurteilen waren ([BGE 138 V 271](https://mcp.opencaselaw.ch/entscheid/bge_BGE_138_V_271#e-4) E. 4).
+**Grundsatzverfügung zur Kostentragungspflicht als Zwischenverfügung — Nichteintreten ([BVGer A-1346/2015](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-1346-2015_2016-09-21.pdf))**  
+Das Bundesamt für Gesundheit (BAG) betrieb das automatische Messnetz RADAIR zur Überwachung der Radioaktivität in der Luft und plante dessen Ergänzung um ein automatisches Messnetz für Oberflächengewässer («Messnetz aqua»). Mit Grundsatzverfügungen vom 29. Januar 2015 stellte das BAG gegenüber den vier schweizerischen Kernkraftwerksbetreiberinnen (Axpo Power AG, BKW Energie AG, Kernkraftwerk Gösgen-Däniken AG und Kernkraftwerk Leibstadt AG) fest, dass sie die Kosten des Messnetzes zu tragen hätten, ohne diese betragsmässig zu beziffern. Das Bundesverwaltungsgericht qualifizierte die Verfügungen — trotz der Rechtsmittelbelehrung der Vorinstanz — nicht als End- oder Teilverfügungen, sondern als **Zwischenverfügungen** nach Art. 46 Abs. 1 VwVG, weil die Kostentragungspflicht nicht endgültig und betragsmässig festgesetzt worden war. Da weder ein nicht wieder gutzumachender Nachteil drohte noch ein weitläufiges Beweisverfahren erspart werden konnte, trat das Gericht nicht auf die Beschwerde ein ([BVGer A-1346/2015 vom 21. September 2016](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-1346-2015_2016-09-21.pdf)).
 
-### Abs. 1 lit. b — Verfahrensökonomie
+**Sonderabfall-Rücknahmepflicht: Materielle Vorfragen in einer Zwischenverfügung ([BGE 120 Ib 97](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-120-IB-97_1994-05-09.html))**  
+Die Metallwerke Refonda AG hatte Sonderabfälle (Salzschlacke) nach Portugal exportiert. Nach einem Begehren der portugiesischen Botschaft erliess das damalige BUWAL eine als Zwischenverfügung bezeichnete Anordnung über seine Zuständigkeit und eine umfassende Auskunftspflicht der Gesellschaft, entschied darin aber zugleich vorfrageweise über die Gesetzes- und Verfassungsmässigkeit von Art. 12 VVS sowie über das Vorliegen eines genügenden Rücknahmebegehrens Portugals. Das Bundesgericht warf die Frage auf, ob insoweit bereits ein wie ein Endentscheid anfechtbarer Teilentscheid vorliege, liess dies aber offen, weil die Voraussetzungen der selbstständigen Anfechtbarkeit als Zwischenverfügung ohnehin erfüllt waren ([BGE 120 Ib 97 E. 1b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-120-IB-97_1994-05-09.html)).
 
-Die Beschwerde ist zulässig, wenn ihre **Gutheissung sofort einen Endentscheid** herbeiführen und damit einen **bedeutenden Aufwand an Zeit oder Kosten** für ein weitläufiges Beweisverfahren ersparen würde. Dieses Kriterium ist **kumulativ**: Es müssen beide Voraussetzungen erfüllt sein (Verfahrensökonomie und sofortiger Endentscheid).
+**Akteneinsicht im laufenden Leistungsstreit keine selbstständige DSG-Endverfügung ([BGE 139 V 492](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html))**  
+Im Rahmen eines hängigen Ergänzungsleistungsverfahrens verlangte der Rechtsvertreter eines Versicherten die Zustellung der Verfahrensakten in Fotokopie statt der leihweisen Überlassung der Originalakten. Als die Behörde dies ablehnte, machte der Versicherte geltend, es handle sich gestützt auf das datenschutzrechtliche Auskunftsrecht um eine selbstständige Endverfügung. Das Bundesgericht verwarf diese Argumentation:
 
-### Abs. 2 — Anfechtung mit der Endverfügung
+> «Die strittige Verfügung schliesst das EL-Administrativverfahren nicht ab. Damit handelt es sich nur dann nicht um eine - bloss in gesetzlich abschliessend umschriebenen Sonderfällen anfechtbare - Zwischenverfügung (vgl. Art. 55 Abs. 1 ATSG in Verbindung mit Art. 5 Abs. 2 und Art. 46 VwVG), wenn sie in einem selbständigen Verfahren ergangen ist.»
 
-Ist die selbstständige Anfechtung nicht zulässig oder wurde von ihr kein Gebrauch gemacht, so sind die Zwischenverfügungen **durch Beschwerde gegen die Endverfügung** anfechtbar — jedoch nur, soweit sie sich auf den Inhalt der Endverfügung auswirken.
+([BGE 139 V 492 E. 3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html#consideration_3.1)). Da die Akteneinsicht im Hinblick auf ein hängiges Leistungsverfahren begehrt wurde, lag eine blosse Zwischenverfügung vor; die Beschwerde scheiterte am fehlenden nicht wieder gutzumachenden Nachteil (dazu Abschnitt B.2.c).
 
-### Abgrenzung zu Art. 45 VwVG
+**Rückweisungsentscheide** einer Rechtsmittelinstanz an die Vorinstanz zur weiteren Abklärung und neuen Entscheidung schliessen das Verfahren nicht ab und gelten prozessual als Zwischenverfügungen bzw. Zwischenentscheide ([BGE 139 V 99](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-99_2013.html); [BVGE 2023 IV/2 E. 1.2–1.3](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2023-IV-2_2023-03-07.pdf)). Eine Ausnahme gilt nur, wenn der Vorinstanz kein Entscheidungsspielraum mehr verbleibt und die Rückweisung allein der rechnerischen Umsetzung dient.
 
-- **Art. 45 VwVG**: Zwischenverfügungen über **Zuständigkeit** und **Ausstandsbegehren** sind *immer* selbstständig anfechtbar
-- **Art. 46 VwVG**: *Andere* Zwischenverfügungen sind nur bei Erfüllung von Abs. 1 lit. a oder b selbstständig anfechtbar
+#### 2. Abgrenzung zu Art. 45 VwVG und zu blossen Mitteilungen
 
-### Kasuistik
+Zwischenverfügungen über die **Zuständigkeit** und über **Ausstandsbegehren** richten sich abschliessend nach [Art. 45 VwVG](/kommentar/vwvg/art-045/). Sie sind stets selbstständig anfechtbar — ohne Nachweis eines nicht wieder gutzumachenden Nachteils —, unterliegen dafür aber einer **Anfechtungslast**: Wer sie nicht sofort anficht, verwirkt das Rügerecht für das weitere Verfahren (Art. 45 Abs. 2 VwVG). Art. 46 VwVG erfasst alle *anderen* Zwischenverfügungen und statuiert umgekehrt ein reines Anfechtungsrecht ohne Verwirkung (Abs. 2).
 
-- **MEDAS-Gutachten**: Bei fehlender Einigung über die Gutachterstelle ist die Anordnung durch selbstständig anfechtbare Zwischenverfügung zu erlassen ([BGE 137 V 210](https://mcp.opencaselaw.ch/entscheid/bge_BGE_137_V_210#e-3-4-2-6) E. 3.4.2.6)
-- **Zusatzfragen an Gutachter**: Verfügung über Zulassung/Ablehnung von Zusatzfragen ([BGE 141 V 330](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_V_330))
-- **Auskunftsrecht**: Auskunftsrecht einer Versicherten im UV-Verfahren ([BGE 123 II 534](https://mcp.opencaselaw.ch/entscheid/bge_BGE_123_II_534))
+Keine Zwischenverfügungen im Sinne von Art. 46 VwVG sind blosse formlose Mitteilungen, Orientierungen oder unverbindliche Verfahrenshinweise ohne Verfügungscharakter nach [Art. 5 VwVG](/kommentar/vwvg/art-005/). Wo allerdings eine verfahrensleitende Anordnung in grundrechtliche Verfahrensgarantien eingreift, verpflichtet die Rechtsprechung die Behörde zum Erlass einer formellen Zwischenverfügung — so bei fehlender Einigung über die Anordnung eines medizinischen Administrativgutachtens in der Invaliden- und Unfallversicherung ([BGE 137 V 210 E. 3.4.2.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-137-V-210_2011.html); [BGE 138 V 318 E. 6.1](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-318_2012.html)) sowie bei der Zulassung oder Ablehnung von Zusatzfragen an die Gutachterstelle ([BGE 141 V 330 E. 2–4](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-330_2015.html)).
+
+#### 3. «Selbständig eröffnet» und Grundsatz der Einheit des Prozesses
+
+Das Erfordernis der **selbstständigen Eröffnung** verlangt, dass die Zwischenverfügung separat — also zeitlich vor der Endverfügung — mitgeteilt wurde. Ergeht sie erst zusammen mit der Endverfügung, greift ausschliesslich Art. 46 Abs. 2 VwVG.
+
+Nach dem ungeschriebenen, in den Materialien ausdrücklich bestätigten **Grundsatz der Einheit des Prozesses** folgt der Rechtsweg gegen eine Zwischenverfügung demjenigen der Hauptsache: Ist gegen die Endverfügung keine Beschwerde zulässig (etwa aufgrund eines Ausnahmetatbestands nach Art. 32 VGG), ist auch die selbstständige Beschwerde gegen eine vorgelagerte Zwischenverfügung ausgeschlossen ([BBl 2001 4202, S. 4408](https://www.fedlex.admin.ch/eli/fga/2001/731/de); [BVGer C-2171/2022 vom 28. Juni 2023 E. 1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf)). Umgekehrt sind zur Anfechtung einer Zwischenverfügung über den Entzug der aufschiebenden Wirkung nach [Art. 55 Abs. 2 VwVG](/kommentar/vwvg/art-055/) alle Personen legitimiert, deren Beschwerde die aufschiebende Wirkung entzogen worden ist — unabhängig davon, ob ihre Legitimation in der Hauptsache bereits geklärt ist ([BGE 129 II 286 E. 1.3](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-129-II-286_2003.html)).
+
+> **Leitsatz.** Ob eine Anordnung unter Art. 46 VwVG fällt, bestimmt sich nicht nach ihrer behördlichen Bezeichnung, sondern danach, ob sie ein hängiges Hauptverfahren bloss vorantreibt, ohne es abzuschliessen, und ob gegen die Endverfügung der Beschwerdeweg offensteht.
+
+---
+
+### B. Nicht wieder gutzumachender Nachteil (Abs. 1 lit. a)
+
+#### 1. Massstab: Tatsächlicher und wirtschaftlicher Nachteil genügt — Divergenz zu Art. 93 Abs. 1 lit. a BGG
+
+Ein nicht wieder gutzumachender Nachteil im Sinne von Art. 46 Abs. 1 lit. a VwVG liegt vor, wenn die beschwerdeführende Partei ein schutzwürdiges Interesse an der sofortigen Aufhebung oder Änderung der Zwischenverfügung hat, weil der drohende Schaden auch durch einen späteren, für sie günstigen Endentscheid nicht oder nur teilweise behoben werden könnte ([BVGer A-6987/2025 vom 3. Februar 2026 E. 2.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)). Es genügt bereits die **Möglichkeit** («bewirken können») eines solchen Nachteils; der volle Beweis seines sicheren Eintritts ist nicht erforderlich.
+
+Im entscheidenden Unterschied zum Bundesgerichtsgesetz (Art. 93 Abs. 1 lit. a BGG), unter dem das Bundesgericht grundsätzlich einen Nachteil **rechtlicher Natur** verlangt, genügt im Anwendungsbereich von Art. 46 Abs. 1 lit. a VwVG nach gefestigter Rechtsprechung auch ein **tatsächlicher, insbesondere wirtschaftlicher Nachteil**:
+
+> «Der Nachteil muss nicht rechtlicher Natur sein. Die Beeinträchtigung in schutzwürdigen tatsächlichen, insbesondere auch wirtschaftlichen Interessen genügt, sofern der Betroffene nicht nur versucht, eine Verlängerung oder Verteuerung des Verfahrens zu verhindern.»
+
+([BVGer A-6987/2025 vom 3. Februar 2026 E. 2.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf); ebenso bereits zu Art. 45 aVwVG [BGE 120 Ib 97 E. 1c](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-120-IB-97_1994-05-09.html) und [BGE 130 II 149 E. 1.1](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-130-II-149_2004.html)). Die blosse Verlängerung oder Verteuerung des Verfahrens begründet demgegenüber regelmässig keinen nicht wieder gutzumachenden Nachteil.
+
+**Offene Divergenz zwischen Bundesverwaltungsgericht und Bundesgericht:** Das Bundesverwaltungsgericht bekennt sich ausdrücklich zu einer tieferen Eintrittshürde als das Bundesgericht — trotz nahezu identischem Gesetzeswortlaut von Art. 46 Abs. 1 lit. a VwVG und Art. 93 Abs. 1 lit. a BGG:
+
+> «Wie der oben dargelegten diesbezüglichen Praxis (E. 3.3) entnommen werden kann, kennt das Bundesverwaltungsgericht als erstinstanzlich tätiges Verwaltungsgericht – auch wenn sich der Wortlaut von Art. 46 Abs. 1 VwVG mit demjenigen von Art. 93 Abs. 1 BGG deckt (BVGE 2009/42 E. 1.1) – eine weniger hohe Eintretenshürde bei angefochtenen Zwischenverfügungen der Verwaltung als das Bundesgericht als letztinstanzlich entscheidendes Gericht.»
+
+([BVGE 2015/26 E. 3.7](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2015-26_2015-02-12.pdf)).
+
+**Kritik in der Lehre:** Im schweizerischen Schrifttum wird diese gespaltene Begriffsprägung bei identischem Gesetzeswortlaut kritisch gewürdigt. Bemängelt wird, dass derselbe Rechtsbegriff je nach Instanz zu einem fragmentierten Rechtsschutz führt: Ein wirtschaftlicher oder tatsächlicher Nachteil, der vor dem Bundesverwaltungsgericht zum Eintreten nach Art. 46 Abs. 1 lit. a VwVG ausreicht, verschliesst vor dem Bundesgericht regelmässig den Weiterzug nach Art. 93 Abs. 1 lit. a BGG (so ausdrücklich für medizinische Gutachtensverfügungen [BGE 138 V 271 E. 4](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-271_2012.html#consideration_4)). Zudem wird kritisiert, dass die kasuistische Abgrenzung zwischen «blosser Verfahrensverteuerung» und «wirtschaftlichem Nachteil von gewissem Gewicht» in Verbindung mit strengen Substanziierungsanforderungen die Vorhersehbarkeit für Rechtssuchende beeinträchtigt und die Rechtsweggarantie nach Art. 29a BV unter Druck setzt (vgl. zur Schnittstelle zu Art. 29a BV Matthias Kradolfer, in: OnlineKommentar zu Art. 29a BV, 2023; zur Kritik an der Weiterzugssperre von BGE 138 V 271 siehe Abschnitt E.4).
+
+#### 2. Zweiseitige Grenzkasuistik nach Fallgruppen
+
+Ob ein nicht wieder gutzumachender Nachteil besteht, lässt sich nur anhand der konkreten Fallgruppen und ihrer Schwellenwerte beurteilen.
+
+##### a) Beweisverfügungen, medizinische Gutachten und Zeugeneinvernahmen
+
+Beweisverfügungen bewirken in der Regel keinen nicht wieder gutzumachenden Nachteil, weil die Ablehnung eines Beweisantrags oder die Erhebung eines unzulässigen Beweismittels noch mit dem Endentscheid gerügt werden kann. Die Praxis zieht indes differenzierte Grenzen, wo das Beweisverfahren faktisch vorentscheidend wirkt oder Grundrechte unmittelbar berührt.
+
+**Anwendungsfall 1 — Anordnung eines MEDAS-Gutachtens und Begutachtung in der Unfallversicherung ([BGE 137 V 210](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-137-V-210_2011.html); [BGE 138 V 318](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-318_2012.html))**  
+Kommt zwischen der IV-Stelle (oder dem Unfallversicherer) und der versicherten Person keine Einigung über die Einholung eines medizinischen Administrativgutachtens zustande, hat die Verwaltung eine Zwischenverfügung zu erlassen ([BGE 137 V 210 E. 3.4.2.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-137-V-210_2011.html); Erstreckung auf die Unfallversicherung unter Aufgabe von BGE 132 V 93 in [BGE 138 V 318 E. 6.1](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-318_2012.html)). Das Bundesgericht bejahte den nicht wieder gutzumachenden Nachteil vor der ersten gerichtlichen Beschwerdeinstanz (kantonales Versicherungsgericht bzw. Bundesverwaltungsgericht) grundsätzlich:
+
+> «Auch hier fällt ins Gewicht, dass das Sachverständigengutachten im Rechtsmittelverfahren mit Blick auf die fachfremde Materie faktisch nur beschränkt überprüfbar ist. […] Greifen die Mitwirkungsrechte erst nachträglich – bei der Beweiswürdigung im Verwaltungs- und Beschwerdeverfahren –, so kann hieraus ein nicht wieder gutzumachender Nachteil entstehen, zumal im Anfechtungsstreitverfahren kein Anspruch auf Einholung von Gerichtsgutachten besteht. Hinzu kommt, dass die mit medizinischen Untersuchungen einhergehenden Belastungen zuweilen einen erheblichen Eingriff in die physische oder psychische Integrität bedeuten.»
+
+([BGE 137 V 210 E. 3.4.2.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-137-V-210_2011.html), wörtlich wiedergegeben in [BGE 141 V 330 E. 5.2](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-330_2015.html)). Das Tatbestandsmerkmal von Art. 46 Abs. 1 lit. a VwVG ist damit bei der erstmaligen gerichtlichen Überprüfung der Gutachtensanordnung regelmässig erfüllt.
+
+**Anwendungsfall 2 — Ausschluss der Rechtsvertretung bei einer IV-Haushaltabklärung ([BVGE 2015/26](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2015-26_2015-02-12.pdf))**  
+In einem Verfahren vor der IV-Stelle für Versicherte im Ausland untersagte die Verwaltung der gewillkürten Rechtsvertreterin der Versicherten, bei der anstehenden Haushaltabklärung anwesend zu sein, unter Berufung auf die Praxis zu medizinischen Begutachtungen und eine möglichst ungestörte Kommunikation. Das Bundesverwaltungsgericht bejahte einen nicht wieder gutzumachenden Nachteil nach Art. 46 Abs. 1 lit. a VwVG — in bewusster Abgrenzung zur strengeren BGG-Praxis des Bundesgerichts —, weil der Ausschluss das gesetzliche Verbeiständungsrecht nach Art. 37 Abs. 1 ATSG verletzte und sich die ursprüngliche Haushalts- und Wohnsituation (etwa nach einem Umzug) bei einer späteren Wiederholung der Abklärung retrospektiv kaum verlässlich rekonstruieren liesse ([BVGE 2015/26 E. 3.7 und 4.2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2015-26_2015-02-12.pdf)).
+
+**Verwerfungsfall 1 — Ablehnung von Zusatzfragen an die Gutachterstelle ([BGE 141 V 330](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-330_2015.html))**  
+Eine 1969 geborene Versicherte bezog seit dem 1. April 2000 eine ganze IV-Rente. Im Rahmen einer von Amtes wegen eingeleiteten Revision ordnete die IV-Stelle Solothurn im September 2013 eine polydisziplinäre MEDAS-Begutachtung an. Der Rechtsvertreter beantragte zusätzliche Fragen an die Gutachter, welche die IV-Stelle am 19. Dezember 2013 formlos ablehnte. Das Bundesgericht bejahte zwar die Verfügungspflicht der IV-Stelle, **verwarf** jedoch die automatische Annahme eines nicht wieder gutzumachenden Nachteils nach Art. 46 Abs. 1 lit. a VwVG:
+
+> «Wird eine Frage abgelehnt, gilt es zudem zu beachten, dass es den Versicherten offensteht, diese nach Vorlage der Begutachtung erneut zu unterbreiten. […] Die Rahmenbedingungen, insbesondere die Prozesslage und das Rechtsschutzbedürfnis der Betroffenen, unterscheiden sich bei der Anordnung der Begutachtung an sich und der Zulassung von Zusatzfragen an die Gutachter somit entscheidend. Daraus ergibt sich, dass am Erfordernis des irreparablen Nachteils im Sinne von Art. 46 Abs. 1 lit. a VwVG bei einer Beschwerde gegen eine Verfügung über Zusatzfragen festzuhalten ist.»
+
+([BGE 141 V 330 E. 8.1–8.2](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-330_2015.html#consideration_8.1)). Das Merkmal des nicht wieder gutzumachenden Nachteils war im konkreten Fall nicht automatisch erfüllt, sondern von der versicherten Person im Einzelfall nachzuweisen.
+
+**Judikaturdivergenz / Korrektur — Zeugenvorladung im Kartellsanktionsverfahren und *nemo tenetur* ([BVGE 2018 IV/12](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2018-IV-12_2018-09-17.pdf) vs. [BGer 2C_88/2020](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-88-2020_2021-03-08.html))**  
+In kartellrechtlichen Sanktionsverfahren der Wettbewerbskommission (WEKO) prallten die Massstäbe von Bundesverwaltungsgericht und Bundesgericht direkt aufeinander. In [BVGE 2018 IV/12 E. 1.5](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2018-IV-12_2018-09-17.pdf) hatte das Bundesverwaltungsgericht eine Beschwerde eines untersuchten Unternehmens gegen die Zeugeneinvernahme eines ehemaligen Mitarbeiters bzw. Organs zugelassen, weil eine allfällige Verletzung des Selbstbelastungsverbots (*nemo tenetur*) nach Art. 46 Abs. 1 lit. a VwVG einen nicht wieder gutzumachenden Nachteil bewirken könne. Im WEKO-Verfahren «Boykott Apple Pay» (Untersuchung 22-0492 wegen mutmasslicher Boykottabreden gegen Apple Pay und Samsung Pay) ging das Bundesverwaltungsgericht noch weiter und trat auf die Beschwerde einer als Zeugin vorgeladenen natürlichen Person ein, weil das Auskunftsverweigerungsrecht nicht auf ein blosses nachgelagertes Verwertungsverbot reduziert werden dürfe. Das Bundesgericht hob dieses Urteil in Fünferbesetzung auf und korrigierte die Praxis des Bundesverwaltungsgerichts:
+
+> «Personen, die selbst nicht vom Schutzbereich des nemo-tenetur-Grundsatzes erfasst sind, erleiden durch die Zeugeneinvernahme jedoch (jedenfalls mit Blick auf die Einhaltung dieser strafprozessualen Garantie) keinen nicht wieder gutzumachenden Nachteil. […] Analog kann für die hier interessierende Konstellation festgehalten werden, dass die im Zusammenhang mit einer Zeugenbefragung allfällig drohende Verletzung des nemo-tenetur-Grundsatzes nur von jener Person geltend gemacht werden kann, die sich selbst auch auf diesen Grundsatz berufen kann.»
+
+([BGer 2C_88/2020 vom 8. März 2021 E. 3.2.3–3.2.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-88-2020_2021-03-08.html)). Da die vorgeladene Person selbst nicht substanziieren konnte, aus *eigenem* Recht vom *nemo-tenetur*-Schutzbereich erfasst zu sein, fehlte es am nicht wieder gutzumachenden Nachteil nach Art. 46 Abs. 1 lit. a VwVG; auf ihre Beschwerde hätte nicht eingetreten werden dürfen ([E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-88-2020_2021-03-08.html)).
+
+##### b) Akteneinsicht und Geschäftsgeheimnisse
+
+Bei Zwischenverfügungen über die Akteneinsicht verläuft die Grenzlinie asymmetrisch danach, ob Akteneinsicht **verweigert** oder **gewährt** wird.
+
+**Verwerfungsfall — Beschränkung der Akteneinsicht durch Schwärzungen im HSM-Verfahren ([BVGer C-2171/2022](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf))**  
+Im Verfahren des Beschlussorgans der Interkantonalen Vereinbarung über die hochspezialisierte Medizin (HSM) betreffend die Zuteilung von Leistungsaufträgen im Teilbereich «Komplexe Behandlung Urologie bei Erwachsenen, Radikale und einfache Zystektomie» erhielt eine sich bewerbende Spitalbetreiberin Akten mit geschwärzten Stellen. Sie focht die Zwischenverfügung vom 5. April 2022 an und machte geltend, wegen des Novenverbots und der beschränkten Kognition des Bundesverwaltungsgerichts in Spitalplanungssachen werde ihre Verfahrensposition irreversibel verschlechtert. Das Bundesverwaltungsgericht trat nicht ein und hielt die massgebende Unterscheidung fest:
+
+> «Die Beschränkung der Akteneinsicht bewirkt grundsätzlich keinen nicht wiedergutzumachenden Nachteil, da sie – wie die Ablehnung eines Beweisantrags oder jede andere Verweigerung des rechtlichen Gehörs – bei der Anfechtung des Endentscheids voll wirksam gerügt werden kann. Anders verhält es sich im umgekehrten Fall der Gewährung der Akteneinsicht, weil eine bereits gewährte Akteneinsicht nicht wieder rückgängig gemacht werden kann.»
+
+([BVGer C-2171/2022 vom 28. Juni 2023 E. 2.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf)). Die Beschwerde scheiterte am fehlenden nicht wieder gutzumachenden Nachteil, zumal die Beschwerdeführerin zuvor bereits eine 17-seitige und eine 27-seitige Stellungnahme hatte einreichen können.
+
+**Verwerfungsfall — Modalität der Akteneinsicht: Originalakten statt Fotokopien ([BGE 139 V 492](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html))**  
+Lehnt die Behörde die Zusendung von Fotokopien ab und stellt stattdessen die Originalakten zur Einsichtnahme zu, liegt allenfalls eine administrative Erschwernis vor, aber kein nicht wieder gutzumachender Nachteil nach Art. 46 Abs. 1 lit. a VwVG, weil der materielle Umfang der Akteneinsicht und damit das rechtliche Gehör nicht beeinträchtigt werden ([BGE 139 V 492 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html#consideration_4.1)).
+
+**Gegenfall — Gewährung von Akteneinsicht in Geschäftsgeheimnisse:** Ordnet die Behörde umgekehrt die Offenlegung von Dokumenten an, für die eine Partei Geschäftsgeheimnisse oder Vertraulichkeit beansprucht (etwa im Kartell-, Beschaffungs- oder Finanzmarktrecht), ist der nicht wieder gutzumachende Nachteil regelmässig zu bejahen, da eine einmal erfolgte Kenntnisnahme durch Dritte faktisch nicht mehr rückgängig gemacht werden kann ([BVGer C-2171/2022 E. 2.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf); vgl. auch die Gesetzgebungsmaterialien zum kartellrechtlichen Datenraumverfahren).
+
+##### c) Verfahrenssistierung
+
+Die Sistierung eines Verfahrens bis zum Abschluss eines anderen hängigen Prozesses bewirkt wegen der bloss zeitlichen Verzögerung und allfälliger Zusatzkosten in der Regel **keinen** nicht wieder gutzumachenden Nachteil ([BVGer A-6987/2025 vom 3. Februar 2026 E. 2.4.2 und 2.4.4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)). Ausnahmen greifen in drei Konstellationen: (1) wenn die Sistierung eine formelle Rechtsverzögerung (Art. 29 Abs. 1 BV) bewirkt, weil sie auf unbestimmte Dauer oder bis zu einem ungewissen Ereignis angeordnet wird; (2) wenn der Parallelprozess eine **präjudizielle Bindungswirkung** entfaltet, die den Rechtsweg im sistierten Verfahren faktisch aushöhlt; oder (3) wenn die Sistierung eine **existenzielle finanzielle Notlage** schafft.
+
+**Anwendungsfall 1 — Sistierung mit präjudizierender Bindungswirkung im Steuerdomizilkonflikt ([BVGer A-6987/2025](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf))**  
+Ehegatten wurden für die Steuerperioden 2016 ff. gleichzeitig in den Kantonen Graubünden und Tessin veranlagt und ersuchten die Eidgenössische Steuerverwaltung (ESTV) um Feststellung des Veranlagungsorts für die direkte Bundessteuer (Art. 108 DBG). Die ESTV sistierte das Verfahren bis zur rechtskräftigen Erledigung des Tessiner Staats- und Gemeindesteuerverfahrens. Das Bundesverwaltungsgericht verneinte zwar eine Rechtsverweigerung (da das Ende der Sistierung bestimmt war) und wies das Kosten- und Verzögerungsargument zurück ([E. 2.4.3–2.4.4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)). Es **bejahte** aber den nicht wieder gutzumachenden Nachteil nach Art. 46 Abs. 1 lit. a VwVG wegen der drohenden präjudizierenden Wirkung: Würde das Hauptsteuerdomizil zunächst im Tessiner Verfahren letztinstanzlich festgelegt, wäre die ESTV faktisch präjudiziert oder würde gar nicht mehr in der Sache verfügen ([E. 2.4.5.1–2.4.5.3](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)). Das Gericht trat ein und hob die Sistierungsverfügung auf.
+
+**Anwendungsfall 2 — Sistierung bei Sozialhilfebezug und drohender Wohnungskündigung ([ZH SVG AL.2010.00222](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2010-00222_2011-01-10.html))**  
+Die Unia Arbeitslosenkasse verneinte am 22. April 2010 eine Vorleistungspflicht gegenüber der IV und sistierte das Einspracheverfahren am 1. Juni 2010 bis zum rechtskräftigen Ausgang des IV-Beschwerdeverfahrens. Die Versicherte wies nach, dass sie Sozialhilfe bezog und ihr wegen Mietzinsschulden bereits die Kündigung der Wohnung angedroht worden war. Das Sozialversicherungsgericht Zürich (II. Kammer) bejahte den nicht wieder gutzumachenden Nachteil nach Art. 46 Abs. 1 lit. a VwVG, trat ein und hob die Sistierung auf ([ZH SVG AL.2010.00222 vom 11. Januar 2011 E. 1.4–1.5](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2010-00222_2011-01-10.html)).
+
+**Verwerfungsfall — Sistierung bei weiterlaufender Taggeldzahlung ([ZH SVG UV.2015.00094](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2015-00094_2015-10-13.html))**  
+Dieselbe II. Kammer des Sozialversicherungsgerichts Zürich hatte den Fall eines Versicherten zu beurteilen, der gegen eine vorläufige Taggeldzusprache auf Basis von 30 % Arbeitsunfähigkeit Einsprache erhob und 70 % verlangte. Die Unfallversicherung (Basler Versicherung AG) sistierte das Verfahren betreffend Erhöhung der Taggelder bis zum Vorliegen des von der SVA Zürich in Auftrag gegebenen polydisziplinären Gutachtens, richtete aber während der Sistierung weiterhin Taggelder auf Basis von 30 % aus. Das Gericht trat auf die Beschwerde gegen die Sistierung mangels nicht wieder gutzumachenden Nachteils nicht ein ([ZH SVG UV.2015.00094 vom 13. Oktober 2015](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2015-00094_2015-10-13.html)).
+
+##### d) Vorsorgliche Massnahmen und aufschiebende Wirkung
+
+Verfügungen über die Anordnung oder Verweigerung vorsorglicher Massnahmen ([Art. 56 VwVG](/kommentar/vwvg/art-056/)) sowie über den Entzug oder die Wiederherstellung der aufschiebenden Wirkung ([Art. 55 VwVG](/kommentar/vwvg/art-055/)) sind klassische Zwischenverfügungen nach Art. 46 Abs. 1 lit. a VwVG. Ein nicht wieder gutzumachender Nachteil besteht, wenn während des Hauptverfahrens unumkehrbare tatsächliche oder marktbezogene Verhältnisse geschaffen werden; bei blossen Geldleistungen genügt die vorläufige Nichtauszahlung dagegen regelmässig nicht.
+
+**Anwendungsfälle — Marktanteile im Telekommunikations- und Uhrenmarkt sowie Gentechnik-Freisetzung ([BGE 125 II 613](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-125-II-613_1999-12-17.html); [BGE 130 II 149](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-130-II-149_2004.html); [BGE 129 II 286](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-129-II-286_2003.html))**  
+Im Interkonnektionsverfahren zwischen der Telekommunikationsanbieterin Commcare AG und der Swisscom AG qualifizierte das Bundesgericht die Ablehnung vorsorglicher Massnahmen durch die ComCom als Zwischenverfügung, die im sich öffnenden Markt wegen des Verlusts von Marktanteilen grundsätzlich einen nicht wieder gutzumachenden Nachteil bewirken kann ([BGE 125 II 613 E. 1e und 2a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-125-II-613_1999-12-17.html)). Ebenso trat das Bundesgericht auf die Beschwerde der Uhrwerkherstellerin Sellita Watch Co SA gegen die Ablehnung vorsorglicher Massnahmen durch die WEKO im Streit um Rohwerk-Lieferungen (Ébauches) und Preiserhöhungen der ETA SA ein, weil ein wirtschaftlicher Nachteil unter dem VwVG genügt ([BGE 130 II 149 E. 1.1](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-130-II-149_2004.html)). Auch beim Entzug der aufschiebenden Wirkung einer Beschwerde gegen einen Freisetzungsversuch der ETH Zürich mit gentechnisch verändertem Weizen war die selbstständige Anfechtung zulässig, weil die Freisetzung vor dem Hauptentscheid vollendete Tatsachen geschaffen hätte ([BGE 129 II 286 E. 1.3](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-129-II-286_2003.html)).
+
+**Verwerfungsfall — Verweigerte Wiederherstellung der aufschiebenden Wirkung bei Taggeldeinstellung ohne Notlage ([ZH SVG UV.2018.00258](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2018-00258_2018-12-12.html))**  
+Ein 1981 geborener Logistiker zog sich am 31. Oktober 2015 eine Fussgelenksverletzung zu. Die Allianz Suisse stellte die Unfalltaggelder per 31. August 2018 ein und verweigerte die Wiederherstellung der aufschiebenden Wirkung der Einsprache. Das Sozialversicherungsgericht Zürich stellte fest, dass der bloss vorläufige Entzug finanzieller Leistungen in der Regel keinen nicht wieder gutzumachenden Nachteil bewirkt (unter Verweis auf BGer 9C_45/2010 vom 12. April 2010 E. 1.2). Der Versicherte hatte keinen Nachteil substanziiert, und ein solcher war auch nicht ersichtlich, weil die Invalidenversicherung bereits ab dem 3. September 2018 — also praktisch nahtlos — Taggelder im Rahmen eines Belastbarkeitstrainings ausrichtete ([ZH SVG UV.2018.00258 vom 12. Dezember 2018 E. 2.4](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2018-00258_2018-12-12.html)).
+
+##### e) Unentgeltliche Rechtspflege und Aberkennung der Parteistellung
+
+**Unentgeltliche Rechtspflege ([BVGer A-2549/2017](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-2549-2017_2017-06-12.pdf))**  
+Die Abweisung eines Gesuchs um unentgeltliche Prozessführung oder Verbeiständung ([Art. 65 VwVG](/kommentar/vwvg/art-065/)) bewirkt regelmässig einen nicht wieder gutzumachenden Nachteil nach Art. 46 Abs. 1 lit. a VwVG, weil die bedürftige Partei ohne vorgängige Klärung Gefahr läuft, das Verfahren mangels finanzieller Mittel nicht weiterführen oder sich nicht sachgerecht vertreten lassen zu können. Das Bundesverwaltungsgericht bejahte die Eintretensvoraussetzung im Streit um die rückwirkende Befreiung von Radio- und Fernsehempfangsgebühren (Billag AG / BAKOM) ohne Weiteres ([BVGer A-2549/2017 vom 12. Juni 2017 E. 1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-2549-2017_2017-06-12.pdf), bestätigt durch BGer 2C_677/2017 vom 21. August 2017).
+
+**Aberkennung der Parteistellung ([BVGer B-3985/2013](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_B-3985-2013_2014-07-01.pdf))**  
+Im kartellrechtlichen Untersuchungsverfahren der WEKO gegen Online-Buchungsplattformen für Hotels wurde einem Gesuchsteller die Parteistellung nach [Art. 6 VwVG](/kommentar/vwvg/art-006/) aberkannt und lediglich die Stellung eines beteiligten Dritten nach Art. 43 Abs. 1 lit. b KG eingeräumt. Das Bundesverwaltungsgericht qualifizierte die Zwischenverfügung als nach Art. 46 Abs. 1 lit. a VwVG selbstständig anfechtbar, weil der Ausschluss von der Parteistellung dem Betroffenen die vollen Parteirechte im laufenden Hauptverfahren dauerhaft entzieht ([BVGer B-3985/2013 vom 1. Juli 2014 E. 1.2–1.3](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_B-3985-2013_2014-07-01.pdf)).
+
+#### 3. Übersichtstabelle: Schwellenwerte zu Art. 46 Abs. 1 lit. a VwVG
+
+| Fallgruppe | Nicht wieder gutzumachender Nachteil **bejaht** | Nicht wieder gutzumachender Nachteil **verneint** |
+|---|---|---|
+| **Medizinische Abklärung / Beweis** | Anordnung MEDAS-/UV-Gutachten vor erster gerichtlicher Instanz ([BGE 137 V 210 E. 3.4.2.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-137-V-210_2011.html); [BGE 138 V 318 E. 6.1](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-318_2012.html)); Ausschluss der Rechtsvertretung bei IV-Haushaltabklärung ([BVGE 2015/26 E. 4.2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2015-26_2015-02-12.pdf)) | Ablehnung von Zusatzfragen an Gutachterstelle ohne Einzelfallnachweis ([BGE 141 V 330 E. 8.2](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-330_2015.html#consideration_8.2)); Zeugenvorladung bei fehlendem eigenem *nemo-tenetur*-Schutz ([BGer 2C_88/2020 E. 3.2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-88-2020_2021-03-08.html)) |
+| **Akteneinsicht** | Gewährung der Akteneinsicht in mutmassliche Geschäftsgeheimnisse Dritter ([BVGer C-2171/2022 E. 2.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf)) | Verweigerung/Schwärzung von Akten ([BVGer C-2171/2022 E. 2.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf)); Zustellung von Originalakten statt Fotokopien ([BGE 139 V 492 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html#consideration_4.1)) |
+| **Verfahrenssistierung** | Präjudizierende Bindungswirkung eines kantonalen Steuerdomizilverfahrens ([BVGer A-6987/2025 E. 2.4.5](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)); Sozialhilfebezug und drohende Wohnungskündigung ([ZH SVG AL.2010.00222 E. 1.5](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2010-00222_2011-01-10.html)) | Blosse Verzögerung oder Zusatzkosten ([BVGer A-6987/2025 E. 2.4.4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)); Sistierung bei fortdauernder Taggeldzahlung ([ZH SVG UV.2015.00094](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2015-00094_2015-10-13.html)) |
+| **Vorsorgliche Massnahmen / Aufschiebende Wirkung** | Marktanteilsverlust im Telekom-/Kartellrecht ([BGE 125 II 613](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-125-II-613_1999-12-17.html); [BGE 130 II 149](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-130-II-149_2004.html)); Freisetzung von GVO-Weizen ([BGE 129 II 286](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-129-II-286_2003.html)) | Bloss vorläufiger Entzug von Taggeldern bei nahtloser IV-Ersatzleistung ([ZH SVG UV.2018.00258 E. 2.4](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2018-00258_2018-12-12.html)) |
+| **Verfahrensstellung / Kosten** | Abweisung der unentgeltlichen Prozessführung ([BVGer A-2549/2017 E. 1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-2549-2017_2017-06-12.pdf)); Aberkennung der Parteistellung ([BVGer B-3985/2013 E. 1.2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_B-3985-2013_2014-07-01.pdf)) | Unbezifferte Grundsatzverfügung zur Kostentragungspflicht ([BVGer A-1346/2015](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-1346-2015_2016-09-21.pdf)); Aufforderung zum nachträglichen Baugesuch ([LU KG 7H 20 201 E. 5.2](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_004_7H-20-201_2021-08-12.html)) |
+
+> **Leitsatz.** Im Anwendungsbereich von Art. 46 Abs. 1 lit. a VwVG genügt ein tatsächlicher oder wirtschaftlicher Nachteil von gewissem Gewicht; die blosse Verlängerung oder Verteuerung des Verfahrens sowie Gehörs- und Beweisbeschränkungen, die mit dem Endentscheid noch wirksam gerügt werden können, erfüllen das Merkmal nicht.
+
+---
+
+### C. Verfahrensökonomie: Sofortiger Endentscheid und Ersparnis eines weitläufigen Beweisverfahrens (Abs. 1 lit. b)
+
+Art. 46 Abs. 1 lit. b VwVG erlaubt die selbstständige Anfechtung aus Gründen der Prozessökonomie ([BBl 2001 4202, S. 4408](https://www.fedlex.admin.ch/eli/fga/2001/731/de)), wenn **kumulativ** zwei strenge Voraussetzungen erfüllt sind: Erstens muss die Gutheissung der Beschwerde **sofort einen Endentscheid herbeiführen** können; die Beschwerdeinstanz muss also reformatorisch abschliessend in der Sache entscheiden können, ohne dass noch weitere Abklärungen oder ein erstinstanzlicher Sachentscheid ausstehen. Zweitens muss dadurch ein **bedeutender Aufwand an Zeit oder Kosten für ein weitläufiges Beweisverfahren** erspart werden. Die Praxis legt beide Kriterien restriktiv aus; in der überwiegenden Mehrzahl der Fälle scheitert die Berufung auf lit. b bereits am ersten Merkmal.
+
+**Anwendungsfall — Höhere Fachprüfung: Diplomerteilung statt Wiederholung der mündlichen Prüfung ([BVGE 2023 IV/2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2023-IV-2_2023-03-07.pdf))**  
+Ein Kandidat der Höheren Fachprüfung des Schweizerischen Milchwirtschaftlichen Vereins focht beim Staatssekretariat für Bildung, Forschung und Innovation (SBFI) das Nichtbestehen an. Das SBFI wies die Sache zur Wiederholung der mündlichen Prüfung zurück (Rückweisungsentscheid = Zwischenverfügung). Vor dem Bundesverwaltungsgericht rügte der Kandidat die Bewertung seiner schriftlichen Diplomarbeit. Das Gericht bejahte beide kumulativen Voraussetzungen von Art. 46 Abs. 1 lit. b VwVG:
+
+> «Relevant ist in diesem Zusammenhang, dass anhand der beschwerdeführerischen Rügen theoretisch 6 zusätzliche Punkte erteilt werden könnten, womit das Erreichen der Note 5,0 im schriftlichen Prüfungsteil ‹Diplomarbeit› und die Erteilung des Diploms möglich wäre […]. Damit bliebe dem Beschwerdeführer erspart, die mündliche Prüfung wiederholen zu müssen, worin ohne Weiteres der Wegfall eines bedeutenden Zeitaufwandes für ein umfassendes Beweisverfahren, in casu die neue Ermittlung der Note im mündlichen Prüfungsteil, erblickt werden kann.»
+
+([BVGE 2023 IV/2 E. 1.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2023-IV-2_2023-03-07.pdf)). Beide Teilmerkmale — sofortiger Endentscheid (Diplomerteilung) und Ersparnis eines aufwendigen Beweisverfahrens (mündliche Wiederholungsprüfung) — waren hier erfüllt.
+
+**Verwerfungsfälle — Sistierung, Parteistellung, Grundsatzverfügung und Zeugenvorladung**  
+Fehlt ein materieller Sachentscheid der Vorinstanz, scheidet Art. 46 Abs. 1 lit. b VwVG regelmässig aus:
+- **Sistierung des Steuerdomizilverfahrens**: Weil sich die ESTV materiell noch nicht zum Veranlagungsort geäussert hatte, konnte das Bundesverwaltungsgericht keinen sofortigen Endentscheid herbeiführen ([BVGer A-6987/2025 vom 3. Februar 2026 E. 2.3](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)).
+- **Parteistellung im Kartellverfahren**: Die Gutheissung einer Beschwerde gegen die Aberkennung der Parteistellung regelt nur einen prozessualen Aspekt und beendet die kartellrechtliche Untersuchung nicht ([BVGer B-3985/2013 vom 1. Juli 2014 E. 1.2.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_B-3985-2013_2014-07-01.pdf)).
+- **Grundsatzverfügung zur Kostentragungspflicht**: Bei den unbezifferten Verfügungen des BAG gegenüber den Kernkraftwerksbetreiberinnen war kein weitläufiges Beweisverfahren ersichtlich, das hätte erspart werden können ([BVGer A-1346/2015 vom 21. September 2016](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-1346-2015_2016-09-21.pdf)).
+- **Zeugenvorladung im Kartellverfahren**: Die Aufhebung einer einzelnen Zeugenvorladung führt keinen Endentscheid im WEKO-Untersuchungsverfahren herbei ([BGer 2C_88/2020 vom 8. März 2021 E. 3.2.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-88-2020_2021-03-08.html)).
+
+> **Leitsatz.** Art. 46 Abs. 1 lit. b VwVG setzt kumulativ voraus, dass die Beschwerdeinstanz bei Gutheissung sofort einen Endentscheid in der Hauptsache treffen kann und dadurch ein weitläufiges Beweisverfahren erspart; reine Verfahrensfragen ohne Spruchreife der Hauptsache scheiden aus.
+
+---
+
+### D. Anfechtung mit der Endverfügung (Abs. 2)
+
+Ist eine selbstständige Beschwerde nach Art. 46 Abs. 1 VwVG unzulässig **oder** hat die betroffene Partei von einer an sich zulässigen selbstständigen Anfechtung keinen Gebrauch gemacht, bleibt die Zwischenverfügung nach Art. 46 Abs. 2 VwVG durch Beschwerde gegen die Endverfügung anfechtbar, **soweit sie sich auf den Inhalt der Endverfügung auswirkt**.
+
+#### 1. Keine Anfechtungslast (Unterschied zu Art. 45 Abs. 2 VwVG)
+
+Wie die [Botschaft (BBl 2001 4202, S. 4408)](https://www.fedlex.admin.ch/eli/fga/2001/731/de) ausdrücklich festhält, besteht bei Zwischenverfügungen nach Art. 46 VwVG — anders als bei Zuständigkeits- und Ausstandsverfügungen nach [Art. 45 Abs. 2 VwVG](/kommentar/vwvg/art-045/) — **keine Anfechtungslast**. Die betroffene Partei darf den Ausgang des Hauptverfahrens abwarten, ohne ihr Rügerecht zu verlieren, selbst wenn eine sofortige Beschwerde nach Abs. 1 zulässig gewesen wäre. In der Praxis bleibt der Verzicht auf die selbstständige Anfechtung allerdings riskant, wenn die Zwischenverfügung faktisch irreversible Zustände schafft (wie bei der Offenlegung von Geschäftsgeheimnissen oder der Durchführung einer medizinischen Begutachtung).
+
+#### 2. Erfordernis der Auswirkung auf den Inhalt der Endverfügung
+
+Die aufgeschobene Anfechtung nach Abs. 2 setzt voraus, dass zwischen der Zwischenverfügung und dem Inhalt der Endverfügung ein Kausalzusammenhang besteht. Fehlt dieser, ist die Zwischenverfügung weder selbstständig noch nachträglich anfechtbar — sie bleibt gerichtlich unüberprüfbar.
+
+**Verwerfungsfall — Modalität der Akteneinsicht ohne Einfluss auf den Endentscheid ([BGE 139 V 492](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html))**  
+Im Streit um die Zustellung von Originalakten statt Fotokopien stellte das Bundesgericht fest, dass sich diese blosse Modalität der Akteneinsicht — anders als eine *materielle* Beschränkung des Akteneinsichtsrechts — von vornherein nicht inhaltlich auf die Rechtsanwendung in der Endverfügung auswirken kann. Eine aufgeschobene Anfechtung nach Art. 46 Abs. 2 VwVG schied daher aus. Gleichwohl lehnte es das Bundesgericht ab, deshalb auf das Erfordernis des nicht wieder gutzumachenden Nachteils nach Abs. 1 lit. a zu verzichten:
+
+> «Geht es, wie hier, bloss um die Art und Weise ihrer Ausübung, handelt es sich nicht um ein Problem der Verfahrensbeteiligung einer Partei, sondern um ein solches der zweckmässigen Verwaltung und ihres Umgangs mit versicherten Personen und deren Rechtsvertretern. […] Das Anliegen des Beschwerdeführers ist allenfalls auf dem Weg der Aufsichtsbeschwerde zu verfolgen (Art. 71 VwVG).»
+
+([BGE 139 V 492 E. 4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html#consideration_4.2)).
+
+**Gegenfall — Materielle Beschränkung der Akteneinsicht oder Beweisverweigerung:** Wurden entscheidwesentliche Akten vorenthalten ([BVGer C-2171/2022 E. 2.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf)) oder zentrale Beweisanträge abgelehnt, wirkt sich dies unmittelbar auf die Sachverhaltsfeststellung und damit auf den Inhalt der Endverfügung aus; die Rüge steht nach Art. 46 Abs. 2 VwVG uneingeschränkt offen.
+
+> **Leitsatz.** Art. 46 Abs. 2 VwVG schützt vor einem Rechtsverlust bei Nichtanfechtung, setzt aber voraus, dass die Zwischenverfügung den Inhalt der Endverfügung beeinflussen kann; rein administrative Modalitäten ohne Auswirkung auf den Endentscheid sind der Beschwerde insgesamt entzogen und einzig der Aufsichtsbeschwerde nach Art. 71 VwVG zugänglich.
+
+---
+
+### E. Prozessuale Realität: Substanziierung, Frist, Rechtsmittelbelehrung und Schnittstelle zu Art. 93 BGG
+
+#### 1. Substanziierungsobliegenheit
+
+Obwohl im Verwaltungsverfahren grundsätzlich der Untersuchungsgrundsatz ([Art. 12 VwVG](/kommentar/vwvg/art-012/)) gilt, obliegt es nach gefestigter Rechtsprechung der **beschwerdeführenden Partei**, das Vorliegen eines nicht wieder gutzumachenden Nachteils (Abs. 1 lit. a) oder der Voraussetzungen von Abs. 1 lit. b **hinreichend zu substanziieren**, sofern sich der Nachteil nicht geradezu aus der Natur der Sache ergibt ([BGE 141 V 330 E. 8.2](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-330_2015.html#consideration_8.2); [BGer 2C_88/2020 vom 8. März 2021 E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-88-2020_2021-03-08.html); [BVGer A-6987/2025 E. 2.4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf); [LU KG 7H 20 201 E. 5.4.2](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_004_7H-20-201_2021-08-12.html)). Pauschale Hinweise auf «Verfahrensverzögerungen», «hohe Kosten» oder «Verletzung des rechtlichen Gehörs» genügen nicht und führen zum Nichteintreten.
+
+#### 2. Beschwerdefrist
+
+Seit dem 1. Januar 2007 beträgt die Beschwerdefrist gegen Zwischenverfügungen einheitlich **30 Tage** ([Art. 50 Abs. 1 VwVG](/kommentar/vwvg/art-050/); [BBl 2001 4202, S. 4409](https://www.fedlex.admin.ch/eli/fga/2001/731/de)), unter Vorbehalt kürzerer spezialgesetzlicher Fristen (etwa im Asyl- oder Beschaffungsrecht). Der Fristenstillstand nach [Art. 22a VwVG](/kommentar/vwvg/art-022a/) gilt auch für Beschwerden gegen Zwischenverfügungen.
+
+#### 3. Falsche oder fehlende Rechtsmittelbelehrung
+
+Aus einer unrichtigen Rechtsmittelbelehrung darf der Partei kein Nachteil erwachsen ([Art. 38 VwVG](/kommentar/vwvg/art-038/)). Eine unrichtige Rechtsmittelbelehrung — etwa die Belehrung, eine nicht selbstständig anfechtbare Grundsatzverfügung sei innert 30 Tagen beim Bundesverwaltungsgericht anfechtbar — vermag jedoch **kein gesetzlich nicht vorgesehenes Rechtsmittel zu schaffen**: Das Gericht tritt mangels Eintretensvoraussetzung nach Art. 46 Abs. 1 VwVG nicht ein, berücksichtigt die fehlerhafte Belehrung allenfalls bei den Kostenfolgen ([BVGer A-1346/2015 vom 21. September 2016](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-1346-2015_2016-09-21.pdf)).
+
+#### 4. Die Schnittstelle zu Art. 93 BGG: Weiterzugssperre ans Bundesgericht
+
+Für die Prozessstrategie zentral ist das Auseinanderfallen von erstinstanzlicher gerichtlicher Anfechtbarkeit nach Art. 46 Abs. 1 lit. a VwVG und bundesgerichtlicher Weiterziehbarkeit nach Art. 93 Abs. 1 lit. a BGG. Während das Bundesverwaltungsgericht (und die kantonalen Versicherungsgerichte) einen **tatsächlichen oder wirtschaftlichen Nachteil** genügen lassen, öffnet das Bundesgericht den Rechtsweg nach Art. 93 Abs. 1 lit. a BGG regelmässig nur bei einem **rechtlichen Nachteil**.
+
+Exemplarisch zeigt sich diese Zweistufigkeit bei medizinischen Gutachtensverfügungen:
+- **Vor kantonalem Versicherungsgericht / BVGer**: Selbstständige Anfechtbarkeit nach Art. 46 Abs. 1 lit. a VwVG bejaht ([BGE 137 V 210 E. 3.4.2.6–3.4.2.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-137-V-210_2011.html)).
+- **Vor Bundesgericht**: Weiterzug nach Art. 93 Abs. 1 lit. a BGG **grundsätzlich ausgeschlossen**, sofern nicht formelle Ausstandsgründe gegen konkrete Gutachterpersonen beurteilt worden sind ([BGE 138 V 271 E. 4](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-271_2012.html#consideration_4); ebenso für die Unfallversicherung [BGE 138 V 318 E. 6.2](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-318_2012.html) und für gerichtliche Rückweisungsentscheide zur weiteren medizinischen Abklärung [BGE 139 V 99](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-99_2013.html)):
+
+> «Zusammenfassend ist festzuhalten, dass weder der verfassungsmässige Individualrechtsschutz gegen Verfügungen der IV-Stellen noch andere Justizaufgaben eine Öffnung des Rechtsweges an das Bundesgericht rechtfertigen, soweit nicht formelle Ausstandsgründe betroffen sind.»
+
+([BGE 138 V 271 E. 4](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-271_2012.html#consideration_4)). Das Bundesgericht stützte dies in E. 3.1 auf den Grundsatz, dass Art. 6 Ziff. 1 EMRK und Art. 29a BV den Zugang zu *einer* gerichtlichen Instanz garantieren, nicht aber ein Recht auf eine zweite gerichtliche Instanz ([BGE 138 V 271 E. 3.1](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-271_2012.html#consideration_3.1)).
+
+**Kritik in der Lehre an BGE 138 V 271:** In der Literatur wird diese Rechtsprechung teilweise kritisiert, weil sie den Versicherten bei nicht ausstandsbezogenen, aber strukturell oder fachlich bedeutsamen Einwänden (etwa Auswahl der Fachdisziplinen, Notwendigkeit einer Zweitbegutachtung) die bundesgerichtliche Kontrolle abschneidet und die scharfe Trennlinie zwischen formellem Ausstandsgrund und materieller Einwendung in der Praxis zu Abgrenzungsschwierigkeiten führt. Gleichzeitig gilt auch bei Steuer- und anderen Verwaltungsverfahren: Ein vor dem Bundesverwaltungsgericht nach Art. 46 Abs. 1 lit. a VwVG erfolgreiches Zwischenverfahren kann vor Bundesgericht an Art. 93 Abs. 1 lit. a BGG scheitern (vgl. den Nichteintretensentscheid BGer 9C_173/2026 vom 28. August 2026 im Nachgang zu [BVGer A-6987/2025](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)).
+
+---
+
+### F. Kantonale Praxisfragen
+
+Zahlreiche kantonale Verwaltungsrechtspflegegesetze übernehmen die Systematik von Art. 46 Abs. 1 VwVG oder verweisen für das Sozialversicherungsrecht direkt darauf (etwa § 13 Abs. 2 GSVGer ZH, § 128 Abs. 2 VRG LU, Art. 61 VRPG BE, § 19a VRG ZH). Zwei wiederkehrende kantonale Konfliktfelder prägen die Praxis:
+
+#### 1. Baupolizeiliche Aufforderung zum nachträglichen Baugesuch (Kanton Luzern)
+
+Im Kanton Luzern verpflichtete die Baubehörde eine Grundeigentümerin zur Einreichung eines nachträglichen Baugesuchs für mutmasslich ohne Bewilligung erstellte Parkplätze (zwei Parkplätze östlich des Gebäudes sowie fünf Parkplätze vor der Arkade parallel zur Strasse, die öffentlichen Grund beanspruchten und deren Entfernung bereits 1974 gefordert worden war). Die Grundeigentümerin focht die Aufforderung selbstständig an. Das Kantonsgericht Luzern (4. Abteilung) qualifizierte die Aufforderung als Zwischenentscheid und prüfte § 128 Abs. 2 VRG LU ausdrücklich im Vergleich zu Art. 46 Abs. 1 VwVG und Art. 93 Abs. 1 BGG: Zwar genüge nach kantonalem Recht (wie unter Art. 46 Abs. 1 lit. a VwVG) ein tatsächlicher Nachteil, doch müsse dieser von einem gewissen Gewicht sein. Die üblichen Kosten und Belastungen eines Baubewilligungsverfahrens bewirken keinen nicht wieder gutzumachenden Nachteil, solange das nachträgliche Baugesuch nicht *evidenterweise unnötig* verlangt wird — was bei Sachverhaltsklärungsbedarf und Verkehrssicherheitsbedenken zu verneinen war ([LU KG 7H 20 201 vom 12. August 2021, LGVE 2021 IV Nr. 14, E. 5.1–5.4 und 6](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_004_7H-20-201_2021-08-12.html)).
+
+#### 2. Finanzielle Notlage bei Sistierung und Entzug der aufschiebenden Wirkung (Kanton Zürich)
+
+Die Rechtsprechung des Sozialversicherungsgerichts des Kantons Zürich verdeutlicht die feine Beweisschwelle bei finanziellen Nachteilen im Rahmen von Art. 46 Abs. 1 lit. a VwVG i.V.m. § 13 Abs. 2 GSVGer ZH:
+- Bloss vorläufige Leistungseinstellungen oder Sistierungen bewirken **keinen** nicht wieder gutzumachenden Nachteil, wenn eine teilweise Leistungsausrichtung weiterläuft ([ZH SVG UV.2015.00094 vom 13. Oktober 2015](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2015-00094_2015-10-13.html)) oder ein anderer Sozialversicherungsträger (wie die IV beim Belastbarkeitstraining) nahtlos Ersatzzahlungen übernimmt ([ZH SVG UV.2018.00258 vom 12. Dezember 2018 E. 2.4](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2018-00258_2018-12-12.html)).
+- Erst wenn eine konkrete **existenzielle Notlage** belegt wird — namentlich laufender Sozialhilfebezug verbunden mit einer angedrohten Wohnungskündigung wegen Mietzinsschulden —, kippt die Beurteilung zugunsten der selbstständigen Anfechtbarkeit ([ZH SVG AL.2010.00222 vom 11. Januar 2011 E. 1.5](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2010-00222_2011-01-10.html)).
+
+---
+
+### G. Praxishinweise
+
+**Für Beschwerdeführende und Rechtsvertretungen:**
+
+1. **Qualifikation vor der Fristberechnung prüfen:** Verlassen Sie sich nicht auf die Bezeichnung oder Rechtsmittelbelehrung der Behörde. Prüfen Sie materiell, ob das Hauptverfahren weiterläuft ([BVGer A-1346/2015](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-1346-2015_2016-09-21.pdf); [ZH SVG AL.2010.00222 E. 1.3](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2010-00222_2011-01-10.html)). Betrifft die Zwischenverfügung Zuständigkeit oder Ausstand, müssen Sie sofort nach [Art. 45 VwVG](/kommentar/vwvg/art-045/) handeln (Anfechtungslast); bei anderen Zwischenverfügungen nach Art. 46 VwVG besteht keine Verwirkung (Abs. 2).
+2. **Nachteil konkret substanziieren und belegen:** Legen Sie in der Beschwerdeschrift im Detail dar, weshalb der drohende Nachteil durch einen günstigen Endentscheid nicht mehr behoben werden kann ([BGE 141 V 330 E. 8.2](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-330_2015.html#consideration_8.2); [BGer 2C_88/2020 E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-88-2020_2021-03-08.html)). Bei finanziellen Nachteilen genügen pauschale Behauptungen nicht; reichen Sie Belege zur konkreten Notlage (z.B. Sozialhilfebestätigung, Kündigungsandrohung) ein ([ZH SVG AL.2010.00222 E. 1.5](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2010-00222_2011-01-10.html)).
+3. **Verweigerte Akteneinsicht vs. drohende Offenlegung trennen:** Gegen die blosse Verweigerung oder Schwärzung von Akten lohnt sich eine Zwischenbeschwerde in aller Regel nicht — rügen Sie den Mangel mit dem Endentscheid nach Art. 46 Abs. 2 VwVG ([BVGer C-2171/2022 E. 2.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-2171-2022_2023-06-28.pdf)). Droht hingegen die Offenlegung eigener Geschäftsgeheimnisse, fechten Sie sofort an und beantragen Sie superprovisorisch die aufschiebende Wirkung.
+4. **Spaltung zwischen BVGer und Bundesgericht einkalkulieren:** Nutzen Sie vor dem Bundesverwaltungsgericht die tiefere Eintrittshürde des tatsächlichen/wirtschaftlichen Nachteils ([BVGE 2015/26 E. 3.7](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2015-26_2015-02-12.pdf)), aber planen Sie ein, dass das Bundesverwaltungsgericht bei Gutachtensverfügungen und rein tatsächlichen Nachteilen faktisch letzte Instanz bleibt ([BGE 138 V 271 E. 4](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-271_2012.html#consideration_4)).
+5. **Bei Abs. 1 lit. b Spruchreife und Beweisaufwand nachweisen:** Berufen Sie sich nur dann auf lit. b, wenn die Beschwerdeinstanz die Hauptsache reformatorisch abschliessen kann und konkret ein aufwendiges Beweisverfahren (wie eine mündliche Wiederholungsprüfung) entfällt ([BVGE 2023 IV/2 E. 1.4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2023-IV-2_2023-03-07.pdf)).
+6. **Gegen blosse Verwaltungsmodalitäten Aufsichtsbeschwerde prüfen:** Bei rein administrativen Modalitäten ohne Einfluss auf die Endverfügung (etwa Originalakten statt Fotokopien) steht weder Abs. 1 noch Abs. 2 offen; greifen Sie auf die Aufsichtsbeschwerde nach Art. 71 VwVG zurück ([BGE 139 V 492 E. 4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html#consideration_4.2)).
+
+**Für verfügende Behörden:**
+
+1. **Verfügungspflicht bei fehlendem Konsens beachten:** Erlassen Sie bei Uneinigkeit über medizinische Administrativgutachten sowie über die Ablehnung von Zusatzfragen formelle Zwischenverfügungen statt formloser Mitteilungen ([BGE 137 V 210 E. 3.4.2.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-137-V-210_2011.html); [BGE 141 V 330 E. 2–4](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-330_2015.html)).
+2. **Rechtsmittelbelehrung präzise formulieren:** Belehren Sie bei Zwischenverfügungen ausdrücklich über die 30-tägige Frist ([Art. 50 Abs. 1 VwVG](/kommentar/vwvg/art-050/)) und die besonderen Eintretensvoraussetzungen von Art. 46 Abs. 1 VwVG, um unnötige Zwischenbeschwerden und Kostenrisiken zu vermeiden ([BVGer A-1346/2015](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-1346-2015_2016-09-21.pdf)).
+3. **Sistierungen zeitlich konkretisieren und Präjudizwirkungen prüfen:** Stützen Sie Sistierungen auf ein bestimmbares Ereignis, um den Vorwurf der formellen Rechtsverzögerung zu vermeiden, und prüfen Sie, ob das Parallelverfahren den eigenen Entscheid faktisch präjudiziert ([BVGer A-6987/2025 E. 2.4.3–2.4.5](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6987-2025_2026-02-03.pdf)).
+
+---
+
+## Literatur
+
+### Standardkommentare und Handbücher (nicht über OA-Tools verifizierbar)
+
+- **Martin Kayser / Rahel Altmann / Georgios Papadopoulos**, in: Christoph Auer / Markus Müller / Benjamin Schindler (Hrsg.), Kommentar zum Bundesgesetz über das Verwaltungsverfahren (VwVG), 2. Aufl., Zürich/St. Gallen 2019, Art. 46 VwVG.
+- **Felix Uhlmann / Simone Wälle-Bär**, in: Bernhard Waldmann / Philippe Weissenberger (Hrsg.), Praxiskommentar Verwaltungsverfahrensgesetz (VwVG), 2. Aufl., Zürich/Basel/Genf 2016 (bzw. 3. Aufl. 2023), Art. 46 VwVG.
+- **André Moser / Michael Beusch / Lorenz Kneubühler / Martin Kayser**, Prozessieren vor dem Bundesverwaltungsgericht, 3. Aufl., Basel 2022, Rz. 2.41 ff. und 3.16 ff.
+- **Alfred Kölz / Isabelle Häner / Martin Bertschi**, Verwaltungsverfahren und Verwaltungsrechtspflege des Bundes, 3. Aufl., Zürich/Basel/Genf 2013, N 905 ff.
+- **Regina Kiener / Bernhard Rütsche / Mathias Kuhn**, Öffentliches Verfahrensrecht, 3. Aufl., Zürich/St. Gallen 2021.
+
+### Open-Access-Publikationen und Materialien
+
+- **Botschaft des Bundesrates** zur Totalrevision der Bundesrechtspflege vom 28. Februar 2001, [BBl 2001 4202, S. 4408 f.](https://www.fedlex.admin.ch/eli/fga/2001/731/de)
+- **Matthias Kradolfer**, Kommentierung zu Art. 29a BV (Rechtsweggarantie und Zwischenentscheide), in: [OnlineKommentar.ch (2023)](https://onlinekommentar.ch/de/kommentare/bv29a).
+- **Alexander Rihs / Andreas Baeckert**, Art. 16 VRG / Weiterziehbare Anordnung (Vergleich mit Art. 46 VwVG), in: [Kommentar zur Schaffhauser Verwaltungsrechtspflege, EIZ Publishing (2021)](https://eizpublishing.ch/publikationen/kommentar-zur-schaffhauser-verwaltungsrechtspflege/).
+- **Christian Bovet / Angela Carvalho Lopes**, Les actes attaquables, in: François Bellanger / Thierry Tanquerel (Hrsg.), Le contentieux administratif, [Archive ouverte UNIGE (2013)](https://archive-ouverte.unige.ch/unige:46340).
+- **Matthias Grossmann-Rufibach**, Anfechtungslast bei qualifizierten prozessleitenden Verfügungen (Vergleich BGG/VwVG), [BORIS Universität Bern (2025)](https://boris-portal.unibe.ch/handle/20.500.12422/221844).
+
+---
+
+## Entfernte Belege
+
+- **BGE 123 II 534**: In der Vorfassung pauschal als Beleg für das Auskunftsrecht als Zwischenverfügung nach Art. 46 VwVG zitiert. Die Volltextprüfung ergab, dass der Entscheid die Zuständigkeitsabgrenzung zwischen Bundesgericht und Eidgenössischem Versicherungsgericht beim datenschutzrechtlichen Auskunftsrecht nach Art. 8 DSG und Art. 98 UVG betrifft und Art. 46 VwVG nicht behandelt; ersetzt durch [BGE 139 V 492](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-492_2013.html) (Akteneinsichtsrecht als Zwischenverfügung nach Art. 46 VwVG vs. DSG).
