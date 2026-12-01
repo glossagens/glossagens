@@ -29,7 +29,7 @@ Nach dem Willen des Gesetzgebers soll die Versicherungsnehmerin oder der Versich
 
 Bis zum 31. Dezember 2021 enthielt Art. 9 VVG das **Verbot der Rückwärtsversicherung** (*aArt. 9 VVG*): *«Ist bei Abschluss des Vertrages das befürchtete Ereignis bereits eingetreten, so ist der Vertrag nichtig.»* Diese starre Nichtigkeitsregel wurde mit der Revision per 1. Januar 2022 aufgehoben. Die Rückwärtsversicherung ist seither in **Art. 10 VVG** neu geregelt und grundsätzlich zulässig, sofern nicht allein die Versicherungsnehmerin oder der Versicherungsnehmer bei Vertragsschluss wusste oder wissen musste, dass das befürchtete Ereignis bereits eingetreten war (BBl 2017 5089, S. 5114).
 
-Für Verträge, die **vor dem 1. Januar 2022** abgeschlossen wurden, bleibt jedoch gemäss Übergangsrecht (vgl. [BGer 4A_433/2025 E. 5](https://mcp.opencaselaw.ch/entscheid/bger_4A_433_2025)) die altrechtliche Regelung von aArt. 9 VVG massgebend. Zudem bleibt die zu aArt. 9 VVG entwickelte Rechtsprechung für die Auslegung von **Prior-Acts-Klauseln** (Vorrisikoklauseln) in Haftpflichtversicherungen weiterhin bedeutsam.
+Für Verträge, die **vor dem 1. Januar 2022** abgeschlossen wurden, bleibt gemäss Übergangsrecht die altrechtliche Regelung von aArt. 9 VVG massgebend (vgl. dazu die Kommentierung zu [Art. 10 VVG]({{< relref "../art-010" >}}), wo die Rückwärtsversicherung seither geregelt ist).
 
 ---
 
