@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 73 StGB — Verwendung zu Gunsten des Geschädigten"
 weight: 99
 date: 2026-08-29
-lastmod: 2026-11-18
-description: "Übersicht der wichtigsten Entscheide zu Art. 73 StGB: Zusprechung eingezogener Vermögenswerte an den Geschädigten, Abtretungspflicht, Versichereraktivlegitimation, Antragsprinzip und kantonales Nachverfahren."
+lastmod: 2026-12-01
+description: "Übersicht der wichtigsten Entscheide zu Art. 73 StGB: Zusprechung eingezogener Vermögenswerte an den Geschädigten, Schadensbegriff, Abtretungspflicht, Versichereraktivlegitimation, Antragsprinzip und kantonales Nachverfahren."
 tags: ["Rechtsprechung", "StGB", "Einziehung", "Zusprechung", "Geschädigter", "Abtretung", "Versicherer", "Art. 73"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Einarbeitung von BGer 6B_435/2026 vom 10. November 2026 (publiziert am 01.12.2026) in Übersichtstabelle und neuen Abschnitt «II. Weitere Entscheide»: kein durch die Straftat verursachter Schaden i.S.v. Art. 73 Abs. 1 StGB bei Nichterhalt familienrechtlicher Unterhaltsbeiträge (Art. 217 StGB); Volltext über swiss-caselaw geprüft, Belege gegen den wörtlichen Erwägungstext verifiziert."
   - date: 2026-11-18
     by: "Antigravity"
     model: "inherit"
@@ -22,6 +26,7 @@ revisions:
 
 | Entscheid | Datum | Kernpunkt | Link |
 |:---|:---|:---|:---|
+| **BGer 6B_435/2026** | 10.11.2026 | Kein durch die Straftat verursachter Schaden i.S.v. Art. 73 Abs. 1 StGB bei Nichterhalt familienrechtlicher Unterhaltsbeiträge trotz Verurteilung nach Art. 217 StGB; keine Zusprechung einer Ersatzforderung (Art. 71 StGB) | [opencaselaw.ch](https://mcp.opencaselaw.ch/entscheid/bger_6B_435_2026) |
 | **BGer 4A_291/2026** | 02.10.2026 | Vollzug der Abtretung im Strafurteilsdispositiv (Art. 73 Abs. 2 StGB); Staat als materieller Gläubiger; definitiver Rechtsöffnungstitel (Art. 80 SchKG); keine Tilgungswirkung bei Direktzahlung an die Privatklägerin (Art. 167 OR) | [bger.ch](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.10.2026_4A_291/2026) |
 | **BGE 145 IV 237** | 17.05.2019 | Aktivlegitimation des Versicherers bei Art. 73 Abs. 1 lit. b i.V.m. Art. 70 StGB; Entbehrlichkeit der Abtretung bei Individualdelikten; Legalzession des Versicherers | [entscheidsuche.ch](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-145-IV-237_2019.html) |
 | **BGer 6B_53/2009** | 24.08.2009 | Antragsprinzip nach Art. 73 StGB; Einziehung zu Gunsten des Staates steht Zusprechung nicht entgegen; Pflicht zur sachlichen Beurteilung | [entscheidsuche.ch](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-53-2009_2009-08-24.html) |
@@ -63,3 +68,15 @@ revisions:
   2. *Materielle Gläubigerstellung und definitiver Rechtsöffnungstitel*: Das Gemeinwesen wird durch die richterliche Abtretung im Strafurteil materieller Gläubiger der zugesprochenen Schadenersatzforderung. Das Strafurteil bildet für den Staat einen definitiven Rechtsöffnungstitel gemäss [Art. 80 SchKG](https://www.fedlex.admin.ch/eli/cc/11/529_488_529/de#art_80).
   3. *Keine befreiende Wirkung der Direktzahlung ([Art. 167 OR](https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_167))*: Eine nachträgliche Zahlung des Schuldners an die Privatklägerin befreit den Schuldner gegenüber dem Staat nicht. Da dem Verurteilten die Abtretung an den Staat aus dem eröffneten Strafurteil positiv bekannt war, fehlt es an der Gutgläubigkeit im Sinne von Art. 167 OR. Die Einwendung der Tilgung ([Art. 81 Abs. 1 SchKG](https://www.fedlex.admin.ch/eli/cc/11/529_488_529/de#art_81)) wurde verworfen und die definitive Rechtsöffnung für den Kanton Zürich geschützt.
 - **Einschlägig für**: Art. 73 Abs. 2 StGB, Art. 71 Abs. 1 StGB, Art. 167 OR, Art. 80 SchKG.
+
+---
+
+## II. Weitere Entscheide
+
+### Kein durch die Straftat verursachter Schaden bei Nichterhalt familienrechtlicher Unterhaltsbeiträge (Art. 217 StGB)
+
+[BGer 6B_435/2026 vom 10. November 2026 E. 3.1.2, E. 3.2–3.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_435_2026#e-3-2) (I. Strafrechtliche Abteilung; Besetzung: Muschietti, Wohlhauser, Glassey)
+
+* **Sachverhalt:** Mit vorsorglicher Massnahmeverfügung vom 7. Oktober 2013 verpflichtete das Tribunal d'arrondissement de La Côte den Ehemann, seiner Ehefrau monatlich CHF 5'600.-- als Unterhaltsbeitrag zu bezahlen. Zwischen November 2017 und Dezember 2022 leistete er die Beiträge nicht bzw. nur teilweise (monatlich CHF 2'000.--), wodurch Ausstände von CHF 245'200.-- entstanden. Die Genfer Strafgerichte sprachen ihn der Vernachlässigung von Unterhaltspflichten ([Art. 217 Abs. 1 StGB](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_217)) schuldig, erklärten jedoch die Adhäsionsbegehren der Ehefrau für unzulässig und wiesen ihren Antrag auf Anordnung einer Ersatzforderung ([Art. 71 StGB](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_71)) in Höhe von CHF 245'200.-- sowie auf deren Zusprechung aus beschlagnahmten BVG-Freizügigkeitsguthaben nach Art. 73 StGB ab.
+* **Kernaussage:** Die Zusprechung nach Art. 73 Abs. 1 StGB setzt eine Straftat und einen gerade durch diese Straftat verursachten Schaden voraus ([E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_435_2026#e-3-1-2)). Der Nichterhalt geschuldeter familienrechtlicher Unterhaltsbeiträge stellt keinen durch die Straftat nach [Art. 217 StGB](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_217) verursachten Schaden im Sinne von Art. 73 StGB dar, weil der Unterhaltsanspruch im Familienrecht gründet und unabhängig vom Strafverhalten besteht — auch wenn das Strafgericht bei der Prüfung von Art. 217 StGB an den vom Zivilgericht festgesetzten Unterhaltsbeitrag gebunden ist ([E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_435_2026#e-3-2)). Fehlt es an einem durch die Straftat verursachten Schaden, scheidet eine Zusprechung an die geschädigte Person aus und es erübrigt sich die Prüfung sowohl der übrigen Voraussetzungen von Art. 73 StGB als auch der Voraussetzungen einer Ersatzforderung nach [Art. 71 StGB](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_71) ([E. 3.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_435_2026#e-3-3)).
+* **Einschlägig für**: Art. 73 Abs. 1 lit. c StGB, Art. 71 StGB, Art. 217 StGB.

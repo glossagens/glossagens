@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 17 SchKG"
 weight: 99
 date: 2026-09-12
-lastmod: 2026-09-12
+lastmod: 2026-12-01
 description: "Übersicht der Rechtsprechung zu Art. 17 SchKG – Beschwerde an die Aufsichtsbehörde"
 tags: ["Rechtsprechung", "SchKG", "Aufsichtsbeschwerde"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Aufnahme von BGer 5A_527/2026 vom 10. November 2026 unter «Weitere Bundesgerichts- und kantonale Entscheide» sowie Aktualisierung des Rechtsprechungsstands auf Dezember 2026; entscheidsuche.ch ergab 0 Treffer, Entscheidtext und Zitierstring über swiss-caselaw__get_decision geprüft, Sachverhalt, Kernaussage und Pinpoints gegen den französischen Originaltext verifiziert (Rückfall-URL opencaselaw.ch)."
   - date: 2026-09-12
     by: "Glossagens Agent"
     model: "gemini-3.8-flash"
@@ -79,6 +83,15 @@ revisions:
 
 ## Weitere Bundesgerichts- und kantonale Entscheide
 
+### [BGer 5A_527/2026 vom 10. November 2026, E. 3.1–3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)
+- **Gericht**: Bundesgericht, II. zivilrechtliche Abteilung
+- **Thema**: Unbedingtes Replikrecht und Beweislast bei Versand per einfachem Brief im Beschwerdeverfahren
+- **Sachverhalt**: Eine Beschwerdeführerin erhob am 23. April 2026 Beschwerde nach Art. 17 SchKG gegen ein erfolgloses Arrestprotokoll (Mietzinsforderungen) und rügte insbesondere eine fehlerhafte Berechnung von Mieteinnahmen, Existenzminimum und Arrestkosten. Die freiburgische Aufsichtsbehörde stellte ihr die Vernehmlassung des Betreibungsamtes vom 28. April 2026 am 30. April 2026 per einfachem Brief (A-Post) an ihre Adresse in U.________ zu und trat bereits am 19. Mai 2026 mangels Rechtsschutzinteresses auf die Beschwerde nicht ein — einen Tag vor dem von der Beschwerdeführerin behaupteten Empfangsdatum (20. Mai 2026).
+- **Kernaussage**: Das aus Art. 29 Abs. 2 BV fliessende Replikrecht gilt auch im SchKG-Beschwerdeverfahren nach Art. 17 SchKG; die Aufsichtsbehörde muss der beschwerdeführenden Partei zwischen der Zustellung der Vernehmlassung und dem Entscheid genügend Zeit zur Stellungnahme lassen (E. 3.1.1). Auch bei einem Nichteintretensentscheid (hier mangels Rechtsschutzinteresses) besteht ein schutzwürdiges Interesse an der Replik, wenn die Vernehmlassung gerade jene Gründe betrifft, auf die sich das kantonale Urteil stützt, und die Replik sachbezogen ist (E. 3.2). Die Behörde trägt die Beweislast für die Zustellung und deren Datum (E. 3.1.2): Versendet sie die Vernehmlassung nach U.________ nur per einfachem Brief ohne Zustellnachweis (z. B. ohne Einschreiben), muss sie das von der Beschwerdeführerin behauptete spätere Empfangsdatum gegen sich gelten lassen (E. 3.2).
+- **Einschlägig für**: Art. 17 SchKG (Verfahren vor der Aufsichtsbehörde, Replikrecht)
+
+---
+
 ### [BGer 5A_730/2023 vom 21. November 2023, E. 3.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-730-2023_2023-11-21.html)
 - **Gericht**: Bundesgericht, II. zivilrechtliche Abteilung
 - **Thema**: Ausschluss der Gerichtsferien und Reichweite der Betreibungsferien
@@ -119,4 +132,4 @@ revisions:
 
 ---
 
-*Stand der Rechtsprechung: September 2026*
+*Stand der Rechtsprechung: Dezember 2026*

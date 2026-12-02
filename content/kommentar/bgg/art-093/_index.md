@@ -2,10 +2,14 @@
 title: "Art. 93 BGG — Andere Vor- und Zwischenentscheide"
 weight: 93
 date: 2026-07-09
-lastmod: 2026-10-15
+lastmod: 2026-12-01
 description: "Praxiskommentar zu Art. 93 BGG: Selbständig eröffnete Vor- und Zwischenentscheide, nicht wieder gutzumachender Nachteil rechtlicher Natur (lit. a), sofortiger Endentscheid bei weitläufigem Beweisverfahren (lit. b), Ausschlussbereiche (Abs. 2) sowie Anfechtung mit dem Endentscheid (Abs. 3) — mit umfassender Kasuistik zu Beweisverwertung, vorsorglichen Massnahmen, Kostenvorschüssen, Rückweisungen und Sistierungen."
 tags: ["BGG", "Zwischenentscheid", "Vorentscheid", "nicht wieder gutzumachender Nachteil", "Verfahrensökonomie", "Rückweisungsentscheid", "Beweisverwertbarkeit", "vorsorgliche Massnahmen", "Sistierung", "Substanziierungspflicht"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Einarbeitung von BGer 1C_554/2026 vom 23. Oktober 2026 (aufschiebend bedingt erteilte Baubewilligung mit Nebenbestimmungen im ISOS-Bereich als Zwischenentscheid; fehlender Nachteil für Nachbarn bei Einbezug ins weitere Bewilligungsverfahren). Volltext über swiss-caselaw__get_decision und Link über entscheidsuche__search_by_case_number verifiziert."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -89,6 +93,8 @@ Das Bundesgericht stellte klar: Während ein Kostenentscheid im Rahmen einer Rü
 In der Stadt Zürich erteilte die Bausektion eine Baubewilligung für eine Wohnüberbauung, verband diese jedoch mit mehreren Nebenbestimmungen, wonach die detaillierten Fassadenpläne, das Umgebungs- und Begrünungskonzept sowie die Lärmschutznachweise erst in nachgelagerten Verfahren vor Baubeginn genehmigt werden durften. Eine Nachbarin focht die Bewilligung beim Bundesgericht an.
 Das Bundesgericht trat nicht ein: Wenn bei der Umsetzung von Nebenbestimmungen noch ein behördlicher Spielraum verbleibt und trotz nominaler Erteilung der Bewilligung noch nicht mit den Bauarbeiten begonnen werden darf, liegt kein Teil- oder Endentscheid, sondern ein Zwischenentscheid vor, der nur unter den Schranken von Art. 93 Abs. 1 BGG angefochten werden kann ([BGE 149 II 170 E. 1.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-149-II-170_2023.html); bestätigt in [BGE 150 II 566 E. 2.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-566_2024.html)).
 
+Diese Praxis bestätigte das Bundesgericht in [BGer 1C_554/2026 vom 23. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-554-2026_2026-10-23.html) für ein Bauvorhaben in einer Umgebungszone des ISOS (mit Bezug zur «Alten Trotte»): Muss das Projekt gemäss Nebenbestimmungen vor Baubeginn hinsichtlich Terrain-, Umgebungs-, Fassaden- und Dachgestaltung überarbeitet sowie ein umfassendes Material- und Farbkonzept eingereicht und genehmigt werden, handelt es sich um eine aufschiebend bedingt erteilte Baubewilligung und damit um einen Zwischenentscheid nach Art. 93 BGG (E. 3, mit Verweis auf BGE 150 II 566 E. 2.2.2). Den einwendenden Nachbarn erwächst daraus kein nicht wieder gutzumachender Nachteil nach Art. 93 Abs. 1 lit. a BGG, weil sie ins weitere Bewilligungsverfahren einzubeziehen sind, ihnen die noch ausstehenden Bewilligungen eröffnet werden müssen und sie das verwaltungsgerichtliche Urteil nach Genehmigung der nachzureichenden Unterlagen beim Bundesgericht (bzw. bei Beanstandung der nachträglichen Bewilligungen zunächst wieder auf dem kantonalen Rechtsweg) anfechten können (E. 4, mit Verweis auf BGE 150 II 566 E. 2.7.2).
+
 > **Leitsatz.** Die Qualifikation einer Verfügung als End-, Teil- oder Zwischenentscheid richtet sich ausschliesslich nach ihrem objektiven materiellen Regelungsgehalt; schliesst eine Anordnung das Verfahren für eine betroffene Person endgültig ab — wie die Kostenauferlegung zulasten des Rechtsanwalts —, liegt selbst im Rahmen eines Rückweisungsentscheids ein Endentscheid nach Art. 90 BGG vor.
 
 ---
@@ -156,6 +162,7 @@ Die Staatsanwaltschaft entnahm einem Tatverdächtigen eine DNA-Probe, veranlasst
 | **Rückweisung nach Art. 409 StPO** | **Nachteil verneint** | Grundsatz: kein Nachteil; Ausnahme nur bei systematischer Rechtsverweigerung | [BGE 148 IV 155](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-148-IV-155_2022.html) |
 | **Sistierung unter Verletzung des Beschleunigungsgebots** | **Nachteil bejaht** | Überlange Prozessdauer verletzt Art. 29 Abs. 1 BV / Art. 6 EMRK direkt | [BGE 138 III 190](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-190_2012.html) |
 | **Sistierung bei Nachlassstundung** (Art. 297 SchKG) | **Nachteil verneint** | Eintritt von Gesetzes wegen; rein deklaratorische Anordnung | [BGE 151 III 516](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-151-III-516_2025.html) |
+| **Aufschiebend bedingt erteilte Baubewilligung** (Nebenbestimmungen mit Spielraum) | **Nachteil verneint** (Nachbarn) | Einbezug ins weitere Bewilligungsverfahren; Anfechtung nach Genehmigung der nachzureichenden Unterlagen möglich | [BGer 1C_554/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-554-2026_2026-10-23.html) |
 
 #### 6. Offenlegung von Judikaturdivergenzen (Verbot der Scheinharmonisierung)
 

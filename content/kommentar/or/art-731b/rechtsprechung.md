@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 731b OR"
 weight: 99
 date: 2026-11-01
-lastmod: 2026-11-01
+lastmod: 2026-12-01
 description: "Rechtsprechungsübersicht zu Art. 731b OR: Leitentscheide des Bundesgerichts sowie ergänzende Entscheide und kantonale Praxis zu Organisationsmängeln, Pattsituationen, Sachwaltereinsetzung, Verhältnismässigkeit und Konkursliquidation."
 tags: ["Rechtsprechung", "OR", "Aktienrecht", "Organisationsmangel", "Art. 731b OR"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Ergänzung um BGer 4A_175/2026 vom 12. Oktober 2026 unter II. Weitere Entscheide (fehlendes Rechtsdomizil bei Postnachsendeauftrag und Auflösung nach achtmaliger Fristerstreckung); Abfrage via entscheidsuche__search_by_case_number ergab total: 0, Volltext über swiss-caselaw__get_decision (Rückfall-URL) bezogen und Sachverhalt, Kernaussage sowie Pinpoints gegen den wörtlichen Erwägungstext geprüft."
   - date: 2026-11-01
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -72,6 +76,11 @@ revisions:
 [BGer 4A_207/2022 vom 17.10.2022 E. 3.1–3.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-207-2022_2022-10-17.html)
 * **Sachverhalt**: In einer Holding-AG stritten zwei Gesellschafterbrüder erbittert. Einer der Brüder verlangte gestützt auf Art. 731b OR die Absetzung des dritten Verwaltungsratsmitglieds und Einsetzung eines Sachwalters wegen angeblicher Parteilichkeit und Bestechlichkeit.
 * **Kernaussage**: Da der Verwaltungsrat aus drei Personen bestand und Mehrheitsbeschlüsse nach Art. 716 Abs. 2 OR gefasst werden konnten, war die Gesellschaft handlungsfähig. Blosse Behauptungen von Interessenkonflikten begründen keinen Organmangel. Zudem greift im Berufungsverfahren die Novenschranke nach Art. 317 Abs. 1 ZPO strikt.
+
+### Fehlendes Rechtsdomizil bei Postweiterleitung und Auflösung nach achtmaliger Fristerstreckung
+[BGer 4A_175/2026 vom 12. Oktober 2026 E. 3.4, E. 4.2.1–4.2.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_175_2026)
+* **Sachverhalt**: Eine Rechtsdienstleistungs-AG mit eingetragenem Domizil an der U.________-strasse in V.________ (Zürich) liess Postsendungen über ihr Postfach aufgrund eines bis zuletzt bestehenden Nachsendeauftrags an ein Büro in W.________ weiterleiten, sodass ihr an der eingetragenen Domiziladresse physisch keine Sendungen zugestellt werden konnten (auch die Kostenvorschussverfügung des Obergerichts gelangte nach W.________). Nach erfolglosem Aufforderungsverfahren des Handelsregisteramts wegen fehlender Revisionsstelle und fehlenden Domizils setzte das Bezirksgericht Zürich eine Frist zur Mängelbehebung an und erstreckte diese achtmal, bevor es die Auflösung der Gesellschaft und deren Liquidation nach den Vorschriften über den Konkurs anordnete.
+* **Kernaussage**: Als Rechtsdomizil im Sinne von Art. 2 lit. b HRegV gilt ein Lokal, über das die Rechtseinheit tatsächlich verfügen kann, das den Mittelpunkt ihrer administrativen Tätigkeit bildet und an dem ihr Mitteilungen aller Art physisch zugestellt werden können; eine Adresse in einer anderen politischen Gemeinde oder eine Postfachadresse genügen nicht (E. 4.2.1). Ein Organisationsmangel des fehlenden Rechtsdomizils (Art. 731b Abs. 1 Ziff. 5 OR) besteht fort, wenn der Gesellschaft an der eingetragenen Domiziladresse aufgrund eines Nachsendeauftrags physisch keine Sendungen zugestellt werden können (E. 4.2.2). Hat die Erstinstanz zur Mängelbehebung eine Frist angesetzt und diese nicht weniger als acht Mal erstreckt, verstösst die Anordnung der Auflösung und Liquidation als *ultima ratio* (Art. 731b Abs. 1bis Ziff. 3 OR) nicht gegen Bundesrecht (E. 3.4, E. 4.2.3).
 
 ### Streitiges Aktieneigentum begründet keinen Organisationsmangel
 [KG LU 1B 23 64 vom 25.06.2024 E. 7.1–7.5 (LGVE 2024 I Nr. 4)](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_001_1B-23-64_2024-06-25.html)

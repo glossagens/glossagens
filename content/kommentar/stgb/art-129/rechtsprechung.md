@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 129 StGB"
 weight: 99
 date: 2026-05-16
-lastmod: 2026-11-04
-description: "Übersicht der massgebenden Rechtsprechung zu Art. 129 StGB — Gefährdung des Lebens: Unmittelbare Lebensgefahr, Skrupellosigkeit, Würgen und Strangulation vs. Halsumklammerung im Handgemenge (BGer 6B_450/2026), Schikanestopp und Strassenverkehr, Waffen- und Messereinsatz, Versuchsstrafbarkeit und Konkurrenzen."
-tags: ["Rechtsprechung", "StGB", "Gefährdung des Lebens", "Lebensgefährdung", "Skrupellosigkeit", "Würgen", "Strangulation", "Halsumklammerung", "Schikanestopp", "Konkurrenz", "Abgrenzung"]
+lastmod: 2026-12-01
+description: "Übersicht der massgebenden Rechtsprechung zu Art. 129 StGB — Gefährdung des Lebens: Unmittelbare Lebensgefahr, Skrupellosigkeit, Würgen und Strangulation (inkl. häuslicher Gewalt, BGer 6B_688/2026) vs. Halsumklammerung im Handgemenge (BGer 6B_450/2026), Schikanestopp und Strassenverkehr, Waffen- und Messereinsatz, Versuchsstrafbarkeit und Konkurrenzen."
+tags: ["Rechtsprechung", "StGB", "Gefährdung des Lebens", "Lebensgefährdung", "Skrupellosigkeit", "Würgen", "Strangulation", "Halsumklammerung", "Häusliche Gewalt", "Schikanestopp", "Konkurrenz", "Abgrenzung"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_688/2026 vom 11. November 2026 (publiziert am 01.12.2026): Verurteilung nach Art. 129 StGB wegen wiederholter Strangulationen von Ehefrau (mehrsekündige Bewusstlosigkeit) und Tochter (Beinahe-Ohnmacht, Stimmveränderungen) im Rahmen jahrelanger häuslicher Gewalt; Beweiswürdigung und Anklageprinzip bei fehlender exakter Datierung durch minderjährige Zeugin. Prüfweg: entscheidsuche.ch lieferte total: 0; Volltextabruf über swiss-caselaw__get_decision (decision_id: 6B_688/2026, full_text: true), Sachverhalt und Kernaussage gegen den französischen Originalwortlaut (Sachverhalt A, A.e, E. 3.2, 3.3, 7.1, 7.5) geprüft (D.1); Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_6B_688_2026 gesetzt."
   - date: 2026-11-04
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -83,6 +87,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Gerichte)
+
+### [BGer 6B_688/2026 vom 11. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_688_2026) E. 3.2, 3.3, 7.1 — Wiederholte Strangulationen bei langjähriger häuslicher Gewalt: Tatnachweis und Anklageprinzip
+
+- **Sachverhalt**: Zwischen 2009 und seiner Verhaftung im April 2024 schuf der Beschuldigte im Familienhaushalt ein Klima der Beherrschung und des Terrors gegenüber seiner Ehefrau und seinen Töchtern. Bei einem Streit in Anwesenheit der minderjährigen Töchter packte er seine Ehefrau wiederholt am Hals und würgte sie schliesslich mit beiden Händen, bis sie während mehrerer Sekunden das Bewusstsein verlor. Zudem setzte er seine älteste Tochter mehreren Strangulationen von solcher Intensität aus, dass sie einer Ohnmacht nahe war und infolge des Drucks auf den Hals Stimmveränderungen erlitt. Das Kantonsgericht Waadt verurteilte ihn unter anderem wegen Gefährdung des Lebens (Art. 129 StGB) zu einer fünfjährigen Freiheitsstrafe und ordnete eine achtjährige Landesverweisung an.
+- **Kernaussage**: Das Bundesgericht bestätigt die Verurteilung wegen Gefährdung des Lebens nach Art. 129 StGB sowie die gestützt auf Art. 66a Abs. 1 lit. b StGB angeordnete Landesverweisung (E. 3.3, 7.1, 7.5). Die kantonale Beweiswürdigung, die sich auf die detaillierten Aussagen der Ehefrau und der Töchter sowie auf einen ärztlichen Notfallbericht vom 2. Juni 2018 und ein psychiatrisches Gutachten stützt, erweist sich nicht als willkürlich. Dass eine zum Tatzeitpunkt neunjährige Tochter als Zeugin den zur Bewusstlosigkeit der Mutter führenden Strangulationsvorfall im Kontext langjähriger, regelmässiger familiärer Gewalt nicht exakt datieren konnte, begründet keine Verletzung des Anklageprinzips (E. 3.2, 3.3).
+- **Einschlägig für**: Strangulation und Würgen bei häuslicher Gewalt, Beweiswürdigung (Opfer- und Zeuginnenaussagen), Anklageprinzip bei fehlender exakter Datierung, Katalogtat für obligatorische Landesverweisung (Art. 66a Abs. 1 lit. b StGB).
+
+---
 
 ### [BGer 6B_450/2026 vom 17. September 2026](https://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.09.2026_6B_450/2026) E. 3 — Verwerfungsfall: Halsumklammerung mit dem Unterarm im Handgemenge; Abgrenzung zur Strangulation
 - **Sachverhalt**: Im Verlaufe einer Schlägerei umschlang der Beschuldigte den Hals des Opfers von hinten mit seinem Unterarm und hielt ihn für mindestens drei Minuten in dieser Halsumklammerung fest, während er ihm mit der anderen Hand Schläge versetzte. Die Privatklägerschaft focht den kantonalen Freispruch von Art. 129 StGB (und Art. 122 StGB) beim Bundesgericht an und berief sich auf die lange Dauer der Kompression. Die rechtsmedizinische Untersuchung stellte zwar Rötungen und Schwellungen am Hals fest, schloss jedoch petechiale Bindehautblutungen (Petechien), Kehlkopffrakturen oder respiratorische Asphyxiezeichen aus.

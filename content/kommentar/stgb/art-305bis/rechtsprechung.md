@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 305bis StGB"
 weight: 99
 date: 2026-06-03
-lastmod: 2026-09-14
-description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 305bis StGB (Geldwäscherei): Vereitelungshandlung, Selbstgeldwäscherei, Grenzkasuistik (Bareinzahlung, paper trail, Gebrauchsgüter, Konsum vs. Vernichtung), Vortatnachweis, Kasuistik zum subjektiven Tatbestand (Bargeldkurier BGer 6B_363/2026, Money Mules) und Zivilhaftung."
+lastmod: 2026-12-01
+description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 305bis StGB (Geldwäscherei): Vereitelungshandlung, Auslandsüberweisungen (Praxisänderung BGer 6B_850/2024), Selbstgeldwäscherei, Grenzkasuistik (Bareinzahlung, paper trail, Gebrauchsgüter, Konsum vs. Vernichtung), Vortatnachweis, Kasuistik zum subjektiven Tatbestand (Bargeldkurier BGer 6B_363/2026, Money Mules) und Zivilhaftung."
 tags: ["Rechtsprechung", "StGB", "Geldwäscherei", "Einziehung", "Vortat", "Selbstgeldwäscherei", "Finanzintermediär", "Money Mule", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Einarbeitung von BGer 6B_850/2024 vom 05.10.2026 (Praxisänderung zu Auslandsüberweisungen, Aufgabe von BGE 144 IV 172 E. 7.2.2); Belege gegen den Volltext über swiss-caselaw geprüft, Rückfall-URL verwendet da auf entscheidsuche.ch noch nicht indexiert."
   - date: 2026-09-14
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -49,7 +53,7 @@ revisions:
 ### [BGE 144 IV 172](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-172_2018.html#consideration_7.2.2) E. 7.2.2 — Papierspur, Gebrauchsgüterinvestition und Auslandsüberweisungen
 
 - **Sachverhalt**: Der Beschuldigte erlangte durch gewerbsmässigen Anlagebetrug erhebliche Gelder über zwei Gesellschaften. Er überwies Gelder von einem Firmenkonto auf ein anderes Inlandkonto, bezahlte Büromieten, erwarb Mobilien und tätigte Überweisungen ins Ausland.
-- **Kernaussage**: Die blosse Verlängerung einer lückenlos nachvollziehbaren Papierspur (*«paper trail»*) durch Inlandüberweisungen von Konto zu Konto erfüllt in der Regel den Tatbestand der Geldwäscherei nicht, solange keine weiteren Verschleierungshandlungen vorliegen und die Vermögenswerte greifbar bleiben. Die einfache Investition in Gebrauchswerte (Mobilien, Fahrzeuge) ist als solche keine Geldwäscherei, weil Surrogate nach Art. 70 Abs. 1 StGB einziehbar sind. Eine Auslandsüberweisung ist nicht per se Geldwäscherei, sondern nur dann, wenn sie konkret geeignet ist, die Einziehung im Ausland zu vereiteln (E. 7.2.2).
+- **Kernaussage**: Die blosse Verlängerung einer lückenlos nachvollziehbaren Papierspur (*«paper trail»*) durch Inlandüberweisungen von Konto zu Konto erfüllt in der Regel den Tatbestand der Geldwäscherei nicht, solange keine weiteren Verschleierungshandlungen vorliegen und die Vermögenswerte greifbar bleiben. Die einfache Investition in Gebrauchswerte (Mobilien, Fahrzeuge) ist als solche keine Geldwäscherei, weil Surrogate nach Art. 70 Abs. 1 StGB einziehbar sind. Eine Auslandsüberweisung sollte nach diesem Entscheid nicht per se Geldwäscherei sein, sondern nur dann, wenn sie konkret geeignet war, die Einziehung im Ausland zu vereiteln (E. 7.2.2; **Praxisänderung:** Diese Einschränkung für Auslandsüberweisungen wurde mit [BGer 6B_850/2024 vom 5. Oktober 2026, E. 1.4.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_850_2024) ausdrücklich aufgegeben — jede Überweisung deliktischer Vermögenswerte ins Ausland ist nunmehr als solche tatbestandsmässig, während die Grundsätze zu Inlandüberweisungen und Gebrauchsgütern fortgelten).
 - **Einschlägig für**: Art. 305bis Ziff. 1 StGB — Verlängerung des *paper trail*, Gebrauchsgüterkauf, Auslandsüberweisung, Schranken der Vereitelungseignung.
 
 ---
@@ -111,6 +115,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und der kantonalen Gerichte
+
+### [BGer 6B_850/2024 vom 5. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_850_2024) E. 1.3–1.6 (zur Publikation vorgesehen) — Praxisänderung zu Auslandsüberweisungen: Aufgabe von BGE 144 IV 172 E. 7.2.2
+
+- **Sachverhalt**: Ein pensionierter Rechtsanwalt stellte gestützt auf einen Vertrag mit einem ihm zuvor unbekannten, im Ausland tätigen libanesischen Staatsangehörigen gegen eine Provision von 1,5 % sein persönliches Schweizer Bankkonto samt Zugangsdaten zur Verfügung, um Klientengelder (vertraglich mindestens eine Million Euro monatlich) entgegenzunehmen und zu 98,5 % weiterzuleiten. Ende 2020 gingen Zahlungen unbekannter ausländischer Absender aus Betrugsdelikten (vorgetäuschte Kredit- oder Warenangebote) auf dem Konto ein; wenige Tage später wurden einzelne Teilbeträge an Firmen im Ausland (Grossbritannien, Spanien, Polen) überwiesen, ohne dass der Kontoinhaber die Überweisungen selbst vornahm. Das Regionalgericht Berner Jura-Seeland und das Obergericht des Kantons Bern verurteilten ihn wegen Geldwäscherei.
+- **Kernaussage**: In Fünferbesetzung ändert das Bundesgericht seine Rechtsprechung und gibt die in BGE 144 IV 172 E. 7.2.2 aufgestellte Einschränkung bei Auslandsüberweisungen auf: Jede Überweisung deliktisch erlangter Vermögenswerte ins Ausland erfüllt als solche den objektiven Tatbestand von Art. 305bis Ziff. 1 StGB, ohne dass zusätzliche Verschleierungshandlungen oder der Nachweis fehlender ausländischer Einziehungsmöglichkeiten nötig sind (E. 1.4.4). Anders als bei Inlandüberweisungen (wo die blosse Verlängerung des *paper trail* in der Regel straflos bleibt; E. 1.4.2) machen internationale Transaktionen Rechtshilfeverfahren erforderlich, deren Unwägbarkeiten und Dauer die Einziehung erschweren (E. 1.4.2). Zudem schützt Art. 305bis Ziff. 1 StGB primär den staatlichen Einziehungsanspruch der Schweiz sowie mittelbar die Interessen hiesiger Vortatgeschädigter, weshalb es entgegen BGE 144 IV 172 auf die Einziehung im Inland ankommt (E. 1.4.3). Die vorgängige Vorlage des Vertrags bei der eigenen Bank ohne deren Vorbehalte begründet keinen Sachverhaltsirrtum nach Art. 13 StGB (E. 1.6).
+- **Einschlägig für**: Art. 305bis Ziff. 1 StGB, Art. 13 StGB — Praxisänderung zu Auslandsüberweisungen, Aufgabe von BGE 144 IV 172 E. 7.2.2, Rechtshilfeerfordernis, schweizerischer Einziehungsanspruch, Kontoüberlassung gegen Provision.
+
+---
 
 ### [BGer 7B_171/2022 vom 15. April 2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-171-2022_2024-04-15.html) E. 2.4–2.6, 3.3 — Vortatnachweis bei Money Mules: Gewissheit über Arglist erforderlich
 

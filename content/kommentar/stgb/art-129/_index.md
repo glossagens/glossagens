@@ -2,10 +2,14 @@
 title: "Art. 129 StGB — Gefährdung des Lebens"
 weight: 129
 date: 2026-05-16
-lastmod: 2026-11-04
-description: "Praxiskommentar zu Art. 129 StGB (Gefährdung des Lebens): Unmittelbare Lebensgefahr, Skrupellosigkeit und direkter Gefährdungsvorsatz, Grenzkasuistik zu Würgen und Strangulation vs. Halsumklammerung im Handgemenge (BGer 6B_450/2026), verkehrsrechtlichen Gefährdungen (Schikanestopp, Rammen) sowie Waffen- und Messereinsatz — mit Prüfschema, Judikaturdivergenzen und Praxishinweisen."
-tags: ["StGB", "Gefährdung des Lebens", "Lebensgefährdung", "Skrupellosigkeit", "Würgen", "Strangulation", "Halsumklammerung", "Schikanestopp", "Konkurrenz", "Abgrenzung"]
+lastmod: 2026-12-01
+description: "Praxiskommentar zu Art. 129 StGB (Gefährdung des Lebens): Unmittelbare Lebensgefahr, Skrupellosigkeit und direkter Gefährdungsvorsatz, Grenzkasuistik zu Würgen und Strangulation (inkl. häuslicher Gewalt, BGer 6B_688/2026) vs. Halsumklammerung im Handgemenge (BGer 6B_450/2026), verkehrsrechtlichen Gefährdungen (Schikanestopp, Rammen) sowie Waffen- und Messereinsatz — mit Prüfschema, Judikaturdivergenzen und Praxishinweisen."
+tags: ["StGB", "Gefährdung des Lebens", "Lebensgefährdung", "Skrupellosigkeit", "Würgen", "Strangulation", "Halsumklammerung", "Häusliche Gewalt", "Schikanestopp", "Konkurrenz", "Abgrenzung"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Einarbeitung des Bundesgerichtsurteils BGer 6B_688/2026 vom 11. November 2026 (publiziert am 01.12.2026): Wiederholte Strangulationen von Ehefrau (mehrsekündige Bewusstlosigkeit) und Tochter (Beinahe-Ohnmacht, Stimmveränderungen) im Rahmen langjähriger häuslicher Gewalt; Beweiswürdigung anhand von Opfer- und Zeuginnenaussagen sowie Arztbericht ohne Verletzung des Anklageprinzips trotz fehlender exakter Datierung durch minderjährige Zeugin. Prüfweg: entscheidsuche.ch lieferte total: 0; Volltextabruf über swiss-caselaw__get_decision (decision_id: 6B_688/2026, full_text: true), alle Aussagen und Pinpoints gegen den französischen Originalwortlaut (Sachverhalt A.e, E. 3.2, 3.3, 7.1, 7.5) geprüft (D.1); Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_6B_688_2026 gesetzt."
   - date: 2026-11-04
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -89,8 +93,9 @@ Halskompressionen durch manuelles Würgen, Unterarmwürgen («Chokehold») oder 
 - **Verlegung der Atemwege**: Die Kompression von Larynx und Trachea (ab ca. 15 kg Zugkraft) führt zur Asphyxie.
 - **Neurogener Reflexkollaps**: Die Reizung des Glomus caroticum (Karotissinusreflex) kann über den Nervus vagus zu plötzlicher Bradykardie, Asystolie und reflektorischem Herzstillstand führen — ein Ereignis, das theoretisch auch bei sehr kurzer Kompression eintreten kann.
 
-##### a) Anwendungsfall (Tatbestand bejaht): 20–30 Sekunden Würgen mit Einnässen und Sehstörungen
+##### a) Anwendungsfälle (Tatbestand bejaht)
 
+**1. 20–30 Sekunden Würgen mit Einnässen und Sehstörungen ([BGer 6B_758/2018](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-758-2018_2019-10-24.html)):**  
 Ein 74-jähriger Beschuldigter geriet mit seinem 40-jährigen Sohn in einen verbalen Streit. Unvermittelt packte der Vater den Sohn mit beiden Händen am Hals, brachte ihn zu Boden, kniete über ihm und drückte den Hals für eine Dauer von 20 bis 30 Sekunden fest zusammen. Dem Sohn wurde schwarz vor Augen, und er nässte sich infolge der Gewalteinwirkung ein. Erst als die Ehefrau des Täters herbeieilte und diesen mit Gewalt wegzog, liess der Vater vom Sohn ab. 
 
 Die Verteidigung rügte vor Bundesgericht, es fehle an einer unmittelbaren Lebensgefahr, da das rechtsmedizinische Gutachten keine petechialen Stauungsblutungen in den Augenbindehäuten festgestellt habe und keine Kehlkopffrakturen vorlägen.
@@ -100,6 +105,11 @@ Das Bundesgericht wies die Beschwerde ab und bestätigte den Schuldspruch nach A
 > «Nach der Rechtsprechung ist in der Regel bereits von einer unmittelbaren Lebensgefahr auszugehen, wenn der Täter das Opfer stranguliert, ohne ihm ernsthafte Verletzungen beizufügen und ohne, dass das Opfer ohnmächtig wird […]. Ihr ist zuzustimmen, dass Stauungsblutungen hierzu nicht vorausgesetzt sind […] und, dass die Schilderungen des Opfers bei der Würdigung sehr wohl herangezogen werden können. Es steht für das Bundesgericht verbindlich fest, dass dem Beschwerdegegner 2 schwarz vor Augen wurde und dass er sich infolge der ausgeübten Gewalt einnässte, was die Vorinstanz nachvollziehbar als manifesten Befund einer kritischen Hirndurchblutungsstörung wertet. […] Zudem ist erstellt, dass das Würgen jedenfalls mehrere Sekunden dauerte, wobei die Vorinstanz von 20 bis 30 Sekunden ausgeht. Vor diesem Hintergrund sowie angesichts der Tatsache, dass der Beschwerdeführer gemäss ihren willkürfreien Feststellungen erst auf Eingreifen seiner Ehefrau […] abliess, erscheint im Gegenteil fraglich, ob nicht sogar ein Tötungsvorsatz angenommen werden könnte.»
 
 ([BGer 6B_758/2018 vom 24. Oktober 2019, E. 2.1 und 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-758-2018_2019-10-24.html)).
+
+**2. Wiederholte Strangulationen im Rahmen langjähriger häuslicher Gewalt ([BGer 6B_688/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_688_2026)):**  
+Über einen Zeitraum von rund 15 Jahren (2009 bis zur Verhaftung im April 2024) schuf ein Ehemann und Familienvater im häuslichen Umfeld ein dauerhaftes Klima der Beherrschung und des Terrors, um seinen Willen durchzusetzen. Bei einem Streit mit seiner Ehefrau in Anwesenheit der minderjährigen Töchter packte er sie wiederholt am Hals, bis er sie schliesslich mit beiden Händen würgte, sodass sie während mehrerer Sekunden das Bewusstsein verlor. Darüber hinaus fügte er seiner ältesten Tochter mehrere Strangulationen von solcher Intensität zu, dass sie einer Ohnmacht nahe war und infolge des Drucks auf den Hals Stimmveränderungen erlitt.
+
+Das Bundesgericht wies die Beschwerde ab und bestätigte die Verurteilung wegen Gefährdung des Lebens nach Art. 129 StGB (sowie die gestützt auf Art. 66a Abs. 1 lit. b StGB angeordnete achtjährige Landesverweisung, E. 7.1 und 7.5). Die Vorinstanz durfte sich willkürfrei auf die detaillierten Aussagen der Ehefrau und der Töchter in Verbindung mit weiteren Beweismitteln — namentlich einem ärztlichen Notfallbericht und einem psychiatrischen Gutachten — stützen. Zudem verneinte das Bundesgericht eine Verletzung des Anklageprinzips für den Fall, dass eine zum Tatzeitpunkt neunjährige Tochter als Zeugin den zur Bewusstlosigkeit der Mutter führenden Strangulationsvorfall angesichts jahrelanger, regelmässiger häuslicher Gewalt nicht exakt datieren konnte ([BGer 6B_688/2026 vom 11. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_688_2026) E. 3.2 und 3.3).
 
 ##### b) Verwerfungsfälle (Tatbestand verneint)
 
@@ -116,6 +126,7 @@ Die folgende Tabelle stellt die von den Gerichten beurteilten Schwellenwerte bei
 | Sachverhalt & Krafteinwirkung | Dauer & Klinischer Befund | Rechtliche Beurteilung | Entscheid |
 |---|---|---|---|
 | Manuelles Würgen mit beiden Händen am Boden | 20–30 s; Einnässen, Sehstörungen («schwarz vor Augen»), keine Petechien | **Art. 129 StGB bejaht**: Einnässen belegt kritische zerebrale Minderperfusion | [BGer 6B_758/2018](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-758-2018_2019-10-24.html) E. 2.2 |
+| Wiederholtes beidhändiges Würgen der Ehefrau und Strangulation der Tochter im häuslichen Umfeld | Mehrsekündige Bewusstlosigkeit (Ehefrau); Beinahe-Ohnmacht und Stimmveränderungen (Tochter) | **Art. 129 StGB bejaht**: Schwere Strangulationen im Rahmen anhaltender häuslicher Gewalt; Opfer- und Zeuginnenaussagen sowie Arztbericht genügen | [BGer 6B_688/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_688_2026) E. 3.2, 3.3 |
 | Würgen mit beiden Händen bis zur vollständigen Bewusstlosigkeit | Min. 15–20 s; Ohnmachtseintritt, keine bleibenden anatomischen Schäden | **Art. 129 StGB bejaht**: Lebensgefahr liegt unmittelbar im Würgeakt | [BGE 124 IV 53](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-124-IV-53_1998-01-27.html#consideration_2.) E. 2 |
 | Ladekabel von hinten um den Hals geschlungen; Knie auf Rücken | Wenige Sekunden; Opfer schiebt Hände dazwischen; keine Bewusstlosigkeit | **Versuch von Art. 129 StGB bejaht**: Unbeendeter tauglicher Versuch | [BGer 6B_798/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-798-2024_2025-03-10.html) E. 6.3 |
 | Halsumklammerung mit Unterarm im Handgemenge | Mind. 3 Minuten; Schläge, Rötungen, keine Petechien, keine Asphyxie | **Art. 129 StGB verneint**: Fixierung unterscheidet sich von Strangulation | [BGer 6B_450/2026](https://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.09.2026_6B_450/2026) E. 3 |
@@ -257,7 +268,7 @@ Wird die Lebensgefahr eingesetzt, um das Opfer zu einem bestimmten Verhalten zu 
 
 **Konflikt in der kantonalen Praxis.** Würgen im häuslichen Nahbereich findet regelmässig unter vier Augen ohne neutrale Tatzeugen statt. Die Anklage stützt sich typischerweise auf die Aussagen des Opfers und den rechtsmedizinischen Befund.
 
-In der Praxis der kantonalen Gerichte (z.B. Obergericht Zürich, [ZH OG SB200086](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_SB200086_2020-11-20.pdf)) führt das Fehlen petechialer Blutungen häufig zu Freisprüchen von Art. 129 StGB, wenn das Opfer keine Bewusstlosigkeit erlitt und seine Schilderungen im Laufe der Einvernahmen Steigerungen aufwiesen. Demgegenüber genügt dem Bundesgericht ([BGer 6B_758/2018](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-758-2018_2019-10-24.html)) das Vorliegen vegetativer Schocksymptome wie Einnässen oder Sehstörungen, um eine akute Hirndurchblutungsstörung und damit die unmittelbare Lebensgefahr rechtsgenüglich nachzuweisen.
+In der Praxis der kantonalen Gerichte (z.B. Obergericht Zürich, [ZH OG SB200086](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_SB200086_2020-11-20.pdf)) führt das Fehlen petechialer Blutungen häufig zu Freisprüchen von Art. 129 StGB, wenn das Opfer keine Bewusstlosigkeit erlitt und seine Schilderungen im Laufe der Einvernahmen Steigerungen aufwiesen. Demgegenüber genügt dem Bundesgericht ([BGer 6B_758/2018](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-758-2018_2019-10-24.html)) das Vorliegen vegetativer Schocksymptome wie Einnässen oder Sehstörungen, um eine akute Hirndurchblutungsstörung und damit die unmittelbare Lebensgefahr rechtsgenüglich nachzuweisen. In Konstellationen langjähriger häuslicher Gewalt können zudem detaillierte Aussagen der betroffenen Familienmitglieder in Verbindung mit ärztlichen Notfallberichten den Tatnachweis tragen; eine Verletzung des Anklageprinzips liegt nicht schon darin, dass eine damals neunjährige Zeugin einen zur Bewusstlosigkeit der Mutter führenden Strangulationsvorfall zeitlich nicht exakt datieren kann ([BGer 6B_688/2026 vom 11. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_688_2026) E. 3.2, 3.3).
 
 ### 2. Konkurrenz und Anklagepraxis beim Raserdelikt (Art. 90 Abs. 3 SVG)
 

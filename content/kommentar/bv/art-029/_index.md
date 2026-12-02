@@ -2,10 +2,14 @@
 title: "Art. 29 BV — Allgemeine Verfahrensgarantien"
 weight: 29
 date: 2026-05-23
-lastmod: 2026-11-13
+lastmod: 2026-12-01
 description: "Praxiskommentar zu Art. 29 BV: Gleiche und gerechte Behandlung, Verbot der formellen Rechtsverweigerung und Rechtsverzögerung, unbedingtes Replikrecht und 10-Tage-Praxis, antizipierte Beweiswürdigung, Begründungsdichte, Überraschungsverbot, Wiedererwägungsanspruch bei geänderten Verhältnissen sowie unentgeltliche Rechtspflege und Rechtsverbeiständung mit der massgeblichen Rechtsprechung und Kasuistiktabelle."
 tags: ["BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Überraschungsverbot", "Rechtsverzögerung", "Rechtsverweigerung", "Wiedererwägung", "unentgeltliche Rechtspflege", "unentgeltliche Verbeiständung", "Bedürftigkeit", "Aussichtslosigkeit", "Offizialmaxime", "Eingrenzung"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Einarbeitung von BGer 5A_527/2026 vom 10. November 2026 (publiziert 01.12.2026) zu Art. 29 Abs. 2 BV: Replikrecht im SchKG-Beschwerdeverfahren, behördliche Beweislast für Zustellung und Empfangsdatum bei einfachem Brief ins Ausland sowie Abstellen auf das von der Partei angegebene spätere Empfangsdatum mangels Einschreiben (Abschnitt F.3, Grenzkasuistik und Merksatz). Volltext via swiss-caselaw__get_decision abgerufen (entscheidsuche.ch ohne Treffer, Rückfall-URL verwendet); Aussagen und Pinpoints (E. 3.1.1, 3.1.2, 3.2) gegen den französischen Originaltext geprüft."
   - date: 2026-11-13
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -256,7 +260,15 @@ Stellt das Gericht eine Vernehmlassung oder Eingabe «zur Kenntnisnahme» (ohne 
 - Fällt das Gericht das Urteil vor Ablauf dieser 10 Tage, verletzt es das Replikrecht, ohne dass die Partei nachweisen muss, dass ihre Replik zu einem anderen Ergebnis geführt hätte ([BGE 144 III 117 E. 2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-117_2018.html#consideration_2.2); [BGE 142 III 48 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-48_2016.html#consideration_4.1)).
 - Will die Partei replizieren, muss sie innert dieser 10 Tage entweder ihre Replik einreichen oder eine Fristverlängerung verlangen. Reagiert sie innert 10 Tagen nicht, darf das Gericht von einem Verzicht auf das Replikrecht ausgehen.
 
-#### 3. Grenzen: Keine Umdeutung privater Kommunikation mit dem Anwalt
+#### 3. Zustellungsnachweis und Fristenlauf: Versand per einfachem Brief ins Ausland
+Damit das unbedingte Replikrecht — das auch im betreibungsrechtlichen Beschwerdeverfahren nach Art. 17 SchKG gilt ([BGer 5A_527/2026 vom 10. November 2026, E. 3.1.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)) — wirksam ausgeübt werden kann, muss die Behörde der Partei zwischen dem Empfang der neuen Eingabe bzw. Vernehmlassung und der Urteilsfällung eine ausreichende Bedenkzeit belassen ([BGer 5A_527/2026, E. 3.1.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)). Nach ständiger Rechtsprechung trägt die Behörde die Beweislast für die erfolgte Zustellung und deren Datum; sie trägt im Bestreitungsfall auch die Folgen der Beweislosigkeit ([BGer 5A_527/2026, E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026); [BGE 144 IV 57 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-57_2018.html#consideration_2.3)).
+
+Versendet eine kantonale Rechtsmittelinstanz eine Vernehmlassung lediglich per einfachem Brief (A-Post) ins Ausland ohne Zustellnachweis (wie etwa ein Einschreiben), so ist im Streitfall auf das von der Partei angegebene spätere Empfangsdatum abzustellen:
+- Im Fall [BGer 5A_527/2026 vom 10. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026) stellte die Freiburger SchKG-Aufsichtsbehörde der im Ausland (U.________) wohnhaften Beschwerdeführerin die Vernehmlassung des Betreibungsamts vom 28. April 2026 am 30. April 2026 per einfachem Brief (A-Post) zu und trat bereits am 19. Mai 2026 mangels Rechtsschutzinteresses nicht auf die Beschwerde ein.
+- Die Beschwerdeführerin gab an, die Sendung erst am 20. Mai 2026 erhalten zu haben, und übermittelte ihre Stellungnahme am 27. bzw. 28. Mai 2026. Da die Vorinstanz keine Versandart gewählt hatte, mit der eine frühere Zustellung hätte bewiesen werden können (z.B. eingeschriebene Sendung), stellte das Bundesgericht auf den 20. Mai 2026 als Empfangsdatum ab und bejahte eine Verletzung des rechtlichen Gehörs nach Art. 29 Abs. 2 BV: Der Entscheid war ergangen, noch bevor die Adressatin die Vernehmlassung überhaupt empfangen hatte ([BGer 5A_527/2026, E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)).
+- Zugleich betonte das Bundesgericht unter Hinweis auf das Kausalitätserfordernis, dass die betroffene Person — sofern der mögliche Einfluss auf das Verfahren nicht ohne Weiteres erkennbar ist — hinreichend darlegen muss, inwiefern die gegnerische Eingabe eine Stellungnahme erfordert hätte ([BGer 5A_527/2026, E. 3.1.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)). Da die Vernehmlassung des Betreibungsamts genau die im kantonalen Entscheid herangezogenen Gründe betraf und die nachgereichte Replik zum Streitgegenstand sachdienlich war, bildete die Wahrung des Replikrechts im konkreten Fall keinen Selbstzweck ([BGer 5A_527/2026, E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)).
+
+#### 4. Grenzen: Keine Umdeutung privater Kommunikation mit dem Anwalt
 In einem wegweisenden Urteil verneinte das Bundesgericht die Zulässigkeit, vertrauliche Nachrichten zwischen Klient und Pflichtanwalt als Verfahrensakt zu werten:
 
 Eine versicherte Person sandte ihrem amtlichen Verteidiger eine private E-Mail mit internen Vorbringen. Der Anwalt legte das Mandat nieder und leitete die Mail an das Gericht weiter, welches sie kurzerhand als Replik ins Verfahren einbezog und das Urteil fällte. Das Bundesgericht hob das Urteil auf:
@@ -265,27 +277,28 @@ Eine versicherte Person sandte ihrem amtlichen Verteidiger eine private E-Mail m
 
 ([BGer 9C_278/2026 E. 5 und 6.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_9C-278-2026_2026-06-30.html)).
 
-#### 4. Grenzen: Gehör kein Selbstzweck beim Replikrecht (Kausalitätserfordernis)
+#### 5. Grenzen: Gehör kein Selbstzweck beim Replikrecht (Kausalitätserfordernis)
 Im Unterschied zum unbehandelten Akteneinsichtsgesuch ist das Replikrecht kein blosser Selbstzweck. Das Bundesgericht verlangt bei gerügter Verletzung des Replikrechts, dass die Partei darlegt, inwiefern die unterbliebene Gehörsgewährung einen Einfluss auf den Verfahrensausgang hätte haben können ([BGE 147 III 586 E. 5.2.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-586_2021.html#consideration_5.2.1)). Enthält eine Duplik der Gegenpartei lediglich knappe Wiederholungen bereits bekannter Tatsachen und schweigt sich die Partei darüber aus, was sie hätte replizieren wollen, führt das vorzeitige Urteilen des Gerichts vor Ablauf der 10-Tage-Frist ausnahmsweise nicht zur Aufhebung ([BGer 1C_396/2026 vom 6. Oktober 2026, E. 3](https://mcp.opencaselaw.ch/entscheid/bger_1C_396_2026)).
 
-#### 5. Replikrecht im summarischen Verfahren und bei vorsorglichen Massnahmen
+#### 6. Replikrecht im summarischen Verfahren und bei vorsorglichen Massnahmen
 Dem aus Art. 29 Abs. 2 BV fliessenden Replikrecht kommt in Verfahren über vorsorgliche Massnahmen (einschliesslich Gesuchen um Erteilung, Entzug oder Wiederherstellung der aufschiebenden Wirkung) nicht dieselbe Tragweite zu wie im Verfahren über die Hauptsache ([BGer 1C_411/2026 vom 1. Oktober 2026, E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-411-2026_2026-10-01.html); [BGE 139 I 189 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-189_2013.html)).
 
 - **Dringlichkeitsnatur vorsorglicher Verfügungen**: Es liegt im Wesen vorläufiger Anordnungen, dass sie rasch getroffen werden müssen, um einen nicht wieder gutzumachenden Nachteil abzuwenden. Sofern keine besonderen Umstände vorliegen, braucht die entscheidende Behörde vor Erlass einer vorsorglichen Massnahme daher keinen zweiten Schriftenwechsel durchzuführen.
 - **Gehörsanspruch mit Gesuchseingabe gewahrt**: Der Anspruch auf rechtliches Gehör der gesuchstellenden Partei ist mit der Einreichung ihres Massnahmegesuchs grundsätzlich erfüllt. Dies rechtfertigt sich auch daraus, dass Entscheide über vorsorgliche Massnahmen summarischer Natur und nicht unabänderlich sind: Ändern sich die Verhältnisse, kann die Partei jederzeit eine Neubeurteilung beantragen.
 - **Ausnahme bei echten Nova in der Gegenäusserung**: Ein Replikrecht besteht im Massnahmeverfahren nur ausnahmsweise, wenn die Vernehmlassung der Gegenpartei neue, entscheidrelevante Tatsachen enthält und das Gericht beabsichtigt, seinen Entscheid darauf abzustützen ([BGer 1C_411/2026 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-411-2026_2026-10-01.html)).
 
-#### 6. Grenzkasuistik: Replikrecht
+#### 7. Grenzkasuistik: Replikrecht
 
 | Konstellation | Beurteilung | Entscheid |
 |---|---|---|
 | Zustellung der Klageantwort zur blossen Kenntnisnahme; Fällung des Endentscheids bereits am 4. Tag nach Zustellung | **Gehörsverletzung bejaht**; Missachtung der 10-tägigen Mindestwartezeit verletzt das Replikrecht | [BGE 144 III 117 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-117_2018.html#consideration_2) |
+| Kantonale Aufsichtsbehörde (SchKG) versendet Vernehmlassung am 30. April per einfachem Brief (A-Post) ins Ausland (U.________) und fällt Entscheid am 19. Mai vor dem angegebenen Zugang (20. Mai); sachdienliche Replik nachgereicht | **Gehörsverletzung bejaht**; mangels Zustellnachweis (z.B. Einschreiben) gilt das von der Partei angegebene spätere Empfangsdatum | [BGer 5A_527/2026 E. 3.1.2 und 3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026) |
 | Gericht entscheidet über vorsorgliche Betriebsbewilligung ohne zweiten Schriftenwechsel nach Eingang der Vernehmlassungen | **Keine Gehörsverletzung**; im Verfahren über vorsorgliche Massnahmen besteht grundsätzlich kein Anspruch auf Replik, sofern keine neuen entscheidrelevanten Tatsachen vorliegen | [BGer 1C_411/2026 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-411-2026_2026-10-01.html) |
 | Gericht fällt Urteil 8 Tage nach Zustellung der Duplik; Duplik enthält keine neuen Tatsachen und Partei legt nicht dar, was sie hätte vorbringen wollen | **Keine Aufhebung**; Replikrecht ist kein Selbstzweck, Kausalität der Gehörsverletzung für den Verfahrensausgang fehlt | [BGer 1C_396/2026 E. 3](https://mcp.opencaselaw.ch/entscheid/bger_1C_396_2026) |
 | Zustellung einer Stellungnahme zur Kenntnisnahme; die anwaltlich vertretene Partei wartet 25 Tage ab und rügt erst mit der Beschwerde gegen das Urteil, sie hätte noch replizieren wollen | **Keine Gehörsverletzung**; nach 10 Tagen durfte das Gericht von einem Replikverzicht ausgehen | [BGE 138 I 484 E. 2.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-138-I-484_2012.html#consideration_2.5) |
 | Nachträgliche Klageänderung durch eine Partei; Gericht stellt die Eingabe der Gegenpartei nur zur Kenntnisnahme zu | **Gehörsverletzung bejaht**; bei Klageänderungen muss zwingend förmlich Frist zur Vernehmlassung gesetzt werden | [BGE 142 III 48 E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-48_2016.html#consideration_4.3) |
 
-> **Merksatz.** Geht eine Eingabe der Gegenseite «zur Kenntnisnahme» ein, beginnt sofort eine informelle 10-Tage-Frist zu laufen. Wer sich äussern will, muss innert dieser Frist handeln (Stellungnahme einreichen oder Fristansetzung beantragen) — wer zuwartet, verliert sein Replikrecht endgültig. Eine Rüge verfängt nur, wenn die Partei aufzeigt, welche entscheidwesentlichen Punkte sie noch hätte einbringen wollen. Im summarischen Massnahmeverfahren besteht mangels neuer Tatsachen kein Anspruch auf einen zweiten Schriftenwechsel.
+> **Merksatz.** Geht eine Eingabe der Gegenseite «zur Kenntnisnahme» ein, beginnt sofort eine informelle 10-Tage-Frist zu laufen. Für den Nachweis der Zustellung und des Empfangsdatums trägt die Behörde die Beweislast; versendet sie per einfachem Brief (insbesondere ins Ausland) ohne Zustellnachweis, ist im Streitfall auf das von der Partei angegebene spätere Empfangsdatum abzustellen. Wer sich äussern will, muss innert der Bedenkzeit handeln (Stellungnahme einreichen oder Fristansetzung beantragen) — wer zuwartet, verliert sein Replikrecht endgültig. Eine Rüge verfängt nur, wenn die Partei aufzeigt, welche entscheidwesentlichen Punkte sie noch hätte einbringen wollen. Im summarischen Massnahmeverfahren besteht mangels neuer Tatsachen kein Anspruch auf einen zweiten Schriftenwechsel.
 
 ---
 

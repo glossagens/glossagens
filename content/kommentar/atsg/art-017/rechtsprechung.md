@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 17 ATSG — Revision der Invalidenrente und anderer Dauerleistungen"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-11-17
-description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 17 ATSG: Rentenrevision, zeitliche Vergleichsbasis, Revisionsgründe, zweistufige Prüfung und Selbsteingliederung."
+lastmod: 2026-12-01
+description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 17 ATSG: Rentenrevision, zeitliche Vergleichsbasis, Revisionsgründe, Verlaufsgutachten, zweistufige Prüfung und Selbsteingliederung."
 tags: ["Rechtsprechung", "ATSG", "Rentenrevision", "Invalidenversicherung", "Dauerleistungen"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Ergänzung um BGer 8C_253/2026 vom 19. November 2026 (publiziert am 01.12.2026): Anforderungen an ein psychiatrisches Verlaufsgutachten im Revisionsverfahren (Längsschnittverlauf statt isolierter Querschnittsbeurteilung) sowie konkrete Indizien gegen die Zuverlässigkeit bei positivem Drogenscreening und fehlenden Verlaufsberichten; entscheidsuche__search_by_case_number lieferte total: 0, daher Volltext via swiss-caselaw__get_decision (full_text: true) abgerufen und Rückfall-URL auf mcp.opencaselaw.ch verwendet; Kernaussage und Pinpoints (E. 5.1, 5.2.1–5.2.3, 5.3) gegen den wörtlichen Entscheidtext geprüft; kein audit.py, kein git commit/push."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -45,6 +49,14 @@ Zurück zum Kommentar: [Art. 17 ATSG — Revision der Invalidenrente und anderer
 ---
 
 ## II. Weitere Entscheide
+
+### [BGer 8C_253/2026 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026) — Anforderungen an ein psychiatrisches Verlaufsgutachten (Längsschnittverlauf) und Zuverlässigkeitsindizien bei Substanzgebrauch
+- **Thema**: Beweiswert eines Verlaufsgutachtens nach Art. 44 ATSG bei der Rentenrevision (Art. 17 Abs. 1 ATSG); isolierte Querschnittsbeurteilung im Explorationszeitpunkt vs. Längsschnittverlauf; konkrete Indizien gegen die Zuverlässigkeit bei positivem Drogenscreening und fehlenden Verlaufsberichten
+- **Sachverhalt**: Dem 1976 geborenen Versicherten sprach die IV-Stelle mit Verfügung vom 7. September 2022 gestützt auf ein bidisziplinäres Gutachten vom 15. November 2021 rückwirkend eine abgestufte Invalidenrente zu (ab 1. März 2020 eine Viertelsrente bei einem IV-Grad von 42 %). In einem im Juli 2024 eingeleiteten Revisionsverfahren veranlasste sie eine bidisziplinäre Verlaufsbegutachtung vom 8. Mai 2025. Gestützt darauf ging sie ab der psychiatrischen Exploration vom 9. April 2025 von einer Remission der depressiven Störung ohne Diagnosen mit Auswirkung auf die Arbeitsfähigkeit sowie einer 100%igen Arbeitsfähigkeit in angepasster Tätigkeit aus und hob die Viertelsrente per Ende August 2025 auf (IV-Grad 18 %). Das kantonale Gericht wies die Beschwerde ab und liess ein am 9./10. April 2025 positiv ausgefallenes Drogenscreening (Kokain und Cannabinoide) unter Hinweis auf die Schadenminderungspflicht unberücksichtigt. Das Bundesgericht hiess die Beschwerde teilweise gut und wies die Sache zu weiteren Abklärungen und neuer Begutachtung an die IV-Stelle zurück.
+- **Kernaussage**: (1) Der Beweiswert eines zwecks Rentenrevision erstellten Gutachtens hängt wesentlich davon ab, ob es sich ausreichend auf das Beweisthema — erhebliche Änderungen des Sachverhalts — bezieht; einer für sich allein vollständigen, nachvollziehbaren und schlüssigen medizinischen Beurteilung, die bei erstmaliger Rentenprüfung beweisend wäre, fehlt in der Regel der erforderliche Beweiswert, wenn sie sich nicht hinreichend darüber ausspricht, inwiefern eine effektive Veränderung des Gesundheitszustands stattgefunden hat (E. 5.1). (2) Bei nach wie vor unbestritten grundlegender Diagnose einer rezidivierenden depressiven Störung genügt es den beweismässigen Anforderungen an die Feststellung einer dauerhaft und erheblich veränderten Befundlage nicht, wenn der psychiatrische Verlaufsgutachter angesichts eines bekannten positiven Drogenscreenings (Cannabinoide und Kokain) und mangels aussagekräftiger Berichte des behandelnden Psychiaters über den Verlauf zwischen Referenz- und Revisionsbegutachtung ohne Rücksprache mit Letzterem einzig eine isolierte Beurteilung für den Explorationszeitpunkt («gegenwärtig vollständig remittiert») abgibt; dieser kommt hinsichtlich der Dauerhaftigkeit der Verbesserung im Längsschnittverlauf keine über den Untersuchungszeitpunkt hinaus reichende Aussagekraft zu (E. 5.2.2, 5.2.3). (3) Sprechen konkrete Indizien gegen die Zuverlässigkeit des Verlaufsgutachtens (keine Feststellungen zu den konkreten Auswirkungen des positiven Drogenscreenings auf die Exploration, fehlende Klärung des Widerspruchs zur vierjährigen psychiatrischen Krankengeschichte ohne Hinweise auf Kokainkonsum, unterbliebenes Mahn- und Bedenkzeitverfahren, fehlende Verlaufsberichte behandelnder Ärzte und der Psychiatriespitex), verletzt das Abstellen darauf Bundesrecht; einzuholen sind aussagekräftige Verlaufsberichte sowie — nach Mahn- und Bedenkzeitverfahren hinsichtlich des Verzichts auf Substanzgebrauch — ein neues psychiatrisches Gutachten nach Art. 44 ATSG zum konkreten Verlauf des funktionellen Leistungsvermögens und der Arbeitsfähigkeit seit der Referenzbegutachtung (E. 5.2.1, 5.3).
+- **Einschlägig für**: Art. 17 Abs. 1 ATSG; Art. 43 Abs. 1 ATSG; Art. 44 ATSG; Art. 61 lit. c ATSG
+
+---
 
 ### [BGer 8C_730/2025 vom 30. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_730_2025) — Befundänderung nach 20-jähriger psychischer Berentung, Selbsteingliederung und Verwertbarkeit bei vorgerücktem Alter
 - **Thema**: Zweistufige Rentenrevision nach Art. 17 Abs. 1 ATSG (aF); Wegfall psychischer Störungen vs. bloss abweichende Beurteilung; Beweislosigkeit der Ausgangslage; Selbsteingliederungspflicht ([BGE 145 V 209](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-145-V-209_2019.html)) und Verwertbarkeit der Restarbeitsfähigkeit bei knapp 60-jährigem Versicherten

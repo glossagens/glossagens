@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 29 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-11-13
-description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), Beschleunigungsgebot, unbedingtes Replikrecht und Massnahmeverfahren (BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch und unentgeltliche Rechtspflege."
+lastmod: 2026-12-01
+description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch und unentgeltliche Rechtspflege."
 tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "Wiedererwägung", "unentgeltliche Rechtspflege", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Aufnahme von BGer 5A_527/2026 vom 10. November 2026 (publiziert 01.12.2026) in Abschnitt II (Weitere Entscheide): Verletzung des Replikrechts (Art. 29 Abs. 2 BV) durch Entscheidfällung vor Eintreffen einer per einfachem Brief ins Ausland versandten Vernehmlassung; behördliche Beweislast für Zustellung und Abstellen auf das angegebene Empfangsdatum mangels Einschreiben. Volltext via swiss-caselaw__get_decision abgerufen (entscheidsuche.ch ohne Treffer, Rückfall-URL verwendet); Kernaussage und Pinpoints (E. 3.1.1, 3.1.2, 3.2) gegen den französischen Originaltext geprüft."
   - date: 2026-11-13
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -238,6 +242,14 @@ revisions:
 
 ---
 
+#### [BGer 5A_527/2026 vom 10. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)
+- **Thema**: Unbedingtes Replikrecht und Zustellungsnachweis bei einfachem Brief ins Ausland (SchKG-Beschwerdeverfahren)
+- **Kernaussage**: Das aus Art. 29 Abs. 2 BV fliessende unbedingte Replikrecht gilt auch im Beschwerdeverfahren nach Art. 17 SchKG und setzt voraus, dass die Instanz zwischen Zustellung der Vernehmlassung und Entscheidfällung hinreichend Zeit zur Stellungnahme belässt (E. 3.1.1). Die Behörde trägt die Beweislast für die erfolgte Zustellung sowie deren Datum und hat bei Bestreitung die Folgen der Beweislosigkeit zu tragen (E. 3.1.2). Versendet die kantonale Aufsichtsbehörde die Vernehmlassung des Betreibungsamts per einfachem Brief (A-Post) ins Ausland (U.________) und fällt ihren Nichteintretensentscheid noch bevor die Sendung bei der Adressatin eintrifft, verletzt sie Art. 29 Abs. 2 BV; mangels einer einen früheren Zustellnachweis ermöglichenden Versandart (z.B. Einschreiben) ist auf das von der Partei angegebene spätere Empfangsdatum abzustellen, wobei die nachgereichte Replik hier sachdienlich und die Gehörswahrung kein Selbstzweck war (E. 3.2).
+- **Einschlägig für**: Art. 29 Abs. 2 BV; Replikrecht; Zustellungsnachweis; Beweislast der Behörde; einfacher Brief ins Ausland; Art. 17 SchKG
+- **Relevante Erwägungen**: E. 3.1.1, E. 3.1.2 und E. 3.2
+
+---
+
 #### [BVGer A-3785/2025 vom 30. September 2026](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-3785-2025_2026-09-30.pdf)
 - **Thema**: Rechtliches Gehör und Überraschungsverbot vor fristloser Kündigung im öffentlich-rechtlichen Dienstverhältnis
 - **Kernaussage**: Der verfassungsrechtliche Anspruch auf rechtliches Gehör nach Art. 29 Abs. 2 BV i.V.m. Art. 30 Abs. 1 VwVG verlangt, dass dem Angestellten vor dem Erlass einer fristlosen Kündigung die konkreten Vorwürfe eröffnet werden und ihm Gelegenheit geboten wird, sich dazu zu äussern. Eine fristlose Auflösung des öffentlich-rechtlichen Arbeitsverhältnisses ohne vorgängige Anhörung stellt eine schwerwiegende Verletzung des Gehörsanspruchs dar.
@@ -257,4 +269,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 20. Oktober 2026*
+*Letzte Aktualisierung: 1. Dezember 2026*

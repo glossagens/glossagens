@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 13 EMRK — Recht auf wirksame Beschwerde"
 weight: 99
 date: 2026-06-06
-lastmod: 2026-08-16
+lastmod: 2026-12-01
 description: "Übersicht der massgeblichen Entscheide zu Art. 13 EMRK: wirksame Beschwerde, arguable claim, nationale Rechtsbehelfe"
 tags: ["Rechtsprechung", "EMRK", "Beschwerde", "wirksamer Rechtsbehelf", "Konventionsbeschwerde"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Neuaufnahme von BGer 5A_695/2026 vom 12. Oktober 2026 (Fünferbesetzung, zur Publikation vorgesehen) zu superprovisorischen Massnahmen gegen periodisch erscheinende Medien und Art. 13 EMRK i.V.m. Art. 10 EMRK; Prüfweg: entscheidsuche.ch ohne Treffer (total: 0), Volltext und E. 3.2–3.4 via swiss-caselaw__get_decision / get_erwaegung im französischen Original geprüft, Rückfall-URL gesetzt, kein audit.py."
   - date: 2026-08-16
     by: "Claude Code"
     model: "claude-sonnet-5"
@@ -14,7 +18,16 @@ revisions:
 
 Zurück zum Kommentar: [Art. 13 EMRK — Recht auf wirksame Beschwerde](./)
 
-## I. Leitentscheide (BGE)
+## I. Leitentscheide (BGE und zur Publikation vorgesehene Urteile)
+
+### [BGer 5A_695/2026 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_695_2026), E. 3.2–3.4 (Fünferbesetzung, zur Publikation vorgesehen)
+- **Thema**: Superprovisorisches Publikationsverbot gegen Medien, Art. 13 i.V.m. Art. 10 EMRK
+- **Sachverhalt**: Das erstinstanzliche Genfer Gericht untersagte Medienbeteiligten (A.________ SA, B.________ und C.________) im Rahmen eines Persönlichkeitsschutzverfahrens (Art. 28 ZGB, Art. 266 lit. a ZPO) mittels superprovisorischer Verfügung vom 29. Mai 2026, die gesuchstellende Gesellschaft zu nennen oder identifizierende Angaben zu veröffentlichen. Die Chambre civile der Genfer Cour de justice erklärte die dagegen erhobene kantonale Beschwerde für unzulässig.
+- **Kernaussage**: Art. 13 EMRK (i.V.m. Art. 10 EMRK) verlangt kein selbständiges, isoliertes Rechtsmittel gegen superprovisorische Massnahmen nach Art. 265 Abs. 1 ZPO — auch dann nicht, wenn sie ein Publikationsverbot gegenüber periodisch erscheinenden Medien betreffen (Art. 266 ZPO). Bei einer Gesamtbetrachtung der innerstaatlichen Rechtsbehelfe wird das Recht auf eine wirksame Beschwerde durch das anschliessende ordentliche vorsorgliche Massnahmeverfahren (Art. 265 Abs. 2 ZPO) mit umfassender, kontradiktorischer Prüfung und durch die Möglichkeit gewährleistet, den vorsorglichen Massnahmeentscheid an eine unabhängige kantonale Rechtsmittelinstanz weiterzuziehen; einer allfälligen Verfahrensverzögerung ist mit der Rechtsverweigerungs- oder Rechtsverzögerungsbeschwerde (Art. 319 lit. c, Art. 321 Abs. 4 und Art. 327 Abs. 4 ZPO) zu begegnen.
+- **Einschlägig für**: Abs. 1 (Wirksamkeit der Beschwerde, akzessorischer Charakter), Abschnitt II (einstweiliger Rechtsschutz), Art. 10 EMRK
+- **Zitate**: Leitentscheid (zur Publikation vorgesehen)
+
+---
 
 ### [BGE 126 II 377](https://mcp.opencaselaw.ch/entscheid/bge_BGE_126_II_377), E. 8
 - **Thema**: Art. 13 EMRK und Aufenthaltsrecht
@@ -121,4 +134,4 @@ Zurück zum Kommentar: [Art. 13 EMRK — Recht auf wirksame Beschwerde](./)
 
 ---
 
-*Letzte Aktualisierung: 2026-06-06*
+*Letzte Aktualisierung: 2026-12-01*

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 93 BGG"
 weight: 99
 date: 2026-07-09
-lastmod: 2026-09-08
+lastmod: 2026-12-01
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 93 BGG – Vor- und Zwischenentscheide, nicht wieder gutzumachender Nachteil (lit. a), Verfahrensökonomie (lit. b)"
 tags: ["Rechtsprechung", "BGG", "Zwischenentscheid", "nicht wieder gutzumachender Nachteil", "Verfahrensökonomie"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Ergänzung um BGer 1C_554/2026 vom 23. Oktober 2026 (aufschiebend bedingt erteilte Baubewilligung im ISOS-Bereich als Zwischenentscheid; kein nicht wieder gutzumachender Nachteil für Nachbarn). Volltext über swiss-caselaw__get_decision und Link über entscheidsuche__search_by_case_number verifiziert."
   - date: 2026-09-08
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -178,6 +182,12 @@ revisions:
 - **Kernaussage**: Bei fortdauerndem Freiheitsentzug gilt ein besonders strenges Beschleunigungsgebot; eine monatelange Verfahrenssistierung begründet regelmässig einen nicht wieder gutzumachenden Nachteil (E. 1.3).
 - **Einschlägig für**: Abs. 1 lit. a (Haftsachen / Sistierung)
 
+### [BGer 1C_554/2026 vom 23. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-554-2026_2026-10-23.html)
+- **Thema**: Aufschiebend bedingt erteilte Baubewilligung mit Nebenbestimmungen (ISOS-Bereich); Zwischenentscheid und fehlender Nachteil für Nachbarn
+- **Sachverhalt**: Der Gemeinderat Biberstein (AG) erteilte eine Baubewilligung für ein Bauvorhaben in einer Umgebungszone des ISOS (mit Bezug zur «Alten Trotte») unter Nebenbestimmungen, wonach vor Baubeginn Projektüberarbeitungen (Terrain-, Umgebungs-, Fassaden- und Dachgestaltung) sowie ein umfassendes Material- und Farbkonzept genehmigt werden müssen. Die einwendenden Nachbarn fochten das bestätigende Urteil des kantonalen Verwaltungsgerichts beim Bundesgericht an.
+- **Kernaussage**: In Bestätigung von BGE 150 II 566 (E. 2.2.2) und BGE 149 II 170 (E. 1.6 ff.) qualifiziert das Bundesgericht eine aufschiebend bedingt erteilte Baubewilligung als Zwischenentscheid nach Art. 93 BGG, wenn bei der Umsetzung von Nebenbestimmungen mit zusätzlichen Genehmigungen ein Spielraum verbleibt und noch nicht gebaut werden darf (E. 3). Den Nachbarn erwächst kein nicht wieder gutzumachender Nachteil nach Art. 93 Abs. 1 lit. a BGG, da sie ins weitere Bewilligungsverfahren einzubeziehen sind, ihnen die noch ausstehenden Bewilligungen eröffnet werden müssen und sie das verwaltungsgerichtliche Urteil nach Genehmigung der nachzureichenden Unterlagen (bzw. bei Beanstandung der nachträglichen Bewilligungen auf dem kantonalen Rechtsweg) anfechten können (E. 4, mit Verweis auf BGE 150 II 566 E. 2.7.2). Auch die Voraussetzungen von Art. 93 Abs. 1 lit. b BGG sind mangels deutlich überdurchschnittlichen Beweisaufwands nicht erfüllt (E. 4).
+- **Einschlägig für**: Abs. 1 (Baurecht / Nebenbestimmungen), Abs. 1 lit. a und lit. b
+
 ---
 
 ## III. Kantonale Entscheide
@@ -202,4 +212,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 8. September 2026*
+*Letzte Aktualisierung: 1. Dezember 2026*

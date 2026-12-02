@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 AIG"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-11-06
+lastmod: 2026-12-01
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und kantonaler Urteile zu Art. 50 AIG (Nachaufenthaltsrecht, Dreijahresfrist, häusliche Gewalt und nachehelicher Härtefall)."
 tags: ["Rechtsprechung", "Aufenthaltsbewilligung", "AIG", "Nachaufenthaltsrecht", "häusliche Gewalt", "Härtefall"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_738/2025 vom 5. November 2026 (publiziert am 1. Dezember 2026): Widerruf der Aufenthaltsbewilligungen EU/EFTA bei inhaltsleerer Ehe unabhängig vom Vorliegen einer anfänglichen Scheinehe (E. 4.1 f.), Ausschluss von Stiefkindern aus Art. 3 Abs. 6 Anhang I FZA (E. 5.1 f.) sowie Verneinung eines Härtefalls nach Art. 50 Abs. 1 lit. b AIG bzw. Art. 8 EMRK (E. 6.1–6.5). Volltext und alle Pinpoints via swiss-caselaw__get_decision gegen den deutschen Originaltext geprüft (D.1); entscheidsuche ohne Treffer für 2C_738/2025, daher Rückfall-URL."
   - date: 2026-11-06
     by: "Antigravity Agent"
     model: "Gemini 3.8 Flash"
@@ -151,6 +155,13 @@ revisions:
 - **Einschlägig für**: Abs. 1 lit. a (Integrationskriterien, wirtschaftliche Selbsterhaltungsfähigkeit); Abs. 1 lit. b und Art. 8 EMRK.
 - **Link**: [BGer 2C_287/2026](https://mcp.opencaselaw.ch/entscheid/2C_287/2026)
 
+### [BGer 2C_738/2025 vom 5. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_738_2025) E. 4.1–4.2, E. 5.1–5.2 und E. 6.1–6.5
+- **Thema**: Widerruf von Aufenthaltsbewilligungen EU/EFTA bei inhaltsleerer Ehe unabhängig von anfänglicher Scheinehe (Art. 3 Abs. 1 Anhang I FZA), kein eigenständiges Ausbildungs-Aufenthaltsrecht für Stiefkinder (Art. 3 Abs. 6 Anhang I FZA) und restriktive Praxis zum nachehelichen Härtefall (Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. c AIG) sowie Art. 8 EMRK.
+- **Sachverhalt**: Eine nordmazedonische Staatsangehörige (geb. 1978), die von 1993 bis 2007 mit Niederlassungsbewilligung in der Schweiz gelebt hatte (deren reservierte Bewilligung Ende 2007 jedoch erlosch), heiratete 2019 in Österreich einen österreichischen Staatsangehörigen. Im November 2020 reiste dieser zu Erwerbszwecken mit ihr und ihren beiden Töchtern (geb. 2002 und 2007) in die Schweiz ein; im März 2021 erhielten die Ehefrau und die Töchter Aufenthaltsbewilligungen EU/EFTA im Familiennachzug. Seit Februar 2023 lebten die Ehefrau und ihre jüngere Tochter vom Ehemann bzw. Stiefvater getrennt; am 17. April 2023 teilte dieser dem Migrationsamt des Kantons St. Gallen per E-Mail die Trennung und Scheidungsabsicht mit. Im August 2024 widerrief das Migrationsamt die Aufenthaltsbewilligungen EU/EFTA der Ehefrau und der jüngeren Tochter.
+- **Kernaussage**: Im Anwendungsbereich von Art. 3 Abs. 1 Anhang I FZA entfällt der abgeleitete Aufenthaltsanspruch, sobald die Ehe endgültig inhaltsleer geworden ist — hier durch dauerhafte Trennung, Erlöschen des Ehewillens aufseiten des EU-Ehepartners und fehlenden Kontakt —, unabhängig davon, ob initial eine rechtsmissbräuchliche Scheinehe vorlag (E. 4.1 f.). Zwar fallen Stiefkinder während intakter Ehe als Familienangehörige unter Art. 3 Abs. 1 und Abs. 2 lit. a Anhang I FZA, doch ist das eigenständige Aufenthaltsrecht zum Ausbildungsabschluss gemäss Art. 3 Abs. 6 Anhang I FZA nach seinem klaren Wortlaut auf Kinder eines Staatsangehörigen einer Vertragspartei beschränkt und steht einer drittstaatsangehörigen Stieftochter nicht zu (E. 5.1 f.). Zudem vermögen weder die Erwerbstätigkeit der Mutter und die Berufslehre der Tochter für sich allein einen Härtefall nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. c AIG zu begründen, noch ist ein länger zurückliegender, unterbrochener Voraufenthalt (1993–2007) auf die Zehnjahresfrist von Art. 8 Ziff. 1 EMRK anrechenbar (E. 6.1–6.4).
+- **Einschlägig für**: Abs. 1 (Verhältnis zum FZA / Erlöschen des abgeleiteten Aufenthaltsanspruchs); Abs. 1 lit. b i.V.m. Abs. 2 lit. c (nachehelicher Härtefall und Wiedereingliederung); Art. 8 EMRK.
+- **Link**: [BGer 2C_738/2025 vom 5. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_738_2025)
+
 ---
 
-*Stand der Rechtsprechung: 6. November 2026*
+*Stand der Rechtsprechung: 1. Dezember 2026*

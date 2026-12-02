@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 21 ATSG"
 weight: 99
 date: 2026-11-09
-lastmod: 2026-11-09
+lastmod: 2026-12-01
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und ausgewählter kantonaler Gerichtsurteile zu Art. 21 ATSG: Leistungskürzung und -verweigerung, Schadenminderungspflicht, Mahn- und Bedenkzeitverfahren sowie Rentensistierung im Freiheitsentzug."
 tags: ["Rechtsprechung", "ATSG", "Leistungskürzung", "Leistungsverweigerung", "Schadenminderungspflicht", "Mahnverfahren", "Strafvollzug", "Untersuchungshaft", "Sistierung"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Ergänzung um BGer 8C_253/2026 vom 19. November 2026 unter Abschnitt II; Volltext über swiss-caselaw__get_decision abgerufen (entscheidsuche lieferte keinen Treffer, Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026 verwendet), Sachverhalt und Kernaussage gegen E. 4.1, E. 5.2.1 und E. 5.3 im wörtlichen Text geprüft; kein Audit-Lauf."
   - date: 2026-11-09
     by: "Antigravity Agent"
     model: "Gemini 3.8 Flash"
@@ -64,6 +68,13 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Mahn- und Bedenkzeitverfahren bei bekanntem Substanzgebrauch vor Verlaufsbegutachtung (Abs. 4)
+* **Entscheid**: [BGer 8C_253/2026 vom 19. November 2026 E. 5.2.1 und E. 5.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)
+* **Sachverhalt**: Einem Bezüger einer IV-Viertelsrente sollte diese nach einer von Amtes wegen eingeleiteten Revision aufgehoben werden. Obwohl der THC- und Kokainkonsum bereits seit dem früheren Gutachten von November 2021 bekannt war und die RAD-Psychiaterin vor der Verlaufsbegutachtung ein Drogenscreening empfohlen hatte, führte die IV-Stelle kein Mahn- und Bedenkzeitverfahren durch. Bei der psychiatrischen Exploration fiel die Urinprobe positiv auf Cannabinoide und Kokain aus; der Gutachter wies im Teilgutachten auf mögliche akute Leistungsbeeinträchtigungen hin, ohne deren konkrete Auswirkungen auf die Untersuchung zu beurteilen. Das kantonale Gericht schützte die Rentenaufhebung mit dem Hinweis auf die zumutbare Schadenminderungspflicht.
+* **Kernaussage**: War der Drogenkonsum vor der Verlaufsbegutachtung bereits bekannt und wurde gleichwohl kein Mahn- und Bedenkzeitverfahren durchgeführt, fehlt es zusammen mit unvollständigen fachärztlichen Verlaufsberichten an einer zuverlässigen Beweisgrundlage für die Rentenaufhebung. Das Bundesgericht hob die Verfügung und das kantonale Urteil auf und wies die IV-Stelle an, nach Einholung ergänzender medizinischer Auskünfte ein Mahn- und Bedenkzeitverfahren hinsichtlich des Verzichts auf den Substanzgebrauch durchzuführen, bevor ein neues psychiatrisches Gutachten nach Art. 44 ATSG eingeholt wird.
+
+---
 
 ### Zwingendes Mahn- und Bedenkzeitverfahren vor Leistungseinstellung (Abs. 4)
 * **Entscheid**: [BGer 8C_106/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-106-2023_2023-10-20.html) (Urteil vom 20. Oktober 2023)

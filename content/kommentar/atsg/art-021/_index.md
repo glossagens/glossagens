@@ -2,10 +2,14 @@
 title: "Art. 21 ATSG — Kürzung und Verweigerung von Leistungen"
 weight: 21
 date: 2026-11-09
-lastmod: 2026-11-09
+lastmod: 2026-12-01
 description: "Praxiskommentar zu Art. 21 ATSG: Kürzung und Verweigerung von Geldleistungen bei vorsätzlicher Herbeiführung oder Verbrechen/Vergehen (Abs. 1), Ausschluss der Sippenhaftung für Angehörige (Abs. 2), Angehörigenprivileg und Hälftekürzung (Abs. 3), Schadenminderungspflicht und formstrenges Mahn- und Bedenkzeitverfahren (Abs. 4) sowie Sistierung bei Straf- und Massnahmenvollzug (Abs. 5) samt richterlicher Ausdehnung auf Untersuchungshaft und Neuregelung bei Vollzugsentzug — mit Judikaturdivergenzen, Kritik der Lehre und kantonaler Gerichtspraxis."
 tags: ["ATSG", "Leistungskürzung", "Leistungsverweigerung", "Vorsatz", "Verbrechen", "Vergehen", "Angehörigenprivileg", "Schadenminderungspflicht", "Mahn- und Bedenkzeitverfahren", "Strafvollzug", "Massnahmenvollzug", "Untersuchungshaft", "Sistierung", "Sippenhaftungsverbot"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Ergänzung um BGer 8C_253/2026 vom 19. November 2026 zu Art. 21 Abs. 4 ATSG (Mahn- und Bedenkzeitverfahren hinsichtlich des Verzichts auf Substanzgebrauch bei bekanntem Drogenkonsum vor einer Verlaufsbegutachtung); Volltext über swiss-caselaw__get_decision abgerufen (entscheidsuche lieferte keinen Treffer, Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026 verwendet), alle Behauptungen und Pinpoints (E. 4.1, E. 5.2.1, E. 5.2.2–5.2.3, E. 5.3) gegen den wörtlichen Erwägungstext geprüft; kein Audit-Lauf."
   - date: 2026-11-09
     by: "Antigravity Agent"
     model: "Gemini 3.8 Flash"
@@ -173,6 +177,8 @@ Mit [BGE 145 V 215](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-145-V-2
 
 > «Ist der versicherten Person eine Entzugs- oder Entwöhnungsbehandlung zumutbar, hat sie sich dieser im Rahmen ihrer Schadenminderungspflicht (Art. 21 Abs. 4 ATSG) zu unterziehen. Verweigert sie eine solche Behandlung trotz Mahnung und Bedenkzeit, führt dies zur Leistungsverweigerung.» ([BGE 145 V 215 E. 5.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-145-V-215_2019.html#consideration_5.3)).
 
+Bei bereits bekanntem Drogenkonsum (etwa THC und Kokain aus einer früheren Begutachtung) setzt die Berufung auf die Schadenminderungspflicht im Hinblick auf eine Verlaufsbegutachtung jedoch voraus, dass zuvor ein Mahn- und Bedenkzeitverfahren hinsichtlich des Verzichts auf den Substanzgebrauch durchgeführt wurde ([BGer 8C_253/2026 vom 19. November 2026 E. 5.2.1, E. 5.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)).
+
 ---
 
 ### G. Formstrenges Mahn- und Bedenkzeitverfahren (Abs. 4 Satz 2)
@@ -195,7 +201,12 @@ Diese bundesgerichtliche Konstruktion wird im Schrifttum einhellig kritisiert (*
 - **Das unlösbare Dilemma der versicherten Person**: Hält die versicherte Person eine verlangte medizinische Massnahme für gefährlich oder unzumutbar, kann sie dies gerichtlich nicht vorab klären lassen. Verweigert sie die Behandlung, riskiert sie den sofortigen Verlust ihrer existenzsichernden Rente.
 - **Widerspruch zu kantonalen Gerichten**: Das Sozialversicherungsgericht Zürich vertrat zeitweise die Auffassung, dass die faktische Einleitung eines Mahnverfahrens eine anfechtbare Zwischenverfügung darstellt ([ZH SVG IV.2011.01107](https://entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_IV-2011-01107_2012-02-15.html)), musste sich jedoch der bundesgerichtlichen Doktrin beugen.
 
-> **Leitsatz.** Das Mahn- und Bedenkzeitverfahren nach Art. 21 Abs. 4 ATSG ist Gültigkeitserfordernis jeder Leistungskürzung oder -verweigerung. Eine Mahnung ist verfahrensleitender Natur und keine selbständig anfechtbare Verfügung; Formfehler der Mahnung führen zur Aufhebung der nachfolgenden Kürzungsverfügung.
+#### 4. Zwingendes Mahn- und Bedenkzeitverfahren bei bekanntem Substanzgebrauch vor einer Verlaufsbegutachtung (BGer 8C_253/2026)
+Im Urteil [BGer 8C_253/2026 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026) war bei einem Bezüger einer IV-Viertelsrente bereits seit der ursprünglichen Begutachtung im November 2021 ein THC- und Kokainkonsum bekannt; vor der Verlaufsbegutachtung empfahl zudem eine psychiatrische Fachärztin des RAD ein Drogenscreening, ohne dass vorab ein Mahn- und Bedenkzeitverfahren durchgeführt worden war ([E. 5.2.1](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)). Die Urinprobe anlässlich der psychiatrischen Exploration vom 9. April 2025 fiel positiv auf Cannabinoide und Kokain aus, und der Gutachter wies im Teilgutachten vom 3. Mai 2025 darauf hin, die Substanzwirkungen könnten die Leistungsfähigkeit akut beeinträchtigen, ohne konkrete Auswirkungen auf die Exploration zu klären ([E. 4.1, E. 5.2.1](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)). Das kantonale Gericht schützte die gestützt auf das Verlaufsgutachten verfügte Rentenaufhebung mit dem Hinweis, der Substanzkonsum habe mit Blick auf die zumutbare Schadenminderungspflicht unberücksichtigt zu bleiben ([E. 4.1](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)).
+
+Das Bundesgericht verneinte zusammen mit dem Mangel fehlender aktueller Verlaufsberichte der behandelnden Ärzte die Beweiskraft des Verlaufsgutachtens ([E. 5.2.1–5.2.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)). Es hob die Rentenaufhebung auf und wies die Sache an die IV-Stelle zurück: Nach Einholung ergänzender Verlaufsberichte hat diese «nach Durchführung des Mahn- und Bedenkzeitverfahrens hinsichtlich des Verzichts auf den Substanzgebrauch ein neues psychiatrisches Gutachten nach Art. 44 ATSG einzuholen» ([E. 5.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)). Ohne vorgängiges Mahn- und Bedenkzeitverfahren darf somit bei bereits bekanntem Drogenkonsum nicht gestützt auf die Schadenminderungspflicht über allfällige Substanzwirkungen während einer Begutachtung hinweggegangen werden.
+
+> **Leitsatz.** Das Mahn- und Bedenkzeitverfahren nach Art. 21 Abs. 4 ATSG ist Gültigkeitserfordernis jeder Leistungskürzung oder -verweigerung. Eine Mahnung ist verfahrensleitender Natur und keine selbständig anfechtbare Verfügung; Formfehler der Mahnung führen zur Aufhebung der nachfolgenden Kürzungsverfügung. Auch bei bereits bekanntem Drogenkonsum vor einer medizinischen Begutachtung kann ein positives Drogenscreening nicht unter blosser Berufung auf die Schadenminderungspflicht ohne vorgängiges Mahn- und Bedenkzeitverfahren ausgeblendet werden ([BGer 8C_253/2026 vom 19. November 2026 E. 5.2.1, E. 5.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)).
 
 ---
 
@@ -304,6 +315,7 @@ Nachdem der Bundesgesetzgeber im Rahmen der 5. IV-Revision per 1. Januar 2008 di
 3. **Kinderrenten bei Strafbarkeit des Stammversicherten verteidigen**: Wird die Stammrente des Versicherten wegen einer Straftat oder vorsätzlicher Herbeiführung gekürzt (Art. 21 Abs. 1 ATSG), muss die ungekürzte Weiterauszahlung der Kinderrenten gestützt auf Art. 21 Abs. 2 ATSG eingefordert werden ([BL KG 2015-04-23-sv_1](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_002_2015-04-23-sv_1_2015-04-23.html)).
 4. **Untersuchungshaft unter drei Monaten anfechten**: Sistiert die Durchführungsstelle eine Rente bereits bei einer Untersuchungshaft von unter drei Monaten, ist Beschwerde zu führen: Vor Ablauf von drei Monaten fehlt eine gesetzliche Grundlage für die Sistierung ([BGE 133 V 1 E. 4.2.4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-133-V-1_2007.html#consideration_4.2.4.2)).
 5. **Hälftige Taggeldauszahlung bei Inhaftierung verlangen**: Befindet sich der Versicherte im Strafvollzug und bezieht er Unfalltaggelder, ist für den unterhaltsberechtigten Ehegatten die Auszahlung der hälftigen Leistung nach Art. 21 Abs. 3 und 5 ATSG einzufordern ([BGE 141 V 466](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-466_2015.html#consideration_4.9)).
+6. **Substanzkonsum bei Begutachtungen ohne vorgängige Mahnung rügen**: Wurde bei bereits bekanntem Drogenkonsum vor einer Verlaufsbegutachtung kein Mahn- und Bedenkzeitverfahren hinsichtlich des Verzichts auf den Substanzgebrauch durchgeführt, darf ein positives Drogenscreening anlässlich der Exploration nicht unter blossem Verweis auf die Schadenminderungspflicht zulasten der versicherten Person unberücksichtigt bleiben ([BGer 8C_253/2026 vom 19. November 2026 E. 5.2.1, E. 5.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)).
 
 ### Für Versicherungsträger und IV-Stellen
 
@@ -311,6 +323,7 @@ Nachdem der Bundesgesetzgeber im Rahmen der 5. IV-Revision per 1. Januar 2008 di
 2. **Strikte Trennung von Untersuchungshaft und Vollzug**: Im Strafvollzug ist die Rente ab Vollzugsantritt zu sistieren; bei Untersuchungshaft darf die Auszahlung erst nach drei Monaten eingestellt werden ([BGE 133 V 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-133-V-1_2007.html#consideration_4.2.4.2)).
 3. **Zustellungsadressat bei Vertretung**: Liegt eine Vollmacht in den Akten, muss die Mahnung zwingend an die Rechtsvertretung zugestellt werden; eine persönliche Zustellung an den Versicherten hemmt keine Fristen ([ZH SVG IV.2009.00393](https://entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_IV-2009-00393_2009-08-23.html)).
 4. **Keine Sanktionierung invasiver Eingriffe**: Operationen unter Narkose oder EKT dürfen niemals unter Androhung einer Rentenkürzung angeordnet werden (Art. 21 Abs. 4 Satz 3 ATSG).
+5. **Mahn- und Bedenkzeitverfahren vor Begutachtung bei bekanntem Substanzkonsum**: Bestehen vor einer Verlaufsbegutachtung bereits Kenntnisse über einen Drogenkonsum (oder empfiehlt der RAD vor der Exploration ein Drogenscreening), ist vor einer neuen psychiatrischen Begutachtung nach Art. 44 ATSG ein Mahn- und Bedenkzeitverfahren hinsichtlich des Verzichts auf den Substanzgebrauch durchzuführen ([BGer 8C_253/2026 vom 19. November 2026 E. 5.2.1, E. 5.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026)).
 
 ### Für Strafvollzugsbehörden
 

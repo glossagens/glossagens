@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 122 StPO"
 weight: 99
 date: 2026-08-03
-lastmod: 2026-09-11
-description: "Übersicht der Rechtsprechung zu Art. 122 StPO (Zivilklage im Adhäsionsverfahren, Ausschluss von Vertrags- und Staatshaftung, Rechtshängigkeit, Bestreitungslast und Vorrang des Schweigerechts)."
+lastmod: 2026-12-01
+description: "Übersicht der Rechtsprechung zu Art. 122 StPO (Zivilklage im Adhäsionsverfahren, Ausschluss von Vertrags- und Staatshaftung, Rechtshängigkeit, materielle Rechtskraft, Bestreitungslast und Vorrang des Schweigerechts)."
 tags: ["Rechtsprechung", "StPO", "Zivilklage", "Adhäsionsprozess", "Nemo tenetur"]
+revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Urteil BGer 6B_435/2026 vom 10. November 2026 unter II. Weitere Entscheide ergänzt (Unzulässigkeit der Adhäsionsklage bei rechtskräftigem Ziviltitel über Unterhaltsbeiträge, Abgrenzung zu Art. 73 StGB). Volltext via swiss-caselaw__get_decision (entscheidsuche total: 0), Belegprüfung Teil D.1 gegen französischen Originaltext und Pinpoints E. 2.1.2, 2.4.1–2.4.2, 3.2–3.3 durchgeführt; Hugo-Build geprüft."
 ---
 
 ## I. Leitentscheide
@@ -54,6 +59,12 @@ tags: ["Rechtsprechung", "StPO", "Zivilklage", "Adhäsionsprozess", "Nemo tenetu
 ---
 
 ## II. Weitere Entscheide
+
+### **Unzulässigkeit der Adhäsionsklage bei rechtskräftigem Unterhaltstitel (Art. 217 StGB)**
+* **[BGer 6B_435/2026 vom 10. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_435_2026)**  
+  *Negative materielle Rechtskraft (Art. 59 Abs. 2 lit. e ZPO) nach zweigliedrigem Streitgegenstandsbegriff und Abgrenzung zum deliktischen Schaden nach Art. 73 StGB (E. 2.1.2, 2.4.1–2.4.2, 3.2–3.3).*  
+  *Sachverhalt:* Mit vorsorglicher Massnahme vom 7. Oktober 2013 verpflichtete das Zivilgericht den Ehemann zur Zahlung monatlicher Ehegattenunterhaltsbeiträge von CHF 5'600.–. Zwischen November 2017 und Dezember 2022 häufte dieser Rückstände von CHF 245'200.– an und wurde deswegen der Vernachlässigung von Unterhaltspflichten (Art. 217 Abs. 1 StGB) schuldig gesprochen. Die Ehefrau verlangte im Strafverfahren adhäsionsweise die Zahlung der ausstehenden Unterhaltsbeiträge nebst Zins sowie eventualiter die Anordnung und Zusprechung einer Ersatzforderung von CHF 245'200.– nach Art. 71 und Art. 73 StGB. Die Genfer Gerichte traten auf die Zivilklage nicht ein und wiesen das Begehren nach Art. 73 StGB ab.  
+  *Kernaussage:* Das Bundesgericht wies die Beschwerde ab: Eine Adhäsionsklage setzt zur Vermeidung widersprüchlicher Urteile voraus, dass über die Zivilansprüche weder eine anderweitige Rechtshängigkeit noch ein rechtskräftiger Entscheid vorliegt (Art. 59 Abs. 2 lit. d und e, Art. 64 Abs. 1 lit. a ZPO, Art. 122 Abs. 3 StPO). Die negative Wirkung der materiellen Rechtskraft (Art. 59 Abs. 2 lit. e ZPO) beurteilt sich nach dem zweigliedrigen Streitgegenstandsbegriff anhand der Rechtsbegehren und des zugrunde liegenden Lebenssachverhalts. Da die adhäsionsweise geltend gemachten Unterhaltsbeiträge auf demselben Lebenssachverhalt (Eheband und finanzielle Verhältnisse) beruhen wie der rechtskräftige Zivilentscheid, ist die Adhäsionsklage unzulässig. Zudem liegt im Ausbleiben geschuldeter Unterhaltsbeiträge kein durch die Straftat nach Art. 217 StGB verursachter Schaden im Sinne von Art. 73 StGB, weil der Unterhaltsanspruch auf dem Familienrecht gründet.
 
 ### **Vorrang des Schweigerechts vor ZPO, Bestreitungslast und Schadensbegriff beim Betrug**
 * **[BGer 6B_85/2026 vom 13.8.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-85-2026_2026-08-13.html)**  

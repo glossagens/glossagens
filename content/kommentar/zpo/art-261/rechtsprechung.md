@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 261 ZPO"
 weight: 99
 date: 2026-07-18
-lastmod: 2026-10-06
+lastmod: 2026-12-01
 description: "Übersicht der Rechtsprechung zu Art. 261 ZPO — Vorsorgliche Massnahmen, Glaubhaftmachung, nicht leicht wiedergutzumachender Nachteil, Kasuistik."
 tags: ["Rechtsprechung", "ZPO", "Summarisches Verfahren", "Vorsorgliche Massnahmen", "Kasuistik"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Ergänzung von BGer 5A_695/2026 vom 12. Oktober 2026 (zur Publikation vorgesehen) zur Unanfechtbarkeit superprovisorischer Massnahmen gegen periodisch erscheinende Medien, Vereinbarkeit mit Art. 10 und Art. 13 EMRK sowie Art. 266 lit. a nZPO. Prüfweg: entscheidsuche.ch abgefragt (total: 0), Volltext über swiss-caselaw (opencaselaw) abgerufen und Rückfall-URL verwendet; Kernaussage und Pinpoints gegen den französischen Originaltext geprüft."
   - date: 2026-10-06
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -59,6 +63,14 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts
+
+### [BGer 5A_695/2026 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_695_2026) *(zur Publikation vorgesehen)*
+- **Thema**: Unanfechtbarkeit superprovisorischer Massnahmen gegen periodisch erscheinende Medien (Art. 265, Art. 266 lit. a nZPO) und Vereinbarkeit mit Art. 10 und Art. 13 EMRK
+- **Kernaussage**: Superprovisorische Massnahmen (Art. 265 ZPO) unterliegen grundsätzlich weder auf kantonaler Ebene noch vor Bundesgericht einem selbstständigen Rechtsmittel (Bestätigung von [BGE 140 III 289](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-289_2014.html) E. 1.1 und E. 2.6; E. 1.2.2, E. 3.2.4). Dieser Rechtsmittelausschluss gilt auch für superprovisorische Publikationsverbote gegen periodisch erscheinende Medien und verletzt Art. 13 EMRK i.V.m. Art. 10 EMRK nicht: Das Recht auf eine wirksame Beschwerde ist bei gesamthafter Betrachtung durch die zügige Fortsetzung des kontradiktorischen Massnahmeverfahrens, die anschliessende Anfechtbarkeit des vorsorglichen Massnahmeentscheids vor einer unabhängigen Rechtsmittelinstanz sowie — bei übermässiger Verfahrensdauer — die Rechtsverweigerungs- bzw. Rechtsverzögerungsbeschwerde gewahrt (E. 3.2.1, E. 3.3). Zudem gelten die strengeren Voraussetzungen von Art. 266 ZPO bereits im Stadium des Superprovisoriums; hinsichtlich der per 1. Januar 2025 in Art. 266 lit. a ZPO erfolgten Absenkung der Eingriffsschwelle vom «besonders schweren» zum «schweren» Nachteil behält die Pflicht zur besonderen Zurückhaltung (Vermeidung gerichtlicher Zensur) zwar im Grundsatz ihre Geltung, doch ist die gesetzgeberische Lockerung in der Interessenabwägung zwischen Pressefreiheit und Persönlichkeitsschutz zu berücksichtigen (E. 3.2.2, E. 3.2.3).
+- **Konkreter Sachverhalt**: Das Tribunal de première instance des Kantons Genf untersagte A.________ SA, B.________ und C.________ mittels superprovisorischer Verfügung vom 29. Mai 2026 auf Gesuch von D.________, in irgendeiner Publikation und in welchem Format auch immer den Namen der gesuchstellenden Gesellschaft zu nennen oder auf einer anderen Plattform Elemente zu publizieren, weiterzugeben oder zu verbreiten, die deren Identifikation ermöglichen könnten. Die Chambre civile der Genfer Cour de justice trat auf die kantonale Beschwerde nicht ein. Das Bundesgericht wies die dagegen erhobene Beschwerde in Zivilsachen in Fünferbesetzung ab, soweit es darauf eintrat.
+- **Einschlägig für**: Art. 261 Abs. 1 ZPO, Art. 265 ZPO, Art. 266 lit. a ZPO (Fassung ab 1. Januar 2025), Art. 10 und Art. 13 EMRK, Art. 75 Abs. 1 und Art. 93 Abs. 1 lit. a BGG
+
+---
 
 ### [BGer 4A_491/2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-491-2022_2023-02-21.html) (21. Februar 2023)
 - **Thema**: Beweismass der Glaubhaftmachung und summarische Rechtsprüfung bei UWG-Unterlassungsansprüchen
@@ -147,4 +159,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-10-06*
+*Letzte Aktualisierung: 2026-12-01*

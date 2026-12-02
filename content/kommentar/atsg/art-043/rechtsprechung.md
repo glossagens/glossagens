@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 43 ATSG — Abklärung"
 weight: 99
 date: 2026-07-31
-lastmod: 2026-11-13
+lastmod: 2026-12-01
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 43 ATSG: Amtsermittlungsprinzip, Beweiswürdigung, Mitwirkungspflichten und Mahnverfahren."
 tags: ["Rechtsprechung", "ATSG", "Abklärung", "Amtsermittlungsprinzip", "Mitwirkungspflicht", "Sozialversicherungsrecht"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_253/2026 vom 19. November 2026 zuoberst in Abschnitt II (Konkrete Indizien gegen den Beweiswert eines Verlaufsgutachtens: positives Drogenscreening und fehlende Längsschnittanalyse). Volltext via swiss-caselaw__get_decision (entscheidsuche 0 Treffer, Rückfall-URL) abgerufen; Sachverhalt und Kernaussage gegen die wörtlichen Erwägungen (E. 2.1, 5.1–5.3) geprüft."
   - date: 2026-11-13
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -38,6 +42,11 @@ Zurück zum Kommentar: [Art. 43 ATSG — Abklärung](./)
 ---
 
 ## II. Weitere Entscheide
+
+### Konkrete Indizien gegen den Beweiswert eines Verlaufsgutachtens (Drogenkonsum und fehlende Längsschnittanalyse)
+* **Entscheid**: [BGer 8C_253/2026 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026) (Urteil der IV. öffentlich-rechtlichen Abteilung)
+* **Sachverhalt**: Der Versicherte bezog gestützt auf ein bidisziplinäres Gutachten vom 15. November 2021 rückwirkend eine abgestufte Invalidenrente (ab 1. März 2020 eine Viertelsrente bei einem Invaliditätsgrad von 42 %). Im Rahmen einer im Juli 2024 von Amtes wegen eingeleiteten Revision liess die IV-Stelle Bern ein bidisziplinäres Verlaufsgutachten erstellen (abgeschlossen am 8. Mai 2025) und hob die Viertelsrente mit Verfügung vom 1. Juli 2025 per Ende August 2025 bei einem neu ermittelten Invaliditätsgrad von 18 % auf. Eine am Explorationstag (9. April 2025) entnommene Urinprobe fiel gemäss Laborbefund vom 10. April 2025 positiv auf Cannabinoide und Kokain aus; ein Mahn- und Bedenkzeitverfahren war nicht durchgeführt worden. Zudem lagen dem psychiatrischen Verlaufsgutachter ausser einem rund dreieinhalb Jahre alten Teilgutachten vom 2. November 2021 und einer bezüglich konkreter Diagnosen und Arbeitsfähigkeit nicht aussagekräftigen Krankengeschichte keine aktuellen Verlaufsberichte der behandelnden Ärzte oder der intensiv begleitenden Psychiatriespitex vor. Das Verwaltungsgericht des Kantons Bern wies die Beschwerde ab, soweit es darauf eintrat.
+* **Kernaussage**: Verwaltungsexterne Gutachten nach Art. 44 ATSG geniessen nur solange vollen Beweiswert, als nicht konkrete Indizien gegen deren Zuverlässigkeit sprechen (E. 5.1). Ein für eine Rentenrevision erstattetes Verlaufsgutachten muss sich hinreichend zur effektiven Veränderung des Gesundheitszustands aussprechen; bei einer rezidivierenden depressiven Störung reicht eine isoliert für den Explorationszeitpunkt getroffene Remissionsfeststellung ohne Längsschnittbeurteilung und ohne aktuelle Verlaufsberichte der behandelnden Ärzte und der Psychiatriespitex für den Nachweis einer dauerhaften und erheblichen Befundänderung nicht aus (E. 5.1, 5.2.2, 5.2.3). Ebenso spricht ein positives Drogenscreening (Cannabinoide und Kokain) anlässlich der Exploration gegen die Zuverlässigkeit des Gutachtens, wenn der Sachverständige lediglich abstrakt auf eine mögliche akute Leistungsbeeinträchtigung hinweist, ohne die konkreten Auswirkungen auf den Explorationsbefund und Widersprüche zur Krankengeschichte abzuklären; der Verweis auf die Schadenminderungspflicht ersetzt ein unterbliebenes Mahn- und Bedenkzeitverfahren nicht (E. 5.2.1, 5.3). Das Abstellen auf ein derart mangelhaftes Verlaufsgutachten ohne ergänzende Abklärungen verletzt den Untersuchungsgrundsatz (Art. 43 Abs. 1 und Art. 61 lit. c ATSG) und führt zur Rückweisung zwecks Einholung aussagekräftiger Verlaufsberichte, Durchführung des Mahn- und Bedenkzeitverfahrens hinsichtlich des Substanzverzichts und anschliessender psychiatrischer Neubegutachtung nach Art. 44 ATSG (E. 2.1, 5.3).
 
 ### Untersuchungsgrundsatz bei Neuanmeldung: Pflicht zur Abklärung der Befundentwicklung
 * **Entscheid**: [BGer 8C_623/2025 vom 15. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_623_2025#e-6-1) (Urteil der IV. öffentlich-rechtlichen Abteilung)

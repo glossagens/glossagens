@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 91a SVG"
 weight: 99
 date: 2026-08-08
-lastmod: 2026-11-16
+lastmod: 2026-12-01
 description: "Übersicht der Rechtsprechung zu Art. 91a SVG (Vereitelung von Massnahmen zur Feststellung der Fahrunfähigkeit, Vortests, Unfallbeteiligte, Nachtrunk)."
 tags: ["Rechtsprechung", "SVG", "Vereitelung Blutprobe", "Vortest", "Nachtrunk"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "BGer 6B_507/2026 vom 11.11.2026 (Unfallwahrnehmung anhand objektiver Schadensspuren ohne Gutachten sowie Eventualvorsatz bei nächtlicher Weiterfahrt nach Weinkonsum) unter II. Weitere Entscheide ergänzt; Volltext und Erwägungen (E. 1.3, 3.1, 3.3) via swiss-caselaw geprüft, entscheidsuche ohne Treffer (Rückfall-URL opencaselaw)."
   - date: 2026-11-16
     by: "Antigravity Agent"
     model: "Gemini 4 Hydrogen (Low)"
@@ -45,6 +49,10 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+* **Unfallwahrnehmung anhand objektiver Schadensspuren und Eventualvorsatz bei nächtlicher Weiterfahrt nach Weinkonsum**
+  [BGer 6B_507/2026 vom 11. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_507_2026) (E. 1.3, 3.1, 3.3)
+  Am 2. März 2023 um 23.30 Uhr verlor ein Automobilist auf der Rückfahrt von einem Essen, anlässlich dessen er Wein getrunken hatte, die Herrschaft über sein Fahrzeug und prallte gegen einen metallenen Bushaltestellen-Pfosten, der aus seiner Verankerung gerissen wurde. Trotz erheblicher Fahrzeugschäden mit hervorstehenden Teilen vorne rechts, rötlicher Farbspuren und am Unfallort zurückgebliebener Kunststofftrümmer fuhr er weiter, ohne den Geschädigten oder die Polizei zu benachrichtigen. Das Bundesgericht bestätigte unter Hinweis auf BGE 142 IV 324, dass die unbestrittenen objektiven Schadensspuren nach allgemeiner Lebenserfahrung für die Annahme der Unfallwahrnehmung genügen, ohne dass es eines technischen Gutachtens über die vom Fahrzeuginnenraum aus wahrnehmbaren Eindrücke bedarf (E. 1.3), und schützte angesichts der späten Stunde, des eingeräumten Weinkonsums und der unterlassenen Meldung die Bejahung des Eventualvorsatzes zur Vereitelung einer Alkoholkontrolle nach Art. 91a Abs. 1 SVG (E. 3.1 und 3.3).
 
 * **Eventualvorsatz bei Verlassen des Unfallorts nach Verkehrsunfall mit Drittschaden**
   [BGer 6B_399/2026 vom 12.10.2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_399_2026)

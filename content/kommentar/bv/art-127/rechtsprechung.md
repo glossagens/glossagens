@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 127 BV"
 weight: 99
 date: 2026-11-22
-lastmod: 2026-11-22
+lastmod: 2026-12-01
 description: "Übersicht der Leitentscheide und weiteren Rechtsprechung zu Art. 127 BV – Grundsätze der Besteuerung."
 tags: ["Rechtsprechung", "BV", "Steuerrecht", "Legalitätsprinzip", "Leistungsfähigkeitsprinzip", "Doppelbesteuerung"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Ergänzung um BGer 9C_392/2026 vom 17. November 2026 (sowie die dort bestätigten Leitentscheide BGE 150 II 321 und BGE 151 II 466). BGer 9C_392/2026 wegen fehlendem Treffer auf entscheidsuche.ch über swiss-caselaw (opencaselaw) im Volltext geladen und mit Rückfall-URL verlinkt; BGE 150 II 321 und BGE 151 II 466 über entscheidsuche.ch geladen; Sachverhalte, Kernaussagen und Pinpoints gegen die wörtlichen Erwägungen geprüft (D.1); kein Audit-Lauf."
   - date: 2026-11-22
     by: "Antigravity"
     model: "gemini-4-neon-medium"
@@ -13,6 +17,16 @@ revisions:
 ---
 
 ## I. Leitentscheide
+
+### Ort der tatsächlichen Verwaltung am Wohnsitz des Geschäftsführers und Verdrängung des Sitzkantons
+[BGE 151 II 466 E. 4.1 f., 4.5 und 5.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-151-II-466_2025.html#consideration_4.5.1)
+* **Sachverhalt:** Eine GmbH mit statutarischem Sitz im Kanton Zug bezweckte den Handel mit Soft- und Hardware und hatte einen einzigen, im Kanton St. Gallen wohnhaften Geschäftsführer (dessen ebenfalls dort domizilierte Gesellschaft einzige Gesellschafterin war). Im Zuger Büro zahlte sie Fr. 100.- Jahresmiete; die geschäftsführenden Tätigkeiten erfolgten am Wohnsitz des Geschäftsführers.
+* **Kernaussage:** Der Ort der tatsächlichen Verwaltung liegt dort, wo die wesentlichen Unternehmensentscheide fallen und die laufenden Geschäfte schwergewichtig geführt werden; er verdrängt nach Art. 127 Abs. 3 BV das Besteuerungsrecht des Sitzkantons. Der Wohnsitz des Geschäftsführers bildet zwar keinen eigenständigen subsidiären Anknüpfungspunkt, kann aber im Einzelfall nach der Indizienwürdigung als Ort der tatsächlichen Verwaltung gelten; gelingt der Nachweis nicht, scheidet eine unbeschränkte Steuerpflicht ausserhalb des Sitzkantons aus.
+
+### Beweismass der überwiegenden Wahrscheinlichkeit für die tatsächliche Verwaltung und NFA-Einwand
+[BGE 150 II 321 E. 3.1, 3.6.4 und 4.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-321_2024.html#consideration_3.6.4)
+* **Sachverhalt:** Eine im Kosmetikhandel tätige AG verlegte ihren Sitz 2008 von St. Gallen nach Appenzell Ausserrhoden, wo sie einen Co-Working-Arbeitsplatz für Fr. 300.-/Monat untermietete, während ihre grosszügigen Räumlichkeiten, der Webauftritt und Produktmuster weiterhin in St. Gallen verblieben. Appenzell Ausserrhoden verweigerte die Rückerstattung bereits bezogener Steuern unter Hinweis auf Ausfälle im Nationalen Finanzausgleich (NFA).
+* **Kernaussage:** Aufgrund notorischer Beweisschwierigkeiten gilt für die Bestimmung des Orts der tatsächlichen Verwaltung einer juristischen Person im Sinne einer Beweiserleichterung das Beweismass der überwiegenden Wahrscheinlichkeit, wobei der Gesellschaft der Gegenbeweis offensteht. Verzerrungen im NFA sind kein legitimer Grund, einem nach Art. 127 Abs. 3 BV unzuständigen Kanton das Einbehalten zu Unrecht bezogener Steuern zu gestatten.
 
 ### Überwälzung kommunaler Konzessionsabgaben und Legalitätsprinzip
 [BGE 143 II 283 E. 2.3.5 und 3.4–3.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-143-II-283_2017.html#consideration_3.5)
@@ -72,6 +86,11 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Tatsächliche Verwaltung bei Briefkastendomizil, Mitwirkungspflicht und Veranlagungszuständigkeit nach Art. 22 Abs. 1 StHG
+[BGer 9C_392/2026 vom 17. November 2026 E. 3.3, 4.2–4.3 und 5.1–5.4](https://mcp.opencaselaw.ch/entscheid/bger_9C_392_2026)
+* **Sachverhalt:** Eine 2017 gegründete AG mit statutarischem Sitz in Nidwalden (19-m²-Büro zu Fr. 350.-/Monat, kein Aussenauftritt via Homepage) erzielte ihre Erträge im Wesentlichen aus Wartungsverträgen und Fahrzeugvermietung. Ihre einzigen beiden Verwaltungsräte und Gesellschafter wohnten gemeinsam im Kanton Zürich (mit Unterbruch vom 30. April 2018 bis 29. März 2020), wo auch die von ihnen beherrschte Schwestergesellschaft domiziliert war — die einzige Kundin der AG. Angeforderte Bank- und Kreditkartenbelege über die Aufenthaltsorte der Organe reichte die AG trotz Aufforderung nicht ein.
+* **Kernaussage:** Das Bundesgericht bestätigt die Grundsätze von BGE 150 II 321 und BGE 151 II 466 zum Beweismass der überwiegenden Wahrscheinlichkeit und schützt die Würdigung, wonach sich der Ort der tatsächlichen Verwaltung angesichts der engen wirtschaftlichen Verflechtung mit der einzigen Kundin und verletzter Mitwirkungspflicht am Zürcher Wohnsitz der Organe befand (Nidwaldner Sitz bloss formeller Art). Bei einem periodenübergreifenden Unterbruch (April 2018 bis März 2020) besteht nach Art. 22 Abs. 1 StHG zwar eine unbeschränkte Steuerpflicht für die gesamten Steuerperioden 2017, 2018, 2020 und 2021 (Steuerausscheidung nach Tagen gemäss Art. 22 Abs. 3 StHG), doch liegt die Veranlagungszuständigkeit (Art. 39 Abs. 2 StHG) nur für die Perioden 2017, 2020 und 2021 bei Zürich, nicht für 2018, da die tatsächliche Verwaltung am Ende der Steuerperiode 2018 nicht mehr in Zürich lag.
 
 ### Verwirkungseinrede und Kostenfolgen bei interkantonaler Doppelveranlagung
 [BGer 9C_391/2025 vom 22.7.2026 E. 2.4, 4.3 und 5.2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-391-2025_2026-07-22.html#consideration_4.3)

@@ -2,10 +2,14 @@
 title: "Art. 400 — Rechenschafts- und Herausgabepflicht"
 weight: 400
 date: 2026-09-05
-lastmod: 2026-10-15
-description: "Praxiskommentar zu Art. 400 OR — Rechenschaftsablegung, Herausgabepflicht für alle Vorteile aus der Geschäftsführung, Retrozessionen, strafrechtliche Relevanz der Nicht-Weitergabe (Art. 158 StGB), Verzinsungspflicht, Verzicht, vorsorgliche Beweisführung, Berufsgeheimnis"
-tags: ["OR", "Auftragsrecht", "Rechenschaft", "Herausgabe", "Retrozessionen", "Ungetreue Geschäftsbesorgung", "StGB 158", "Verzinsung", "Berufsgeheimnis", "Vorsorgliche Beweisführung", "Vermögensverwaltung"]
+lastmod: 2026-12-02
+description: "Praxiskommentar zu Art. 400 OR — Rechenschaftsablegung, Substanziierungslast bei Abrechnung nach Zeitaufwand, Herausgabepflicht für alle Vorteile aus der Geschäftsführung, Retrozessionen, strafrechtliche Relevanz der Nicht-Weitergabe (Art. 158 StGB), Verzinsungspflicht, Verzicht, vorsorgliche Beweisführung, Berufsgeheimnis"
+tags: ["OR", "Auftragsrecht", "Rechenschaft", "Herausgabe", "Retrozessionen", "Ungetreue Geschäftsbesorgung", "StGB 158", "Verzinsung", "Berufsgeheimnis", "Vorsorgliche Beweisführung", "Vermögensverwaltung", "Substanziierung"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "gemini-3.8-flash"
+    note: "Einarbeitung von BGer 4A_362/2026 vom 13. Oktober 2026 (N 6a sowie Praxishinweise für Auftraggeber Ziff. 6 und für Beauftragte Ziff. 6 zur Rechenschaftspflicht bei Zeitaufwandabrechnung, Substanziierungslast und Abgrenzung von Haupt- und Mehraufwand); document_url über entscheidsuche.ch bezogen, Volltext über swiss-caselaw (get_decision) verifiziert; alle Aussagen und Pinpoints (E. 2.1–2.3) gegen den wörtlichen Entscheidtext geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -60,6 +64,8 @@ revisions:
 **5** **Inhalt der Rechenschaftspflicht.** Die Rechenschaftsablegung umfasst die Information über alle relevanten Aspekte der Geschäftsführung: durchgeführte Handlungen, erzielte Ergebnisse, eingegangene Verbindlichkeiten, erhaltene Vermögenswerte, Auslagen und Verwendungen. Die Rechenschaftspflicht besteht **unabhängig** von den persönlichen Beziehungen zwischen Auftraggeber und Beauftragtem — auch in informellen oder freundschaftlichen Verhältnissen besteht die Pflicht ([BGE 110 II 181](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-110-II-181_1994-01-01.html) — Art. 400 Abs. 1 OR; Rechenschaftsablegung besteht unabhängig von den persönlichen Beziehungen zum Auftraggeber).
 
 **6** **Form der Rechenschaftsablegung.** Die Rechenschaftsablegung hat in einer Form zu erfolgen, die dem Auftraggeber eine Überprüfung der Geschäftsführung ermöglicht. Sie muss schriftlich oder mündlich (mit Protokollierung) erfolgen und alle relevanten Tatsachen enthalten. Bei komplexen Geschäftsführungen (z.B. Vermögensverwaltung) kann eine detaillierte Aufstellung mit Belegen erforderlich sein.
+
+**6a** **Rechenschaftspflicht bei Abrechnung nach Zeitaufwand und Substanziierungslast.** Aus der Rechenschaftspflicht gemäss Art. 400 Abs. 1 OR wird abgeleitet, dass der Beauftragte bei der Rechnungsstellung nach Zeitaufwand Angaben über die erbrachten Bemühungen machen muss; die erbrachten Leistungen müssen so detailliert umschrieben sein, dass sie überprüfbar sind, wobei dem Gericht hinsichtlich der Anforderungen an die Detaillierung einer Rechnung ein Ermessensspielraum zusteht ([BGer 4A_362/2026 vom 13. Oktober 2026 E. 2.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-362-2026_2026-10-13.html)). Bestreitet die Gegenpartei den Tatsachenvortrag, greift im vom Verhandlungsgrundsatz beherrschten Verfahren (Art. 55 ZPO) eine über die Behauptungslast hinausgehende Substanziierungslast: Rechnungen ohne Beschreibung der konkreten Tätigkeit oder der detaillierten Arbeitszeit sowie Leistungsrapporte mit zu unbestimmter, stichwortartiger Umschreibung der einzelnen Tätigkeiten genügen nicht, und das Beweisverfahren (Art. 8 ZGB) dient nicht dazu, fehlende Behauptungen zu ersetzen oder zu ergänzen ([BGer 4A_362/2026 vom 13. Oktober 2026 E. 2.1–2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-362-2026_2026-10-13.html)). Macht ein Beauftragter (hier eine gesetzliche Revisionsstelle) neben dem vertraglich vereinbarten Hauptaufwand einen Mehraufwand geltend, muss aus der Zusammenstellung erkennbar sein, bei welchen Arbeiten es sich um Hauptarbeiten und bei welchen um Mehrarbeit handelt und inwiefern letztere nicht bereits unter den vertraglich vereinbarten Aufwand fällt. Fehlt diese Abgrenzung, ist eine Überprüfung des geltend gemachten Aufwands von vornherein unmöglich, die Honorarforderung insgesamt nicht dargetan und auch eine Zusprechung bloss eines Teilbetrags ausgeschlossen ([BGer 4A_362/2026 vom 13. Oktober 2026 E. 2.1, E. 2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-362-2026_2026-10-13.html)).
 
 #### I.B. Vorsorgliche Beweisführung
 
@@ -147,6 +153,7 @@ revisions:
 3. **Retrozessionen einfordern**: Retrozessionen, Bestandespflegekommissionen und Finder's Fees unterliegen der Herausgabepflicht nach Art. 400 Abs. 1 OR — auch solche von Konzerngesellschaften ([BGE 138 III 755](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-755_2012-01-01.html)).
 4. **Verzicht nur ausdrücklich und vorab**: Ein Verzicht auf Retrozessionen ist nur wirksam, wenn er **ausdrücklich**, **vorab** und mit **Kenntnis der tatsächlichen Verhältnisse** erklärt wird — allgemeine AGB-Klauseln genügen nicht ([BGE 132 III 460](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-132-III-460_2006.html) E. 4).
 5. **Strafanzeige als Hebel bei Verschweigen prüfen**: Hat der Vermögensverwalter Retrozessionen verheimlicht und pauschale AGB-Klauseln vorgeschoben, liegt regelmässig eine ungetreue Geschäftsbesorgung (Art. 158 Ziff. 1 Abs. 3 StGB) vor ([BGE 144 IV 294](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-294_2018.html); [BGer 6B_431/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-431-2024_2025-11-10.html)). Das Strafverfahren kann über den Adhäsionsprozess (Art. 122 ff. StPO) oder als Druckmittel zur zivilrechtlichen Einigung dienen.
+6. **Unüberprüfbare Zeitaufwandrechnungen substanziiert bestreiten**: Bei Rechnungsstellung nach Zeitaufwand muss der Beauftragte die erbrachten Leistungen so detailliert umschreiben, dass sie überprüfbar sind (Art. 400 Abs. 1 OR). Bestreiten Sie Rechnungen ohne Tätigkeits- und Zeitangaben sowie bloss stichwortartige Leistungsrapporte — insbesondere bei fehlender Abgrenzung zwischen vertraglich vereinbartem Hauptaufwand und behauptetem Mehraufwand — ausdrücklich: Fehlen überprüfbare Angaben und eine klare Abgrenzung, ist die Honorarforderung insgesamt nicht dargetan ([BGer 4A_362/2026 vom 13. Oktober 2026 E. 2.1–2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-362-2026_2026-10-13.html)).
 
 **Für die Beauftragten (Anwälte, Vermögensverwalter, Treuhänder):**
 
@@ -155,6 +162,7 @@ revisions:
 3. **Berufsgeheimnis wahren**: Anwälte müssen bei der Rechenschaftsablegung das Berufsgeheimnis gegenüber Dritten wahren — die Auskunftspflicht gegenüber dem Mandanten hat Vorrang, soweit sie die eigenen Angelegenheiten des Mandanten betrifft ([BGE 135 III 597](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-135-III-597_2009-01-01.html)).
 4. **Retentionsrecht nicht missbrauchen**: Die Zurückbehaltung von Akten gegen Akontozahlung bei laufenden Fristen kann als Nötigung strafbar sein ([BGE 122 IV 322](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-122-IV-322_1996-01-01.html)).
 5. **Verzinsung rückständiger Gelder**: Gelder, mit deren Ablieferung Sie sich im Rückstand befinden, sind ab Verzug mit 5 % zu verzinsen (Art. 104 OR).
+6. **Zeitaufwand und Mehraufwand überprüfbar dokumentieren**: Bei Honorarabrechnung nach Zeitaufwand verlangt die Rechenschaftspflicht nach Art. 400 Abs. 1 OR eine überprüfbare, detaillierte Umschreibung der konkreten Tätigkeiten und der Arbeitszeit; bloss stichwortartige Leistungsrapporte genügen im Bestreitungsfall der prozessualen Substanziierungslast nicht. Machen Sie neben dem vertraglich vereinbarten Hauptaufwand zusätzlichen Mehraufwand geltend, grenzen Sie diesen in den Leistungsaufstellungen strikt vom Hauptaufwand ab — andernfalls ist eine Überprüfung unmöglich und es droht die vollständige Klageabweisung ohne Teilzusprechung ([BGer 4A_362/2026 vom 13. Oktober 2026 E. 2.1–2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-362-2026_2026-10-13.html)).
 
 ## Querverweise
 

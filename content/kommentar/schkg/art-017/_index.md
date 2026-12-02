@@ -2,10 +2,14 @@
 title: "Art. 17 SchKG — Beschwerde an die Aufsichtsbehörde"
 weight: 17
 date: 2026-09-12
-lastmod: 2026-10-15
+lastmod: 2026-12-01
 description: "Praxiskommentar zu Art. 17 SchKG: Anfechtungsobjekt, Abgrenzung zur Zivilklage, Kognition bei Gesetzesverletzung und Unangemessenheit, zehntägige Verwirkungsfrist, Rechtsverweigerung und Rechtsverzögerung, Wiedererwägung durch das Amt sowie kantonale Aufsichtspraxis."
 tags: ["SchKG", "Aufsichtsbeschwerde", "Verfügung", "Rechtsverweigerung", "Rechtsverzögerung", "Wiedererwägung", "Zwangsvollstreckung", "Betreibungsferien"]
 revisions:
+  - date: 2026-12-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Einbau von BGer 5A_527/2026 vom 10. November 2026 (Replikrecht nach Art. 29 Abs. 2 BV im SchKG-Beschwerdeverfahren, Beweislast bei Versand per einfachem Brief) in Kommentierung (Abschnitt C.1), kantonale Praxisfragen und Praxishinweise; entscheidsuche.ch ergab 0 Treffer, Entscheidtext und Zitierstring über swiss-caselaw__get_decision geprüft, Behauptungen und Pinpoints gegen den französischen Originaltext verifiziert (Rückfall-URL opencaselaw.ch)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -112,6 +116,7 @@ Art. 17 Abs. 1 SchKG kennt zwei Beschwerdegründe:
 Umfasst die unrichtige oder unvollständige Anwendung von Bundesrecht (SchKG, Vollzugsverordnungen wie VZG, KOV, GebV SchKG sowie Bundesverfassungsrecht, namentlich Art. 9 und 29 BV).
 - Typische Fälle: Missachtung von Zuständigkeitsvorschriften, Pfändung unpfändbarer Gegenstände (Art. 92 SchKG), Verletzung des rechtlichen Gehörs (Art. 29 Abs. 2 BV) oder Verweigerung der Einsicht in Betreibungsregisterakten (Art. 8a SchKG).
 - **Prüfungsdichte bei Parteifähigkeit ([BGE 140 III 175](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-175_2014.html))**: Während das Betreibungsamt bei Entgegennahme des Betreibungsbegehrens die Parteifähigkeit nur bei offensichtlichen Zweifeln prüft, hat die Aufsichtsbehörde im Beschwerdeverfahren unter der Untersuchungsmaxime (Art. 20a Abs. 2 Ziff. 2 SchKG) von Amtes wegen frei zu untersuchen, ob eine Partei rechts- und parteifähig ist ([E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-175_2014.html)).
+- **Rechtliches Gehör und Replikrecht vor der Aufsichtsbehörde ([BGer 5A_527/2026 vom 10. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026))**: Das aus Art. 29 Abs. 2 BV fliessende Replikrecht gilt auch im SchKG-Beschwerdeverfahren nach Art. 17 SchKG; jede Eingabe ist den Parteien mit ausreichendem Zeitabstand vor dem Entscheid zuzustellen, unabhängig davon, ob sie neue Tatsachen oder rechtliche Argumente enthält oder konkret geeignet ist, das Urteil zu beeinflussen, wobei die Partei – sofern der Einfluss nicht ohne Weiteres erkennbar ist – darzulegen hat, inwiefern die gegnerische Eingabe eine Stellungnahme erforderte ([E. 3.1.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)). Im konkreten Fall versandte die freiburgische Aufsichtsbehörde die Vernehmlassung des Betreibungsamtes vom 28. April 2026 am 30. April 2026 lediglich per einfachem Brief (A-Post) an die Adresse der Beschwerdeführerin in U.________ und trat bereits am 19. Mai 2026 mangels Rechtsschutzinteresses auf die Beschwerde gegen das erfolglose Arrestprotokoll nicht ein — einen Tag vor dem von der Beschwerdeführerin behaupteten Empfangsdatum (20. Mai 2026). Das Bundesgericht hob den Nichteintretensentscheid auf: Da die Behörde die Beweislast für Zustellung und Zustelldatum trägt ([E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)), muss sie bei Versand per einfachem Brief ohne Zustellnachweis (z. B. ohne Einschreiben) das von der Beschwerdeführerin behauptete spätere Empfangsdatum gegen sich gelten lassen; weil die Vernehmlassung gerade jene Gründe betraf, auf die sich das kantonale Urteil stützte, und die nachgereichte Replik sachbezogen war, bestand ein schutzwürdiges Interesse an deren Berücksichtigung ([E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)).
 
 #### 2. Unangemessenheit (Ermessenskontrolle)
 Unangemessenheit liegt vor, wenn das Amt sein gesetzliches Ermessen zwar im Rahmen des Gesetzes ausgeübt hat, die getroffene Anordnung jedoch unzweckmässig, unbillig oder den konkreten Umständen nicht angepasst ist.
@@ -238,6 +243,7 @@ Das Bundesgericht hob diese Praxis auf:
 - In der kantonalen Gerichtspraxis (z.B. Zürich, Aargau, St. Gallen) berufen sich Beschuldigte oder Schuldner regelmässig darauf, die Verfügung erst am Tag der tatsächlichen Abholung oder Öffnung zur Kenntnis genommen zu haben.
 - **Regel**: Musste der Empfänger mit der Zustellung einer Vollstreckungsurkunde rechnen (weil ein Verfahren hängig ist), gilt die Verfügung am siebten Tag der Abholfrist als zugestellt und zur Kenntnis gelangt (Zustellfiktion analog Art. 138 Abs. 3 lit. a ZPO). Die zehntägige Beschwerdefrist beginnt am Folgetag dieser Fiktion zu laufen.
 - **Ausnahme**: Lag kein Prozessrechtsverhältnis vor und musste der Schuldner nicht mit einer Sendung rechnen (z.B. bei der erstmaligen Zustellung des Zahlungsbefehls), gilt die Zustellfiktion nicht; der Zahlungsbefehl kann nur durch persönliche Übergabe wirksam zugestellt werden (Art. 72 SchKG).
+- **Beweislast bei einfachem Brief (ohne Zustellnachweis)**: Versendet die Aufsichtsbehörde eine Vernehmlassung im Beschwerdeverfahren lediglich per einfachem Brief (A-Post) statt mit einer Versandart, die einen Zustellnachweis ermöglicht (wie etwa Einschreiben), trägt sie die Beweislast für den Zustellungszeitpunkt und muss bei Bestreitung das von der beschwerdeführenden Partei behauptete spätere Empfangsdatum gegen sich gelten lassen, um deren Replikrecht (Art. 29 Abs. 2 BV) zu wahren ([BGer 5A_527/2026 vom 10. November 2026, E. 3.1.2 und 3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)).
 
 ### 3. Kosten- und Entschädigungsfreiheit des kantonalen Aufsichtsverfahrens
 - Vor den kantonalen Aufsichtsbehörden dürfen weder Gerichtsgebühren erhoben noch Parteientschädigungen zugesprochen werden (Art. 20a Abs. 2 Ziff. 5 SchKG; Art. 61 Abs. 2 lit. a und Art. 62 Abs. 2 GebV SchKG).
@@ -268,6 +274,7 @@ Das Bundesgericht hob diese Praxis auf:
 
 1. **Verfahren bei Teil-Wiedererwägung fortsetzen**: Zieht das Amt die Verfügung nur teilweise zugunsten des Beschwerdeführers in Wiedererwägung, darf die Beschwerde nicht vollumfänglich als gegenstandslos abgeschrieben werden; das Verfahren ist bezüglich der offenen Rügen fortzuführen ([BGE 126 III 85 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-126-III-85_2000-01-25.html)).
 2. **Parteifähigkeit unter Untersuchungsmaxime prüfen**: Im Beschwerdeverfahren ist die Rechtspersönlichkeit und Parteifähigkeit von Amtes wegen frei zu untersuchen, ohne Beschränkung auf offensichtliche Mängel ([BGE 140 III 175 E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-175_2014.html)).
+3. **Replikrecht wahren und Vernehmlassungen nachweisbar zustellen**: Den Parteien ist nach Zustellung einer Vernehmlassung des Amtes ausreichend Zeit zur Stellungnahme vor dem Entscheid einzuräumen — auch wenn die Aufsichtsbehörde ein Nichteintreten mangels Rechtsschutzinteresses erwägt; erfolgt der Versand lediglich per einfachem Brief statt mit Zustellnachweis (z. B. Einschreiben), trägt die Behörde die Beweislast für den Zustellungszeitpunkt und muss ein von der Partei behauptetes späteres Empfangsdatum gegen sich gelten lassen ([BGer 5A_527/2026 vom 10. November 2026, E. 3.1–3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)).
 
 ---
 
