@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 237 StPO"
 weight: 99
 date: "2026-07-04"
-lastmod: "2026-10-24"
+lastmod: 2026-12-02
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 237 StPO: Ersatzmassnahmen an Stelle der Untersuchungs- oder Sicherheitshaft, Electronic Monitoring, Antragsbindung und Widerruf."
 tags: ["Rechtsprechung", "Ersatzmassnahmen", "Untersuchungshaft", "Sicherheitshaft", "Verhältnismässigkeit", "Electronic Monitoring"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 7B_1368/2026 vom 17. November 2026 (E. 3.3 f., 4.2.1 f., 4.3 f.) unter II. Weitere Entscheide (Untauglichkeit von Ausweissperre, Electronic Monitoring und Kaution von Fr. 20'000.– bei hoher Fluchtgefahr im Schengen-Raum sowie Mitwirkungspflicht zur Finanzierbarkeit der Kaution). Volltext via swiss-caselaw (get_decision) geprüft; entscheidsuche.ch ohne Treffer (Rückfall-Link auf opencaselaw)."
   - date: "2026-10-24"
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -76,6 +80,15 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und der kantonalen Gerichte
+
+### [BGer 7B_1368/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1368_2026)
+- **Thema**: Untauglichkeit von Ausweissperre, Electronic Monitoring und Kaution von Fr. 20'000.– bei hoher Fluchtgefahr im Schengen-Raum; Mitwirkungspflicht zur Finanzierbarkeit der Kaution
+- **Sachverhalt**: Ein 2003 geborener afghanischer Staatsangehöriger mit vorläufiger Aufnahme (Ausweis F) ohne Vorstrafen war wegen schwerer Sexualdelikte zum Nachteil zweier Frauen sowie Besitzes eines Schlagrings angeklagt. Er hatte vor der Verhaftung eine kaufmännische Lehre (EFZ) begonnen und verfügte in Genf über eine Pflegefamilie und Verwandte (sowie einen Onkel in Deutschland), bezog aber ausschliesslich Sozialhilfe, hatte keine Wohnung mehr und ersuchte für das bundesgerichtliche Verfahren um unentgeltliche Rechtspflege. Gegen die Abweisung seines Haftentlassungsgesuchs durch die Genfer *Chambre pénale de recours* beantragte er subsidiär Ersatzmassnahmen (Hinterlegung der Ausweispapiere, Perimeterverbot mit Electronic Monitoring und nächtlicher Rückkehr in eine Hafteinrichtung sowie eine Kaution von Fr. 20'000.–).
+- **Kernaussage**:
+  1. *Hohe Fluchtgefahr trotz vorläufiger Aufnahme*: Angesichts einer hohen Straferwartung, einer drohenden strafrechtlichen Landesverweisung nach Afghanistan sowie schwacher wirtschaftlicher und sozialer Bindungen (Sozialhilfe, fehlende Wohnung und Erwerbstätigkeit) begründet selbst eine vorläufige Aufnahme bei fehlenden Vorstrafen eine hohe Fluchtgefahr bzw. Gefahr des Untertauchens in die Illegalität (E. 3.3 f.).
+  2. *Grenzen von Ausweissperre und Electronic Monitoring im Schengen-Raum*: Angesichts der Kleinräumigkeit der Schweiz, fehlender Binnengrenzkontrollen im Schengen-Raum und insbesondere der unmittelbaren Grenznähe des Kantons Genf vermögen weder Ausweissperre noch Perimeterverbot mit Electronic Monitoring (welches kein eigenständiges Surrogat, sondern bloss ein technisches Überwachungsmittel ist) und nächtlicher Rückkehr in eine Hafteinrichtung einen Grenzübertritt vor einem polizeilichen Eingreifen hinreichend zuverlässig zu verhindern (E. 4.2.1, 4.4).
+  3. *Mitwirkungspflicht bei der Kaution*: Bei Prüfung einer Kaution trifft die beschuldigte Person eine Mitwirkungspflicht (*devoir de coopération*); legt sie nicht dar, wie sie die Kaution finanzieren will — namentlich wenn Sozialhilfe ihre einzige Ressource bildet und sie um unentgeltliche Rechtspflege ersucht —, ist eine Kaution von Fr. 20'000.– grundsätzlich untauglich und vermag im Übrigen eine hohe Fluchtgefahr nicht hinreichend aufzuwiegen (E. 4.2.2, 4.4).
+- **Einschlägig für**: Abs. 1, Abs. 2 lit. a–d und g, Abs. 3; Art. 221 Abs. 1 lit. a StPO
 
 ### [BGer 7B_174/2025 vom 2. April 2025, E. 3.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_174_2025#e-3-3)
 - **Thema**: Schutzfähigkeit und emotionale Verfassung des Opfers bei häuslicher Gewalt

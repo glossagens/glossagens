@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 UVG"
 weight: 99
 date: 2026-07-03
-lastmod: 2026-11-13
+lastmod: 2026-12-02
 description: "Übersicht der Entscheide zu Art. 6 UVG: Unfallbegriff und ungewöhnlicher äusserer Faktor, Schreckereignis, ärztlicher Eingriff, Listenverletzung nach Abs. 2 und Entlastungsbeweis, Behandlungsschäden nach Abs. 3, Status quo sine sowie Beweiswert versicherungsinterner Berichte."
 tags: ["Rechtsprechung", "UVG", "Unfallversicherung", "Unfallbegriff", "Ungewöhnlichkeit", "Listenverletzung", "Entlastungsbeweis", "Status quo sine", "Schreckereignis", "Behandlungsschaden", "Beweiswert"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 8C_179/2026 vom 9. Oktober 2026 (E. 3.2, 4, 5.2, 6.2–6.4) zu Kausalität/Status quo sine vel ante bei Bandruptur mit Vorzustand und zum Beweiswert von Gerichtsgutachten; Entscheid auf entscheidsuche.ch geprüft (noch nicht indexiert, Rückfall auf mcp.opencaselaw.ch/entscheid/bger_8C_179_2026), Sachverhalt, Kernaussagen und Pinpoints gegen den Volltext aus swiss-caselaw (get_decision) verifiziert."
   - date: 2026-11-13
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -179,6 +183,17 @@ revisions:
 - **Sachverhalt**: Eine 1963 geborene Versicherte stürzte am 16. Dezember 2022 beim Hundespaziergang auf einer vereisten Strasse. Diagnose: Kniedistorsion mit Dekompensation und komplexe Innenmeniskusläsion bei ausgeprägtem arthrotischem Vorzustand. Die Suva stellte per 14. Dezember 2023 ein; die Kausalität sei bereits seit 16. Februar 2023 entfallen.
 - **Kernaussagen**: Nur ein Trauma hinreichender Intensität erlaubt die Annahme einer dauerhaften Verschlimmerung; eine «entorse bénigne» kann eine Arthrose nicht dauerhaft verschlechtern. Eine Knorpelläsion, die sich binnen eines Monats nicht bilden kann, bestand wahrscheinlich schon vor dem Unfall (E. 6.2.2). Ärzte der Suva gelten aufgrund ihrer Funktion und beruflichen Stellung als Fachleute für Traumatologie, **unabhängig von ihrer medizinischen Spezialisierung**; der Verzicht auf eine klinische Untersuchung begründet keinen Abklärungsmangel, wenn nur die Kausalität zu beurteilen ist und ein vollständiges Dossier vorliegt (E. 5.2). Der Entscheid fasst in E. 3.2 die Waffengleichheit nach BGE 135 V 465 E. 4.5 f. zusammen.
 - **Einschlägig für**: Merkmale 12 und 14
+
+---
+
+### [BGer 8C_179/2026 vom 9. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_179_2026)
+- **Thema**: Natürliche Kausalität einer Bandruptur bei vorbestehenden Fussbeschwerden; kein verkürzter Status quo sine vel ante durch Vorzustand; voller Beweiswert eines Gerichtsgutachtens
+- **Sachverhalt**: Eine 1963 geborene, seit 2004 als Parkplatzkontrolleurin tätige Versicherte übersah am 30. März 2021 auf ihrem Rundgang einen Parkbegrenzer («butoir») und vertrat sich den linken Knöchel. Das MRT vom 14. September 2021 zeigte eine Ruptur des vorderen Aussenbandes (Ligamentum talofibulare anterius), eine kleine fokale Knorpelläsion des Talusdoms mit millimetergrossem Ödem und mässigem Gelenkerguss sowie vorbestehende degenerative Befunde (Lisfranc- und Cuneonavicular-Arthrose, Plantaraponeuropathie). Die Versicherung stellte die Leistungen ab dem 2. März 2022 ein; die Cour de justice des Kantons Genf sprach gestützt auf ein Gerichtsgutachten Taggelder und Heilungskosten bis zum 31. Juli 2022 zu (Wiederaufnahme der vollen Arbeitstätigkeit am 1. August 2022).
+- **Kernaussagen**:
+  - Die Behandlung eines vorbestehenden krankhaften Zustands, soweit er sich anlässlich des Unfalls manifestiert hat oder durch diesen verschlimmert wurde, geht zulasten des Unfallversicherers, solange der Status quo sine vel ante nicht wiederhergestellt ist; **das Vorliegen eines Vorzustands bildet kein Indiz für eine kurze oder übliche Heilungsdauer** (E. 6.4).
+  - Eine Jahre zurückliegende Sprunggelenksverstauchung (2008), die folgenlos und ohne Instabilität ausheilte und seither eine berufliche Gehleistung über tausende Kilometer ohne Einschränkung erlaubte, stellt keinen durch den Unfall dekompensierten krankhaften Vorzustand dar (E. 4). Eine Bandruptur nach Sprunggelenksdistorsion kann Heilungsdauern von über sechs Monaten beanspruchen, zumal bei Fortsetzung einer mit täglichem Gehen verbundenen Tätigkeit (E. 4, E. 6.4).
+  - Von den Schlussfolgerungen eines **Gerichtsgutachtens** weicht das Gericht grundsätzlich nicht ohne zwingende Gründe («motifs impérieux») ab (E. 3.2). Eine von Animosität geprägte parteiärztliche Stellungnahme zu nicht arbeitsunfähigkeitsrelevanten Nebendiagnosen erschüttert das Gerichtsgutachten nicht (E. 4, E. 5.2, E. 6.2 f.).
+- **Einschlägig für**: Merkmale 11, 12 und 14
 
 ---
 

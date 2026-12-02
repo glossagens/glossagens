@@ -2,10 +2,14 @@
 title: "Art. 134 — Kinder: Abänderung der Verhältnisse"
 weight: 134
 date: "2026-08-28"
-lastmod: 2026-10-15
+lastmod: 2026-12-02
 description: "Kommentar zu Art. 134 ZGB – Neuregelung der elterlichen Sorge, Obhut, Betreuungsanteile, persönlicher Verkehr und Kindesunterhalt nach Scheidung sowie Zuständigkeitsordnung zwischen Gericht und KESB"
-tags: ["ZGB", "Familienrecht", "Kindesrecht", "Scheidung", "Elterliche Sorge", "Obhut", "Unterhalt", "Besuchsrecht", "KESB"]
+tags: ["ZGB", "Familienrecht", "Kindesrecht", "Scheidung", "Elterliche Sorge", "Obhut", "Unterhalt", "Besuchsrecht", "KESB", "Gerichtsstand"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 5A_206/2026 vom 9. September 2026 zur systematischen Einordnung von Art. 134 ZGB im Eherecht und zum Gerichtsstand nach Art. 23 Abs. 1 ZPO eingearbeitet (Abschnitte I, IV.2 und V); fehlerhaften Verweis auf Art. 28 ZPO in Abschnitt IV.2 anhand von Fedlex (fedlex-connector get_article) auf Art. 23 Abs. 1 ZPO korrigiert. Prüfweg: Volltext und Erwägungen E. 4.1, 4.3.1–4.3.5 von bger_5A_206_2026 via swiss-caselaw (get_decision, get_erwaegung) geprüft; entscheidsuche ohne Treffer (Publikationsdatum 2026-12-02), daher Rückfall-Link auf opencaselaw gemäss D.2a; bestehende frühere Belege nicht erneut geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -24,7 +28,7 @@ revisions:
 
 ### I. Überblick und dogmatische Bedeutung
 
-Art. 134 ZGB bildet die zentrale Scharniernorm für die nachträgliche Anpassung scheidungsrechtlicher Anordnungen über das Kindesverhältnis. Während Scheidungsurteile in vermögensrechtlicher Hinsicht Rechtskraft entfalten, unterliegen Kinderbelange (elterliche Sorge, Obhut, Betreuungsanteile, persönlicher Verkehr und Kindesunterhalt) der materiellen *clausula rebus sic stantibus*: Sie sind anzupassen, sobald sich die massgeblichen tatsächlichen Umstände wesentlich und dauerhaft verändert haben ([BGE 142 III 612 E. 4.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_142_III_612); [BGer 5A_170/2009 E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_170_2009)).
+Art. 134 ZGB bildet die zentrale Scharniernorm für die nachträgliche Anpassung scheidungsrechtlicher Anordnungen über das Kindesverhältnis. Während Scheidungsurteile in vermögensrechtlicher Hinsicht Rechtskraft entfalten, unterliegen Kinderbelange (elterliche Sorge, Obhut, Betreuungsanteile, persönlicher Verkehr und Kindesunterhalt) der materiellen *clausula rebus sic stantibus*: Sie sind anzupassen, sobald sich die massgeblichen tatsächlichen Umstände wesentlich und dauerhaft verändert haben ([BGE 142 III 612 E. 4.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_142_III_612); [BGer 5A_170/2009 E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_170_2009)). Systematisch steht Art. 134 ZGB im dritten Abschnitt («Die Scheidungsfolgen») des Vierten Titels («Die Ehescheidung und die Ehetrennung») der Ersten Abteilung («Das Eherecht») des ZGB; auch die Abänderung von Kinderbelangen, soweit sie ihre Grundlage in einem Scheidungsentscheid hat, ist daher prozessrechtlich als eherechtlich zu qualifizieren, während der Verweis in Abs. 2 auf Art. 286 ZGB in erster Linie die materiellen Abänderungsvoraussetzungen betrifft ([BGer 5A_206/2026 vom 9. September 2026 E. 4.3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)).
 
 Die Bestimmung erfuhr mit den Revisionen des Sorgerechts (in Kraft seit 1. Juli 2014, BBl 2011 9077) und des Kindesunterhaltsrechts (in Kraft seit 1. Januar 2017, BBl 2014 529) grundlegende Neuerungen:
 1. **Regelfall der gemeinsamen elterlichen Sorge**: Die Zuteilung der alleinigen elterlichen Sorge an einen Elternteil stellt seither die eng begrenzte Ausnahme dar ([BGE 142 III 1 E. 3.3](https://mcp.opencaselaw.ch/entscheid/bge_BGE_142_III_1)).
@@ -96,8 +100,10 @@ Sind sich die geschiedenen Eltern einig, ist die **Kindesschutzbehörde (KESB)**
 > [!NOTE]
 > Die KESB hat keine Befugnis, Unterhaltsbeiträge *autoritativ* festzusetzen oder streitig abzuändern ([BGE 145 III 436 E. 4](https://mcp.opencaselaw.ch/entscheid/bge_BGE_145_III_436); [BGer 5A_248/2023 E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_248_2023)). Sie kann lediglich elterliche Vereinbarungen genehmigen.
 
-#### 2. Gerichtliche Zuständigkeit bei Streit (Abs. 3 Satz 2)
-Besteht zwischen den Eltern Uneinigkeit über elterliche Sorge, Obhut oder Kindesunterhalt, ist ausschliesslich das **Zivilgericht am Wohnsitz eines Elternteils oder des Kindes** (Art. 284 ZPO i.V.m. Art. 28 ZPO) für die Abänderungsklage zuständig.
+#### 2. Gerichtliche Zuständigkeit bei Streit (Abs. 3 Satz 2) und örtlicher Gerichtsstand
+Besteht zwischen den Eltern Uneinigkeit über elterliche Sorge, Obhut oder Kindesunterhalt, entscheidet sachlich das Zivilgericht im Abänderungsverfahren nach Art. 284 ZPO (Art. 134 Abs. 3 Satz 2 ZGB). Örtlich gilt nach Art. 284 Abs. 3 ZPO i.V.m. Art. 23 Abs. 1 ZPO für eherechtliche Gesuche und Klagen ein **alternativ zwingender Gerichtsstand am Wohnsitz einer Partei**; die klagende Partei kann zwischen den Wohnsitzen beider Parteien wählen, eine abweichende Vereinbarung oder Einlassung ist hingegen ausgeschlossen ([BGer 5A_206/2026 vom 9. September 2026 E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)).
+
+Massgebend für die Qualifikation einer Klage als «eherechtlich» im Sinne von Art. 23 Abs. 1 ZPO ist, ob sie ihre Grundlage im Eherecht hat, und nicht, ob sich als Parteien beide Ehegatten gegenüberstehen ([BGer 5A_206/2026 vom 9. September 2026 E. 4.3.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)). Weil Art. 134 ZGB systematisch dem Eherecht angehört und in Art. 284 ZPO seinen verfahrensrechtlichen Niederschlag findet, hat auch die Abänderung eines im Scheidungsurteil festgesetzten Kinderunterhaltsbeitrags ihre Grundlage im Eherecht ([BGer 5A_206/2026 vom 9. September 2026 E. 4.3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)). Der Gerichtsstand des Art. 23 Abs. 1 ZPO greift folglich auch dann, wenn der unterhaltspflichtige geschiedene Elternteil seine Klage auf Abänderung des im Scheidungsurteil festgesetzten Kinderunterhalts direkt gegen das (bei Klageeinreichung minderjährige) Kind richtet ([BGer 5A_206/2026 vom 9. September 2026 E. 4.3.5](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)). Aus Gründen der Einheit des Verfahrens und der Prozessökonomie wollte der Gesetzgeber Unterhaltsklagen im Rahmen eines eherechtlichen Abänderungsverfahrens bewusst vom Anwendungsbereich von Art. 26 ZPO ausnehmen; bezüglich des Gerichtsstands besteht zudem kein unterschiedlicher Schutzbedarf, je nachdem ob das minderjährige Kind selbst oder der andere Elternteil als Prozessstandschafter eingeklagt wird ([BGer 5A_206/2026 vom 9. September 2026 E. 4.3.3–4.3.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)). Die Frage, ob das bei Rechtshängigkeit noch minderjährige Kind im Abänderungsverfahren selbst als Partei ins Recht gefasst werden kann oder sich die Klage gegen den anderen Elternteil als Prozessstandschafter richten müsste, liess das Bundesgericht in diesem Entscheid mangels Rüge ausdrücklich offen ([BGer 5A_206/2026 vom 9. September 2026 E. 4.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)).
 
 #### 3. Richterliche Kompetenzattraktion (Abs. 4)
 - **Prinzip der Annexkompetenz**: Sobald das Zivilgericht mit der Abänderung der elterlichen Sorge, der Obhut oder des Kindesunterhalts befasst ist, erstreckt sich seine Zuständigkeit kraft Gesetzes auch auf den persönlichen Verkehr und die Betreuungsanteile (Art. 134 Abs. 4 Satz 1 ZGB; [BGE 145 III 436 E. 4](https://mcp.opencaselaw.ch/entscheid/bge_BGE_145_III_436); [BGer 5A_480/2022 E. 2](https://mcp.opencaselaw.ch/entscheid/bger_5A_480_2022)).
@@ -106,7 +112,7 @@ Besteht zwischen den Eltern Uneinigkeit über elterliche Sorge, Obhut oder Kinde
 
 ---
 
-### V. Kantonale Praxisfragen
+### V. Praxisfragen
 
 #### Praxisfrage 1: Klageart bei Abänderung des Kindesunterhalts — Scheidungsabänderungsklage (Art. 284 ZPO) vs. selbständige Unterhaltsklage (Art. 295 ZPO)
 In der kantonalen Gerichtspraxis stellte sich wiederholt die Frage, auf welchem Klageweg ein minderjähriges Kind vorgehen muss, wenn ausschliesslich ein im Scheidungsurteil festgesetzter Kinderunterhaltsbeitrag erhöht oder herabgesetzt werden soll:
@@ -117,6 +123,10 @@ In der kantonalen Gerichtspraxis stellte sich wiederholt die Frage, auf welchem 
 #### Praxisfrage 2: KESB-Zuständigkeit bei tiefgreifendem Kontaktabbruch und faktischer Obhutsänderung im Kindesschutzverfahren
 - **Rechtsfrage**: Ist die KESB zuständig, wenn in einem Kindesschutzverfahren das Besuchs- und Kontaktrecht eines Elternteils, der zuvor einen Betreuungsanteil von 10 Tagen/Monat (faktische alternierende Obhut) innehatte, infolge massiver Traumatisierung des Kindes vollständig aufgehoben wird?
 - **Kantonale Praxis**: Das Obergericht des Kantons Bern ([OG Bern KES 2021 720 vom 28.01.2022](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_001_KES-2021-720_2022-01-28.pdf)) entschied, dass die vollständige Aufhebung des Kontaktrechts zwar faktisch eine Neuregelung der Obhut zugunsten des anderen Elternteils darstellt, wofür im streitigen Zweiparteienverhältnis das Scheidungsgericht zuständig wäre. Ergeht der Entscheid jedoch im Rahmen eines echten Kindesschutzverfahrens wegen Kindeswohlgefährdung (Art. 307 ff., 315 ZGB), bleibt die KESB sachlich zuständig, da der Schutz des gefährdeten Kindes Vorrang vor formellen Zuständigkeitsabgrenzungen hat.
+
+#### Praxisfrage 3: Örtlicher Gerichtsstand bei direkter Abänderungsklage eines Elternteils gegen das minderjährige Kind (Art. 23 Abs. 1 ZPO vs. Art. 10 Abs. 1 lit. a / Art. 26 ZPO)
+- **Rechtsfrage**: Kann ein unterhaltspflichtiger, geschiedener Elternteil, der die Abänderung eines im Scheidungsurteil festgesetzten Kinderunterhaltsbeitrags direkt gegen das bei Klageeinreichung noch minderjährige Kind beantragt, gestützt auf Art. 23 Abs. 1 ZPO am eigenen Wohnsitz klagen, oder gilt mangels Gegenüberstehens zweier Ehegatten der allgemeine Wohnsitzgerichtsstand des Kindes nach Art. 10 Abs. 1 lit. a ZPO?
+- **Gerichtspraxis**: Das Obergericht des Kantons Bern verneinte die Anwendbarkeit von Art. 23 Abs. 1 ZPO bei einer direkt gegen das Kind gerichteten Abänderungsklage und erachtete das Verfahren am Wohnsitz des klagenden Vaters (im Rahmen der Prüfung der unentgeltlichen Rechtspflege) als aussichtslos. Das Bundesgericht korrigierte diese Praxis ([BGer 5A_206/2026 vom 9. September 2026 E. 3.2, 4.3.1–4.3.5](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)): Weil Art. 134 ZGB systematisch dem Eherecht zugehört und Art. 284 ZPO die Abänderung von Scheidungsfolgen regelt, ist die Klage eherechtlich im Sinne von Art. 23 Abs. 1 ZPO, unabhängig von der Parteienkonstellation. Eine solche Klage am eigenen Wohnsitz des klagenden Elternteils ist deshalb nicht wegen örtlicher Unzuständigkeit aussichtslos; eine vermögende Partei hätte entgegen der Vorinstanz auch nicht rund sechs Wochen bis zur Volljährigkeit des Kindes zuwarten müssen ([BGer 5A_206/2026 vom 9. September 2026 E. 5](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)).
 
 ---
 

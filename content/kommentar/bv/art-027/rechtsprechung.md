@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 27 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-11-15
+lastmod: 2026-12-02
 description: "Übersicht der Leitentscheide und weiteren Entscheide zu Art. 27 BV — Wirtschaftsfreiheit, staatliche Wirtschaftstätigkeit, Gleichbehandlung der Gewerbegenossen, Monopole und Konzessionen."
 tags: ["Rechtsprechung", "BV", "Wirtschaftsfreiheit", "Wettbewerbsneutralität", "Konzession", "Gewerbegenossen"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Ergänzung um BGer 6B_478/2026 vom 10. November 2026 (Anstellungspflicht für Tageseltern ohne Fachausbildung bei anerkannten Vereinigungen). Volltext via swiss-caselaw (get_decision, cite) geprüft; entscheidsuche.ch ohne Treffer (Rückfall auf opencaselaw-URL); Sachverhalt und Kernaussagen gegen den wörtlichen Entscheidtext beurteilt."
   - date: 2026-11-15
     by: "Antigravity Subagent"
     model: "claude-opus-5-5"
@@ -162,3 +166,14 @@ Die nachfolgende Übersicht dokumentiert die massgebende Rechtsprechung des Schw
 - **Sachverhalt**: Sportklubs fochten eine kantonale Verordnung an, welche Veranstaltern gewerbsmässiger Sportveranstaltungen mit Gewaltpotenzial die Überwälzung von 60 bis 80 % der Polizeikosten auferlegte.
 - **Kernaussage (E. 3.2, 4.2)**: Sportklubs betreiben eine privatwirtschaftliche Erwerbstätigkeit nach Art. 27 BV. Die polizeiliche Kostenüberwälzung nach dem Verursacherprinzip ist als Kausalabgabe mit Art. 27 BV vereinbar, sofern die Bemessungskriterien rechtsgleich und verhältnismässig ausgestaltet sind.
 - **Bedeutung**: Bestätigt die Zulässigkeit der Störer- und Verursacherhaftung für kommerzielle Grossveranstalter.
+
+---
+
+#### [BGer 6B_478/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026) (10. November 2026) — Anstellungspflicht für Tageseltern ohne Fachausbildung bei anerkannten Vereinigungen
+
+- **Sachverhalt**: Eine im Kanton Wallis als Selbständigerwerbende tätige Tagesmutter ohne anerkanntes Fachdiplom im Bereich Kleinkinderbetreuung, Erziehung oder Pädagogik betreute trotz behördlicher Untersagung weiterhin Kinder zu Hause, ohne sich von einer kantonal anerkannten Vereinigung anstellen zu lassen. Das Walliser Departement für Volkswirtschaft und Bildung (DEF) büsste sie gestützt auf Art. 59 Abs. 1 LJe wegen Verletzung von Art. 41 OJe mit Fr. 3'000.–, was das Kantonsgericht Wallis bestätigte.
+- **Kernaussage (E. 3.2.3, 3.4, 3.5)**:
+  1. Art. 316 Abs. 2 ZGB sowie Art. 3 und Art. 12 PAVO legen für die familiäre Tagesbetreuung nur Mindeststandards fest; die Kantone dürfen diese konkretisieren und weitergehende Schutzvorschriften erlassen, indem sie die Aufsicht über Tageseltern ohne anerkannte Fachausbildung teilweise an anerkannte Vereinigungen delegieren, ohne die individuelle Bewilligungspflicht zu ersetzen ([E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026#e-3-4)).
+  2. Es ist zweifelhaft, ob die Anstellungspflicht bei einer anerkannten Vereinigung überhaupt einen Eingriff in Art. 27 BV bildet, da sie primär der Aufsicht und Begleitung dient, durch eine anerkannte Ausbildung vermieden werden kann und nach dem kantonalen Sachverhalt weder besondere Kosten noch Ausschlussrisiken ersichtlich sind ([E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026#e-3-5)).
+  3. Selbst bei Annahme eines Eingriffs ist die Regelung durch das überwiegende öffentliche Interesse des Kindesschutzes und der Sicherstellung eines bedarfsgerechten, zugänglichen Betreuungsnetzes gerechtfertigt sowie verhältnismässig (Art. 36 BV); mangels Rüge durfte eine mögliche Verletzung der negativen Vereinigungsfreiheit (Art. 23 BV) nicht von Amtes wegen geprüft werden, und als Abwehrrecht verleiht Art. 27 BV ausserhalb des gesteigerten Gemeingebrauchs keinen Anspruch auf positive staatliche Leistungen ([E. 3.2.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026#e-3-2-3), [E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026#e-3-5)).
+- **Bedeutung**: Klärt die Schranken kantonaler Aufsichts- und Organisationspflichten in der Kinderbetreuung unter Art. 27 BV und grenzt diese gegen die (eigenständig zu rügende) negative Vereinigungsfreiheit nach Art. 23 BV ab.

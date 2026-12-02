@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 181 StGB"
 weight: 99
 date: 2026-07-17
-lastmod: 2026-10-11
+lastmod: 2026-12-02
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 181 StGB (Nötigung): Leitentscheide des Bundesgerichts und kantonale Urteile zu Schikanestopps im Strassenverkehr, Drohung mit Strafanzeigen, Klimablockaden, Stalking und Beziehungszwang."
-tags: ["Rechtsprechung", "StGB", "Nötigung", "Schikanestopp", "Stalking", "Klimablockade", "Zweck-Mittel-Relation"]
+tags: ["Rechtsprechung", "StGB", "Nötigung", "Schikanestopp", "Stalking", "Klimablockade", "Zweck-Mittel-Relation", "Massnahmenvollzug"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Ergänzung um BGer 7B_298/2025 vom 29. Oktober 2026 (Abgrenzung strafrechtlicher Nötigung im stationären Massnahmenvollzug nach Art. 59 StGB von zulässigen vollzugsrechtlichen Schutzmassnahmen) unter «II. Weitere Entscheide und kantonale Praxis». entscheidsuche.ch lieferte keinen Treffer; Rückfall auf https://mcp.opencaselaw.ch/entscheid/bger_7B_298_2025 gemäss D.2a. Volltext und Erwägungen (E. 3.2.3, 3.2.4, 3.3, 3.4.1, 3.4.3, 3.5) über swiss-caselaw geprüft."
   - date: 2026-10-11
     by: "Hermes Agent"
     model: "glm-5.2"
@@ -120,3 +124,8 @@ revisions:
 - **Gericht / Instanz**: Bundesgericht, I. strafrechtliche Abteilung (Waadt)
 - **Sachverhalt**: A.________ betrieb zwischen 2019 und 2022 zwei Gesellschaften mit insgesamt vier Betreibungsbegehren über 1'350'000 Franken bzw. dreimal 7'000'000 Franken. Gegenüber B.________ SA bestand nie eine Geschäftsbeziehung; die Gesellschaft war erst am 20. Dezember 2017 im Handelsregister eingetragen, also nach dem Datum, ab dem die angeblichen Forderungen datierten. Gegenüber C.________ SA hatte der Beschwerdeführer dieselben Ansprüche im arbeitsrechtlichen Verfahren zunächst auf 313'426,40 Franken und danach auf 205'876,40 Franken beziffert; der betriebene Betrag überstieg die zuletzt geltend gemachte Forderung um über eine Million Franken. Die Gesellschaften zahlten nicht.
 - **Ergebnis / Kernaussage**: **Schuldspruch wegen versuchter Nötigung bestätigt.** Die Zustellung eines Betreibungsbegehrens über einen erheblichen Betrag erfüllt den Auffangtatbestand der «anderen Beschränkung der Handlungsfreiheit», gemessen an einer Person mittlerer Empfindlichkeit (objektiver Massstab; E. 2.1.1). Die Rechtswidrigkeit folgt entweder aus dem Fehlen jeglicher Rechtsgrundlage oder aus der Unverhältnismässigkeit des betriebenen Betrags gegenüber der vom Gläubiger selbst zuvor im Zivilprozess eingeklagten Forderung — nicht erst aus dem nachträglichen Unterliegen im Zivilprozess (E. 2.2.2). Ein Irrtum nach Art. 13 StGB wird bei Branchenkenntnis verneint. Die Rügen der Willkür (Art. 9 BV) und der Verletzung des rechtlichen Gehörs (Art. 29 Abs. 2 BV) bleiben mangels Substantiierung erfolglos.
+
+### 17. [BGer 7B_298/2025 vom 29. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_298_2025)
+- **Gericht / Instanz**: Bundesgericht, II. Strafrechtliche Abteilung (Genf)
+- **Sachverhalt**: Der 1982 geborene, an paranoider Schizophrenie leidende Beschwerdeführer befand sich seit 2017 im stationären Massnahmenvollzug nach Art. 59 StGB. Nach einer gesundheitlichen Verschlechterung infolge Behandlungsverweigerung und fremdaggressiven Drohungen gegenüber Klinikpersonal wurde er im November 2019 in die gefängnispsychiatrische Spitalabteilung (UHPP) eingewiesen und stimmte dort der Einführung von Clozapin zu. 2020 zeigten er und seine Mutter die Verantwortlichen wegen angeblicher Zwangsmedikation bzw. Nötigung an, weil ihm im Fall der Verweigerung mit Isolation und der Verlegung in die UHPP gedroht worden sei. Die Genfer Staatsanwaltschaft stellte das Verfahren ein; die Chambre pénale de recours bestätigte die Einstellung.
+- **Ergebnis / Kernaussage**: **Einstellung des Strafverfahrens (Art. 319 Abs. 1 StPO) bestätigt.** Im Rahmen einer stationären Massnahme nach Art. 59 StGB bildet diese Bestimmung eine hinreichende formell-gesetzliche Grundlage für medizinisch indizierte Zwangsmassnahmen nach sorgfältiger Interessenabwägung (Art. 74 StGB; [E. 3.2.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_298_2025#e-3-2-4)). Die eingewiesene Person vor die Wahl zu stellen, ihre Medikation freiwillig einzunehmen oder bei einer Dekompensation mit selbst- oder fremdaggressiven Drohungen in Isolation verbracht zu werden, ist nicht rechtswidrig, weil die Isolation in einer solchen Situation nicht der Erzwingung der Medikamenteneinnahme, sondern dem Schutz der umgebenden Personen dient ([E. 3.4.1](https://mcp.opencaselaw.ch/entscheid/bger_7B_298_2025#e-3-4-1)). Zudem belegten die Verlaufsberichte und ein Schreiben der Vollzugsbehörde die freiwillige Zustimmung nach ärztlicher Aufklärung, sodass keine konkreten und objektiven Anhaltspunkte für eine Zwangsmedikation vorlagen ([E. 3.4.1](https://mcp.opencaselaw.ch/entscheid/bger_7B_298_2025#e-3-4-1), [E. 3.4.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_298_2025#e-3-4-3), [E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_7B_298_2025#e-3-5)).

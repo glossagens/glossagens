@@ -2,10 +2,14 @@
 title: "Art. 55 — Verhandlungs- und Untersuchungsgrundsatz"
 weight: 55
 date: 2026-09-06
-lastmod: 2026-10-15
+lastmod: 2026-12-02
 description: "Praxiskommentar zu Art. 55 ZPO — Verhandlungs- und Untersuchungsgrundsatz: Behauptungslast, Substantiierungspflicht, Bestreitungslast, gerichtliche Fragepflicht (Art. 56), Grenzen des Untersuchungsgrundsatzes, Durchbrechungen der Verhandlungsmaxime in Familie, Konkurs und Kindesschutz."
 tags: ["ZPO", "Verhandlungsgrundsatz", "Untersuchungsgrundsatz", "Behauptungslast", "Substantiierung", "Bestreitungslast", "Fragepflicht", "Verhandlungsmaxime", "Untersuchungsmaxime", "Prozessmaximen"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 4A_68/2026 vom 28. Oktober 2026 eingearbeitet (Behauptungslast bei subjektivem/hypothetischem Willen, implizite Tatsachen, überschiessende Beweisergebnisse). Volltext via swiss-caselaw (get_decision) geprüft, jede Aussage und jeder Pinpoint (E. 3.1–3.3) gegen den Entscheidtext verifiziert; auf entscheidsuche.ch noch nicht indexiert, daher Rückfall-Link auf mcp.opencaselaw.ch."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -65,6 +69,12 @@ Die **Behauptungslast** trifft die beweisbelastete Partei. Sie muss die Tatsache
 
 **Mediationsvertrag mit doppelter Provisionsvereinbarung (BGE 142 III 462):** Die Beklagte hatte sich im kantonalen Verfahren nicht auf die Einrede der doppelten Vermittlungsprovision (Art. 415 OR) berufen. Das Tessiner Appellationsgericht stellte gleichwohl auf Basis eines von der Klägerin eingereichten Dokuments fest, dass zwei Provisionsvereinbarungen bestanden, und leitete daraus die Nichtigkeit der Klage ab. Das Bundesgericht hob auf: Die Beklagte hatte die doppelte Vermittlungsprovision nicht behauptet, und das Gericht durfte diesen Sachverhalt von sich aus nicht in die Beurteilung einbeziehen. Die Verhandlungsmaxime verbietet es dem Richter, Tatsachen zu berücksichtigen, die keine Partei vorgebracht hat (E. 4.3–4.4).
 
+**Subjektiver und hypothetischer Wille; Grenzen impliziter Tatsachen:** Die subjektive Behauptungslast nach Art. 55 Abs. 1 ZPO umfasst alle rechtserheblichen Tatsachen, einschliesslich jener zum subjektiven oder hypothetischen Willen einer Partei ([BGer 4A_68/2026 vom 28. Oktober 2026 E. 3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)). Implizite Tatsachen («faits implicites») müssen ausnahmsweise nur dann nicht ausdrücklich behauptet werden, wenn sie **zweifelsfrei** in einer anderen ausdrücklich vorgebrachten Tatsachenbehauptung enthalten sind ([E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)). Weder die blosse Behauptung, einer Wahlmöglichkeit beraubt worden zu sein, noch die Tatsache der Erhebung einer Schadenersatzklage impliziert zweifelsfrei die Behauptung, wie sich die klagende Partei bei pflichtgemässem Handeln der Gegenpartei hypothetisch entschieden hätte ([E. 3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)).
+
+**Hypothetischer Schwangerschaftsabbruch in der Arzthaftung (BGer 4A_68/2026):** Die Eltern eines 2003 mit schwerer Behinderung (lumbosakrale Myelomeningozele bzw. Spina bifida, Arnold-Chiari-Malformation Typ II mit Hydrozephalus) geborenen Kindes klagten vor dem Bezirksgericht Sierre gegen den behandelnden Gynäkologen auf Fr. 734'190.– Betreuungsschaden und Fr. 154'192.– Anwaltskosten, weil er die Fehlbildung bei den Ultraschalluntersuchungen nicht erkannt und keinen «what if»-Bluttest durchgeführt hatte. In Klageschrift und Replik behaupteten sie lediglich, sie seien «der Wahl beraubt» worden, das Kind zu behalten oder nicht, bzw. ein Schwangerschaftsabbruch wäre sicher möglich gewesen; ausdrücklich behaupteten sie erst in ihrer Berufungsantwort vom 6. Mai 2024, dass sie bei rechtzeitiger Information selbstverständlich abgetrieben hätten. Während das Bezirksgericht Sierre die Haftung noch gestützt auf die Aussage der Mutter in ihrer Parteibefragung vom 14. September 2022 und vom Gerichtsgutachter genannte Statistiken (80,9 % Schwangerschaftsabbrüche nach Spina-bifida-Diagnose gegenüber 19,1 % Fällen des Austragens) bejahte, wies das Walliser Kantonsgericht die Klage ab: Nicht der blosse Verlust einer Alternative, sondern die Geburt des behinderten Kindes bildet den Schaden, weshalb die Eltern rechtzeitig hätten behaupten und beweisen müssen, tatsächlich abgetrieben zu haben; die Behauptung im Berufungsverfahren war verspätet, und weder Statistiken noch die Parteibefragung konnten die fehlende Behauptung ersetzen ([BGer 4A_68/2026 vom 28. Oktober 2026 E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)). Das Bundesgericht bestätigte die Abweisung: Die Kläger hatten ihren hypothetischen Willen nicht rechtzeitig behauptet, und eine solche Behauptung war weder in der geltend gemachten Entziehung der Wahlmöglichkeit noch in der Klageerhebung zweifelsfrei implizit enthalten ([E. 3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)). Das Erfordernis vorgängiger Behauptung schützt gerade beim schwer nachzuweisenden hypothetischen Willen das Bestreitungsrecht der Gegenpartei — diese hätte bei gehöriger Behauptung etwa entgegnen können, die Patientin habe ihr gegenüber erklärt, das Kind auf jeden Fall zu behalten ([E. 3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)).
+
+> **Leitsatz.** Die subjektive Behauptungslast nach Art. 55 Abs. 1 ZPO umfasst auch Tatsachen zum subjektiven oder hypothetischen Willen einer Partei. Eine solche Tatsache gilt nur dann als implizit behauptet, wenn sie zweifelsfrei in einem anderen ausdrücklichen Vorbringen enthalten ist; weder die blosse Klageerhebung noch eine erst in der Parteibefragung abgegebene Erklärung ersetzt die fehlende Behauptung in den erstinstanzlichen Rechtsschriften ([BGer 4A_68/2026 vom 28. Oktober 2026 E. 3.1 und 3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)).
+
 ### C. Substantiierungspflicht
 
 Die blosse Benennung einer Tatsache genügt nicht. Die beweisbelastete Partei muss ihre Behauptungen so **konkret und substanziiert** vortragen, dass darüber Beweis abgenommen oder dagegen der Gegenbeweis angetreten werden kann (BGE 144 III 519 E. 5.2.1.1; BGE 127 III 365 E. 2b).
@@ -122,6 +132,8 @@ Die Behauptungslast (Art. 55 Abs. 1 ZPO) ist **dem Beweisverfahren vorgelagert**
 
 Die Beweisführungslast (Art. 55 Abs. 1 ZPO, 2. Obliegenheit) fordert, dass die behauptende Partei die Beweismittel bezeichnet, mit denen sie die behauptete Tatsache beweisen will. Die blosse Benennung eines Beweismittels ohne Konkretisierung der zu beweisenden Tatsache genügt nicht.
 
+**Keine Heilung fehlender Behauptungen durch das Beweisverfahren («faits exorbitants»):** Bei lückenhaften Behauptungen ist der Behauptungsrahmen nicht hinreichend abgesteckt, sodass nicht behauptete, aber im Beweisverfahren zutage getretene Tatsachen grundsätzlich nicht berücksichtigt werden dürfen; ihre Berücksichtigung darf nicht dazu dienen, prozessuale Nachlässigkeiten einer Partei einseitig zum Nachteil der Gegenpartei zu beheben ([BGer 4A_68/2026 vom 28. Oktober 2026 E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)). Zwar darf das Gericht unter bestimmten Umständen Tatsachen aus dem Beweisverfahren berücksichtigen, selbst wenn sie nicht speziell behauptet wurden; bei mangelhafter oder verspäteter Behauptung ist es jedoch keineswegs verpflichtet, die Ergebnisse des Beweisverfahrens uneingeschränkt zu berücksichtigen ([E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)). Insbesondere darf eine Partei fehlende Behauptungen zu ihrem hypothetischen Willen nicht durch eine entsprechende Aussage in der Parteibefragung ersetzen, weil der Gegenpartei sonst die Möglichkeit genommen wird, rechtzeitig Gegenumstände zu behaupten und zu beweisen (vgl. Abschnitt B; [E. 3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)).
+
 ### H. Kantonale Praxisfragen
 
 **Abschwächung im vereinfachten Verfahren:** Im vereinfachten Verfahren (Art. 243 ff. ZPO) ist die Verhandlungsmaxime abgeschwächt. Das Gericht erfüllt eine Fragepflicht (Art. 247 Abs. 1 ZPO), die über diejenige nach Art. 56 ZPO hinausgeht. Anerkennt die beklagte Partei den ihr vorgeworfenen Sachverhalt und bildete dieser bereits Gegenstand eines rechtskräftigen Strafbefehls, so genügt bezüglich der Einzelheiten im Allgemeinen ein Verweis auf das Strafverfahren. Das Gericht darf bei einem im Grundsatz anerkannten Sachverhalt die wenig umfangreichen Strafakten konsultieren oder die Fragepflicht ausüben ([VS BZG C3 23/92 E. 2.5–2.6](https://entscheidsuche.ch/docs/VS_Gerichte/VS_BZG_999_C3-23-92_2024-01-17.pdf)).
@@ -137,19 +149,20 @@ Die Beweisführungslast (Art. 55 Abs. 1 ZPO, 2. Obliegenheit) fordert, dass die 
 1. Jede anspruchsbegründende Tatsache in der Klageschrift substanziiert behaupten — der pauschale Verweis auf Beilagen genügt grundsätzlich nicht (BGE 144 III 519 E. 5.2.1).
 2. Die Behauptungslast folgt der Beweislast nach Art. 8 ZGB: Wer aus einem Recht einen Anspruch ableitet, hat die rechtsbegründenden Tatsachen vorzutragen (BGE 152 III 257 E. 7.2.1).
 3. Bei Rechnungsklagen: Die Einzelheiten der Forderung im Tatsachenvortrag aufführen, nicht erst im Beweisverfahren. Die Substantiierung muss so konkret sein, dass darüber Beweis erhoben werden kann (BGE 144 III 519 E. 5.2.1.1).
+4. Auch innere, subjektive oder hypothetische Tatsachen (wie den hypothetischen Entschluss zu einem Schwangerschaftsabbruch in der Arzthaftung) ausdrücklich in den erstinstanzlichen Rechtsschriften behaupten; weder die blosse Klageerhebung noch allgemeine Statistiken oder eine Aussage in der Parteibefragung ersetzen die fehlende Tatsachenbehauptung, und ein Nachschieben in der Berufungsantwort ist verspätet ([BGer 4A_68/2026 vom 28. Oktober 2026 E. 3.2–3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)).
 
 **Für die beklagte Partei:**
 
-4. Jede bestrittene Tatsache einzeln und substanziiert bestreiten — pauschale Bestreitungen genügen nicht (BGE 144 III 519 E. 5.2.2.3).
-5. Je detaillierter die klägerische Behauptung, desto konkreter muss die Bestreitung ausfallen. Die blosse Bestreitung des Gesamtbetrags einer Rechnung reicht nicht, wenn die Einzelpositionen substanziiert behauptet wurden (BGE 144 III 519 E. 5.3).
-6. Im Widerklageverfahren: Die Widerklagefrist nach Art. 224 Abs. 1 ZPO wird durch eine gerichtliche Nachfrist nach Art. 56 ZPO nicht verlängert (BGE 146 III 413 E. 4.2).
+5. Jede bestrittene Tatsache einzeln und substanziiert bestreiten — pauschale Bestreitungen genügen nicht (BGE 144 III 519 E. 5.2.2.3).
+6. Je detaillierter die klägerische Behauptung, desto konkreter muss die Bestreitung ausfallen. Die blosse Bestreitung des Gesamtbetrags einer Rechnung reicht nicht, wenn die Einzelpositionen substanziiert behauptet wurden (BGE 144 III 519 E. 5.3).
+7. Im Widerklageverfahren: Die Widerklagefrist nach Art. 224 Abs. 1 ZPO wird durch eine gerichtliche Nachfrist nach Art. 56 ZPO nicht verlängert (BGE 146 III 413 E. 4.2).
 
 **Für das Gericht:**
 
-7. Die Fragepflicht nach Art. 56 ZPO dient der Klarstellung, nicht der Prozessführungshilfe. Sie berechtigt nicht, den Parteien Argumentsvorschläge zu unterbreiten (BGE 142 III 462 E. 4.3; BGE 146 III 413 E. 4.2).
-8. Gegenüber anwaltlich vertretenen Parteien ist die Fragepflicht mit grösster Zurückhaltung auszuüben (BGE 146 III 413 E. 4.2).
-9. Im Kindesunterhaltsverfahren gewonnen Erkenntnisse dürfen für den nachehelichen Unterhalt nicht ausgeblendet werden; für ausschliesslich den nachehelichen Unterhalt betreffende Streitpunkte bleibt es bei der Verhandlungsmaxime (BGE 152 III 257 E. 7.1).
-10. Von den Parteien nicht behauptete Tatsachen dürfen dem Urteil nicht zugrunde gelegt werden; der Richter ist an den Parteivortrag gebunden (BGE 142 III 462 E. 4.4).
+8. Die Fragepflicht nach Art. 56 ZPO dient der Klarstellung, nicht der Prozessführungshilfe. Sie berechtigt nicht, den Parteien Argumentsvorschläge zu unterbreiten (BGE 142 III 462 E. 4.3; BGE 146 III 413 E. 4.2).
+9. Gegenüber anwaltlich vertretenen Parteien ist die Fragepflicht mit grösster Zurückhaltung auszuüben (BGE 146 III 413 E. 4.2).
+10. Im Kindesunterhaltsverfahren gewonnen Erkenntnisse dürfen für den nachehelichen Unterhalt nicht ausgeblendet werden; für ausschliesslich den nachehelichen Unterhalt betreffende Streitpunkte bleibt es bei der Verhandlungsmaxime (BGE 152 III 257 E. 7.1).
+11. Von den Parteien nicht behauptete Tatsachen dürfen dem Urteil nicht zugrunde gelegt werden; der Richter ist an den Parteivortrag gebunden (BGE 142 III 462 E. 4.4).
 
 ---
 

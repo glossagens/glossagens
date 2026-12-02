@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 31 AVIG"
 weight: 99
 date: 2026-11-26
-lastmod: 2026-11-26
+lastmod: 2026-12-02
 description: "Übersicht der Leitentscheide und praxisrelevanten Urteile zu Art. 31 AVIG – Anspruchsvoraussetzungen und Ausschlussgründe bei der Kurzarbeitsentschädigung"
 tags: ["Rechtsprechung", "AVIG", "Kurzarbeitsentschädigung", "Arbeitgeberähnliche Stellung", "Arbeitszeiterfassung"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 8C_305/2026 vom 5. November 2026 unter II. Weitere Entscheide; entscheidsuche-Suche ohne Treffer, Volltext über swiss-caselaw (get_decision, bger_8C_305_2026) gesichtet und Sachverhalt, Kernaussage sowie Pinpoints gegen die Erwägungen geprüft; Verlinkung über opencaselaw-Rückfall."
   - date: 2026-11-26
     by: "Antigravity Agent"
     model: "gemini-4-neon"
@@ -102,6 +106,11 @@ revisions:
 [BGer 8C_18/2024 vom 9. Juli 2024 E. 3.2.1 und E. 6.3.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-18-2024_2024-07-09.html)
 * **Sachverhalt:** Eine Hausdurchsuchung und anschliessende SECO-Revision bei einer Handelsgesellschaft ergaben, dass Grosskundenbetreuer während gemeldeter Kurzarbeit gearbeitet hatten und angewiesen worden waren, nicht die effektiv geleisteten Stunden zu erfassen.
 * **Kernaussage:** Untaugliche und widersprüchliche Arbeitszeiterfassungen schliessen den Anspruch nach Art. 31 Abs. 3 lit. a AVIG aus und rechtfertigen die Rückforderung (E. 3.2.1, E. 6.4). Die prospektive Bewilligung der Voranmeldung durch die kantonale Amtsstelle begründet keinen Vertrauensschutz gegenüber einer späteren Arbeitgeberkontrolle durch das SECO (E. 6.3.2).
+
+### **Pauschalierte Excel-Tabellen und fehlender guter Glaube beim Rückerstattungserlass (Abs. 3 lit. a)**
+[BGer 8C_305/2026 vom 5. November 2026 E. 4.2.3, E. 5 und E. 7.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_305_2026)
+* **Sachverhalt:** Eine Freiburger Aktiengesellschaft bezog ab März 2020 erstmals Kurzarbeitsentschädigung und legte bei der späteren SECO-Kontrolle statt überprüfbarer Auszüge aus ihrem Planungssystem lediglich pauschalierte Excel-Tabellen mit täglichen Gesamttotalen bzw. 50-%-Ausfallschätzungen ohne Beginn- und Endzeiten und ohne klare Ausscheidung von Überstunden sowie sonstigen Absenzen vor. Das SECO forderte Fr. 215'712.55 rechtskräftig zurück; das Erlassgesuch (vor Bundesgericht noch maximal Fr. 204'512.55) wurde abgewiesen.
+* **Kernaussage:** Art. 31 Abs. 3 lit. a AVIG i.V.m. Art. 46b Abs. 1 AVIV verlangt keine zwingend mechanische oder elektronische Erfassung, wohl aber eine hinreichend detaillierte, tägliche echtzeitliche Aufzeichnung, die nicht durch nachträglich erstellte Dokumente oder pauschalierte Stundentotale ersetzt werden kann (E. 4.2.3, E. 5, E. 7.2; Bestätigung von BGE 150 V 249 E. 5.1.2). Bei klaren Hinweisen in den KAE-Formularen schliesst das Fehlen eines solchen Kontrollsystems wegen grober Fahrlässigkeit den guten Glauben im Erlassverfahren (Art. 25 Abs. 1 ATSG) aus — auch beim Covid-19-Erstbezug und ohne Vorabprüfungspflicht der Arbeitslosenkasse oder kantonalen Amtsstelle (E. 4.2.3, E. 6.1, E. 7.2).
 
 ### **Gesetzeswidrigkeit der SECO-Weisung Rz. B32 bei Auslandstätigkeit (Abs. 3 lit. a)**
 [AG OG VBE.2023.90 vom 6. Juli 2023 E. 3.3 und E. 4](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_007_VBE-2023-90_2023-07-06.pdf)

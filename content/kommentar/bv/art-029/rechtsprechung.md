@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 29 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-01
-description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch und unentgeltliche Rechtspflege."
-tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "Wiedererwägung", "unentgeltliche Rechtspflege", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
+lastmod: 2026-12-02
+description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch und unentgeltliche Rechtspflege."
+tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "überspitzter Formalismus", "Wiedererwägung", "unentgeltliche Rechtspflege", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 2C_241/2026 vom 11. November 2026 (publiziert 02.12.2026) in Abschnitt II (Weitere Entscheide): Überspitzter Formalismus und formelle Rechtsverweigerung (Art. 29 Abs. 1 BV) sowie Verletzung der Begründungspflicht (Art. 29 Abs. 2 BV) durch Übergehen erstinstanzlicher Entschädigungsfolgen im ausländerrechtlichen Haftverlängerungsverfahren nach Gutheissung in der Hauptsache trotz allgemeinen Entschädigungsantrags. Volltext via swiss-caselaw__get_decision abgerufen (entscheidsuche.ch ohne Treffer, get_decision_structure ohne Eintrag, Rückfall-URL verwendet); Kernaussage und Pinpoints (E. 4.1–4.3, E. 4.5–4.8) gegen den wörtlichen Originaltext geprüft."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -250,6 +254,14 @@ revisions:
 
 ---
 
+#### [BGer 2C_241/2026 vom 11. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_241_2026)
+- **Thema**: Überspitzter Formalismus, formelle Rechtsverweigerung und Begründungspflicht bei Nichtregelung erstinstanzlicher Entschädigungsfolgen im ausländerrechtlichen Haftverlängerungsverfahren
+- **Kernaussage**: Eine formelle Rechtsverweigerung nach Art. 29 Abs. 1 BV liegt auch vor, wenn einzelne Anträge oder Teile davon nicht behandelt werden (E. 4.1). Heisst das Verwaltungsgericht eine Beschwerde gegen eine Haftverlängerung (Ausschaffungshaft) gut, übergeht aber die erstinstanzlichen Entschädigungsfolgen vor dem Zwangsmassnahmengericht mit dem Argument, der Betroffene habe nur das «Urteil» und nicht die «Verfügung» über die (nach § 16 Abs. 4 VRG/ZH rückerstattungspflichtige) unentgeltliche Rechtsverbeiständung angefochten, handelt es überspitzt formalistisch (E. 4.6–4.8): Die Zusprechung einer Parteientschädigung (§ 17 Abs. 2 VRG/ZH) hängt untrennbar vom Verfahrensausgang ab und macht die unentgeltliche Rechtsverbeiständung im entsprechenden Umfang nachträglich gegenstandslos; das Rechtsbegehren «Alles unter Kosten- und Entschädigungsfolgen zzgl. MwSt. zulasten des Beschwerdegegners» erfasst nach Treu und Glauben auch die erstinstanzlichen Entschädigungsfolgen (E. 4.7). Die Nichtbehandlung dieses Antrags verletzt Art. 29 Abs. 1 BV und — soweit eine Begründung dazu fehlt — zugleich Art. 29 Abs. 2 BV (E. 4.8).
+- **Einschlägig für**: Art. 29 Abs. 1 BV; Art. 29 Abs. 2 BV; überspitzter Formalismus; formelle Rechtsverweigerung; Begründungspflicht; Auslegung von Rechtsbegehren nach Treu und Glauben; erstinstanzliche Parteientschädigung; unentgeltliche Rechtsverbeiständung; Ausschaffungshaft
+- **Relevante Erwägungen**: E. 4.1–4.3 und E. 4.5–4.8
+
+---
+
 #### [BVGer A-3785/2025 vom 30. September 2026](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-3785-2025_2026-09-30.pdf)
 - **Thema**: Rechtliches Gehör und Überraschungsverbot vor fristloser Kündigung im öffentlich-rechtlichen Dienstverhältnis
 - **Kernaussage**: Der verfassungsrechtliche Anspruch auf rechtliches Gehör nach Art. 29 Abs. 2 BV i.V.m. Art. 30 Abs. 1 VwVG verlangt, dass dem Angestellten vor dem Erlass einer fristlosen Kündigung die konkreten Vorwürfe eröffnet werden und ihm Gelegenheit geboten wird, sich dazu zu äussern. Eine fristlose Auflösung des öffentlich-rechtlichen Arbeitsverhältnisses ohne vorgängige Anhörung stellt eine schwerwiegende Verletzung des Gehörsanspruchs dar.
@@ -269,4 +281,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 1. Dezember 2026*
+*Letzte Aktualisierung: 2. Dezember 2026*

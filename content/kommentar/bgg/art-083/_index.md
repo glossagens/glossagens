@@ -2,10 +2,14 @@
 title: "Art. 83 BGG — Ausnahmen von der Beschwerde"
 weight: 83
 date: 2026-05-23
-lastmod: 2026-10-15
+lastmod: 2026-12-02
 description: "Praxiskommentar zu Art. 83 BGG: Der exhaustive Negativkatalog zur Beschwerde in öffentlich-rechtlichen Angelegenheiten — Grundsatz der Einheit des Verfahrens, Grenzen der Star-Praxis bei Vorinstanzen, Schwellenwerte und Grundsatzfragen bei Beschaffungen, Disziplinarmassnahmen im öffentlichen Dienstrecht, Noten- vs. Organisationsentscheide bei Prüfungen sowie aktuelle Kasuistik zum Asyl- und Ausländerrecht (inkl. BGer 2C_395/2026 zum Schutzstatus S)."
 tags: ["BGG", "Bundesgericht", "Beschwerdeunzulässigkeit", "Ausnahmekatalog", "Einheit des Verfahrens", "Star-Praxis", "Rechtsverweigerung", "Öffentliche Beschaffungen", "Öffentlich-rechtliche Arbeitsverhältnisse", "Prüfungsentscheide", "Ausländerrecht", "Asylrecht", "Status S"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 2C_452/2026 vom 27. Oktober 2026 zu Art. 83 lit. t BGG (Abgrenzung bei Abschreibung zufolge Gegenstandslosigkeit nach nachträglichem Diplomerwerb). Volltext und Erwägungen via swiss-caselaw (get_decision, get_erwaegung) geprüft; entscheidsuche ohne Treffer, Verlinkung im Rückfall auf mcp.opencaselaw.ch."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -266,7 +270,19 @@ Das Bundesgericht verwarf die Anwendung von Art. 83 lit. t BGG und trat auf die 
 
 ([BGE 147 I 73 E. 1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-73_2021.html#consideration_1.2)).
 
-#### 3. Kasuistikübersicht zu Art. 83 lit. t BGG
+#### 3. Verworfen (Beschwerde zulässig): Abschreibung zufolge Gegenstandslosigkeit nach nachträglichem Erwerb des Berufsdiploms
+
+Auch bei einem verfahrensrechtlichen Abschreibungsentscheid im Anschluss an eine Prüfungsanfechtung greift die Ausschlussklausel von Art. 83 lit. t BGG nicht, solange vor Bundesgericht nicht die Fähigkeitsbewertung selbst streitig bleibt:
+
+Eine Kandidatin scheiterte am Qualifikationsverfahren für das eidgenössische Fähigkeitszeugnis (EFZ) als Fachfrau Gesundheit, was das Waadtländer *Département de l'enseignement et de la formation professionnelle* am 27. Januar 2026 bestätigte. Sie focht diesen Entscheid beim Waadtländer Kantonsgericht an. Während des hängigen Beschwerdeverfahrens wiederholte sie am 18. Juni 2026 die Prüfung, bestand diese und erlangte im Juli 2026 das EFZ. Das Kantonsgericht schrieb das Verfahren am 24. Juli 2026 als gegenstandslos geworden vom Register ab (*décision de radiation*). Dagegen erhob die Betroffene Beschwerde in öffentlich-rechtlichen Angelegenheiten sowie subsidiäre Verfassungsbeschwerde ans Bundesgericht.
+
+Das Bundesgericht bejahte die Zulässigkeit der Beschwerde in öffentlich-rechtlichen Angelegenheiten (soweit keine unzulässigen Feststellungsbegehren vorlagen, vgl. E. 1.3) und erklärte die subsidiäre Verfassungsbeschwerde für unzulässig (Art. 113 BGG *e contrario*):
+
+> «Un recours en matière de droit public est donc exclu lorsque la décision litigieuse porte matériellement sur l'évaluation des aptitudes intellectuelles ou physiques du candidat et que celle-ci reste litigieuse devant le Tribunal fédéral (cf. ATF 147 I 73 consid. 1.2). [...] La décision attaquée consiste en une décision de radiation. Elle équivaut à une décision de non-entrée en matière pour un motif tiré des règles de la procédure. Le litige échappe donc à la clause d'irrecevabilité de l'art. 83 let. t LTF et la voie du recours en matière de droit public est ouverte.»
+
+([BGer 2C_452/2026 vom 27. Oktober 2026, E. 1.1](https://mcp.opencaselaw.ch/entscheid/bger_2C_452_2026)). In der Sache wies das Bundesgericht die Beschwerde allerdings ab, soweit es darauf eintrat: Mit dem nachträglichen Erwerb des EFZ seien die beruflichen und finanziellen Folgen des früheren Nichtbestehens vergangen, weshalb kein aktuelles praktisches Rechtsschutzinteresse im Sinne von Art. 89 Abs. 1 lit. c BGG mehr bestehe ([E. 5.2.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_452_2026)).
+
+#### 4. Kasuistikübersicht zu Art. 83 lit. t BGG
 
 | Gegenstand des angefochtenen Entscheids | Qualifikation | Beurteilung | Entscheid |
 |---|---|---|---|
@@ -275,8 +291,9 @@ Das Bundesgericht verwarf die Anwendung von Art. 83 lit. t BGG und trat auf die 
 | Gewährung von Nachteilsausgleich (Zeitzuschlag bei Legasthenie) | Organisatorische Prüfungsmodalität | **Zulässig**; Art. 83 lit. t BGG greift nicht | [BGE 147 I 73 E. 1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-73_2021.html#consideration_1.2) |
 | Zulassung zu einer universitären Masterprüfung / Immatrikulation | Formelle Zulassungsvoraussetzung | **Zulässig**; kein Prüfungsresultat betroffen | [BGE 136 II 65 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-136-II-65_2010.html) |
 | Disziplinarischer Ausschluss von der Prüfung wegen Täuschungsversuchs | Disziplinarmassnahme (sofern getrennt von Benotung) | **Zulässig**; keine intellektuelle Fähigkeitsbewertung | [BGE 138 II 42 E. 1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-II-42_2012.html) |
+| Abschreibung einer Prüfungsbeschwerde vom Register wegen Gegenstandslosigkeit nach nachträglichem Diplomerwerb | Verfahrensrechtlicher Abschreibungsentscheid (entspricht Nichteintreten) | **Zulässig**; Art. 83 lit. t BGG greift nicht, da Fähigkeitsbewertung nicht streitig bleibt (Abweisung in der Sache mangels aktuellem Interesse) | [BGer 2C_452/2026 vom 27. Oktober 2026, E. 1.1](https://mcp.opencaselaw.ch/entscheid/bger_2C_452_2026) |
 
-> **Leitsatz.** Art. 83 lit. t BGG sperrt ausschliesslich die Überprüfung materieller Fähigkeits- und Notenbewertungen durch das Bundesgericht. Entscheide über Prüfungsbedingungen, Nachteilsausgleich, Zulassungsvoraussetzungen oder Prüfungsausschlüsse sind organisatorischer Natur und mit der Beschwerde in öffentlich-rechtlichen Angelegenheiten anfechtbar.
+> **Leitsatz.** Art. 83 lit. t BGG sperrt ausschliesslich die Überprüfung materieller Fähigkeits- und Notenbewertungen durch das Bundesgericht, sofern diese vor Bundesgericht streitig bleiben. Entscheide über Prüfungsbedingungen, Nachteilsausgleich, Zulassungsvoraussetzungen, Prüfungsausschlüsse oder verfahrensrechtliche Abschreibungsentscheide wegen Gegenstandslosigkeit sind organisatorischer bzw. prozessualer Natur und mit der Beschwerde in öffentlich-rechtlichen Angelegenheiten anfechtbar.
 
 ---
 
@@ -329,7 +346,7 @@ Bei kantonalen und kommunalen Vergaben stellt sich bei Bau- und Dienstleistungsp
 1. Bei ausländerrechtlichen Bewilligungen (Art. 83 lit. c Ziff. 2 BGG) in der Beschwerdeschrift stets an erster Stelle und substanziiert darlegen, woraus sich ein bundes- oder völkerrechtlicher Anspruch ergibt (z.B. Art. 8 EMRK, Art. 42/50 AIG, FZA). Eine blosse Berufung auf einen Härtefall führt zum sofortigen Nichteintreten ([BGE 144 I 266 E. 3.9](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-144-I-266_2018.html); [BGE 149 I 72 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-149-I-72_2023.html#consideration_1.1)).
 2. Gegen Urteile des Bundesverwaltungsgerichts im Asyl- und Schutzstatusbereich (Status S) keine Rechtsverweigerungsbeschwerde (Art. 94 BGG) und keine subsidiäre Verfassungsbeschwerde erheben: Beide Rechtswege sind absolut unzulässig ([BGer 2C_395/2026 E. 1.2–1.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.09.2026_2C_395/2026)). Bei systematischen Gehörs- oder Verfahrensmängeln des Gerichts den Fall direkt bei der Verwaltungskommission des Bundesgerichts als Aufsichtsanzeige deponieren (Art. 30 Abs. 2 BGG analog).
 3. In Vergabestreitigkeiten (Art. 83 lit. f BGG) zwingend zwei Punkte belegen: Erstens die genaue Schwellenwertberechnung nach Art. 52 BöB/IVöB und zweitens in einer gesonderten Rüge begründen, weshalb eine Rechtsfrage von grundsätzlicher Bedeutung vorliegt. Fehlt eines von beiden, tritt das Bundesgericht nicht ein ([BGE 141 II 14 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-141-II-14_2015.html#consideration_1.1); [BGE 146 II 276 E. 1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-146-II-276_2020.html)).
-4. Bei Prüfungsanfechtungen (Art. 83 lit. t BGG) sorgfältig trennen: Richtet sich der Angriff gegen die Notenbewertung, steht nur die subsidiäre Verfassungsbeschwerde wegen Willkür offen ([BGE 136 I 229 E. 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-136-I-229_2010.html#consideration_1)). Geht es um Nachteilsausgleich, Prüfungszulassung oder Verfahrensregeln, ist die Beschwerde in öffentlich-rechtlichen Angelegenheiten zulässig ([BGE 147 I 73 E. 1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-73_2021.html#consideration_1.2)).
+4. Bei Prüfungsanfechtungen (Art. 83 lit. t BGG) sorgfältig trennen: Richtet sich der Angriff gegen die Notenbewertung, steht nur die subsidiäre Verfassungsbeschwerde wegen Willkür offen ([BGE 136 I 229 E. 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-136-I-229_2010.html#consideration_1)). Geht es um Nachteilsausgleich, Prüfungszulassung oder Verfahrensregeln — einschliesslich einer vorinstanzlichen Abschreibung vom Register zufolge Gegenstandslosigkeit —, ist die Beschwerde in öffentlich-rechtlichen Angelegenheiten zulässig ([BGE 147 I 73 E. 1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-73_2021.html#consideration_1.2); [BGer 2C_452/2026 vom 27. Oktober 2026, E. 1.1](https://mcp.opencaselaw.ch/entscheid/bger_2C_452_2026)). Zu beachten bleibt jedoch, dass das Bestehen einer Wiederholungsprüfung während des hängigen Verfahrens das aktuelle Rechtsschutzinteresse an der Anfechtung des früheren Nichtbestehens regelmässig entfallen lässt ([E. 5.2.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_452_2026)).
 5. In öffentlich-rechtlichen Personalstreitigkeiten (Art. 83 lit. g BGG) den vermögensrechtlichen Charakter sofort beziffern (Lohnnachforderung, Entschädigung). Handelt es sich um einen reinen Verweis, scheidet die Einheitsbeschwerde aus ([BGer 1C_277/2023 E. 1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-277-2023_2024-03-12.html); [BGE 142 II 259 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-259_2016.html#consideration_3)).
 6. Nach dem Grundsatz der Einheit des Verfahrens kann ein Zwischenentscheid (z.B. Kostenvorschuss, Verweigerung der unentgeltlichen Rechtspflege) nie mit einem weitergehenden Rechtsmittel angefochten werden als der Sachentscheid selbst ([BGE 145 II 168 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-145-II-168_2019.html); [BGer 2C_395/2026 E. 1.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.09.2026_2C_395/2026)).
 

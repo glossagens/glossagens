@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 7 StPO"
 weight: 99
 date: 2026-05-24
-lastmod: "2026-10-30"
+lastmod: 2026-12-02
 description: "Leitentscheide und systematische Rechtsprechung zu Art. 7 StPO: Verfolgungszwang, Ermächtigungsvorbehalt, parlamentarische Immunität, in dubio pro duriore und kantonale Praxis."
 tags: ["Rechtsprechung", "StPO", "Verfolgungszwang", "Offizialmaxime", "Ermächtigungsvorbehalt", "in dubio pro duriore", "Nichtanhandnahme"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Ergänzung von BGer 1C_334/2026 vom 19. November 2026 (publiziert am 02.12.2026): Keine Unterstellung von Ärztinnen und Ärzten einer privatrechtlichen Kinder- und Jugendpsychiatrie-Stiftung beim Vollzug fürsorgerischer Unterbringungen / KESB-Meldung unter den Ermächtigungsvorbehalt nach Art. 7 Abs. 2 lit. b StPO. Volltext gegen swiss-caselaw (bger_1C_334_2026) geprüft; entscheidsuche.ch ohne Treffer, daher Rückfall auf opencaselaw.ch gemäss D.2a."
   - date: 2026-10-30
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -71,6 +75,19 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts
+
+### [BGer 1C_334/2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_334_2026) — Bundesgericht, 19. November 2026
+- **Thema**: Restriktive Auslegung des Ermächtigungsvorbehalts bei privatrechtlichen Institutionen (Kinder- und Jugendpsychiatrie-Stiftung; Vollzug fürsorgerischer Unterbringungen)
+- **Sachverhalt**: Eine Jugendliche (Jahrgang 2007) wurde im September 2025 fürsorgerisch in einer von einer privatrechtlichen Stiftung betriebenen Kinder- und Jugendpsychiatrie untergebracht. Zwei dort tätige Ärzte (Oberarzt i.V. und Chefarzt) erstatteten der KESB Region St. Gallen eine Gefährdungsmeldung, worauf die Mutter Strafantrag wegen übler Nachrede (Art. 173 StGB) stellte. Die Anklagekammer des Kantons St. Gallen bejahte den Ermächtigungsvorbehalt nach Art. 7 Abs. 2 lit. b StPO i.V.m. Art. 17 Abs. 2 lit. b EG-StPO/SG wegen der zentralen Gesundheitsversorgungsaufgabe und des Vollzugs fürsorgerischer Unterbringungen (inkl. Entlassungsentscheid nach Art. 426 Abs. 1, Art. 429 Abs. 1 und 3 ZGB) und verweigerte die Ermächtigung.
+- **Kernaussage**:
+  1. Art. 7 Abs. 2 lit. b StPO ist einschränkend auszulegen; Privatpersonen, denen öffentliche Aufgaben übertragen werden, sind grundsätzlich vom Ermächtigungserfordernis auszunehmen, solange keine zwingenden Gründe für eine Ausnahme sprechen ([E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_1C_334_2026#e-3-5)).
+  2. Selbst unter der offengelassenen Annahme einer Staatsaufgabe sind keine zwingenden Gründe erkennbar, stationäre psychiatrische Behandlungen von Kindern und Jugendlichen sowie den Vollzug fürsorgerischer Unterbringungen im Kanton St. Gallen einzig einer bestimmten privatrechtlichen Stiftung zu übertragen — zumal zumindest in einem Teilbereich ein Angebot des Ostschweizer Kinderspitals besteht und andere Institutionen der Kinder- und Jugendpsychiatrie solche Leistungen ebenfalls erbringen können ([E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_1C_334_2026#e-3-5)).
+  3. Die Unterstellung der Klinikärzte unter das Ermächtigungsverfahren verletzt Bundesrecht; statt einer Ermächtigungsprüfung hat direkt die Staatsanwaltschaft über das Vorliegen eines ausreichenden Anfangsverdachts und die Anhandnahme zu entscheiden ([E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_1C_334_2026#e-3-5)).
+  4. Das Bundesgericht prüft die Anwendbarkeit des Ermächtigungserfordernisses als bundesrechtliche Prozessvoraussetzung auch des vorinstanzlichen Verfahrens von Amtes wegen ([E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_1C_334_2026#e-3-2)); wer durch eine behauptete üble Nachrede in einer KESB-Meldung unmittelbar in seinen Rechten verletzt ist, gilt als geschädigte Person (Art. 115 Abs. 1 StPO) und ist nach Art. 89 Abs. 1 lit. b und c BGG beschwerdelegitimiert ([E. 1.3](https://mcp.opencaselaw.ch/entscheid/bger_1C_334_2026#e-1-3)).
+- **Einschlägig für**: Art. 7 Abs. 2 lit. b StPO; Art. 115 Abs. 1 StPO; Art. 89 Abs. 1 BGG; Art. 314b, 426, 429 ZGB
+→ [BGer 1C_334/2026 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_334_2026)
+
+---
 
 ### [BGer 1C_539/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-539-2025_2026-10-13.html) — Bundesgericht, 13. Oktober 2026
 - **Thema**: Ausschluss privater Gerichtsgutachter vom Ermächtigungsvorbehalt (Art. 7 Abs. 2 lit. b StPO)
@@ -215,7 +232,8 @@ revisions:
 | **12** | [SG AK.2022.115-AK](https://mcp.opencaselaw.ch/entscheid/sg_gerichte_AK.2022.115-AK) | AK SG, 08.06.2022 | Polizeilicher Taser-Einsatz; Ermächtigung wegen unklarer Verhältnismässigkeit erteilt |
 | **13** | [SG AK.2022.326-AK](https://mcp.opencaselaw.ch/entscheid/sg_gerichte_AK.2022.326-AK) | AK SG, 27.10.2022 | Vorwurf von Kopfschlägen durch Arztbefund widerlegt; Ermächtigung verweigert |
 | **14** | [BL 470 15 253](https://mcp.opencaselaw.ch/entscheid/bl_gerichte_470_15_253) | KG BL, 22.12.2015 | Parlamentarische Immunität (Art. 7 Abs. 2 lit. a StPO); zeitliche Fortwirkung nach Mandatsende |
+| **15** | [BGer 1C_334/2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_334_2026) | BGer, 19.11.2026 | Keine Unterstellung von Ärzten einer privatrechtlichen Psychiatrie-Stiftung unter Art. 7 Abs. 2 lit. b StPO mangels zwingender Gründe |
 
 ---
 
-*Letzte Aktualisierung: 24. September 2026*
+*Letzte Aktualisierung: 2. Dezember 2026*

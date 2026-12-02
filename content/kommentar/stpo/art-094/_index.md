@@ -2,10 +2,14 @@
 title: "Art. 94 StPO — Wiederherstellung"
 weight: 94
 date: "2026-06-12"
-lastmod: 2026-10-15
+lastmod: 2026-12-02
 description: "Kommentar zu Art. 94 StPO: Wiederherstellung versäumter Fristen und Termine — strenger Verschuldensmassstab, Zurechnung des Anwaltsverschuldens und die Ausnahme bei notwendiger Verteidigung."
-tags: ["StPO", "Wiederherstellung", "Fristen", "notwendige Verteidigung", "Zurechnung", "Säumnis", "Terminversäumnis", "Zustellfiktion"]
+tags: ["StPO", "Wiederherstellung", "Fristen", "notwendige Verteidigung", "Zurechnung", "Säumnis", "Terminversäumnis", "Zustellfiktion", "Rechtsverweigerung"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 7B_1269/2026 vom 17. November 2026 zu Art. 94 Abs. 4 und 5 StPO eingearbeitet (Pflicht zum formellen schriftlichen Entscheid über Wiederherstellungsgesuche; Rechtsverweigerung bei blossem Schreiben der Verfahrensleiterin). Entscheid via entscheidsuche gesucht (0 Treffer, noch nicht indexiert), daher Rückfall auf OpenCaseLaw (get_decision, cite); alle Aussagen und Pinpoints (E. 1.1–1.5.3) gegen den Volltext geprüft; Art. 94 StPO über Fedlex gegengeprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -84,7 +88,7 @@ Der Entscheid **verweigerte** die Wiederherstellung — er begründet die Ausnah
 
 **Aufschiebende Wirkung (Abs. 3).** Das Gesuch hat aufschiebende Wirkung nur, wenn die zuständige Behörde sie erteilt; sie tritt nicht von Gesetzes wegen ein.
 
-**Schriftliches Verfahren (Abs. 4).** Über das Gesuch entscheidet die Strafbehörde im schriftlichen Verfahren.
+**Schriftliches Verfahren und Entscheidpflicht (Abs. 4).** Über das Gesuch entscheidet die zuständige Strafbehörde im schriftlichen Verfahren. Sie muss darüber einen verbindlichen Entscheid nach Art. 80 f. StPO fällen — auch dann, wenn sie das Gesuch als verspätet oder ungenügend begründet erachtet; ob die gesetzlichen Voraussetzungen erfüllt sind, ist gerade Gegenstand dieses Entscheids ([BGer 7B_1269/2026 vom 17. November 2026, E. 1.5.1 f.](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026#e-1-5-2)). Zwar hängt der Entscheidcharakter eines behördlichen Schreibens nicht allein von seiner Bezeichnung oder äusseren Form ab, sondern davon, ob daraus ein verbindliches Befinden der zuständigen Behörde hervorgeht ([E. 1.5.1](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026#e-1-5-1)). Ein blosses Schreiben der Verfahrensleiterin mit inhaltlicher Stellungnahme (etwa zum angeblichen rechtskräftigen Verfahrensabschluss und zur Unbeantwortetheit weiterer Eingaben), das weder als Beschluss noch als Verfügung bezeichnet ist und weder ein Dispositiv noch eine Rechtsmittelbelehrung enthält, lässt jedoch in seiner Gesamtheit nicht auf einen verbindlichen Entscheidungsakt der zuständigen Strafbehörde schliessen ([E. 1.5.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026#e-1-5-2)). Ebenso wenig ersetzt die Abschreibung eines zuvor zufolge Rückzugs erledigten bundesgerichtlichen Beschwerdeverfahrens den erforderlichen Entscheid ([a.a.O., E. 1.5.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026#e-1-5-2)). Bleibt ein erkennbarer anfechtbarer Entscheid aus, liegt eine formelle Rechtsverweigerung vor, gegen die jederzeit Beschwerde an das Bundesgericht nach Art. 94 i.V.m. Art. 100 Abs. 7 BGG geführt werden kann ([E. 1.1–1.3 und 1.5.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026#e-1-1)).
 
 ### E. Abgrenzung: keine Wiederherstellung ohne gültige Zustellung
 
@@ -96,7 +100,7 @@ Praktisch bedeutsam ist deshalb die **Zustellfiktion** von Art. 85 Abs. 4 lit. a
 
 ### F. Versäumte Termine (Abs. 5)
 
-Abs. 5 erklärt die Abs. 1–4 bei versäumten **Terminen** für sinngemäss anwendbar. Wird die Wiederherstellung bewilligt, setzt die Verfahrensleitung einen neuen Termin fest. Die Bestimmungen über das Abwesenheitsverfahren (Art. 366 ff. StPO) bleiben vorbehalten.
+Abs. 5 erklärt die Abs. 1–4 bei versäumten **Terminen** für sinngemäss anwendbar. Auch bei einem Gesuch um Wiederherstellung eines versäumten Verhandlungstermins — etwa nach Abschreibung des Berufungsverfahrens zufolge Fernbleibens von der Berufungsverhandlung — hat die zuständige Strafbehörde im schriftlichen Verfahren förmlich zu entscheiden ([BGer 7B_1269/2026 vom 17. November 2026, Sachverhalt A und E. 1.5.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026#e-1-5-2)). Wird die Wiederherstellung bewilligt, setzt die Verfahrensleitung einen neuen Termin fest. Die Bestimmungen über das Abwesenheitsverfahren (Art. 366 ff. StPO) bleiben vorbehalten.
 
 ## Rechtsprechung
 

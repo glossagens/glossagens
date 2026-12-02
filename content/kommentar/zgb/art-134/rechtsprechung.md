@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 134 ZGB"
 weight: 99
 date: "2026-08-28"
-lastmod: "2026-08-28"
+lastmod: 2026-12-02
 description: "Übersicht der Rechtsprechung zu Art. 134 ZGB – Abänderung von Scheidungsurteilen betreffend elterliche Sorge, Obhut, Kindesunterhalt und Besuchsrecht sowie Zuständigkeit zwischen Zivilgericht und KESB"
-tags: ["Rechtsprechung", "ZGB", "Elterliche Sorge", "Obhut", "Kindesunterhalt", "Besuchsrecht", "KESB", "Scheidung"]
+tags: ["Rechtsprechung", "ZGB", "Elterliche Sorge", "Obhut", "Kindesunterhalt", "Besuchsrecht", "KESB", "Scheidung", "Gerichtsstand"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 5A_206/2026 vom 9. September 2026 unter II. Weitere Entscheide ergänzt (örtlicher Gerichtsstand nach Art. 23 Abs. 1 ZPO bei direkter Abänderungsklage eines Elternteils gegen das Kind). Prüfweg: Volltext und Erwägungen E. 4.3.1–4.3.5 von bger_5A_206_2026 via swiss-caselaw (get_decision, get_erwaegung) geprüft; entscheidsuche ohne Treffer (Publikationsdatum 2026-12-02), daher Rückfall-Link auf opencaselaw gemäss D.2a; bestehende Entscheide nicht erneut geprüft."
   - date: 2026-08-28
     by: "Glossagens Agent"
     model: "gemini-3.7-flash"
@@ -57,6 +61,13 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und Kantone)
+
+### **Örtlicher Gerichtsstand bei direkter Abänderungsklage eines Elternteils gegen das Kind (Art. 23 Abs. 1 ZPO)**
+[BGer 5A_206/2026 vom 9. September 2026 E. 4.3.1–4.3.5](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)
+* **Sachverhalt:** Ein geschiedener Vater erhob am Gericht seines eigenen Wohnsitzes (Gerichtsregion Bern-Mittelland) eine Klage auf Abänderung des im Scheidungsurteil festgesetzten und bereits einmal herabgesetzten Kinderunterhaltsbeitrags direkt gegen sein bei Klageeinreichung noch minderjähriges Kind, das mit der Mutter in der Gerichtsregion Berner Jura-Seeland wohnte. Das Regionalgericht Bern-Mittelland wies sein Gesuch um unentgeltliche Rechtspflege wegen Aussichtslosigkeit ab, und das Obergericht des Kantons Bern bestätigte dies mangels örtlicher Zuständigkeit.
+* **Kernaussage:** Die Abänderung eines im Scheidungsurteil festgesetzten Kinderunterhaltsbeitrags richtet sich nach Art. 134 ZGB, der systematisch im dritten Abschnitt («Die Scheidungsfolgen») der Ersten Abteilung («Das Eherecht») des ZGB steht und verfahrensrechtlich in Art. 284 ZPO Niederschlag findet; der Verweis von Art. 134 Abs. 2 ZGB auf Art. 286 ZGB betrifft in erster Linie die materiellen Abänderungsvoraussetzungen. Da sich die Qualifikation einer Klage als «eherechtlich» im Sinne von Art. 23 Abs. 1 ZPO danach richtet, ob sie ihre Grundlage im Eherecht hat, und nicht danach, ob sich als Parteien beide Ehegatten gegenüberstehen, gilt der alternativ zwingende Gerichtsstand am Wohnsitz einer Partei auch für eine Klage des unterhaltspflichtigen Elternteils direkt gegen das minderjährige Kind. Eine auf Art. 23 Abs. 1 ZPO gestützte Abänderungsklage am Wohnsitz des klagenden Elternteils ist daher nicht wegen örtlicher Unzuständigkeit aussichtslos.
+
+---
 
 ### [BGer 5A_480/2022 vom 04.07.2022 E. 2](https://mcp.opencaselaw.ch/entscheid/bger_5A_480_2022)
 - **Thema**: Zwingende Kompetenzattraktion des Scheidungsabänderungsgerichts für den persönlichen Verkehr (Art. 134 Abs. 4 ZGB)
@@ -118,4 +129,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-28*
+*Letzte Aktualisierung: 2026-12-02*

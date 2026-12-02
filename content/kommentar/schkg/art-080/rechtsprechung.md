@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 80 SchKG"
 weight: 99
 date: 2026-09-12
-lastmod: 2026-11-18
-description: "Übersicht der Rechtsprechung zu Art. 80 SchKG — Definitive Rechtsöffnung, Vollstreckungstitel, gerichtliche Vergleiche, Verwaltungsverfügungen, Zession im Strafurteil (BGer 4A_291/2026), Ausländische Titel (LugÜ), Aberkennungsurteil, Prozessstandschaft, Prüfungsbefugnis, Grenzkasuistik."
-tags: ["Rechtsprechung", "SchKG", "Rechtsöffnung", "definitive Rechtsöffnung", "Vollstreckungstitel", "gerichtlicher Vergleich", "LugÜ", "Aberkennungsurteil", "Prüfungsbefugnis", "Grenzkasuistik", "Zession"]
+lastmod: 2026-12-02
+description: "Übersicht der Rechtsprechung zu Art. 80 SchKG — Definitive Rechtsöffnung, Vollstreckungstitel, gerichtliche Vergleiche, Verwaltungsverfügungen, Zession im Strafurteil (BGer 4A_291/2026), Ausländische Titel (LugÜ) und Schiedssprüche (NYÜ; BGer 4A_148/2025), Aberkennungsurteil, Prozessstandschaft, Prüfungsbefugnis, Grenzkasuistik."
+tags: ["Rechtsprechung", "SchKG", "Rechtsöffnung", "definitive Rechtsöffnung", "Vollstreckungstitel", "gerichtlicher Vergleich", "LugÜ", "Aberkennungsurteil", "Prüfungsbefugnis", "Grenzkasuistik", "Zession", "Schiedsspruch", "NYÜ"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 4A_148/2025 vom 4. August 2026 (publiziert am 02.12.2026) in Abschnitt II: Definitive Rechtsöffnung gestützt auf ausländischen LCIA-Schiedsspruch (Art. 80 Abs. 1 SchKG i.V.m. Art. 194 IPRG / Art. V Ziff. 1 lit. e NYÜ). Prüfung: entscheidsuche.ch ohne Treffer (Rückfall auf opencaselaw-URL), Volltext und Erwägungen (E. 5.1.1, 5.1.2, 5.3) via swiss-caselaw wörtlich geprüft."
   - date: 2026-11-18
     by: "Antigravity"
     model: "inherit"
@@ -165,6 +169,17 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ## II. Weitere Entscheide des Bundesgerichts
 
+### [BGer 4A_148/2025 vom 4. August 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_148_2025)
+- **Thema**: Definitive Rechtsöffnung gestützt auf ausländischen LCIA-Schiedsspruch (Art. 80 Abs. 1 SchKG i.V.m. Art. 194 IPRG / Art. V Ziff. 1 lit. e NYÜ); Verbindlichkeit ab Ausfällung; hängige Aufhebungsklage und britischer Reziprozitätsvorbehalt
+- **Kernaussage**:
+  1. *Inzidente Vollstreckbarerklärung nach Art. 194 IPRG / NYÜ*: Schiedssprüche sind Entscheiden staatlicher Gerichte im Sinne von Art. 80 Abs. 1 SchKG gleichgestellt. Ausländische Schiedssprüche können vorfrageweise im Verfahren der definitiven Rechtsöffnung anerkannt und für vollstreckbar erklärt werden; massgebend ist gemäss Art. 194 IPRG das NYÜ ([E. 5.1.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_148_2025#e-5-1-1)).
+  2. *Verbindlichkeit nach vereinbartem Schiedsreglement (Art. V Ziff. 1 lit. e NYÜ)*: Ob ein ausländischer Schiedsspruch verbindlich («binding») geworden ist, beurteilt sich in erster Linie nach den von den Parteien vereinbarten Verfahrensregeln und erst subsidiär nach dem Recht des Schiedsorts. Sieht die vereinbarte Schiedsordnung (hier die LCIA-Schiedsordnung, Art. 26.8: «final and binding») kein Rechtsmittel vor, wird der Schiedsspruch mit seiner Ausfällung verbindlich ([E. 5.1.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_148_2025#e-5-1-2) und [E. 5.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_148_2025#e-5-3)).
+  3. *Kein «double exequatur», hängige Aufhebungsklage und Reziprozitätsvorbehalt*: Der Schiedsspruch muss im Ursprungsstaat nicht vollstreckbar sein, und die Einreichung einer gerichtlichen Aufhebungsklage am Schiedsort nimmt ihm die Verbindlichkeit nicht ([E. 5.1.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_148_2025#e-5-1-2)). Zudem bestimmt der Reziprozitätsvorbehalt des Vereinigten Königreichs nicht das in der Schweiz anwendbare Recht, weil Art. 194 IPRG vorbehaltlos auf das NYÜ verweist ([E. 5.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_148_2025#e-5-3)).
+- **Konkreter Sachverhalt**: Eine italienische Schiffbaugesellschaft (Gläubigerin) verlangte in Genf die inzidente Anerkennung und Vollstreckbarerklärung sowie die definitive Rechtsöffnung über Fr. 379'165.40 gestützt auf einen am 12. Mai 2022 in London ergangenen Endschiedsspruch der London Court of International Arbitration (LCIA) gegen eine Genfer Uhrenfirma (Schuldnerin). Die Schuldnerin erhob am 9. Juni 2022 in England eine Aufhebungsklage und wandte im Rechtsöffnungsverfahren ein, der Schiedsspruch sei mangels englischer Vollstreckungszulassung («leave to enforce») und wegen des hängigen Aufhebungsverfahrens nach englischem Recht noch nicht verbindlich (Art. V Ziff. 1 lit. e NYÜ). Die Genfer Gerichte gewährten die definitive Rechtsöffnung; das Bundesgericht (I. zivilrechtliche Abteilung) wies die Beschwerde der Schuldnerin ab, soweit es darauf eintrat.
+- **Einschlägig für**: Art. 80 Abs. 1 SchKG; Art. 81 Abs. 3 SchKG; Art. 194 IPRG; Art. V Ziff. 1 lit. e NYÜ
+
+---
+
 ### [BGE 141 I 97](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_141-I-97_2014.html) (2014)
 - **Thema**: EMRK und Recht auf Anhörung im Rechtsöffnungsverfahren
 - **Kornaussage**: Art. 6 Ziff. 1 EMRK ist im Rechtsöffnungsverfahren anwendbar und gewährleistet dem Schuldner ein Recht auf mündliche Anhörung vor Erlass der definitiven Rechtsöffnung. Das summarische Verfahren genügt den Anforderungen, wenn der Schuldner die Möglichkeit hat, seine Einwendungen rechtzeitig vorzubringen.
@@ -216,4 +231,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-11-18*
+*Letzte Aktualisierung: 2026-12-02*

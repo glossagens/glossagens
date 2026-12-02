@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 49 BV"
 weight: 99
 date: 2026-08-09
-lastmod: 2026-11-15
+lastmod: 2026-12-02
 description: "Übersicht der Leitentscheide und weiteren Judikate zu Art. 49 BV — Vorrang des Bundesrechts, Kognition, abschliessende Bundesgesetzgebung und Bundeseinhaltungsaufsicht."
 tags: ["Rechtsprechung", "BV", "Vorrang", "Bundesrecht", "Kantonsrecht", "Normenkonflikt", "Derogation"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 6B_478/2026 vom 10. November 2026 unter II. Weitere Entscheide ergänzt. Sachverhalt und Kernaussage gegen den Volltext via swiss-caselaw (get_decision, cite) verifiziert; entscheidsuche.ch ohne Treffer (Rückfall auf opencaselaw.ch gemäss D.2a)."
   - date: 2026-11-15
     by: "Antigravity Subagent"
     model: "gemini-2.5-pro"
@@ -109,6 +113,14 @@ revisions:
 #### [BGE 128 I 295](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-128-I-295_2002.html) (2002) — Genfer Tabak- und Alkoholwerbeverbot
 - **Sachverhalt:** Ein Genfer Gesetz verbot Plakatwerbung für Tabakwaren und hochprozentigen Alkohol auf öffentlichem Grund und auf von öffentlichem Grund einsehbarem Privatgrund. Werbeagenturen machten eine Verletzung des Lebensmittelgesetzes und des Bundesgesetzes über den Binnenmarkt (BGBM) geltend.
 - **Kernaussage:** Das eidgenössische Lebensmittelrecht regelt Werbebeschränkungen für Tabak und Alkohol nicht abschliessend zum Nachteil strengerer kantonaler Polizeigesetze. Das Verbot dient dem Jugendschutz und der Suchtprävention im öffentlichen Raum und hält vor Art. 49 Abs. 1 BV stand.
+
+---
+
+### Bundesrechtliche Mindeststandards und kantonale Aufsichtsvorgaben
+
+#### [BGer 6B_478/2026 vom 10. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026) — Obligatorische Anstellung von Tagespflegeeltern bei einer anerkannten Vereinigung
+- **Sachverhalt:** Eine selbstständig erwerbende Walliser Tagesmutter ohne anerkanntes Diplom im Bereich der frühen Kindheit oder Pädagogik betreute trotz behördlicher Untersagung weiterhin Kinder zu Hause, ohne bei einer anerkannten Tageselternvereinigung angestellt zu sein (Art. 41 Abs. 2 der Walliser Verordnung über verschiedene Strukturen zugunsten der Jugend, OJe; Ziff. 5.3.1 der DEF-Richtlinien). Das zuständige Walliser Departement (Département de l'économie et de la formation, DEF) büsste sie gestützt auf Art. 59 Abs. 1 des Walliser Jugendgesetzes (LJe) mit 3'000 Franken, was das Walliser Kantonsgericht bestätigte. Vor Bundesgericht rügte sie vorfrageweise eine Verletzung des Vorrangs des Bundesrechts (Art. 49 Abs. 1 BV) durch Art. 41 Abs. 2 OJe gegenüber Art. 316 ZGB und der eidgenössischen Pflegekinderverordnung (PAVO).
+- **Kernaussage:** Art. 316 Abs. 2 ZGB verpflichtet den Bundesrat lediglich zum Erlass von Ausführungsmindestvorschriften, und Art. 3 Abs. 1 PAVO ermächtigt die Kantone ausdrücklich, zum Schutz von Minderjährigen ausserhalb des Elternhauses weitergehende Bestimmungen zu erlassen (E. 3.2.4.1, E. 3.2.4.2). Für die Tagespflege statuiert Art. 12 i.V.m. Art. 5, 7 und 10 PAVO lediglich Mindeststandards (Meldepflicht, Bewilligung nach Eignungsprüfung, Abklärung und regelmässige Aufsicht), ohne den Kantonen vorzugeben, wie die Aufsicht konkret umzusetzen ist (E. 3.4). Die Walliser Vorgabe, dass Tagespflegeeltern ohne anerkannte Fachausbildung bei einer anerkannten Vereinigung angestellt sein müssen, präzisiert diese Mindeststandards, lässt das bundesrechtlich vorgeschriebene individuelle Bewilligungsverfahren unberührt (Art. 41 Abs. 1 OJe) und verletzt weder Sinn noch Geist des Bundesrechts, sondern ist vielmehr geeignet, dessen Verwirklichung sicherzustellen (E. 3.4). Zudem hielt das Bundesgericht fest, dass die Verfassungsmässigkeit einer kantonalen Norm im Rahmen der konkreten Normenkontrolle auch auf eine erstmals vor Bundesgericht erhobene rechtliche Rüge hin vorfrageweise geprüft werden kann, allerdings ausschliesslich innerhalb des vorinstanzlich festgestellten Sachverhalts (E. 3.1, E. 3.3, E. 3.5).
 
 ---
 

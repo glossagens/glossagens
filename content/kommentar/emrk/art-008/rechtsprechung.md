@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 8 EMRK"
 weight: 99
 date: 2026-05-22
-lastmod: 2026-10-27
+lastmod: 2026-12-02
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 8 EMRK — Leitentscheide des Bundesgerichts und des EGMR zu aufenthaltsbeendenden Massnahmen (strafrechtliche Landesverweisung, Bewilligungswiderruf, FZA, Secondos, Härtefallklausel), Privat- und Familienleben, Wohnung, Datenschutz und Überwachung."
 tags: ["Rechtsprechung", "EMRK", "Aufenthaltsrecht", "Landesverweisung", "Härtefallklausel", "Widerruf", "FZA", "Secondos", "10-Jahres-Vermutung", "Datenschutz", "Überwachung", "Familienleben", "Privatleben"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 2C_278/2026 vom 3. November 2026 (10-Jahres-Vermutung bei rund 20-jährigem Aufenthalt und massiver Sozialhilfeabhängigkeit) unter II.2 eingearbeitet; Volltext und E. 4.2, 4.3, 4.6, 4.7, 4.9 via swiss-caselaw (get_decision/get_erwaegung) gegen den Wortlaut geprüft; Verlinkung auf opencaselaw-Rückfall da entscheidsuche ohne Treffer."
   - date: 2026-10-27
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -126,6 +130,10 @@ revisions:
 
 #### [BGE 143 I 21](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-143-I-21_2017.html) — Grenzen des nachehelichen Härtefalls bei Sozialhilfe
 - **Kernaussage**: Ein Aufenthaltsanspruch der getrennt lebenden ausländischen Mutter eines Kindes entfällt, wenn sie dauerhaft auf Fürsorgehilfe angewiesen ist, keine wirtschaftliche Integration anstrebt und die Migrationsbehörden über ihre Lebensverhältnisse getäuscht hat.
+
+#### [BGer 2C_278/2026 vom 3. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_278_2026) — 10-Jahres-Vermutung bei rund 20-jährigem Aufenthalt und Sozialhilfeabhängigkeit
+- **Sachverhalt**: Eine 1975 geborene algerische Staatsangehörige lebte seit 2006 mit Aufenthaltsbewilligung in der Schweiz (verlängert bis Oktober 2022). Sie bezog seit 2011 insgesamt Fr. 403'408.-- Sozialhilfe (seit Juni 2014 ununterbrochen vollumfänglich abhängig), wies 62 Verlustscheine über mehr als Fr. 52'000.-- auf, arbeitete in den letzten 15 Jahren lediglich zwei Monate (Juni und Juli 2025) und wurde 2023 wegen übler Nachrede zu einer bedingten Geldstrafe von 30 Tagessätzen verurteilt. Die Genfer Behörden verweigerten die Verlängerung ihrer Aufenthaltsbewilligung sowie jener ihrer 2017 in der Schweiz geborenen Tochter.
+- **Kernaussage**: Bei über zehnjährigem rechtmässigem Aufenthalt kann sich die betroffene Person zwar grundsätzlich auf das Recht auf Privatleben (Art. 8 Ziff. 1 EMRK) berufen, doch greift das erhöhte Erfordernis überwiegend gewichtiger Gründe nicht, wenn die tatsächliche Integration zu wünschen übrig lässt ([E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_278_2026#e-4-2) und [E. 4.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_278_2026#e-4-3)). Bei fehlender beruflicher, wirtschaftlicher und sozialer Integration sowie zurechenbarer Sozialhilfeabhängigkeit nach Art. 62 Abs. 1 lit. e AIG überwiegt das öffentliche Fernhalteinteresse selbst nach rund zwanzigjährigem Aufenthalt und trotz familiärer Bindungen vor Ort ([E. 4.6](https://mcp.opencaselaw.ch/entscheid/bger_2C_278_2026#e-4-6) und [E. 4.7](https://mcp.opencaselaw.ch/entscheid/bger_2C_278_2026#e-4-7)). Mangels gefestigten Anwesenheitsrechts der Mutter kann auch das neunjährige Kind keinen abgeleiteten Anspruch aus dem Familienleben (Art. 8 EMRK) oder aus Art. 3 KRK ableiten ([E. 4.9](https://mcp.opencaselaw.ch/entscheid/bger_2C_278_2026#e-4-9)). **Nichtverlängerung geschützt.**
 
 ---
 

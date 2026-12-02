@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 221 StPO"
 weight: 99
 date: 2026-08-30
-lastmod: 2026-11-25
+lastmod: 2026-12-02
 description: "Übersicht der Rechtsprechung zu Art. 221 StPO – Dringender Tatverdacht, Fluchtgefahr, Kollusionsgefahr, einfache und qualifizierte Wiederholungsgefahr (Abs. 1bis n.F.), Ausführungsgefahr und Ersatzmassnahmen."
 tags: ["Rechtsprechung", "StPO", "Haft", "Untersuchungshaft", "Sicherheitshaft", "Tatverdacht", "Fluchtgefahr", "Kollusionsgefahr", "Wiederholungsgefahr", "Ausführungsgefahr", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 7B_1368/2026 vom 17. November 2026 unter II. Weitere Bundesgerichtsentscheide: Hohe Fluchtgefahr (inkl. Abtauchens in die Illegalität) trotz vorläufiger Aufnahme und fehlender Vorstrafen bei schwerwiegenden Sexualdelikten und drohender Landesverweisung; Untauglichkeit von Electronic Monitoring mit Übernachtung in Hafteinrichtung bei Genfer Grenznähe zum Schengen-Raum sowie Mitwirkungspflicht bei Kaution (Fr. 20'000.--). Prüfweg: entscheidsuche.ch (search_by_case_number, search) ohne Treffer, Rückfall auf https://mcp.opencaselaw.ch/entscheid/bger_7B_1368_2026 gemäss D.2a; Volltext und Pinpoints über swiss-caselaw (get_decision, get_erwaegung, cite) geprüft."
   - date: 2026-11-25
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -123,6 +127,18 @@ revisions:
 - **Ergebnis**: Abweisung der Beschwerde; Bestätigung der Sicherheitshaft.
 - **Einschlägig für**: Abs. 1 Ingress, Abs. 1 lit. a und Art. 212 Abs. 3 StPO
 
+### [BGer 7B_1368/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1368_2026) E. 3.2–3.4, E. 4.2–4.4 und E. 5
+- **Thema**: Hohe Fluchtgefahr bei vorläufiger Aufnahme, schwerwiegendem Tatvorwurf und drohender Landesverweisung; Untauglichkeit von Electronic Monitoring in Genfer Grenznähe zum Schengen-Raum und Mitwirkungspflicht bei Kaution
+- **Sachverhalt**: Ein 2003 geborener afghanischer Staatsangehöriger mit vorläufiger Aufnahme (Ausweis F), der bis zum 15./16. Lebensjahr in Afghanistan gelebt hatte, wurde im Kanton Genf wegen zweier schwerwiegender Sexualdelikte (erzwungene vaginale bzw. orale Penetrationen zum Nachteil zweier Frauen in den Jahren 2024 und 2025) sowie unerlaubten Besitzes eines Schlagrings vor das *Tribunal correctionnel* angeklagt. Er lebte ausschliesslich von der Sozialhilfe, hatte keine Wohnung mehr und verfügte abgesehen von einer Pflegefamilie und Verwandten in der Schweiz über keine starken sozialen Bindungen oder Erwerbstätigkeit; ein Onkel lebte in Deutschland. Trotz leeren Strafregisters und einer vor der Inhaftierung begonnenen kaufmännischen Lehre hielt die Chambre pénale de recours (Genf) die Untersuchungshaft wegen hoher Fluchtgefahr aufrecht und lehnte sämtliche beantragten Ersatzmassnahmen ab (Schriften- und Telefonhinterlegung, Kontaktverbot, Perimetersperre mit Electronic Monitoring und nächtlicher Rückkehr in eine Hafteinrichtung sowie Kaution von Fr. 20'000.--).
+- **Kernaussage**:
+  1. *Fluchtgefahr durch Untertauchen in der Schweiz*: Die Fluchtgefahr umfasst auch das Risiko, sich dem Strafverfahren oder der drohenden Sanktion durch ein Abtauchen in die Illegalität (*clandestinité*) innerhalb der Schweiz zu entziehen (E. 3.2).
+  2. *Hohe Fluchtgefahr trotz vorläufiger Aufnahme und leerem Strafregister*: Drohen bei schwerwiegenden Tatvorwürfen vor dem *Tribunal correctionnel* eine hohe Freiheitsstrafe sowie eine strafrechtliche Landesverweisung nach Afghanistan — das der Beschuldigte unter äusserst schwierigen Umständen verlassen hatte —, wiegen diese Fluchtanreize bei schwachen Bindungen zur Schweiz (ohne dortiges Aufwachsen, ohne Arbeit und Wohnung, mit Sozialhilfeabhängigkeit und Onkel in Deutschland) trotz leeren Strafregisters so schwer, dass eine **hohe Fluchtgefahr** besteht (E. 3.3 f.).
+  3. *Untauglichkeit von Electronic Monitoring und Nachthaft in Grenznähe*: Schriftenhinterlegung, Hausarrest oder ein mittels elektronischer Fussfessel überwachtes Perimeterverbot mit nächtlicher Rückkehr in eine Hafteinrichtung vermögen eine hohe Fluchtgefahr nicht wirksam zu bannen, da angesichts der geringen Grösse der Schweiz, fehlender Binnengrenzkontrollen und insbesondere der Nähe des Kantons Genf zur Grenze eines Staates des Schengen-Raums eine Flucht über die Grenze vor einem polizeilichen Eingreifen möglich bleibt (E. 4.2.1 und E. 4.4).
+  4. *Mitwirkungspflicht bei Kautionsangeboten*: Den Beschuldigten trifft bei der Prüfung einer Kaution eine Mitwirkungspflicht (*devoir de coopération*). Legt ein ausschliesslich von Sozialhilfe lebender Beschuldigter (der zudem um unentgeltliche Rechtspflege ersucht) nicht dar, wie er eine Kaution von Fr. 20'000.-- finanzieren will, ist diese untauglich; bei hoher Fluchtgefahr vermag eine solche Kaution ohnehin nicht ausreichend abzuschrecken (E. 4.2.2 und E. 4.4).
+  5. *Offenlassen der qualifizierten Wiederholungsgefahr*: Steht eine nicht durch Ersatzmassnahmen bannbare Fluchtgefahr fest, kann die Frage der qualifizierten Wiederholungsgefahr nach Art. 221 Abs. 1bis StPO offengelassen werden (E. 5).
+- **Ergebnis**: Abweisung der Beschwerde (Bestätigung der Untersuchungshaft); Gutheissung des Gesuchs um unentgeltliche Rechtspflege.
+- **Einschlägig für**: Abs. 1 lit. a, Abs. 1bis (offengelassen) und Art. 237 StPO
+
 ### [BGer 7B_708/2026 vom 17.06.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-708-2026_2026-06-17.html) E. 3–5
 - **Thema**: Qualifizierte Wiederholungsgefahr bei Sexualdelikten (Abs. 1bis) und Voraussetzungen für Ersatzmassnahmen
 - **Kernaussage**: Werden einem Beschuldigten Vergewaltigungen zum Nachteil zweier vormaliger Partnerinnen vorgeworfen und diagnostiziert die Psychiatrie dranghafte Sexualität sowie dissoziale Züge, entfällt die Wiederholungsgefahr nicht mit dem Einwand, die Partnerschaften seien beendet; die Risikofaktoren aktualisieren sich bei jeder neuen Bekanntschaft. Ersatzmassnahmen (wie Sexualitäts- und Deeskalations-Coachings) können Haft erst ersetzen, wenn sie bereits in Haft begonnen wurden und erste verlässliche Berichte über die Kooperationsbereitschaft vorliegen.
@@ -186,4 +202,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-11-25*
+*Letzte Aktualisierung: 2026-12-02*

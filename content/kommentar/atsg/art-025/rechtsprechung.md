@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 25 ATSG — Rückerstattung"
 weight: 99
 date: 2026-06-12
-lastmod: 2026-11-25
+lastmod: 2026-12-02
 description: "Übersicht der Rechtsprechung zu Art. 25 ATSG: Leitentscheide des Bundesgerichts (BGE) und kantonale Urteile zu Rückerstattungspflicht, Wiedererwägungsvorbehalt, Erlassvoraussetzungen (guter Glaube und Härte), Verwirkungsfristen, strafrechtlicher Verjährung und Beitragsrückerstattung."
 tags: ["Rechtsprechung", "ATSG", "Rückerstattung", "Verwirkung", "Erlass", "Guter Glaube", "Grosse Härte", "Praxisänderung", "Zweiter Anlass"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 8C_305/2026 vom 5. November 2026 (publiziert am 02.12.2026): Ausschluss des guten Glaubens beim Erlass (Art. 25 Abs. 1 Satz 2 ATSG) mangels täglicher Echtzeit-Arbeitszeitkontrolle bei Kurzarbeitsentschädigung (Bestätigung von BGE 150 V 249 E. 5.1.2), keine Vorabprüfungspflicht der Arbeitslosenkasse, Unzulässigkeit der Verwirkungseinrede im Erlassverfahren. Volltext und Erwägungen über swiss-caselaw geprüft (entscheidsuche.ch noch ohne Treffer, Rückfall auf opencaselaw)."
   - date: 2026-11-25
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -198,4 +202,14 @@ Zurück zum Kommentar: [Art. 25 ATSG — Rückerstattung](./)
 
 ---
 
-*Letzte Aktualisierung: 25. November 2026*
+### [BGer 8C_305/2026 vom 5. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_305_2026) — Guter Glaube bei fehlender Echtzeit-Arbeitszeitkontrolle (Kurzarbeitsentschädigung)
+
+- **Gericht / Instanz**: Bundesgericht, IV. öffentlich-rechtliche Abteilung (Vorinstanz: Kantonsgericht Freiburg, Urteil 605 2023 187 vom 23. März 2026)
+- **Thema**: Ausschluss des guten Glaubens beim Erlass (Art. 25 Abs. 1 Satz 2 ATSG) mangels täglicher Echtzeit-Arbeitszeitkontrolle bei Kurzarbeitsentschädigung (Bestätigung von [BGE 150 V 249 E. 5.1.2](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-150-V-249_2024.html#consideration_5.1.2)); keine Vorabprüfungspflicht der Arbeitslosenkasse; Unzulässigkeit der Verwirkungseinrede im Erlassverfahren
+- **Sachverhalt**: Eine Arbeitgeberin beantragte ab dem 24. März 2020 erstmals Kurzarbeitsentschädigung (KAE), die ihr bis zum 2. Dezember 2021 gewährt wurde. Bei einer Arbeitgeberkontrolle im März 2022 stellte eine vom SECO beauftragte Gesellschaft fest, dass die Arbeitgeberin über kein Arbeitszeitkontrollsystem verfügte, welches die geleisteten Stunden, bezahlten/unbezahlten Absenzen und wirtschaftlich bedingten Ausfallstunden klar auswies; vorgelegt wurde lediglich eine Excel-Tabelle mit Sollstunden und geschätzten Ausfallstunden (pauschale 50 %-Reduktion). Mit unangefochten in Rechtskraft erwachsenem Einspracheentscheid vom 13. Februar 2023 forderte das SECO für die Zeit vom 24. März 2020 bis 31. August 2021 ausgerichtete KAE im Umfang von CHF 215'712.55 zurück. Das separate Erlassgesuch (im Umfang von noch maximal CHF 204'512.55 nach Verzicht auf CHF 11'200.-) wiesen das kantonale Amt für den Arbeitsmarkt (SPE) und das Kantonsgericht Freiburg mangels guten Glaubens ab.
+- **Kernaussage**: Bei Unternehmen, die KAE bezogen haben, schliesst das Fehlen eines Systems zur Kontrolle der Arbeitszeiten den guten Glauben im Sinne von Art. 25 Abs. 1 Satz 2 ATSG grundsätzlich aus (E. 4.2.3). Unter Bestätigung von [BGE 150 V 249 E. 5.1.2](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-150-V-249_2024.html#consideration_5.1.2) verlangt das Bundesgericht zwar keine zwingend mechanische oder elektronische Zeiterfassung, wohl aber eine hinreichend detaillierte und täglich in Echtzeit erfolgende Aufzeichnung im Zeitpunkt der tatsächlichen Arbeitsleistung; nachträglich erstellte Dokumente oder schematische Excel-Tabellen ohne überprüfbare Beginn- und Endzeiten und ohne Trennung von Überstunden und übrigen Absenzen genügen nicht (E. 4.2.3 und 7.2). Auch erstmalige Beantragung im März 2020 im Kontext der Covid-19-Pandemie sowie fehlende Vorerfahrung oder Rechtskenntnisse entlasten nicht, wenn Voranmeldeformulare, Entscheide, Entschädigungsanträge und die SECO-Broschüre «Info-Service» die Zeiterfassungspflicht für Laien verständlich darlegen (E. 6.1 und 7.2). Arbeitslosenkassen und kantonale Amtsstellen sind weder bei der Voranmeldung noch während der Leistungsauszahlung zu systematischen Kontrollen oder Hinweisen auf ungenügende Abrechnungen verpflichtet (E. 7.2). Schliesslich kann der bereits rechtskräftig festgesetzte Rückforderungsbetrag — einschliesslich einer Verwirkungsrüge nach Art. 25 Abs. 2 ATSG — im nachgelagerten Erlassverfahren nicht mehr in Frage gestellt werden (E. 8.2).
+- **Einschlägig für**: Abs. 1 Satz 2 (Guter Glaube beim Erlass) sowie Verfahren (Zweistufigkeit Rückforderung/Erlass)
+
+---
+
+*Letzte Aktualisierung: 2. Dezember 2026*

@@ -2,10 +2,14 @@
 title: "Art. 49 BV — Vorrang und Einhaltung des Bundesrechts"
 weight: 49
 date: 2026-08-09
-lastmod: 2026-11-15
+lastmod: 2026-12-02
 description: "Praxisorientierter Kommentar zu Art. 49 BV: Vorrang des Bundesrechts (derogatorische Kraft), Kollisionsprüfung, abschliessende Bundesgesetzgebung, Bundesaufsicht und Kasuistik."
 tags: ["BV", "Vorrang", "Bundesrecht", "Kantonsrecht", "Staatsrecht", "Normenkonflikt", "Derogation", "Verfassung", "Bundesaufsicht"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 6B_478/2026 vom 10. November 2026 (Aufsicht über Tagespflegeeltern nach Art. 316 ZGB / PAVO, konkrete Normenkontrolle) in Kommentierung, Kasuistiktabelle und kantonale Praxisfragen eingearbeitet. Volltext und Erwägungen via swiss-caselaw (get_decision, cite) gegen den Wortlaut geprüft; entscheidsuche.ch ohne Treffer (Rückfall auf opencaselaw.ch gemäss D.2a)."
   - date: 2026-11-15
     by: "Antigravity Subagent"
     model: "gemini-2.5-pro"
@@ -77,7 +81,7 @@ Der Stufenbau ist hierarchisch absolut: Selbst die unbedeutendste gültige Veror
 
 #### 2. Prüfungsbefugnis und Kognition des Bundesgerichts
 
-Wird vor Bundesgericht die Rüge der Verletzung von Art. 49 Abs. 1 BV erhoben (sei es im Rahmen der Beschwerde in öffentlich-rechtlichen Angelegenheiten oder der subsidiären Verfassungsbeschwerde), prüft das Bundesgericht die Vereinbarkeit der kantonalen oder kommunalen Norm mit dem Bundesrecht mit **freier Kognition** ([BGE 150 I 213 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-150-I-213_2024.html); [BGE 138 I 468 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-138-I-468_2012.html)). Dies begründet einen entscheidenden verfahrensrechtlichen Vorteil für die rechtssuchende Partei: Während die Rüge der unrichtigen Anwendung rein kantonalen Rechts nur unter dem qualifizierten Rügeprinzip der Willkür (Art. 9 BV) gehört wird, unterliegt die Vorrangrüge der freien Rechtskontrolle.
+Wird vor Bundesgericht die Rüge der Verletzung von Art. 49 Abs. 1 BV erhoben (sei es im Rahmen der Beschwerde in öffentlich-rechtlichen Angelegenheiten oder der subsidiären Verfassungsbeschwerde), prüft das Bundesgericht die Vereinbarkeit der kantonalen oder kommunalen Norm mit dem Bundesrecht mit **freier Kognition** ([BGE 150 I 213 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-150-I-213_2024.html); [BGE 138 I 468 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-138-I-468_2012.html)). Dies begründet einen entscheidenden verfahrensrechtlichen Vorteil für die rechtssuchende Partei: Während die Rüge der unrichtigen Anwendung rein kantonalen Rechts nur unter dem qualifizierten Rügeprinzip der Willkür (Art. 9 BV) gehört wird, unterliegt die Vorrangrüge der freien Rechtskontrolle. Im Rahmen einer **konkreten Normenkontrolle** prüft das Bundesgericht die Vereinbarkeit der kantonalen Bestimmung mit Art. 49 Abs. 1 BV vorfrageweise anhand des Anwendungsakts — und zwar selbst auf eine erstmals vor Bundesgericht erhobene rechtliche Rüge hin, allerdings nur innerhalb des vorinstanzlich festgestellten Sachverhalts (Art. 99 BGG); eine Verfassungswidrigkeit führt dabei nicht zur formellen Aufhebung der kantonalen Norm, sondern zur Abänderung des angefochtenen Entscheids ([BGer 6B_478/2026 vom 10. November 2026 E. 3.1, 3.3, 3.5](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026)).
 
 #### 3. Grundsatz der bundesrechtskonformen Auslegung
 
@@ -101,6 +105,7 @@ Hat der Bund von einer Zuständigkeit in umfassender und abschliessender Weise G
 | **Hundehalteverbote für gefährliche Rassen** | [BGE 136 I 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-136-I-1_2010.html) | Hundehalter fochten das Zürcher Verbot von Kampfhunderassen an; sie machten geltend, das eidgenössische Tierschutzgesetz (TSchG) regele die Hundehaltung abschliessend. | **Vorrang verneint (Kantonales Recht zulässig):** Das TSchG bezweckt das Wohl des Tieres. Kantonale Hunderassensperren stützen sich auf die kantonale Sicherheitspolizeikompetenz zum Schutz von Leib und Leben der Menschen vor Hundebissen. |
 | **Kantonale Spitalplanung und Grossgerätebewilligung** | [BGE 140 I 218](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-140-I-218_2014.html) | Eine Privatklinik in Neuenburg verlangte die Bewilligung für ein MRT- und CT-Gerät und rügte eine kantonale Bedürfnisklausel als bundesrechtswidrigen Eingriff ins KVG. | **Vorrang verneint (Kantonales Recht zulässig):** Die Kantone sind befugt, zur Dämpfung der Gesundheitskosten und zur Qualitätssicherung die Anschaffung medizinischer Grossgeräte einer Bewilligungspflicht zu unterwerfen. |
 | **Konkordat gegen Hooligan-Gewalt** | [BGE 137 I 31](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-137-I-31_2011.html) | Beschwerdeführer rügten, Rayonverbote und Meldeauflagen im Hooligan-Konkordat kollidierten mit der bundesrechtlichen Strafprozessordnung (StPO). | **Vorrang verneint (Kantonales Recht zulässig):** Die Massnahmen des Konkordats knüpfen nicht an eine strafprozessuale Schuldfeststellung an, sondern sind präventiv-polizeilicher Natur zur Wahrung der öffentlichen Sicherheit. |
+| **Aufsicht über Tagespflegeeltern** | [BGer 6B_478/2026 vom 10. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026) | Eine selbstständig erwerbende Walliser Tagesmutter ohne anerkannte Fachausbildung wehrte sich gegen eine Busse wegen fehlender Anstellung bei einer anerkannten Vereinigung (Art. 41 Abs. 2 OJe i.V.m. Art. 59 Abs. 1 LJe) und rügte eine Verletzung von Art. 316 ZGB und der PAVO. | **Vorrang verneint (Kantonales Recht zulässig):** Art. 316 Abs. 2 ZGB und Art. 3 PAVO setzen lediglich Mindeststandards und behalten weitergehende kantonale Vorschriften ausdrücklich vor. Die Anstellungspflicht konkretisiert die Aufsicht, lässt das individuelle Bewilligungsverfahren unberührt (Art. 41 Abs. 1 OJe) und sichert die Verwirklichung des Bundesrechts (E. 3.2.4.1, 3.4). |
 
 #### Fallgruppe 2: Widerspruch zu Sinn und Geist / Vereitelung des Bundesrechtszwecks
 
@@ -152,6 +157,11 @@ In der kantonalen Verwaltungspraxis weigern sich Vollzugsbehörden gelegentlich,
 Wiederholt versuchen Kantone, das anwaltliche Berufsgeheimnis durch kantonale Gebühren- oder Disziplinarbestimmungen zu modifizieren.
 - **Kantonale Praxis:** Bestimmungen in kantonalen Anwaltsgesetzen, wonach Anwälte zur Durchsetzung eigener Honorarforderungen automatisch und ohne Entbindung durch die Aufsichtsbehörde vom Berufsgeheimnis befreit seien.
 - **Lösung nach Art. 49 Abs. 1 BV:** Das Anwaltsgeheimnis ist in Art. 13 BGFA sowie Art. 321 StGB abschliessend bundesrechtlich geregelt. Kantonale Vorschriften, die eine automatische Befreiung fingieren, sind wegen Verletzung der derogatorischen Kraft des Bundesrechts unanwendbar ([AR AAK 24 12 E. 3](https://entscheidsuche.ch/docs/AR_Gerichte/AR_OG_007_AAK-24-12-ARGVP-2024_nodate.pdf); vgl. [BGE 147 III 351 E. 6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-351_2021.html)).
+
+### Streitpunkt 3: Organisatorische Zusatzpflichten bei bundesrechtlichen Mindeststandards (Tagespflege)
+Wo das Bundesrecht eine Bewilligungs- und Aufsichtspflicht mit blossem Mindeststandardcharakter vorsieht, kommt es in der kantonalen Vollzugspraxis zu Abgrenzungskonflikten zwischen Bundesverordnungsrecht und strengerem kantonalem Organisations- und Übertretungsrecht.
+- **Kantonale Praxis:** Im Bereich der entgeltlichen Tagespflege von Kindern unter 12 Jahren (Art. 316 ZGB, Art. 12 PAVO) verlangt das Walliser Recht von Tagespflegeeltern ohne anerkannte Fachausbildung im Bereich der frühen Kindheit oder Pädagogik zusätzlich zur Bewilligung die Anstellung bei einer anerkannten Tageselternvereinigung (Art. 41 Abs. 1 und 2 OJe i.V.m. Ziff. 5.3.1 der DEF-Richtlinien) und ahndet Verstösse kantonalrechtlich mit Busse (Art. 59 Abs. 1 LJe). In vorangehenden kantonalen Strafverfahren war umstritten, ob stattdessen ausschliesslich die bundesrechtliche PAVO (Art. 12, Art. 26 PAVO) zur Anwendung komme.
+- **Lösung nach Art. 49 Abs. 1 BV:** Das Bundesgericht bestätigte die Vereinbarkeit der kantonalen Regelung mit dem Vorrang des Bundesrechts. Art. 316 Abs. 2 ZGB verpflichtet den Bundesrat lediglich zum Erlass von Ausführungsmindestvorschriften, und Art. 3 Abs. 1 PAVO ermächtigt die Kantone ausdrücklich zu weitergehenden Schutzbestimmungen. Da Art. 12 i.V.m. Art. 5, 7 und 10 PAVO den Kantonen keine Vorgaben zur konkreten Organisation der Aufsicht macht, darf ein Kanton die Aufsicht teilweise durch die obligatorische Anstellung bei einer anerkannten Vereinigung sicherstellen, solange das bundesrechtlich vorgeschriebene individuelle Bewilligungsverfahren bestehen bleibt (Art. 41 Abs. 1 OJe) und Sinn und Geist des Bundesrechts gewahrt bleiben ([BGer 6B_478/2026 vom 10. November 2026 E. 3.2.4.1, 3.2.4.2, 3.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026)).
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Art. 81 — Inhalt der Endentscheide"
 weight: 81
 date: 2026-07-12
-lastmod: 2026-10-15
+lastmod: 2026-12-02
 description: "Kommentar zu Art. 81 StPO – Inhalt der Endentscheide"
 tags: ["StPO", "Endentscheid", "Dispositiv", "Begründung", "Rechtsmittelbelehrung"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 7B_1269/2026 vom 17. November 2026 (Abgrenzung zwischen anfechtbarem Entscheid nach Art. 80/81 Abs. 1 StPO und formlosem behördlichem Schreiben ohne Entscheidcharakter bei Stellungnahme zu einem Wiederherstellungsgesuch nach Art. 94 StPO). Prüfung: entscheidsuche__search_by_case_number ergab keinen Treffer (neu publiziert am 02.12.2026), daher Linkrückfall auf mcp.opencaselaw.ch gemäss D.2a; Volltext über swiss-caselaw__get_decision (bger_7B_1269_2026) abgerufen und alle Aussagen sowie Pinpoints gegen den wörtlichen Erwägungstext geprüft (D.1)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -37,6 +41,12 @@ Art. 81 StPO gilt für «Urteile und andere verfahrenserledigende Entscheide». 
 #### 2. Abgrenzung zu Zwischenentscheiden und prozessleitenden Verfügungen
 
 Zwischenentscheide (Art. 80 Abs. 3 StPO) und prozessleitende Verfügungen fallen nicht unter Art. 81 StPO, da sie das Verfahren nicht erledigen. Sie unterliegen jedoch den allgemeinen Formerfordernissen nach Art. 100 ff. StPO (Aktenführung, Bekanntgabe) und können — soweit anfechtbar — mit Beschwerde angefochten werden (Art. 381 ff. StPO). Die strengeren Formvorschriften des Art. 81 StPO mit seinen vier zwingenden Bestandteilen gelten nur für Endentscheide.[^5]
+
+#### 3. Abgrenzung zu formlosen behördlichen Schreiben
+
+Ob einem behördlichen Schreiben Entscheidcharakter zukommt, hängt nicht allein von seiner Bezeichnung oder äusseren Form ab; massgebend ist, ob daraus hervorgeht, dass die zuständige Behörde über ein Begehren verbindlich befindet ([BGer 7B_1269/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026), E. 1.5.1). Auch ein Schreiben, das den formellen Anforderungen an einen Entscheid nach Art. 80 und Art. 81 Abs. 1 StPO nicht vollständig genügt und namentlich keine Rechtsmittelbelehrung enthält, kann Entscheidcharakter aufweisen, wenn daraus klar hervorgeht, dass und aus welchen Gründen einem Begehren nicht entsprochen wird ([BGer 7B_1269/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026), E. 1.5.1).[^35]
+
+Äussert die Verfahrensleitung in einem Schreiben hingegen lediglich eine bestimmte Rechtsauffassung zu einem Begehren — etwa indem sie mitteilt, ein Wiederherstellungsgesuch nach [Art. 94](../art-094) StPO genüge den gesetzlichen Anforderungen weder zeitlich noch inhaltlich, das Verfahren sei rechtskräftig abgeschlossen und weitere Eingaben würden unbeantwortet zu den Akten gelegt —, ohne dass das Schreiben als Beschluss oder Verfügung bezeichnet ist und ohne dass es ein Dispositiv oder eine Rechtsmittelbelehrung enthält, sprechen diese Umstände in ihrer Gesamtheit dagegen, das Schreiben als Ausfertigung eines verfahrenserledigenden Entscheids zu verstehen ([BGer 7B_1269/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026), E. 1.5.2). Über ein Gesuch um Wiederherstellung eines versäumten Termins hat die zuständige Strafbehörde nach Art. 94 Abs. 4 und 5 StPO in einem schriftlichen Verfahren zu entscheiden; ob die gesetzlichen Voraussetzungen erfüllt sind, ist Gegenstand dieses Entscheids, und mangels eines erkennbaren anfechtbaren Entscheids liegt eine formelle Rechtsverweigerung vor ([BGer 7B_1269/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026), E. 1.3 und E. 1.5.2).[^36]
 
 ### III. Die vier Bestandteile des Endentscheids (Abs. 1)
 
@@ -108,6 +118,8 @@ Fehlt ein in Art. 81 StPO vorgeschriebener Bestandteil, so ist der Endentscheid 
 
 - **Fehlende Rechtsmittelbelehrung**: Fehlt die Rechtsmittelbelehrung, so beginnt die Rechtsmittelfrist nicht zu laufen (Art. 91 Abs. 2 StPO). Die Partei kann das Rechtsmittel innerhalb einer angemessenen Frist nachreichen, nachdem sie von dem Mangel Kenntnis erhalten hat.[^28]
 
+Vom formell mangelhaften Entscheid abzugrenzen ist ein behördliches Schreiben ohne Entscheidcharakter: Während das Fehlen einzelner Bestandteile (etwa einer Rechtsmittelbelehrung) den Entscheidcharakter nicht ausschliesst, wenn klar hervorgeht, dass und aus welchen Gründen einem Begehren nicht entsprochen wird, sprechen das Fehlen einer Bezeichnung als Beschluss oder Verfügung, eines Dispositivs sowie einer Rechtsmittelbelehrung bei blosser Äusserung einer Rechtsauffassung in ihrer Gesamtheit gegen das Vorliegen eines verfahrenserledigenden Entscheids, sodass der betroffenen Partei bei Untätigbleiben über das gestellte Begehren die Rechtsverweigerungsbeschwerde offensteht ([BGer 7B_1269/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026), E. 1.5.1–1.5.2; vgl. Ziff. II.3).
+
 #### 2. Heilung von Formmängeln
 
 Bestimmte Formmängel können geheilt werden, wenn die betroffene Partei auf die Geltendmachung des Mangels verzichtet oder wenn der Mangel durch das Verhalten der Partei unbeachtlich wird. So kann etwa eine ungenaue Bezeichnung der Parteien in der Einleitung (Abs. 2 lit. c) unschädlich sein, wenn zweifelsfrei feststeht, wer als Partei am Verfahren beteiligt ist.[^29] Ein Verzicht auf die Begründung ist nach Art. 84 StPO unter den dort genannten Voraussetzungen möglich.[^30]
@@ -135,6 +147,7 @@ Art. 91 StPO konkretisiert die Rechtsmittelbelehrung nach Art. 81 Abs. 1 lit. d 
 - **Art. 82 StPO** (Eröffnung) — Förmliche Bekanntgabe des Endentscheids an die Parteien
 - **Art. 84 StPO** (Begründungspflicht) — Konkretisierung und Einschränkungsmöglichkeiten der Begründungspflicht
 - **Art. 91 StPO** (Rechtsmittelbelehrung) — Inhalt und Formerfordernisse der Rechtsmittelbelehrung
+- **[Art. 94](../art-094) StPO** (Wiederherstellung) — Erfordernis eines schriftlichen Entscheids über Wiederherstellungsgesuche in Abgrenzung zum formlosen Schreiben
 - **[Art. 320](../art-320) StPO** (Einstellungsverfügung) — Anwendbarkeit des Art. 81 StPO auf Einstellungsverfügungen
 - **[Art. 350](../art-350) StPO** (Bindung an die Anklage; Grundlage des Urteils) — Zusammenhang zwischen Anklageinhalt und Urteilsbegründung
 - **[Art. 354](../art-354) StPO** (Inhalt des Strafbefehls) — Formvorschriften für Strafbefehle als verfahrenserledigende Entscheide
@@ -213,3 +226,7 @@ Art. 91 StPO konkretisiert die Rechtsmittelbelehrung nach Art. 81 Abs. 1 lit. d 
 [^33]: Art. 82 StPO; BSK-StPO/Roggo, Art. 81 N. 26.
 
 [^34]: Art. 91 StPO; [BGE 145 IV 259](https://mcp.opencaselaw.ch/entscheid/bge_BGE_145_IV_259), E. 1.
+
+[^35]: [BGer 7B_1269/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026), E. 1.5.1; Art. 80 Abs. 1–2 StPO; Art. 81 Abs. 1 StPO.
+
+[^36]: [BGer 7B_1269/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026), E. 1.3 und E. 1.5.2; Art. 94 Abs. 4–5 StPO.

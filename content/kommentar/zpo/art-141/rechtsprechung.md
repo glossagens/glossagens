@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 141 ZPO"
 weight: 99
 date: 2026-10-16
-lastmod: 2026-10-16
+lastmod: 2026-12-02
 description: "Übersicht der Rechtsprechung zu Art. 141 ZPO: Leitentscheide des Bundesgerichts und kantonale Urteile zur Ediktalzustellung, den Nachforschungspflichten und der Nichtigkeit."
 tags: ["Rechtsprechung", "ZPO", "Ediktalzustellung", "Zustellung", "Nichtigkeit", "Rechtliches Gehör"]
+revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Eintrag zu BGer 4A_122/2026 vom 19. Oktober 2026 ergänzt. Entscheidsuche ohne Treffer; Volltext und Erwägungen via swiss-caselaw (get_decision, get_erwaegung) gegen den Wortlaut geprüft."
 ---
 
 ## I. Leitentscheide
@@ -52,6 +57,13 @@ tags: ["Rechtsprechung", "ZPO", "Ediktalzustellung", "Zustellung", "Nichtigkeit"
 ---
 
 ## II. Weitere Entscheide
+
+### Pflicht zur Konsultation des Handelsregisters inkl. Rubrik «weitere Adressen» und Abgrenzung der Nichtigkeitsfolge
+**[BGer 4A_122/2026 vom 19. Oktober 2026 E. 2.1, 2.1.1, 3.1–3.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_122_2026)**  
+* **Sachverhalt:** Eine GmbH erhob gegen ihre Löschung im Handelsregister Beschwerde bei der Genfer Aufsichtskammer. Eine Sendung an die c/o-Adresse ihres geschäftsführenden Gesellschafters kam mit dem Vermerk «Empfänger unter der angegebenen Adresse nicht auffindbar» zurück. Daraufhin liess die Aufsichtskammer den Entscheid über die aufschiebende Wirkung, zwei Kostenvorschussverfügungen (Fr. 500.–) und schliesslich den Nichteintretensentscheid vom 7. Mai 2025 gestützt auf Art. 46 Abs. 4 LPA/GE im Amtsblatt publizieren, obwohl im Handelsregister seit dem 6. September 2024 unter der Rubrik «weitere Adressen» (*autres adresses*) eine Postfachadresse eingetragen war und die Gesellschaft diese im November 2024 auch gegenüber dem Handelsregisteramt verwendet hatte.
+* **Kernaussage:** Die Ediktalzustellung ist subsidiär; das Gericht hat von Amtes wegen zu prüfen, ob ihre Voraussetzungen vorliegen, und darf nicht leichthin von einem unbekannten Domizil ausgehen ([E. 2.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_122_2026)). Unter ausdrücklichem Beizug von Art. 141 Abs. 1 lit. a ZPO hält das Bundesgericht fest, dass die einfache Internet-Konsultation des Handelsregisters — einschliesslich der Rubrik «weitere Adressen» — zu den zumutbaren Nachforschungen gehört; Handelsregisterdaten sind notorisch, weshalb eine dort eingetragene Postfachadresse nicht als «unbekannt» gelten darf und ihr Übergehen die gerichtliche Nachforschungspflicht verletzt ([E. 2.1.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_122_2026)). Die Nichtigkeit einer unzulässigen Ediktalzustellung beschränkt sich auf Fälle, in denen die Partei vom Verfahren keine Kenntnis hatte; erlangt die Partei später Kenntnis vom Entscheid und ficht sie ihn rechtzeitig an, erwächst ihr kein Nachteil und der Entscheid ist aufzuheben sowie zur Wiederaufnahme des Verfahrens zurückzuweisen ([E. 3.1–3.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_122_2026)).
+
+---
 
 ### Dokumentationspflicht für Nachforschungen und Pflicht zur Zustellung an Privatadresse des Geschäftsführers
 **[SG KG BS.2021.6 vom 10. August 2021](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BS-2021-6_2021-08-10.pdf)**  

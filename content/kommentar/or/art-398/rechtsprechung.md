@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 398 OR"
 weight: 99
 date: 2026-09-05
-lastmod: 2026-10-29
-description: "Übersicht der Rechtsprechung zu Art. 398 OR — Leitentscheide des Bundesgerichts sowie weitere Bundesgerichts- und kantonale Entscheide zu Sorgfaltsmassstab, getreuer Ausführung, Treuhand- und Bankenhaftung (BGer 4A_560/2025), persönlicher Besorgung und Gefälligkeiten."
-tags: ["Rechtsprechung", "OR", "Auftragsrecht", "Sorgfaltspflicht", "persönliche Besorgung", "Haftung", "Anlageberatung", "Bankenhaftung", "BGer 4A_560/2025"]
+lastmod: 2026-12-02
+description: "Übersicht der Rechtsprechung zu Art. 398 OR — Leitentscheide des Bundesgerichts sowie weitere Bundesgerichts- und kantonale Entscheide zu Sorgfaltsmassstab, getreuer Ausführung, Treuhand-, Banken- (BGer 4A_560/2025) und Arzthaftung (BGer 4A_68/2026), persönlicher Besorgung und Gefälligkeiten."
+tags: ["Rechtsprechung", "OR", "Auftragsrecht", "Sorgfaltspflicht", "persönliche Besorgung", "Haftung", "Anlageberatung", "Bankenhaftung", "BGer 4A_560/2025", "Arzthaftung", "BGer 4A_68/2026"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 4A_68/2026 vom 28. Oktober 2026 eingearbeitet: vertragliche Arzthaftung bei fehlgeschlagener Pränataldiagnostik (Behauptungslast für den hypothetischen Entschluss zum Schwangerschaftsabbruch; Verlust der Wahlmöglichkeit als solcher kein Schaden; Unbehelflichkeit statistischer Abbruchraten). Prüfweg: search_by_case_number auf entscheidsuche ohne Treffer für 4A_68/2026, Rückfall-Link mcp.opencaselaw.ch; Volltext via swiss-caselaw (get_decision) abgerufen und Sachverhalt, Kernaussage sowie Pinpoints (E. 3.1–3.3) gegen den wörtlichen Text geprüft."
   - date: 2026-10-29
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -85,6 +89,18 @@ Die Rechtsprechung zu Art. 398 OR konkretisiert die getreue und sorgfältige Aus
 ---
 
 ## II. Weitere Entscheide
+
+### [BGer 4A_68/2026 vom 28. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026) — Vertragliche Arzthaftung bei fehlgeschlagener Pränataldiagnostik; Behauptungslast für den hypothetischen Entschluss zum Schwangerschaftsabbruch
+
+- **Thema**: Vertragliche Haftung des Arztes aus Behandlungsauftrag; Schaden und Substantiierungslast bei unterlassener bzw. verspäteter Pränataldiagnostik; Verhandlungsmaxime (Art. 55 Abs. 1 ZPO).
+- **Sachverhalt**: Eine während ihrer Schwangerschaft von einem Facharzt FMH für Gynäkologie und Geburtshilfe betreute Patientin brachte 2003 eine Tochter zur Welt, die an einer schweren Behinderung (lumbosakrale Myelomeningozele [Spina bifida] L4 mit Arnold-Chiari-Fehlbildung Typ II, Hydrozephalus, Klumpfuss, Beeinträchtigung der Motorik der unteren Extremitäten und kognitiven Störungen) leidet. Während der Schwangerschaft war weder der «What-if»-Bluttest (für Trisomie 21 und Spina bifida) durchgeführt noch die Fehlbildung rechtzeitig erkannt worden; erst in der 35. Schwangerschaftswoche (Mai 2003) wurde ein Hydrozephalus bzw. eine Myelomeningozele festgestellt. Die Eltern klagten 2014 gegen den Arzt aus mangelhafter Erfüllung des Behandlungsauftrags auf Ersatz des Betreuungsmehraufwands (*dommage d'assistance*) von CHF 734'190 sowie Anwaltskosten von CHF 154'192. Das Bezirksgericht Siders bejahte die Haftung (Schaden = Verlust der Wahlmöglichkeit für einen therapeutischen Schwangerschaftsabbruch). Das Kantonsgericht Wallis hiess die Berufung des Arztes gut und wies die Klage ab: Zwar blieb die Verletzung der ärztlichen Sorgfaltspflicht unbestritten, doch hatten die Eltern erstinstanzlich weder ordnungsgemäss behauptet noch bewiesen, dass sie sich bei rechtzeitiger Aufklärung tatsächlich für einen Schwangerschaftsabbruch entschieden hätten.
+- **Kernaussage**:
+  1. *Verhandlungsmaxime und Behauptungslast (Art. 55 Abs. 1, Art. 150 Abs. 1 ZPO)*: Die klagende Partei muss unter der Verhandlungsmaxime sämtliche rechtserheblichen Tatsachen substanziiert behaupten, einschliesslich solcher, die ihren subjektiven bzw. hypothetischen Willen betreffen (E. 3.1, 3.3). Nicht behauptete Tatsachen dürfen grundsätzlich auch dann nicht berücksichtigt werden, wenn sie sich im Beweisverfahren ergeben (hier die Aussage der Klägerin in der Parteibefragung, sie hätte bei Kenntnis abgetrieben), da sonst der beklagten Partei die Möglichkeit genommen wird, den hypothetischen Entschluss zu bestreiten und Gegentatsachen vorzubringen (E. 3.1, 3.3).
+  2. *Verlust der Wahlmöglichkeit und statistische Abbruchraten*: Wie die Vorinstanz festhielt und das Bundesgericht schützte, stellt der blosse Verlust einer Wahlmöglichkeit (sich nach Information über die Behinderung für einen Abbruch oder das Austragen des Kindes zu entscheiden) für sich allein noch keinen Schaden dar; zudem ersetzen statistische Abbruchraten (nach dem Gerichtsgutachten 80,9 % therapeutische Abbrüche nach Diagnose einer Spina bifida bei 19,1 % ausgetragenen Schwangerschaften) die konkrete Behauptung des individuellen Willens nicht (E. 3.2).
+  3. *Keine implizite Behauptung durch Klageeinleitung*: Weder das Vorbringen, der Wahlmöglichkeit beraubt worden zu sein (E. 3.2), noch die blosse Erhebung der Haftungsklage auf Ersatz des mit der Geburt des schwer behinderten Kindes verbundenen Schadens enthält zweifelsfrei die Behauptung, die Eltern hätten im Fall rechtzeitiger Aufklärung tatsächlich abgetrieben (E. 3.3).
+- **Einschlägig für**: Vertragliche Arzthaftung aus Behandlungsauftrag (Art. 398 Abs. 2 OR); Schadensbegriff bei fehlgeschlagener Pränataldiagnostik; Substantiierungs- und Behauptungslast (Art. 55 Abs. 1 ZPO).
+
+---
 
 ### [BGer 4A_560/2025 vom 1. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_560_2025) — Bankvertragliche Sorgfalts- und Warnpflichten bei Anlageberatung; Risikoübernahme durch sachkundige Kunden
 

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 94 StPO"
 weight: 99
 date: 2026-06-12
-lastmod: 2026-08-21
+lastmod: 2026-12-02
 description: "Übersicht der via opencaselaw-MCP verifizierten Entscheide zu Art. 94 StPO – Wiederherstellung von Fristen und Terminen"
-tags: ["Rechtsprechung", "StPO", "Wiederherstellung", "notwendige Verteidigung", "Zustellfiktion"]
+tags: ["Rechtsprechung", "StPO", "Wiederherstellung", "notwendige Verteidigung", "Zustellfiktion", "Rechtsverweigerung"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 7B_1269/2026 vom 17. November 2026 neu aufgenommen (Pflicht zum formellen Entscheid über Wiederherstellungsgesuch nach Art. 94 Abs. 4 und 5 StPO; formelle Rechtsverweigerung). Entscheid via entscheidsuche gesucht (0 Treffer, noch nicht indexiert), daher Rückfall auf OpenCaseLaw (get_decision, cite); Sachverhalt, Kernaussage und Pinpoints (E. 1.1–1.5.3) gegen den Volltext geprüft."
   - date: 2026-08-21
     by: "Claude Code"
     model: "claude-opus-5"
@@ -77,6 +81,14 @@ Alle nachstehenden Entscheide sind über die opencaselaw-MCP verifiziert (Existe
 - **Einschlägig für**: Art. 94 Abs. 2 StPO
 - **Ausgang**: Nichteintreten im Verfahren nach Art. 108 BGG
 
+### [BGer 7B_1269/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1269_2026) — E. 1.1–1.5.3
+
+- **Thema**: Pflicht zum formellen Entscheid über ein Wiederherstellungsgesuch; formelle Rechtsverweigerung
+- **Sachverhalt**: Das Obergericht des Kantons Aargau schrieb das Berufungsverfahren als durch Rückzug erledigt ab, nachdem die Beschwerdeführerin der Berufungsverhandlung ferngeblieben war. Nachdem sie im bundesgerichtlichen Verfahren 7B_767/2026 klargestellt hatte, dass ihre Eingabe gegen den Abschreibungsbeschluss als Wiederherstellungsgesuch nach Art. 94 StPO zu verstehen sei, teilte ihr die Verfahrensleiterin des Obergerichts lediglich mit Schreiben vom 31. August 2026 mit, die Eingabe genüge den Anforderungen an ein Wiederherstellungsgesuch weder zeitlich noch inhaltlich, das Berufungsverfahren sei rechtskräftig abgeschlossen und weitere Eingaben würden unbeantwortet zu den Akten gelegt.
+- **Kernaussage**: Gemäss Art. 94 Abs. 4 und 5 StPO hat die zuständige Strafbehörde über ein Gesuch um Wiederherstellung eines versäumten Termins in einem schriftlichen Verfahren zu entscheiden — auch wenn die Verfahrensleiterin das Gesuch als verspätet und ungenügend begründet erachtet; ob die gesetzlichen Voraussetzungen erfüllt sind, ist Gegenstand dieses Entscheids (E. 1.5.2). Zwar hängt der Entscheidcharakter eines behördlichen Schreibens nicht allein von seiner Bezeichnung oder äusseren Form ab (E. 1.5.1); ein Schreiben der Verfahrensleiterin mit blosser inhaltlicher Stellungnahme, das weder als Beschluss noch als Verfügung bezeichnet ist und weder ein Dispositiv noch eine Rechtsmittelbelehrung enthält (Art. 80 f. StPO), lässt jedoch in seiner Gesamtheit nicht auf einen verbindlichen Entscheidungsakt der zuständigen Strafbehörde schliessen (E. 1.5.2). Auch die Abschreibung des zuvor zufolge Rückzugs erledigten bundesgerichtlichen Beschwerdeverfahrens (7B_767/2026) ersetzt einen solchen Entscheid nicht (E. 1.5.2). Mangels anfechtbaren Entscheids liegt eine formelle Rechtsverweigerung vor, gegen die jederzeit Beschwerde nach Art. 94 i.V.m. Art. 100 Abs. 7 BGG geführt werden kann (E. 1.1–1.3, E. 1.5.2).
+- **Einschlägig für**: Art. 94 Abs. 4 und 5 StPO, Art. 80 f. StPO, Art. 94 BGG
+- **Ausgang**: Gutheissung (soweit Eintreten) und Rückweisung an das Obergericht des Kantons Aargau zur Entscheidung
+
 ### [BGer 6B_1393/2021 vom 22. Juni 2022](https://mcp.opencaselaw.ch/entscheid/bger_6B_1393_2021) — E. 2.4
 
 - **Thema**: Verspätete Berufungserklärung ohne Wiederherstellungsgesuch
@@ -94,6 +106,6 @@ Alle nachstehenden Entscheide sind über die opencaselaw-MCP verifiziert (Existe
 
 4. **Vorfrage der gültigen Zustellung**: Ohne ausgelösten Fristenlauf stellt sich die Wiederherstellungsfrage nicht (BGE 142 IV 201, E. 2); praktisch massgebend ist die Zustellfiktion und die Empfangspflicht (BGer 6B_283/2025, E. 1.1.3).
 
-5. **Verfahrensweg**: Das Gesuch ist bei der kantonalen Behörde zu stellen und kann nicht erstmals vor Bundesgericht erhoben werden (BGer 6B_361/2025, E. 4).
+5. **Verfahrensweg und Entscheidpflicht**: Das Gesuch ist bei der kantonalen Behörde zu stellen und kann nicht erstmals vor Bundesgericht erhoben werden (BGer 6B_361/2025, E. 4). Die zuständige Strafbehörde hat darüber gemäss Art. 94 Abs. 4 und 5 StPO im schriftlichen Verfahren förmlich zu entscheiden; ein blosses Schreiben der Verfahrensleiterin ohne Bezeichnung als Beschluss oder Verfügung, Dispositiv und Rechtsmittelbelehrung genügt in seiner Gesamtheit nicht und begründet eine formelle Rechtsverweigerung (BGer 7B_1269/2026, E. 1.5.2).
 
-*Letzte Aktualisierung: 2026-08-21*
+*Letzte Aktualisierung: 2026-12-02*

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 81 SchKG"
 weight: 99
 date: 2026-11-04
-lastmod: 2026-11-04
-description: "Übersicht der Rechtsprechung zu Art. 81 SchKG: Leitentscheide des Bundesgerichts und weiterführende kantonale Praxis zu den Einwendungen der Tilgung, Stundung, Verjährung, Verrechnung, vollstreckbaren öffentlichen Urkunden und ausländischen Entscheiden."
-tags: ["Rechtsprechung", "SchKG", "Definitive Rechtsöffnung", "Einwendungen", "Tilgung", "Verrechnung", "Verjährung", "Vollstreckbare öffentliche Urkunde"]
+lastmod: 2026-12-02
+description: "Übersicht der Rechtsprechung zu Art. 81 SchKG: Leitentscheide des Bundesgerichts und weiterführende kantonale Praxis zu den Einwendungen der Tilgung, Stundung, Verjährung, Verrechnung, vollstreckbaren öffentlichen Urkunden und ausländischen Entscheiden sowie Schiedssprüchen."
+tags: ["Rechtsprechung", "SchKG", "Definitive Rechtsöffnung", "Einwendungen", "Tilgung", "Verrechnung", "Verjährung", "Vollstreckbare öffentliche Urkunde", "New Yorker Übereinkommen", "Schiedsspruch"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Ergänzung um BGer 4A_160/2026 vom 1. Oktober 2026 und BGer 4A_148/2025 vom 4. August 2026 unter II. Weitere Entscheide; Sachverhalte, Kernaussagen und Pinpoints gegen Volltexte via swiss-caselaw (get_decision) geprüft; entscheidsuche.ch ohne BGer-Treffer, daher Rückfall-URLs auf mcp.opencaselaw.ch."
   - date: 2026-11-04
     by: "Antigravity Agent"
     model: "Gemini 3.8 Flash"
@@ -47,6 +51,16 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Widersprüchliche Bezifferung einer teilweisen Tilgung und Dispositionsmaxime
+**[BGer 4A_160/2026 vom 1. Oktober 2026 E. 7.1–7.4](https://mcp.opencaselaw.ch/entscheid/bger_4A_160_2026)**  
+*Sachverhalt*: Gestützt auf ein rechtskräftiges Urteil des Bezirksgerichts Meilen leitete die Gläubigerin in Basel-Stadt eine Arrestprosequierungsbetreibung ein. Der Schuldner wendete teilweise Tilgung ein, weil in einem parallelen Vollstreckungsverfahren des Stadtammann- und Betreibungsamts Zürich 1 Bankguthaben von Fr. 48'946.75 gepfändet worden waren. Im erstinstanzlichen Verfahren bezifferte er die Tilgung nacheinander widersprüchlich mit Fr. 46'196.35, Fr. 48'663.55 und Fr. 47'714.75, wobei die Kostentragung unklar blieb; eine Auszahlungsbestätigung reichte er erst im Beschwerdeverfahren ein (Novenverbot nach Art. 326 Abs. 1 ZPO).  
+*Kernaussage*: Bei teilweiser Tilgung obliegt es dem Schuldner, Grund und genauen Betrag der Tilgung durch Urkunden widerspruchsfrei zu behaupten und zu beweisen; weder das Rechtsöffnungsgericht noch der Gläubiger sind verpflichtet, den Betrag zu bestimmen. Macht der Schuldner wiederholt neue und widersprüchliche Betragsangaben, verletzt er seine Substanziierungsobliegenheit nach Art. 81 SchKG, weshalb definitive Rechtsöffnung für den gesamten Betrag zu erteilen ist; auch die Dispositionsmaxime gebietet keine Anerkennung einer rechnerisch unsicheren Teiltilgung für einen tieferen Betrag, wenn die Behauptungen zu dessen Ermittlung fehlen. Die Frage der materiellen Tilgungswirkung einer Zahlung an ein anderes Betreibungsamt nach Art. 12 SchKG blieb offen.
+
+### Verbindlichkeit eines ausländischen LCIA-Schiedsspruchs nach Art. V Abs. 1 lit. e NYÜ
+**[BGer 4A_148/2025 vom 4. August 2026 E. 5.1–5.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_148_2025)**  
+*Sachverhalt*: Eine italienische Gesellschaft ersuchte in Genf gestützt auf einen in London ergangenen Schiedsspruch der London Court of International Arbitration (LCIA) um inzidente Anerkennung und definitive Rechtsöffnung über Fr. 379'165.40. Die Genfer Schuldnerin hatte in England eine Aufhebungsklage erhoben und wendete nach Art. V Abs. 1 lit. e NYÜ ein, der Schiedsspruch sei mangels gerichtlicher Vollstreckbarerklärung in England (*«leave to enforce»*) und wegen der hängigen Aufhebungsklage noch nicht verbindlich.  
+*Kernaussage*: Gemäss Art. 81 Abs. 3 SchKG und Art. 194 IPRG i.V.m. Art. V Abs. 1 lit. e NYÜ beurteilt sich die Verbindlichkeit (*«binding»*) eines ausländischen Schiedsspruchs in erster Linie nach dem von den Parteien vereinbarten Schiedsverfahrensrecht und nur subsidiär nach dem Recht des Sitzstaates. Erklärt die vereinbarte Schiedsordnung (hier Art. 26.8 LCIA-Regeln) den Schiedsspruch für endgültig und verbindlich und sieht kein ordentliches Rechtsmittel vor, wird der Schiedsspruch bereits bei Verkündung verbindlich — unabhängig von einer Vollstreckbarerklärung oder einer hängigen Aufhebungsklage im Ursprungsstaat sowie von einem allfälligen Gegenseitigkeitsvorbehalt des Sitzstaates.
 
 ### Vollstreckbare öffentliche Urkunde und sofortiger Beweis von Einwendungen
 **[BGer 4A_366/2025 vom 21. Oktober 2025 E. 2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-366-2025_2025-10-21.html)**  

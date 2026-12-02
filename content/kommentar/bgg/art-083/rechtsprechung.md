@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 83 BGG — Ausnahmen von der Beschwerde"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-09-23
+lastmod: 2026-12-02
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 83 BGG: Leitentscheide des Bundesgerichts und weitere Urteile zu den Ausnahmebereichen — Grundsatz der Einheit des Verfahrens, Star-Praxis, Beschaffungen, öffentlich-rechtliche Arbeitsverhältnisse, Prüfungsentscheide, Asyl- (inkl. BGer 2C_395/2026) und Ausländerrecht."
 tags: ["Rechtsprechung", "BGG", "Beschwerdeunzulässigkeit", "Ausnahmekatalog", "Einheit des Verfahrens", "Star-Praxis", "Status S"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Neuaufnahme von BGer 2C_452/2026 vom 27. Oktober 2026 zu Art. 83 lit. t BGG (Abschreibung vom Register wegen Gegenstandslosigkeit nach nachträglichem Diplomerwerb). Volltext und Erwägungen via swiss-caselaw (get_decision, get_erwaegung) geprüft; entscheidsuche ohne Treffer, Verlinkung im Rückfall auf mcp.opencaselaw.ch."
   - date: 2026-09-23
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -55,6 +59,11 @@ Zurück zum Kommentar: [Art. 83 BGG — Ausnahmen von der Beschwerde](./)
 ---
 
 ## II. Weitere Entscheide
+
+### Prüfungsentscheide: Abschreibung vom Register zufolge Gegenstandslosigkeit nach nachträglichem Erwerb des Berufsdiploms (lit. t)
+[BGer 2C_452/2026 vom 27. Oktober 2026, E. 1.1](https://mcp.opencaselaw.ch/entscheid/bger_2C_452_2026)
+* **Sachverhalt**: Eine Kandidatin focht das vom Waadtländer Bildungsdepartement bestätigte Nichtbestehen des Qualifikationsverfahrens für das EFZ als Fachfrau Gesundheit beim Kantonsgericht an. Während des hängigen Verfahrens wiederholte sie am 18. Juni 2026 die Prüfung, bestand diese und erhielt im Juli 2026 das EFZ. Das Kantonsgericht schrieb die Beschwerde daraufhin am 24. Juli 2026 als gegenstandslos geworden vom Register ab (*décision de radiation*).
+* **Kernaussage**: Art. 83 lit. t BGG schliesst die Beschwerde in öffentlich-rechtlichen Angelegenheiten nur aus, wenn der angefochtene Entscheid materiell die Bewertung geistiger oder körperlicher Fähigkeiten betrifft und diese Bewertung vor Bundesgericht streitig bleibt. Ein verfahrensrechtlicher Abschreibungsentscheid wegen Gegenstandslosigkeit kommt einem Nichteintretensentscheid aus prozessualen Gründen gleich und fällt nicht unter Art. 83 lit. t BGG, weshalb die Beschwerde in öffentlich-rechtlichen Angelegenheiten offensteht und die subsidiäre Verfassungsbeschwerde unzulässig ist (Art. 113 BGG *e contrario*; E. 1.1). In der Sache wies das Bundesgericht die Beschwerde ab, soweit darauf einzutreten war, da das aktuelle praktische Rechtsschutzinteresse (Art. 89 Abs. 1 lit. c BGG) mit dem nachträglichen Diplomerwerb dahingefallen war (E. 5.2.3).
 
 ### Asylbereich: Schutzstatus S, Erstreckung auf Revisionsentscheide des BVGer und Ausschluss von Art. 94 BGG (lit. d Ziff. 1)
 [BGer 2C_395/2026 vom 10.09.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.09.2026_2C_395/2026)

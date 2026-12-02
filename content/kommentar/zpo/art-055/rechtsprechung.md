@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 55 ZPO"
 weight: 99
 date: 2026-09-06
-lastmod: 2026-09-06
+lastmod: 2026-12-02
 description: "Rechtsprechung zu Art. 55 ZPO: Behauptungslast, Substantiierungspflicht, Bestreitungslast, Verhandlungsmaxime, Untersuchungsgrundsatz, Fragepflicht nach Art. 56 ZPO."
 tags: ["Rechtsprechung", "ZPO", "Verhandlungsgrundsatz", "Behauptungslast", "Substantiierung", "Bestreitungslast", "Fragepflicht", "Untersuchungsmaxime"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 4A_68/2026 vom 28. Oktober 2026 ergänzt. Volltext via swiss-caselaw (get_decision) geprüft, Sachverhalt, Kernaussage und Pinpoints (E. 3.1–3.3) gegen den Entscheidtext verifiziert; auf entscheidsuche.ch noch nicht indexiert, daher Rückfall-Link auf mcp.opencaselaw.ch."
   - date: 2026-09-06
     by: "Claude Code"
     model: "claude-5-sonnet-20250902"
@@ -75,6 +79,13 @@ revisions:
 - **Einschlägig für**: Art. 56 ZPO (Grenzen der Fragepflicht)
 - **Link**: [BGer 5A_764/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-764-2025_2026-07-29.html)
 
+### BGer 4A_68/2026 vom 28. Oktober 2026
+- **Thema**: Art. 55 Abs. 1, Art. 150 Abs. 1 ZPO; Behauptungslast beim hypothetischen Entscheid (Schwangerschaftsabbruch in der Arzthaftung); überschiessende Beweisergebnisse («faits exorbitants»); implizite Tatsachen
+- **Kernaussage**: Unter der Verhandlungsmaxime (Art. 55 Abs. 1 ZPO) müssen die Kläger alle rechtserheblichen Tatsachen behaupten, einschliesslich jener zu ihrem subjektiven oder hypothetischen Willen (E. 3.3). Implizite Tatsachen müssen nur dann nicht ausdrücklich behauptet werden, wenn sie zweifelsfrei in einer anderen ausdrücklichen Behauptung enthalten sind (E. 3.1). Weder die blosse Behauptung, einer Wahlmöglichkeit beraubt worden zu sein, noch die Tatsache der Erhebung einer Schadenersatzklage impliziert zweifelsfrei die Behauptung, dass sich die Eltern bei rechtzeitiger Information über die schwere Behinderung tatsächlich für einen Schwangerschaftsabbruch entschieden hätten; eine erst in der Parteibefragung abgegebene entsprechende Erklärung ersetzt die fehlende Behauptung nicht, weil die Gegenpartei andernfalls um die Möglichkeit gebracht würde, entkräftende Umstände zu behaupten und zu beweisen (E. 3.3). Bei lückenhaften Behauptungen dürfen im Beweisverfahren zutage getretene, aber nicht behauptete Tatsachen («faits exorbitants») grundsätzlich nicht zur einseitigen Heilung prozessualer Nachlässigkeiten berücksichtigt werden, und auch allgemeine Statistiken oder eine erst im Berufungsverfahren nachgeschobene Behauptung vermögen das Versäumnis nach Auffassung der vom Bundesgericht geschützten Vorinstanz nicht zu heilen (E. 3.1–3.2).
+- **Sachverhalt**: Eltern eines 2003 mit schwerer Behinderung (lumbosakrale Myelomeningozele / Spina bifida, Hydrozephalus) geborenen Kindes klagten gegen den Gynäkologen wegen unterbliebener pränataler Diagnose auf Ersatz des Betreuungsschadens, behaupteten in erster Instanz aber nur den Verlust der Wahlmöglichkeit. Das Kantonsgericht Wallis wies die Klage im Berufungsverfahren mangels rechtzeitiger Behauptung des hypothetischen Entschlusses zum Schwangerschaftsabbruch ab; das Bundesgericht bestätigte dies.
+- **Einschlägig für**: Abs. 1 (Behauptungslast für hypothetischen Willen; implizite Tatsachen; überschiessende Beweisergebnisse / Parteibefragung)
+- **Link**: [BGer 4A_68/2026 vom 28. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_68_2026)
+
 ---
 
 ## Kantonale Entscheide
@@ -99,4 +110,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-06*
+*Letzte Aktualisierung: 2026-12-02*

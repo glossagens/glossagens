@@ -2,10 +2,14 @@
 title: "Art. 117 ZPO — Anspruch (unentgeltliche Rechtspflege)"
 weight: 117
 date: 2026-08-28
-lastmod: 2026-10-15
+lastmod: 2026-12-02
 description: "Kommentar zu Art. 117 ZPO: Anspruch auf unentgeltliche Rechtspflege — Mittellosigkeit, Nichtaussichtslosigkeit, Notgroschen, Mitwirkungsobliegenheit, Subsidiarität gegenüber dem Prozesskostenvorschuss."
 tags: ["ZPO", "Unentgeltliche Rechtspflege", "Mittellosigkeit", "Aussichtslosigkeit", "Zugang zum Gericht", "Allgemeine Bestimmungen"]
 revisions:
+  - date: 2026-12-02
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "BGer 5A_206/2026 vom 9. September 2026 zu formellrechtlicher Aussichtslosigkeit und eherechtlichem Gerichtsstand (Art. 23 Abs. 1 ZPO vs. Art. 10 Abs. 1 lit. a / Art. 26 ZPO) eingearbeitet (N 21a, N 27a). Entscheid bei entscheidsuche.ch nicht gefunden; Volltext und Erwägungen (E. 3.1, 3.2, 4.2, 4.3.1–4.3.5, 5) über swiss-caselaw MCP (get_decision, get_erwaegung) geprüft und auf opencaselaw verlinkt; bisherige Einträge nicht erneut geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -104,6 +108,8 @@ revisions:
 
 **21** **Massstab der vernünftigen Partei** Massgebend ist, ob eine Partei, die über die nötigen Mittel verfügt, sich bei vernünftiger Überlegung zu einem Prozess entschliessen würde ([BGE 138 III 217, E. 2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-217_2012.html#consideration_2.2)). Die Prüfung ist vorläufig und summarisch; massgebend sind die Verhältnisse im **Zeitpunkt der Einreichung des Gesuchs** (a.a.O.). Spätere Entwicklungen — etwa das Unterliegen im Hauptprozess — machen ein im Gesuchszeitpunkt vertretbares Begehren nicht rückwirkend aussichtslos.
 
+**21a** **Formellrechtliche Aussichtslosigkeit und Zuständigkeit** Die Aussichtslosigkeit nach Art. 117 lit. b ZPO kann sich sowohl aus materiellrechtlichen als auch aus formellrechtlichen Gründen ergeben ([BGer 5A_206/2026 vom 9. September 2026, E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)), namentlich bei fehlender örtlicher Zuständigkeit des angerufenen Gerichts (vgl. [E. 3.2 und 5](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)). Ist die Klage an dem gewählten Gerichtsstand jedoch nicht aus Zuständigkeitsgründen aussichtslos, darf der gesuchstellenden Partei nicht entgegengehalten werden, eine vermögende Partei hätte angesichts einer komplexen und strittigen Zuständigkeitsfrage bei vernünftiger Überlegung zugewartet, bis ein anderer Gerichtsstand eröffnet ist — im entschiedenen Fall rund sechs Wochen bis zur Volljährigkeit des beklagten Kindes ([BGer 5A_206/2026 vom 9. September 2026, E. 5](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)).
+
 ### 2. Parteirolle
 
 **22** **Grundsatz der Rollenneutralität** Die Anspruchsvoraussetzung der Nichtaussichtslosigkeit ist grundsätzlich unabhängig von der Parteirolle zu prüfen; auch vom Beklagten kann erwartet werden, dass er offensichtlich berechtigte Ansprüche anerkennt und nicht sinnlos prozessiert ([BGE 139 III 475, E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-475_2013.html#consideration_2.3)).
@@ -125,6 +131,8 @@ revisions:
 ### 4. Kasuistik
 
 **27** **Scheinehe** Es ist verfassungswidrig, einem Ehegatten die unentgeltliche Rechtspflege für den Scheidungsprozess deshalb zu verweigern, weil es sich um eine Scheinehe handle ([BGE 126 I 165, E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-126-I-165_2000-07-07.html#consideration_3.)). Die Vorwerfbarkeit der Entstehung des Rechtsverhältnisses ist kein Massstab der Aussichtslosigkeit des Begehrens.
+
+**27a** **Abänderung des Kinderunterhalts am eherechtlichen Gerichtsstand (Art. 23 Abs. 1 ZPO)** Eine gegen das bei Klageeinreichung minderjährige Kind gerichtete Klage eines geschiedenen Elternteils auf Abänderung des im Scheidungsurteil festgesetzten Kinderunterhaltsbeitrags kann nicht deshalb als aussichtslos beurteilt werden, weil sie gestützt auf Art. 23 Abs. 1 ZPO am eigenen Wohnsitz des klagenden Elternteils statt gemäss Art. 10 Abs. 1 lit. a ZPO am Wohnsitz des Kindes eingereicht wird ([BGer 5A_206/2026 vom 9. September 2026, E. 3 und 4.3.5](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)). Entgegen einer abweichenden kantonalen Sichtweise ist für die Qualifikation als «eherechtlich» im Sinne von Art. 23 Abs. 1 ZPO nicht massgebend, ob sich beide Ehegatten als Parteien gegenüberstehen, sondern ob die Klage ihre Grundlage im Eherecht hat ([E. 4.3.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)); dies trifft unter systematischen Gesichtspunkten (Art. 134 ZGB, Art. 284 Abs. 3 ZPO) auf die Abänderung eines in einem Scheidungsurteil festgesetzten Kinderunterhaltsbeitrags zu ([E. 4.3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)). Weder der in Art. 26 ZPO angelegte Kindesschutzgedanke noch die Entstehungsgeschichte stehen der Anwendung des alternativ zwingenden Gerichtsstands nach Art. 23 Abs. 1 ZPO entgegen: Zum einen bestünde derselbe Schutzbedarf bei einer Klage gegen den anderen Elternteil als Prozessstandschafter ([E. 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)), zum anderen wollte der Gesetzgeber Unterhaltsklagen im Rahmen eines eherechtlichen Abänderungsverfahrens aus Gründen der Einheit des Verfahrens und der Prozessökonomie bewusst vom Geltungsbereich des Art. 26 ZPO ausnehmen ([E. 4.3.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)).
 
 ---
 
