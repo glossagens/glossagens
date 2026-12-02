@@ -95,6 +95,9 @@ bv:
     - { von: 39, bis: 40, sachgebiete: [politische_rechte] }
     - { von: 42, bis: 53, sachgebiete: [staatsorganisation.foederalismus] }
     - { von: 94, bis: 107, sachgebiete: [staatsorganisation, verwaltungsrecht] }
+    - { von: 111, bis: 111, sachgebiete: [ahv, iv, bvg] }
+    - { von: 112, bis: 112, sachgebiete: [ahv, iv, el] }
+    - { von: 113, bis: 113, sachgebiete: [bvg] }
     - { von: 126, bis: 135, sachgebiete: [staatsorganisation, steuern] }
     - { von: 136, bis: 142, sachgebiete: [politische_rechte] }
     - { von: 143, bis: 191, sachgebiete: [staatsorganisation.behoerden] }
