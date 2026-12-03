@@ -102,6 +102,8 @@ bv:
     - { von: 136, bis: 142, sachgebiete: [politische_rechte] }
     - { von: 143, bis: 191, sachgebiete: [staatsorganisation.behoerden] }
     - { von: 188, bis: 191, sachgebiete: [staatsorganisation.verfassungsgerichtsbarkeit, staatsorganisation.behoerden] }
+  artikel:
+    art-121a: [auslaenderrecht.bewilligung, auslaenderrecht.fza, auslaenderrecht.familiennachzug, staatsorganisation]
 
 bvg:
   standard: [bvg]
