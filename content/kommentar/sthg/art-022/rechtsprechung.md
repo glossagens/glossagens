@@ -9,10 +9,19 @@ revisions:
   - date: 2026-12-03
     by: "Claude Code"
     model: "claude-sonnet-5-5"
+    note: "Nachtrag BGer 9C_392/2026 vom 17.11.2026 (Leitentscheid, nicht als BGE publiziert): Volltext über opencaselaw get_decision gelesen, Kernaussagen gegen den Wortlaut formuliert; Link auf opencaselaw, da entscheidsuche.ch weiterhin nicht erreichbar (HTTP 502)."
+  - date: 2026-12-03
+    by: "Claude Code"
+    model: "claude-sonnet-5-5"
     note: "Neuanlage. Alle Erwägungen einzeln mit opencaselaw get_erwaegung im Wortlaut gelesen (Kernaussagen gegen den gelesenen Text formuliert); keine LLM-gestützten Prüftools verwendet. entscheidsuche.ch war nicht erreichbar (HTTP 502), die Links zeigen deshalb auf opencaselaw. Gerichtsentscheide ohne publizierte Erwägungsstruktur (VGer ZG) ohne Anker."
 ---
 
 ## I. Leitentscheide
+
+### Wechselnde tatsächliche Verwaltung, Beweislast und Veranlagungszuständigkeit
+[BGer 9C_392/2026 vom 17. November 2026, E. 4.3, 5.4](https://mcp.opencaselaw.ch/entscheid/bger_9C_392_2026#e-5-4)
+* **Sachverhalt:** AG mit statutarischem Sitz in Nidwalden (19 m²-Büro); die beiden einzigen Verwaltungsräte und Gesellschafter wohnten in Zürich, wo auch die einzige Kundin, eine verbundene GmbH, ansässig war. Zürich beanspruchte die Steuerhoheit für 2017–2021; das Steuerrekursgericht bejahte sie für 26.01.2017–29.04.2018 und ab 30.03.2020, das Verwaltungsgericht bestätigte.
+* **Kernaussage:** Wer einen anderen Ort der tatsächlichen Verwaltung als den Sitz geltend macht (Kanton oder Gesellschaft), muss ihn mit überwiegender Wahrscheinlichkeit dartun; die Mitwirkungspflicht der Gesellschaft gilt auch im Steuerdomizilverfahren, ihre Verletzung kann als Indiz gewürdigt werden (E. 4.3). Art. 22 Abs. 1 StHG begründet ein konkurrierendes Besteuerungsrecht für die gesamte Periode; die Tage der Zugehörigkeit sind erst für die Ausscheidung relevant (Abs. 3). Die Veranlagungszuständigkeit richtet sich nach dem Periodenende: Zürich nur für 2017, 2020 und 2021, nicht für 2018 (E. 5.4). Beschwerde abgewiesen.
 
 ### Ausscheidung und Veranlagung bei Sitzverlegung
 [BGer 2C_1055/2020 vom 3. März 2021, E. 3.2.1–3.2.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_1055_2020#e-3-2-3)
