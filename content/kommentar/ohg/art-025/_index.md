@@ -2,10 +2,14 @@
 title: "Art. 25 — Fristen"
 weight: 25
 date: 2026-08-29
-lastmod: "2026-08-29"
+lastmod: "2026-12-05"
 description: "Kommentar zu Art. 25 OHG — Verwirkungsfristen für Entschädigung und Genugtuung, Jahresfrist nach adhäsionsweiser Geltendmachung"
 tags: ["OHG", "Opferhilfe", "Verwirkungsfrist", "Fristen", "Entschädigung", "Genugtuung", "Adhäsionsverfahren"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "BGer 1C_180/2026 vom 26. Oktober 2026 eingearbeitet (psychische Spätfolgen als Körperverletzung, Erfolgseintritt, Übergangsrecht Art. 48 lit. a OHG); Volltext via entscheidsuche geprüft, Link ohne Anker (HTML ohne consideration-IDs)"
   - date: 2026-08-29
     by: "Claude Code"
     model: "glm-5.1"
@@ -45,6 +49,8 @@ Der spätere der beiden Zeitpunkte ist massgebend. Die Kenntnis setzt voraus, da
 ### 2. Bei Straftaten mit Spätfolgen
 
 Bei Straftaten, deren **Schadensfolgen erst verzögert eintreten**, beginnt die subjektive Frist erst mit der **Kenntnisnahme der Spätfolgen** — jedoch nur insoweit, als diese Spätfolgen selbst zum Tatbestand der massgeblichen Straftat gehören. Psychische Spätfolgen eines Angehörigen, die nicht Tatbestandsmerkmal der Straftat sind, verschieben weder den zeitlichen Anwendungsbereich des OHG noch den Beginn der Verwirkungsfrist ([BGer 1C_573/2024 vom 4. Mai 2026, E. 4.3.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-573-2024_2026-05-04.html#consideration_4.3.2)).
+
+Psychische Spätfolgen **beim Opfer selbst** können dagegen ihrerseits einen Körperverletzungstatbestand (Art. 122 ff. StGB) erfüllen, wenn sie durch die Straftat verursacht oder zumindest mitverursacht wurden; aus opferhilferechtlicher Sicht kann dabei auch eine **leichte Körperverletzung** genügen. Was die Rechtsprechung für psychische Spätfolgen von Straftaten gegen die sexuelle Integrität entwickelt hat, gilt gleichermassen für psychische Leiden, die durch **andere Straftaten** — im entschiedenen Fall Drohungen, Nötigungen und Gewalt während eines Sonderschulheimaufenthalts — verursacht wurden. Der tatbestandsmässige Erfolg tritt ein, wenn die psychischen Leiden **in Erscheinung getreten sind und von der betroffenen Person erkannt werden konnten** ([BGer 1C_180/2026 vom 26. Oktober 2026, E. 3.4 und 3.6](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-180-2026_2026-10-26.html)). Massgebend ist damit nicht die Kenntnis der Vorfälle an sich, sondern der Zeitpunkt, in dem die Leiden erkannt und **in Bezug zur tatbestandsmässigen Handlung gesetzt** werden konnten (a.a.O., E. 3.6.2). Für die Drohung, die Nötigung und die Körperverletzung durch die körperliche Gewalt selbst trat der Erfolg dagegen schon mit den Handlungen ein (a.a.O., E. 3.5). Dass die Leiden auch andere Ursachen haben können, schliesst den Anspruch nicht aus, da die **Mitverursachung genügt**; die Behörde muss die Kausalität gestützt auf den Untersuchungsgrundsatz (Art. 29 Abs. 2 OHG) näher abklären (a.a.O., E. 3.6.1 und 3.7).
 
 ### 3. Informationspflicht und Verwirkung
 
@@ -89,6 +95,8 @@ Für Straftaten vor dem 1. Januar 2009 (Inkrafttreten des OHG) gilt nach Art. 48
 
 Die Frage, wann eine Straftat im Sinne dieser Übergangsbestimmung «verübt» worden ist, wird nach der in [BGE 134 II 308 E. 5.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-308_2008.html#consideration_5.5) begründeten und in [BGer 1C_573/2024, E. 3.3.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-573-2024_2026-05-04.html#consideration_3.3.3) bestätigten Rechtsprechung aus der **Opferperspektive** beurteilt. Der zeitliche Anwendungsbereich des OHG und die Frage der Rechtzeitigkeit eines Gesuchs sind **unterschiedliche Problemstellungen** ([BGE 134 II 308 E. 5.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-308_2008.html#consideration_5.6); [BGer 1C_573/2024, E. 3.3.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-573-2024_2026-05-04.html#consideration_3.3.3)).
 
+Für psychische Spätfolgen hat das Bundesgericht daraus abgeleitet: Eine Körperverletzung durch psychische Leiden gilt im Sinne von Art. 48 lit. a OHG erst als «verübt», wenn die Leiden in Erscheinung getreten sind und vom Opfer erkannt werden konnten. Fällt dieser Zeitpunkt nach dem 1. Januar 2009, gilt nicht die zweijährige Frist von Art. 16 Abs. 3 aOHG, sondern die **fünfjährige Frist** von Art. 25 Abs. 1 OHG — auch wenn die tatbestandsmässigen Handlungen Jahre vor Inkrafttreten des OHG lagen. Der Erkennbarkeitszeitpunkt ist damit doppelt relevant: für das anwendbare Recht und für die Einhaltung der Frist ([BGer 1C_180/2026 vom 26. Oktober 2026, E. 3.6.2 und 3.7](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-180-2026_2026-10-26.html)). Die Vorinstanz hatte das OHG nur angewendet, wenn auch die Tathandlung nach dem 1. Januar 2009 lag; das Bundesgericht hiess die Beschwerde gut und wies die Sache zur Abklärung von Kausalität und Erkennbarkeit an die Verwaltungsbehörde zurück (a.a.O., E. 3.2, 3.7 und Dispositiv Ziff. 1).
+
 ## VII. Treu und Glauben
 
 Selbst wenn die formellen Voraussetzungen der Verwirkung erfüllt sind, kann die Geltendmachung der Verwirkung gegen **Treu und Glauben** verstossen, insbesondere wenn die Behörden ihrer **Informationspflicht** nach Art. 8 OHG nicht nachgekommen sind und das Opfer daher die Frist nicht einhalten konnte ([BGE 123 II 241 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-123-II-241_1997-06-03.html#consideration_3); [BGE 129 II 409 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-129-II-409_2003.html#consideration_2)).
@@ -97,6 +105,7 @@ Selbst wenn die formellen Voraussetzungen der Verwirkung erfüllt sind, kann die
 
 | Entscheidung | Jahr | Kernsatz |
 |---|---|---|
+| [BGer 1C_180/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-180-2026_2026-10-26.html) | 2026 | Psychische Spätfolgen als (auch leichte) Körperverletzung; «verübt» erst, wenn die Leiden in Erscheinung treten und erkennbar sind; dann OHG-Fünfjahresfrist |
 | [BGer 1C_146/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-146-2025_2026-05-06.html) | 2026 | Jahresfrist beginnt erst mit Abschluss des Strafverfahrens insgesamt; Teilrechtskraft nach Art. 402 StPO nicht massgebend |
 | [BGer 1C_573/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-573-2024_2026-05-04.html) | 2026 | Psychische Spätfolgen verschieben weder den zeitlichen Anwendungsbereich noch die Verwirkungsfrist |
 | [BGer 1C_344/2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-344-2022_2023-06-02.html) | 2023 | Beratungsstellenhilfe verwirkt nie; BGE 149 II 246 |
@@ -112,4 +121,4 @@ Selbst wenn die formellen Voraussetzungen der Verwirkung erfüllt sind, kann die
 - GOMM/LEHMKUHL/WEBER/ZEHNTNER, Kommentar zum Opferhilferecht, 5. Aufl., Bern 2025, N. 17 f. zu Art. 25 OHG
 - STÉPHANIE CONVERSET, Aide aux victimes d'infractions et réparation du dommage, Genf 2009, S. 335
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-05*

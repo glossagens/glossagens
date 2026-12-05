@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 298b ZGB"
 weight: 99
 date: 2026-09-10
-lastmod: 2026-09-10
+lastmod: 2026-12-05
 description: "Übersicht der Leitentscheide des Bundesgerichts und der kantonalen Gerichtspraxis zu Art. 298b ZGB: Gemeinsame elterliche Sorge als Regelfall, Schwellenwerte für Alleinsorge, richterliche Kompetenzattraktion und alternierende Obhut."
 tags: ["Rechtsprechung", "ZGB", "Elterliche Sorge", "Gemeinsame Sorge", "Alleinsorge", "Kompetenzattraktion", "Alternierende Obhut"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "Eintrag zu BGer 5A_534/2026 vom 11. November 2026 (Kostentragungsklage als Unterhaltsklage, Kompetenzattraktion nach Art. 298b Abs. 3 ZGB) ergänzt. Volltext via entscheidsuche geprüft; übrige Einträge nicht erneut geprüft."
   - date: 2026-09-10
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -39,6 +43,13 @@ revisions:
 **[BGE 145 III 436 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-145-III-436_2019.html#consideration_4)**  
 *Sachverhalt:* Während eines bei der KESB hängigen Verfahrens zur Neuregelung der Betreuung reichte das Kind beim Regionalgericht eine Unterhaltsklage ein. Dennoch entschied die KESB über die Betreuungsanteile, was das Obergericht Bern schützte. Vor Bundesgericht rügte der Vater die Nichtigkeit des KESB-Entscheids zufolge richterlicher Kompetenzattraktion.  
 *Kernaussage:* Sobald das Zivilgericht mit der Unterhaltsfrage befasst ist, entscheidet es im Sinne einer Kompetenzattraktion auch über die weiteren Kinderbelange (Art. 298b Abs. 3 ZGB i.V.m. Art. 304 Abs. 2 ZPO); die KESB verliert ihre Entscheidbefugnis. Urteilt die KESB dennoch, ist ihr Entscheid jedoch **nicht per se nichtig**, sondern lediglich anfechtbar, da die KESB im Bereich ihrer Kernzuständigkeit tätig war ([E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-145-III-436_2019.html#consideration_4)).
+
+---
+
+### Klage auf Kostentragung als Unterhaltsklage: Zuständigkeit des Gerichts für alle Kinderbelange
+**[BGer 5A_534/2026 vom 11. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html)**  
+*Sachverhalt:* Die unverheirateten Eltern einer 2022 geborenen Tochter mit gemeinsamer Sorge stritten über Obhut, persönlichen Verkehr und Unterhalt. Nach erfolglosem KESB-Einigungsverfahren klagte der Vater beim Regionalgericht Maloja; er beantragte (eventualiter) die alternierende Obhut und verlangte, dass jede Partei während der eigenen Betreuungszeiten die alltäglichen Kinderkosten trage und die ausserordentlichen Auslagen hälftig geteilt würden, stellte aber kein Geldleistungsbegehren. Die Mutter erhob die Einrede der sachlichen Unzuständigkeit; Regionalgericht und Obergericht Graubünden bejahten die Zuständigkeit.  
+*Kernaussage:* Eine Unterhaltsklage muss nicht auf Geld lauten. Die Klage auf Tragung bzw. Verteilung von Kinderkosten ist als «Klage auf Leistung von Unterhalt» (Art. 279 Abs. 1, Art. 298b Abs. 3 ZGB) bzw. Unterhaltsklage (Art. 304 Abs. 2 ZPO) zu qualifizieren (E. 3.4.3–3.4.4, 3.4.7). Dass sie unbeziffert und unvollständig ist oder nur eventualiter gestellt wird, ändert nichts; sie begründet Rechtshängigkeit und damit die Zuständigkeit des Gerichts für sämtliche Kinderbelange (E. 3.4.5). Offen gelassen wurde, ob eine Klage auf blossen Naturalunterhalt genügt (E. 3.4.6). Beschwerde abgewiesen, soweit darauf eingetreten.
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 9 StPO — Anklagegrundsatz"
 weight: 99
 date: 2026-05-24
-lastmod: 2026-10-24
+lastmod: 2026-12-05
 description: "Umfassende Rechtsprechungsübersicht zu Art. 9 StPO (Anklagegrundsatz): Leitentscheide und Bundesgerichtsurteile zu Umgrenzungs- und Informationsfunktion, Bestimmtheitsgebot, Mittäterschaft, subjektivem Tatbestand, Sachverhaltsbindung, Strafbefehlsverfahren und kantonaler Praxis."
 tags: ["Rechtsprechung", "StPO", "Anklagegrundsatz", "Bestimmtheitsgebot", "Akkusationsprinzip", "Strafbefehl", "Mittäterschaft", "Immutabilität"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "Aufnahme von BGer 6B_320/2026 vom 10.11.2026 (unzulässige Erweiterung des Anklagesachverhalts aus den Akten, Abgrenzung zum leichten Fall nach Art. 148a Abs. 2 StGB, E. 2.2–2.3). Volltext via entscheidsuche geprüft."
   - date: 2026-10-24
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -76,6 +80,12 @@ revisions:
 - **Thema**: Bindung des Gerichts an den in der Anklageschrift genannten Reinheitsgrad von Betäubungsmitteln (Immutabilitätsprinzip)
 - **Sachverhalt**: Die Staatsanwaltschaft warf dem Beschuldigten mehrfache qualifizierte Widerhandlung gegen das Betäubungsmittelgesetz vor (Verkauf von Kokain). In der Anklageschrift legte sie ausdrücklich einen Reinheitsgrad von 33 % zugrunde. Das Walliser Kantonsgericht ging in seinem Urteil jedoch von einem statistischen Durchschnittswert von 68.3 % aus und verurteilte den Beschuldigten gestützt auf die daraus resultierende höhere Reinstoffmenge.
 - **Kernaussage**: Der Reinheitsgrad einer Betäubungsmittelmenge ist eine Tatfrage (Sachverhaltselement) und keine Rechtsfrage. Das Sachgericht ist an den in der Anklageschrift genannten Reinheitsgrad als Obergrenze gebunden. Weicht das Gericht zuungunsten des Beschuldigten nach oben ab, verletzt dies das Immutabilitätsprinzip (Art. 350 Abs. 1 StPO) und den Anklagegrundsatz (Art. 9 Abs. 1 StPO).
+- **Einschlägig für**: Abs. 1 StPO
+
+### [BGer 6B_320/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-320-2026_2026-11-10.html) (10. November 2026)
+- **Thema**: Bindung an den Anklagesachverhalt; unzulässige Ausweitung des Tatvorwurfs durch Rückgriff auf die Akten bei der Abgrenzung zum leichten Fall (Art. 148a Abs. 2 StGB)
+- **Sachverhalt**: Die Anklage warf dem Beschuldigten vor, der Sozialbehörde vom 19. November 2018 bis 29. November 2021 Einkommen und Vermögenszuwendungen von Fr. 13'432.05 verschwiegen und ein Bankkonto nicht deklariert zu haben. Das Bezirksgericht Uster stellte das Verfahren wegen Verjährung ein (leichter Fall). Das Obergericht Zürich verurteilte ihn auf Berufung der Staatsanwaltschaft nach Art. 148a Abs. 1 StGB und verneinte einen leichten Fall unter anderem, weil er die Kontounterlagen auch auf Nachfrage der Sozialbehörde nicht offengelegt habe, ein Element, das sich nur aus Strafanzeige und Behördenbeschluss ergab.
+- **Kernaussage**: Das Gericht ist an den angeklagten Sachverhalt gebunden (Art. 350 Abs. 1 StPO). Ein Sachverhaltselement, das sich in der Anklageschrift weder ausdrücklich noch sinngemäss findet, darf nicht durch Rückgriff auf die Akten hinzugefügt werden; ein solcher Aktenrückgriff dient «nicht zu Beweiszwecken, sondern zur Definition des Tatvorwurfs, was unzulässig ist». Weil das zusätzliche Element für die Abgrenzung zum leichten Fall und damit für die rechtliche Qualifikation massgeblich war, sind Art. 350 Abs. 1 StPO und der Anklagegrundsatz verletzt (E. 2.2–2.3). Gutheissung und Rückweisung (auch wegen unterlassener Prüfung der Beweisverwertbarkeit, E. 3.2).
 - **Einschlägig für**: Abs. 1 StPO
 
 ### [BGer 6B_219/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_6B-219-2025_2026-03-06.html) (6. März 2026)

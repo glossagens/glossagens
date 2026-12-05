@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 182 StGB"
 weight: 99
 date: 2026-05-17
-lastmod: 2026-11-09
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 182 StGB — Menschenhandel: Ausbeutungszwecke, unwirksame Einwilligung, Arbeitskraftausbeutung, Loverboy-Methode, Qualifikationen und Landesverweisung."
 tags: ["Rechtsprechung", "StGB", "Menschenhandel", "Ausbeutung", "Arbeitskraft", "Binnenhandel", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "Eintrag BGer 6B_210/2026 vom 19.10.2026 (E. 2.2, 2.4) ergänzt. Volltext via entscheidsuche geprüft; Link ohne Anker (HTML ohne consideration-IDs)."
   - date: 2026-11-09
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -89,6 +93,14 @@ revisions:
 - **Sachverhalt**: Bauarbeiter rügten im Rahmen von Arbeitsstreitigkeiten mit ausbleibenden Lohnzahlungen und Schwarzarbeit eine Verletzung von Art. 182 StGB und verlangten Opferstatus nach dem Opferhilfegesetz (OHG).
 - **Kernaussage**: Nicht jede Lohndumping-Praxis oder unzulässige Arbeitsvertragsgestaltung erfüllt Art. 182 StGB. Menschenhandel setzt eine Reduktion des Menschen auf eine blosse Ware voraus; wenn den Arbeitern die Freizügigkeit zur Kündigung und zum Verlassen der Arbeitsstelle offenstand und keine Zwangslage ausgenutzt wurde, liegt kein Menschenhandel vor.
 - **Einschlägig für**: Art. 182 StGB, Art. 115 Abs. 1 StPO, Art. 1 OHG.
+
+---
+
+### [BGer 6B_210/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-210-2026_2026-10-19.html) vom 19. Oktober 2026, E. 2.2, 2.4 — Versuchter qualifizierter Menschenhandel durch «Miete» eines Kindes im Darknet; Eventualvorsatz des Abnehmers
+
+- **Sachverhalt**: Der Beschuldigte bestellte bei einem Anbieter, der minderjährige Kinder für sexuellen Missbrauch zu «vermieten» vorgab, gegen Bitcoins einen Katalog, wählte ein neunjähriges Mädchen für eine «12 hours rent», vereinbarte Ort, Zeit und Sexualpraktiken und leistete eine Anzahlung. Ein Treffen kam nicht zustande. Er wandte ein, er habe das Angebot für «Abzocke» bzw. ein Rollenspiel gehalten.
+- **Kernaussage**: Die Annahme, der Beschuldigte habe zumindest die Möglichkeit erkannt, mit dem Anbieter über das Kind zum Zweck der sexuellen Ausbeutung Handel zu treiben, und den Willen zur «Miete» geäussert, ist willkürfrei; wer von «Abzocke» ausgeht, überweist nicht insgesamt über Fr. 550.– (E. 2.4.1, 2.4.2). Was der Täter wusste, wollte und in Kauf nahm, sind innere Tatsachen (Willkürprüfung); ob daraus auf Eventualvorsatz zu schliessen ist, ist Rechtsfrage (E. 2.2). Schuldspruch wegen versuchten qualifizierten Menschenhandels bestätigt; Beschwerde im vereinfachten Verfahren (Art. 109 Abs. 2 lit. a BGG) abgewiesen, soweit darauf eingetreten wurde.
+- **Einschlägig für**: Art. 182 Abs. 1 und 2 StGB, Art. 22 StGB; im selben Urteil (E. 2.3, 3.2) Eventualvorsatz bezüglich des Alters von Chatpartnerinnen bei Art. 187 Ziff. 1 Abs. 2 StGB.
 
 ---
 

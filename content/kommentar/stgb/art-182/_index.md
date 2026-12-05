@@ -2,10 +2,14 @@
 title: "Art. 182 StGB — Menschenhandel"
 weight: 182
 date: 2026-05-17
-lastmod: 2026-11-09
+lastmod: 2026-12-05
 description: "Praxiskommentar zu Art. 182 StGB (Menschenhandel): Tathandlungen des Handelns und Anwerbens, Ausbeutungszwecke (sexuelle Ausbeutung, Arbeitskraft, Organentnahme), Unwirksamkeit der Einwilligung bei Vulnerabilität, Qualifikationen und zwingende Landesverweisung mit ausführlicher Kasuistik und Grenzwert-Gegenüberstellungen."
 tags: ["StGB", "Menschenhandel", "Ausbeutung", "Arbeitskraftausbeutung", "Zwangsprostitution", "Einwilligung", "Vulnerabilität", "Loverboy", "Universaljurisdiktion", "Landesverweisung", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "BGer 6B_210/2026 vom 19.10.2026 in Abschnitt II.B.1 (Abnehmer, Nachfrageseite) eingearbeitet: versuchter qualifizierter Menschenhandel durch «Miete» eines Kindes im Darknet, Eventualvorsatz (E. 2.2, 2.4). Volltext via entscheidsuche geprüft; Link ohne Anker (HTML ohne consideration-IDs)."
   - date: 2026-11-09
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -92,6 +96,8 @@ Handel treibt, wer einen Menschen wie eine Ware behandelt und über ihn als Verf
 - **Abnehmer**: Wer die Verfügungsgewalt über das Opfer übernimmt, um es dem Ausbeutungszweck zuzuführen.
 
 Täter ist jede Person, welche die Tatherrschaft über den Handelsvorgang innehat ([BBl 2005 2807, S. 2834](https://fedlex.data.admin.ch/eli/fga/2005/433/de)). Untergeordnete Beiträge (z.B. blosse Taxifahrten ohne Kenntnis der Hintergründe) sind nach allgemeinen Regeln als Gehilfenschaft zu beurteilen.
+
+**Nachfrageseite: «Miete» eines Kindes über das Darknet.** Wie weit die Rolle des Abnehmers reicht, zeigt [BGer 6B_210/2026 vom 19. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-210-2026_2026-10-19.html) (E. 2.4, 3.3). Der Beschuldigte hatte per E-Mail mit einem Anbieter Kontakt aufgenommen, der vorgab, minderjährige Mädchen und Jungen gegen Entgelt für sexuellen Missbrauch zu «vermieten». Er kaufte gegen Bitcoins einen Katalog mit Nacktfotos von Kindern, wählte das Paket «12 hours rent and safe place» mit einem neunjährigen Mädchen, vereinbarte Zeit, Ort und Sexualpraktiken und leistete eine Anzahlung (insgesamt über Fr. 550.–). Zum Treffen kam es nie, zuletzt wegen der Beschlagnahme seiner Geräte. Kantonsgericht und Bundesgericht bestätigten den Schuldspruch wegen **versuchten qualifizierten Menschenhandels**. Bestritten war nur der subjektive Tatbestand: Der Beschuldigte machte geltend, er habe das Angebot für «Abzocke» bzw. ein Rollenspiel gehalten. Die Vorinstanz verwarf dies willkürfrei. Dagegen sprachen die eingehende Beratung über die Auswahl des Mädchens, der erstmalige Erwerb von Bitcoins, die Suche nach Laboruntersuchungen unmittelbar nach der Terminbestätigung (der Anbieter verlangte einen negativen Test auf sexuell übertragbare Krankheiten) und die erneute Kontaktaufnahme nach der Hausdurchsuchung. Wer in der Annahme blosser «Abzocke» zahle, überweise nicht über Fr. 550.–. Es genügte, dass er die Möglichkeit erkannte, mit dem Anbieter über das Kind zum Zweck der sexuellen Ausbeutung Handel zu treiben, und den Willen zur «Miete» äusserte (E. 2.4.1). Was der Täter wusste und wollte, prüft das Bundesgericht nur auf Willkür; ob daraus Eventualvorsatz folgt, ist Rechtsfrage (E. 2.2). Das Urteil erging im vereinfachten Verfahren (Art. 109 BGG) und hält zur Abgrenzung der Abnehmerrolle selbst nichts Grundsätzliches fest: Der objektive Sachverhalt war unbestritten.
 
 #### 2. Gleichstellung des Anwerbens
 

@@ -2,10 +2,14 @@
 title: "Art. 9 StPO — Anklagegrundsatz"
 weight: 9
 date: 2026-07-10
-lastmod: 2026-10-24
+lastmod: 2026-12-05
 description: "Praxiskommentar zu Art. 9 StPO (Anklagegrundsatz / Akkusationsprinzip): Umgrenzungs- und Informationsfunktion, Bestimmtheitsgebot bei Mittäterschaft und Dauerdelikten, Umschreibung des subjektiven Tatbestands, Bindung des Gerichts (Immutabilitätsprinzip), Unzulässigkeit von Sachverhaltserweiterungen im Berufungsverfahren, Strafbefehle und kantonale Praxisfragen."
 tags: ["StPO", "Anklagegrundsatz", "Akkusationsprinzip", "Bestimmtheitsgebot", "Umgrenzungsfunktion", "Informationsfunktion", "Immutabilitätsprinzip", "Mittäterschaft", "Strafbefehl", "Kasuistik"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "BGer 6B_320/2026 vom 10.11.2026 in Abschnitt E (Immutabilitätsprinzip) eingearbeitet: unzulässige Erweiterung des Anklagesachverhalts durch Rückgriff auf Strafanzeige und Behördenbeschluss zur Verneinung des leichten Falls (Art. 148a Abs. 2 StGB), E. 2.2–2.3; Kasuistik und Zeile in der Kriterientabelle. Volltext via entscheidsuche geprüft; übriger Text nicht erneut geprüft."
   - date: 2026-10-24
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -209,6 +213,9 @@ Das Bundesgericht hob das Urteil wegen Verletzung von Art. 9 und 350 StPO auf:
 
 ([BGer 7B_760/2023 E. 2.4.2 und 2.4.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-760-2023_2026-02-04.html)).
 
+**Keine Erweiterung des Tatvorwurfs durch Rückgriff auf die Akten (Abgrenzung zum leichten Fall):**  
+In [BGer 6B_320/2026 vom 10. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-320-2026_2026-11-10.html) warf die Anklage dem Beschuldigten vor, der Sozialbehörde über rund drei Jahre Einkommen und Vermögenszuwendungen von Fr. 13'432.05 verschwiegen und ein Bankkonto nicht deklariert zu haben. Das Obergericht Zürich entnahm der Strafanzeige und einem Beschluss der Sozialbehörde zusätzlich, er habe die Kontounterlagen auch auf Nachfrage bzw. Aufforderung hin nicht offengelegt, und verneinte gestützt darauf einen leichten Fall nach Art. 148a Abs. 2 StGB. Das Bundesgericht sah darin eine Verletzung von Art. 350 Abs. 1 StPO und des Anklagegrundsatzes: Das Element fand sich in der Anklageschrift «weder ausdrücklich noch sinngemäss»; der Aktenrückgriff diente «nicht zu Beweiszwecken, sondern zur Definition des Tatvorwurfs, was unzulässig ist». Weil die Vorinstanz damit ein weiteres Tatverhalten und höhere kriminelle Energie zulasten des Beschuldigten annahm und dies bei der Abgrenzung zum leichten Fall ausdrücklich verwertete, betraf die Abweichung einen für die rechtliche Qualifikation massgeblichen Punkt ([E. 2.2–2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-320-2026_2026-11-10.html)). Die Bindung gilt damit nicht nur für Qualifikationsmerkmale, sondern auch für Tatsachen, die eine Privilegierung ausschliessen.
+
 **Zulässige Detailabweichungen im Randgeschehen (Wahrung der Lebenssachverhalts-Identität):**  
 Demgegenüber entschied das Bundesgericht in [BGer 6B_760/2021 vom 8. Oktober 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-760-2021_2021-10-08.html) bei einem Berner Verkehrsunfall (Kollision eines Personenwagens mit einer Rollerfahrerin an einem stehenden Bus vorbei): Der Strafbefehl warf dem Lenker vor, er sei via Gegenfahrbahn der Liebefeldstrasse auf die Hauptstrasse eingebogen. Das Gericht stellte im Beweisverfahren fest, dass er aus der Tankstellenausfahrt über das Trottoir fuhr. Das Bundesgericht verwarf die Rüge aus Art. 9 StPO: Weil das Einmündungsmanöver als Ganzes erfasst war und feststand, welcher Lebensvorgang zur Beurteilung stand, schadete die Detailabweichung im Randgeschehen nicht ([E. 1.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-760-2021_2021-10-08.html)).
 
@@ -221,6 +228,7 @@ In [BGer 6B_253/2017 vom 1. November 2017](https://entscheidsuche.ch/docs/CH_BGe
 |---|---|---|---|---|
 | **Reinheitsgrad / Betäubungsmittelmenge** | Erhöhung des angeklagten Reinheitsgrads von 33 % auf 68.3 % | **Unzulässig (Verletzung von Art. 9 StPO)** | Tatfrage; Verschlechterung zuungunsten des Angeklagten überschreitet Anklagegrenze | [BGer 7B_760/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-760-2023_2026-02-04.html) |
 | **Abweichung zugunsten des Angeklagten** | Annahme einer geringeren Drogenmenge oder eines niedrigeren Reinheitsgrads | **Zulässig** | Reduktion des Vorwurfs zugunsten des Beschuldigten ist vom Anklagesachverhalt stets mitumfasst | [BGer 7B_6/2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-6-2021_2024-03-05.html); [TG RBOG 2023 Nr. 40](https://entscheidsuche.ch/docs/TG_OG/TG_OG_001_RBOG-2023-Nr--40_2023.html) |
+| **Zusätzliches Tatverhalten aus den Akten** | Nichtoffenlegung von Kontounterlagen auf Nachfrage, nur aus Strafanzeige ersichtlich, zur Verneinung des leichten Falls (Art. 148a Abs. 2 StGB) | **Unzulässig (Verletzung von Art. 9 und 350 Abs. 1 StPO)** | Aktenrückgriff definiert den Tatvorwurf, statt ihn zu beweisen; massgeblich für die rechtliche Qualifikation | [BGer 6B_320/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-320-2026_2026-11-10.html) |
 | **Örtliche Detailabläufe im Verkehr** | Einbiegen über Trottoir/Tankstelle statt Gegenfahrbahn | **Zulässig** | Identität des Lebensvorgangs (Einmündungsmanöver) bleibt gewahrt; Randgeschehen | [BGer 6B_760/2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-760-2021_2021-10-08.html) |
 | **Symptome / Tatfolgen bei Tätlichkeiten** | Feststellung von Atemnot/Schwindel neben angeklagten Hämatomen beim Schwitzkasten | **Zulässig** | Präzisierung der Tatfolgen im Rahmen der gerichtlichen Beweiswürdigung (Art. 350 Abs. 2 StPO) | [BGer 6B_253/2017](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-253-2017_2017-11-01.html) |
 | **Rechtliche Umqualifizierung** | Verurteilung wegen eines anderen Tatbestands bei identischem Sachverhalt | **Zulässig** unter Art. 344 StPO | *Iura novit curia*; zwingende Eröffnung des Würdigungsvorbehalts zur Wahrung des Gehörs | [BGer 6B_1055/2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1055-2022_2023-12-21.html) |

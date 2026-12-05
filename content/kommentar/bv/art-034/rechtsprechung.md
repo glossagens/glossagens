@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 34 BV — Politische Rechte"
 weight: 99
 date: 2026-07-17
-lastmod: 2026-11-15
+lastmod: 2026-12-05
 description: "Übersicht der massgebenden Leit- und Praxisentscheide zu Art. 34 BV — Garantie der politischen Rechte, behördliche Informations- und Neutralitätspflicht, Interventionen im Abstimmungskampf, Wahlrechtsgleichheit, Nachzählung und Stimmrechtsbeschwerde."
 tags: ["Rechtsprechung", "BV", "politische Rechte", "Abstimmungsfreiheit", "Stimmabgabe", "behördliche Intervention", "Stimmrechtsbeschwerde", "Doppelproporz", "Kasuistik"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "BGer 1C_337/2026 vom 9. November 2026 unter II. aufgenommen (E. 1.3, 4.2–4.4). Volltext via entscheidsuche geprüft; ohne Erwägungsanker verlinkt (HTML führt keine)."
   - date: 2026-11-15
     by: "Antigravity Subagent"
     model: "gemini-3.8-flash"
@@ -99,6 +103,15 @@ Zurück zum Kommentar: [Art. 34 BV — Politische Rechte](./)
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Gerichte)
+
+### [BGer 1C_337/2026 vom 9. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-337-2026_2026-11-09.html) — Interview einer Regierungsrätin und KKJPD-Präsidentin im eidgenössischen Abstimmungskampf
+- **Thema**: Abgrenzung behördliche Intervention / private Meinungsäusserung eines Behördenmitglieds / Fachdirektorenkonferenz
+- **Sachverhalt**: Vor der eidgenössischen Volksabstimmung vom 14. Juni 2026 über die Volksinitiative «Keine 10-Millionen-Schweiz! (Nachhaltigkeitsinitiative)» erschien im Blick ein Interview mit einer Nidwaldner Regierungsrätin, die zugleich die KKJPD präsidiert. Ein Stimmberechtigter rügte eine unzulässige Intervention des Kantons bzw. der KKJPD; der Regierungsrat des Kantons Zürich trat auf seine Abstimmungsbeschwerde mangels Zuständigkeit nicht ein.
+- **Kernaussage**: Einzelne Behördenmitglieder dürfen sich als Privatpersonen unter Nennung ihrer Funktion am Abstimmungskampf beteiligen; unzulässig ist erst ein unzutreffender amtlicher Anstrich, der den Eindruck einer offiziellen Verlautbarung einer Behörde erweckt. Massgebend ist die Wirkung auf die durchschnittlich aufmerksame und politisch interessierte stimmberechtigte Person (E. 4.2). Die Nennung der Ämter in Titel, Begleittext und Bildlegende genügt dafür nicht; die Antworten in «Ich-Form» wirkten als private Äusserung (E. 4.3). Die strengen Voraussetzungen einer unzulässigen privaten Einwirkung waren klarerweise nicht erfüllt (E. 4.4). Unterlassene Rügen gegen konkrete Vorbereitungsakte können nicht über eine Anfechtung der allgemeinen Informationslage nachgeholt werden (E. 1.3).
+- **Ausgang**: Abweisung, soweit Eintreten und nicht gegenstandslos.
+- **Einschlägig für**: Art. 34 Abs. 2 BV, Interventionen von Behördenmitgliedern, Art. 10a BPR, Art. 77 BPR.
+
+---
 
 ### [BGE 147 I 194](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-194_2021.html) — Strikte Rügeobliegenheit bei Grundsatzfragen (Konzernverantwortungsinitiative)
 - **Thema**: Vorbereitungsmängel / Erfordernis des Ständemehrs / Sofortige Anfechtung der Abstimmungsanordnung

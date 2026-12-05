@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 25 OHG"
 weight: 99
 date: 2026-08-29
-lastmod: "2026-08-29"
+lastmod: "2026-12-05"
 description: "Übersicht der Entscheide zu Art. 25 OHG — Verwirkungsfristen, Jahresfrist, Adhäsionsverfahren, Treu und Glauben"
 tags: ["Rechtsprechung", "OHG", "Opferhilfe", "Verwirkungsfrist", "Fristen", "Adhäsionsverfahren", "Treu und Glauben"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "BGer 1C_180/2026 vom 26. Oktober 2026 ergänzt; Volltext via entscheidsuche geprüft"
   - date: 2026-08-29
     by: "Claude Code"
     model: "glm-5.1"
@@ -15,6 +19,18 @@ revisions:
 Zurück zum Kommentar: [Art. 25 OHG — Fristen](./)
 
 ## I. Verwirkungsfristen und Spätfolgen
+
+### BGer 1C_180/2026 vom 26. Oktober 2026 — Psychische Spätfolgen eines Heimaufenthalts
+
+[BGer 1C_180/2026 vom 26. Oktober 2026, E. 3.4–3.7](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-180-2026_2026-10-26.html)
+
+**Sachverhalt:** Der 1989 geborene Gesuchsteller machte im Oktober 2024 Entschädigung und Genugtuung geltend, weil er als Schüler eines Sonderschulheims Drohungen, Nötigungen sowie körperlicher und seelischer Gewalt ausgesetzt gewesen sei; die Vorfälle lagen spätestens im Mai 2005. Ein Gutachten von 2024 stellte eine komplexe Posttraumatische Belastungsstörung fest. Die kantonalen Instanzen hielten die Ansprüche nach Art. 16 Abs. 3 aOHG für verwirkt.
+
+**Kernaussage:** Für Drohung, Nötigung und Körperverletzung durch körperliche Gewalt trat der Erfolg mit den Handlungen vor 2009 ein; insoweit gilt die zweijährige Frist des aOHG, die verpasst ist (E. 3.5). Psychische Spätfolgen können aber — nicht nur bei Sexualdelikten — eine (auch leichte) Körperverletzung nach Art. 122 ff. StGB darstellen; diese gilt im Sinne von Art. 48 lit. a OHG erst als «verübt», wenn die Leiden in Erscheinung getreten sind und vom Opfer erkannt werden konnten (E. 3.4, 3.6). Massgebend ist nicht die Kenntnis der Vorfälle, sondern wann die Leiden erkannt und in Bezug zur Tathandlung gesetzt werden konnten; liegt dieser Zeitpunkt nach 2008, gilt die Fünfjahresfrist nach Art. 25 Abs. 1 OHG (E. 3.6.2). Mitverursachung genügt; die Kausalität ist nach Art. 29 Abs. 2 OHG von Amtes wegen abzuklären (E. 3.6.1). Gutheissung und Rückweisung an das Departement (E. 3.7, 4).
+
+**Einschlägig für:** Abs. 1 (Fristbeginn bei psychischen Spätfolgen); Art. 48 lit. a (Übergangsrecht)
+
+---
 
 ### BGer 1C_573/2024 vom 4. Mai 2026 — Spätfolgen und Verwirkungsfrist
 
@@ -136,4 +152,4 @@ Bei einer dringlichen Opferhilfeleistung wie der Soforthilfe dürfen die Anforde
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-05*

@@ -2,10 +2,14 @@
 title: "Art. 298b ZGB — Zuteilung der elterlichen Sorge durch die Kindesschutzbehörde"
 weight: 298
 date: 2026-09-10
-lastmod: 2026-10-15
+lastmod: 2026-12-05
 description: "Praxiskommentar zu Art. 298b ZGB: Zuteilung der elterlichen Sorge bei Weigerung eines unverheirateten Elternteils, gemeinsame Sorge als gesetzlicher Regelfall, Schwellenwerte für die Belassung oder Erteilung der Alleinsorge, richterliche Kompetenzattraktion bei Unterhaltsklagen (Abs. 3), alternierende Obhut (Abs. 3ter) und kantonale Judikaturdivergenzen — mit ausführlicher Kasuistik und rollenbezogenen Praxishinweisen."
 tags: ["ZGB", "Familienrecht", "Kindesrecht", "Elterliche Sorge", "Gemeinsame Sorge", "Alleinsorge", "Obhut", "Alternierende Obhut", "Besuchsrecht", "Betreuungsanteile", "KESB", "Kompetenzattraktion", "Kindesunterhalt", "Kindeswohl"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "BGer 5A_534/2026 vom 11. November 2026 (Klage auf Kostentragung als Unterhaltsklage im Sinne von Art. 298b Abs. 3 ZGB) als neuer Abschnitt D.4 und als Praxishinweis eingearbeitet. Volltext via entscheidsuche geprüft (E. 3.4.2–3.5, Dispositiv); übriger Kommentartext nicht erneut geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -195,6 +199,19 @@ Urteilt die KESB über Obhut oder Besuchsrecht, obwohl beim Zivilgericht bereits
 
 > **Leitsatz.** Bei Einreichung einer Unterhaltsklage zieht das Zivilgericht die Zuteilung der elterlichen Sorge und der weiteren Kinderbelange von Amtes wegen an sich (Art. 298b Abs. 3 ZGB i.V.m. Art. 304 Abs. 2 ZPO). Beide Elternteile sind von Amtes wegen als Parteien in das vereinfachte Verfahren einzubeziehen. Ein trotz Attraktion ergangener KESB-Entscheid ist anfechtbar, aber nicht nichtig.
 
+#### 4. Begriff der Unterhaltsklage: auch die Klage auf Kostentragung
+
+Was als «Klage auf Leistung des Unterhalts» im Sinne von Art. 298b Abs. 3 ZGB und Art. 304 Abs. 2 ZPO gilt, hat das Bundesgericht in [BGer 5A_534/2026 vom 11. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html) durch Auslegung geklärt. Im Anlassfall hatte der Vater beim Regionalgericht Maloja kein beziffertes Unterhaltsbegehren gestellt, sondern im Rahmen einer (eventualiter beantragten) alternierenden Obhut verlangt, dass jede Partei während der eigenen Betreuungszeiten die alltäglichen Kinderkosten selbst trage und die ausserordentlichen Auslagen hälftig geteilt würden. Die Mutter bestritt die sachliche Zuständigkeit des Gerichts, weil keine Unterhaltsklage vorliege und die KESB zuständig bleibe. Das Bundesgericht wies die Beschwerde ab:
+
+- **Unterhaltsklage muss nicht auf Geld lauten**: Die Unterhaltsklage (Art. 279 ZGB) ist eine Leistungsklage und lautet meist auf Geld, kann aber auch der Durchsetzung des Naturalunterhalts dienen; dass sie stets auf Geld zu lauten habe, trifft nicht zu (E. 3.4.2).
+- **Kostentragung als Unterhaltsleistung**: Die gesetzliche Regelung des Bar- und Betreuungsunterhalts (Art. 285 ZGB) ist auf den Fall zugeschnitten, dass das Kind ausschliesslich oder überwiegend bei einem Elternteil lebt. Bei alternierender Obhut kann eine Regelung vorsehen, dass nur ein Ausgleichsbetrag oder gar keine Geldzahlung geschuldet ist, weil sämtliche Kosten auf die Eltern verteilt werden; materiell wird damit dennoch der Unterhalt geregelt. Eine Klage auf Verteilung der Kinderkosten ist deshalb eine Unterhaltsklage (E. 3.4.3). Dafür spricht auch Art. 276 Abs. 2 ZGB, wonach die Eltern die Kosten des Kindes «tragen» (E. 3.4.4).
+- **Unbeziffert, unvollständig, eventualiter**: Die Klage auf Kostentragung ist ebenso Leistungsklage wie diejenige auf Geldzahlung. Dass sie unbeziffert ist und nicht sämtliche Kinderkosten abdeckt, schadet nicht; ebenso wenig, ob das Unterhaltsbegehren als Haupt- oder als Eventualbegehren gestellt wird — in beiden Fällen wird Rechtshängigkeit und damit die gerichtliche Zuständigkeit nach Art. 298b Abs. 3 ZGB, Art. 304 Abs. 2 ZPO und Art. 298d Abs. 3 ZGB begründet (E. 3.4.5).
+- **Einheitlicher Unterhaltsbegriff**: Den Zuständigkeitsnormen liegt grundsätzlich derselbe Unterhaltsbegriff zugrunde wie Art. 276 und Art. 279 ZGB. Die Zuständigkeit davon abhängig zu machen, ob Unterhalt als Geldleistung oder als Kostentragung verlangt wird, liefe dem Zweck einer klaren Abgrenzung zwischen Gericht und KESB zuwider (E. 3.4.6).
+
+Ausdrücklich **offen gelassen** hat das Bundesgericht, ob auch eine Klage auf blossen Naturalunterhalt (Pflege und Erziehung) die gerichtliche Zuständigkeit begründet (E. 3.4.6), sowie ob ein in einer unverlangten Eingabe der beklagten Partei gestelltes eigenes Unterhaltsbegehren eine Unterhaltsklage anhängig macht (E. 3.5).
+
+Zum materiellen Unterhaltsbegriff (Natural-, Bar- und Betreuungsunterhalt) siehe den [Kommentar zu Art. 276 ZGB](/kommentar/zgb/art-276/).
+
 ---
 
 ### E. Recht auf persönliche Beziehungen und Betreuungsanteile (Abs. 3bis)
@@ -312,7 +329,8 @@ Ein ungelöster Widerspruch besteht in der Frage, was geschieht, wenn die KESB b
 
 1. **Die Kompetenzattraktion frühzeitig und präzise auslösen:** Um ein einheitliches Urteil über Betreuung und Unterhalt zu erwirken, ist die Unterhaltsklage direkt beim Zivilgericht einzureichen, bevor die KESB entscheidet ([BGE 145 III 436 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-145-III-436_2019.html#consideration_4)). In den meisten Kantonen (SG, ZH, BS) genügt das blosse Schlichtungsgesuch für den Kompetenzübergang nicht ([SG KG FO.2022.15-K2 E. III/1/e](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_FO-2022-15-K2_2023-08-25.pdf)).
 2. **Keine Rechtsmittelumgehung durch nachträgliche Unterhaltsklage versuchen:** Liegt bereits ein KESB-Entscheid vor, muss zwingend das KESB-Beschwerdeverfahren beschritten werden. Eine nachträgliche Klage beim Kreis-/Bezirksgericht führt in St. Gallen, Bern und vor Bundesgericht zum Nichteintreten ([SG KG FO.2022.15-K2 E. III/1/g](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_FO-2022-15-K2_2023-08-25.pdf); [BGer 5A_574/2022 E. 2.5.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-574-2022_2023-05-11.html)).
-3. **Beide Elternteile im Unterhaltsprozess förmlich als Parteien konstituieren:** Da die Unterhaltsklage namens des Kindes eingereicht wird, die Sorge- und Obhutsfragen aber die Elternebene betreffen, ist die förmliche Aufnahme beider Eltern als selbständige Verfahrensparteien zu beantragen ([LU KG 3B 19 2 E. 1.5](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_002_3B-19-2_2020-02-05.html)).
+3. **Zuständigkeitsfolgen von Kostentragungsbegehren bedenken:** Auch ein unbeziffertes Begehren, die Kinderkosten nach Betreuungszeiten auf die Eltern zu verteilen, ist eine Unterhaltsklage und zieht sämtliche Kinderbelange ans Gericht — selbst wenn es nur eventualiter (etwa für den Fall alternierender Obhut) gestellt wird ([BGer 5A_534/2026 E. 3.4.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html)). Wer die Sache bei der KESB belassen will, verzichtet auf jede Regelung der Kostentragung; eine Unzuständigkeitseinrede mit dem Argument, es fehle ein Geldleistungsbegehren, ist aussichtslos.
+4. **Beide Elternteile im Unterhaltsprozess förmlich als Parteien konstituieren:** Da die Unterhaltsklage namens des Kindes eingereicht wird, die Sorge- und Obhutsfragen aber die Elternebene betreffen, ist die förmliche Aufnahme beider Eltern als selbständige Verfahrensparteien zu beantragen ([LU KG 3B 19 2 E. 1.5](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_002_3B-19-2_2020-02-05.html)).
 
 ### Für die Kindesschutzbehörde (KESB):
 

@@ -1,5 +1,9 @@
 ---
 revisions:
+  - date: "2026-12-05"
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "Eintrag zu BGer 5A_635/2026 vom 11.11.2026 ergänzt (kein Schutz des nachehelichen Unterhalts). Volltext via entscheidsuche geprüft; Link verbatim aus document_url."
   - date: "2026-12-02"
     by: "Antigravity Agent"
     model: "antigravity"
@@ -7,7 +11,7 @@ revisions:
 title: "Rechtsprechung zu Art. 178 ZGB"
 weight: 1
 date: 2026-12-02
-lastmod: 2026-12-02
+lastmod: 2026-12-05
 description: "Systematische Übersicht über die Leitentscheide (BGE) sowie die neuere bundesgerichtliche und kantonale Praxis zu Art. 178 ZGB (Beschränkungen der Verfügungsbefugnis, Trust-Strukturen, Grundbuchsperre und SchKG-Vollstreckung)."
 tags:
   - "ZGB"
@@ -70,6 +74,11 @@ Die Rechtsprechungsübersicht erfasst unter **I. Leitentscheide** die massgebend
 
 * **Sachverhalt:** Die seit 2019 in Österreich geschiedene Ex-Ehefrau führte dort ein güterrechtliches Aufteilungsverfahren sowie Unterhaltsprozesse (aus denen ein Rückstand von EUR 7'299'642 für die Jahre 2012–2021 resultierte; ab 2021 wurden EUR 100'000 monatlich zugesprochen). Nachdem die österreichischen Gerichte ein Verfügungsverbot über eine dem Ex-Ehemann allein gehörende Ferienwohnung im Wallis rechtskräftig abgewiesen hatten, beantragte die Ex-Ehefrau beim Bezirksgericht Siders eine Grundbuchsperre nach Art. 178 ZGB. Sie berief sich auf die Übertragung von Vermögenswerten in drei Trusts, den Verkaufsentscheid für die Walliser Wohnung (weniger als 1 % des Gesamtvermögens), den Unterhaltsrückstand und eine österreichische Feststellung, wonach der Ex-Ehemann über eine Gesellschaft ihr Wohnrecht an der früheren Ehewohnung gekündigt habe. Das Walliser Kantonsgericht hob die superprovisorische Sperre auf.
 * **Kernaussage:** Das Bundesgericht bestätigt die Aufhebung der Grundbuchsperre. Die blosse Errichtung von Trusts und Übertragung einzelner Vermögenswerte beweist ohne Vorlage der Trust-Urkunden weder unentgeltliche Schenkungen noch die Absicht, Vermögen zu verschleiern; zudem widerspricht die Behauptung, der Ex-Ehemann kontrolliere die Trusts weiterhin, einer echten Vermögensentäusserung (Abgrenzung zu [BGer 5A_259/2010](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-259-2010_2012-04-26.html), E. 4.10.1.2–4.10.1.3). Ebenso wenig genügen hohe Unterhaltsrückstände ohne Nachweis absichtlicher Zahlungsvereitelung (Abgrenzung zu [BGer 5A_25/2022](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-25-2022_2022-06-15.html), E. 7.2) oder der Verkauf eines vom Ehemann selbst im österreichischen Aufteilungsverzeichnis aufgeführten Randaktivums (E. 3.2–3.3, 7.2). Prozessual unterliegt die Berufung gegen solche Massnahmen mangels Kinderbelangen Art. 317 Abs. 1 ZPO und nicht dem uneingeschränkten Novenrecht von Art. 317 Abs. 1bis ZPO (E. 4.1).
+
+### [BGer 5A_635/2026 vom 11. November 2026 — Kein Schutz des nachehelichen Unterhalts (Art. 125 ZGB) durch Art. 178 ZGB (französisch)](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-635-2026_2026-11-11.html)
+
+* **Sachverhalt:** Im Genfer Scheidungsverfahren war superprovisorisch der dem Ehemann zustehende Nettoerlös aus dem Verkauf der ehelichen Liegenschaft beim Notar im Umfang von Fr. 1,4 Mio. gesperrt worden; im Massnahmeentscheid beschränkte das erstinstanzliche Gericht die Sperre auf Fr. 350'000, was die Cour de justice bestätigte. Die Ehefrau verlangte eine Sperre von Fr. 1,1 Mio., um ihren nachehelichen Unterhalt bis zum 65. Altersjahr und den Unterhalt der Kinder bis zu deren 25. Altersjahr zu sichern.
+* **Kernaussage:** Das Bundesgericht weist die Beschwerde ab, soweit es darauf eintritt. Art. 178 ZGB (im Scheidungsverfahren über Art. 276 Abs. 1 ZPO sinngemäss anwendbar) schützt Ansprüche aus den allgemeinen Wirkungen der Ehe (Art. 163–165 ZGB) und aus dem Güterrecht, nicht aber vertragliche Ansprüche zwischen Ehegatten und nicht nacheheliche Unterhaltsansprüche nach Art. 125 ZGB; diese schützt Art. 132 ZGB (E. 3.1). Weder Botschaft noch Systematik noch Rechtsprechung oder Lehre stützen die weite Auslegung; die Auffassung der Vorinstanz ist jedenfalls nicht willkürlich (E. 3.3, Kognition nach Art. 98 BGG).
 
 ### [BGer 5A_259/2010 vom 26. April 2012 — Durchgriff auf zypriotische Discretionary Trusts und Auslandsvermögen (französisch)](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-259-2010_2012-04-26.html)
 

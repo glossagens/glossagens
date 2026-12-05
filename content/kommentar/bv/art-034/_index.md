@@ -2,10 +2,14 @@
 title: "Art. 34 BV — Politische Rechte"
 weight: 34
 date: 2026-08-09
-lastmod: 2026-11-15
+lastmod: 2026-12-05
 description: "Praxiskommentar zu Art. 34 BV: Garantie der politischen Rechte, freie Willensbildung und unverfälschte Stimmabgabe, behördliche Neutralitäts- und Informationspflicht, Interventionsgrenzen im Abstimmungskampf, Wahlrechtsgleichheit (Zählwert, Stimmkraft, Erfolgswert, Doppelproporz) sowie Stimmrechtsbeschwerde und Rügefristen."
 tags: ["BV", "Grundrechte", "politische Rechte", "Abstimmungsfreiheit", "Stimmabgabe", "Willensbildung", "Stimmrechtsbeschwerde", "Wahlrecht", "behördliche Intervention", "Doppelproporz", "BPR"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code (Commentary Editor)"
+    model: "claude-opus-5-5"
+    note: "BGer 1C_337/2026 vom 9. November 2026 eingearbeitet: Abschnitt C.3 (Abgrenzung behördliche Intervention / private Meinungsäusserung eines Behördenmitglieds, Interview der KKJPD-Präsidentin, E. 4.2–4.4) und Abschnitt G.2 (kein Nachholen unterlassener Rügen, E. 1.3). Volltext via entscheidsuche geprüft; HTML ohne Erwägungsanker, daher ohne Pinpoint verlinkt."
   - date: 2026-11-15
     by: "Antigravity Subagent"
     model: "gemini-3.8-flash"
@@ -150,6 +154,14 @@ Die publizierte Rechtsprechung zieht klare Linien zwischen den verschiedenen Hoh
 ##### Anwendungsfall unzulässiger Intervention: Fachdirektorenkonferenz im Vorfeld eidgenössischer Abstimmungen
 Im Grundsatzurteil **BGE 145 I 175** rügten Initianten der Volksinitiative «Zersiedelung stoppen», dass sich die Konferenz der kantonalen Justiz- und Polizeidirektoren (KKJPD) bzw. Fachkonferenzen öffentlich gegen die Initiative ausgesprochen hatten. Das Bundesgericht bekräftigte die Unzulässigkeit: Interkantonale Fachkonferenzen besitzen weder Rechtspersönlichkeit noch eine verfassungsmässige Verankerung, die sie dazu ermächtigen würde, im Namen der Kantone den Stimmberechtigten Stimmempfehlungen abzugeben. Interventionen von Fachdirektorenkonferenzen verletzen Art. 34 Abs. 2 BV stets ([BGE 145 I 175](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-145-I-175_2019.html) E. 6).
 
+#### 3. Abgrenzung: Behördliche Intervention oder private Meinungsäusserung eines Behördenmitglieds
+
+Von der Intervention einer Behörde ist die Meinungsäusserung eines **einzelnen Behördenmitglieds** zu unterscheiden. Einzelnen Mitgliedern einer (Exekutiv-)Behörde kann weder die Teilnahme am Abstimmungskampf noch die freie Meinungsäusserung zu einer Vorlage untersagt werden; sie dürfen als Privatpersonen auch unter Nennung von Namen und Funktion an die Öffentlichkeit treten, um ihrer Stellungnahme zusätzliches Gewicht zu verleihen. Unzulässig ist es erst, wenn sie ihren privaten Äusserungen einen **unzutreffenden amtlichen Anstrich** geben und so den Eindruck einer offiziellen Verlautbarung einer Behörde erwecken ([BGer 1C_337/2026 vom 9. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-337-2026_2026-11-09.html) E. 4.2 mit Hinweis auf [BGE 130 I 290](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-130-I-290_2004.html) E. 3.3).
+
+Die Abgrenzung entscheidet über den Prüfmassstab: Äusserungen, die der Behörde als solcher zuzurechnen sind, unterliegen den Geboten der Sachlichkeit und Verhältnismässigkeit (und bei Interventionen in Abstimmungen übergeordneter Gemeinwesen dem Erfordernis der besonderen Betroffenheit); private Äusserungen sind nur unter den sehr strengen Voraussetzungen unzulässig, die für Private gelten (dazu unten D.). Massgebend ist die **Wirkung der Mitteilung** auf die durchschnittlich aufmerksame und politisch interessierte stimmberechtigte Person ([BGer 1C_337/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-337-2026_2026-11-09.html) E. 4.2).
+
+*Verwerfungsfall (Interview der KKJPD-Präsidentin):* Im Vorfeld der eidgenössischen Volksabstimmung vom 14. Juni 2026 über die Volksinitiative «Keine 10-Millionen-Schweiz! (Nachhaltigkeitsinitiative)» gab eine Nidwaldner Regierungsrätin, zugleich Präsidentin der KKJPD, der Zeitung Blick ein Interview; der Titel bezeichnete sie als «oberste Polizeidirektorin», Begleittext und Bildlegende nannten ihre Ämter. Der Beschwerdeführer machte eine unzulässige Intervention des Kantons bzw. der Fachdirektorenkonferenz geltend. Das Bundesgericht verneinte dies: Die Nennung der Funktionen ist an sich zulässig und für sich allein nicht geeignet, den Eindruck einer offiziellen Verlautbarung zu erwecken; die Antworten waren mehrheitlich in der «Ich-Form» gehalten, und weitere Elemente eines amtlichen Anstrichs waren nicht ersichtlich ([BGer 1C_337/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-337-2026_2026-11-09.html) E. 4.3). Damit stellte sich die Frage nach der Zulässigkeit einer Intervention der Fachdirektorenkonferenz gar nicht. Als private Äusserung genügte das Interview den Voraussetzungen einer unzulässigen Einwirkung klarerweise nicht; dass der Blick am Folgetag ein Gegeninterview mit einem Nationalrat veröffentlichte, zeigte zudem, dass sich die Stimmberechtigten aus anderen Quellen ein Bild machen konnten ([BGer 1C_337/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-337-2026_2026-11-09.html) E. 4.4).
+
 ---
 
 ### D. Beeinträchtigung der Abstimmungsfreiheit durch Private
@@ -207,6 +219,7 @@ Vor dem Bundesgericht ist die **Beschwerde in Stimmrechtssachen** nach Art. 82 l
 Der wichtigste Grundsatz des Stimmrechtsprozessrechts lautet: **Mängel im Vorfeld müssen sofort gerügt werden; ein Zuwarten auf das Abstimmungsresultat ist verboten.**
 - **Die Frist**: Gemäss Art. 77 Abs. 1 lit. b und Abs. 2 BPR sowie dem weitgehend harmonisierten kantonalen Stimmrechtsverfahren muss eine Abstimmungsbeschwerde innert **drei Tagen** seit der Feststellung des Mangels erhoben werden ([BGE 140 I 338](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-140-I-338_2014.html) E. 1.2).
 - **Verwirkungsfolge**: Wer Mängel der Vorbereitung, der Fragestellung oder des Abstimmungsbüchleins erst nach der Durchführung des Urnengangs rügt, hat seine Rüge **vollständig verwirkt** ([BGE 147 I 194](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-194_2021.html) E. 3.3). Der Stimmbürger darf das Resultat nicht abwarten, um bei einer Niederlage den Urnengang wegen Vorbereitungsmängeln anzufechten, die ihm längst bekannt waren (Treu und Glauben, Art. 5 Abs. 3 BV).
+- **Kein Nachholen über die Informationslage**: Unterlassene Rügen gegen konkrete Akte im Vorfeld einer eidgenössischen Abstimmung können nicht dadurch nachgeholt werden, dass das Ergebnis wegen ungenügender Informationslage angefochten wird. Auf Kritik, die erst vor Bundesgericht und nicht schon in der Abstimmungsbeschwerde an die Kantonsregierung erhoben wurde, tritt das Bundesgericht nicht ein ([BGer 1C_337/2026 vom 9. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-337-2026_2026-11-09.html) E. 1.3).
 
 #### 3. Nachträglicher Rechtsschutz bei erst nachträglich entdeckten Mängeln
 Wird ein schwerwiegender Mangel erst **nach** dem Urnengang und nach Ablauf der ordentlichen Fristen entdeckt (wie im Fall der Heiratsstrafe-Abstimmung), steht den Stimmberechtigten aus Art. 29a und Art. 34 BV ein verfassungsrechtlicher Anspruch auf **nachträgliche Prüfung (Wiedererwägung bzw. Revision)** zu ([BGE 138 I 61](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-138-I-61_2012.html) E. 4.3; [BGE 145 I 207](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-145-I-207_2019.html) E. 1.1). Die Dreitagesfrist beginnt diesfalls erst in dem Moment zu laufen, in dem die Behörde den Mangel offiziell publiziert oder einräumt.
