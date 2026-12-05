@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 25a KVG"
 weight: 99
 date: 2026-07-24
-lastmod: 2026-08-07
+lastmod: 2026-12-05
 description: "Übersicht der verifizierten Entscheide zu Art. 25a KVG — Pflegefinanzierung, Restfinanzierung, Wirtschaftlichkeitsgebot, interkantonale Zuständigkeit"
 tags: ["Rechtsprechung", "KVG", "Pflegefinanzierung", "Restfinanzierung"]
 revisions:
+  - date: 2026-12-05
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 9C_721/2025, 9C_722/2025 vom 17. August 2026 (E. 5.4.4): kantonaler Tarif für Angehörigenpflege darf Fr. 52.60/h nicht unterschreiten. Volltext via relevancy.bger.ch gegen die Aussage geprüft; entscheidsuche.ch nicht erreichbar, Link auf opencaselaw."
   - date: 2026-08-07
     by: "Hermes Agent"
     model: "glm-5.1"
@@ -51,6 +55,10 @@ revisions:
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### [BGer 9C_721/2025, 9C_722/2025 v. 17.8.2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_721_2025), E. 5.4.4 — abstrakte Normenkontrolle (5er-Besetzung)
+- **Sachverhalt:** Thurgauer Spitex-Organisation und Geschäftsführer fochten u.a. § 43a Abs. 3 TG KVV an, der den Tarif für Grundpflege durch angestellte Angehörige auf Fr. 50.50/h festlegte.
+- **Kernaussage:** Das Bundesrecht veranschlagt die Kosten ambulanter Grundpflege bei wirtschaftlicher Leistungserbringung auf mindestens Fr. 52.60/h; diese Vorgabe begrenzt den kantonalen Ermessensspielraum bei der Festlegung des Tarifs für die Angehörigenpflege. Die Unterschreitung (Fr. 50.50/h) verletzt Bundesrecht, § 43a Abs. 3 TG KVV wird aufgehoben.
 
 ### [BGer, 9C_710/2025 v. 29.6.2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_710_2025), E. 1, 3, 4.1.1–4.1.2, 5.1–5.2 — Fokusentscheid
 - **Thema**: Restfinanzierungsbeitrag für Grundpflege durch angestellte Bezugspersonen; Methodenpluralismus

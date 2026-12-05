@@ -2,10 +2,14 @@
 title: "Art. 25a — Pflegeleistungen bei Krankheit"
 weight: 25
 date: 2026-07-24
-lastmod: 2026-10-15
+lastmod: 2026-12-05
 description: "Kommentar zu Art. 25a KVG — Pflegefinanzierung, Restfinanzierung der Pflegekosten, Wirtschaftlichkeitsgebot, kantonaler Ermessenspielraum, Hauspflege durch Angehörige"
 tags: ["KVG", "Krankenversicherung", "Pflegefinanzierung", "Restfinanzierung", "Spitex"]
 revisions:
+  - date: 2026-12-05
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 9C_721/2025, 9C_722/2025 vom 17. August 2026 (E. 5.4.4): kantonaler Tarif für Angehörigenpflege darf Fr. 52.60/h nicht unterschreiten. Volltext via relevancy.bger.ch gegen die Aussage geprüft; entscheidsuche.ch nicht erreichbar, Link auf opencaselaw."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -63,6 +67,8 @@ revisions:
 #### 2. Kantonaler Ermessensspielraum bei der Ausgestaltung (Satz 2)
 
 **11** **Höchstansätze grundsätzlich zulässig.** Es ist den Kantonen gestattet, ihrer Restfinanzierungspflicht mittels kantonal geregelter Höchstansätze nachzukommen (BGE 144 V 280, E. 7.4, 7.4.3; BGer, 9C_710/2025 v. 29.6.2026, E. 5.1). Sind diese im Einzelfall jedoch **nicht kostendeckend**, erweisen sie sich als mit Art. 25a Abs. 5 Satz 2 KVG unvereinbar (BGE 144 V 280, E. 7.4.3; BGer, 9C_710/2025 v. 29.6.2026, E. 5.1).
+
+**11a** **Untergrenze bei der Angehörigenpflege.** Das Bundesrecht veranschlagt die Kosten ambulanter Grundpflege bei wirtschaftlicher Leistungserbringung auf mindestens Fr. 52.60/h (Art. 7a Abs. 1 lit. c KLV); diese Vorgabe begrenzt den kantonalen Ermessensspielraum bei der Festlegung des Tarifs für die Angehörigenpflege. Ein kantonaler Tarif von Fr. 50.50/h (§ 43a Abs. 3 TG KVV) verletzt daher Bundesrecht und wurde aufgehoben ([BGer 9C_721/2025, 9C_722/2025 vom 17. August 2026 E. 5.4.4](https://mcp.opencaselaw.ch/entscheid/bger_9C_721_2025)).
 
 **12** **Kein unbeschränkter Anspruch auf Vollkosten — Wirtschaftlichkeitsgebot als Schranke (Präzisierung).** Art. 25a Abs. 5 Satz 2 KVG verschafft dem Leistungserbringer **keinen unbeschränkten Anspruch** auf Entschädigung seiner Vollkosten unbesehen der Wirtschaftlichkeit. Die Norm verpflichtet die Kantone nur zur Übernahme der Kosten einer **wirtschaftlichen** Leistungserbringung im Sinne einer Restfinanzierung; in der Ausgestaltung der Wirtschaftlichkeitsprüfung — einschliesslich der konkreten Modalitäten — sind die Kantone grundsätzlich frei (BGE 147 V 450, Regeste und E. 4.1). Das allgemeine Wirtschaftlichkeitsgebot (Art. 32 Abs. 1 KVG) limitiert einerseits den zu deckenden Pflegebedarf und verlangt andererseits, dass der ermittelte Bedarf möglichst kostengünstig gedeckt wird (BGE 147 V 450, E. 4.1).
 
