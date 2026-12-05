@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 121 BGG"
 weight: 99
 date: 2026-11-23
-lastmod: 2026-11-23
+lastmod: 2026-12-05
 description: "Übersicht der massgebenden Leit- und Praxisentscheide zu Art. 121 BGG — Verletzung von Verfahrensvorschriften: Besetzung, Ausstand, Ultra petita, unbeurteilte Anträge und Aktenversehen mit dem Erfordernis der Dispositiv-Kausalität."
 tags: ["Rechtsprechung", "BGG", "Revision", "Verfahrensvorschriften", "Besetzung", "Ausstand", "Ultra petita", "Unbeurteilte Anträge", "Aktenversehen", "Erheblichkeit", "Dispositiv-Kausalität"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung des Eintrags zu BGer 2F_25/2026 (Antigravity, 03.12.2026) gegen den Volltext via entscheidsuche (E. 1–4, Dispositiv); Zitat E. 3.3 verbatim bestätigt. Korrigiert: frühere Disziplinarsanktionen nicht als Grundlage der Busse, sondern als zusätzlicher Umstand (E. 3.5); Pinpoint der Erheblichkeitsbegründung auf E. 3.5 präzisiert. Links von opencaselaw auf entscheidsuche.ch umgestellt (Dokument ohne Erwägungsanker)."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Ergänzung um BGer 2F_25/2026 vom 17. November 2026 (Art. 121 lit. d BGG: fehlende Sachverhaltsrüge im Beschwerdeverfahren und fehlende Erheblichkeit). Kernaussagen gegen den Volltext geprüft; Linkziel mcp.opencaselaw.ch wegen HTTP 502 auf entscheidsuche.ch."
   - date: 2026-11-23
     by: "Antigravity"
     model: "gemini-1.5-pro"
@@ -81,6 +89,16 @@ Die Rechtsprechung zu Art. 121 BGG ist geprägt vom strengen Ausnahmecharakter d
 ---
 
 ## II. Weitere Entscheide (BGer)
+
+### [BGer 2F_25/2026 vom 17. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2F-25-2026_2026-11-17.html) — E. 2, 3.1–3.7
+
+- **Thema**: Aktenversehen (Art. 121 lit. d BGG); keine Nachholung fehlender Sachverhaltsrügen im Revisionsverfahren; fehlende Erheblichkeit bei mehreren unabhängigen Disziplinarverstössen
+- **Sachverhalt**: Die Aufsichtsbehörde über die Anwältinnen und Anwälte des Kantons Luzern belegte eine Zürcher Rechtsanwältin am 24. April 2025 wegen Verletzung von Berufsregeln mit einer Disziplinarbusse von Fr. 1'000.--. Nachdem das Kantonsgericht Luzern und das Bundesgericht (Urteil 2C_32/2026 vom 1. Juni 2026) die Beschwerden in der Hauptsache abgewiesen hatten, verlangte die Rechtsanwältin Revision gestützt auf Art. 121 lit. d BGG. Sie rügte, das Bundesgericht habe in E. 6.3 von 2C_32/2026 verkannt, dass sie erst am 26. März 2024 erfahren habe, dass ihr die Mandantin das Mandat entziehe und die Aktenrücksendung verlange, weshalb zwischen Kenntnisnahme und Aktenversand am 9. April 2024 keine drei Wochen vergangen seien.
+- **Kernaussage**: «Der Revisionsgrund von Art. 121 lit. d BGG liegt deshalb nicht schon dann vor, wenn das Bundesgericht ein Sachverhaltselement nicht berücksichtigt hat, das sich aus den Akten hätte ergeben können, aber in der Beschwerdeschrift gar nicht geltend gemacht wurde» ([E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2F-25-2026_2026-11-17.html)). Wurde die vorinstanzliche Sachverhaltsfeststellung im betreffenden Punkt nicht mit der nötigen Klarheit als willkürlich oder sonstwie verfassungswidrig nach [Art. 97 Abs. 1](https://www.fedlex.admin.ch/eli/cc/2006/218#art_97) i.V.m. [Art. 106 Abs. 2 BGG](https://www.fedlex.admin.ch/eli/cc/2006/218#art_106) gerügt, kann dieses Begründungsversäumnis im Revisionsverfahren nicht nachgeholt werden ([E. 3.2, 3.3 und 3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2F-25-2026_2026-11-17.html)). Zudem fehlt die Erheblichkeit ([E. 3.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2F-25-2026_2026-11-17.html)), wenn der zu revidierende Entscheid bei Berücksichtigung des fraglichen Punkts nicht anders hätte ausfallen müssen — hier weil die Busse von Fr. 1'000.-- wegen mehrerer Berufsregelverstösse verhängt worden war und die Gesuchstellerin bereits mehrfach disziplinarisch sanktioniert worden war ([E. 3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2F-25-2026_2026-11-17.html)).
+- **Ausgang**: Abweisung des Revisionsgesuchs ohne Schriftenwechsel ([Art. 127 BGG](https://www.fedlex.admin.ch/eli/cc/2006/218#art_127)); Gerichtskosten von Fr. 1'000.-- zulasten der Gesuchstellerin.
+- **Einschlägig für**: Art. 121 lit. d BGG (Bindung an den Prozessstoff des Beschwerdeverfahrens gemäss Art. 105 Abs. 1 BGG; Substanziierungsobliegenheit nach Art. 97 Abs. 1 / Art. 106 Abs. 2 BGG; Erheblichkeit).
+
+---
 
 ### [BGer 5F_27/2026 vom 11. September 2026](https://mcp.opencaselaw.ch/entscheid/bger_5F_27_2026) — E. 4.1, 5.1 f., 6.1, 6.2.1–6.2.4
 

@@ -2,9 +2,18 @@
 title: "Rechtsprechung zu Art. 62 VwVG"
 weight: 99
 date: 2026-10-15
-lastmod: 2026-10-15
+lastmod: 2026-12-05
 description: "Übersicht der massgebenden Rechtsprechung zu Art. 62 VwVG: Leitentscheide des Bundesgerichts und weitere Entscheide zu reformatio in peius, reformatio in melius, Hinweispflicht auf Beschwerderückzug und Rechtsanwendung von Amtes wegen."
 tags: ["Rechtsprechung", "VwVG", "Reformatio in peius", "Reformatio in melius", "Rechtliches Gehör", "Beschwerderückzug", "Rechtsanwendung von Amtes wegen"]
+revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung von BGer 9C_62/2026 E. 4.1: Volltext via entscheidsuche geprüft; überzeichnete Aussage korrigiert (BGer hat nicht entschieden, dass im Einspracheverfahren keine offensichtliche Unrichtigkeit erforderlich ist, sondern ist auf den Einwand nicht weiter eingegangen); implizites Zugeständnis der Beschwerdeführerin und offengelassene Anwendbarkeit von Art. 62 Abs. 2 VwVG präzisiert; opencaselaw-Links durch entscheidsuche.ch ersetzt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Ergänzung um BGer 9C_62/2026 vom 16.11.2026 E. 4.1 (reformatio in peius im MWST-Einspracheverfahren nach Art. 62 Abs. 2 VwVG); Sachverhalt und Kernaussage gegen den Volltext geprüft (Linkziel opencaselaw als Rückfall nach HTTP 502 bei entscheidsuche.ch)"
 ---
 
 ### I. Leitentscheide
@@ -47,6 +56,11 @@ tags: ["Rechtsprechung", "VwVG", "Reformatio in peius", "Reformatio in melius", 
 ---
 
 ### II. Weitere Entscheide
+
+* **Reformatio in peius im MWST-Einspracheverfahren wegen Bundesrechtsverletzung**  
+  [BGer 9C_62/2026 vom 16.11.2026 E. 4.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)  
+  *Sachverhalt*: Die Eidgenössische Steuerverwaltung (ESTV) verpflichtete eine Mehrwertsteuergruppe verfügungsweise zu einer Nachbelastung von Fr. 546'172.- (zzgl. Zins). Im anschliessenden Einspracheverfahren nahm die ESTV hinsichtlich der Vorsteuerabzugskorrekturen gestützt auf eine von ihr angenommene Verletzung von Art. 30 Abs. 1 MWSTG eine *reformatio in peius* vor und erhöhte die Nachbelastung auf Fr. 797'751.- (zzgl. Zins). Das Bundesverwaltungsgericht wies die Beschwerde ab, soweit es darauf eintrat.  
+  *Kernaussage*: Soweit die ESTV im mehrwertsteuerrechtlichen Einspracheverfahren eine *reformatio in peius* vornimmt, weil die erstinstanzliche Verfügung ihrer Ansicht nach gegen Art. 30 Abs. 1 MWSTG verstösst, beruht die Änderung nicht bloss auf einer neuen Ermessensausübung (Unangemessenheit), sondern auf einer Verletzung von Bundesrecht im Sinne von Art. 62 Abs. 2 VwVG (wobei offenbleiben konnte, ob diese Bestimmung im mehrwertsteuerrechtlichen Einspracheverfahren überhaupt anwendbar ist). Dass keine blosse neue Ermessensausübung vorlag, ergab sich nach dem Bundesgericht auch daraus, dass die Beschwerdeführerin selbst die materielle Rechtswidrigkeit der Korrekturen rügte. Auf den Einwand, die Verfügung müsse überdies offensichtlich unrichtig sein, ging das Bundesgericht nicht weiter ein: Die angeführten Urteile betrafen entweder die reformatio in peius im Verwaltungsgerichtsverfahren statt im Einspracheverfahren oder gänzlich andere Rechtsgebiete (Sozialversicherungsrecht).
 
 * **Massgeblichkeit des Dispositivs für das Vorliegen einer reformatio in peius**  
   [BGer 2C_75/2023 vom 19.2.2025 E. 11.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-75-2023_2025-02-19.html#consideration_11.4)  

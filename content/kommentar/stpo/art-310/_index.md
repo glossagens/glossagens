@@ -2,10 +2,18 @@
 title: "Art. 310 StPO — Nichtanhandnahme"
 weight: 310
 date: 2026-03-30
-lastmod: 2026-11-11
+lastmod: 2026-12-05
 description: "Praxisorientierter Gesetzeskommentar zu Art. 310 StPO (Nichtanhandnahme der Untersuchung): Tatbestandsmerkmale, In-dubio-pro-duriore-Grundsatz, Vorabklärungen, Kasuistik, Rechtsmittel und Praxishinweise."
 tags: ["StPO", "Untersuchung", "Nichtanhandnahme", "In dubio pro duriore", "Einstellung", "Rechtsmittel"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Einarbeitung von BGer 7B_882/2026 (Revision Antigravity vom 2026-12-03) gegen Volltext geprüft (entscheidsuche.ch, HTML ohne Erwägungsanker); opencaselaw-Links durch entscheidsuche-Link ersetzt; Berichtigung des Verweises von Art. 303 StPO (Antrags- und Ermächtigungsdelikte, via Fedlex geprüft) auf Art. 11 Abs. 1 StPO bestätigt; E. 3.4 bestätigt; korrigiert: «einzig eine förmliche Wiederaufnahme» (nicht im Urteil, Art. 11 Abs. 2 StPO behält auch die Revision vor), Kasuistik (Anzeige 2024 durch einen Beschwerdeführer, Vorwurf Urkundenfälschung im Amt/Falschbeurkundung erst vor Bundesgericht), Formulierung zum Wiederaufnahmevorbehalt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Ergänzung um BGer 7B_882/2026 vom 19. Oktober 2026 (E. 3.4–3.5) zum Verfahrenshindernis ne bis in idem infolge früherer rechtskräftiger Nichtanhandnahmeverfügung nach Art. 310 Abs. 1 lit. b und Abs. 2 i.V.m. Art. 320 Abs. 4 und Art. 11 Abs. 1 StPO (Abschnitte I.3, II.D, II.H und IV) sowie Berichtigung des Normverweises auf Art. 11 Abs. 1 StPO; Aussagen gegen wörtlichen Entscheidtext geprüft (D.1); Link via opencaselaw-Fallback (entscheidsuche.ch HTTP 502)."
   - date: 2026-11-11
     by: "Antigravity Agent"
     model: "antigravity"
@@ -50,7 +58,7 @@ Die Prüfung der Nichtanhandnahme folgt einer strikten logischen Kaskade:
 | **1** | **Eingangsgrundlage & Vorabklärungen** | Art. 310 Abs. 1 Ingress i.V.m. Art. 306 f. StPO | Liegen zulässige polizeiliche Ermittlungsberichte vor? Wurde die Grenze zur förmlichen Beweisaufnahme gewahrt? |
 | **2** | **Materielle Tatbestandsmässigkeit** | Art. 310 Abs. 1 lit. a Var. 1 StPO | Steht fest, dass das beanzeigte Verhalten den Tatbestand *eindeutig* nicht erfüllt (kein Anfangsverdacht; ziviler Streit)? |
 | **3** | **Prozessvoraussetzungen** | Art. 310 Abs. 1 lit. a Var. 2 StPO | Fehlt es unheilbar an Strafantrag (Art. 30 ff. StGB), Antragsfrist (Art. 31 StGB), Gerichtsbarkeit oder sachlicher Zuständigkeit? |
-| **4** | **Verfahrenshindernisse** | Art. 310 Abs. 1 lit. b StPO | Liegt absolute Strafverfolgungsverjährung, *ne bis in idem* (Art. 303 StPO), fehlende Ermächtigung oder Immunität vor? |
+| **4** | **Verfahrenshindernisse** | Art. 310 Abs. 1 lit. b StPO | Liegt absolute Strafverfolgungsverjährung, *ne bis in idem* (Art. 11 Abs. 1 StPO; rechtskräftige Nichtanhandnahme nach Art. 310 Abs. 2 i.V.m. Art. 320 Abs. 4 StPO, [BGer 7B_882/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)), fehlende Ermächtigung oder Immunität vor? |
 | **5** | **Opportunitätsverzicht** | Art. 310 Abs. 1 lit. c StPO i.V.m. Art. 8 StPO | Liegen die Voraussetzungen von Art. 52, 53 oder 54 StGB offenkundig und unbestritten vor? |
 | **6** | **Form und Eröffnung** | Art. 310 Abs. 2 i.V.m. Art. 320, 321 StPO | Schriftform, summarische Begründung, Zustellung an Anzeiger und allfällige Parteien, Kosten- und Entschädigungsentscheid. |
 | **7** | **Anfechtung und Beschwerde** | Art. 310 Abs. 2 i.V.m. Art. 322 Abs. 2, 382, 393 Abs. 2 StPO | Beschwerde binnen 10 Tagen an die kantonale Beschwerdeinstanz; Legitimation der Privatklägerschaft ([BGE 141 IV 380](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-380_2015.html); [BGer 7B_541/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-541-2025_2025-11-12.html)); volle Kognition über den gesamten angezeigten Lebenssachverhalt ([BGer 7B_859/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_859_2026#e-2-4)). |
@@ -132,9 +140,13 @@ Verfahrenshindernisse sind Umstände, die einer Strafverfolgung dauerhaft entgeg
 
 Hauptanwendungsfälle sind:
 - **Absolute Verjährung (Art. 97 f. StGB):** Ist die Verfolgungsverjährung vor Anhandnahme bereits eingetreten, entfällt jegliche Strafverfolgungskompetenz.
-- **Grundsatz des «Ne bis in idem» (Art. 303 StPO; Art. 4 Ziff. 1 Prot. Nr. 7 EMRK):** Liegt über denselben Sachverhalt bereits ein rechtskräftiges Urteil, ein Strafbefehl oder eine rechtskräftige Einstellungsverfügung vor.
+- **Grundsatz des «Ne bis in idem» (Art. 11 Abs. 1 StPO; Art. 4 Ziff. 1 Prot. Nr. 7 EMRK; Art. 14 Abs. 7 UNO-Pakt II):** Liegt über denselben Sachverhalt bereits ein rechtskräftiges Urteil, ein Strafbefehl oder eine rechtskräftige Einstellungs- bzw. Nichtanhandnahmeverfügung vor, darf wegen der gleichen Straftat nicht erneut verfolgt werden. Eine rechtskräftige Einstellungs- oder Nichtanhandnahmeverfügung kommt gemäss Art. 310 Abs. 2 i.V.m. Art. 320 Abs. 4 StPO einem freisprechenden Entscheid gleich und bildet ein in jedem Verfahrensstadium von Amtes wegen zu berücksichtigendes Verfahrenshindernis ([BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)). Tatidentität im Sinne von Art. 11 Abs. 1 StPO liegt vor, wenn den Strafverfahren identische oder im Wesentlichen gleiche Tatsachen zugrunde liegen; auf deren rechtliche Qualifikation kommt es nicht an ([BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)). Vorbehalten bleibt die Wiederaufnahme (Art. 11 Abs. 2 i.V.m. Art. 323 StPO).
 - **Fehlende parlamentarische Ermächtigung oder Immunität:** Soweit eine gesetzlich vorgeschriebene Ermächtigung zur Strafverfolgung von Behördenmitgliedern oder Beamten verweigert wurde.
 - **Tod der beschuldigten Person:** Art. 310 Abs. 1 lit. b StPO kommt zur Anwendung, wenn die angezeigte Person vor Eröffnung der Untersuchung verstorben ist.
+
+#### 2. Kasuistik
+
+- **Erneute Strafanzeige nach rechtskräftiger Nichtanhandnahme wegen strafloser Vorbereitungshandlungen ([BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.2–3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)):** Nachdem eine erste Strafanzeige im Zusammenhang mit notariell gesiegelten Urkunden mit rechtskräftiger Nichtanhandnahmeverfügung erledigt worden war (weil lediglich straflose Vorbereitungshandlungen zum Betrug bzw. höchstens disziplinarisch zu ahndendes Verhalten vorlägen), erstattete einer der späteren Beschwerdeführer Strafanzeige wegen Verdachts auf Betrug, Urkundenfälschung, Veruntreuung etc.; vor Bundesgericht machten die Beschwerdeführer geltend, der angezeigte Sachverhalt erfülle (auch) die Tatbestände der Urkundenfälschung im Amt bzw. Falschbeurkundung und keines der neu eingereichten Dokumente stimme mit den früheren überein. Das Bundesgericht schützte die erneute Nichtanhandnahme gestützt auf Art. 310 Abs. 1 lit. b i.V.m. Art. 11 Abs. 1 StPO: Da die vorinstanzliche Feststellung, dass dem neuen Verfahren dieselben Dokumente und derselbe Sachverhalt zugrunde lagen, nicht als willkürlich ausgewiesen wurde, bestand Tat- und Personenidentität; die abweichende rechtliche Qualifikation als Betrug oder Falschbeurkundung hinderte die Sperrwirkung von *ne bis in idem* nicht.
 
 ---
 
@@ -202,7 +214,7 @@ Vor Bundesgericht verlangt Art. 81 Abs. 1 lit. b Ziff. 5 BGG, dass der angefocht
 
 #### 1. Dogmatischer Grundsatz
 
-Nach Art. 310 Abs. 2 i.V.m. Art. 323 Abs. 1 StPO ordnet die Staatsanwaltschaft die Wiederaufnahme des Verfahrens an, wenn ihr neue Beweismittel oder Tatsachen bekannt werden, die gegen eine Nichtanhandnahme sprechen.
+Nach Art. 310 Abs. 2 i.V.m. Art. 323 Abs. 1 StPO ordnet die Staatsanwaltschaft die Wiederaufnahme des Verfahrens an, wenn ihr neue Beweismittel oder Tatsachen bekannt werden, die gegen eine Nichtanhandnahme sprechen. Der Vorbehalt der Wiederaufnahme nach Art. 11 Abs. 2 StPO durchbricht die Sperrwirkung des *ne bis in idem*, die einer rechtskräftigen Nichtanhandnahmeverfügung über Art. 310 Abs. 2 i.V.m. Art. 320 Abs. 4 StPO gegenüber einer erneuten Strafverfolgung wegen derselben Tat zukommt ([BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)).
 
 Das Bundesgericht hat klargestellt, dass die Hürden für eine Wiederaufnahme nach einer Nichtanhandnahme **deutlich tiefer** liegen als nach einer förmlichen Einstellung gemäss Art. 319 StPO ([BGE 141 IV 194 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-194_2015.html#consideration_2.3); [BGE 144 IV 81 E. 2.3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-81_2018.html#consideration_2.3.1)). Da vor der Nichtanhandnahme keine eingehende Untersuchung stattfand, geniessen die Betroffenen kein schützenswertes Vertrauen in eine abschliessende Klärung des Vorwurfs. Jedes sachdienliche neue Beweismittel (z.B. ein nachträglicher DNA-Treffer) genügt zur Anordnung.
 
@@ -244,6 +256,7 @@ In kantonalen Beschwerdeverfahren gegen Nichtanhandnahmeverfügungen verlangen d
 - **Formelle Konstituierung als Privatklägerin:** Erklären Sie bereits in der Anzeige ausdrücklich, dass Sie sich als Straf- und Zivilklägerin im Sinne von Art. 118 und 119 StPO konstituieren. Nur dies sichert die Parteistellung und das Beschwerderecht gegen eine Nichtanhandnahme.
 - **Fristen wahren:** Die Beschwerdefrist gegen die Nichtanhandnahme beträgt nur **10 Tage** (Art. 322 Abs. 2 StPO) ab Zustellung und kann nicht erstreckt werden.
 - **Rechtliche Qualifikation im Beschwerdeverfahren präzisieren:** Wurde in der Strafanzeige als Laie ein unzutreffender Deliktsbegriff gewählt und prüfte die Staatsanwaltschaft nur diesen, können Sie in der Beschwerde weitere auf denselben Lebenssachverhalt anwendbare Straftatbestände geltend machen; die Beschwerdeinstanz ist an die rechtliche Qualifikation der Staatsanwaltschaft nicht gebunden und muss auf die Beschwerde eintreten ([BGer 7B_859/2026 vom 26. Oktober 2026 E. 2.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_859_2026#e-2-4)).
+- **Sperrwirkung nach rechtskräftiger Nichtanhandnahme beachten:** Wurde derselbe Lebenssachverhalt bereits rechtskräftig nicht an Hand genommen, scheitert eine neue Strafanzeige auch unter einem anderen Straftatbestand an *ne bis in idem* (Art. 310 Abs. 1 lit. b und Abs. 2 i.V.m. Art. 320 Abs. 4 und Art. 11 Abs. 1 StPO; [BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)). Bei neuen Tatsachen oder Beweismitteln ist stattdessen die Wiederaufnahme nach Art. 11 Abs. 2 i.V.m. Art. 323 StPO anzuregen.
 - **Substanziierung von Zivilansprüchen für den Weiterzug:** Wollen Sie gegen einen kantonalen Beschwerdeentscheid ans Bundesgericht gelangen, müssen Sie in der bundesgerichtlichen Beschwerde zwingend darlegen, welche zivilrechtlichen Ansprüche (Schadenersatz/Genugtuung) auf dem Spiel stehen und wie sich der Strafentscheid darauf auswirkt (Art. 81 Abs. 1 lit. b Ziff. 5 BGG; [BGer 7B_569/2025 E. 1.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-569-2025_2026-04-29.html#consideration_1.2)).
 - **Kostenrisiko beachten:** Erstatten Sie keine mutwilligen oder haltlos konstruierten Anzeigen im Rahmen privater oder geschäftlicher Fehden; andernfalls droht eine Kostenauflage gestützt auf Art. 427 Abs. 2 StPO.
 

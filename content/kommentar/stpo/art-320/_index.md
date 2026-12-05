@@ -2,10 +2,18 @@
 title: "Art. 320 StPO — Einstellungsverfügung"
 weight: 320
 date: "2026-08-30"
-lastmod: 2026-10-15
+lastmod: 2026-12-05
 description: "Kommentar zu Art. 320 StPO – Einstellungsverfügung: Form und Inhalt (Abs. 1), Aufhebung von Zwangsmassnahmen und Einziehung (Abs. 2), Verweisung von Zivilklagen auf den Zivilweg (Abs. 3) sowie materielle Freispruchswirkung und ne bis in idem (Abs. 4)."
 tags: ["StPO", "Einstellungsverfügung", "Staatsanwaltschaft", "Freispruchswirkung", "ne bis in idem", "Zwangsmassnahmen", "Einziehung", "Zivilklage", "Vorverfahren"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Einarbeitung von BGer 7B_882/2026 (Revision Antigravity vom 2026-12-03) gegen Volltext geprüft (entscheidsuche.ch, HTML ohne Erwägungsanker); opencaselaw-Links durch entscheidsuche-Link ersetzt; Rz. 6 gegen E. 3.4–3.5 bestätigt (inkl. EMRK-Prot. 7, UNO-Pakt II, BV); keine inhaltlichen Korrekturen."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 7B_882/2026 vom 19. Oktober 2026 zu Art. 320 Abs. 4 StPO (freispruchgleiche Wirkung einer rechtskräftigen Einstellungs- oder Nichtanhandnahmeverfügung, Sperrwirkung von ne bis in idem als von Amtes wegen zu beachtendes Verfahrenshindernis bei Tat- und Personenidentität). Prüfung: entscheidsuche__search_by_case_number lieferte HTTP 502, daher Linkrückfall auf mcp.opencaselaw.ch gemäss D.2a; alle Aussagen und Pinpoints (E. 3.4–3.5) gegen den vorliegenden Volltext geprüft (D.1)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -42,10 +50,16 @@ revisions:
 
 ---
 
+## Rechtskraft und freispruchgleiche Wirkung (Abs. 4)
+
+**Rz. 6** Eine rechtskräftige Einstellungsverfügung — wie ebenso eine rechtskräftige Nichtanhandnahmeverfügung — kommt einem freisprechenden Entscheid gleich (Art. 320 Abs. 4 und Art. 310 Abs. 2 StPO; [BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)). Unter Vorbehalt einer Wiederaufnahme (Art. 11 Abs. 2 StPO) löst sie das in Art. 11 Abs. 1 StPO (sowie in Art. 4 Protokoll Nr. 7 EMRK, Art. 14 Abs. 7 UNO-Pakt II und der Bundesverfassung) verankerte Verbot der doppelten Strafverfolgung (*ne bis in idem*) aus ([BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)). Dieses bildet ein Verfahrenshindernis, das in jedem Verfahrensstadium von Amtes wegen zu berücksichtigen ist und bei entsprechendem Sachstand aufgrund der Strafanzeige oder des Polizeirapports zur Nichtanhandnahme nach Art. 310 Abs. 1 lit. b StPO führt ([BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)). Vorausgesetzt sind Personen- und Tatidentität; Letztere liegt vor, wenn den Strafverfahren identische oder im Wesentlichen gleiche Tatsachen zugrunde liegen, wobei es auf die rechtliche Qualifikation dieser Tatsachen nicht ankommt ([BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4–3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)).
+
+---
+
 ## Kantonale Praxisfragen
 
 ### 1. Zwingendes Kosten- und Entschädigungsdispositiv
-**Rz. 6** In der Einstellungsverfügung hat die Staatsanwaltschaft zwingend über die Verfahrenskosten (Art. 426 StPO) sowie über die Entschädigung und Genugtuung des Beschuldigten für Anwaltskosten oder erlittene Untersuchungshaft (Art. 429 StPO) zu entscheiden ([BGer 6B_776/2021 vom 8. November 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-776-2021_2021-11-08.html) E. 2.3; [BS Appellationsgericht BES.2019.262 vom 26. Februar 2020](https://entscheidsuche.ch/docs/BS_Omni/BS_APG_001_BES-2019-262_2020-02-26.html)).
+**Rz. 7** In der Einstellungsverfügung hat die Staatsanwaltschaft zwingend über die Verfahrenskosten (Art. 426 StPO) sowie über die Entschädigung und Genugtuung des Beschuldigten für Anwaltskosten oder erlittene Untersuchungshaft (Art. 429 StPO) zu entscheiden ([BGer 6B_776/2021 vom 8. November 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-776-2021_2021-11-08.html) E. 2.3; [BS Appellationsgericht BES.2019.262 vom 26. Februar 2020](https://entscheidsuche.ch/docs/BS_Omni/BS_APG_001_BES-2019-262_2020-02-26.html)).
 
 ### 2. Löschung von erkennungsdienstlichen Daten
-**Rz. 7** Mit Eintritt der Rechtskraft der Einstellungsverfügung hat die Staatsanwaltschaft die Löschung von DNA-Profilen im Informationssystem CODIS sowie von Fingerabdrücken im AFIS zu veranlassen ([GL Obergericht OG.2021.00012 vom 12. April 2021](https://entscheidsuche.ch/docs/GL_Omni/GL_OG_001_OG-2021-00012_2021-04-12.html)).
+**Rz. 8** Mit Eintritt der Rechtskraft der Einstellungsverfügung hat die Staatsanwaltschaft die Löschung von DNA-Profilen im Informationssystem CODIS sowie von Fingerabdrücken im AFIS zu veranlassen ([GL Obergericht OG.2021.00012 vom 12. April 2021](https://entscheidsuche.ch/docs/GL_Omni/GL_OG_001_OG-2021-00012_2021-04-12.html)).

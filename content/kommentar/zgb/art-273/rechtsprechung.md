@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 273 ZGB"
 weight: 2
 date: 2026-05-23
-lastmod: 2026-09-24
+lastmod: 2026-12-05
 description: "Umfassende Rechtsprechungsübersicht zum persönlichen Verkehr / Besuchsrecht nach Art. 273 ZGB"
 tags: ["ZGB", "Besuchsrecht", "persönlicher Verkehr", "Kindeswohl", "Rechtsprechung"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Nr. 27 BGer 5A_401/2026 vom 13. November 2026 ergänzt (Kindeswille eines unter vierjährigen Kindes, Abklärung der Gründe der Abwehrhaltung, Pflichtrecht, antizipierte Beweiswürdigung); E. 3.1–3.3, 4.1.1, 4.1.3, 4.3 und Dispositiv im Volltext via entscheidsuche geprüft; Link ohne Anker (Dokument ohne consideration-Anker)."
   - date: 2026-09-24
     by: "Hermes Agent"
     model: "glm-5.2"
@@ -258,5 +262,13 @@ Verweigert ein Elternteil im Verfahren um Ausgestaltung des Besuchsrechts die Mi
 
 ---
 
-*Letzte Aktualisierung: 2026-09-24*
+#### 27. [BGer 5A_401/2026 vom 13. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-401-2026_2026-11-13.html) — Weigerung eines Kleinkinds trägt die Sistierung nicht allein
+
+Die Tochter nicht verheirateter Eltern (geb. 2019) verweigerte im März 2023 zum dritten Mal in Folge den begleiteten Besuch beim Vater. Danach brach der Kontakt ab, und die Waadtländer Behörden sistierten das Besuchsrecht auf unbestimmte Zeit. Das Bundesgericht hiess die Beschwerde des Vaters gut und wies die Sache zurück. Der persönliche Verkehr ist ein Persönlichkeitsrecht des Kindes und ein Pflichtrecht des Elternteils (E. 4.1.1). Vermutet wird, dass die Beziehung zu beiden Eltern dem Kind guttut (E. 4.3). Das Kind lag mit weniger als vier Jahren weit unter der Schwelle von rund 12 Jahren für eine autonome Willensbildung. Seine Weigerung allein durfte die Sistierung deshalb nicht tragen. Die Gründe der Abwehrhaltung sind abzuklären, ebenso, ob die Gefährdung über drei Jahre später noch besteht. Wer sie für unerheblich erklärt, setzt Kindeswille und Kindeswohl gleich (E. 4.1.3, 4.3). Abgewiesen wurde dagegen die Gehörsrüge: Auf die Befragung der Verfasser eines Therapieberichts durfte die Behörde in willkürfreier antizipierter Beweiswürdigung verzichten (E. 3.1–3.3). Zur Sistierung als ultima ratio siehe den [Kommentar zu Art. 274 ZGB](/kommentar/zgb/art-274/).
+
+*Einschlägig für:* Art. 273 Abs. 1 und 2 ZGB; Art. 274 Abs. 2 ZGB; Kindeswille; Urteilsfähigkeit; Pflichtrecht; antizipierte Beweiswürdigung
+
+---
+
+*Letzte Aktualisierung: 2026-12-05*
 

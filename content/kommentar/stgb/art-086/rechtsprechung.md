@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 86 StGB"
 weight: 99
 date: 2026-10-26
-lastmod: 2026-10-26
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 86 StGB (bedingte Entlassung aus dem Strafvollzug, Legalprognose, Differenzialprognose und Halbstrafenentlassung)."
 tags: ["Rechtsprechung", "StGB", "Strafvollzug", "Bedingte Entlassung", "Legalprognose"]
+revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Eintrag BGer 7B_1209/2026 vom 16.11.2026 (E. 2.5.2, 2.6.2) ergänzt; französischer Volltext via entscheidsuche geprüft, Dispositiv (Abweisung) mitgeprüft. Bisher fehlender Revisionsblock angelegt; frühere Bearbeitungen ohne Vermerk."
 ---
 
 ## I. Leitentscheide
@@ -40,6 +45,11 @@ tags: ["Rechtsprechung", "StGB", "Strafvollzug", "Bedingte Entlassung", "Legalpr
 * **Sachverhalt**: Ein wegen Vergewaltigung und schwerer Körperverletzung Verurteilter mit dissozialer Persönlichkeitsstörung brach seine Therapie ab und verlangte nach zwei Dritteln die bedingte Entlassung mit dem Argument, eine Vollverbüssung ändere an seiner Risikolage nichts. Das Bundesgericht schützte die Verweigerung.
 
 ---
+
+### Fehlende Tataufarbeitung bei Sexualdelikten an Minderjährigen trotz Therapie und guter Führung
+* [BGer 7B_1209/2026 vom 16.11.2026 E. 2.5.2 und 2.6.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1209-2026_2026-11-16.html)
+* **Kernaussage**: Die fehlende Anerkennung der Verantwortung ist bei der Beurteilung der Besserung in die Gesamtwürdigung einzubeziehen; ein prognoseneutraler Grund des Bestreitens bleibt vorbehalten (BGE 124 IV 193 E. 5ee). Verlagert der Verurteilte die Verantwortung auf das minderjährige Opfer, setzt er es herab und versteht er weder das Unrecht seiner Taten noch den Sinn des Kontaktverbots, kann das Rückfallrisiko nicht als gering gelten, zumal wenn die Therapieziele unerreicht sind. In der Differenzialprognose mindert eine im Ausland geplante Therapiefortsetzung das Risiko nicht, weil sie nicht ernsthaft und rasch überprüfbar ist und bei einem neuen Therapeuten neu beginnt; die Rückkehr in die Familie ist kein Schutzfaktor, wenn die Taten im familiären Kontext begangen wurden. Die Gefährlichkeit sinkt hier eher bei Vollverbüssung als bei bedingter Entlassung, auch mit Weisungen.
+* **Sachverhalt**: Ein in Genf wegen sexueller Handlungen mit Kindern, sexueller Nötigung, sexueller Handlungen an einer urteils- oder widerstandsunfähigen Person (Art. 191a StGB) und Drohung zu viereinhalb Jahren Freiheitsstrafe mit ambulanter Behandlung (Art. 63 StGB) und Landesverweisung Verurteilter hatte an seiner damals 13- bis 16-jährigen Stieftochter delinquiert. Im Vollzug verhielt er sich gut, die Anstaltsleitung befürwortete die Entlassung, und der Gefängnismedizinische Dienst attestierte eine positive Therapieentwicklung; Bewährungsdienst und Gefährlichkeitskommission rieten ab. Erst vor dieser Kommission räumte er eine Teilverantwortung ein. Das Bundesgericht wies die Beschwerde gegen die Verweigerung der bedingten Entlassung ab.
 
 ## II. Weitere Entscheide
 

@@ -2,10 +2,14 @@
 title: "Art. 276 ZGB — Grundsatz der Unterhaltspflicht"
 weight: 276
 date: 2026-05-15
-lastmod: 2026-11-11
-description: "Kommentar zu Art. 276 ZGB: Grundsatz der elterlichen Unterhaltspflicht, Natural- und Geldunterhalt, Auswirkungen der Obhuts- und Betreuungsregelung (30-%-Schwelle und 42-Einheiten-Modell nach BGer 5A_280/2025), Kosten von Betreuung, Erziehung, Ausbildung und Kindesschutzmassnahmen sowie Befreiung bei eigenen Mitteln des Kindes."
-tags: ["ZGB", "Kindesunterhalt", "Unterhaltspflicht", "Naturalunterhalt", "Betreuungsunterhalt", "Alternierende Obhut", "Kindesschutzmassnahmen", "Leistungsfähigkeit"]
+lastmod: 2026-12-05
+description: "Kommentar zu Art. 276 ZGB: Grundsatz der elterlichen Unterhaltspflicht, Natural- und Geldunterhalt, Unterhalt durch Kostentragung (BGer 5A_534/2026), Auswirkungen der Obhuts- und Betreuungsregelung (30-%-Schwelle und 42-Einheiten-Modell nach BGer 5A_280/2025), Kosten von Betreuung, Erziehung, Ausbildung und Kindesschutzmassnahmen sowie Befreiung bei eigenen Mitteln des Kindes."
+tags: ["ZGB", "Kindesunterhalt", "Unterhaltspflicht", "Naturalunterhalt", "Betreuungsunterhalt", "Alternierende Obhut", "Kindesschutzmassnahmen", "Leistungsfähigkeit", "Kostentragung", "Unterhaltsklage"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "BGer 5A_534/2026 vom 11. November 2026 (Fünferbesetzung, zur Publikation vorgesehen) eingearbeitet: neue N 6a (Unterhaltsklage muss nicht auf Geld lauten, Verteilung der Kinderkosten bei alternierender Obhut als Unterhaltsregelung; E. 3.4.2, 3.4.3, 3.4.6) und N 7a (Kostentragung als Form der Geldleistung nach Abs. 1 und 2, Kostentragungsklage als Leistungsklage, zuständigkeitsrechtliche Folge nur mit Verweis auf Art. 298b; E. 3.4.4–3.4.7). Volltext via entscheidsuche geprüft, Zitat verbatim abgeglichen; Link ohne Anker (HTML ohne consideration-IDs). Übriger Text nicht erneut geprüft."
   - date: 2026-11-11
     by: "Antigravity"
     model: "claude-opus-4-6"
@@ -66,6 +70,8 @@ revisions:
 - **Barunterhalt**: Die direkten Kosten des Kindes (Grundbedarf, Wohnkostenanteil, Krankenkassenprämien, Fremdbetreuungskosten, Schulgelder; [Art. 285 Abs. 1 ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_285)).
 - **Betreuungsunterhalt**: Die indirekten Kosten der persönlichen Betreuung zur Deckung der Lebenshaltungskosten des betreuenden Elternteils, soweit dieser infolge der Betreuung an einer Erwerbstätigkeit gehindert ist ([Art. 285 Abs. 2 ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_285); [BGE 144 III 377, E. 7.1.4](https://mcp.opencaselaw.ch/entscheid/bge_BGE_144_III_377#e-7-1-4)).
 
+**6a** **Unterhalt durch Kostentragung; die Unterhaltsklage muss nicht auf Geld lauten.** Die Unterhaltsklage (Art. 279 ZGB) ist eine Leistungsklage und lautet meist auf Geld, kann aber auch zur Durchsetzung des Naturalunterhalts eingesetzt werden; es trifft nicht zu, dass sie stets auf Geld zu lauten habe ([BGer 5A_534/2026 vom 11. November 2026, E. 3.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html); Fünferbesetzung, zur Publikation vorgesehen). Die gesetzliche Regelung des Bar- und Betreuungsunterhalts (Art. 285 ZGB) ist auf die Alleinobhut zugeschnitten, in welcher der andere Elternteil mit einer Geldzahlung leistet. Bei **alternierender Obhut** kann sich eine andere Unterhaltsregelung rechtfertigen: Beide Eltern tragen grundsätzlich nach Massgabe ihres Betreuungsanteils die vom Grundbetrag gedeckten Kosten (Nahrung, Kleidung, Hygiene), während Kosten, die sich nicht vernünftig aufteilen lassen (Krankenkassenprämien, Drittbetreuung), in der Regel ein Elternteil bezahlt. Eine solche Regelung kann vorsehen, dass nur noch ein Ausgleichsbetrag oder gar keine Geldzahlung geschuldet ist, weil sämtliche Kosten auf die Eltern verteilt werden; damit wird gleichwohl «materiell der Unterhalt geregelt» ([BGer 5A_534/2026, E. 3.4.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html)). Ob auch eine Klage auf reinen Naturalunterhalt die Zuständigkeit des Gerichts begründet, hat das Bundesgericht offengelassen ([E. 3.4.6](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html)).
+
 ---
 
 ## Abs. 2 — Gemeinsame Unterhaltspflicht und Umfang
@@ -73,6 +79,8 @@ revisions:
 ### 1. Grundsatz der gemeinsamen Verantwortung («ein jeder nach seinen Kräften»)
 
 **7** Beide Elternteile tragen die gemeinsame Verantwortung für den gebührenden Unterhalt ihres Kindes. Die Lastenverteilung richtet sich nach ihrer jeweiligen Leistungsfähigkeit («nach seinen Kräften»). Dies schliesst eine Pflicht zur bestmöglichen Ausschöpfung der eigenen Erwerbskraft ein; bei ungerechtfertigter Untätigkeit kann den Eltern ein hypothetisches Einkommen angerechnet werden.
+
+**7a** **Kostentragung als Form der Geldleistung.** Art. 276 Abs. 1 ZGB bestimmt nicht, an wen die Geldzahlung zu leisten ist; sie muss dem Kind zugutekommen. Da die Eltern nach Abs. 2 die Kosten des Kindes «tragen», kann die Zahlung auch durch Ausgaben zugunsten des Kindes erfolgen, und folgerichtig kann auch der Unterhaltsbeitrag durch Kostentragung geleistet werden. Diese Form steht beim Zusammenleben der Eltern im Vordergrund, ist aber nicht auf diese Konstellation beschränkt ([BGer 5A_534/2026 vom 11. November 2026, E. 3.4.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html)). Die Klage auf Kostentragung ist ebenso eine Leistungsklage wie jene auf Geldzahlung: Gefordert wird eine geldwerte Leistung zugunsten des Kindes, auch wenn sie unbeziffert ist und nicht sämtliche Kinderkosten abdeckt ([E. 3.4.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html)). Zuständigkeitsrechtlich folgt daraus, dass eine Klage auf Verteilung der Kinderkosten unter unverheirateten Eltern als «Klage auf Leistung des Unterhalts» die Zuständigkeit des Gerichts für sämtliche Kinderbelange begründet (Art. 298b Abs. 3 ZGB, Art. 304 Abs. 2 ZPO; [E. 3.4.6 f.](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-534-2026_2026-11-11.html)); dazu [Art. 298b ZGB](/kommentar/zgb/art-298b/).
 
 **8** Für die Zumutbarkeit der Erwerbstätigkeit des hauptbetreuenden Elternteils wendet das Bundesgericht das **Schulstufenmodell** an: Ab obligatorischer Einschulung des jüngsten Kindes ist eine Erwerbstätigkeit von 50 %, ab Übertritt in die Sekundarstufe I von 80 % und ab Vollendung des 16. Altersjahres ein Vollzeiterwerb (100 %) zumutbar ([BGE 144 III 481, E. 4.7.6](https://mcp.opencaselaw.ch/entscheid/bge_BGE_144_III_481#e-4-7-6)).
 

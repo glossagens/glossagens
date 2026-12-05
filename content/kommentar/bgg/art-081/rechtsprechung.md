@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 81 BGG"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-09-24
+lastmod: 2026-12-05
 description: "Umfassende Rechtsprechungsübersicht zu Art. 81 BGG: Leitentscheide des Bundesgerichts und kantonale Praxis zur Beschwerdelegitimation in Strafsachen, Haftbeschwerde der Staatsanwaltschaft, Zivilansprüchen der Privatklägerschaft und Star-Praxis."
 tags: ["Rechtsprechung", "BGG", "Legitimation", "Strafverfahren", "Privatklägerschaft", "Staatsanwaltschaft", "Star-Praxis", "Zivilansprüche", "Staatshaftung"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Einarbeitung von BGer 7B_882/2026 (Revision Antigravity vom 2026-12-03) gegen Volltext geprüft (entscheidsuche.ch, HTML ohne Erwägungsanker); opencaselaw-Links durch entscheidsuche-Link ersetzt; Kernaussage E. 1.2–1.3 bestätigt; Verfahrensausgang (Abweisung, soweit Eintreten, wegen ne bis in idem, E. 3) ergänzt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 7B_882/2026 vom 19. Oktober 2026 (E. 1.2–1.3) zu Art. 81 Abs. 1 lit. b Ziff. 5 BGG unter II. Weitere Entscheide; Sachverhalt und Kernaussage gegen den wörtlichen Entscheidtext geprüft, Verlinkung auf opencaselaw-Rückfall-URL wegen HTTP 502 bei entscheidsuche."
   - date: 2026-09-24
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -114,6 +122,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und Kantone)
+
+### [BGer 7B_882/2026 vom 19. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)
+- **Thema**: Substanziierungs-, Bezifferungs- und Individualisierungspflicht der Privatklägerschaft bei Zivilansprüchen sowie Ausnahme bei unmittelbarer Integritätsverletzung
+- **Sachverhalt**: Zwei Beschwerdeführer erhoben Beschwerde in Strafsachen gegen eine Verfügung des Kantonsgerichts Wallis, mit der die Nichtanhandnahme eines Strafverfahrens wegen Betrugs, Urkundenfälschung etc. im Zusammenhang mit notariellen Urkunden bestätigt wurde. Sie machten Vermögensschäden von mindestens Fr. 700'000.– bzw. Fr. 190'000.– geltend. Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat (Sperrwirkung der früheren rechtskräftigen Nichtanhandnahme, E. 3).
+- **Kernaussage**: Die Privatklägerschaft muss vor Bundesgericht die Anspruchsvoraussetzungen ihrer Zivilforderungen und namentlich den erlittenen Schaden genau substanziieren sowie soweit möglich beziffern; richten sich ihre Anschuldigungen gegen mehrere Beschuldigte, hat sie zudem zu individualisieren, gegen welche beschuldigte Person sie welchen Schaden geltend macht (E. 1.2). Ausnahmen von diesen strengen Begründungsanforderungen kommen nur in Betracht, wenn aufgrund der Natur der untersuchten Straftat — etwa bei einer unmittelbaren starken Beeinträchtigung der körperlichen, psychischen oder sexuellen Integrität — ohne Weiteres ersichtlich ist, um welche Zivilforderungen es geht (E. 1.2). Bei den geltend gemachten Vermögensdelikten liess das Bundesgericht angesichts der Abweisung in der Sache offen, ob die Ausführungen zu den konkreten Zivilansprüchen gegen den Beschwerdegegner hinreichten (E. 1.3).
+- **Einschlägig für**: Abs. 1 lit. b Ziff. 5 (Substanziierung, Bezifferung und Individualisierung bei mehreren Beschuldigten)
+
+---
 
 ### [BGer 7B_132/2025 vom 29. April 2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-132-2025_2025-04-29.html)
 - **Thema**: Verwirkung des Strafantragsrechts bei E-Mail-Übermittlung am letzten Fristtag und Substanziierungsanforderungen an Zivilansprüche

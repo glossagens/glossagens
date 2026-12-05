@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 221 StPO"
 weight: 99
 date: 2026-08-30
-lastmod: 2026-12-02
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 221 StPO – Dringender Tatverdacht, Fluchtgefahr, Kollusionsgefahr, einfache und qualifizierte Wiederholungsgefahr (Abs. 1bis n.F.), Ausführungsgefahr und Ersatzmassnahmen."
 tags: ["Rechtsprechung", "StPO", "Haft", "Untersuchungshaft", "Sicherheitshaft", "Tatverdacht", "Fluchtgefahr", "Kollusionsgefahr", "Wiederholungsgefahr", "Ausführungsgefahr", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Aufnahme von BGer 7B_1387/2026 vom 17. November 2026 unter II. Weitere Bundesgerichtsentscheide: Kollusionsgefahr gegenüber noch nicht identifizierten Beteiligten eines transnationalen Netzwerks, Geständnis und Art. 160 StPO, Noven (Art. 99 Abs. 1 BGG), Ersatzmassnahmen (E. 3.3–4). Volltext via entscheidsuche (fetch_document) geprüft, Datum und Urteilsnummer aus dem Urteilskopf."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -138,6 +142,19 @@ revisions:
   5. *Offenlassen der qualifizierten Wiederholungsgefahr*: Steht eine nicht durch Ersatzmassnahmen bannbare Fluchtgefahr fest, kann die Frage der qualifizierten Wiederholungsgefahr nach Art. 221 Abs. 1bis StPO offengelassen werden (E. 5).
 - **Ergebnis**: Abweisung der Beschwerde (Bestätigung der Untersuchungshaft); Gutheissung des Gesuchs um unentgeltliche Rechtspflege.
 - **Einschlägig für**: Abs. 1 lit. a, Abs. 1bis (offengelassen) und Art. 237 StPO
+
+### [BGer 7B_1387/2026 vom 17. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1387-2026_2026-11-17.html) E. 3.3–3.6 und E. 4
+- **Thema**: Kollusionsgefahr gegenüber noch nicht identifizierten Beteiligten eines transnationalen Netzwerks; Geständnis und Glaubhaftigkeitsprüfung; massgebender Zeitpunkt und Noven; Begründung von Ersatzmassnahmen
+- **Sachverhalt**: Der 2005 geborene Beschwerdeführer und ein Mitbeschuldigter wurden am 8. Mai 2026 festgenommen; sie stehen im Verdacht, im Auftrag Dritter in Frankreich zwei Luxusfahrzeuge zu entwenden versucht zu haben. Die Ermittlungen deckten ein weiteres Netz von Gesprächspartnern auf, die über Snapchat und andere elektronische Kanäle mit den Beschuldigten in Verbindung standen. Der Beschwerdeführer räumte ein, Anweisungen eines Auftraggebers über Snapchat befolgt, in Diskussionsgruppen Informationen weitergegeben und eine Telegram-Gruppe administriert zu haben. Das kantonale Zwangsmassnahmengericht Bern verlängerte die Untersuchungshaft; die Beschwerdekammer in Strafsachen des Obergerichts bestätigte dies am 10. September 2026 wegen Kollusionsgefahr gegenüber den übrigen Beteiligten.
+- **Kernaussage**:
+  1. *Kontakt über Pseudonyme*: Dass der Beschuldigte von seinen Gesprächspartnern nur die Pseudonyme, nicht die bürgerliche Identität kennt, schliesst nicht aus, dass er mit ihnen kommuniziert und ihnen Informationen übermittelt, welche die Wahrheitsfindung gefährden (E. 3.4.2).
+  2. *Geständnis*: Die Behörden haben die Glaubhaftigkeit eines Geständnisses zu prüfen (Art. 160 StPO) und dazu weitere Beweise zu erheben ([BGer 7B_33/2025 vom 28. Januar 2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-33-2025_2025-01-28.html) E. 6.4). Stellt sich der Beschuldigte als blossen Ausführenden dar, während seine Telefondaten eine aktive Vorbereitungsrolle zeigen und der Mitbeschuldigte ihn als «meneur» in der Schweiz bezeichnet, hat er ein Interesse, die Aussagen der übrigen Beteiligten zu beeinflussen (E. 3.4.2).
+  3. *Ausstehende Untersuchungshandlungen*: Die Ermittlungen beschränken sich nicht auf die Identifikation der Kontoinhaber, sondern umfassen Rollenklärung, Auswertung der Kommunikation und allenfalls Einvernahmen; mehrfache Einvernahmen der Beschuldigten und die Extraktion der Telefondaten bedeuten nicht, dass alle Hauptbeweise erhoben sind (E. 3.4.2 f.).
+  4. *Noven*: Massgebend ist die Sachlage im Zeitpunkt des angefochtenen Entscheids; die erst vor Bundesgericht vorgebrachte Schlusseinvernahme und die Abtrennung des Verfahrens gegen den Mitbeschuldigten sind unzulässige neue Tatsachen (Art. 99 Abs. 1 BGG; E. 3.4.3).
+  5. *Ein Haftgrund genügt*: Die Beschwerdeinstanz ist nicht an die von den Parteien angerufenen Haftgründe gebunden (Art. 391 Abs. 1 lit. a StPO); steht Kollusionsgefahr fest, bleibt die Fluchtgefahr ungeprüft (E. 3.4.1 und E. 3.6).
+  6. *Ersatzmassnahmen*: Werden sie nur mit Blick auf die Fluchtgefahr begründet, ohne Eignung gegen die Kollusionsgefahr, genügt die Beschwerde Art. 42 Abs. 2 BGG nicht (E. 4).
+- **Ergebnis**: Abweisung der Beschwerde, soweit darauf eingetreten wird; Gutheissung des Gesuchs um unentgeltliche Rechtspflege.
+- **Einschlägig für**: Abs. 1 lit. b und Art. 237 StPO
 
 ### [BGer 7B_708/2026 vom 17.06.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-708-2026_2026-06-17.html) E. 3–5
 - **Thema**: Qualifizierte Wiederholungsgefahr bei Sexualdelikten (Abs. 1bis) und Voraussetzungen für Ersatzmassnahmen

@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 227 StPO"
 weight: 99
 date: "2026-08-30"
-lastmod: "2026-08-30"
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 227 StPO – Haftverlängerungsgesuch: Verfahren vor dem Zwangsmassnahmengericht, Fristen, Akteneinsicht, Beschleunigungsgebot und Überhaftverbot."
 tags: ["Rechtsprechung", "StPO", "Haftverlängerung", "Untersuchungshaft", "Zwangsmassnahmengericht", "Beschleunigungsgebot", "Überhaft", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung vom 03.12.2026 (BGer 7B_1440/2026, E. 2.2) gegen den Volltext via entscheidsuche: Sachverhalt (Bst. B) und Kernaussage zutreffend; Link auf entscheidsuche.ch umgestellt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Nachtrag BGer 7B_1440/2026 vom 19.11.2026 (E. 2.2) zu Art. 227 Abs. 6 StPO: Sachverhalt und Kernaussage gegen den wörtlichen Entscheidtext geprüft (D.1); Link auf opencaselaw, da entscheidsuche.ch HTTP 502 lieferte."
   - date: "2026-08-30"
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -42,6 +50,11 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 7B_1440/2026 vom 19.11.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1440-2026_2026-11-19.html) E. 2.2
+- **Thema**: Mündliche Verhandlung im Haftverlängerungs- und Beschwerdeverfahren (Abs. 6)
+- **Sachverhalt**: A.________ ersuchte während laufender Untersuchungshaft am 31. August 2026 um Haftentlassung; die Staatsanwaltschaft beantragte die Abweisung des Gesuchs sowie die Verlängerung der Untersuchungshaft um sechs Monate. Das Zwangsmassnahmengericht des Kantons Aargau verlängerte die Haft bis zum 9. Dezember 2026, und das Obergericht des Kantons Aargau wies die dagegen erhobene Beschwerde ohne persönliche Anhörung ab.
+- **Kernaussage**: Im Haftverlängerungsverfahren gemäss Art. 227 Abs. 6 StPO ist eine mündliche Verhandlung nur dann anzuordnen, wenn dies zur Wahrheitsfindung zwingend erforderlich erscheint; dasselbe gilt für das grundsätzlich schriftliche Beschwerdeverfahren (Art. 397 Abs. 1 StPO), sodass kein grundsätzlicher Anspruch auf mündliche Anhörung vor der Beschwerdeinstanz besteht. Auch ein aufgrund eines Haftentlassungsgesuchs nach Art. 228 Abs. 4 StPO bestehender Anspruch auf mündliche Anhörung vor dem Zwangsmassnahmengericht verpflichtet die Beschwerdeinstanz ohne Geltendmachung gewichtiger Gründe nicht zu einer persönlichen Anhörung in einer parteiöffentlichen Verhandlung.
 
 ### [BGer 7B_127/2023 vom 14.03.2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-127-2023_2024-03-14.html) E. 1.2
 - **Thema**: Weisungen des ZMG zur Verfahrensbeschleunigung (Abs. 5)

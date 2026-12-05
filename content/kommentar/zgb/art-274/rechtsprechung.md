@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 274 ZGB"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-09-17
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 274 ZGB – Loyalitätspflicht, Kindeswohlgefährdung, pflichtwidrige Ausübung, fehlendes ernsthaftes Kümmern, andere wichtige Gründe, Kindeswille und Abstufung zwischen begleitetem Besuchsrecht und Ultima-Ratio-Entzug."
 tags: ["Rechtsprechung", "ZGB", "Familienrecht", "Persönlicher Verkehr", "Besuchsrecht", "Kindeswohl", "Kindeswille", "Eltern-Kind-Entfremdung"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Eintrag zu BGer 5A_401/2026 vom 13. November 2026 (publ. 04.12.2026) ergänzt: Suspendierung auf unbestimmte Dauer als ultima ratio ohne Alternativenprüfung und konkrete Gefährdungsdarlegung aufgehoben; Verweigerung eines unter vierjährigen Kindes ohne Ursachenabklärung ungenügend (E. 4.1.1, 4.1.3, 4.3, 5). Volltext (französisch) via entscheidsuche geprüft, Dispositiv mitgeprüft; Link auf entscheidsuche.ch (ohne Anker, HTML führt keine Erwägungsanker)."
   - date: 2026-09-17
     by: "Claude Code"
     model: "claude-sonnet-5"
@@ -83,6 +87,13 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 5A_401/2026 vom 13. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-401-2026_2026-11-13.html) (publiziert 04.12.2026) — Suspendierung auf unbestimmte Dauer ohne Alternativenprüfung aufgehoben
+- **Thema**: Ultima ratio, Verhältnismässigkeit, konkrete Gefährdung durch eingeschränkte/begleitete Kontakte, Kindeswille eines unter vierjährigen Kindes, Ursachenabklärung (Untersuchungsmaxime)
+- **Kernaussage**: Die Suspendierung des persönlichen Verkehrs auf unbestimmte Dauer ist die «radikalste» Massnahme; als ultima ratio muss die Behörde mögliche Alternativen prüfen und ausschliessen. Sie hat konkret darzulegen, weshalb selbst sehr eingeschränkte, begleitete Kontakte das Kind gefährden würden und welche Folgen ein dauerhafter Kontaktabbruch für das heranwachsende Kind hätte; dass die Wiederaufnahme an eine vom Vater verweigerte Therapie geknüpft ist, ersetzt diese Abwägung nicht. Die dreimalige Weigerung eines noch nicht vierjährigen Kindes genügt ohne Abklärung ihrer Ursachen nicht als Gefährdungsnachweis — sonst würden Kindeswille und Kindeswohl gleichgesetzt; zu prüfen ist auch, ob die Ablehnung über drei Jahre später noch besteht. Gutheissung, Rückweisung zur Ergänzung der Instruktion; mitaufgehoben wurde die Aufhebung der Erziehungsbeistandschaft ([BGer 5A_401/2026, E. 4.1.1, E. 4.1.3, E. 4.3, E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-401-2026_2026-11-13.html)).
+- **Einschlägig für**: Art. 274 Abs. 2 ZGB (Ultima-Ratio-Entzug, Verhältnismässigkeit, Kindeswille) i.V.m. Art. 273 Abs. 2 ZGB
+
+---
 
 ### [BGer 5A_322/2026 vom 31. Juli 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_322_2026) (publiziert 02.09.2026) — Vollständiger Entzug als Ultima Ratio nach gescheiterten milderen Massnahmen
 - **Thema**: Vollständiger Besuchsrechtsentzug, Kindeswille eines achtjährigen (nicht urteilsfähigen) Kindes, Ultima Ratio, Elternkonflikt als Kindeswohlgefährdung

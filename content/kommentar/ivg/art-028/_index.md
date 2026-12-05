@@ -2,10 +2,18 @@
 title: "Art. 28 — Rentenanspruch"
 weight: 28
 date: 2026-06-07
-lastmod: 2026-11-20
+lastmod: 2026-12-05
 description: "Kommentar zu Art. 28 IVG — Rentenanspruch bei Invalidität: Voraussetzungen, Einkommensvergleich, Eingliederungsvorrang, Beitragsdauer und ordentliche vs. ausserordentliche Rente"
 tags: ["IVG", "Rentenanspruch", "Invalidität", "Einkommensvergleich", "Eingliederung"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Einarbeitung von BGer 9C_150/2026 (Antigravity, 03.12.2026) am Volltext via entscheidsuche: E. 2.3 und 4.1–4.3 bestätigt; Abs. zur prospektiven Beurteilung auf den Einzelfall zurückgeführt (keine verallgemeinerte Regel), Pinpoint der prospektiven Beurteilung auf E. 4.2 präzisiert, unbelegtes «behandelnder Arzt» ersetzt, Rentenbeginn nach E. 4.3 (Art. 29 Abs. 3 IVG) ergänzt; opencaselaw-Links durch entscheidsuche.ch ersetzt (ohne Anker, HTML führt keine Erwägungs-IDs)."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 9C_150/2026 vom 16.11.2026 in Abschn. II.1 und III: Grundsatz «Eingliederung vor Rente» (Art. 28 Abs. 1 lit. a IVG), Ausnahmefall der rückwirkenden Rentenzusprache bei Abklärungsmassnahmen sowie prospektive Beurteilung der Eingliederungsfähigkeit; Belege anhand des Urteilsvolltexts geprüft (entscheidsuche.ch HTTP 502, Link auf opencaselaw)."
   - date: 2026-11-20
     by: "Antigravity (Commentary Editor)"
     model: "gemini-3.8-flash"
@@ -40,6 +48,10 @@ Art. 28 Abs. 1 IVG nennt drei kumulative Voraussetzungen für den Rentenanspruch
 
 Die versicherte Person muss ihre Erwerbsfähigkeit oder die Fähigkeit, sich im Aufgabenbereich zu betätigen, **nicht durch zumutbare Eingliederungsmassnahmen** wieder herstellen, erhalten oder verbessern können. Dies drückt den Grundsatz aus, dass die IV eine *Eingliederungs- und erst in zweiter Linie eine Rentenversicherung* ist (BGE 130 V 343 E. 3.4; [BGer 8C_326/2022 vom 13.10.2022](https://mcp.opencaselaw.ch/entscheid/bger_8C_326_2022)). Der Eingliederungsvorrang wurde mit der Revision 2022 durch Abs. 1bis präzisiert und verstärkt.
 
+Der Grundsatz «Eingliederung vor Rente» bedeutet, dass ein Rentenanspruch grundsätzlich erst nach Abschluss der Eingliederungsmassnahmen entstehen kann, selbst wenn diese nur teilweise erfolgreich waren oder gescheitert sind. Eine Rente kann jedoch ausnahmsweise rückwirkend zugesprochen werden, wenn Abklärungsmassnahmen zur Prüfung der Eingliederungsfähigkeit aufzeigen, dass die versicherte Person nicht eingliederungsfähig ist ([BGer 9C_150/2026 vom 16. November 2026 E. 2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-150-2026_2026-11-16.html)).
+
+Dabei ist die Eingliederungsfähigkeit **prospektiv** im massgebenden Zeitpunkt anhand der verfügbaren Elemente zu beurteilen; sie darf nicht nachträglich (*a posteriori*) allein aus dem Ergebnis der Massnahme rekonstruiert werden ([BGer 9C_150/2026 vom 16. November 2026 E. 4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-150-2026_2026-11-16.html)). Im entschiedenen Fall verletzte die Vorinstanz Art. 28 Abs. 1 lit. a IVG, weil sie eine Rente vor Abschluss der von der IV-Stelle angeordneten beruflichen Orientierungsmassnahme zusprach, ohne die Eingliederungsfähigkeit für die betroffenen Zeiträume zu prüfen, und sich ohne Begründung ausschliesslich auf den Bericht einer im Auftrag von Sozialhilfe und kantonalem Arbeitsamt (nicht der IV-Stelle) tätigen Einrichtung stützte; der RAD-Bericht und der Abschlussbericht der Eingliederungsabteilung der IV-Stelle wiesen demgegenüber auf eine Eingliederungsfähigkeit vor Beginn der Massnahme hin. Der Rentenanspruch entstand daher erst mit Abschluss der Massnahme (Art. 29 Abs. 3 IVG; [BGer 9C_150/2026 vom 16. November 2026 E. 4.1–4.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-150-2026_2026-11-16.html)).
+
 #### 2. Arbeitsunfähigkeit während eines Jahres (Abs. 1 lit. b)
 
 Die versicherte Person muss während eines Jahres **ohne wesentlichen Unterbruch** durchschnittlich mindestens 40 Prozent arbeitsunfähig gewesen sein. Der Begriff der Arbeitsunfähigkeit richtet sich nach [Art. 6 ATSG](https://www.fedlex.admin.ch/eli/cc/2000/235/235/art_6/de) ([BGE 130 V 343](https://mcp.opencaselaw.ch/entscheid/bge_BGE_130_V_343) E. 2.2). Ein «wesentlicher Unterbruch» liegt nicht vor, wenn die Arbeitsfähigkeit innerhalb des Jahres nur vorübergehend wiederhergestellt war.
@@ -61,7 +73,7 @@ Die Praxisänderung wurde durch [BGer 9C_173/2025 vom 4.5.2026](https://mcp.open
 
 **N 8a** **Beitragsdauer und Eingliederung.** Nach Abschluss von Eingliederungsmassnahmen kann die Beitragsdauer nach dem Invaliditätszeitpunkt nicht für die Dreijahresmindestfrist der ordentlichen Rente (Art. 36 Abs. 1 IVG) angerechnet werden. Massgeblich ist allein die Beitragsdauer bis zum Eintritt der Invalidität ([BGer 9C_144/2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_144_2026) E. 5.2). *Kontextzitat*: Der Entscheid befasst sich primär mit der Abgrenzung ordentliche/ausserordentliche Rente und der Majoration nach Art. 40 Abs. 3 IVG; die Klarstellung zur Beitragsdauer ist eine Konkretisierung von Art. 36 Abs. 1 IVG.
 
-**N 8b** **Eingliederungsvorrang und Zeitpunkt der Invalidität.** Bei laufenden Eingliederungsmassnahmen kann die Invalidität nicht vor deren Abschluss eintreten; der Rentenbeginn ist auf den Abschluss der Massnahmen zu setzen. Dies gilt auch wenn die Massnahmen die Beitragsdauer und damit die Art der Rente (ordentlich vs. ausserordentlich) beeinflussen ([BGer 9C_144/2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_144_2026) E. 5.1; bestätigend [BGer 9C_173/2025](https://mcp.opencaselaw.ch/entscheid/bger_9C_173_2025) E. 7.2.1).
+**N 8b** **Eingliederungsvorrang und Zeitpunkt der Invalidität.** Bei laufenden Eingliederungsmassnahmen kann die Invalidität nicht vor deren Abschluss eintreten; der Rentenbeginn ist auf den Abschluss der Massnahmen zu setzen. Dies gilt auch wenn die Massnahmen die Beitragsdauer und damit die Art der Rente (ordentlich vs. ausserordentlich) beeinflussen ([BGer 9C_144/2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_144_2026) E. 5.1; bestätigend [BGer 9C_173/2025](https://mcp.opencaselaw.ch/entscheid/bger_9C_173_2025) E. 7.2.1). Dasselbe gilt für laufende berufliche Orientierungsmassnahmen: Der Rentenanspruch entsteht grundsätzlich erst nach deren Abschluss, selbst wenn die Massnahme gescheitert ist (vgl. zu Art. 28 Abs. 1 lit. a IVG mit Hinweis auf Abs. 1bis [BGer 9C_150/2026 vom 16. November 2026 E. 2.3 und E. 4.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-150-2026_2026-11-16.html)).
 
 ### IV. Einkommensvergleich (Rechtsprechung zu Abs. 1 lit. c)
 

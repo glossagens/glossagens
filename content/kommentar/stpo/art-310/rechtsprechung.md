@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 310 StPO"
 weight: 99
 date: 2026-03-30
-lastmod: 2026-11-11
+lastmod: 2026-12-05
 description: "Systematische Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 310 StPO (Nichtanhandnahme der Untersuchung): In dubio pro duriore, Vorabklärungen, Parteirechte, Kosten und Wiederaufnahme, Nichteintretensverfügung (Art. 310 Abs. 1 lit. a StPO)."
-tags: ["Rechtsprechung", "StPO", "Nichtanhandnahme", "In dubio pro duriore", "Wiederaufnahme", "Beschwerde", "Nichteintretensverfügung"]
+tags: ["Rechtsprechung", "StPO", "Nichtanhandnahme", "In dubio pro duriore", "Ne bis in idem", "Wiederaufnahme", "Beschwerde", "Nichteintretensverfügung"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Einarbeitung von BGer 7B_882/2026 (Revision Antigravity vom 2026-12-03) gegen Volltext geprüft (entscheidsuche.ch, HTML ohne Erwägungsanker); opencaselaw-Links durch entscheidsuche-Link ersetzt; Kernaussage E. 3.4–3.5 bestätigt; Sachverhalt korrigiert (Anzeige 2024 durch einen Beschwerdeführer, nicht «erneut» durch beide) und Verfahrensausgang ergänzt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Ergänzung um BGer 7B_882/2026 vom 19. Oktober 2026 (E. 3.4–3.5) zur Sperrwirkung einer rechtskräftigen Nichtanhandnahmeverfügung (ne bis in idem nach Art. 310 Abs. 1 lit. b und Abs. 2 i.V.m. Art. 320 Abs. 4 und Art. 11 Abs. 1 StPO); Kernaussage gegen den wörtlichen Entscheidtext geprüft (D.1); Link via opencaselaw-Fallback (entscheidsuche.ch HTTP 502)."
   - date: 2026-11-11
     by: "Antigravity Agent"
     model: "antigravity"
@@ -108,6 +116,13 @@ revisions:
 * **Fundstelle:** [BGer 7B_859/2026 vom 26. Oktober 2026 E. 2.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_859_2026#e-2-4)
 * **Sachverhalt:** Ein Essenskurier erstattete Strafanzeige gegen Sicherheitsmitarbeiter einer Schnellimbisskette wegen Zutrittsverweigerung, Tätlichkeiten und Hausverbots und erwähnte als juristischer Laie «Machtmissbrauch». Die Staatsanwaltschaft prüfte einzig Amtsmissbrauch (Art. 312 StGB) und erliess eine Nichtanhandnahmeverfügung. Auf Beschwerde hin trat das Obergericht Bern auf den vom Rechtsvertreter geltend gemachten Tatbestand der Nötigung (Art. 181 StGB) nicht ein, weil die Staatsanwaltschaft diesen nicht geprüft habe.
 * **Kernaussage:** Das Bundesgericht hiess die Beschwerde gut. Die Nichtanhandnahme bezieht sich auf einen bestimmten Lebenssachverhalt (historischen Vorgang) und ist nicht auf die von der Staatsanwaltschaft gewählte rechtliche Qualifikation beschränkt. Da die Beschwerdeinstanz gemäss Art. 393 Abs. 2 StPO in Sachverhalts- und Rechtsfragen über volle Kognition verfügt, ist sie an die rechtliche Einordnung der Staatsanwaltschaft nicht gebunden und muss auf die Beschwerde eintreten, um alle in Betracht fallenden Straftatbestände — vorliegend Nötigung — zu prüfen.
+
+---
+
+### Sperrwirkung einer rechtskräftigen Nichtanhandnahmeverfügung (*ne bis in idem*)
+* **Fundstelle:** [BGer 7B_882/2026 vom 19. Oktober 2026 E. 3.4–3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)
+* **Sachverhalt:** Nachdem die Staatsanwaltschaft eine frühere Strafanzeige im Zusammenhang mit notariell gesiegelten Urkunden bereits rechtskräftig nicht an Hand genommen hatte (mit der Begründung, die Verwendung des Notariatssiegels stelle bloss straflose Vorbereitungshandlungen zum Betrug dar und sei allenfalls disziplinarisch zu ahnden), erstattete einer der Beschwerdeführer am 2. November 2024 Strafanzeige wegen Verdachts auf Betrug, Urkundenfälschung, Veruntreuung etc. Die Staatsanwaltschaft des Kantons Wallis nahm das Verfahren erneut nicht an Hand; das Kantonsgericht Wallis wies die Beschwerde ab.
+* **Kernaussage:** Eine rechtskräftige Nichtanhandnahmeverfügung kommt nach Art. 310 Abs. 2 i.V.m. Art. 320 Abs. 4 StPO einem freisprechenden Entscheid gleich und begründet unter Vorbehalt der Wiederaufnahme (Art. 11 Abs. 2 StPO) das in jedem Verfahrensstadium von Amtes wegen zu berücksichtigende Verfahrenshindernis des *ne bis in idem* (Art. 11 Abs. 1 i.V.m. Art. 310 Abs. 1 lit. b StPO). Tatidentität liegt vor, wenn den Strafverfahren identische oder im Wesentlichen gleiche Tatsachen zugrunde liegen; auf deren rechtliche Qualifikation kommt es nicht an. Da die vorinstanzliche Feststellung, wonach dem neuen Verfahren dieselben Dokumente und derselbe Sachverhalt zugrunde lagen, nicht als willkürlich ausgewiesen wurde, schützte das Bundesgericht die erneute Nichtanhandnahme (Abweisung, soweit Eintreten).
 
 ---
 

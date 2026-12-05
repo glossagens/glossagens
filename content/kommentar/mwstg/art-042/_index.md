@@ -2,7 +2,7 @@
 title: "Art. 42 MWSTG — Festsetzungsverjährung"
 weight: 42
 date: 2026-11-23
-lastmod: 2026-11-23
+lastmod: 2026-12-05
 description: "Praxisorientierter Gesetzeskommentar zu Art. 42 MWSTG (Festsetzungsverjährung der Mehrwertsteuer): Fünfjährige relative Frist, Unterbrechungshandlungen, zweijährige Anschlussfrist, Stillstand bei Strafverfahren, absolute Zehnjahresfrist und Kasuistik."
 tags:
   - MWSTG
@@ -15,6 +15,14 @@ tags:
   - Ermessenseinschätzung
   - Steuerstrafverfahren
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung von BGer 9C_62/2026: Volltext via entscheidsuche geprüft (E. 1.2, 2, 4.1, 5, Dispositiv); Aussagen zu absoluter Verjährung der Steuerperiode 2015, Teilrechtskraft durch Anerkennung und Kosten (Art. 66/67/68 BGG) zutreffend; opencaselaw-Links durch entscheidsuche.ch ersetzt (ohne Anker, HTML ohne Erwägungsanker)."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 9C_62/2026 vom 16.11.2026 (absolute Verjährung der Steuerperiode 2015 während des bundesgerichtlichen Verfahrens, Schranke durch Teilrechtskraft infolge Anerkennung, keine Neuverlegung der vorinstanzlichen Kosten nach Art. 67 BGG); Belege gegen den Volltext geprüft (Linkziel opencaselaw wegen HTTP 502 bei entscheidsuche)."
   - date: 2026-11-23
     model: "claude-3-7-sonnet"
     note: "Vollständige Neuerstellung als praxisorientierter Gesetzeskommentar gemäss Projektstandard. Einarbeitung der bundesgerichtlichen Rechtsprechung einschliesslich BGer 9C_87/2026, BGer 9C_691/2022, BGE 140 II 202, BGE 150 II 177 und BGE 151 II 345 sowie der Gesetzgebungsmaterialien BBl 2008 6885 und BBl 2015 2615."
@@ -145,7 +153,7 @@ Die Wendung «in jedem Fall» ist im strengsten Wortsinn zu verstehen. Die absol
 - wird durch den Stillstand nach Abs. 4 **nicht** gehemmt; der Stillstand nach Abs. 4 hemmt ausschliesslich die fünfjährige bzw. zweijährige relative Frist, berührt die Zehnjahresfrist jedoch unter keinen Umständen ([BGer 9C_691/2022](https://entscheidsuche.ch/view/CH_BGer_009_9C-691-2022_2023-09-07) E. 4.4; [BGer 9C_87/2026](https://entscheidsuche.ch/view/CH_BGer_009_9C-87-2026_2026-10-19) E. 4.1);
 - führt zum sofortigen Erlöschen jeglicher hoheitlicher Festsetzungsbefugnis, selbst wenn ein Beschwerdeverfahren vor Bundesverwaltungsgericht oder Bundesgericht noch anhängig ist.
 
-Tritt die absolute Verjährung während eines Rechtsmittelverfahrens ein, muss die urteilende Instanz den angefochtenen Steuerentscheid von Amtes wegen aufheben und feststellen, dass für die betreffende Periode keine Steuerforderung mehr besteht ([BGer 9C_87/2026](https://entscheidsuche.ch/view/CH_BGer_009_9C-87-2026_2026-10-19) E. 4.2).
+Tritt die absolute Verjährung während eines Rechtsmittelverfahrens ein, muss die urteilende Instanz den angefochtenen Steuerentscheid von Amtes wegen aufheben und feststellen, dass für die betreffende Periode keine Steuerforderung mehr besteht ([BGer 9C_87/2026](https://entscheidsuche.ch/view/CH_BGer_009_9C-87-2026_2026-10-19) E. 4.2). Dies gilt auch dann, wenn das Bundesverwaltungsgericht sein Urteil noch vor Ablauf der Zehnjahresfrist gefällt hat und das Recht zur Festsetzung der Steuerforderung erst während des nachfolgenden bundesgerichtlichen Beschwerdeverfahrens absolut verjährt ([BGer 9C_62/2026 vom 16.11.2026 E. 2, E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html) zur Steuerperiode 2015, die am 1. Januar 2026 absolut verjährte).
 
 #### 2.6.2 Fristberechnung der absoluten Verjährung
 Die Frist beginnt analog zu Abs. 1 am Ende des Kalenderjahres, in welchem die Steuerforderung entstanden ist. Sie endet exakt nach zehn vollen Kalenderjahren am 31. Dezember um 24:00 Uhr.
@@ -157,6 +165,11 @@ Die Frist beginnt analog zu Abs. 1 am Ende des Kalenderjahres, in welchem die St
 | **2016** | 01.01.2017 | 31.12.2021 | **31.12.2026** |
 | **2017** | 01.01.2018 | 31.12.2022 | **31.12.2027** |
 | **2020** | 01.01.2021 | 31.12.2025 | **31.12.2030** |
+
+#### 2.6.3 Schranke bei Teilrechtskraft und Kostenfolgen vor Bundesgericht
+Die Aufhebung infolge Eintritts der absoluten Festsetzungsverjährung beschränkt sich auf jene Teile der Steuerforderung, die noch nicht in Rechtskraft erwachsen sind. Hat die ESTV bereits im Einspracheentscheid festgestellt, dass ein Teilbetrag der Nachbelastung infolge Anerkennung in Rechtskraft erwachsen ist, bleibt dieser rechtskräftige Teil von der später während des Beschwerdeverfahrens eintretenden Verjährung unberührt; eine Beschwerde erweist sich nur insoweit als begründet, als die Nachbelastung für die betreffende Steuerperiode noch nicht in Rechtskraft erwachsen ist ([BGer 9C_62/2026 vom 16.11.2026 E. 1.2, E. 2, E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)).
+
+Tritt die absolute Verjährung der betreffenden Steuerperiode erst während des bundesgerichtlichen Verfahrens ein, sind die Kosten des vorinstanzlichen Verfahrens nach Art. 67 BGG nicht neu zu verlegen ([BGer 9C_62/2026 vom 16.11.2026 E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)). Das auf die verjährte Steuerperiode beschränkte Obsiegen schlägt sich jedoch in der Verlegung der bundesgerichtlichen Gerichtskosten nieder (Art. 66 Abs. 1–4 BGG; im Fall von Nachbelastungen über mehrere Steuerperioden 2015–2019 Auferlegung zu 4/5 an die Beschwerdeführerin und zu 1/5 an die ESTV ohne Zusprechung einer Parteientschädigung nach Art. 68 Abs. 1–3 BGG, [BGer 9C_62/2026 vom 16.11.2026 E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)).
 
 ---
 
@@ -197,6 +210,7 @@ Die nachfolgende Tabelle stellt reale Praxisfälle gegenüber, in denen Gerichte
 
 | Fall / Entscheid | Ausgangslage / Konstellation | Entscheid des Gerichts | Dogmatische Begründung |
 | :--- | :--- | :--- | :--- |
+| **[BGer 9C_62/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)** vom 16.11.2026 | Steuerperioden 2015–2019. Im Einspracheentscheid wird für Fr. 221'226.- die Rechtskraft infolge Anerkennung festgestellt. BVGer-Urteil ergeht am 05.12.2025; Verfahren vor BGer dauert über den 01.01.2026 hinaus. | **Teilweise Verjährung bejaht** (Aufhebung für Steuerperiode 2015 nur im nicht rechtskräftigen Umfang; keine Neuverlegung der Vorinstanzkosten). | Das Recht zur Festsetzung der Steuerforderung 2015 verjährte am 01.01.2026 absolut (Abs. 6); bereits durch Anerkennung rechtskräftig gewordene Forderungsteile bleiben unberührt (E. 1.2, E. 2). Tritt die Verjährung erst vor BGer ein, unterbleibt eine Neuverlegung der vorinstanzlichen Kosten nach Art. 67 BGG (E. 5). |
 | **BGer 9C_87/2026** vom 19.10.2026 | Steuerperiode 2015. Einschätzungsmitteilung und BVGer-Urteil vor 2025 ergangen. Das Verfahren vor BGer dauert über den 31.12.2025 hinaus. | **Verjährung eingetreten** (Aufhebung der Steuerforderung 2015). | Absolute Zehnjahresfrist (Abs. 6) lief am 31.12.2025 ab. Frist gilt ohne jede Ausnahme («in jedem Fall»); auch grobe Pflichtverletzungen des Steuerpflichtigen ändern daran nichts. |
 | **BGer 9C_691/2022** vom 07.09.2023 | Steuerperiode 2011. ESTV stellt am 14.09.2016 Mitteilung nach Art. 104 Abs. 4 MWSTG zu. Verfügung ergeht am 22.10.2020 nach jahrelangem Stillstand des Strafverfahrens. | **Verjährung verworfen** (Forderung rechtzeitig festgesetzt). | Relative Frist stand gemäss Abs. 4 still. Mängel der Strafuntersuchung beenden den Stillstand nicht. Absolute Frist (31.12.2021) war im Oktober 2020 noch nicht erreicht. |
 | **BGE 140 II 202** vom 21.03.2014 | Steuerperiode 2007. ESTV stellt vor Ablauf von 5 Jahren eine Einschätzungsmitteilung zu. Steuerpflichtiger unterzeichnet «Verjährungsverzicht». | **Verjährung verworfen** (Frist durch EM gewahrt). | Einschätzungsmitteilung ist Verfügungssurrogat und unterbricht relative Verjährung (Abs. 2 lit. f). Der Verjährungsverzicht war als Verwirkungsfrist zwar unbeachtlich, aber nicht ausschlaggebend. |
@@ -262,6 +276,7 @@ Die nachfolgenden Handlungsempfehlungen richten sich an die zentralen Akteure im
 ### 6.3 Für Rechtsvertreter im Beschwerdeverfahren
 - **Rüge der Verjährung vor allen Instanzen:** Auch wenn die Verjährung von Amtes wegen zu prüfen ist ([BGE 138 II 169](https://entscheidsuche.ch/view/CH_BGE_004_BGE-138-II-169_2012)), empfiehlt es sich, das Datum des Eintritts der absoluten Zehnjahresfrist in Beschwerdeschriften an das Bundesverwaltungsgericht und das Bundesgericht prominent als Vorfrage zu beziffern.
 - **Ausnutzung des Zeitablaufs bei Verfahrensverzögerungen:** Dauert ein Beschwerdeverfahren vor dem Bundesverwaltungsgericht ungewöhnlich lange, prüfen Sie regelmässig den Kalenderstand. Nähert sich der 31. Dezember des zehnten Folgejahres, kann das Abwarten prozessual geboten sein: Tritt die absolute Verjährung ein, bevor das Urteil gefällt wird, muss das Gericht die Steuerforderung ersatzlos aufheben ([BGer 9C_87/2026](https://entscheidsuche.ch/view/CH_BGer_009_9C-87-2026_2026-10-19)).
+- **Teilrechtskraft durch Anerkennung und Kostenfolge vor Bundesgericht:** Forderungsteile, die bereits im Einspracheverfahren durch Anerkennung in Rechtskraft erwachsen sind, werden von einer später eintretenden absoluten Festsetzungsverjährung nicht mehr erfasst; zudem werden bei Verjährungseintritt erst während des bundesgerichtlichen Verfahrens die vorinstanzlichen Kosten nach Art. 67 BGG nicht neu verlegt ([BGer 9C_62/2026 vom 16.11.2026 E. 1.2, E. 2, E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)).
 - **Widerstand gegen Verfahrenssistierungen:** Beantragt die ESTV vor Gericht eine Verfahrenssistierung und droht der Verjährungseintritt, verweisen Sie auf [BVGer A-6229/2016](https://entscheidsuche.ch/view/CH_BVGE_001_A-6229-2016_2018-08-02): Eine Sistierung bei drohender Verwirkung ist rechtswidrig.
 
 ---

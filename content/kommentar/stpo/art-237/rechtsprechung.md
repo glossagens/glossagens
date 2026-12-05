@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 237 StPO"
 weight: 99
 date: "2026-07-04"
-lastmod: 2026-12-02
+lastmod: 2026-12-05
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 237 StPO: Ersatzmassnahmen an Stelle der Untersuchungs- oder Sicherheitshaft, Electronic Monitoring, Antragsbindung und Widerruf."
 tags: ["Rechtsprechung", "Ersatzmassnahmen", "Untersuchungshaft", "Sicherheitshaft", "Verhältnismässigkeit", "Electronic Monitoring"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung vom 03.12.2026 (BGer 7B_1440/2026) gegen den Volltext via entscheidsuche: Kernaussagen zutreffend; präzisiert: Rechtsbegehren (Amtsbericht als Rückweisungsantrag), Dispositiv (Abweisung), Pinpoint E. 4.1 als vorinstanzliche Feststellung, Aufenthaltsort «Kanton St. Gallen», Nichteingehen des BGer auf die Verfügbarkeitskritik; Link auf entscheidsuche.ch umgestellt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 7B_1440/2026 vom 19. November 2026 (E. 3.2 f., 4.1–4.3) unter II. Weitere Entscheide (Massstab an die Haftgrundintensität, Ausnahmecharakter von Ersatzmassnahmen bei ausgeprägter Fluchtgefahr, Untauglichkeit aktiver elektronischer Echtzeitüberwachung mit 24/7-Alarmbearbeitung bei Grenznähe zu Österreich und Beziehungsnetz im Kosovo sowie Entbehrlichkeit der kantonalen Verfügbarkeitsprüfung). Volltext aus bereitgestelltem Urteilstext und swiss-caselaw (get_decision) geprüft; entscheidsuche.ch mit HTTP 502 (Rückfall-Link auf opencaselaw)."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -80,6 +88,15 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und der kantonalen Gerichte
+
+### [BGer 7B_1440/2026 vom 19. November 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1440-2026_2026-11-19.html)
+- **Thema**: Massstab an die Intensität der Haftgründe; Untauglichkeit aktiver elektronischer Echtzeitüberwachung (24/7-Alarmbearbeitung) bei ausgeprägter Fluchtgefahr und Grenznähe; Entbehrlichkeit der kantonalen Verfügbarkeitsprüfung
+- **Sachverhalt**: Ein 2015 in die Schweiz gezogener kosovarischer Staatsangehöriger mit Aufenthaltsbewilligung B (zuletzt diplomierter Pflegefachmann, kurz vor der Festnahme arbeitslos geworden) stand wegen versuchter Tötung, Körperverletzung, Vergewaltigung, sexueller Nötigung, Freiheitsberaubung, Nötigung und Drohung zum Nachteil seiner Ehefrau und zweier Töchter in Untersuchungshaft. Gegen die Abweisung seiner Beschwerde gegen die Haftverlängerung durch das Obergericht des Kantons Aargau beantragte er vor Bundesgericht subeventualiter die Entlassung unter Ersatzmassnahmen — namentlich unter Wohnsitz- und Aufenthaltsauflage bei seiner Partnerin im Kanton St. Gallen und aktiver elektronischer Aufenthaltsüberwachung mit Alarmbearbeitung rund um die Uhr — sowie (subsubsubeventualiter) die Rückweisung zur Einholung eines Amtsberichts über die Verfügbarkeit der Echtzeitüberwachung. Das Bundesgericht wies die Beschwerde ab.
+- **Kernaussage**:
+  1. *Haftgrundintensität und ausgeprägte Fluchtgefahr*: Die Verhängung von Ersatzmassnahmen setzt wie die Untersuchungshaft einen dringenden Tatverdacht und einen besonderen Haftgrund voraus, wobei bei Ersatzmassnahmen ein weniger strenger Massstab an die erforderliche Intensität der Haftgründe anzulegen ist als bei strafprozessualem Freiheitsentzug (E. 3.2). Während Ersatzmassnahmen bei moderater Fluchtgefahr angeordnet werden können, ist einer ausgeprägten Fluchtgefahr mit Ersatzmassnahmen (Ausweis- und Schriftensperre, Aufenthaltsauflagen, Meldepflicht, elektronische Überwachung) in der Regel auch in Kombination nicht wirksam zu begegnen; sie fallen dann nur ausnahmsweise in Betracht (E. 3.3, 4.3). Enge familiäre und soziale Beziehungen im Kosovo (Eltern und Bruder, die ihn regelmässig besuchten; Ferien im Kosovo), dortige berufliche Wiedereingliederungsmöglichkeiten sowie eine drohende empfindliche Strafe und obligatorische Landesverweisung begründen trotz Aufenthaltsbewilligung B und Partnerin in der Schweiz eine ausgeprägte Fluchtgefahr (E. 4.3; Feststellungen der Vorinstanz in E. 4.1).
+  2. *Grenzen der elektronischen Echtzeitüberwachung*: Selbst bei einer elektronischen Echtzeitüberwachung mit der Möglichkeit einer sofortigen Intervention der Polizei lässt sich nicht ausschliessen, dass der beschuldigten Person eine Flucht gelingt, bevor herbeieilende Polizeikräfte sie fassen können — insbesondere, wenn sie die elektronische Fussfessel beschädigt oder ablegt und ihr Fluchtweg nicht nachverfolgt werden kann, oder wenn sie in das nahegelegene Ausland gelangt, ehe die Polizei sie daran zu hindern vermag (E. 3.3). Angesichts schwerer Tatvorwürfe, einer drohenden empfindlichen Freiheitsstrafe und seiner Verbindungen in den Kosovo war eine aktive Echtzeitüberwachung am vorgeschlagenen Aufenthaltsort im Kanton St. Gallen untauglich, da der Beschwerdeführer innert weniger Minuten nach Österreich gelangen könnte (E. 4.3).
+  3. *Entbehrlichkeit der kantonalen Verfügbarkeitsprüfung*: Da eine Flucht auch mit einer elektronischen Echtzeitüberwachung nicht zwingend verhindert werden kann und es somit auf die Verfügbarkeit der Echtzeitüberwachung im Kanton nicht ankam, ging das Bundesgericht auf die Kritik des Beschwerdeführers an den diesbezüglichen vorinstanzlichen Feststellungen (einschliesslich der Ablehnung des beantragten Amtsberichts) nicht ein (E. 4.3).
+- **Einschlägig für**: Abs. 1, Abs. 2 lit. b–d, Abs. 3; Art. 221 Abs. 1 lit. a StPO
 
 ### [BGer 7B_1368/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1368_2026)
 - **Thema**: Untauglichkeit von Ausweissperre, Electronic Monitoring und Kaution von Fr. 20'000.– bei hoher Fluchtgefahr im Schengen-Raum; Mitwirkungspflicht zur Finanzierbarkeit der Kaution

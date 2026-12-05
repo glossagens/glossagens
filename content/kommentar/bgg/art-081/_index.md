@@ -2,10 +2,18 @@
 title: "Art. 81 BGG — Beschwerderecht"
 weight: 81
 date: 2026-09-01
-lastmod: 2026-10-15
+lastmod: 2026-12-05
 description: "Praxiskommentar zu Art. 81 BGG: Legitimation zur Beschwerde in Strafsachen, formelle und materielle Beschwer, Zivilansprüche der Privatklägerschaft, Star-Praxis, Ausschluss der Staatsanwaltschaft bei Haftsachen (Revision 2024), Strafantragsrecht und Dritte Betroffene."
 tags: ["BGG", "Bundesgericht", "Beschwerderecht", "Legitimation", "Strafverfahren", "Privatklägerschaft", "Staatsanwaltschaft", "Star-Praxis", "Zivilansprüche", "Strafantrag", "Staatshaftung"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Einarbeitung von BGer 7B_882/2026 (Revision Antigravity vom 2026-12-03) gegen Volltext geprüft (entscheidsuche.ch, HTML ohne Erwägungsanker); opencaselaw-Links durch entscheidsuche-Link ersetzt; wörtliche Zitate aus E. 1.2 bestätigt; erfundene Aussage, bei Betrug/Urkundenfälschung seien Zivilansprüche «in aller Regel nicht offensichtlich», gestrichen und durch den Wortlaut von E. 1.2 (komplexe Fälle) ersetzt; Sachverhalt E. 1.3 (Zusicherungen zur Zahlungswilligkeit/-fähigkeit, Schaden mind. Fr. 700'000.– bzw. Fr. 190'000.–) präzisiert; Tabellenzeile berichtigt (im Fall nur ein Beschuldigter, Individualisierung nur als Rechtssatz)."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 7B_882/2026 vom 19. Oktober 2026 (E. 1.2–1.3) zu Art. 81 Abs. 1 lit. b Ziff. 5 BGG (Substanziierungs-, Bezifferungs- und Individualisierungspflicht der Privatklägerschaft bei mehreren Beschuldigten sowie Ausnahme bei unmittelbarer Integritätsverletzung); Belege gegen den wörtlichen Entscheidtext geprüft, Verlinkung auf opencaselaw-Rückfall-URL wegen HTTP 502 bei entscheidsuche."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -189,6 +197,11 @@ Pauschale Verweise oder formelhafte Beteuerungen führen zwingend zum Nichteintr
 > «Die Rechtsprechung stellt strenge Anforderungen an die Begründung der Legitimation, insbesondere wenn sich die Beschwerde gegen die Nichtanhandnahme oder Einstellung eines Verfahrens richtet. Der Beschwerdeführer muss darlegen, aus welchen Gründen sich der angefochtene Entscheid auf welche Zivilforderungen auswirken kann. Blosse Floskeln, man habe ein Interesse, da man sonst Schadenersatz- und Genugtuungsansprüche nicht durchsetzen könne, genügen den Begründungsanforderungen von Art. 42 Abs. 2 BGG nicht ansatzweise.»
 > ([BGer 7B_132/2025 vom 29. April 2025, E. 2.2 und 3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-132-2025_2025-04-29.html)).
 
+Das Bundesgericht präzisierte diese Anforderungen in [BGer 7B_882/2026 vom 19. Oktober 2026 E. 1.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html) weiter:
+- **Substanziierung, Bezifferung und Individualisierung:** Es genügt nicht, dass die Privatklägerschaft lediglich behauptet, von der fraglichen Straftat betroffen zu sein; sie muss vielmehr «die Anspruchsvoraussetzungen und namentlich den erlittenen Schaden genau substanziieren und letzteren, soweit möglich, beziffern». Richten sich die Anschuldigungen gegen mehrere Beschuldigte, hat sie zudem zu individualisieren, gegen welche beschuldigte Person sie welchen Schaden geltend macht.
+- **Enge Ausnahme bei unmittelbarer Integritätsverletzung:** Genügt die Beschwerde diesen Begründungsanforderungen nicht, kann auf sie nur eingetreten werden, wenn aufgrund der Natur der untersuchten Straftat ohne Weiteres ersichtlich ist, um welche Zivilforderungen es geht. Dies kann namentlich dann der Fall sein, wenn die Straftat «unmittelbar zu einer so starken Beeinträchtigung der körperlichen, psychischen oder sexuellen Integrität geführt hat, dass sich daraus ohne Weiteres ein Anspruch auf Schadenersatz oder Genugtuung ergibt» ([BGer 7B_882/2026 E. 1.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)).
+- **Komplexe Fälle:** Die einleitende, gedrängte Darlegung der Eintretensvoraussetzungen ist namentlich bei komplexen Fällen geboten, in welchen allfällige Zivilansprüche nicht offensichtlich sind (E. 1.2). In [BGer 7B_882/2026 E. 1.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html) machten die Beschwerdeführer geltend, ohne die Zusicherungen des beschuldigten Notars zur Zahlungswilligkeit und Zahlungsfähigkeit Dritter hätten sie die schädigenden Vermögensdispositionen nicht vorgenommen; sie seien im Umfang von mindestens Fr. 700'000.– bzw. von Fr. 190'000.– geschädigt worden (Betrug bzw. Urkundenfälschung, allenfalls Gehilfenschaft). Das Bundesgericht bezeichnete es als fraglich, ob sie damit hinreichend aufgezeigt hatten, welche konkreten Zivilansprüche sie gegen den Beschwerdegegner geltend machten; die Frage konnte jedoch offenbleiben, da die Beschwerde ohnehin abzuweisen war, soweit darauf eingetreten werden konnte.
+
 #### 2. Ausschluss bei Delikten gegen die Allgemeinheit
 
 Straftatbestände, die primär die Allgemeinheit oder staatliche Schutzgüter schützen, verleihen dem Einzelnen selbst dann keine Zivilansprüche, wenn er sich durch die Tat persönlich gestört oder wirtschaftlich beeinträchtigt fühlt:
@@ -211,7 +224,8 @@ In [BGE 148 IV 256](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-148-IV-
 
 | Sachverhalt / Straftatbestand | Zivilanspruch im Sinne von Ziff. 5 | Entscheid |
 |---|---|---|
-| Körperverletzung, Tötung, Drohung gegen natürliche Person: Schadenersatz und Genugtuung nach Art. 41 ff. OR | **Bejaht:** Bei substanziierter Bezifferung und Begründung des Kausalzusammenhangs | [BGE 141 IV 1 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-1_2015.html) |
+| Körperverletzung, Tötung, Drohung gegen natürliche Person: Schadenersatz und Genugtuung nach Art. 41 ff. OR | **Bejaht:** Bei substanziierter Bezifferung und Begründung des Kausalzusammenhangs (Ausnahme bei unmittelbarer starker Integritätsverletzung) | [BGE 141 IV 1 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-1_2015.html); [BGer 7B_882/2026 E. 1.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html) |
+| Anschuldigungen gegen mehrere Beschuldigte; komplexe Fälle mit nicht offensichtlichen Zivilansprüchen (im Entscheid: Betrug bzw. Urkundenfälschung durch notarielle Zusicherungen) | **Strenge Anforderungen:** genaue Substanziierung und Bezifferung, bei mehreren Beschuldigten Individualisierung (E. 1.2); ob die Darlegung eines Schadens von mindestens Fr. 700'000.– bzw. Fr. 190'000.– genügte, liess das Bundesgericht offen (E. 1.3) | [BGer 7B_882/2026 E. 1.2–1.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html) |
 | Geldwäscherei (Art. 305bis StGB), wenn Vermögenswerte aus Vortat zum Nachteil des Klägers verschoben wurden | **Bejaht:** Haftung des Geldwäschers für vereitelten Schaden | [BGE 146 IV 211 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-146-IV-211_2020.html) |
 | Reiner Sachschaden nach Verkehrsunfall (Art. 90 Abs. 1 SVG) | **Verneint:** Art. 90 SVG schützt reibungslosen Verkehrsablauf, nicht Sacheigentum | [BGE 138 IV 258 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-138-IV-258_2012.html) |
 | Amtsdelikte kantonaler Beamter mit ausschliesslicher Staatshaftung (Art. 61 OR) | **Verneint:** Keine Zivilansprüche gegen Amtsträger persönlich (Vorbehalt: Art. 2/3 EMRK) | [BGE 146 IV 76 E. 3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-146-IV-76_2020.html) |
@@ -355,7 +369,8 @@ Im Vorverfahren genügt es für den Geschädigten gemäss Art. 118 und 119 StPO,
 #### Bundesgerichtliche BGG-Praxis
 Wird das Strafverfahren jedoch vor Erreichen der Hauptverhandlung durch die Staatsanwaltschaft **eingestellt (Art. 319 StPO)** oder **nicht an Hand genommen (Art. 310 StPO)**, verschärfen sich die Hürden vor Bundesgericht drastisch:
 - Der Privatkläger kann sich vor Bundesgericht nicht darauf berufen, er habe seine Zivilansprüche vorinstanzlich noch nicht beziffern müssen.
-- Er muss gemäss [BGE 141 IV 1 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-1_2015.html) und [BGer 7B_132/2025 E. 3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-132-2025_2025-04-29.html) in der Beschwerdeschrift an das Bundesgericht detailliert darlegen, welche Forderungen in welcher Höhe bestehen und wie diese durch die Tat kausal verursacht wurden.
+- Er muss gemäss [BGE 141 IV 1 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-1_2015.html), [BGer 7B_132/2025 E. 3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-132-2025_2025-04-29.html) und [BGer 7B_882/2026 E. 1.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html) in der Beschwerdeschrift an das Bundesgericht detailliert darlegen, welche Anspruchsvoraussetzungen erfüllt sind, welcher Schaden in welcher Höhe besteht und wie dieser durch die Tat verursacht wurde; richten sich die Anschuldigungen gegen mehrere Beschuldigte, hat er zudem zu individualisieren, gegen welche beschuldigte Person er welchen Schaden geltend macht.
+- Eine Ausnahme von diesen strengen Begründungsanforderungen kommt nur in Betracht, wenn aufgrund der Natur der untersuchten Straftat — namentlich bei einer unmittelbaren starken Beeinträchtigung der körperlichen, psychischen oder sexuellen Integrität — ohne Weiteres ersichtlich ist, um welche Zivilforderungen es geht ([BGer 7B_882/2026 E. 1.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)).
 - Das Unterlassen dieser Substanziierung in der Beschwerdeschrift führt unweigerlich zum Nichteintreten, ohne dass das Bundesgericht eine Nachfrist zur Behebung ansetzt.
 
 ---
@@ -385,7 +400,7 @@ Für das Beschwerdeverfahren vor Bundesgericht (Art. 81 Abs. 1 lit. b Ziff. 5 BG
 
 ### Für die Privatklägerschaft:
 
-1. Beziffern und begründen Sie Ihre Zivilansprüche in der Beschwerdeschrift an das Bundesgericht zwingend im Detail. Die blosse Behauptung, man wolle Schadenersatz fordern, führt ohne Nachfrist zur Nichteintretensverfügung ([BGE 141 IV 1 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-1_2015.html); [BGer 7B_132/2025 E. 3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-132-2025_2025-04-29.html)).
+1. Beziffern und begründen Sie Ihre Zivilansprüche in der Beschwerdeschrift an das Bundesgericht zwingend im Detail und ordnen Sie diese bei mehreren Beschuldigten jeder beschuldigten Person individuell zu. Die blosse Behauptung, man sei von der Straftat betroffen und wolle Schadenersatz fordern, führt ohne Nachfrist zum Nichteintreten ([BGE 141 IV 1 E. 1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-1_2015.html); [BGer 7B_132/2025 E. 3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-132-2025_2025-04-29.html); [BGer 7B_882/2026 E. 1.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)).
 2. Führen Sie bei Delikten kantonaler Amtsträger (Polizei, Beamte) vor Bundesgericht Beschwerde ausschliesslich mit einer Rüge aus Art. 2 oder Art. 3 EMRK; eine Berufung auf Zivilansprüche ist wegen der ausschliesslichen kantonalen Staatshaftung von vornherein zum Scheitern verurteilt ([BGE 146 IV 76 E. 3.1 und 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-146-IV-76_2020.html)).
 3. Trennen Sie unter der Star-Praxis reine Verfahrensrügen (Akteneinsicht, Verweigerung der Parteistellung) strikt von der materiellen Beweiswürdigung; wer Willkür bei der Sachverhaltsermittlung rügt, fällt aus der Star-Praxis heraus ([BGE 136 IV 41 E. 1.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-41_2010.html)).
 4. Reichen Sie Strafanträge niemals am letzten Tag der Frist per gewöhnlicher E-Mail ein; eine Nachfrist wird nicht gewährt, was zur endgültigen Verwirkung führt ([BGer 7B_132/2025 E. 3.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-132-2025_2025-04-29.html)).

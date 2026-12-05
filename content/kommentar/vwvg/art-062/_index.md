@@ -2,9 +2,18 @@
 title: "Art. 62 VwVG — Änderung der angefochtenen Verfügung"
 weight: 62
 date: 2026-10-15
-lastmod: 2026-10-15
+lastmod: 2026-12-05
 description: "Praxiskommentar zu Art. 62 VwVG: Reformatio in melius, reformatio in peius, Voraussetzungen und Schranken, Gehörsanspruch und Hinweis auf Beschwerderückzug sowie Rechtsanwendung von Amtes wegen."
 tags: ["VwVG", "Verwaltungsverfahren", "Reformatio in peius", "Reformatio in melius", "Rechtliches Gehör", "Beschwerderückzug", "Rechtsanwendung von Amtes wegen", "Streitgegenstand", "Dispositivprinzip"]
+revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung von BGer 9C_62/2026 E. 4.1: Volltext via entscheidsuche geprüft; überzeichnete Aussage korrigiert (BGer hat nicht entschieden, dass im Einspracheverfahren keine offensichtliche Unrichtigkeit erforderlich ist, sondern ist auf den Einwand nicht weiter eingegangen); implizites Zugeständnis der Beschwerdeführerin und offengelassene Anwendbarkeit von Art. 62 Abs. 2 VwVG präzisiert; opencaselaw-Links durch entscheidsuche.ch ersetzt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 9C_62/2026 vom 16.11.2026 E. 4.1 (reformatio in peius im MWST-Einspracheverfahren nach Art. 62 Abs. 2 VwVG); Beleg gegen den Volltext geprüft (Linkziel opencaselaw als Rückfall nach HTTP 502 bei entscheidsuche.ch)"
 ---
 
 ### Gesetzeswortlaut
@@ -63,7 +72,7 @@ Art. 62 Abs. 2 VwVG durchbricht das aus dem Zivil- und Strafprozessrecht bekannt
 #### 1. Die gesetzlichen Tatbestandsmerkmale
 
 Eine Schlechterstellung ist an strenge gesetzliche Voraussetzungen geknüpft:
-1. **Rechtsverletzung oder Sachverhaltsmangel**: Die angefochtene Verfügung muss Bundesrecht verletzen (Art. 49 lit. a VwVG) oder auf einer unrichtigen oder unvollständigen Feststellung des Sachverhalts beruhen (Art. 49 lit. b VwVG). Das Vorliegen neuer Tatsachen oder Beweismittel im Beschwerdeverfahren rechtfertigt eine reformatio in peius ausdrücklich ([BVGer A-2999/2007 vom 12.2.2010 E. 4.2.2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-2999-2007_2010-02-12.pdf)).
+1. **Rechtsverletzung oder Sachverhaltsmangel**: Die angefochtene Verfügung muss Bundesrecht verletzen (Art. 49 lit. a VwVG) oder auf einer unrichtigen oder unvollständigen Feststellung des Sachverhalts beruhen (Art. 49 lit. b VwVG). Das Vorliegen neuer Tatsachen oder Beweismittel im Beschwerdeverfahren rechtfertigt eine reformatio in peius ausdrücklich ([BVGer A-2999/2007 vom 12.2.2010 E. 4.2.2](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-2999-2007_2010-02-12.pdf)). Im mehrwertsteuerrechtlichen Einspracheverfahren (vgl. Art. 81 Abs. 1 MWSTG) hielt das Bundesgericht die Voraussetzungen von Art. 62 Abs. 2 VwVG (Verletzung von Bundesrecht) für erfüllt, als die Eidgenössische Steuerverwaltung (ESTV) die Nachbelastung im Einspracheverfahren erhöhte, weil die erstinstanzliche Verfügung ihrer Ansicht nach Art. 30 Abs. 1 MWSTG verletzte; indem die Einsprecherin die materielle Rechtswidrigkeit dieser Korrekturen rügte, machte sie nach dem Bundesgericht implizit selbst geltend, dass keine blosse neue Ermessensausübung vorlag. Ob Art. 62 Abs. 2 VwVG im mehrwertsteuerrechtlichen Einspracheverfahren überhaupt anwendbar ist, liess es offen (im Urteil versehentlich «Art. 62 Abs. 2 MWSTG») ([BGer 9C_62/2026 vom 16.11.2026 E. 4.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)).
 2. **Ausschluss bei blosser Unangemessenheit**: Wegen blosser Unangemessenheit (Art. 49 lit. c VwVG) darf die Beschwerdeinstanz die Verfügung **nicht** zuungunsten der Partei ändern. Das Gesetz verbietet es der Rechtsmittelbehörde, ihr eigenes Ermessen an die Stelle des vorinstanzlichen Ermessens zu setzen, um eine für die Partei ungünstigere Ermessensentscheidung zu treffen.
 3. **Gegenausnahme (Mehrparteienverfahren)**: Hat eine Gegenpartei ebenfalls Beschwerde erhoben oder am Verfahren teilgenommen und beantragt diese eine Änderung zu ihren Gunsten, darf die Verfügung auch wegen Unangemessenheit zuungunsten der Erstbeschwerdeführerin geändert werden (Art. 62 Abs. 2 Teilsatz 2 VwVG).
 
@@ -73,6 +82,8 @@ Obwohl Art. 62 Abs. 2 VwVG der Behörde die Befugnis zur Schlechterstellung einr
 > «Eine solche Berichtigung wird aber nur vorgenommen, wenn der betreffende Entscheid offensichtlich unrichtig und die Korrektur von erheblicher Bedeutung ist.» ([BGE 108 Ib 227 E. 1b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-108-IB-227_1982-01-29.html#consideration_1b); [BVGer A-1709/2006 vom 28.10.2008 E. 1.5](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-1709-2006_2008-10-28.pdf)).
 
 Die Rechtsmittelinstanz soll nicht jedes untergeordnete Detail aufgreifen, um die Rechtsposition der Rechtsuchenden zu schmälern. Eine Verböserung rechtfertigt sich primär dann, wenn ein stossender Widerspruch zum materiellen Recht vorliegt und das öffentliche Interesse an der richtigen Rechtsanwendung das Vertrauen der Partei in den Bestand der Verfügung klar überwiegt.
+
+Ob dieses Zurückhaltungsgebot auch im verwaltungsinternen Einspracheverfahren gilt, hat das Bundesgericht nicht entschieden. Im Urteil [BGer 9C_62/2026 vom 16.11.2026 E. 4.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html) wandte eine Mehrwertsteuergruppe ein, die blosse Verletzung von Bundesrecht genüge für eine *reformatio in peius* im Einspracheverfahren nicht, die Verfügung müsse darüber hinaus offensichtlich unrichtig sein. Das Bundesgericht ging darauf nicht weiter ein, weil die angerufenen Urteile entweder die reformatio in peius im Verwaltungsgerichtsverfahren statt im Einspracheverfahren betrafen oder sich auf gänzlich andere Rechtsgebiete (Sozialversicherungsrecht) bezogen.
 
 #### 3. Massgeblichkeit des Urteilsdispositivs (Abgrenzung zur Begründungsänderung)
 
@@ -184,6 +195,7 @@ Die nachfolgende Tabelle vergleicht typische Konstellationen aus der Gerichts- u
 
 | Fallkonstellation / Lebenssachverhalt | Prozessuales Vorgehen der Behörde | Rechtliche Würdigung | Massgebender Entscheid |
 |---|---|---|---|
+| **Mehrwertsteuer-Einsprache (ESTV)**: ESTV erhöht Nachbelastung im Einspracheverfahren von Fr. 546'172.- auf Fr. 797'751.- wegen Verletzung von Art. 30 Abs. 1 MWSTG | Erhöhung gestützt auf Bundesrechtsverletzung; Einsprecherin rügt materielle Rechtswidrigkeit und verlangt zusätzlich «offensichtliche Unrichtigkeit» | **Voraussetzungen von Art. 62 Abs. 2 VwVG erfüllt.** Verletzung von Bundesrecht (nicht blosse Ermessensausübung); Anwendbarkeit von Art. 62 Abs. 2 VwVG im Einspracheverfahren offengelassen; auf den Einwand der offensichtlichen Unrichtigkeit nicht weiter eingegangen, da die angerufenen Urteile das Verwaltungsgerichtsverfahren bzw. das Sozialversicherungsrecht betrafen | [BGer 9C_62/2026 vom 16.11.2026 E. 4.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html) |
 | **Luftfrachtkartell (WEKO)**: Sanktion von CHF 1'688'825.- auf CHF 1'393'280.- herabgesetzt; Vorinstanz verschärft jedoch Dauer und Erschwerungszuschlag in den Erwägungen | Reduktion im Urteilsdispositiv trotz verschärfter Zwischenberechnung | **Keine reformatio in peius.** Massgeblich ist einzig das Dispositiv; Verschärfungen in den Erwägungen begründen keine Verböserung | [BGer 2C_75/2023 E. 11.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-75-2023_2025-02-19.html#consideration_11.4) |
 | **Pferdelärm / Enteignung**: Vorinstanz verneint Enteignungsanspruch aus Immissionen; im Rechtsmittelverfahren wird zusätzlich direkter Überflug geltend gemacht | Gericht tritt auf neue Rüge wegen Verspätung nicht ein | **Bundesrechtswidrig.** Begründung bindet nicht (Art. 62 Abs. 4); rechtliche Herleitung schränkt Streitgegenstand nicht ein | [BGE 136 II 165 E. 5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-136-II-165_2010.html#consideration_5.2) |
 | **Kassatorische Rückweisung IV**: Beschwerde gegen Viertelsrente; Gericht will Verfügung aufheben und zur Abklärung an IV-Stelle zurückweisen | Rückweisung ohne vorgängigen Hinweis auf Rückzugsmöglichkeit | **Gehörsverletzung.** Gefährdung des Besitzstands verlangt zwingend Hinweis auf Beschwerderückzug | [BGE 137 V 314 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-137-V-314_2011.html#consideration_3.2) |

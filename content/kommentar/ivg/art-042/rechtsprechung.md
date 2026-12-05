@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 42 IVG"
 weight: 99
 date: 2026-08-17
-lastmod: 2026-11-13
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 42 IVG — Hilflosenentschädigung, Hilflosigkeitsgrade, sechs alltägliche Lebensverrichtungen, Wartejahr, lebenspraktische Begleitung, Beweiswert von Abklärungsberichten und Leistungsausschluss bei Eingliederungsinstitutionen."
 tags: ["Rechtsprechung", "IVG", "Hilflosenentschädigung", "Hilflosigkeit", "Lebenspraktische Begleitung", "Wartejahr"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung von BGer 9C_308/2025 vom 03.12.2026 gegen den Volltext: Sachverhalt, Pinpoints, Fünferbesetzung und Ergebnis bestätigt. Korrigiert: Vorinstanz hiess teilweise gut (HE leicht ab 1.5.2023); Zuordnung zum IV-Rundschreiben Nr. 443 präzisiert; nächtliche Kontrollen ohne die nicht so entschiedene Bedingung «funktionstüchtiges Alarmsystem»; E. 5.2/7.5 als Willkür der Abweichung wiedergegeben. Volltext (frz.) via entscheidsuche geprüft; Link von opencaselaw auf entscheidsuche.ch umgestellt (HTML ohne Erwägungsanker)."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 9C_308/2025 vom 5. November 2026 (5er-Besetzung, publiziert am 03.12.2026) in Abschnitt II: Abgrenzung von Pflege und ständiger persönlicher Überwachung bei minderjährigen Typ-1-Diabetikern; Volltext und Erwägungen via relevancy.bger.ch geprüft (entscheidsuche.ch ohne Treffer, Link auf opencaselaw)."
   - date: 2026-11-13
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -76,6 +84,11 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Abgrenzung von Pflege und ständiger persönlicher Überwachung bei minderjährigen Typ-1-Diabetikern
+* **Entscheid**: [BGer 9C_308/2025 vom 5. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-308-2025_2026-11-05.html) (Urteil der III. öffentlich-rechtlichen Abteilung in Fünferbesetzung, publiziert am 3. Dezember 2026)
+* **Sachverhalt**: Für ein bei der Haushaltsabklärung zweijähriges Kind (2 Jahre und 4 Monate) mit Typ-1-Diabetes ermittelte die IV-Abklärungsperson einen täglichen Pflegebedarf von durchschnittlich 1 Stunde 46 Minuten (Blutzuckerkontrollen, Katheter-, Kabel- und Sensorwechsel, Krisenkorrekturen, App-Verwaltung) sowie 2 Minuten pro Tag für Arztbegleitung, verneinte aber eine über das altersübliche Mass hinausgehende Überwachungsbedürftigkeit sowie Hilfsbedürftigkeit bei den alltäglichen Lebensverrichtungen. Die IV-Stelle wies das Gesuch um Hilflosenentschädigung ab; das Kantonsgericht Neuenburg hiess die Beschwerde teilweise gut und sprach ab 1. Mai 2023 eine Hilflosenentschädigung leichten Grades wegen dauernder persönlicher Überwachung zu. Auf Beschwerde des BSV hob das Bundesgericht das kantonale Urteil auf und bestätigte die ablehnende Verfügung.
+* **Kernaussage**: Die dauernde persönliche Überwachung nach Art. 37 Abs. 3 lit. b und Abs. 4 IVV darf weder mit der Dritthilfe bei alltäglichen Lebensverrichtungen noch mit dem zeitlichen Mehraufwand für Behandlungen und Grundpflege vermengt werden (E. 5.1). Blutzuckerkontrollen und die daraufhin zu treffenden Massnahmen (einschliesslich Nährwertberechnungen, Abwägen von Lebensmitteln und Krisenkorrekturen) sind gestützt auf das IV-Rundschreiben Nr. 443 vom 31. Juli 2024 Pflege; sie und die von der Abklärung ebenfalls als Pflege erfassten Katheter-, Sensor- und Kabelwechsel sowie die Verwaltung der Kontroll-App dürfen nicht doppelt als persönliche Überwachung oder indirekte Hilfe beim Essen angerechnet werden (E. 7.2–7.4). Krankheitsinhärente medizinische Gegebenheiten (Zeit ausserhalb des Zielbereichs, Risiko von Hypo-/Hyperglykämien), nicht direkt am Kind ausgeübte logistische Vorkehren (Medikamentenbeschaffung/-lagerung, Gerätewartung, Schulung der Eltern und Betreuungspersonen) sowie mehrmals wöchentliche nächtliche Kontrollen begründen für sich keine dauernde persönliche Überwachung (E. 7.1, 7.3–7.4). Mangels offensichtlicher Fehler war vom Abklärungsbericht nach Art. 69 Abs. 2 IVV nicht abzuweichen; die Abweichung der Vorinstanz war willkürlich (E. 5.2, 7.5); ein Verstoss gegen Art. 8 BV, die KRK oder die BRK liegt nicht vor (E. 8).
 
 ### Überwachungsbedarf und Intensivpflegezuschlag bei Kleinkindern mit schwerem Autismus
 * **Entscheid**: [BGer 9C_289/2026 vom 14. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_289_2026#e-4-1) (Urteil der III. öffentlich-rechtlichen Abteilung)

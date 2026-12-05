@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 28 IVG"
 weight: 99
 date: 2026-06-07
-lastmod: 2026-11-20
+lastmod: 2026-12-05
 description: "Übersicht der Entscheide zu Art. 28 IVG — Rentenanspruch bei Invalidität"
 tags: ["Rechtsprechung", "IVG", "Rentenanspruch", "Invalidität"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung des Eintrags zu BGer 9C_150/2026 (Antigravity, 03.12.2026) am Volltext via entscheidsuche: Sachverhalt präzisiert (Betriebspraktikum nicht bei den EPI; Bericht vom 3.7.2023 hielt nur noch 50 % in angepasster Stelle in wohlwollendem Umfeld für realistisch; Verfügung: Rente bei IV-Grad 53 %), unbelegtes «behandelnder Arzt» durch Arztbericht vom 29.6.2021 (Prognose «très favorable») ersetzt, Rentenbeginn nach Art. 29 Abs. 3 IVG (E. 4.3) ergänzt; Link auf entscheidsuche.ch umgestellt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 9C_150/2026 vom 16.11.2026 E. 2.3 und 4.1–4.3 zum Grundsatz «Eingliederung vor Rente» (Art. 28 Abs. 1 lit. a IVG) und zur prospektiven Prüfung der Eingliederungsfähigkeit; Belege anhand des Urteilsvolltexts geprüft (entscheidsuche.ch HTTP 502, Link auf opencaselaw)."
   - date: 2026-11-20
     by: "Antigravity (Commentary Editor)"
     model: "gemini-3.8-flash"
@@ -77,6 +85,13 @@ revisions:
 
 ## Neuere Entscheide
 
+### BGer 9C_150/2026 vom 16.11.2026, E. 2.3 und 4.1–4.3
+- **Thema**: Grundsatz «Eingliederung vor Rente» und prospektive Beurteilung der Eingliederungsfähigkeit
+- **Sachverhalt**: Eine 1971 geborene schulergänzende Betreuerin meldete sich im Juni 2021 wegen einer Depression und Lumbalgien bei der IV an. Nach von Hospice général und kantonalem Arbeitsamt (OCE) eingerichteten Massnahmen, einem Evaluationspraktikum bei den EPI und einem anschliessenden Betriebspraktikum (Bericht der EPI vom 3. Juli 2023: Wiedereingliederung in den Wirtschaftskreislauf nicht denkbar, realistisch einzig eine 50-%-Stelle in angepasster Tätigkeit und wohlwollendem Umfeld) übernahm die IV-Stelle Genf vom 16. Oktober 2023 bis 21. Januar 2024 eine berufliche Orientierungsmassnahme bei den EPI. Nach dem negativen Abschlussbericht (MOP vom 27. Mai 2024) sprach sie mit Verfügung vom 3. Februar 2025 eine Invalidenrente (IV-Grad 53 %) ab dem 1. Januar 2024 zu. Die Cour de justice des Kantons Genf sprach der Versicherten demgegenüber rückwirkend eine halbe Rente ab dem 1. Dezember 2021 und eine ganze Rente ab dem 1. Oktober 2023 zu, da die 50-%-Restarbeitsfähigkeit seit dem EPI-Bericht vom 3. Juli 2023 auf dem ersten Arbeitsmarkt nicht mehr verwertbar gewesen sei. Das Bundesgericht hiess die Beschwerde der IV-Stelle gut und setzte den Beginn der ganzen Rente auf den 1. Januar 2024 fest.
+- **Kernaussage**: Nach dem Grundsatz «Eingliederung vor Rente» (Art. 28 Abs. 1 lit. a IVG; seit 1. Januar 2022 zudem Art. 28 Abs. 1bis IVG) kann der Rentenanspruch grundsätzlich erst nach Abschluss der Eingliederungsmassnahmen entstehen, selbst wenn diese nur teilweise erfolgreich waren oder gescheitert sind; eine rückwirkende Rentenzusprache kommt nur in Betracht, wenn Abklärungsmassnahmen zur Prüfung der Eingliederungsfähigkeit aufzeigen, dass diese fehlt (E. 2.3). Die Eingliederungsfähigkeit ist prospektiv im massgebenden Zeitpunkt anhand der verfügbaren Aktenlage zu beurteilen und darf nicht nachträglich (*a posteriori*) allein aus dem Ergebnis der Massnahme rekonstruiert werden (E. 4.2). Die Vorinstanz verletzte Art. 28 Abs. 1 lit. a IVG, indem sie der Versicherten eine Rente vor Abschluss der bis zum 21. Januar 2024 durchgeführten beruflichen Orientierungsmassnahme zusprach, ohne die Eingliederungsfähigkeit für die Zeiträume vom 1. Dezember 2021 bis 2. Juli 2023 sowie vom 3. Juli 2023 bis 21. Januar 2024 zu prüfen, und sich dabei ohne Begründung ausschliesslich auf einen im Auftrag von Hospice général und OCE erstellten Bericht stützte, obwohl der Arzt die Prognose zur Arbeitsfähigkeit als «très favorable» bezeichnet hatte und der RAD-Bericht vom 3. April 2023 sowie der MOP-Bericht vom 27. Mai 2024 auf eine Eingliederungsfähigkeit vor Oktober 2023 hinwiesen (E. 4.1–4.2). Der Rentenanspruch entstand deshalb erst nach Abschluss der Massnahme, ab 1. Januar 2024 (Art. 29 Abs. 3 IVG; E. 4.3).
+- **Einschlägig für**: Abs. 1 lit. a und Abs. 1bis (Eingliederungsvorrang, prospektive Beurteilung der Eingliederungsfähigkeit), Rentenbeginn
+- **Link**: [BGer 9C_150/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-150-2026_2026-11-16.html)
+
 ### BGer 9C_364/2025 vom 21.10.2026, E. 4.3
 - **Thema**: Zwingende einjährige Wartefrist bei Neuanmeldung ausserhalb der Dreijahresfrist von Art. 29bis IVV
 - **Sachverhalt**: Einer Versicherten war von 2014 bis 2016 eine befristete ganze Invalidenrente zugesprochen worden (Aufhebung per 31.08.2016 bei wiederhergestellter voller Arbeitsfähigkeit). Nach Neuanmeldung im April 2018 trat laut Gutachten per 01.01.2020 eine erneute rentenbegründende Arbeitsunfähigkeit ein. Die Vorinstanz (NE) sprach der Versicherten eine halbe Rente rückwirkend bereits ab 01.01.2020 zu.
@@ -101,4 +116,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 20. November 2026*
+*Letzte Aktualisierung: 5. Dezember 2026*

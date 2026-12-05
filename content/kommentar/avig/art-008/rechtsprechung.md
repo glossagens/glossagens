@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 8 AVIG"
 weight: 99
 date: 2026-09-09
-lastmod: 2026-09-09
+lastmod: 2026-12-05
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu den Anspruchsvoraussetzungen nach Art. 8 AVIG"
 tags: ["Rechtsprechung", "AVIG", "Anspruchsvoraussetzungen", "Vermittlungsfähigkeit", "Beitragszeit", "Arbeitgeberähnliche Stellung"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Eintrag zu BGer 8C_446/2026 (Antigravity, 03.12.2026) gegen den Volltext via entscheidsuche geprüft (E. 3.2.2, 5.1–5.3, Dispositiv); Kernaussage zutreffend; Sachverhalt präzisiert (Zeugnis vom 27.05.2024 während des Klinikaufenthalts, Abänderung auf Ersuchen des Versicherten). Der Entscheid liegt auf entscheidsuche vor (entgegen der Angabe im Vermerk vom 03.12.2026): opencaselaw-Link durch entscheidsuche ersetzt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "BGer 8C_446/2026 vom 18. November 2026 (therapeutischer Arbeitsversuch, offensichtliche Vermittlungsunfähigkeit, Grenze der Vorleistungspflicht und Beweiswert nachträglich abgeänderter Arztzeugnisse) unter II. ergänzt; Belege gegen den Volltext von 8C_446/2026 geprüft, Verlinkung mangels Treffer auf entscheidsuche.ch über opencaselaw-Rückfall."
   - date: 2026-09-09
     by: "Glossagens Agent"
     model: "gemini-3.8-flash"
@@ -124,6 +132,14 @@ revisions:
 
 ## II. Weitere Bundesgerichts- und kantonale Entscheide
 
+### [BGer 8C_446/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-446-2026_2026-11-18.html) (18.11.2026)
+- **Thema**: **Therapeutischer Arbeitsversuch, Vorleistungspflicht bei IV-Anmeldung und Beweiswert nachträglich abgeänderter Arztzeugnisse**
+- **Kernaussage**: Ein therapeutischer Arbeitsversuch dient der Eruierung der Leistungs- und Belastungsfähigkeit und ist nicht mit einer aus objektiver Sicht gegebenen Arbeitsfähigkeit auf dem ersten Arbeitsmarkt gleichzusetzen (E. 5.1). Ist für einen Zeitraum ärztlich lediglich ein therapeutischer Arbeitsversuch von 20 bis 25 % möglich und sieht sich die versicherte Person selbst als arbeitsunfähig, liegt offensichtliche Vermittlungsunfähigkeit vor, sodass die Vorleistungspflicht der Arbeitslosenversicherung nach Art. 15 Abs. 2 AVIG i.V.m. Art. 15 Abs. 3 AVIV und Art. 70 Abs. 2 lit. b ATSG entfällt (E. 5.3). Ein ohne klinische Verbesserung oder neue medizinische Erkenntnis — auf Wunsch der versicherten Person zur nachträglichen Beeinflussung eines versicherungsrechtlichen Ergebnisses — abgeändertes Arztzeugnis verliert seine Funktion als objektives Beweismittel; ihm höhere Beweiskraft beizumessen als dem ersten Attest, ist willkürlich und verletzt Bundesrecht (E. 5.1–5.2).
+- **Sachverhalt**: Ein bei der IV angemeldeter Versicherter und nebenamtlicher Richter hatte nach krankheitsbedingter Beendigung seines Hauptarbeitsverhältnisses den Taggeldanspruch bei vorübergehender Arbeitsunfähigkeit (Art. 28 Abs. 1 und 2 AVIG) am 4. Juni 2024 ausgeschöpft. Der ihn während des stationären Klinikaufenthalts (9. April bis 29. Mai 2024) behandelnde Arzt attestierte mit Zeugnis vom 27. Mai 2024 volle Arbeitsunfähigkeit vom 9. April bis 16. Juni 2024 bei einem vom 20. Mai bis 16. Juni 2024 möglichen therapeutischen Arbeitsversuch zu 20 bis 25 % als nebenamtlicher Richter sowie einer Arbeitsfähigkeit von 20 % ab 17. Juni 2024. Nachdem die Arbeitslosenkasse am 26. Juni 2024 den Anspruch vom 5. bis 16. Juni 2024 verneint hatte, änderte der Arzt das Zeugnis auf Ersuchen des Versicherten am 12. August 2024 ohne neue medizinische Erkenntnis rückwirkend auf eine 20%ige Arbeitsfähigkeit ab 5. Juni 2024 ab. Das Bundesgericht hiess die Beschwerde der Arbeitslosenkasse gegen den Rückweisungsentscheid des Kantonsgerichts Basel-Landschaft gut und bestätigte den Einspracheentscheid.
+- **Einschlägig für**: Art. 8 Abs. 1 lit. f i.V.m. Art. 15 Abs. 2 AVIG, Art. 15 Abs. 3 AVIV und Art. 70 Abs. 2 lit. b ATSG
+
+---
+
 ### [BGer 8C_545/2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-545-2021_2022-05-04.html) (04.05.2022)
 - **Thema**: **Erlöschen des Anspruchs nach Art. 8 Abs. 1 lit. d AVIG bei AHV-Rentenvorbezug**
 - **Kernaussage**: Der Vorbezug einer AHV-Altersrente nach Art. 40 Abs. 1 AHVG führt zum sofortigen Erlöschen des Anspruchs auf Arbeitslosenentschädigung. Eine angebliche mündliche Falschauskunft eines Kassenmitarbeiters begründet mangels schriftlicher Bestätigung keinen Vertrauensschutz nach Art. 9 BV; die unterlassene Protokollierung führt nicht zur Beweislastumkehr.
@@ -184,4 +200,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-09*
+*Letzte Aktualisierung: 2026-12-05*

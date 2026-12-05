@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 29 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-02
-description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch und unentgeltliche Rechtspflege."
+lastmod: 2026-12-05
+description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch und unentgeltliche Rechtspflege."
 tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "überspitzter Formalismus", "Wiedererwägung", "unentgeltliche Rechtspflege", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Aufnahme von BGer 1C_165/2026 vom 9. November 2026 in Abschnitt II (Weitere Entscheide): Nichteintreten auf eine Aufsichtsbeschwerde (TG) bei blossem Verweis auf ein abgeschriebenes Verfahren, keine Umdeutung in ein Fristwiederherstellungsgesuch, Krankheit als Wiederherstellungsgrund. Volltext via entscheidsuche (fetch_document) gelesen; Kernaussagen und Pinpoints (E. 4.1, 4.3, 4.4.1–4.4.3, 4.5) sowie Dispositiv gegen den Volltext geprüft; Link auf entscheidsuche.ch ohne Anker (im HTML keine Erwägungsanker)."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -259,6 +263,14 @@ revisions:
 - **Kernaussage**: Eine formelle Rechtsverweigerung nach Art. 29 Abs. 1 BV liegt auch vor, wenn einzelne Anträge oder Teile davon nicht behandelt werden (E. 4.1). Heisst das Verwaltungsgericht eine Beschwerde gegen eine Haftverlängerung (Ausschaffungshaft) gut, übergeht aber die erstinstanzlichen Entschädigungsfolgen vor dem Zwangsmassnahmengericht mit dem Argument, der Betroffene habe nur das «Urteil» und nicht die «Verfügung» über die (nach § 16 Abs. 4 VRG/ZH rückerstattungspflichtige) unentgeltliche Rechtsverbeiständung angefochten, handelt es überspitzt formalistisch (E. 4.6–4.8): Die Zusprechung einer Parteientschädigung (§ 17 Abs. 2 VRG/ZH) hängt untrennbar vom Verfahrensausgang ab und macht die unentgeltliche Rechtsverbeiständung im entsprechenden Umfang nachträglich gegenstandslos; das Rechtsbegehren «Alles unter Kosten- und Entschädigungsfolgen zzgl. MwSt. zulasten des Beschwerdegegners» erfasst nach Treu und Glauben auch die erstinstanzlichen Entschädigungsfolgen (E. 4.7). Die Nichtbehandlung dieses Antrags verletzt Art. 29 Abs. 1 BV und — soweit eine Begründung dazu fehlt — zugleich Art. 29 Abs. 2 BV (E. 4.8).
 - **Einschlägig für**: Art. 29 Abs. 1 BV; Art. 29 Abs. 2 BV; überspitzter Formalismus; formelle Rechtsverweigerung; Begründungspflicht; Auslegung von Rechtsbegehren nach Treu und Glauben; erstinstanzliche Parteientschädigung; unentgeltliche Rechtsverbeiständung; Ausschaffungshaft
 - **Relevante Erwägungen**: E. 4.1–4.3 und E. 4.5–4.8
+
+---
+
+#### [BGer 1C_165/2026 vom 9. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-165-2026_2026-11-09.html)
+- **Thema**: Nichteintreten auf eine Aufsichtsbeschwerde wegen fehlender Begründung und Kostenvorschuss; Umdeutung von Laieneingaben; Krankheit als Fristwiederherstellungsgrund (Kanton Thurgau)
+- **Kernaussage**: Stützt sich ein Nichteintretensentscheid auf kantonales Verfahrensrecht, prüft das Bundesgericht dessen Anwendung nur auf Willkür, frei hingegen die Einhaltung spezifischer Verfahrensgarantien wie des Verbots des überspitzten Formalismus (E. 4.1). Es ist weder willkürlich noch überspitzt formalistisch, den blossen Verweis auf ein bereits rechtskräftig abgeschriebenes Verfahren nicht als Begründung nach § 45 Abs. 1 VRG/TG genügen zu lassen, wenn der Eingabe weder die frühere Beschwerdeschrift noch andere als Begründung interpretierbare Dokumente beiliegen (E. 4.3). Bezieht sich ein Schreiben einer nicht anwaltlich vertretenen Partei ausdrücklich nur auf die Kostenvorschussfrist, drängt sich keine Umdeutung in ein Gesuch um Wiederherstellung der Begründungsfrist auf (E. 4.4.1). Krankheit ist nur dann ein Wiederherstellungsgrund, wenn sie jegliches auf die Fristwahrung gerichtetes Handeln, etwa den Beizug einer (Ersatz-)Vertretung, verunmöglicht; die blosse Bestätigung einer Krankheit oder Arbeitsunfähigkeit genügt nicht, und bei länger bestehender Erkrankung ist sich frühzeitig zu organisieren (E. 4.4.2 f.). Beschwerde abgewiesen, keine Gerichtskosten.
+- **Einschlägig für**: Art. 29 Abs. 1 BV; formelle Rechtsverweigerung; überspitzter Formalismus; Begründungspflicht des Rechtsmittels; Auslegung von Laieneingaben nach Treu und Glauben; Fristwiederherstellung wegen Krankheit; Arztzeugnis
+- **Relevante Erwägungen**: E. 4.1, E. 4.3, E. 4.4.1–4.4.3 und E. 4.5
 
 ---
 

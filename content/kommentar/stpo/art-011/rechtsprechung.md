@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 11 StPO"
 weight: 99
 date: 2026-05-24
-lastmod: 2026-11-18
+lastmod: 2026-12-05
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 11 StPO (ne bis in idem): Leitentscheide des Bundesgerichts und kantonale Urteile zu Tat- und Täteridentität, zur Praxiswende bei der Sperrwirkung von Teileinstellungen (BGE 144 IV 362 vs. BGE 148 IV 124) und zur impliziten Teileinstellung."
 tags: ["Rechtsprechung", "StPO", "ne bis in idem", "Doppelbestrafungsverbot", "Sperrwirkung", "Tatidentität", "Lebenssachverhalt", "Teileinstellung", "Rechtskraft"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Einarbeitung von BGer 7B_882/2026 (Revision Antigravity vom 2026-12-03) gegen Volltext geprüft (entscheidsuche.ch, HTML ohne Erwägungsanker); opencaselaw-Links durch entscheidsuche-Link ersetzt; Sachverhalt und Kernaussage E. 3.4–3.5 bestätigt; Behördenangaben präzisiert."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Urteil BGer 7B_882/2026 vom 19. Oktober 2026 (E. 3.2–3.5) unter II. Weitere Entscheide ergänzt; Sachverhalt und Kernaussage gegen den wörtlichen Volltext geprüft (D.1), Verlinkung via opencaselaw-Rückfall (entscheidsuche.ch ohne Treffer)."
   - date: 2026-11-18
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -129,6 +137,14 @@ revisions:
 - **Thema**: Disziplinarverfahren sperrt ordentliches Strafverfahren nicht
 - **Sachverhalt**: Gegen einen Berufsangehörigen wurde ein berufsrechtliches Disziplinarverfahren durchgeführt und abgeschlossen. Im parallel geführten Strafverfahren machte die Verteidigung ein Verfolgungshindernis nach Art. 11 StPO geltend.
 - **Kernaussage**: Das Bundesgericht bekräftigt seine ständige Rechtsprechung: Disziplinarverfahren und ordentliche Strafverfahren verfolgen grundlegend unterschiedliche Zwecke und Schutzgüter. Ein rechtskräftiger Disziplinarentscheid hindert die Strafverfolgungsbehörden nicht an der Anklageerhebung; der Grundsatz *ne bis in idem* wird durch ein Disziplinarverfahren nicht berührt.
+
+---
+
+### [BGer 7B_882/2026 vom 19. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html) — E. 3.2–3.5
+
+- **Thema**: Sperrwirkung einer rechtskräftigen Nichtanhandnahmeverfügung und Tatidentität bei erneuter Strafanzeige
+- **Sachverhalt**: Ein Geschädigter erstattete am 2. November 2024 gegen einen Notar Strafanzeige wegen Betrugs, Urkundenfälschung und Veruntreuung, nachdem die Staatsanwaltschaft bereits am 1. April 2022 im Verfahren MPG 21 399 eine rechtskräftige Nichtanhandnahmeverfügung erlassen hatte (damalige Würdigung der Verwendung des Notariatssiegels als straflose Vorbereitungshandlung zum Betrug). Die Staatsanwaltschaft des Kantons Wallis verfügte am 15. Oktober 2025 erneut die Nichtanhandnahme, was das Kantonsgericht Wallis bestätigte. Vor Bundesgericht machten die Beschwerdeführer geltend, keines der mit der neuen Strafanzeige eingereichten Dokumente stimme mit jenen aus dem früheren Verfahren überein.
+- **Kernaussage**: Das Bundesgericht weist die Beschwerde ab, soweit es darauf eintritt. Eine rechtskräftige Einstellungs- oder Nichtanhandnahmeverfügung kommt einem freisprechenden Entscheid gleich (Art. 320 Abs. 4 i.V.m. Art. 310 Abs. 2 StPO) und begründet — vorbehältlich einer Wiederaufnahme nach Art. 11 Abs. 2 StPO — das in jedem Verfahrensstadium von Amtes wegen zu beachtende Verfahrenshindernis von *ne bis in idem*, das bei erneuter Strafanzeige in derselben Sache zur Nichtanhandnahme nach Art. 310 Abs. 1 lit. b StPO führt (E. 3.4). Tatidentität liegt vor, wenn den Strafverfahren identische oder im Wesentlichen gleiche Tatsachen zugrunde liegen; auf die rechtliche Qualifikation kommt es nicht an (E. 3.4). Da die Vorinstanz festgestellt hatte, die früheren und die neu eingereichten Dokumente entsprächen einander und es liege derselbe Sachverhalt zugrunde, und die Beschwerdeführer diese Sachverhaltsfeststellung nicht als willkürlich auswiesen, blieb es beim Schluss auf Tat- und Personenidentität (E. 3.5).
 
 ---
 

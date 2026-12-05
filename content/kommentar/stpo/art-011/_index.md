@@ -2,10 +2,18 @@
 title: "Art. 11 StPO — Verbot der doppelten Strafverfolgung"
 weight: 11
 date: 2026-05-09
-lastmod: 2026-11-18
+lastmod: 2026-12-05
 description: "Praxiskommentar zu Art. 11 StPO (ne bis in idem): Tat- und Täteridentität, Lebenssachverhaltsbegriff, die Relativierung von BGE 144 IV 362 durch BGE 148 IV 124 bei Teileinstellungen, Rechtsmittelrisiken bei impliziter Teileinstellung, Wiederaufnahme und transnationales ne bis in idem."
 tags: ["StPO", "ne bis in idem", "Doppelbestrafungsverbot", "Sperrwirkung", "Teileinstellung", "Lebenssachverhalt", "Tatidentität", "Strafbefehl", "Rechtskraft", "Wiederaufnahme"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Einarbeitung von BGer 7B_882/2026 (Revision Antigravity vom 2026-12-03) gegen Volltext geprüft (entscheidsuche.ch, HTML ohne Erwägungsanker); opencaselaw-Links durch entscheidsuche-Link ersetzt; Aussagen zu E. 3.2–3.5 bestätigt; korrigiert: Anzeige 2024 nicht «erneut» durch denselben Geschädigten (offen), Deliktsvorwurf gemäss Sachverhalt («Verdacht auf Betrug, Urkundenfälschung, Veruntreuung etc.»), Präzisierung der Tabellenzeile «Erfasste Entscheide»."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Urteil BGer 7B_882/2026 vom 19. Oktober 2026 (E. 3.2–3.5) zur Sperrwirkung rechtskräftiger Nichtanhandnahmeverfügungen (Art. 310 Abs. 1 lit. b und Abs. 2 i.V.m. Art. 320 Abs. 4 StPO), zum Vorbehalt der Wiederaufnahme (Art. 11 Abs. 2 StPO) und zur Tatidentität bei erneuter Strafanzeige eingearbeitet; Belege gegen den wörtlichen Volltext geprüft (D.1), Verlinkung via opencaselaw-Rückfall (entscheidsuche.ch ohne Treffer)."
   - date: 2026-11-18
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -27,7 +35,7 @@ revisions:
 | Element | Gesetzliche Ausgestaltung | Praktische Konsequenz |
 |---|---|---|
 | **Abs. 1: Grundsatz** | Verbot der erneuten Verfolgung nach rechtskräftiger Verurteilung oder Freispruch in der Schweiz wegen der «gleichen Straftat» | Begründet ein von Amtes wegen zu beachtendes negatives Prozesshindernis (*ne bis in idem* / Strafklageverbrauch) |
-| **Erfasste Entscheide** | Gerichtsurteile, rechtskräftige Strafbefehle (Art. 354 Abs. 3 StPO) und rechtskräftige Einstellungsverfügungen (Art. 320 Abs. 4 StPO) | Materielle Sperrwirkung erfasst die Tat unter jedem rechtlichen Gesichtspunkt; Nichtanhandnahme (Art. 310 StPO) entfaltet nur reduzierte Bindung |
+| **Erfasste Entscheide** | Gerichtsurteile, rechtskräftige Strafbefehle (Art. 354 Abs. 3 StPO) und rechtskräftige Einstellungsverfügungen (Art. 320 Abs. 4 StPO) sowie rechtskräftige Nichtanhandnahmeverfügungen (Art. 310 Abs. 2 i.V.m. Art. 320 Abs. 4 StPO) | Materielle Sperrwirkung erfasst die Tat unter jedem rechtlichen Gesichtspunkt; Nichtanhandnahme kommt einem Freispruch gleich, unterliegt aber geringeren Anforderungen an die Wiederaufnahme |
 | **Massgeblicher Tatbegriff** | Historischer Lebenssachverhalt («einfache Identität» nach *Zolotukhin*-Doktrin); rechtliche Qualifikation und Konkurrenzen irrelevant | Identische oder im Wesentlichen gleiche Tatsachen; schliesst Nachklagen unter neuem rechtlichem Titel aus |
 | **Sperrwirkung bei Teileinstellungen** | Relativierung von BGE 144 IV 362 durch BGE 148 IV 124: Sperre gilt nur für konkret eingestellte Tatsachen, nicht für gleichzeitig angeklagte Vorwürfe | Keine «Sperrwirkungs-Falle» mehr für die Anklage; Schutz der Parteirechte der Privatklägerschaft durch deklaratorische Teileinstellung |
 | **Abs. 2: Ausnahmen** | Vorbehalt der Wiederaufnahme (Art. 323 StPO) und der Revision (Art. 410 ff. StPO) | Durchbrechung der materiellen Rechtskraft nur bei echten Noven oder Revisionsgründen; keine Durchbrechung bei Gesetzesänderungen |
@@ -74,7 +82,7 @@ Als Sachentscheide im Sinne von Art. 11 Abs. 1 StPO gelten:
 #### 2. Abgrenzung: Nichtanhandnahme und formelle Einstellungsgründe
 
 Keine unbeschränkte materielle Sperrwirkung entfalten Akte, die nicht auf einer materiellen Sachprüfung beruhen:
-- **Nichtanhandnahmeverfügung (Art. 310 StPO)**: Sie schliesst das Verfahren vor Eröffnung einer Untersuchung ab. Zwar verweist Art. 310 Abs. 2 StPO auf die Wiederaufnahme nach Art. 323 StPO, an die Wiederaufnahme nach einer Nichtanhandnahme sind jedoch deutlich **geringere Anforderungen** zu stellen als nach einer förmlichen Einstellung ([BGE 141 IV 194 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-194_2015.html#consideration_2.3)).
+- **Nichtanhandnahmeverfügung (Art. 310 StPO)**: Sie schliesst das Verfahren vor Eröffnung einer Untersuchung ab. Zwar verweist Art. 310 Abs. 2 StPO auf die Wiederaufnahme nach Art. 323 StPO, an die Wiederaufnahme nach einer Nichtanhandnahme sind jedoch deutlich **geringere Anforderungen** zu stellen als nach einer förmlichen Einstellung ([BGE 141 IV 194 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-194_2015.html#consideration_2.3)). Solange keine Wiederaufnahme nach Art. 11 Abs. 2 StPO erfolgt, kommt eine rechtskräftige Nichtanhandnahmeverfügung jedoch einem freisprechenden Entscheid gleich (Art. 320 Abs. 4 i.V.m. Art. 310 Abs. 2 StPO); sie begründet das in jedem Verfahrensstadium von Amtes wegen zu beachtende Verfahrenshindernis von *ne bis in idem* und führt bei einer erneuten Strafanzeige in derselben Sache zur Nichtanhandnahme nach Art. 310 Abs. 1 lit. b StPO ([BGer 7B_882/2026 vom 19. Oktober 2026, E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)).
 - **Formelle Verfahrenshindernisse (Art. 319 Abs. 1 lit. d StPO)**: Eine Einstellung wegen örtlicher oder sachlicher Unzuständigkeit beurteilt die Strafbarkeit der Tat nicht und hindert die zuständige Behörde nicht an der Verfolgung. Dagegen begründen Einstellungen wegen definitiv fehlender Prozessvoraussetzungen (wie Verjährung oder fehlender Strafantrag) ein definitives Verfolgungshindernis.
 
 #### 3. Zweiseitige Grenzkasuistik: Eintritt der Sperrwirkung
@@ -129,6 +137,9 @@ Am 12. März 2016 kam es vor einem Kebab-Stand in Schaffhausen zu einer tätlich
 
 **Trennbare Lebensvorgänge (Tatidentität verneint): Der Zürcher Messerangriff auf die Gruppe**  
 In Zürich griff eine Tätergruppe um den Beschuldigten vier Brasilianer auf offener Strasse an. Im Verlauf des Angriffs wurde eines der Opfer durch Messerstiche tödlich verletzt. Die Staatsanwaltschaft stellte das Verfahren gegen den Beschuldigten hinsichtlich einer eventualvorsätzlichen Tötung am 27. Mai 2013 ein, klagte ihn jedoch drei Jahre später wegen Angriffs (Art. 134 StGB) an, da er sich an den Schlägen gegen die gesamte Gruppe beteiligt hatte. Der Beschuldigte berief sich auf Art. 11 StPO. Das Bundesgericht verwarf die Rüge: Dem Angriff auf die vierköpfige Gruppe einerseits und der Tötungshandlung an dem einzelnen Opfer andererseits lagen zwei trennbare Lebenssachverhalte zugrunde. Die Einstellung bezüglich der Tötung bezog sich nur auf den individuellen Tötungsakt, nicht auf den kollektiven Angriff auf die Gruppe ([BGer 6B_56/2020 vom 16. Juni 2020, E. 1.5.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-56-2020_2020-06-16.html)).
+
+**Erneute Strafanzeige nach Nichtanhandnahme (Tatidentität bejaht): Der Walliser Notarsfall**  
+Die Staatsanwaltschaft erliess am 1. April 2022 eine rechtskräftige Nichtanhandnahmeverfügung betreffend einen Notar, der sein Notariatssiegel auf Dokumenten verwendet hatte; sie qualifizierte dies als straflose Vorbereitungshandlungen zum Betrug (Art. 146 StGB), die allenfalls disziplinarisch zu ahnden seien. Am 2. November 2024 erstattete ein Geschädigter Strafanzeige gegen den Notar wegen Verdachts auf Betrug, Urkundenfälschung, Veruntreuung etc., weil dieser mit notariellen Urkunden bei einer Täuschung mitgewirkt habe. Die Staatsanwaltschaft des Kantons Wallis verfügte erneut die Nichtanhandnahme, was das Kantonsgericht Wallis bestätigte. Vor Bundesgericht machten die Beschwerdeführer geltend, der neu angezeigte Sachverhalt erfülle auch die Tatbestandselemente der Urkundenfälschung im Amt bzw. Falschbeurkundung, und keines der neu eingereichten Dokumente stimme mit jenen aus dem Vorverfahren überein. Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat: Tatidentität liegt vor, wenn den Strafverfahren identische oder im Wesentlichen gleiche Tatsachen zugrunde liegen; auf deren rechtliche Qualifikation kommt es nicht an. Da die Vorinstanz festgestellt hatte, die früheren und die neu eingereichten Dokumente entsprächen einander und es liege derselbe Sachverhalt zugrunde, und die Beschwerdeführer diese Feststellung nicht als willkürlich auswiesen, blieb es beim Schluss auf Tat- und Personenidentität sowie beim Verfahrenshindernis nach Art. 11 Abs. 1 i.V.m. Art. 310 Abs. 1 lit. b StPO, vorbehältlich einer Wiederaufnahme nach Art. 11 Abs. 2 StPO ([BGer 7B_882/2026 vom 19. Oktober 2026, E. 3.2–3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)).
 
 > **Leitsatz.** Massgebend für das Doppelbestrafungsverbot ist der tatsächliche Lebenssachverhalt in seiner Gesamtheit. Ist über einen Vorfall rechtskräftig entschieden worden, schliesst Art. 11 StPO jede Nachklage unter einem anderen Straftatbestand aus, ungeachtet dessen, ob die Delikte in echter oder unechter Konkurrenz zueinander stehen.
 
@@ -254,6 +265,7 @@ Im internationalen Verhältnis gilt das Verbot der doppelten Strafverfolgung nur
 | Nach rechtskräftiger Einstellung wegen Verjährung verlangt Opfer Wiederaufnahme gestützt auf verfassungsrechtliche Unverjährbarkeit | **Sperrwirkung bejaht**: Materielle Gesetzesänderungen begründen keine Wiederaufnahme nach Art. 323 StPO; Rechtskraft bleibt geschützt | [BGE 141 IV 93 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-93_2015.html#consideration_2.3) |
 | Verurteilung zu Busse wegen SVG-Widerhandlung und anschliessender administrativer Entzug des Führerausweises | **Sperrwirkung verneint**: Parallelität von Straf- und Verwaltungsverfahren hält vor Art. 11 StPO und EMRK stand | [BGE 137 I 363 E. 2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-137-I-363_2011.html#consideration_2.4) |
 | Ergänzende polizeiliche Ermittlungen zur Klärung, ob ein neuer Tatvorwurf bereits von einem früheren Strafbefehl erfasst wurde | **Sperrwirkung verneint**: Blosse Vorermittlungen zur Tatidentität stellen noch keine unzulässige Zweitverfolgung dar | [BGer 7B_1053/2024 E. 1.5](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1053-2024_2025-07-21.html) |
+| Erneute Strafanzeige (Betrug, Urkundenfälschung) gegen Notar nach rechtskräftiger Nichtanhandnahme wegen Verwendung des Notariatssiegels; Einwand neuer Dokumente | **Sperrwirkung bejaht**: Rechtskräftige Nichtanhandnahme (Art. 310 Abs. 2 i.V.m. Art. 320 Abs. 4 StPO) begründet *ne bis in idem* (vorbehältlich Wiederaufnahme nach Art. 11 Abs. 2 StPO); vorinstanzliche Feststellung desselben Sachverhalts nicht als willkürlich widerlegt | [BGer 7B_882/2026 E. 3.4 f.](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html) |
 
 ---
 

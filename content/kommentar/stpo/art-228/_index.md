@@ -2,10 +2,18 @@
 title: "Art. 228 StPO — Haftentlassungsgesuch"
 weight: 228
 date: "2026-08-30"
-lastmod: 2026-10-15
+lastmod: 2026-12-05
 description: "Kommentar zu Art. 228 StPO – Haftentlassungsgesuch: Jederzeitiges Antragsrecht der beschuldigten Person (Abs. 1), 3-tägige Weiterleitungsfrist der Staatsanwaltschaft (Abs. 2), 3-tägige Replikfrist der Verteidigung (Abs. 3), 5-tägige Entscheidfrist und mündliche Verhandlung vor dem ZMG (Abs. 4) sowie Gesuchssperre (Abs. 5)."
 tags: ["StPO", "Haftentlassungsgesuch", "Haftentlassung", "Untersuchungshaft", "Zwangsmassnahmengericht", "Replik", "Gesuchssperre", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung vom 03.12.2026 (BGer 7B_1440/2026, Rz. 5a) gegen den Volltext via entscheidsuche: Aussage zu E. 2.2 (Art. 228 Abs. 4, Art. 397 Abs. 1 StPO, Art. 95 BGG) zutreffend; Link auf entscheidsuche.ch umgestellt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "BGer 7B_1440/2026 vom 19. November 2026 (E. 2.2) zu Art. 228 Abs. 4 StPO und dem grundsätzlich schriftlichen Beschwerdeverfahren (Art. 397 Abs. 1 StPO) in Rz. 5a ergänzt; Belegprüfung gegen den Volltext von 7B_1440/2026 durchgeführt; Rückfall-Link auf opencaselaw verwendet (entscheidsuche.ch HTTP 502)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -43,6 +51,8 @@ revisions:
 
 **Rz. 5** **3. Verhandlung und Entscheid des ZMG (Abs. 4):** Das ZMG entscheidet innert **5 Tagen**. Der Beschuldigte hat Anspruch auf eine mündliche, nicht öffentliche Verhandlung, es sei denn, er verzichtet ausdrücklich darauf ([BGE 144 IV 383](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-383_2018.html) E. 1.3).
 
+**Rz. 5a** **Verhältnis zum Beschwerdeverfahren:** Während der beschuldigten Person bei einem Haftentlassungsgesuch gemäss Art. 228 Abs. 4 StPO ein Anspruch auf mündliche Anhörung vor dem ZMG zusteht, erfolgt das Beschwerdeverfahren gegen dessen Entscheid grundsätzlich schriftlich (Art. 397 Abs. 1 StPO). Macht die beschuldigte Person vor der Beschwerdeinstanz keine gewichtigen Gründe für die Notwendigkeit einer ausnahmsweise durchzuführenden mündlichen Verhandlung geltend, verletzt die Beschwerdeinstanz kein Recht im Sinne von Art. 95 BGG, indem sie die beschuldigte Person nicht persönlich in einer parteiöffentlichen Verhandlung anhört ([BGer 7B_1440/2026 vom 19. November 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1440-2026_2026-11-19.html) E. 2.2).
+
 ---
 
 ## Gesuchssperre bei unveränderter Sachlage (Abs. 5)
@@ -54,7 +64,7 @@ revisions:
 ## Kantonale Praxisfragen
 
 ### 1. Beschwerdeweg gegen abweisende Entscheide
-**Rz. 7** Weist das ZMG das Haftentlassungsgesuch ab, steht der verhafteten Person innert der gesetzlichen Frist von 3 Tagen die Beschwerde nach Art. 222 StPO an die kantonale Beschwerdeinstanz (Art. 20 StPO) offen ([SZ Kantonsgericht BEK 2024 96 vom 12. Juni 2024](https://entscheidsuche.ch/docs/SZ_Gerichte/SZ_KG_004_BEK-2024-96_2024-06-12.pdf)).
+**Rz. 7** Weist das ZMG das Haftentlassungsgesuch ab, steht der verhafteten Person innert der gesetzlichen Frist von 3 Tagen die Beschwerde nach Art. 222 StPO an die kantonale Beschwerdeinstanz (Art. 20 StPO) offen ([SZ Kantonsgericht BEK 2024 96 vom 12. Juni 2024](https://entscheidsuche.ch/docs/SZ_Gerichte/SZ_KG_004_BEK-2024-96_2024-06-12.pdf)); zur grundsätzlichen Schriftlichkeit des Beschwerdeverfahrens vgl. Rz. 5a.
 
 ### 2. Entlassung unter Anordnung von Ersatzmassnahmen
 **Rz. 8** Das ZMG kann dem Entlassungsgesuch stattgeben und die Entlassung gleichzeitig mit der Auferlegung von Ersatzmassnahmen (wie einer Kaution gemäss Art. 238 StPO, Passhinterlegung oder Electronic Monitoring) verbinden ([BGer 1B_180/2021 vom 18. Mai 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-180-2021_2021-05-18.html) E. 2.2).

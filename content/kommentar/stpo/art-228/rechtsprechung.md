@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 228 StPO"
 weight: 99
 date: "2026-08-30"
-lastmod: "2026-08-30"
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 228 StPO – Haftentlassungsgesuch: Jederzeitiges Antragsrecht, 3-tägige Weiterleitungs- und Replikfrist, Verhandlung vor dem ZMG und Gesuchssperre."
 tags: ["Rechtsprechung", "StPO", "Haftentlassungsgesuch", "Haftentlassung", "Zwangsmassnahmengericht", "Replik", "Gesuchssperre", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung vom 03.12.2026 (BGer 7B_1440/2026, E. 2.2) gegen den Volltext via entscheidsuche: Kernaussage zutreffend; Link auf entscheidsuche.ch umgestellt."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "BGer 7B_1440/2026 vom 19. November 2026 (E. 2.2) ergänzt; Kernaussage gegen den Volltext von 7B_1440/2026 geprüft; Rückfall-Link auf opencaselaw verwendet (entscheidsuche.ch HTTP 502)."
   - date: "2026-08-30"
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -42,6 +50,11 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 7B_1440/2026 vom 19.11.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1440-2026_2026-11-19.html) E. 2.2
+- **Thema**: Keine mündliche Anhörung im Beschwerdeverfahren (Abs. 4)
+- **Kernaussage**: Während die beschuldigte Person bei einem Haftentlassungsgesuch gemäss Art. 228 Abs. 4 StPO Anspruch auf eine mündliche Anhörung vor dem ZMG hat, erfolgt das Beschwerdeverfahren gegen dessen Entscheid grundsätzlich schriftlich (Art. 397 Abs. 1 StPO). Macht die beschuldigte Person vor der Beschwerdeinstanz keine gewichtigen Gründe für die Notwendigkeit einer ausnahmsweise durchzuführenden mündlichen Verhandlung geltend, verletzt der Verzicht auf eine persönliche Anhörung in einer parteiöffentlichen Verhandlung kein Recht im Sinne von Art. 95 BGG.
+- **Einschlägig für**: Abs. 4
 
 ### [BGer 1B_180/2021 vom 18.05.2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-180-2021_2021-05-18.html) E. 2.2
 - **Thema**: Haftentlassung gegen Ersatzmassnahmen (Art. 237 StPO)
@@ -115,4 +128,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-30*
+*Letzte Aktualisierung: 2026-12-05*

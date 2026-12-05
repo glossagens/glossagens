@@ -2,7 +2,7 @@
 title: "Rechtsprechung zu Art. 42 MWSTG"
 weight: 99
 date: 2026-11-23
-lastmod: 2026-11-23
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 42 MWSTG (Festsetzungsverjährung der Mehrwertsteuer): Fünfjährige Frist, Unterbrechungshandlungen, zweijährige Anschlussfrist, Stillstand bei Strafverfahren, Gesamtwirkung und absolute Zehnjahresfrist."
 tags:
   - Rechtsprechung
@@ -13,6 +13,14 @@ tags:
   - Unterbrechung
   - Absolute Verjährung
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung von BGer 9C_62/2026: Volltext via entscheidsuche geprüft (E. 1.2, 2, 4.1, 5, Dispositiv); Aussagen zu absoluter Verjährung der Steuerperiode 2015, Teilrechtskraft durch Anerkennung und Kosten (Art. 66/67/68 BGG) zutreffend; opencaselaw-Links durch entscheidsuche.ch ersetzt (ohne Anker, HTML ohne Erwägungsanker)."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Ergänzung um BGer 9C_62/2026 vom 16.11.2026 (absolute Verjährung der Steuerperiode 2015 während des bundesgerichtlichen Verfahrens, Teilrechtskraft durch Anerkennung, Kostenfolgen nach Art. 67 BGG); Belege gegen den Volltext geprüft (Linkziel opencaselaw wegen HTTP 502 bei entscheidsuche)."
   - date: 2026-11-23
     model: "claude-3-7-sonnet"
     note: "Erstausgabe mit 12 im Volltext verifizierten Leitentscheiden und Urteilen des Bundesgerichts, des Bundesverwaltungsgerichts und kantonaler Gerichte zu Art. 42 MWSTG."
@@ -45,6 +53,11 @@ Mit dem ungenutzten Ablauf der Festsetzungsverjährung tritt gemäss Art. 43 Abs
 ---
 
 ## II. Weitere Entscheide
+
+**Absolute Verjährung der Steuerperiode 2015 während des bundesgerichtlichen Verfahrens, Teilrechtskraft durch Anerkennung und Kostenfolgen (Art. 67 BGG)** — [BGer 9C_62/2026 E. 1.2, E. 2 & E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html) vom 16. November 2026
+
+* **Sachverhalt:** Bei einer auf Immobilien-Investment und Vermögensverwaltung spezialisierten Mehrwertsteuergruppe führte die ESTV im Mai 2021 eine Kontrolle für die Steuerperioden 2015 bis 2019 durch. Mit Verfügung vom 4. April 2023 bestätigte sie eine Nachbelastung von Fr. 546'172.- (zzgl. Zins), welche sie im Einspracheverfahren im Rahmen einer *reformatio in peius* auf Fr. 797'751.- (zzgl. Zins) erhöhte; davon erwuchsen Fr. 221'226.- infolge Anerkennung in Rechtskraft. Das Bundesverwaltungsgericht wies die Beschwerde am 5. Dezember 2025 ab, soweit es auf sie eintrat. Mit Beschwerde vom 26. Januar 2026 gelangte die Mehrwertsteuergruppe an das Bundesgericht.
+* **Kernaussage:** Gemäss Art. 42 Abs. 6 MWSTG verjährt das Recht, die Steuerforderung festzusetzen, in jedem Fall zehn Jahre nach Ablauf der Steuerperiode, in der die Steuerforderung entstanden ist; das Recht zur Festsetzung der Steuerforderung für die Steuerperiode 2015 verjährte folglich am 1. Januar 2026 und damit während des bundesgerichtlichen Verfahrens absolut ([BGer 9C_62/2026 vom 16.11.2026 E. 2, E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)). Die Beschwerde erwies sich jedoch nur insoweit als begründet, als die Nachbelastung für die Steuerperiode 2015 noch nicht durch Anerkennung im Einspracheverfahren in Rechtskraft erwachsen war ([BGer 9C_62/2026 vom 16.11.2026 E. 1.2, E. 2, E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)). Da die Verjährung der Steuerperiode 2015 erst während des bundesgerichtlichen Verfahrens eintrat, waren die Kosten des vorinstanzlichen Verfahrens nach Art. 67 BGG nicht neu zu verlegen ([BGer 9C_62/2026 vom 16.11.2026 E. 5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html)).
 
 **Absolute Verjährung der Steuerperiode 2015 und Rekonstruktion durch Drittbelege bei unzureichender Buchhaltung für Folgejahre** — [BGer 9C_87/2026 E. 4 & 5](https://entscheidsuche.ch/view/CH_BGer_009_9C-87-2026_2026-10-19) vom 19. Oktober 2026
 

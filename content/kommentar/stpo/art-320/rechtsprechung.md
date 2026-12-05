@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 320 StPO"
 weight: 99
 date: "2026-08-30"
-lastmod: "2026-08-30"
+lastmod: 2026-12-05
 description: "Übersicht der Rechtsprechung zu Art. 320 StPO – Einstellungsverfügung: Freispruchswirkung (ne bis in idem), Aufhebung von Zwangsmassnahmen, Einziehung und Zivilklagen."
 tags: ["Rechtsprechung", "StPO", "Einstellungsverfügung", "Staatsanwaltschaft", "Freispruchswirkung", "ne bis in idem", "Zwangsmassnahmen", "Zivilklage", "Vorverfahren"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Einarbeitung von BGer 7B_882/2026 (Revision Antigravity vom 2026-12-03) gegen Volltext geprüft (entscheidsuche.ch, HTML ohne Erwägungsanker); opencaselaw-Links durch entscheidsuche-Link ersetzt; Kernaussage bestätigt; Verfahrensausgang präzisiert (Abweisung, soweit Eintreten)."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 7B_882/2026 vom 19. Oktober 2026 zu Art. 320 Abs. 4 StPO (freispruchgleiche Wirkung einer rechtskräftigen Einstellungs- oder Nichtanhandnahmeverfügung und Verfahrenshindernis ne bis in idem). Prüfung: entscheidsuche__search_by_case_number lieferte HTTP 502, daher Linkrückfall auf mcp.opencaselaw.ch gemäss D.2a; Sachverhalt, Kernaussage und Pinpoints (E. 3.4–3.5) gegen den vorliegenden Volltext geprüft (D.1)."
   - date: "2026-08-30"
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -42,6 +50,11 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 7B_882/2026 vom 19.10.2026 E. 3.4–3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)
+- **Thema**: Sperrwirkung (*ne bis in idem*) bei rechtskräftiger Nichtanhandnahme- oder Einstellungsverfügung (Abs. 4)
+- **Sachverhalt**: Die Staatsanwaltschaft des Kantons Wallis nahm eine Strafanzeige wegen Verdachts auf Betrug, Urkundenfälschung, Veruntreuung etc. nicht an Hand, nachdem ein früheres Verfahren betreffend denselben Sachverhalt bereits mit rechtskräftiger Nichtanhandnahmeverfügung erledigt worden war; das Kantonsgericht Wallis wies die Beschwerde ab; das Bundesgericht wies die Beschwerde dagegen ab, soweit es darauf eintrat.
+- **Kernaussage**: Eine rechtskräftige Einstellungs- oder Nichtanhandnahmeverfügung kommt einem freisprechenden Entscheid gleich (Art. 320 Abs. 4 und Art. 310 Abs. 2 StPO) und löst unter Vorbehalt der Wiederaufnahme (Art. 11 Abs. 2 StPO) das in Art. 11 Abs. 1 StPO verankerte Verbot der doppelten Strafverfolgung (*ne bis in idem*) aus. Dieses bildet ein in jedem Verfahrensstadium von Amtes wegen zu berücksichtigendes Verfahrenshindernis (Art. 310 Abs. 1 lit. b StPO) und greift bei Personen- sowie Tatidentität; Letztere liegt vor, wenn den Strafverfahren identische oder im Wesentlichen gleiche Tatsachen zugrunde liegen, unabhängig von deren rechtlicher Qualifikation.
 
 ### [BGer 6B_776/2021 vom 08.11.2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-776-2021_2021-11-08.html) E. 2.3
 - **Thema**: Kosten- und Entschädigungsdispositiv
@@ -115,4 +128,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-30*
+*Letzte Aktualisierung: 2026-12-05*

@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 9 ATSG — Hilflosigkeit"
 weight: 99
 date: 2026-06-02
-lastmod: 2026-08-31
+lastmod: 2026-12-05
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 9 ATSG: Begriff der Hilflosigkeit, alltägliche Lebensverrichtungen, lebenspraktische Begleitung, Beweiswert von Abklärungsberichten und Schadensminderungspflicht."
 tags: ["Rechtsprechung", "ATSG", "Hilflosigkeit", "Hilflosenentschädigung", "Invalidenversicherung"]
 revisions:
+  - date: 2026-12-05
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Prüfung der Antigravity-Einarbeitung von BGer 9C_308/2025 vom 03.12.2026 gegen den Volltext: Sachverhalt, Kernaussage, Pinpoints und Ergebnis (Gutheissung der BSV-Beschwerde) bestätigt. Korrigiert: Vorinstanz hiess teilweise gut (HE leicht ab 1.5.2023); Zuordnung zum IV-Rundschreiben Nr. 443 präzisiert (Katheter-/Sensorwechsel und App als Pflege der Abklärung, nicht des Rundschreibens; Schulung nicht Ziff. 6); E. 5.2/7.5 ergänzt. Volltext (frz.) via entscheidsuche geprüft; Link von opencaselaw auf entscheidsuche.ch umgestellt (HTML ohne Erwägungsanker)."
+  - date: 2026-12-03
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "BGer 9C_308/2025 vom 05.11.2026 (publ. 03.12.2026) mit Sachverhalt und Kernaussage ergänzt: Abgrenzung von Pflege, alltäglichen Lebensverrichtungen und dauernder persönlicher Überwachung bei Minderjährigen (Typ-1-Diabetes). Sachverhalt und Kernaussage gegen den wörtlichen Volltext des Urteils geprüft; Link auf opencaselaw-Rückfall wegen HTTP 502 auf entscheidsuche.ch."
   - date: 2026-08-31
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -59,3 +67,7 @@ Zurück zum Kommentar: [Art. 9 ATSG — Hilflosigkeit](./)
 
 ### [BGer 8C_560/2025 vom 11.08.2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_560_2025) — Abgrenzung der Hilflosigkeit und Anstösse durch Angehörige
 - **Kernaussage**: Das blosse Angewiesensein auf Anstösse, Ermunterungen und Erinnerungen durch Angehörige bei der Haushaltsführung begründet weder eine Hilflosigkeit nach Art. 9 ATSG noch einen Begleitbedarf nach Art. 38 IVV, sondern ist im Rahmen der familiären Schadensminderungspflicht zumutbar (E. 6.4).
+
+### [BGer 9C_308/2025 vom 05.11.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-308-2025_2026-11-05.html) — Abgrenzung von Pflege, Lebensverrichtungen und persönlicher Überwachung bei Minderjährigen (Typ-1-Diabetes)
+- **Sachverhalt:** Für ein Mädchen mit Typ-1-Diabetes, im Zeitpunkt der Abklärung an Ort und Stelle laut Urteil zwei Jahre und vier Monate alt, wurde eine Hilflosenentschädigung beantragt. Die IV-Stelle ermittelte einen täglichen Pflegebedarf von 1 Stunde 46 Minuten sowie 2 Minuten Arztbegleitung, verneinte aber eine Hilfsbedürftigkeit bei den alltäglichen Lebensverrichtungen sowie eine das altersübliche Mass übersteigende Überwachung und lehnte das Gesuch ab. Das Kantonsgericht Neuenburg hiess die Beschwerde teilweise gut und sprach ab 1. Mai 2023 eine Hilflosenentschädigung leichten Grades wegen dauernder persönlicher Überwachung zu; das Bundesgericht (Fünferbesetzung) hiess die Beschwerde des BSV gut und bestätigte die ablehnende Verfügung.
+- **Kernaussage:** Die dauernde persönliche Überwachung nach Art. 37 Abs. 2 lit. b und Abs. 3 lit. b IVV überschneidet sich weder mit der Hilfe bei alltäglichen Lebensverrichtungen noch mit dem Mehraufwand für Behandlungen und Grundpflege; bei Minderjährigen ist nur der Mehrbedarf gegenüber einem gesunden Kind gleichen Alters massgebend, wobei vor dem sechsten Altersjahr grundsätzlich keine qualifizierte Überwachung anerkannt wird (E. 5.1, 8). Blutzuckerkontrollen und die daraufhin zu treffenden Massnahmen sind nach dem IV-Rundschreiben Nr. 443 (Ziff. 4–5) Pflege; das Bundesgericht ordnet ihnen auch Nährwertberechnungen und das Abwägen von Lebensmitteln bei Mahlzeiten oder Krisenkorrekturen zu. Was die Abklärung bereits als Pflege erfasst hat (Katheter-, Sensor- und Kabelwechsel, App-Verwaltung samt Interventionen nach Alarmen), darf weder als indirekte Dritthilfe beim Essen noch ein zweites Mal als persönliche Überwachung angerechnet werden (E. 7.2–7.4, 9). Allgemeine krankheitsimmanente Risiken ohne konkret belegte besondere Schwere genügen nicht (E. 7.1), und Beschaffung sowie Lagerung von Medikamenten, Gerätewartung stellen mangels unmittelbarer Vornahme an der versicherten Person keine Überwachungsakte dar (Ziff. 6 des Rundschreibens); dasselbe gilt für die therapeutische Schulung des Umfelds (E. 7.3). Der Abklärungsbericht war mangels offensichtlicher Fehler massgebend; die Abweichung der Vorinstanz davon war willkürlich (E. 5.2, 7.5).
