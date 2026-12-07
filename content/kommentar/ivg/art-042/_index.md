@@ -2,10 +2,14 @@
 title: "Art. 42 IVG — Anspruch auf Hilflosenentschädigung"
 weight: 42
 date: 2026-08-17
-lastmod: 2026-12-05
+lastmod: 2026-12-07
 description: "Praxiskommentar zu Art. 42 IVG: Anspruch auf Hilflosenentschädigung der Invalidenversicherung, Hilflosigkeitsgrade, sechs alltägliche Lebensverrichtungen mit Grenzkasuistik, BGE 150 V 83, lebenspraktische Begleitung, Wartezeit, Leistungsausschluss bei Eingliederungsinstitutionen sowie Beweiswert von Abklärungsberichten vor Ort."
 tags: ["IVG", "Invalidenversicherung", "Hilflosenentschädigung", "Hilflosigkeit", "Lebenspraktische Begleitung", "Wartejahr", "Eingliederungsmassnahmen", "Abklärungsbericht", "Praxiskommentar"]
 revisions:
+  - date: 2026-12-07
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Rz. 11 (Tabelle der Hilflosigkeitsgrade) an den Fedlex-Wortlaut von Art. 37 IVV angeglichen: schwere Hilflosigkeit kumulativ statt alternativ, mittelschwere mit lit. a–c (statt «mindestens 4»), leichte mit lit. c (besonders aufwendige Pflege) und richtiger Litera für die lebenspraktische Begleitung."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -190,9 +194,9 @@ Erfasst das Gehen und Bewegen im Wohnbereich und im Freien sowie das Herstellen 
 
 | Hilflosigkeitsgrad | Voraussetzungen gemäss Art. 37 IVV | Bemerkungen & Entschädigungshöhe |
 |---|---|---|
-| **Schwere Hilflosigkeit** (Art. 37 Abs. 1 IVV) | In **allen 6** alltäglichen Lebensverrichtungen vollständig hilflos **oder** bedarf dauernder Pflege oder persönlicher Überwachung. | Höchster Entschädigungsansatz (80 % der Höchstrente nach [Art. 42ter Abs. 1 lit. a IVG](../art-042ter/)). Kumulation von Dritthilfe und Überwachung ([BGE 105 V 52](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-105-V-52_1979-08-09.html)). |
-| **Mittelschwere Hilflosigkeit** (Art. 37 Abs. 2 IVV) | In mindestens **4 Lebensverrichtungen** regelmässig und erheblich hilflos **oder** in mindestens 2 Lebensverrichtungen hilflos und dauernd auf persönliche Überwachung angewiesen. | Mittlerer Ansatz (50 % der Höchstrente nach [Art. 42ter Abs. 1 lit. b IVG](../art-042ter/)). |
-| **Leichte Hilflosigkeit** (Art. 37 Abs. 3 IVV) | In mindestens **2 Lebensverrichtungen** hilflos **oder** bedarf dauernder persönlicher Überwachung **oder** bedarf dauernd einer lebenspraktischen Begleitung (Abs. 3) **oder** schwere Sinnesschädigung/Kontakte (lit. d). | Niedrigster Ansatz (20 % der Höchstrente nach [Art. 42ter Abs. 1 lit. c IVG](../art-042ter/)). |
+| **Schwere Hilflosigkeit** (Art. 37 Abs. 1 IVV) | In **allen** alltäglichen Lebensverrichtungen regelmässig in erheblicher Weise auf Dritthilfe angewiesen **und überdies** auf dauernde Pflege oder persönliche Überwachung angewiesen (kumulativ). | Höchster Entschädigungsansatz (80 % der Höchstrente nach [Art. 42ter Abs. 1 lit. a IVG](../art-042ter/)). Kumulation von Dritthilfe und Überwachung ([BGE 105 V 52](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-105-V-52_1979-08-09.html)). |
+| **Mittelschwere Hilflosigkeit** (Art. 37 Abs. 2 IVV) | Trotz Hilfsmitteln in den **meisten** Lebensverrichtungen regelmässig und erheblich auf Dritthilfe angewiesen (lit. a) **oder** in mindestens 2 Lebensverrichtungen und überdies auf dauernde persönliche Überwachung (lit. b) **oder** in mindestens 2 Lebensverrichtungen und überdies dauernd auf lebenspraktische Begleitung nach Art. 38 IVV angewiesen (lit. c). | Mittlerer Ansatz (50 % der Höchstrente nach [Art. 42ter Abs. 1 lit. b IVG](../art-042ter/)). |
+| **Leichte Hilflosigkeit** (Art. 37 Abs. 3 IVV) | Trotz Hilfsmitteln in mindestens **2 Lebensverrichtungen** hilflos (lit. a) **oder** bedarf dauernder persönlicher Überwachung (lit. b) **oder** einer ständigen und besonders aufwendigen Pflege (lit. c) **oder** kann wegen schwerer Sinnesschädigung oder schweren körperlichen Gebrechens nur dank Dritthilfe gesellschaftliche Kontakte pflegen (lit. d) **oder** ist dauernd auf lebenspraktische Begleitung angewiesen (lit. e). | Niedrigster Ansatz (20 % der Höchstrente nach [Art. 42ter Abs. 1 lit. c IVG](../art-042ter/)). |
 
 **12** **Dauernde persönliche Überwachung**: Eine dauernde persönliche Überwachung liegt vor, wenn die versicherte Person nicht während mehrerer Stunden tagsüber allein gelassen werden kann, weil sie sich selbst oder Dritte gefährden würde (z.B. bei fortgeschrittener Demenz, Epilepsie mit schweren unvorhersehbaren Anfällen oder schweren Psychosen). Das Einsperren einer weglaufgefährdeten Person schliesst die Überwachungsbedürftigkeit rechtlich nicht aus ([Versicherungsgericht SG, AHV-H 2007/3](https://entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_AHV-H-2007-3_2007-10-30.pdf)). Die persönliche Überwachung muss durch das Gebrechen besonders notwendig sein, eine gewisse Intensität und Dauer aufweisen und darf weder mit der Hilfe bei alltäglichen Lebensverrichtungen noch mit dem zeitlichen Mehraufwand für Behandlungen und Grundpflege vermengt werden ([BGer 9C_308/2025 vom 5. November 2026 E. 5.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-308-2025_2026-11-05.html)).
 
