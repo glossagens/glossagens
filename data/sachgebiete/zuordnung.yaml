@@ -103,6 +103,7 @@ bv:
     - { von: 143, bis: 191, sachgebiete: [staatsorganisation.behoerden] }
     - { von: 188, bis: 191, sachgebiete: [staatsorganisation.verfassungsgerichtsbarkeit, staatsorganisation.behoerden] }
   artikel:
+    art-078: [umwelt, raumplanung.heimatschutz, staatsorganisation.foederalismus]
     art-130: [steuern.mwst, staatsorganisation]
     art-121a: [auslaenderrecht.bewilligung, auslaenderrecht.fza, auslaenderrecht.familiennachzug, staatsorganisation]
 
