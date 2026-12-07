@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 191 StGB"
 weight: 99
 date: 2026-06-02
-lastmod: 2026-11-24
+lastmod: 2026-12-07
 description: "Übersicht der Entscheide zu Art. 191 StGB — Schändung, Widerstandsunfähigkeit, Urteilsunfähigkeit, Missbrauch"
 tags: ["Rechtsprechung", "StGB", "Schändung", "Sexualstrafrecht"]
 revisions:
+  - date: 2026-12-07
+    by: "Antigravity Agent"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 6B_461/2026 vom 16. November 2026 (E. 1.2–1.3, 2.1–2.4): schwere Polyintoxikation (Crack, i.v. Heroin, Alkohol), Präzisierung des Massstabs der «totalen» Widerstandsunfähigkeit und Eventualvorsatz. Sachverhalt und Kernaussage gegen den französischen Originalvolltext (opencaselaw) geprüft; Rückfall-URL opencaselaw wegen total: 0 bei entscheidsuche."
   - date: 2026-11-24
     by: "Antigravity Agent"
     model: "inherit"
@@ -102,4 +106,18 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 24. November 2026*
+### BGer 6B_461/2026 vom 16. November 2026
+- **Thema**: Schändung (Art. 191 aStGB); schwere Polyintoxikation (Crack, intravenöses Heroin, hochprozentiger Alkohol); Massstab der «totalen» Widerstandsunfähigkeit; Eventualvorsatz
+- **Besetzung**: I. strafrechtliche Abteilung, Fünferbesetzung (Muschietti [Präsident], von Felten, Wohlhauser, Guidon, Glassey)
+- **Sachverhalt**: Am 29. August 2023 begab sich der 38-jährige Beschwerdeführer mit der minderjährigen (2006 geborenen) Geschädigten in eine öffentliche Toilette und übergab ihr unentgeltlich Crack. Nach dem Konsum einiger Züge Crack entzog sich die Geschädigte ersten Annäherungen des Beschwerdeführers und setzte sich weg. In der Folge injizierte sie sich in seiner Gegenwart Heroin intravenös und konsumierte eine grosse Menge gemeinsam gekauften Wodka mit Eistee. In diesem Zustand schwerer Polyintoxikation nahm der Beschwerdeführer an ihr in der öffentlichen Toilette vaginalen Geschlechtsverkehr sowie anschliessend Oralverkehr vor, wobei er mit der Hand auf ihren Kopf drückte. Die Chambre pénale d'appel et de révision der Cour de justice des Kantons Genf verurteilte ihn u. a. wegen Schändung (Art. 191 aStGB) und Widerhandlung gegen Art. 19 Abs. 1 lit. c BetmG zu einer Freiheitsstrafe von vier Jahren und sieben Monaten.
+- **Kernaussage**:
+  - Für Taten vor dem 1. Juli 2024 (vorliegend August 2023) ist gemäss Art. 2 Abs. 1 und 2 StGB grundsätzlich Art. 191 aStGB anwendbar (E. 2.1).
+  - Das Erfordernis einer «totalen» Widerstandsunfähigkeit erfasst nicht ausschliesslich Zustände vollständiger Bewusstlosigkeit (*perte de conscience complète*), sondern grenzt die von Art. 191 aStGB erfassten Situationen von Fällen blosser Enthemmung («Herabsetzung der Hemmschwelle», etwa bei einem Rauschzustand) ab. Widerstandsunfähigkeit kann vorliegen, wenn eine Person unter dem Einfluss von Alkohol und Müdigkeit oder Drogen keinen wirksamen Abwehrwillen mehr bilden oder sich den Handlungen gar nicht oder nur noch schwach widersetzen kann (E. 2.1, 2.2).
+  - Bei schwerer Polyintoxikation durch Crack, intravenös injiziertes Heroin und hochprozentigen Alkohol, die beim Opfer zu Erinnerungslücken (*trou noir* / *black-out*), zum Verlust des Zeit- und Körperbewusstseins sowie zum Kontrollverlust führt, ist die Widerstandsunfähigkeit im Sinne von Art. 191 aStGB zu bejahen (E. 1.2, 2.2).
+  - Für den subjektiven Tatbestand genügt Eventualvorsatz: Vorsätzlich handelt, wer sich mit der Möglichkeit abfindet, dass das Opfer wegen seines physischen oder psychischen Zustands nicht widerstehen kann, und dennoch sexuelle Handlungen vornimmt (E. 2.1). Bei offenkundig schwerer Polyintoxikation (Abgabe von Crack durch den Täter selbst sowie Konsum von Heroin und Alkohol in seiner Gegenwart) kann sich der Täter selbst beim Fehlen äusserer Abwehrzeichen nicht auf ein Einverständnis verlassen, sondern muss die fehlende Einwilligungs- und Widerstandsfähigkeit in Rechnung stellen — insbesondere nach vorangegangener Ablehnung erster Annäherungen und der klaren Mitteilung der Geschädigten, auf Frauen zu stehen (E. 2.3).
+- **Einschlägig für**: Widerstandsunfähigkeit — Polyintoxikation (Crack, Heroin, Alkohol); Massstab der «totalen» Widerstandsunfähigkeit; Abgrenzung zur blossen Enthemmung; Eventualvorsatz; Übergangsrecht (Art. 2 Abs. 1 und 2 StGB)
+- **Fundstelle**: [BGer 6B_461/2026 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026)
+
+---
+
+*Letzte Aktualisierung: 7. Dezember 2026*

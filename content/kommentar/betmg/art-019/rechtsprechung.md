@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 19 BetmG"
 weight: 99
 date: 2026-09-06
-lastmod: 2026-10-30
+lastmod: 2026-12-07
 description: "Übersicht der Rechtsprechung zu Art. 19 BetmG – Grundtatbestände, Anstaltentreffen, Mengenschwellen, Banden- und Gewerbsmässigkeit sowie Strafmilderung und Territorialität."
 tags: ["Rechtsprechung", "BetmG", "Mengenschwelle", "Gewerbsmässigkeit", "Bandenmässigkeit", "Anstaltentreffen", "Landesverweisung"]
 revisions:
+  - date: 2026-12-07
+    by: "Antigravity Agent"
+    model: "Antigravity"
+    note: "Ergänzung von BGer 6B_461/2026 vom 16. November 2026 (E. 3.1.1–3.1.3 und E. 3.2) unter II. Weitere Entscheide: unentgeltliche Abgabe von Crack («taffes») als Veräussern nach Art. 19 Abs. 1 lit. c BetmG, restriktive Auslegung von Art. 19a Ziff. 1 BetmG und Erfordernis der besonderen Absicht («dessein particulier») bei Art. 19b Abs. 1 BetmG. entscheidsuche.ch ohne Treffer (total: 0), Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026; Kernaussage und Sachverhalt gegen den französischen Originalvolltext (get_decision) geprüft."
   - date: 2026-10-30
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -76,6 +80,18 @@ revisions:
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Gerichte)
 
+### [BGer 6B_461/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026) (16. November 2026)
+- **Fundstelle**: [BGer 6B_461/2026 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026) (Fünferbesetzung; französisch)
+- **Thema**: Unentgeltliche Abgabe von Crack («taffes») als Veräussern («aliéner») nach Art. 19 Abs. 1 lit. c BetmG; Abgrenzung zu Art. 19a und Art. 19b BetmG
+- **Kernaussage**:
+  1. Art. 19 Abs. 1 lit. c BetmG bezweckt die Erfassung jeder Handlung, die die Übergabe eines Betäubungsmittels an eine andere Person bewirkt (E. 3.1.1). Die unentgeltliche Abgabe von Crack an eine Drittperson in Form von «taffes» fällt unter den Begriff des Veräusserns («aliéner»), ungeachtet dessen, ob das Betäubungsmittel der empfangenden Person für einen späteren persönlichen Konsum übergeben wird (E. 3.2).
+  2. Art. 19a Ziff. 1 BetmG wird in der Rechtsprechung restriktiv ausgelegt und greift nicht mehr, sobald Widerhandlungen gegen Art. 19 BetmG Dritte dem Betäubungsmittelkonsum aussetzen bzw. ihnen die Drogenbeschaffung ermöglichen (E. 3.1.2 und E. 3.2).
+  3. Für die Anwendung der zweiten Alternative von Art. 19b Abs. 1 BetmG (unentgeltliche Abgabe geringer Mengen an über 18-jährige Dritte zum gemeinsamen gleichzeitigen Konsum) reicht ein blosser tatsächlicher gemeinsamer und gleichzeitiger Konsum nicht aus; der Täter muss darüber hinaus mit der besonderen Absicht («dessein particulier») gehandelt haben, das Betäubungsmittel zur Ermöglichung eines solchen gleichzeitigen gemeinsamen Konsums vorzubereiten (E. 3.1.3 und E. 3.2).
+- **Sachverhalt**: Der 38-jährige Beschuldigte übergab der 2006 geborenen Geschädigten, die er für volljährig hielt, in einer öffentlichen Toilette unentgeltlich Crack in Form von «taffes», welches diese konsumierte (anschliessend beging er an der durch Crack, Heroin und Alkohol stark intoxikierten Geschädigten sexuelle Handlungen nach Art. 191 aStGB). Das Bundesgericht bestätigte die Verurteilung nach Art. 19 Abs. 1 lit. c BetmG.
+- **Einschlägig für**: Art. 19 Abs. 1 lit. c BetmG (Veräussern); Abgrenzung zu Art. 19a Ziff. 1 und Art. 19b Abs. 1 BetmG
+
+---
+
 ### [BGer 6B_264/2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-264-2026_2026-09-17.html) (17. September 2026)
 - **Thema**: Mengenkumulation ohne einheitlichen Tatentschluss (Präzisierung BGE 150 IV 213); Anklagegrundsatz; obligatorische Landesverweisung
 - **Kernaussage**:
@@ -137,4 +153,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 6. September 2026*
+*Letzte Aktualisierung: 7. Dezember 2026*

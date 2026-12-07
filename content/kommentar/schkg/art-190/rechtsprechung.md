@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 190 SchKG"
 weight: 99
 date: 2026-07-18
-lastmod: 2026-09-12
+lastmod: 2026-12-07
 description: "Übersicht der Rechtsprechung zu Art. 190 SchKG — Konkurs ohne vorgängige Betreibung, Gläubigerqualität, Zahlungseinstellung, Flucht, unbekannter Aufenthalt, Vermögensverheimlichung, Novenrecht, Gehörsanspruch und Grenzkasuistik."
 tags: ["Rechtsprechung", "SchKG", "Konkurs", "Zahlungseinstellung", "Gläubigerantrag", "Flucht", "Verheimlichung", "Novenrecht", "Kasuistik", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-07
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 5A_640/2026 vom 19. Oktober 2026 (E. 5.2, 5.3.2, 5.3.3.2, 5.4): Abgrenzung von Art. 190 Abs. 2 SchKG zu Art. 192 i.V.m. Art. 194 Abs. 1 SchKG und Art. 256 Abs. 1 ZPO. Originalvolltext via opencaselaw (get_decision) gegen die Kernaussagen geprüft; entscheidsuche.ch lieferte total: 0, Rückfall-Link auf opencaselaw."
   - date: 2026-09-12
     by: "Claude Code"
     model: "claude-fable-5-1"
@@ -55,6 +59,18 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts (2021–2026)
+
+### [BGer 5A_640/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026) (19. Oktober 2026)
+- **Thema**: Abgrenzung von Art. 190 Abs. 2 SchKG zum amtsweisen Konkurs nach Art. 192 SchKG (Überschuldungsanzeige); Verzicht auf mündliche Verhandlung nach Art. 256 Abs. 1 ZPO und Art. 6 § 1 EMRK (5er-Besetzung, zur amtlichen Publikation vorgesehen)
+- **Kernaussage**:
+  1. Art. 190–194 SchKG regeln unterschiedliche Fälle der Konkurseröffnung ohne vorgängige Betreibung; Art. 194 Abs. 1 SchKG verweist nicht auf Art. 168 SchKG, und einzig Art. 190 Abs. 2 SchKG (Konkurs auf Gläubigerantrag) schreibt eine kurzfristige Vorladung des Schuldners zur Einvernahme vor (E. 5.2, 5.3.2).
+  2. Auf die amtsweise Konkurseröffnung nach Art. 192 SchKG (hier nach Überschuldungsanzeige der Revisionsstelle gemäss Art. 725b Abs. 3 i.V.m. Art. 729c OR) findet Art. 190 Abs. 2 SchKG keine analoge Anwendung als *lex specialis* zu Art. 256 Abs. 1 ZPO; es liegt im freien Ermessen des Gerichts, nach schriftlicher Stellungnahme aufgrund der Akten zu entscheiden (E. 5.3.2, 5.4).
+  3. Strukturell unterscheidet sich Art. 190 SchKG (Gläubigerantrag über eine nicht zwingend geprüfte Forderung mit Prüfung der Schuldnerabsicht) von Art. 192 SchKG, der in abschliessend geregelten Fällen ergeht, bei Art. 725b OR auf der obligatorischen Anzeige der Gesellschaftsorgane sowie einer revidierten Bilanz beruht und im Interesse der Allgemeinheit besonderen Beschleunigungsanforderungen unterliegt (E. 5.4).
+  4. Auch unter Art. 6 § 1 EMRK obliegt es der Partei im Anwendungsbereich von Art. 256 Abs. 1 ZPO (selbst ohne anwaltliche Vertretung), eine öffentliche Verhandlung klar und unmissverständlich zu beantragen; die blosse Erklärung in einer schriftlichen Eingabe, für eine Anhörung oder ein Gespräch zur Verfügung zu stehen, genügt nicht (E. 5.3.3.2, 5.4).
+- **Konkreter Sachverhalt**: Die Revisionsstelle einer Walliser Fluggesellschaft zeigte dem Bezirksgericht Sitten deren offensichtliche Überschuldung an. Nach Einholung einer Bilanz und Ansetzung einer zehntägigen Frist zur schriftlichen Stellungnahme eröffnete das Bezirksgericht am 27. Mai 2026 ohne mündliche Verhandlung den Konkurs; das Walliser Kantonsgericht und das Bundesgericht (5er-Besetzung) wiesen die Rechtsmittel der Gesellschaft ab.
+- **Einschlägig für**: Art. 190 Abs. 2, Art. 192, Art. 194 Abs. 1 SchKG; Art. 256 Abs. 1 ZPO; Art. 725b Abs. 3, Art. 729c OR; Art. 6 § 1 EMRK
+
+---
 
 ### [BGer 5A_66/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-66-2025_2025-06-06.html) (6. Juni 2025)
 - **Thema**: Unbekannter Aufenthaltsort; WhatsApp-Kommunikation als Indiz; öffentliche Bekanntmachung; Ausstand
@@ -228,4 +244,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-09-12*
+*Letzte Aktualisierung: 2026-12-07*

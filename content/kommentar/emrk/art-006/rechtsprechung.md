@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 EMRK"
 weight: 99
 date: 2026-05-10
-lastmod: 2026-11-06
-description: "Übersicht der massgeblichen Entscheide zu Art. 6 EMRK — faires Verfahren, Unschuldsvermutung, Verteidigungsrechte, Beschleunigungsgebot, Zugang zum Gericht, Konfrontationsrecht, nemo tenetur, Unabhängigkeit, Unparteiischkeit, Öffentlichkeit und mündliche Verhandlung (BGer 2C_477/2025), Beweisverwertungsverbote, Waffengleichheit, Replikrecht, Strafbefehlsverfahren und kantonale Praxisfragen"
+lastmod: 2026-12-07
+description: "Übersicht der massgeblichen Entscheide zu Art. 6 EMRK — faires Verfahren, Unschuldsvermutung, Verteidigungsrechte, Beschleunigungsgebot, Zugang zum Gericht, Konfrontationsrecht, nemo tenetur, Unabhängigkeit, Unparteiischkeit, Öffentlichkeit und mündliche Verhandlung (BGer 2C_477/2025, BGer 5A_640/2026), Beweisverwertungsverbote, Waffengleichheit, Replikrecht, Strafbefehlsverfahren und kantonale Praxisfragen"
 tags: ["Rechtsprechung", "EMRK", "faires Verfahren", "Unschuldsvermutung", "Verteidigungsrechte", "Beschleunigungsgebot", "Waffengleichheit", "Zugang zum Gericht", "Konfrontationsrecht", "nemo tenetur", "Beweisverwertungsverbote", "Replikrecht"]
 revisions:
+  - date: 2026-12-07
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Aufnahme des zur amtlichen Publikation vorgesehenen Fünferentscheids BGer 5A_640/2026 vom 19. Oktober 2026 (E. 5.3.3.1, 5.3.3.2, 5.4): Anwendbarkeit von Art. 6 Abs. 1 EMRK auf das amtsweise Konkursverfahren ohne vorgängige Betreibung (Art. 192 SchKG) sowie Anforderungen an den Antrag auf öffentliche/mündliche Verhandlung im summarischen Verfahren (Art. 256 Abs. 1 ZPO). Kernaussagen gegen den französischen Originalvolltext geprüft; entscheidsuche.ch lieferte total 0, Link auf opencaselaw."
   - date: 2026-11-06
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -46,6 +50,8 @@ revisions:
 
 ### Sachlicher Anwendungsbereich
 
+- **[BGer 5A_640/2026 vom 19. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026)** *(Fünferbesetzung, zur Publikation vorgesehen)* — Art. 6 Abs. 1 EMRK («zivilrechtliche Ansprüche und Verpflichtungen») ist angesichts des Verlusts der Verfügungsbefugnis (Art. 204 SchKG) und der Auswirkungen auf den Bestand der juristischen Person auf das amtsweise Konkursverfahren ohne vorgängige Betreibung wegen Überschuldung (Art. 192 SchKG) anwendbar (E. 5.3.3.1).
+
 - **[BGE 139 I 72](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-72_2013.html)** — Kartellrechtliche Sanktionen nach Art. 49a KG haben einen strafrechtlichen bzw. strafrechtsähnlichen Charakter; die Garantien von Art. 6 EMRK sind anwendbar (E. 2).
 
 - **[BGE 142 II 243](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-243_2016.html)** — Das aufsichtsrechtliche Berufsverbot der FINMA (Art. 33 FINMAG) ist hinsichtlich Art und Schwere eine wirtschaftspolizeiliche Präventivmassnahme (zivilrechtliche Ansprüche) und keine strafrechtliche Anklage i.S.v. Art. 6 Abs. 1 EMRK; das Selbstbelastungsverbot steht der Verwertung früherer Auskünfte nicht entgegen (E. 3.2–3.4).
@@ -82,6 +88,15 @@ revisions:
 - **Sachverhalt**: Ein russisch-schweizerischer Staatsangehöriger, der auf der Sanktionsliste der Ukraine-Verordnung stand, ersuchte das Bundesverwaltungsgericht um Aufhebung der Sanktion und verlangte eine mündliche, öffentliche Verhandlung. Das BVGer wies das Audienzgesuch wegen Verspätung ab, verlängerte das Verfahren anschliessend jedoch selbst über 10 Monate hinweg und holte neue Beweismittel ein.
 - **Kernaussage**: Das Bundesgericht hebt den Entscheid wegen Verletzung von Art. 6 Abs. 1 EMRK auf: Die Rechtzeitigkeit eines Antrags auf Durchführung einer öffentlichen Verhandlung darf nicht schematisch nach starren Verfahrensphasen beurteilt werden, sondern orientiert sich am konkreten Gang des Verfahrens. Wenn das Gericht das Verfahren in der Folge selbst um Monate verlängert und neue Beweismittel ins Verfahren einführt, kann es das Gesuch nicht mit Verweis auf das Beschleunigungsgebot als verspätet zurückweisen. Eine Behörde darf sich nicht in Widerspruch zu ihrem eigenen prozessualen Verhalten setzen (E. 3 f.).
 - **Einschlägig für**: Art. 6 Abs. 1 EMRK (Anspruch auf öffentliche mündliche Verhandlung, Rechtzeitigkeit des Gesuchs).
+
+---
+
+### [BGer 5A_640/2026 vom 19. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026) *(Fünferbesetzung, zur Publikation vorgesehen)*
+
+- **Thema**: Anwendbarkeit von Art. 6 Abs. 1 EMRK auf das amtsweise Konkursverfahren ohne vorgängige Betreibung (Art. 192 SchKG); Anforderungen an den Antrag auf öffentliche/mündliche Verhandlung im summarischen Verfahren (Art. 256 Abs. 1 ZPO)
+- **Sachverhalt**: Die Revisionsstelle zeigte dem Bezirksgericht Sitten die offensichtliche Überschuldung einer Aktiengesellschaft an. Das Gericht ordnete ein schriftliches Summarverfahren an und setzte der Gesellschaft Frist zur Stellungnahme. In ihrer ohne anwaltliche Vertretung eingereichten Stellungnahme erklärte die Gesellschaft am Schluss lediglich, sie halte sich für ergänzende Auskünfte sowie für eine Anhörung oder ein Gespräch zur Verfügung; die Richterin eröffnete ohne Verhandlung den Konkurs. Vor Bundesgericht rügte die Gesellschaft unter anderem eine Verletzung von Art. 6 Abs. 1 EMRK wegen Verzichts auf eine mündliche Verhandlung.
+- **Kernaussage**: Das Bundesgericht bestätigt zunächst die Anwendbarkeit von Art. 6 Abs. 1 EMRK («zivilrechtliche Ansprüche und Verpflichtungen») auf das amtsweise Konkursverfahren ohne vorgängige Betreibung nach Art. 192 SchKG, da der Konkurs die Verfügungsbefugnis des Schuldners über sein Vermögen entzieht (Art. 204 SchKG) und bei Konkursschluss den Bestand der juristischen Person berührt (E. 5.3.3.1). Im summarischen Verfahren nach Art. 256 Abs. 1 ZPO, das keine zwingende Verhandlung vorschreibt, muss eine Partei die Durchführung einer öffentlichen Verhandlung jedoch klar und unzweideutig beantragen; eine blosse Verfügbarkeitserklärung für Rückfragen oder eine Anhörung genügt nicht (E. 5.3.3.2, 5.4). Die Rechtsprechung zu BGE 140 III 450 E. 3.2 (Aufklärungspflicht bei juristischen Laien) beschränkt sich auf das ordentliche und vereinfachte Verfahren und gilt für nicht anwaltlich vertretene juristische Personen im summarischen Verfahren nicht (E. 5.4).
+- **Einschlägig für**: Art. 6 Abs. 1 EMRK (sachlicher Anwendungsbereich im Konkursverfahren, öffentliche/mündliche Verhandlung, Summarverfahren, Art. 256 Abs. 1 ZPO, Art. 192 SchKG).
 
 ---
 
@@ -704,4 +719,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 27.07.2026*
+*Letzte Aktualisierung: 07.12.2026*

@@ -2,10 +2,14 @@
 title: "Art. 19 BetmG — Widerhandlungen und qualifizierte Fälle"
 weight: 19
 date: 2026-09-06
-lastmod: 2026-10-30
+lastmod: 2026-12-07
 description: "Praxiskommentar zu Art. 19 BetmG: Grundtatbestände des Betäubungsmittelhandels, Anstaltentreffen, Mengenschwellen und Kumulationsprinzip bei wiederholten Einzelhandlungen (BGE 150 IV 213), Banden- und Gewerbsmässigkeit, gesetzliche Strafmilderung bei Eigenkonsumfinanzierung sowie Konkurrenzen und obligatorische Landesverweisung."
 tags: ["BetmG", "Betäubungsmittel", "Drogenhandel", "Mengenschwelle", "Gewerbsmässigkeit", "Bandenmässigkeit", "Anstaltentreffen", "Schwerer Fall", "Landesverweisung"]
 revisions:
+  - date: 2026-12-07
+    by: "Antigravity Agent"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 6B_461/2026 vom 16. November 2026 (E. 3.1.1–3.1.3 und E. 3.2): unentgeltliche Abgabe von Crack («taffes») als Veräussern («aliéner») nach Art. 19 Abs. 1 lit. c BetmG sowie Abgrenzung zu Art. 19a Ziff. 1 und Art. 19b Abs. 1 BetmG. entscheidsuche.ch ohne Treffer (total: 0), Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026; alle Aussagen und Pinpoints gegen den französischen Originalvolltext (get_decision) geprüft."
   - date: 2026-10-30
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -51,7 +55,7 @@ Besondere verfahrens- und migrationsrechtliche Brisanz erlangt Art. 19 Abs. 2 Be
 | **F** | **Qualifikation: Ausbildungsstätten für Jugendliche (Abs. 2 lit. d)** | Zugänglichmachen an/in Schulen und Jugendstätten | Gewerbsmässiges Handeln im räumlichen Nahebereich |
 | **G** | **Strafmilderung (Abs. 3 lit. a & b)** | Fakultative Strafrahmenmilderung nach freiem Ermessen | Nachweis von Betäubungsmittelabhängigkeit und Konsumfinanzierungsabsicht |
 | **H** | **Auslandstaten und Territorialität (Abs. 4)** | Stellvertretende Strafrechtspflege bei Nichtauslieferung | Identität der Strafbarkeit und Lex-Mitior-Prüfung |
-| **I** | **Konkurrenzen und Landesverweisung** | Art. 19a BetmG (Eigenkonsum); Art. 66a Abs. 1 lit. o StGB | Abzug der Eigenkonsummenge; obligatorische Landesverweisung bei Abs. 2 |
+| **I** | **Konkurrenzen und Landesverweisung** | Art. 19a BetmG (Eigenkonsum), Art. 19b BetmG (gemeinsamer Konsum); Art. 66a Abs. 1 lit. o StGB | Abzug der Eigenkonsummenge; Ausschluss von Art. 19a/19b bei Drittabgabe ohne Vorbereitungsabsicht; obligatorische Landesverweisung bei Abs. 2 |
 
 ---
 
@@ -63,7 +67,7 @@ Besondere verfahrens- und migrationsrechtliche Brisanz erlangt Art. 19 Abs. 2 Be
 Art. 19 Abs. 1 BetmG normiert eine umfassende Kaskade von Auffang- und Einzeltatbeständen. Der Begriff des «Betäubungsmittels» richtet sich nach Art. 2 BetmG i.V.m. den Verzeichnissen der Betäubungsmittelverordnung (BetmKV). Die Tathandlungen erfassen den gesamten Lebenszyklus der Droge:
 - **Erzeugung (lit. a)**: Anbauen von Drogenpflanzen, chemische Synthese oder Extrahieren.
 - **Logistik und Transit (lit. b)**: Lagern, Versenden, Befördern, Einführen, Ausführen und Durchführen.
-- **Inverkehrbringen (lit. c)**: Veräussern (Verkauf, Tausch), Verordnen oder jedes Verschaffen an Dritte (unentgeltliche Abgabe, Kommission).
+- **Inverkehrbringen (lit. c)**: Veräussern (Verkauf, Tausch), Verordnen oder jedes Verschaffen an Dritte (unentgeltliche Abgabe, Kommission). Art. 19 Abs. 1 lit. c BetmG erfasst jede Handlung, die die Übergabe eines Betäubungsmittels an eine andere Person bewirkt ([BGer 6B_461/2026 vom 16. November 2026 E. 3.1.1](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026)). Auch die unentgeltliche Abgabe von Crack an eine Drittperson zum unmittelbaren Konsum in Form einzelner Züge («taffes») erfüllt den Begriff des Veräusserns («aliéner») im Sinne von Art. 19 Abs. 1 lit. c BetmG — selbst dann, wenn das Betäubungsmittel nicht im Hinblick auf einen späteren persönlichen Konsum der empfangenden Person übergeben wird ([BGer 6B_461/2026 vom 16. November 2026 E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026)).
 - **Innehabung und Erwerb (lit. d)**: Besitz, Aufbewahrung und Erwerb für fremde Zwecke oder Weitergabe.
 - **Finanzierung (lit. e)**: Bereitstellung von Geldmitteln oder Vermittlung von Krediten für den Drogenhandel.
 - **Öffentliche Aufforderung / Werbung (lit. f)**: Öffentlich wirksame Bekanntgabe von Bezugsmöglichkeiten oder Werben für den Drogenkonsum.
@@ -243,8 +247,13 @@ Art. 19 Abs. 4 BetmG statuiert ein universelles Strafverfolgungsprinzip für im 
 - Wer Drogen erwirbt, besitzt und konsumiert, begeht für die Konsumhandlung eine Übertretung nach Art. 19a BetmG.
 - Handelt der Täter gleichzeitig mit Drogen, stehen Art. 19 Abs. 1 (bzw. Abs. 2) und Art. 19a BetmG in **echter Realkonkurrenz** ([BGE 110 IV 99](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-110-IV-99_1984-10-26.html)).
 - Konsumierte Mengen dürfen nicht in die Qualifikationsberechnung nach Art. 19 Abs. 2 lit. a BetmG einfliessen.
+- **Ausschluss bei Drittbeteiligung (Art. 19a Ziff. 1 BetmG)**: Die privilegierende Strafnorm von Art. 19a Ziff. 1 BetmG wird nach ständiger Rechtsprechung restriktiv ausgelegt und greift nicht mehr, sobald Widerhandlungen gegen Art. 19 BetmG Dritte zum Betäubungsmittelkonsum veranlassen bzw. Dritte dem Konsum von Betäubungsmitteln ausgesetzt werden ([BGer 6B_461/2026 vom 16. November 2026 E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026) und [E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026)). Wer — selbst zur Befriedigung des eigenen Bedarfs — Handel treibt, Betäubungsmittel verkauft oder Dritten (potenziellen Konsumentinnen und Konsumenten) die Beschaffung ermöglicht, kann nicht von Art. 19a Ziff. 1 BetmG profitieren ([BGer 6B_461/2026 vom 16. November 2026 E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026)).
 
-#### 2. Obligatorische Landesverweisung nach Art. 66a Abs. 1 lit. o StGB
+#### 2. Abgrenzung zu Art. 19b BetmG (Vorbereitung geringfügiger Mengen zum gemeinsamen Konsum)
+- Nach Art. 19b Abs. 1 BetmG ist straflos, wer sich darauf beschränkt, Betäubungsmittel in geringfügigen Mengen für den eigenen Konsum vorzubereiten oder um Dritten über 18 Jahren nach unentgeltlicher Abgabe den gleichzeitigen gemeinsamen Konsum zu ermöglichen ([BGer 6B_461/2026 vom 16. November 2026 E. 3.1.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026)).
+- **Besondere Absicht erforderlich**: Für die zweite Alternative von Art. 19b Abs. 1 BetmG genügt ein bloss tatsächlicher gleichzeitiger gemeinsamer Konsum nicht. Vielmehr muss der Täter mit der besonderen Absicht («dessein particulier») gehandelt haben, das Betäubungsmittel zur Ermöglichung eines gleichzeitigen gemeinsamen Konsums vorzubereiten ([BGer 6B_461/2026 vom 16. November 2026 E. 3.1.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026) und [E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026)). Fehlt es an einem solchen Vorbringen oder Anhaltspunkt im Sachverhalt, greift bei unentgeltlicher Abgabe von Crack («taffes») an eine Drittperson Art. 19 Abs. 1 lit. c BetmG ([BGer 6B_461/2026 vom 16. November 2026 E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_461_2026)).
+
+#### 3. Obligatorische Landesverweisung nach Art. 66a Abs. 1 lit. o StGB
 - Verurteilungen nach **Art. 19 Abs. 2 BetmG** lösen für ausländische Staatsangehörige zwingend eine **Landesverweisung von 5 bis 15 Jahren** aus.
 - Ein Absehen von der Landesverweisung ist ausschliesslich über die Härtefallklausel von Art. 66a Abs. 2 StGB möglich, deren Voraussetzungen vom Bundesgericht äusserst restriktiv gehandhabt werden (ausgeprägte Integration, schwere Erkrankung oder unmenschliche Behandlung im Herkunftsstaat).
 - **Verteidigungstaktische Weichenstellung**: Das Bestreiten der Qualifikationsmerkmale (Abs. 2) mit dem Ziel einer Verurteilung nach dem Grundtatbestand (Abs. 1) entscheidet in der Praxis primär über das Verhindern der obligatorischen Landesverweisung.
@@ -292,6 +301,6 @@ In den kantonalen Gerichten (insb. Obergericht Aargau und Zürich) führte die s
 
 ## Weiterführende Dokumente zu Art. 19 BetmG
 
-* [Rechtsprechung zu Art. 19 BetmG](rechtsprechung/): Ausführliche Übersicht von 12 Leitentscheiden des Bundesgerichts und kantonaler Gerichte mit Abstracts und Volltextlinks.
+* [Rechtsprechung zu Art. 19 BetmG](rechtsprechung/): Ausführliche Übersicht von 15 Leit- und weiteren Entscheiden des Bundesgerichts und kantonaler Gerichte mit Abstracts und Volltextlinks.
 * [Strafzumessungskommentar zu Art. 19 BetmG](strafzumessung/): Empirische Volltextauswertung von 16 Referenz- und Berufungsentscheiden (18 belegte Täter-Strafzumessungen) mit Einsatzstrafen (9 bis 120 Monate), bezifferten Asperationszuschlägen und Dispositiv-Gegenproben.
 

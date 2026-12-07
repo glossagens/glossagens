@@ -51,6 +51,22 @@ Aufgrund des täglichen Rechtsprechungs-Monitors (Abgleich von Leitentscheiden v
 - **Leitentscheid**: [SG VersGer EL 2026/9 vom 5. November 2026](https://www.entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_EL-2026-9_2026-11-05.pdf) (erfasst am 04.12.2026, Rückweisung)
 - **Relevanz für die Praxis**: Das Versicherungsgericht St. Gallen lehnt ausdrücklich die bundesgerichtliche Praxis ab, wonach EL-Organe bei der Anrechnung eines hypothetischen Erwerbseinkommens des Ehegatten an die Invaliditätsbemessung der IV gebunden sind. EL-Organe hätten den Invaliditätsgrad immer selbst zu bestimmen. Das Bundesgericht dürfte sich damit erneut befassen müssen. Art. 11a ELG ist die zentrale Norm zum Verzichtseinkommen; ein Kommentar würde die bundesgerichtliche Linie und diese kantonale Gegenposition nebeneinander darstellen.
 
+### 8. Art. 192 SchKG (i.V.m. Art. 194 SchKG) — Amtsweiser Konkurs ohne vorgängige Betreibung und Anhörungspflicht (Schuldbetreibungs- und Konkursrecht)
+- **Leitentscheid**: [BGer 5A_640/2026 vom 19. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026) (publiziert am 07.12.2026, zur Publikation vorgesehen)
+- **Relevanz für die Praxis**: Grundsatzentscheid in Fünferbesetzung zum Verfahren beim amtsweisen Konkurs nach Überschuldungsanzeige der Revisionsstelle: Das Bundesgericht präzisiert [BGE 150 III 315](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-150-III-315_2024.html) und stellt klar, dass eine schriftliche Stellungnahme des Verwaltungsrats genügt und weder Art. 168 SchKG noch Art. 190 Abs. 2 SchKG analog eine mündliche Verhandlung gebieten. Zudem wird Art. 6 Abs. 1 EMRK für anwendbar erklärt, im Summarverfahren (Art. 256 Abs. 1 ZPO) jedoch ein klares und unzweideutiges Verhandlungsbegehren verlangt. Schlägt die Brücke zwischen den bereits kommentierten `Art. 190 SchKG` und `Art. 725b OR`.
+
+### 9. Art. 107 BGG — Bindungswirkung des bundesgerichtlichen Rückweisungsentscheids (Bundesrechtspflege)
+- **Leitentscheid**: [BGer 6B_502/2026 vom 18. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_502_2026) (publiziert am 07.12.2026, Gutheissung)
+- **Relevanz für die Praxis**: Präzisiert die Reichweite der Bindungswirkung nach Art. 107 Abs. 2 BGG: Sie erfasst nicht nur die rechtliche Würdigung, sondern auch den festgestellten Sachverhalt. Eine Vorinstanz darf nach Rückweisung keine ihr bereits bekannten, im ersten Entscheid jedoch bewusst nicht festgestellten anamnestischen Angaben der Geschädigten nachschieben, um Beweislücken zu schliessen. Zentrales Praxiswerkzeug für jedes Rechtsmittel- und Rückweisungsverfahren.
+
+### 10. Art. 20a DBG — Transponierung, Umgehungsvorbehalt und allgemeine Steuerumgehung (Steuerrecht)
+- **Leitentscheid**: [VD Tribunal cantonal FI.2025.0129 vom 8. Oktober 2026](https://www.entscheidsuche.ch/docs/VD_Omni/VD_TC_031_FI-2025-0129_2026-10-08.html) (erfasst am 05.12.2026 im Annex auf bger-update.ch; Beschwerde beim BGer hängig unter `9C_743/2026`)
+- **Relevanz für die Praxis**: Klärt das Zusammenspiel zwischen Transponierung (Art. 20a Abs. 1 lit. b DBG) und allgemeiner Steuerumgehung bei gestaffelten Beteiligungsübertragungen eines einzelnen Steuerpflichtigen unter der 5-%-Schwelle. Da diese Abgrenzung höchstrichterlich noch offen ist und Unternehmensumstrukturierungen unmittelbar prägt, bietet sich Art. 20a DBG als direkte Ergänzung zu `Art. 20 DBG` an.
+
+### 11. Art. 59c KVV — Tarifprüfung, Benchmarking-Pauschalabzug und Parallelisierung (Krankenversicherungsrecht)
+- **Leitentscheid**: [BVGer C-1960/2022 vom 23. November 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_C-1960-2022_2026-11-23.pdf) (erfasst am 05.12.2026 im Annex auf bger-update.ch)
+- **Relevanz für die Praxis**: Praxisleitender Entscheid zur Festsetzung ambulanter TARMED-Taxpunktwerte bei intransparenten Kostendaten eines Spitalverbands: Das Bundesverwaltungsgericht verwirft erstmals einen pauschalen Benchmarking-Abzug als untauglich und wendet die Parallelisierung reformatorisch an. Ergänzt das bereits erschlossene Krankenversicherungsrecht (`Art. 25 ff. KVG`).
+
 ## Lücken aus bestehenden Themen
 
 Hier stehen jene Bestimmungen, die bereits von mindestens einem Thema bei Glossagens geführt werden, aber noch keinen eigenen Gesetzeskommentar besitzen:

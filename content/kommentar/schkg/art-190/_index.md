@@ -2,10 +2,14 @@
 title: "Art. 190 SchKG — Konkurs ohne vorgängige Betreibung auf Gläubigerantrag"
 weight: 190
 date: 2026-07-18
-lastmod: 2026-10-15
+lastmod: 2026-12-07
 description: "Kommentar zu Art. 190 SchKG: Konkurseröffnung ohne vorgängige Betreibung — Gläubigerqualität, Zahlungseinstellung, flüchtiger Schuldner, Vermögensverheimlichung, Gehörsanspruch, Beweismass, Novenrecht und Grenzkasuistik."
 tags: ["SchKG", "Konkurs", "Zahlungseinstellung", "Konkurs ohne Betreibung", "Flucht", "Gläubigerantrag", "Verheimlichung", "Kasuistik", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-07
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Einarbeitung von BGer 5A_640/2026 vom 19. Oktober 2026 (E. 5.2, 5.3.2, 5.3.3.2, 5.4): Abgrenzung von Art. 190 Abs. 2 SchKG zu Art. 192 i.V.m. Art. 194 Abs. 1 SchKG und Art. 256 Abs. 1 ZPO (keine analoge Anwendung beim amtsweisen Konkurs nach Überschuldungsanzeige). Originalvolltext via opencaselaw (get_decision) gegen jede Aussage geprüft; entscheidsuche.ch lieferte total: 0, Rückfall-Link auf opencaselaw."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -105,6 +109,8 @@ Zahlungseinstellung bedeutet die **dauerhafte und nachhaltige Weigerung oder Unf
 **Rz. 19** **Verzicht auf Einvernahme**: Die Einvernahme kann entbehrlich sein, wenn der Schuldner bereits umfassend Stellung nehmen konnte und sich die Sachlage nicht geändert hat ([BGer 5A_516/2021 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-516-2021_2021-10-18.html): Sistierung wegen COVID-19-Stundung; Schuldner konnte sich an Hauptverhandlung äussern).
 
 **Rz. 20** **Öffentliche Bekanntmachung**: Fehlt ein bekannter Aufenthaltsort, erfolgt die Zustellung der Verfügungen und des Konkurserkenntnisses durch öffentliche Bekanntmachung (Art. 141 Abs. 1 lit. a ZPO). Dies setzt den unbekannten Aufenthaltsort voraus ([BGer 5A_66/2025 E. 5.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-66-2025_2025-06-06.html#consideration_5.2)).
+
+**Rz. 20a** **Abgrenzung zu Art. 192 SchKG — keine zwingende Verhandlung beim amtsweisen Konkurs nach Überschuldungsanzeige**: Die Pflicht zur kurzfristigen Vorladung und Einvernahme des Schuldners nach Art. 190 Abs. 2 SchKG gilt ausschliesslich für die Konkurseröffnung auf Gläubigerantrag und ist auf die amtsweise Konkurseröffnung ohne vorgängige Betreibung nach Art. 192 SchKG (namentlich infolge einer Überschuldungsanzeige gemäss Art. 725b Abs. 3 i.V.m. Art. 729c OR) **nicht analog anwendbar** ([BGer 5A_640/2026 vom 19. Oktober 2026, E. 5.3.2, 5.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026)). Da Art. 194 Abs. 1 SchKG zudem nicht auf Art. 168 SchKG verweist, steht es im Verfahren nach Art. 192 SchKG gemäss Art. 256 Abs. 1 ZPO im freien Ermessen des Gerichts, auf eine Verhandlung zu verzichten und nach Einräumung einer Frist zur schriftlichen Stellungnahme aufgrund der Akten zu entscheiden ([BGer 5A_640/2026 vom 19. Oktober 2026, E. 5.2, 5.3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026)). Das Bundesgericht begründet diese Abgrenzung strukturell: Während Art. 190 SchKG einen Konkurs auf Antrag eines von der vorgängigen Betreibung befreiten Gläubigers betrifft — wobei der Bestand seiner Forderung nicht zwingend geprüft wurde und die Erfüllung bestimmter Voraussetzungen eine Prüfung der Absicht des Schuldners einschliesst —, ergeht der Konkurs nach Art. 192 SchKG von Amtes wegen in gesetzlich abschliessend geregelten Fällen, beruht im Anwendungsfall von Art. 725b OR auf der obligatorischen Anzeige der Gesellschaftsorgane sowie einer revidierten Bilanz und unterliegt zum Schutz der Allgemeinheit besonderen Beschleunigungsanforderungen ([BGer 5A_640/2026 vom 19. Oktober 2026, E. 5.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026)). Soweit die Lehre bei Art. 192 SchKG verlangt, die überschuldete Gesellschaft sei analog zu Art. 190 Abs. 2 SchKG «anzuhören», deckt dies sowohl die mündliche Einvernahme als auch die schriftliche Stellungnahme ab; auch unter Art. 6 § 1 EMRK obliegt es im Anwendungsbereich von Art. 256 Abs. 1 ZPO der Partei (selbst ohne anwaltliche Vertretung), eine öffentliche Verhandlung klar und unmissverständlich zu beantragen ([BGer 5A_640/2026 vom 19. Oktober 2026, E. 5.3.3.2, 5.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026)).
 
 ### IV. Verfahrensrechtliche Besonderheiten
 

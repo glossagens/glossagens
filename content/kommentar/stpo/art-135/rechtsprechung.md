@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 135 StPO"
 weight: 99
 date: 2026-06-03
-lastmod: "2026-08-10"
+lastmod: 2026-12-07
 description: "Übersicht der Entscheide zu Art. 135 StPO – Entschädigung der amtlichen Verteidigung"
 tags: ["Rechtsprechung", "StPO", "amtliche Verteidigung", "Entschädigung"]
+revisions:
+  - date: 2026-12-07
+    by: "Antigravity"
+    model: "Antigravity"
+    note: "Aufnahme von BGer 6B_257/2026 vom 16. November 2026 unter «Weitere Bundesgerichtsentscheide» (Delegation an brevetierte Kanzleimitarbeitende, Begründungspflicht bei Kürzung einer detaillierten Stundenliste; E. 2.1.2, E. 2.1.5–2.1.6, E. 2.4.1–2.4.4). Volltext via opencaselaw (get_decision) geprüft; entscheidsuche.ch ohne Treffer (total: 0), Link auf opencaselaw-Rückfall-URL."
 ---
 
 ## Leitentscheide (BGE und BGer)
@@ -67,6 +72,12 @@ tags: ["Rechtsprechung", "StPO", "amtliche Verteidigung", "Entschädigung"]
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### [BGer 6B_257/2026 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_257_2026), E. 2.1.2, E. 2.1.5–2.1.6 und E. 2.4.1–2.4.4
+- **Thema**: Delegation von Aufgaben an brevetierte Kanzleimitarbeitende und Begründungspflicht bei Honorarkürzung (Gutheissung)
+- **Sachverhalt**: Eine neu eingesetzte amtliche Verteidigerin im Kanton Waadt reichte für das Berufungsverfahren eine detaillierte Stundenliste über 24h58 ein, wovon 15h03 sowie ein Gefangenenbesuch auf einen nicht selbst amtlich bestellten brevetierten Mitarbeiter (Kollaborateur) ihrer Kanzlei entfielen. Die Cour d'appel pénale des Waadtländer Kantonsgerichts strich diese Mitarbeiterstunden mangels persönlicher Verhinderung der Verteidigerin bzw. besonderer Umstände grundsätzlich vollumfänglich, berücksichtigte jedoch «ausnahmsweise» pauschal 5 Stunden für Rechtsabklärungen und Berufungserklärung und strich die Gefangenenbesuchs-Vacation.
+- **Kernaussage**: Die amtliche Verteidigung darf Aufgaben des Mandats an einen brevetierten Mitarbeiter derselben Kanzlei delegieren; eine Streichung der Mitarbeiterstunden allein mangels persönlicher Verhinderung oder besonderer Umstände verletzt Bundesrecht, da die in der Lehre (BSK-Ruckstuhl; CR-Harari/Jakob/Santamaria) angeführten Konstellationen wie Terminkollision oder Dringlichkeit lediglich beispielhaft sind (E. 2.1.2, E. 2.4.1–2.4.3). Massgebend ist im Einzelfall, dass durch den Beizug kein unnötiger Mehraufwand durch Arbeitsverdopplung entsteht und die eingesetzte amtliche Verteidigung wirksame Leitung und Aufsicht über das Mandat ausübt (E. 2.4.2–2.4.3). Zudem verletzt die pauschale Reduktion einer detaillierten Stundenliste auf «ausnahmsweise» 5 Stunden ohne kurze Angabe, weshalb bestimmte Positionen ungerechtfertigt oder übersetzt sein sollen, die aus dem rechtlichen Gehör fliessende Begründungspflicht (Art. 29 Abs. 2 BV, Art. 3 Abs. 2 lit. c und Art. 107 StPO; E. 2.1.5, E. 2.4.4).
+- **Einschlägig für**: Abs. 1 (Entschädigung delegierter Mitarbeiterleistungen) sowie Begründungspflicht (Art. 29 Abs. 2 BV)
 
 ### [BGer 6B_360/2014 vom 30. Oktober 2014](https://mcp.opencaselaw.ch/entscheid/bger_6B_360_2014), E. 1.4
 - **Thema**: Keine Parteistellung der amtlichen Verteidigung

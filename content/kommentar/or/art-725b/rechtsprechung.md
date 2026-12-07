@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 725b OR"
 weight: 99
 date: 2026-09-11
-lastmod: 2026-10-23
+lastmod: 2026-12-07
 description: "Übersicht der Rechtsprechung zu Art. 725b OR (und aArt. 725 Abs. 2 OR) – Leitentscheide und kantonale Urteile zur Überschuldung, Zwischenabschlüssen, Rangrücktritt, 90-Tage-Regel und Richterbenachrichtigung."
 tags: ["Rechtsprechung", "OR", "Überschuldung", "Rangrücktritt", "Konkurs", "Aktienrecht", "Sanierung"]
 revisions:
+  - date: 2026-12-07
+    by: "Antigravity (Commentary Editor)"
+    model: "Antigravity"
+    note: "BGer 5A_640/2026 vom 19. Oktober 2026 (E. 3, 5.1–5.4) unter II. Weitere Entscheide ergänzt; Sachverhalt, Kernaussage, Pinpoints und Ergebnis gegen den französischen Volltext via swiss-caselaw (get_decision) und heruntergeladenen Originaltext geprüft, Link auf opencaselaw-Rückfall-URL da entscheidsuche total: 0."
   - date: 2026-10-23
     by: "Antigravity Agent"
     model: "Gemini 3.8 Flash"
@@ -62,6 +66,14 @@ revisions:
 
 ## II. Weitere Bundesgerichts- und kantonale Entscheide
 
+### Kein Anspruch auf mündliche Verhandlung bei Konkurseröffnung von Amtes wegen (Art. 192 SchKG, Art. 256 Abs. 1 ZPO, Art. 6 Ziff. 1 EMRK)
+[BGer 5A_640/2026 vom 19. Oktober 2026 E. 3 und E. 5.1–5.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026)
+* **Sachverhalt**: Die Revisionsstelle einer im Luftfahrtbereich tätigen Aktiengesellschaft zeigte dem erstinstanzlichen Gericht im Wallis die offensichtliche Überschuldung der Gesellschaft an (Art. 729c i.V.m. Art. 725b Abs. 5 OR). Die Ersatzrichterin forderte bei der Revisionsstelle die Bilanz per 31. Dezember 2025 zu Fortführungs- und Liquidationswerten sowie beim Betreibungsamt einen Betreibungsregisterauszug ein und setzte der Gesellschaft eine zehntägige Frist zur schriftlichen Stellungnahme im summarischen Verfahren mit dem Hinweis, dass bei Säumnis aufgrund der Akten entschieden werde. Die nicht anwaltlich vertretene Gesellschaft reichte eine schriftliche Stellungnahme mit Beilagen ein, machte drei Sanierungsmassnahmen geltend (u.a. beabsichtigter Flugzeugverkauf und hängiger Haftpflichtprozess) und erklärte am Schluss, für weitere Auskünfte sowie für eine Anhörung oder ein Gespräch zur Verfügung zu stehen. Ohne Durchführung einer mündlichen Verhandlung eröffnete die Richterin den Konkurs (Unterdeckung zu Fortführungswerten CHF 758'885.20; Rangrücktritt von CHF 250'000.-- ungenügend). Das Kantonsgericht Wallis wies die Beschwerde ab.
+* **Kernaussage**: Das Bundesgericht (Fünferbesetzung) bestätigte die Zulässigkeit des schriftlichen Aktenentscheids und präzisierte seine Rechtsprechung zu BGE 150 III 315 E. 5.4: Zeigt die Revisionsstelle eine offensichtliche Überschuldung an (eine Substitutionsmassnahme zum Schutz aktueller und künftiger Gläubiger sowie der Allgemeinheit; E. 5.1), muss der Verwaltungsrat Gelegenheit erhalten, dem Konkursgericht seinen Standpunkt darzulegen (E. 5.3.1). Im summarischen Konkursverfahren von Amtes wegen nach Art. 192 SchKG i.V.m. Art. 256 Abs. 1 ZPO sind weder Art. 168 SchKG (auf den Art. 194 SchKG nicht verweist) noch Art. 190 Abs. 2 SchKG (der nur für Gläubigerbegehren gilt) anwendbar; das Gericht entscheidet nach freiem Ermessen schriftlich oder mündlich, wobei eine schriftliche Stellungnahme genügt (E. 5.3.2, E. 5.4). Zwar fällt die Konkurseröffnung infolge Überschuldung wegen des Entzugs der Verfügungsbefugnis (Art. 204 SchKG) und der Auswirkungen auf den Bestand der juristischen Person in den Anwendungsbereich von Art. 6 Ziff. 1 EMRK (E. 5.3.3.1). Im Summarverfahren muss eine Partei eine öffentliche Verhandlung jedoch klar und unzweideutig beantragen und dartun, inwiefern ein persönlicher Eindruck entscheidend ist; andernfalls darf ein stillschweigender Verzicht angenommen werden (E. 5.3.3.2). Die blosse Erklärung am Ende einer Eingabe, für eine Anhörung oder ein Gespräch zur Verfügung zu stehen, bildet keinen klaren Verhandlungsantrag — auch nicht bei einer nicht anwaltlich vertretenen Partei (E. 3, E. 5.4). Bei spruchreifer Aktenlage und ungewissen Sanierungsaussichten (vgl. Art. 293a Abs. 3 SchKG) darf das Konkursgericht selbst bei gestelltem Begehren ohne Verhandlung aufgrund der Akten entscheiden (E. 5.3.3.2, E. 5.4).
+* **Ergebnis**: Abweisung der Beschwerde in Zivilsachen (Gerichtskosten CHF 5'000.-- zu Lasten der Beschwerdeführerin).
+
+---
+
 ### Ausschliessliche Legitimation zur Überschuldungsanzeige nach Art. 725b OR
 [BGer 5A_790/2017 vom 03.09.2018 E. 3.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-790-2017_2018-09-03.html)
 * **Sachverhalt**: Ein Gesellschaftsgläubiger verlangte ohne Betreibung gestützt auf Art. 190 Abs. 1 Ziff. 2 SchKG die Konkurseröffnung über eine AG und machte geltend, die Gesellschaft sei aktenkundig überschuldet, die Organe hätten die Benachrichtigung pflichtwidrig unterlassen.
@@ -104,4 +116,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 23. Oktober 2026*
+*Letzte Aktualisierung: 7. Dezember 2026*
