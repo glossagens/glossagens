@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 25 ATSG — Rückerstattung"
 weight: 99
 date: 2026-06-12
-lastmod: 2026-12-02
+lastmod: 2026-12-08
 description: "Übersicht der Rechtsprechung zu Art. 25 ATSG: Leitentscheide des Bundesgerichts (BGE) und kantonale Urteile zu Rückerstattungspflicht, Wiedererwägungsvorbehalt, Erlassvoraussetzungen (guter Glaube und Härte), Verwirkungsfristen, strafrechtlicher Verjährung und Beitragsrückerstattung."
 tags: ["Rechtsprechung", "ATSG", "Rückerstattung", "Verwirkung", "Erlass", "Guter Glaube", "Grosse Härte", "Praxisänderung", "Zweiter Anlass"]
 revisions:
+  - date: 2026-12-08
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_254/2026 vom 24. November 2026 (publiziert am 08.12.2026): Rückkommenstitel und Wahrung der Verwirkungsfristen (Art. 25 Abs. 2 ATSG) bei EL-Rückforderung wegen verschwiegenen Grundeigentums im Ausland; Beweislastumkehr bei Mitwirkungspflichtverletzung und Unbeachtlichkeit einer allfälligen späteren Zwangsverwertung für die vergangene Leistungsperiode; Echtes-Novum-Verbot (Art. 99 Abs. 1 BGG); Rückweisung zur Abklärung des Wechselkurses. Volltext und Erwägungen am offiziellen BGer-Originalvolltext geprüft (entscheidsuche.ch noch ohne Treffer, Rückfall-URL opencaselaw)."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -212,4 +216,14 @@ Zurück zum Kommentar: [Art. 25 ATSG — Rückerstattung](./)
 
 ---
 
-*Letzte Aktualisierung: 2. Dezember 2026*
+### [BGer 8C_254/2026 vom 24. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026) — Rückkommenstitel bei verschwiegenem Auslandsgrundeigentum, Verwirkungsfristen und spätere Zwangsverwertung (EL-Rückforderung)
+
+- **Gericht / Instanz**: Bundesgericht, IV. öffentlich-rechtliche Abteilung (Vorinstanz: Verwaltungsgericht des Kantons Bern, Urteil EL 200 2024 549 vom 11. März 2026)
+- **Thema**: Rückkommenstitel und Wahrung der Verwirkungsfristen (Art. 25 Abs. 2 ATSG) bei schuldhafter Melde- und Mitwirkungspflichtverletzung; Beweislastumkehr (Art. 28 Abs. 1 und 2, Art. 43 Abs. 1 ATSG); Unbeachtlichkeit einer allfälligen späteren Zwangsverwertung für vergangene Leistungsperioden; Echtes-Novum-Verbot (Art. 99 Abs. 1 BGG); Rückweisung zur Abklärung des Wechselkurses
+- **Sachverhalt**: Ein 1967 geborener Bezüger rentenloser Ergänzungsleistungen (EL) war seit 2012 Eigentümer einer ihm am 19. September 2015 definitiv übertragenen Liegenschaft im Iran, verneinte jedoch gegenüber der Ausgleichskasse des Kantons Bern in den Jahren 2014, 2017, 2021 und 2023 wiederholt die Frage nach Grundeigentum. Nachdem am 1. Dezember 2023 ein aus dem Persischen ins Englische übersetzter «Property Evaluation Report» vom 4. bzw. 11. Oktober 2023 (Verkehrswert 20'550'000'000 Rial, von der Kasse umgerechnet auf Fr. 433'054.-) eingegangen war, berechnete die Ausgleichskasse den EL-Anspruch rückwirkend vom 1. März 2019 bis 31. Dezember 2023 neu, forderte mit vier Verfügungen vom 15. Februar 2024 insgesamt Fr. 78'389.- zurück und verneinte am 23. Februar 2024 einen EL-Anspruch ab 1. Januar 2024. Das Verwaltungsgericht des Kantons Bern bestätigte den Einspracheentscheid. Vor Bundesgericht reichte der Beschwerdeführer erstmals eine nach dem vorinstanzlichen Urteil entstandene Auskunft der ESTV vom 9. April 2026 ein und machte unter anderem ein behördliches Zwangsvollstreckungsverfahren bzw. fehlende Verwertbarkeit sowie Fehler bei der Wechselkursumrechnung geltend.
+- **Kernaussage**: Die wissentliche und willentliche Nichtmeldung des seit 2012 bestehenden Grundeigentums im Iran sowie die wiederholten aktiven Falschangaben begründeten eine schuldhafte Melde- und Mitwirkungspflichtverletzung, die einen Rückkommenstitel für die rückwirkende Neuberechnung (1. März 2019 bis 31. Dezember 2023) bildete; die Verwirkungsfristen gemäss Art. 25 Abs. 2 ATSG waren mit den Rückforderungsverfügungen vom 15. Februar 2024 gewahrt (E. 3, 4.2 und 4.3). Die nach dem angefochtenen Urteil vom 11. März 2026 datierende ESTV-Auskunft vom 9. April 2026 ist nach Art. 99 Abs. 1 BGG als echtes Novum unzulässig (E. 4.1). Mangels Belegen zu behaupteten Schulden und zur angeblichen Zwangsverwertung durfte die Vorinstanz zufolge der Verletzung der verstärkten Mitwirkungspflicht (Art. 43 Abs. 1, Art. 28 Abs. 1 und 2 ATSG) auf eine Beweislastumkehr zulasten des Versicherten schliessen; zudem änderte selbst eine zwischenzeitliche Zwangsverwertung nichts daran, dass der Versicherte im massgeblichen Zeitraum Eigentümer war, weshalb sich eine spätere Verwertung (ebenso wie aktuelle Transferhindernisse) allenfalls auf einen möglichen zukünftigen EL-Anspruch auswirken könnte (E. 4.3 und 4.5). Die Beschwerde wurde indes teilweise gutgeheissen und die Sache an die Vorinstanz zurückgewiesen, weil diese den von ihr herangezogenen Rial-Wechselkurs («Finanzen.ch») nicht nachvollziehbar begründet sowie bestehende multiple Wechselkurse im Iran und Art. 23 Abs. 1 ELV ausser Acht gelassen hatte (E. 4.6.1–4.6.3).
+- **Einschlägig für**: Abs. 1 Satz 1 (Rückkommenstitel und Unrechtmässigkeit bei verschwiegenem Vermögen), Abs. 2 Satz 1 (Wahrung der Verwirkungsfristen) sowie Verfahren (Beweislastumkehr, Novenverbot)
+
+---
+
+*Letzte Aktualisierung: 8. Dezember 2026*

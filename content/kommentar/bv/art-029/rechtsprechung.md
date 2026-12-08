@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 29 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-05
-description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch und unentgeltliche Rechtspflege."
-tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "überspitzter Formalismus", "Wiedererwägung", "unentgeltliche Rechtspflege", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
+lastmod: 2026-12-08
+description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch sowie unentgeltliche Rechtspflege und Rechtsverbeiständung (BGer 2C_423/2026)."
+tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "überspitzter Formalismus", "Wiedererwägung", "unentgeltliche Rechtspflege", "unentgeltliche Verbeiständung", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
 revisions:
+  - date: 2026-12-08
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_423/2026 vom 3. November 2026 (publiziert 08.12.2026) in Abschnitt II (Weitere Entscheide): Unentgeltliche Rechtsverbeiständung nach Art. 29 Abs. 3 BV bei Waffenbeschlagnahme; Master der Universität Neuenburg in Kirchenrecht und kirchlichem Recht als untauglicher Nachweis allgemeiner juristischer Kenntnisse (Abgrenzung zu BGer 7B_393/2024 E. 2.6.2); Pflicht zur Prüfung von Eingriffsschwere und Komplexität; Nutzung von KI-Hilfsmitteln (Verweis auf BGer 5A_607/2026 E. 4.3.1). entscheidsuche.ch für 2C_423/2026 ohne Treffer (total: 0), Rückfall-URL verwendet; Kernaussage und Pinpoints (E. 3.1–3.4, E. 5) gegen den französischen Originalvolltext (/tmp/bger_2C_423_2026.utf8.txt) sowie BGer 7B_393/2024 und BGer 5A_607/2026 via entscheidsuche.ch geprüft."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -274,6 +278,14 @@ revisions:
 
 ---
 
+#### [BGer 2C_423/2026 vom 3. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_423_2026)
+- **Thema**: Unentgeltliche Rechtsverbeiständung nach Art. 29 Abs. 3 BV bei Waffenbeschlagnahme; juristische Fachkenntnisse (Master in Kirchenrecht und kirchlichem Recht) und Nutzung von KI-Hilfsmitteln
+- **Kernaussage**: Die unentgeltliche Verbeiständung nach Art. 29 Abs. 3 BV beurteilt sich nach der objektiven Notwendigkeit im Einzelfall anhand der konkreten Verfahrensumstände, der Komplexität in Tat und Recht, der Rechtskenntnisse der Partei und der Tragweite des Entscheids; dass eine Partei zum Verfassen ihrer Rechtsschriften auf technische Hilfsmittel (künstliche Intelligenz) zurückgreift, bedeutet für sich allein nicht, dass sie sich im Verfahren nicht selbst zurechtfindet (E. 3.2 mit Verweis auf [BGer 5A_607/2026 E. 4.3.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-607-2026_2026-08-10.html)). Eine Vorinstanz stellt den Sachverhalt willkürlich fest (Art. 97 Abs. 1 BGG), wenn sie einem Gesuchsteller den Rechtsbeistand im Verfahren gegen eine Waffenbeschlagnahme unter Berufung auf einen vermeintlichen *Master of Law* der Universität Genf verweigert, obwohl das Diplom tatsächlich von der Universität Neuenburg verliehen wurde und ausschliesslich das Studium des Kirchenrechts und des kirchlichen Rechts (*droit canon et droit ecclésiastique*) belegt; ein solcher Abschluss ist untauglich zum Nachweis allgemeiner juristischer Kenntnisse zur Selbstvertretung (E. 3.3). Der Verweis auf [BGer 7B_393/2024 E. 2.6.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-393-2024_2024-10-03.html) trägt nicht, weil dort lediglich unter dem Blickwinkel der Willkür und ohne Berücksichtigung der tatsächlich studierten Fächer geprüft wurde; zudem fehlten im kantonalen Entscheid konkrete Feststellungen zu Art der beschlagnahmten Waffen, Beschlagnahmegrund, Eingriffsschwere und Verfahrenskomplexität (E. 3.3). Teilweise Gutheissung (soweit eingetreten), Aufhebung im Punkt der verweigerten weiteren unentgeltlichen Rechtspflege und Rückweisung (E. 3.4, E. 5).
+- **Einschlägig für**: Art. 29 Abs. 3 BV; unentgeltliche Rechtsverbeiständung; juristische Kenntnisse der Partei; Master in Kirchenrecht; KI-Hilfsmittel; Willkür bei Sachverhaltsfeststellung (Art. 97 Abs. 1 BGG); Waffenbeschlagnahme
+- **Relevante Erwägungen**: E. 3.1–3.4 und E. 5
+
+---
+
 #### [BVGer A-3785/2025 vom 30. September 2026](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-3785-2025_2026-09-30.pdf)
 - **Thema**: Rechtliches Gehör und Überraschungsverbot vor fristloser Kündigung im öffentlich-rechtlichen Dienstverhältnis
 - **Kernaussage**: Der verfassungsrechtliche Anspruch auf rechtliches Gehör nach Art. 29 Abs. 2 BV i.V.m. Art. 30 Abs. 1 VwVG verlangt, dass dem Angestellten vor dem Erlass einer fristlosen Kündigung die konkreten Vorwürfe eröffnet werden und ihm Gelegenheit geboten wird, sich dazu zu äussern. Eine fristlose Auflösung des öffentlich-rechtlichen Arbeitsverhältnisses ohne vorgängige Anhörung stellt eine schwerwiegende Verletzung des Gehörsanspruchs dar.
@@ -293,4 +305,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2. Dezember 2026*
+*Letzte Aktualisierung: 8. Dezember 2026*

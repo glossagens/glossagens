@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 112 StGB"
 weight: 99
 date: 2026-09-05
-lastmod: "2026-09-05"
+lastmod: 2026-12-08
 description: "Übersicht der Rechtsprechung zu Art. 112 StGB — Mord: Besondere Skrupellosigkeit, Beweggrund, Art der Ausführung, In-dubio-pro-reo-Abgrenzung, Gesamtwürdigung, Strafzumessung."
 tags: ["Rechtsprechung", "StGB", "Mord", "Skrupellosigkeit", "Heimtücke", "Grausamkeit", "In dubio pro reo", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-08
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_677/2026 vom 24. November 2026 (E. 1.1–1.4.6) unter «II. Weitere Entscheide» ergänzt. Prüfweg: entscheidsuche-Suche ergab 0 Treffer, Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_6B_677_2026 verwendet; Sachverhalt, Kernaussage und Pinpoints direkt gegen den wörtlichen französischen Originalvolltext (relevancy.bger.ch) verifiziert."
   - date: 2026-09-05
     by: "Claude Code"
     model: "glm-5.1"
@@ -86,6 +90,14 @@ revisions:
 
 - **Kernaussage**: Tritt der tatbestandsmässige Erfolg nicht ein, so ist die Strafe jedenfalls zu mindern (Art. 22 i.V.m. Art. 48a StGB). Das Mass der zulässigen Reduktion hängt beim vollendeten Versuch unter anderem von der Nähe des tatbestandsmässigen Erfolges und von den tatsächlichen Folgen der Tat ab (E. 1, 2).
 - **Einschlägig für**: Art. 112 StGB, Art. 22 StGB, Art. 48a StGB (Versuch, Strafmilderung).
+
+---
+
+### [BGer 6B_677/2026 vom 24. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_677_2026) E. 1.1–1.4.6 — Versuchter Mord: Patriarchalischer Kontrollanspruch, brutale Ausführung und fehlende Lebensgefahr
+
+- **Sachverhalt**: Der 1971 geborene Beschwerdeführer, ein in der Schweiz als Flüchtling anerkannter afghanischer Staatsangehöriger, lebte auch nach der Einreise mit seiner Ehefrau nach dem Prinzip der Vorherrschaft des Mannes und kontrollierte sowie misshandelte sie (A.a, A.c–A.d). Nachdem sie sich wegen häuslicher Gewalt an Behörden gewandt und die Kindesschutzbehörde (APEA) eine Sozialabklärung veranlasst hatte, begab sich das Ehepaar am 21. November 2022 vor dem angekündigten Hausbesuch in einen Wald bei X.________, wo beide zusammen 5 dl Wodka tranken (A.e–A.f). Als die Ehefrau seinen Vorschlag ablehnte, zur Verhinderung einer Kindswegnahme nach Afghanistan zurückzukehren, versetzte er ihr einen Faustschlag, der sie bäuchlings zu Boden warf, ergriff einen 83,5 cm langen und 789 g schweren (rund 80 cm langen, knapp 900 g schweren) Baumast und schlug damit während mehrerer Minuten, bis gegen zehn Minuten ohne Unterbruch, auf ihren Hinterkopf ein, wobei er auf Farsi «stirb, stirb» («meurs, meurs») rief (A.f, E. 1.3). Er liess auch auf die Schreie einer Passantin hin nicht von seinem Opfer ab, sondern erst, als diese mit zwei herbeigeholten Arbeitern zurückkehrte (A.f, E. 1.4.4.2). Die Vorinstanz verurteilte ihn bei gutachterlich festgestellter mittelgradig verminderter Schuldfähigkeit u. a. wegen versuchten Mordes zu 10 Jahren Freiheitsstrafe (A, E. 1.4).
+- **Kernaussage**: (1) Das Bundesgericht bestätigt die Grundsätze zu Art. 112 StGB nach BGE 141 IV 61 E. 4.1: Mord erfordert eine auf einer Gesamtwürdigung der äusseren und inneren Tatumstände beruhende besondere Skrupellosigkeit, die eine vollkommene Verachtung fremden Lebens offenbart; Eventualvorsatz genügt (E. 1.1.1). (2) Für ein versuchtes Tötungsdelikt (Art. 112 i.V.m. Art. 22 Abs. 1 StGB) ist nicht erforderlich, dass das Opfer verletzt wird oder die zugefügten Verletzungen objektiv lebensgefährdend waren; massgebend ist die Verwirklichung des subjektiven Tatbestands (Tötungsvorsatz), zumal der Tod der Ehefrau ohne das Eingreifen Dritter eingetreten wäre (E. 1.1.2, 1.2). (3) Die Vorinstanz durfte gestützt auf Zeugenaussagen, Verletzungsbild, Arztbericht und psychiatrisches Gutachten willkürfrei auf Tötungsvorsatz (trotz mittelgradig verminderter Schuldfähigkeit) sowie auf einen besonders verwerflichen Beweggrund schliessen, weil der Täter seine Ehefrau lieber tot sah, als dass sie sich seiner patriarchalischen Kontrolle entzog und Einfluss auf das Familienleben nahm (E. 1.4.3–1.4.5). Gegen die rechtliche Qualifikation als (versuchter) Mord erhob der Beschwerdeführer im Übrigen keine Rüge, weshalb die Verurteilung bestätigt wurde (E. 1.4.6; Abweisung, soweit darauf eingetreten).
+- **Einschlägig für**: Art. 112 StGB, Art. 22 Abs. 1 StGB (versuchter Mord, fehlende objektive Lebensgefahr, patriarchalischer Kontrollanspruch als Beweggrund, brutale Tatausführung, verminderte Schuldfähigkeit).
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 66d StGB"
 weight: 99
 date: 2026-08-29
-lastmod: 2026-12-02
+lastmod: 2026-12-08
 description: "Übersicht der Rechtsprechung zu Art. 66d StGB — Aufschub des Vollzugs der Landesverweisung, materielle Rechtskraftsperre, Non-Refoulement, Ausschluss von Art. 8 EMRK, sexuelle Orientierung als Vollzugshindernis und medizinische Vollzugshindernisse."
 tags: ["Rechtsprechung", "StGB", "Landesverweisung", "Non-Refoulement", "Vollzug", "EMRK", "Jus Cogens", "sexuelle Orientierung"]
 revisions:
+  - date: 2026-12-08
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_677/2026 vom 24. November 2026 (E. 3.3.1–3.3.5) unter «II. Weitere Bundesgerichtsentscheide» (Schutzverlust nach Art. 5 Abs. 2 AsylG bei schwerem Gewaltdelikt eines afghanischen Flüchtlings; Glaubhaftmachung des «risque réel» bei Rückführung nach Afghanistan, Beweiswert spät eingereichter Taliban-Vorladungen und widersprüchliches Verhalten). Geprüft gegen den französischen Originalvolltext (relevancy.bger.ch); entscheidsuche.ch noch ohne Treffer (total: 0), Verlinkung über Rückfall-URL mcp.opencaselaw.ch."
   - date: 2026-12-02
     by: "Antigravity Agent"
     model: "gemini-4-neon"
@@ -81,35 +85,42 @@ revisions:
 
 ## II. Weitere Bundesgerichtsentscheide
 
-### 8. [BGer 7B_376/2025 vom 11. August 2026 E. 2.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-376-2025_2026-08-11.html)
+### 8. [BGer 6B_677/2026 vom 24. November 2026 E. 3.3.1–3.3.5](https://mcp.opencaselaw.ch/entscheid/bger_6B_677_2026)
+- **Thema**: Ausschluss vom Flüchtlingsschutz (Art. 5 Abs. 2 AsylG) und Glaubhaftmachung des *«risque réel»* bei Rückführung nach Afghanistan
+- **Kernaussage**: Ein in der Schweiz anerkannter afghanischer Flüchtling (ehemaliger Sicherheitsagent bzw. Chauffeur und Übersetzer der Schweizer Botschaft in Afghanistan), der wegen besonders grausamen versuchten Mordes an seiner Ehefrau zu zehn Jahren Freiheitsstrafe verurteilt wird und eine ausgewiesene hohe Rückfallgefahr aufweist, gefährdet die Sicherheit der Schweiz schwer und stellt eine erhebliche Gefahr für die Allgemeinheit dar, sodass er sich nicht auf das flüchtlingsrechtliche Rückschiebungsverbot berufen kann (Art. 66d Abs. 1 lit. a StGB i.V.m. Art. 5 Abs. 2 AsylG, E. 3.3.2). Unter dem absoluten Folterverbot (Art. 66d Abs. 1 lit. b StGB, Art. 3 EMRK, Art. 25 Abs. 3 BV) verneinte das Bundesgericht gestützt auf EUAA- und SEM-Berichte sowie mangels individueller gefahrerhöhender Faktoren (keine exponierte Funktion als einfacher Chauffeur/Übersetzer, keine politischen oder talibankritischen Äusserungen, vorhandenes familiäres Netz in Afghanistan) ein reales Risiko (*«risque réel»*), relativierte den Beweiswert erst über vier Jahre später an der Berufungsverhandlung nachgereichter Taliban-Vorladungen ohne Echtheitsnachweis und verwies auf das widersprüchliche Verhalten des Betroffenen, der seiner Ehefrau selbst die Rückkehr nach Afghanistan vorgeschlagen hatte, um einer Intervention der KESB (APEA) zu entgehen (E. 3.3.3–3.3.5).
+- **Einschlägig für**: Art. 66d Abs. 1 lit. a und lit. b StGB; Art. 5 Abs. 2 AsylG; Art. 3 EMRK; Art. 25 Abs. 3 BV; Afghanistan
+
+---
+
+### 9. [BGer 7B_376/2025 vom 11. August 2026 E. 2.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-376-2025_2026-08-11.html)
 - **Thema**: Bestätigung des Ausschlusses von Art. 8 EMRK bei Vater-Kind-Beziehungen
 - **Kernaussage**: Bestätigung des Grundsatzurteils 7B_594/2024: Ein algerischer Staatsangehöriger mit 18 Vorstrafen, der sich für den Vollzugsaufschub einzig auf nach Entlassung aus dem Strafvollzug wiederaufgelebte Kontakte und Besuchsrechte zu seinen drei minderjährigen Kindern beruft, begründet kein Rechtsschutzinteresse, da Art. 66d Abs. 1 lit. b StGB den Schutz des Familienlebens nicht erfasst.
 - **Einschlägig für**: Art. 66d Abs. 1 lit. b StGB
 
 ---
 
-### 9. [BGer 7B_585/2026 vom 11. August 2026 E. 1.3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-585-2026_2026-08-11.html)
+### 10. [BGer 7B_585/2026 vom 11. August 2026 E. 1.3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-585-2026_2026-08-11.html)
 - **Thema**: Qualifizierte Darlegungspflicht für die Zulässigkeit der Beschwerde im Vollzugsstadium
 - **Kernaussage**: Es reicht zur Begründung der Beschwerdelegitimation gegen einen Vollzugsentscheid nicht aus, isolierte Sachverhaltsveränderungen zu behaupten; vielmehr muss die betroffene Person nachweisen, dass die geltend gemachten Tatsachen zwingend zu einer anderen Verhältnismässigkeitsprüfung führen müssen.
 - **Einschlägig für**: Art. 81 Abs. 1 lit. b BGG; Art. 66d Abs. 1 StGB
 
 ---
 
-### 10. [BGer 6B_502/2024 vom 7. Februar 2025 E. 3.5.1, 6.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-502-2024_2025-02-07.html)
+### 11. [BGer 6B_502/2024 vom 7. Februar 2025 E. 3.5.1, 6.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-502-2024_2025-02-07.html)
 - **Thema**: Glaubhaftmachung eines «risque réel» bei allgemeiner geopolitischer Instabilität (Syrien)
 - **Kernaussage**: Für die Annahme eines Vollzugshindernisses gemäss Art. 66d Abs. 1 lit. b StGB bedarf es stichhaltiger Gründe, die ein konkretes und ernsthaftes reales Risiko (*risque réel*) einer Misshandlung belegen. Die allgemein schwierige oder kriegerische Lage in Syrien begründet für sich allein noch kein definitives Vollzugshindernis.
 - **Einschlägig für**: Art. 66d Abs. 1 lit. b StGB; länderspezifische Krisenlagen
 
 ---
 
-### 11. [BGer 6B_45/2020 vom 14. März 2022 E. 3.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-45-2020_2022-03-14.html)
+### 12. [BGer 6B_45/2020 vom 14. März 2022 E. 3.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-45-2020_2022-03-14.html)
 - **Thema**: Restriktive Handhabung der Ausnahme vom Flüchtlingsschutz (Art. 5 Abs. 2 AsylG)
 - **Kernaussage**: Die Ausnahme vom flüchtlingsrechtlichen Non-Refoulement-Gebot gemäss Art. 66d Abs. 1 lit. a zweiter Teilsatz StGB i.V.m. Art. 5 Abs. 2 AsylG ist eng auszulegen. Sie setzt eine schwerwiegende und gegenwärtige Gefährdung der Allgemeinheit durch den Täter voraus.
 - **Einschlägig für**: Art. 66d Abs. 1 lit. a StGB
 
 ---
 
-### 12. [BGer 6B_1223/2022 vom 22. März 2023 E. 1.2.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1223-2022_2023-03-22.html)
+### 13. [BGer 6B_1223/2022 vom 22. März 2023 E. 1.2.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1223-2022_2023-03-22.html)
 - **Thema**: Rechtliches Gehör im Vollzugsverfahren
 - **Kernaussage**: Entscheide über den Vollzug einer strafrechtlichen Landesverweisung sind mit Beschwerde in Strafsachen anfechtbar, sofern ein Verzicht auf den Vollzug gestützt auf Art. 66d StGB verlangt wird und veränderte Umstände dargetan werden.
 - **Einschlägig für**: Art. 66d Abs. 1 StGB; Art. 29 Abs. 2 BV
@@ -118,7 +129,7 @@ revisions:
 
 ## III. Kantonale Entscheide
 
-### 13. [Verwaltungsgericht ZH VB.2024.00429 vom 6. Februar 2025](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2024-00429_2025-02-06.html)
+### 14. [Verwaltungsgericht ZH VB.2024.00429 vom 6. Februar 2025](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2024-00429_2025-02-06.html)
 - **Kanton**: Zürich
 - **Thema**: Prüfung von Art. 8 EMRK und Boultif/Üner-Kriterien durch die Vollzugsbehörde (überholte Mindermeinung)
 - **Kernaussage**: Die Kammer bejahte, dass die Vollzugsbehörde bei nachträglicher Heirat mit einem Schweizer Bürger und der Geburt eines Schweizer Säuglings verpflichtet sei, neue Verhältnismässigkeitsaspekte unter Art. 8 EMRK über Art. 66d StGB hinaus zu prüfen. Die abweichende Meinung der Kammerminderheit verneinte dies und wurde durch das spätere Grundsatzurteil BGer 7B_594/2024 bestätigt.
@@ -126,7 +137,7 @@ revisions:
 
 ---
 
-### 14. [Verwaltungsgericht ZH VB.2026.00159 vom 4. Juni 2026](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2026-00159_2026-06-04.html)
+### 15. [Verwaltungsgericht ZH VB.2026.00159 vom 4. Juni 2026](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2026-00159_2026-06-04.html)
 - **Kanton**: Zürich
 - **Thema**: Ausschluss vom Flüchtlingsschutz bei Serientätern (Art. 5 Abs. 2 AsylG) und Sicherheitslage Zentralirak
 - **Kernaussage**: Einem anerkannten Flüchtling wird der Aufschub verweigert, wenn er wiederholt schwere Verbrechen verübt hat. Allgemeine Verweise auf Spannungen im Zentralirak begründen 23 Jahre nach der Ausreise als Kind kein konkretes Risiko unter Art. 3 EMRK.
@@ -134,7 +145,7 @@ revisions:
 
 ---
 
-### 15. [Verwaltungsgericht ZH VB.2024.00625 vom 31. Januar 2025](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2024-00625_2025-01-31.html)
+### 16. [Verwaltungsgericht ZH VB.2024.00625 vom 31. Januar 2025](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2024-00625_2025-01-31.html)
 - **Kanton**: Zürich
 - **Thema**: Safe Country Chile, Bandenkriminalität und Umkehr der Begründungslast (Abs. 2)
 - **Kernaussage**: Bei sicheren Herkunftsstaaten greift die Vermutung von Art. 66d Abs. 2 StGB. Vorbringen über Vergeltungsaktionen krimineller Banden vermögen die Vermutung nicht umzustossen, wenn die staatlichen Behörden grundsätzlich schutzfähig und schutzwillig sind.
@@ -142,7 +153,7 @@ revisions:
 
 ---
 
-### 16. [Tribunal cantonal VD PE.2025.0139 vom 14. November 2025](https://entscheidsuche.ch/docs/VD_Omni/VD_TC_031_PE-2025-0139_2025-11-14.html)
+### 17. [Tribunal cantonal VD PE.2025.0139 vom 14. November 2025](https://entscheidsuche.ch/docs/VD_Omni/VD_TC_031_PE-2025-0139_2025-11-14.html)
 - **Kanton**: Waadt
 - **Thema**: Medizinische Vollzugsbedingungen und Medical Handover
 - **Kernaussage**: Der Vollzug einer Landesverweisung bei gesundheitlichen Beeinträchtigungen darf nur durchgeführt werden, wenn adäquate Vorkehren für die medizinische Betreuung während des Transports und ein formeller *medical handover* an eine Fachinstitution im Zielstaat sichergestellt sind (unter Verweis auf BGer 7B_1022/2024).
@@ -163,4 +174,4 @@ Im Rahmen des Vollaudits vom 2. Dezember 2026 wurden folgende Entscheide aus Kom
 
 ---
 
-*Letzte Aktualisierung: 2. Dezember 2026*
+*Letzte Aktualisierung: 8. Dezember 2026*

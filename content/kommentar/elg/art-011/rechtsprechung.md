@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 11 ELG"
 weight: 99
 date: 2026-07-20
-lastmod: 2026-07-20
-description: "Übersicht der Rechtsprechung zu Art. 11 ELG (anrechenbare Einnahmen; Einkommensverzicht; unentgeltliches Wohnen; Vermögensverschwendung; Reinvermögensanrechnung)"
+lastmod: 2026-12-08
+description: "Übersicht der Rechtsprechung zu Art. 11 ELG (anrechenbare Einnahmen; Einkommensverzicht; unentgeltliches Wohnen; Vermögensverschwendung; Reinvermögensanrechnung; ausländisches Grundeigentum)"
 tags: ["Rechtsprechung", "ELG", "anrechenbare Einnahmen", "Einkommensverzicht", "Vermögensverschwendung"]
+revisions:
+  - date: 2026-12-08
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 8C_254/2026 vom 24. November 2026 (E. 2.2–4.6.3) unter «II. Weitere Entscheide» eingearbeitet. Prüfung: entscheidsuche.ch-Abfrage ergab total 0 (Rückfall-URL mcp.opencaselaw.ch); Sachverhalt und Kernaussage gegen den wörtlichen Originalvolltext geprüft."
 ---
 
 # Rechtsprechungssammlung zu Art. 11 ELG
@@ -45,6 +50,11 @@ tags: ["Rechtsprechung", "ELG", "anrechenbare Einnahmen", "Einkommensverzicht", 
 
 ## II. Weitere Entscheide
 
+### Ausländisches Grundeigentum: Mitwirkungspflicht, Verwertbarkeit und parallele Wechselkurse
+[BGer 8C_254/2026 vom 24. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026) (IV. öffentlich-rechtliche Abteilung; teilweise Gutheissung und Rückweisung)
+* **Sachverhalt:** Der 1967 geborene Bezüger rentenloser Ergänzungsleistungen verschwieg der Ausgleichskasse des Kantons Bern über mehrere Jahre eine seit 2012 in seinem Eigentum stehende (am 19. September 2015 definitiv übertragene) Liegenschaft im Iran. Gestützt auf einen am 1. Dezember 2023 eingereichten, aus dem Persischen ins Englische übersetzten amtlichen «Property Evaluation Report» über 20'550'000'000 Rial (per 4. bzw. 11. Oktober 2023) rechnete die Ausgleichskasse Fr. 433'054.- an, forderte für den Zeitraum vom 1. März 2019 bis 31. Dezember 2023 insgesamt Fr. 78'389.- zurück und verneinte den EL-Anspruch ab dem 1. Januar 2024 wegen Überschreitens des Vermögensgrenzwerts von Fr. 100'000.- (Art. 9a Abs. 1 ELG). Das Verwaltungsgericht des Kantons Bern bestätigte dies und stützte die Währungsumrechnung per Schätzungsdatum (11. Oktober 2023) auf die Webseite «Finanzen.ch», ohne auf die vom Versicherten geltend gemachten mehreren Wechselkurssysteme im Iran (gestützt auf den freien Marktkurs habe der Wert Fr. 36'000.- betragen) und eingereichte Berichte des SECO und der deutsch-iranischen Industrie- und Handelskammer einzugehen.
+* **Kernaussage:** Das Bundesgericht bestätigte, dass die Ausgleichskasse und das kantonale Gericht angesichts der schuldhaften Verletzung der Auskunfts- und Mitwirkungspflicht (Art. 28 Abs. 1 und 2, Art. 43 Abs. 1 ATSG) sowie fehlender Belege zu behaupteten Schulden oder einer Zwangsverwertung (Umkehr der Beweislast) auf den einzigen vorliegenden amtlichen Bewertungsbericht abstellen durften ([E. 4.2–4.4](https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026)). Auch den für den zurückliegenden Zeitraum nicht substanziierten Einwand fehlender tatsächlicher Verwertbarkeit bzw. fehlender Transferierbarkeit des Erlöses verwarf es ([E. 4.5](https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026)). Hingegen wies es die Sache zur Neubeurteilung der Währungsumrechnung zurück: Figuriert die Fremdwährung nicht in den Zolltabellen (WEL Rz. 3453.02), verletzt das Gericht seine Untersuchungs- und Begründungspflicht, wenn es ohne Kenntnis der Berechnungsgrundlagen auf «Finanzen.ch» abstellt, sich mit substanziierten Einwänden zu parallelen Wechselkurssystemen (offizieller staatlicher Kurs, NIMA-Kurs, freier Marktkurs) sowie eingereichten SECO- und Handelskammer-Berichten nicht auseinandersetzt und nicht grundsätzlich auf den Stichtag des **1. Januar des Bezugsjahres** nach Art. 23 Abs. 1 ELV abstellt ([E. 4.6.1–4.6.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026)).
+
 ### BGer 9C_934/2009 (28. April 2010, I. sozialrechtliche Abteilung)
 - **Thema**: Art. 10 ELG, Art. 11 ELG; massgebendes Einkommen; anrechenbare Einnahmen
 - **Zitate**: 222
@@ -53,4 +63,4 @@ tags: ["Rechtsprechung", "ELG", "anrechenbare Einnahmen", "Einkommensverzicht", 
 
 ---
 
-*Letzte Aktualisierung: 2026-07-20*
+*Letzte Aktualisierung: 2026-12-08*

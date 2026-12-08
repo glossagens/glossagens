@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 5 AsylG"
 weight: 99
 date: 2026-10-23
-lastmod: 2026-10-23
+lastmod: 2026-12-08
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 5 AsylG — Leitentscheide des Bundesgerichts und des Bundesverwaltungsgerichts sowie kantonale Entscheide zum flüchtlingsrechtlichen Rückschiebungsverbot (Non-Refoulement), zur Kettenrückschiebung, zu Ausnahmen bei Gemeingefahr und zum absoluten Folterverbot."
 tags: ["Rechtsprechung", "AsylG", "Non-Refoulement", "Rückschiebungsverbot", "Gemeingefahr", "Folterverbot", "BGE", "BVGE"]
+revisions:
+  - date: 2026-12-08
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 6B_677/2026 vom 24. November 2026 (E. 3.3.1–3.3.5) unter II. Weitere Entscheide; Sachverhalt, Kernaussage und Pinpoints gegen den französischen Originalvolltext (relevancy.bger.ch, lokal unter /tmp/bger_6B_677_2026.utf8.txt) geprüft; Verlinkung via Rückfall-URL opencaselaw nach entscheidsuche-Abfrage (total: 0)."
 ---
 
 ## I. Leitentscheide
@@ -45,6 +50,13 @@ tags: ["Rechtsprechung", "AsylG", "Non-Refoulement", "Rückschiebungsverbot", "G
 ---
 
 ## II. Weitere Entscheide
+
+### Ausnahme vom Non-Refoulement bei versuchtem Mord (Art. 5 Abs. 2 AsylG) und fehlender individueller Gefahr nach Art. 3 EMRK
+**[BGer 6B_677/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_677_2026)** vom 24. November 2026 (I. strafrechtliche Abteilung)
+- **Sachverhalt**: Ein 1971 geborener afghanischer Staatsangehöriger, der nach Tätigkeit als Sicherheitsagent bzw. Chauffeur und Übersetzer für die schweizerische Botschaft in Afghanistan nach der Machtübernahme der Taliban 2021 in der Schweiz als Flüchtling anerkannt worden war, schlug im November 2022 mit einem Holzast wiederholt und minutenlang auf den Kopf seiner Ehefrau ein, nachdem diese seinen Vorschlag zur Rückkehr nach Afghanistan (zwecks Abwendung einer Kindesschutzmassnahme) abgelehnt hatte. Das Kantonsgericht Wallis verurteilte ihn wegen versuchten Mordes und Übertretung des BetmG zu einer unbedingten Freiheitsstrafe von 10 Jahren (sowie einer Busse von 200 Fr.), ordnete eine ambulante Behandlung nach Art. 63 StGB sowie eine 15-jährige Landesverweisung (mit SIS-Ausschreibung) an.
+- **Kernaussage**: Die Ausnahme vom flüchtlingsrechtlichen Rückschiebungsverbot (Art. 66d Abs. 1 lit. a Satz 2 StGB i.V.m. Art. 5 Abs. 2 AsylG) ist restriktiv auszulegen und erfordert, dass der Täter eine Gefahr für die Allgemeinheit des Aufnahmelandes darstellt (E. 3.3.1). Bei einer Verurteilung zu einer unbedingten Freiheitsstrafe von 10 Jahren wegen besonders grausam und skrupellos versuchten Mordes an der Ehefrau sowie einer ausgewiesenen (gutachterlich einhellig als hoch eingestuften) Rückfallgefahr gefährdet der Betroffene die Sicherheit der Schweiz schwerwiegend und stellt eine erhebliche Gefahr für die Allgemeinheit dar, sodass der Flüchtlingsstatus der Landesverweisung nicht entgegensteht (E. 2.3, 3.2.3 und 3.3.2). Auch das absolute menschenrechtliche Rückschiebungsverbot nach Art. 66d Abs. 1 lit. b StGB, Art. 25 Abs. 3 BV und Art. 3 EMRK steht dem Vollzug nicht entgegen, wenn kein individueller «risque réel» dargetan ist — insbesondere wenn erst im Berufungsverfahren eingereichte Taliban-Vorladungen mangels nachgewiesener Authentizität nicht überzeugen, bei dem einfachen Soldaten bzw. Botschaftschauffeur und -übersetzer keine exponierte Funktion belegt ist, ein familiäres Netz in Afghanistan fortbesteht und der Betroffene durch seinen eigenen Plan einer Rückkehr nach Afghanistan widersprüchliches Verhalten gezeigt hat (E. 3.3.3–3.3.5).
+
+---
 
 ### Vorrang des absoluten Folterverbots vor der Gemeingefährlichkeitsklausel
 **[AG OG BE.2004.00046](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_006_BE-2004-00046_2005-12-02.pdf)** vom 2. Dezember 2005 (Obergericht Aargau, 2. Kammer)

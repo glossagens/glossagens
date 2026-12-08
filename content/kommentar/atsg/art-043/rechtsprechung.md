@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 43 ATSG — Abklärung"
 weight: 99
 date: 2026-07-31
-lastmod: 2026-12-01
+lastmod: 2026-12-08
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 43 ATSG: Amtsermittlungsprinzip, Beweiswürdigung, Mitwirkungspflichten und Mahnverfahren."
 tags: ["Rechtsprechung", "ATSG", "Abklärung", "Amtsermittlungsprinzip", "Mitwirkungspflicht", "Sozialversicherungsrecht"]
 revisions:
+  - date: 2026-12-08
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_254/2026 vom 24. November 2026 zuoberst in Abschnitt II (Verstärkte Mitwirkungspflicht und Beweislastumkehr bei verschwiegenem Auslandsvermögen; Grenzen durch Untersuchungs- und Begründungspflicht bei der Wechselkursumrechnung). Entscheidsuche lieferte 0 Treffer, Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026 verwendet; Sachverhalt und Kernaussage direkt gegen den wörtlichen Originalvolltext (relevancy.bger.ch, E. 3, 4.2–4.6.3) geprüft."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -42,6 +46,11 @@ Zurück zum Kommentar: [Art. 43 ATSG — Abklärung](./)
 ---
 
 ## II. Weitere Entscheide
+
+### Verstärkte Mitwirkungspflicht bei verschwiegenem Auslandsvermögen und Grenzen bei der Wechselkursumrechnung
+* **Entscheid**: [BGer 8C_254/2026 vom 24. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026) (Urteil der IV. öffentlich-rechtlichen Abteilung)
+* **Sachverhalt**: Ein 1967 geborener Bezieher rentenloser Ergänzungsleistungen war seit 2012 (definitive Übertragung am 19. September 2015) Eigentümer einer Liegenschaft im Iran, verneinte die Frage nach Grundeigentum gegenüber der Ausgleichskasse des Kantons Bern in den Jahren 2014, 2017, 2021 und 2023 jedoch wiederholt und lieferte trotz mehrmaliger schriftlicher Aufforderung ausser einem am 1. Dezember 2023 eingegangenen, ins Englische übersetzten «Property Evaluation Report» vom 4. bzw. 11. Oktober 2023 (Verkehrswert 20'550'000'000 Rial) keine weiteren Unterlagen. Gestützt darauf rechnete die Ausgleichskasse für die Liegenschaft einen Vermögenswert von Fr. 433'054.- an, forderte mit vier Verfügungen vom 15. Februar 2024 für den Zeitraum vom 1. März 2019 bis 31. Dezember 2023 insgesamt Fr. 78'389.- zurück und verneinte mit Verfügung vom 23. Februar 2024 einen EL-Anspruch ab dem 1. Januar 2024. Das Verwaltungsgericht des Kantons Bern bestätigte den Einspracheentscheid vom 22. Juli 2024 mit Urteil vom 11. März 2026 und schützte die Umrechnung unter Verweis auf den Wechselkurs der Webseite «Finanzen.ch» (etwas über Fr. 438'000.- per 11. Oktober 2023), ohne auf die vom Beschwerdeführer eingereichten Berichte des SECO und der deutsch-iranischen Industrie- und Handelskammer zu den parallelen iranischen Wechselkurssystemen (offizieller Kurs, NIMA-Kurs, freier Marktwechselkurs) einzugehen. Das Bundesgericht hiess die Beschwerde teilweise gut, hob das vorinstanzliche Urteil auf und wies die Sache zur weiteren Abklärung des Wechselkurses an das Verwaltungsgericht zurück; im Übrigen wies es die Beschwerde ab.
+* **Kernaussage**: EL-ansprechende und -beziehende Personen trifft eine verstärkte Mitwirkungspflicht bei der Sachverhaltsabklärung nach Art. 43 Abs. 1 i.V.m. Art. 28 Abs. 1 und 2 ATSG, insbesondere hinsichtlich Tatsachen, welche sie besser kennen als die Verwaltung und welche diese ohne ihre Mitwirkung gar nicht oder nicht mit vernünftigem Aufwand erheben kann (E. 4.3). Bestreitet die versicherte Person über Jahre hinweg aktiv und wider besseres Wissen ausländisches Grundeigentum und unterlässt sie auch später zumutbare Auskünfte sowie Belege (Erwerbstitel, Grundbuchauszüge, Schriftstücke zu behaupteten Schulden oder einer Zwangsverwertung), liegt eine schuldhafte Verletzung der Mitwirkungspflicht vor, von der sie weder ein Passentzug noch spät vorgebrachte Beschaffungsschwierigkeiten entbinden; dies führt zur Umkehr der Beweislast und rechtfertigt es, mangels entgegenstehender Anhaltspunkte auf das einzige eingereichte amtliche Bewertungsdokument («Property Evaluation Report») abzustellen (E. 3, 4.2–4.5). Selbst bei Verletzung der Mitwirkungspflicht verletzt das kantonale Gericht jedoch seine Untersuchungs- und Begründungspflicht nach Bundesrecht, wenn es für die Umrechnung in Schweizer Franken mangels Zollbehörden-Kurses (Rz. 3453.02 WEL) ohne nachvollziehbare Begründung auf eine Webseite («Finanzen.ch») abstellt, aus der sich keine Berechnungsgrundlage ableiten lässt, sich nicht mit eingereichten Berichten (SECO, deutsch-iranische Industrie- und Handelskammer) zu parallelen Wechselkurssystemen und einem Antrag auf Expertise auseinandersetzt und unter Verweis auf die Inflation auf das Bewertungsdatum statt auf den Stichtag vom 1. Januar des jeweiligen Bezugsjahres nach Art. 23 Abs. 1 ELV abstellt (E. 4.6.1–4.6.3).
 
 ### Konkrete Indizien gegen den Beweiswert eines Verlaufsgutachtens (Drogenkonsum und fehlende Längsschnittanalyse)
 * **Entscheid**: [BGer 8C_253/2026 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_253_2026) (Urteil der IV. öffentlich-rechtlichen Abteilung)

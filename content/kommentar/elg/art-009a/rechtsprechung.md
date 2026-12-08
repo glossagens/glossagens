@@ -2,14 +2,19 @@
 title: "Rechtsprechung zu Art. 9a ELG"
 weight: 99
 date: 2026-07-17
-lastmod: "2026-07-18"
-description: "Leitentscheide und weitere Rechtsprechung zu Art. 9a ELG — Vermögensschwelle, anrechenbares Vermögen, Nutzniessung am Nachlass, Verzichtsvermögen."
-tags: ["Rechtsprechung", "ELG", "Vermögensschwelle", "anrechenbares Vermögen", "Nutzniessung"]
+lastmod: 2026-12-08
+description: "Leitentscheide und weitere Rechtsprechung zu Art. 9a ELG — Vermögensschwelle, anrechenbares Vermögen, ausländisches Grundeigentum, Nutzniessung am Nachlass, Verzichtsvermögen."
+tags: ["Rechtsprechung", "ELG", "Vermögensschwelle", "anrechenbares Vermögen", "Auslandvermögen", "Nutzniessung"]
+revisions:
+  - date: 2026-12-08
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 8C_254/2026 vom 24. November 2026 unter «II. Weitere Entscheide» ergänzt und Abschnittsüberschriften an Standard («I. Leitentscheide», «II. Weitere Entscheide») angepasst; Sachverhalt, Kernaussage und Pinpoints gegen den Volltext geprüft, Verlinkung auf opencaselaw-Rückfall da entscheidsuche-Abfrage total 0 ergab."
 ---
 
 # Rechtsprechung zu Art. 9a ELG — Voraussetzungen hinsichtlich des Vermögens
 
-## Leitentscheide
+## I. Leitentscheide
 
 ### BGer 8C_174/2026 vom 25. Juni 2026 (5er-Besetzung, Gutheissung)
 
@@ -58,7 +63,21 @@ tags: ["Rechtsprechung", "ELG", "Vermögensschwelle", "anrechenbares Vermögen",
 - Erwägung: 3c
 - Referenzen: Art. 17a ELV; Art. 3 Abs. 1 lit. f und Abs. 6 ELG (alt)
 
-## Weitere Entscheide
+## II. Weitere Entscheide
+
+### BGer 8C_254/2026 vom 24. November 2026 (3er-Besetzung, teilweise Gutheissung / Rückweisung)
+
+**Nicht selbstbewohntes ausländisches Grundeigentum, fehlender Nachweis mangelnder Verwertbarkeit und Wechselkursumrechnung bei Art. 9a Abs. 1 lit. a ELG.**
+
+* **Sachverhalt:** Der 1967 geborene Bezüger rentenloser Ergänzungsleistungen war seit 2012 (definitiv übertragen am 19. September 2015) Eigentümer einer der Ausgleichskasse nicht deklarierten Liegenschaft im Iran. Gestützt auf einen amtlichen «Property Evaluation Report» per 11. Oktober 2023 über 20'550'000'000 Rial rechnete die Ausgleichskasse einen Wert von Fr. 433'054.– an, forderte für die Zeit vom 1. März 2019 bis 31. Dezember 2023 insgesamt Fr. 78'389.– zurück und verneinte ab dem 1. Januar 2024 einen EL-Anspruch wegen Überschreitens des Grenzwerts von Fr. 100'000.– (Sparguthaben von Fr. 41'722.– per 31. Dezember 2022 zuzüglich Liegenschaft). Das Verwaltungsgericht des Kantons Bern bestätigte dies unter Heranziehung des Wechselkurses von «Finanzen.ch» (über Fr. 438'000.–).
+* **Kernaussage:** Das Bundesgericht bestätigte, dass infolge der schuldhaften Verletzung der Melde- und Mitwirkungspflichten (Art. 28 Abs. 1 und 2, Art. 43 Abs. 1 ATSG) eine Beweislastumkehr eintrat und der Versicherte weder eine angebliche Zwangsverwertung noch eine fehlende tatsächliche wirtschaftliche Verwertbarkeit im massgeblichen Beurteilungszeitraum (März 2019 bis Dezember 2023 sowie 2024) rechtsgenüglich belegt hatte; Einwände zur Unmöglichkeit der Transferierbarkeit eines Verkaufserlöses betreffen erst einen allfälligen aktuellen oder künftigen EL-Anspruch (E. 4.2–4.5). Hingegen verletzte die Vorinstanz bei der Wechselkursumrechnung ihre Untersuchungs- und Begründungspflicht: Sie begründete nicht nachvollziehbar, weshalb sie mangels eines von den Schweizer Zollbehörden publizierten Rial-Kurses (Rz. 3453.02 WEL) auf «Finanzen.ch» abstellte, setzte sich nicht mit den vom Beschwerdeführer belegten Einwänden zu mehreren Wechselkursen im Iran (insbesondere dem freien Marktkurs, der zu einem Liegenschaftswert von Fr. 36'000.– und damit zusammen mit den Sparguthaben zu einem Gesamtvermögen unter Fr. 100'000.– geführt hätte) und der beantragten Expertise auseinander und liess ausser Acht, dass nach Art. 23 Abs. 1 ELV grundsätzlich auf den jeweils am 1. Januar des Bezugsjahres massgebenden Wechselkurs abzustellen ist (E. 4.6.1–4.6.3).
+
+- Docket: [8C_254/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026)
+- Datum: 24. November 2026
+- Kammer: IV. öffentlich-rechtliche Abteilung (3er-Besetzung: Viscione, Heine, Métral)
+- Ergebnis: Teilweise Gutheissung (Aufhebung des vorinstanzlichen Urteils und Rückweisung an das Verwaltungsgericht des Kantons Bern zu weiteren Abklärungen über den Wechselkurs; Abweisung im Übrigen)
+- Erwägungen: 2.1–2.3, 4.1–4.6.3
+- Referenzen: Art. 9a Abs. 1 lit. a ELG; Abs. 1 ÜbBest. EL-Reform; Art. 17a Abs. 4 und 6 ELV; Art. 23 Abs. 1 ELV; Art. 25 Abs. 2, Art. 28 Abs. 1 und 2, Art. 43 Abs. 1 ATSG; Rz. 3453.02 WEL
 
 ### BGE 126 V 83 vom 25. April 2000
 
@@ -88,4 +107,4 @@ tags: ["Rechtsprechung", "ELG", "Vermögensschwelle", "anrechenbares Vermögen",
 
 ---
 
-*Zuletzt aktualisiert: 17. Juli 2026*
+*Zuletzt aktualisiert: 8. Dezember 2026*
