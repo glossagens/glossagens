@@ -1,0 +1,62 @@
+# Systematik-Gliederung BVG (SR 831.40) — Grundlage der generierten Artikelübersicht.
+# Gliederung aus der Fedlex-Konsolidierung vom 1.1.2025 übernommen (Teile und Titel).
+# Zuordnung über die Artikelnummer im Verzeichnisnamen; ein Artikel landet in der engsten Gruppe.
+# Grenzfälle, die die ganzzahlige Zuordnung nicht trennt: Art. 79a–79c (Sechster Teil) landen
+# bei den Strafbestimmungen, Art. 89 (Sechster Teil) beim Siebenten Teil (Art. 89a–89e).
+gruppen:
+  - name: "Erster Teil: Zweck und Geltungsbereich"
+    von: 1
+    bis: 6
+  - name: "Zweiter Teil: Versicherung"
+    von: 7
+    bis: 47
+  - name: "Obligatorische Versicherung der Arbeitnehmer"
+    von: 7
+    bis: 41
+    ebene: 2
+  - name: "Obligatorische Versicherung der Selbstständigerwerbenden"
+    von: 42
+    bis: 43
+    ebene: 2
+  - name: "Freiwillige Versicherung"
+    von: 44
+    bis: 47
+    ebene: 2
+  - name: "Dritter Teil: Organisation"
+    von: 48
+    bis: 64
+  - name: "Vorsorgeeinrichtungen und Anlagestiftungen"
+    von: 48
+    bis: 53
+    ebene: 2
+  - name: "Sicherheitsfonds und Auffangeinrichtung"
+    von: 54
+    bis: 60
+    ebene: 2
+  - name: "Aufsicht und Oberaufsicht"
+    von: 61
+    bis: 64
+    ebene: 2
+  - name: "Vierter Teil: Finanzierung der Vorsorgeeinrichtungen"
+    von: 65
+    bis: 72
+  - name: "Fünfter Teil: Rechtspflege und Strafbestimmungen"
+    von: 73
+    bis: 79
+  - name: "Rechtspflege"
+    von: 73
+    bis: 74
+    ebene: 2
+  - name: "Strafbestimmungen"
+    von: 75
+    bis: 79
+    ebene: 2
+  - name: "Sechster Teil: Umfang der Leistungen, Steuerrecht und besondere Bestimmungen"
+    von: 79
+    bis: 89
+  - name: "Siebenter Teil: Internationale Koordination"
+    von: 89
+    bis: 89
+  - name: "Achter Teil: Schlussbestimmungen"
+    von: 90
+    bis: 98

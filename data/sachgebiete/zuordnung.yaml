@@ -192,6 +192,8 @@ mwstg:
 
 nhg:
   standard: [umwelt]
+  artikel:
+    art-012: [umwelt, raumplanung, verwaltungsverfahren]
 
 ndg:
   standard: [staatsorganisation.behoerden, verwaltungsrecht]

@@ -1,0 +1,31 @@
+# Systematik-Gliederung NHG (SR 451) — Grundlage der generierten Artikelübersicht.
+# Gliederung aus der Fedlex-Konsolidierung vom 1.8.2025 übernommen (Abschnitte).
+# Zuordnung über die Artikelnummer im Verzeichnisnamen; ein Artikel landet in der engsten Gruppe.
+# Grenzfälle, die die ganzzahlige Zuordnung nicht trennt: Art. 24f–24h (5. Abschnitt) landen bei den
+# Strafbestimmungen, Art. 25b–25e (6. Abschnitt) beim 5. Abschnitt.
+gruppen:
+  - name: "Zweck"
+    von: 1
+    bis: 1
+  - name: "1. Abschnitt: Naturschutz, Heimatschutz und Denkmalpflege bei Erfüllung von Bundesaufgaben"
+    von: 2
+    bis: 12
+  - name: "Beschwerderecht der Gemeinden, Organisationen, Kantone und Bundesämter"
+    von: 12
+    bis: 12
+    ebene: 2
+  - name: "2. Abschnitt: Unterstützung durch den Bund und eigene Massnahmen des Bundes"
+    von: 13
+    bis: 17
+  - name: "3. Abschnitt: Schutz der einheimischen Tier- und Pflanzenwelt"
+    von: 18
+    bis: 23
+  - name: "4. Abschnitt: Strafbestimmungen"
+    von: 24
+    bis: 24
+  - name: "5. Abschnitt: Vollzug, Organisation und Information"
+    von: 24
+    bis: 25
+  - name: "6. Abschnitt: Schlussbestimmungen"
+    von: 25
+    bis: 26
