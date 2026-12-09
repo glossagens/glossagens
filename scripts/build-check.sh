@@ -90,6 +90,7 @@ fi
 ziel="$(mktemp -d)"
 trap 'rm -rf "$ziel"' EXIT
 
+python3 scripts/aenderungen.py
 echo "→ hugo --minify (Version $ist)"
 if ! hugo --minify --destination "$ziel"; then
   cat >&2 <<'EOF'

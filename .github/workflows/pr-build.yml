@@ -81,5 +81,8 @@ jobs:
           hugo-version: ${{ steps.hugo-version.outputs.version }}
           extended: true
 
+      - name: Letzte Änderungen
+        run: python3 scripts/aenderungen.py
+
       - name: Build
         run: hugo --minify

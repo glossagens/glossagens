@@ -4,7 +4,8 @@
  * Ablauf: Daten laden (entwurfLaden) → je Datei Frontmatter abtrennen, Text in
  * Blöcke (Leerzeile) teilen → Blöcke vergleichen; geänderte Blöcke Wort für
  * Wort vergleichen und <ins>/<del> in den Markdown-Quelltext setzen → mit
- * markdown-it rendern, mit DOMPurify bereinigen.
+ * markdown-it rendern, mit DOMPurify bereinigen. Zerlegen und Vergleichen:
+ * assets/js/vergleich.js (auch für «Änderungen hervorheben» auf den Seiten).
  */
 (function () {
   'use strict';
@@ -13,10 +14,6 @@
   if (!wurzel) return;
   var repo = wurzel.getAttribute('data-repo');
   var API = 'https://api.github.com/repos/' + repo;
-
-  // Platzhalter ohne Leerzeichen: überstehen Tokenisierung und Markdown als ein Wort.
-  var PH_WORTLAUT = 'GLENTWURFWORTLAUT';
-  var PH_SHORTCODE = 'GLENTWURFSHORTCODE';
 
   // ---------- Datenquelle ----------
   // Einzige Stelle, die GitHub kennt. Für Variante C durch einen Abruf beim
@@ -70,128 +67,24 @@
     });
   }
 
-  // ---------- Zerlegen ----------
-  function teile(text) {
-    var m = /^---\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/.exec(text);
-    return m ? { fm: m[1], body: text.slice(m[0].length) } : { fm: '', body: text };
-  }
-  function vorbereiten(md) {
-    return md
-      .replace(/\{\{[<%]\s*wortlaut\b[\s\S]*?[>%]\}\}/g, PH_WORTLAUT)
-      .replace(/\{\{[<%][\s\S]*?[>%]\}\}/g, PH_SHORTCODE)
-      .replace(/^(#{1,6}[ \t].*?)[ \t]*\{#[^}]*\}[ \t]*$/gm, '$1');
-  }
-  function bloecke(body) {
-    return vorbereiten(body.replace(/\r\n/g, '\n')).split(/\n[ \t]*\n/)
-      .map(function (b) { return b.replace(/^\n+|\s+$/g, ''); })
-      .filter(Boolean);
-  }
-  // Markdown-Links bleiben ein Token, sonst landen Tags mitten in [Text](URL);
-  // Tabellenstriche sind eigene Tokens, damit Zellen einzeln vergleichbar bleiben.
-  function tokens(s) {
-    return s.match(/\[[^\]\n]*\]\([^)\s]*\)|\s+|\||[^\s|]+/g) || [];
-  }
-
-  function woerter(toks) {
-    return toks.filter(function (t) { return /[^\s|]/.test(t); }).length;
-  }
-
-  // ---------- Markieren ----------
-  function umschliesse(stueck, tag) {
-    var m = /^(\s*)([\s\S]*?)(\s*)$/.exec(stueck);
-    return m[2] ? m[1] + '<' + tag + '>' + m[2] + '</' + tag + '>' + m[3] : stueck;
-  }
-  // Tags dürfen weder Zeilen noch Tabellenzellen überspannen und keine
-  // Zeilenmarker (Liste, Überschrift, Zitat) verschlucken.
-  function markiere(text, tag, zeilenanfang) {
-    return text.split('\n').map(function (zeile, i) {
-      var vorne = '';
-      if (i > 0 || zeilenanfang) {
-        var m = /^\s*(?:[-*+]\s+|\d+\.\s+|#{1,6}\s+|>\s*)?/.exec(zeile);
-        vorne = m[0];
-        zeile = zeile.slice(vorne.length);
-      }
-      // Trennzeile einer Tabelle (|---|:--|): markiert wäre sie keine mehr.
-      // Es gilt die neue Fassung, gestrichene Teile entfallen.
-      if (/-/.test(zeile) && /^[\s|:-]*$/.test(zeile)) return tag === 'del' ? vorne : vorne + zeile;
-      return vorne + zeile.split(/(\|)/).map(function (z) {
-        return z === '|' ? z : umschliesse(z, tag);
-      }).join('');
-    }).join('\n');
-  }
-  function wortdiff(alt, neu) {
-    var a = tokens(alt), n = tokens(neu);
-    var stuecke = Diff.diffArrays(a, n);
-    // Änderungen, die nur durch Leerzeichen getrennt sind, bilden einen Lauf:
-    // erst alles Gestrichene, dann alles Neue — statt Wort um Wort im Wechsel.
-    var aus = '', gleich = 0, weg = '', dazu = '', anfang = true;
-    function leeren() {
-      var rest = /[ \t]*$/.exec(dazu || weg)[0];
-      weg = weg.replace(/[ \t]+$/, '');
-      dazu = dazu.replace(/[ \t]+$/, '');
-      if (weg) aus += markiere(weg, 'del', anfang);
-      if (weg && dazu) aus += ' ';
-      if (dazu) aus += markiere(dazu, 'ins', anfang && !weg);
-      aus += rest;
-      weg = dazu = '';
-    }
-    stuecke.forEach(function (t) {
-      var s = t.value.join('');
-      if (!weg && !dazu) anfang = aus === '' || aus.slice(-1) === '\n';
-      if (t.added) dazu += s;
-      else if (t.removed) weg += s;
-      else if ((weg || dazu) && /^[ \t]+$/.test(s)) { if (weg) weg += s; if (dazu) dazu += s; }
-      else { leeren(); aus += s; gleich += woerter(t.value); }
+  // Zwei Fassungen einer veröffentlichten Seite (/entwurf/?pfad=…&von=…&bis=…),
+  // verlinkt von «Änderungen hervorheben» (assets/js/letzte-aenderung.js).
+  // Nur raw.githubusercontent.com, keine API.
+  function fassungenLaden(pfad, von, bis) {
+    return Promise.all([von ? roh(repo, von, pfad) : '', roh(repo, bis, pfad)]).then(function (t) {
+      return {
+        vergleich: true,
+        von: von, bis: bis,
+        dateien: [{ pfad: pfad, status: von ? 'modified' : 'added', alt: t[0], neu: t[1] }],
+        weitere: 0
+      };
     });
-    leeren();
-    var laenge = Math.max(woerter(a), woerter(n)) || 1;
-    return { md: aus, aehnlich: gleich / laenge };
-  }
-
-  // ---------- Vergleich ----------
-  function vergleiche(altText, neuText) {
-    var a = bloecke(altText), n = bloecke(neuText);
-    var aus = [];
-    var weg = [], dazu = [];
-    function leeren() {
-      var k = Math.min(weg.length, dazu.length);
-      for (var i = 0; i < k; i++) {
-        var d = wortdiff(weg[i], dazu[i]);
-        if (d.aehnlich >= 0.4) aus.push({ art: 'geaendert', md: d.md });
-        else { aus.push({ art: 'entfernt', md: weg[i] }); aus.push({ art: 'neu', md: dazu[i] }); }
-      }
-      weg.slice(k).forEach(function (b) { aus.push({ art: 'entfernt', md: b }); });
-      dazu.slice(k).forEach(function (b) { aus.push({ art: 'neu', md: b }); });
-      weg = []; dazu = [];
-    }
-    Diff.diffArrays(a, n).forEach(function (t) {
-      if (t.removed) weg = weg.concat(t.value);
-      else if (t.added) dazu = dazu.concat(t.value);
-      else {
-        leeren();
-        t.value.forEach(function (b) { aus.push({ art: 'gleich', md: b }); });
-      }
-    });
-    leeren();
-    // Kontext für «nur Änderungen»: Nachbarn geänderter Blöcke und alle Überschriften.
-    aus.forEach(function (b, i) {
-      if (b.art !== 'gleich') return;
-      var nachbar = [aus[i - 1], aus[i + 1]].some(function (x) { return x && x.art !== 'gleich'; });
-      b.kontext = nachbar || /^#{1,6}\s/.test(b.md);
-    });
-    return aus;
   }
 
   // ---------- Darstellung ----------
-  var md = null;
-  function html(quelle) {
-    md = md || window.markdownit({ html: true, linkify: false, typographer: false });
-    var h = DOMPurify.sanitize(md.render(quelle));
-    return h
-      .replace(new RegExp('(<p>)?' + PH_WORTLAUT + '(</p>)?', 'g'),
-        '<div class="gl-e-platzhalter">Gesetzeswortlaut — wird beim Build aus der amtlichen Quelle eingesetzt</div>')
-      .replace(new RegExp(PH_SHORTCODE, 'g'), '<span class="gl-e-platzhalter">Shortcode</span>');
-  }
+  var V = window.glVergleich;
+  var teile = V.teile, vergleiche = V.vergleiche;
+  function html(quelle) { return V.html(quelle, true); }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -259,7 +152,13 @@
   function rahmen(e) {
     var titel = document.getElementById('gl-e-titel');
     var banner = document.getElementById('gl-e-banner');
-    if (e.uebernommen) {
+    if (e.vergleich) {
+      titel.textContent = 'Letzte Änderung';
+      banner.textContent = 'Veröffentlichte Fassung, verglichen mit der Fassung vor der letzten Revision: ' +
+        'eingefügte Wörter grün, gestrichene rot.';
+      document.getElementById('gl-e-form').hidden = true;
+      document.title = 'Letzte Änderung – Glossagens';
+    } else if (e.uebernommen) {
       var tag = new Date(e.uebernommen).toLocaleDateString('de-CH', { day: 'numeric', month: 'long', year: 'numeric' });
       titel.textContent = 'Eingereichte Fassung';
       banner.textContent = 'Dieser Beitrag wurde nach Prüfung durch die Redaktion am ' + tag +
@@ -277,11 +176,18 @@
     rahmen(e);
     wurzel.textContent = '';
     var kopf = el('div', 'gl-e-pr');
-    kopf.appendChild(el('span', 'gl-pr-badge', e.zustand));
-    var a = el('a', null, '#' + e.nummer + ' ' + e.titel);
-    a.href = e.url;
-    a.rel = 'noopener';
-    kopf.appendChild(a);
+    if (e.vergleich) {
+      var q = new URLSearchParams(location.search);
+      var datum = function (d) { return d ? new Date(d).toLocaleDateString('de-CH', { day: 'numeric', month: 'long', year: 'numeric' }) : ''; };
+      kopf.appendChild(el('span', null, 'Fassung ' + (q.get('vonDatum') ? 'vom ' + datum(q.get('vonDatum')) : e.von.slice(0, 7)) +
+        ' → ' + (q.get('bisDatum') ? 'vom ' + datum(q.get('bisDatum')) : e.bis.slice(0, 7))));
+    } else {
+      kopf.appendChild(el('span', 'gl-pr-badge', e.zustand));
+      var a = el('a', null, '#' + e.nummer + ' ' + e.titel);
+      a.href = e.url;
+      a.rel = 'noopener';
+      kopf.appendChild(a);
+    }
     wurzel.appendChild(kopf);
 
     var schalter = el('label', 'gl-e-schalter');
@@ -302,13 +208,22 @@
   function fehler(err) {
     var t = err.limit ? 'Die Abfragegrenze von GitHub ist erreicht (60 pro Stunde). Bitte später erneut versuchen.'
       : err.status === 404 ? 'Diesen Pull Request gibt es nicht.'
+      : /^Datei nicht lesbar/.test(err.message) ? 'Die Fassung konnte nicht geladen werden (' + err.message + ').'
       : 'Der Entwurf konnte nicht geladen werden (' + err.message + ').';
     wurzel.textContent = '';
     wurzel.appendChild(el('p', 'gl-e-fehler', t));
   }
 
   function start() {
-    var nr = new URLSearchParams(location.search).get('pr');
+    var q = new URLSearchParams(location.search);
+    var pfad = q.get('pfad'), von = q.get('von') || '', bis = q.get('bis');
+    var sha = /^[0-9a-f]{40}$/;
+    if (pfad && /^content\/[^?#]*\.md$/.test(pfad) && !/\.\./.test(pfad) && bis && sha.test(bis) && (!von || sha.test(von))) {
+      wurzel.textContent = 'Lade die Fassungen …';
+      fassungenLaden(pfad, von, bis).then(zeige, fehler);
+      return;
+    }
+    var nr = q.get('pr');
     if (!nr || !/^\d+$/.test(nr)) return;
     document.getElementById('gl-e-pr').value = nr;
     document.title = 'Entwurf #' + nr + ' – Glossagens';

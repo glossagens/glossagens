@@ -37,6 +37,11 @@ jobs:
           hugo-version: ${{ steps.hugo-version.outputs.version }}
           extended: true
 
+      # «Änderungen hervorheben»: Fassung vor der letzten Revision je Seite
+      # (braucht die volle Historie, siehe fetch-depth oben).
+      - name: Letzte Änderungen
+        run: python3 scripts/aenderungen.py
+
       - name: Build
         run: hugo --minify
 

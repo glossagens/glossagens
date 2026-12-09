@@ -755,3 +755,19 @@ div.gl-e-platzhalter { display: block; }
 .gl-entwurf-wo { color: var(--gg-muted); }
 .dark .gl-entwurf-balken { background: #2b2516; color: #e0d6bf; border-left-color: #b8932a; }
 .dark .gl-entwurf-wo { color: #9a9284; }
+
+/* «Zuletzt bearbeitet» / «Änderungen hervorheben» (assets/js/letzte-aenderung.js) */
+.gl-ae-leiste { font-size: .82rem; color: var(--gg-muted); margin: -.25rem 0 1rem; }
+.gl-ae-knopf { color: var(--gg-accent); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; background: none; border: 0; padding: 0; font: inherit; }
+.gl-ae-knopf:disabled { opacity: .6; cursor: progress; }
+.gl-ae-status a { color: var(--gg-accent); }
+.gl-ae-mark { box-shadow: -.6rem 0 0 -.3rem #c9a227; }
+.gl-ae-neu { box-shadow: -.6rem 0 0 -.3rem #2e8b3d; background: rgba(46,139,61,.07); }
+tr.gl-ae-mark { box-shadow: none; outline: 2px solid rgba(201,162,39,.6); outline-offset: -2px; }
+tr.gl-ae-neu { outline-color: rgba(46,139,61,.6); }
+.gl-ae-aktiv ins { text-decoration: none; background: rgba(46,139,61,.18); color: inherit; border-radius: 2px; }
+.gl-ae-aktiv del { background: rgba(176,48,48,.15); text-decoration-color: rgba(176,48,48,.8); color: inherit; border-radius: 2px; }
+.gl-ae-weg { color: var(--gg-muted); text-decoration: line-through; text-decoration-color: rgba(176,48,48,.6); background: rgba(176,48,48,.06); box-shadow: -.6rem 0 0 -.3rem #b03030; }
+div.gl-ae-weg { margin: .75rem 0; }
+.dark .gl-ae-aktiv ins { background: rgba(80,180,95,.25); }
+.dark .gl-ae-aktiv del { background: rgba(220,80,80,.25); }

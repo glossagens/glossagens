@@ -8,3 +8,16 @@
 <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" data-worker="{{ site.Params.mcpWorker }}"></script>
 {{- end }}
 {{- end }}
+{{- /* «Zuletzt bearbeitet am …» und «Änderungen hervorheben» (assets/js/letzte-aenderung.js).
+     Daten: data/aenderungen.json, erzeugt von scripts/aenderungen.py vor dem Build;
+     fehlt die Datei (lokaler hugo server), bleibt die Seite wie sie ist. */ -}}
+{{- if and .File (or (and (eq .Section "kommentar") (gt $tiefe 2)) (and (eq .Section "themen") (gt $tiefe 1))) }}
+{{- $pfad := printf "content/%s" (replace .File.Path "\\" "/") -}}
+{{- with index (site.Data.aenderungen | default dict) $pfad }}
+{{- $a := . -}}
+{{- $vergleich := resources.Get "js/vergleich.js" | minify | fingerprint -}}
+{{- with resources.Get "js/letzte-aenderung.js" | minify | fingerprint }}
+<script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" data-pfad="{{ $pfad }}" data-stand="{{ $a.stand }}" data-basis="{{ $a.basis }}" data-datum="{{ $a.datum }}" data-basis-datum="{{ $a.basis_datum }}" data-von="{{ $a.von }}" data-vergleich="{{ $vergleich.RelPermalink }}"></script>
+{{- end }}
+{{- end }}
+{{- end }}

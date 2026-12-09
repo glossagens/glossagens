@@ -19,3 +19,6 @@ scratch/
 
 # Lokaler Zustand von wrangler (mcp/)
 mcp/.wrangler/
+
+# Erzeugt von scripts/aenderungen.py vor dem Build
+data/aenderungen.json

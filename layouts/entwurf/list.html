@@ -1,5 +1,7 @@
 {{- /*
-  Entwurfsansicht: /entwurf/?pr=123 zeigt die Markdown-Dateien eines Pull
+  Entwurfsansicht: /entwurf/?pfad=content/…&von=SHA&bis=SHA vergleicht zwei
+  Fassungen einer veröffentlichten Seite («Änderungen hervorheben», nur raw).
+  /entwurf/?pr=123 zeigt die Markdown-Dateien eines Pull
   Requests unter content/ mit den Änderungen gegenüber dem Stand, von dem der
   PR abzweigt (Wörter grün eingefügt, rot gestrichen).
 
@@ -19,7 +21,7 @@
           <h1 id="gl-e-titel">{{ .Title }}</h1>
           <p class="gl-e-banner" id="gl-e-banner">Ungeprüfter Entwurf aus einem Pull Request — nicht Teil des Kommentars.
             Zitate und Belege prüft die Redaktion vor der Veröffentlichung.</p>
-          <form class="gl-e-form" action="" method="get">
+          <form class="gl-e-form" id="gl-e-form" action="" method="get">
             <label for="gl-e-pr">Pull Request Nr.</label>
             <input id="gl-e-pr" name="pr" type="number" min="1" inputmode="numeric" required>
             <button type="submit">Anzeigen</button>
@@ -32,6 +34,9 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/markdown-it/13.0.2/markdown-it.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jsdiff/5.2.0/diff.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+  {{- with resources.Get "js/vergleich.js" | minify | fingerprint }}
+  <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{- end }}
   {{- with resources.Get "js/entwurf.js" | minify | fingerprint }}
   <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
   {{- end }}

@@ -57,6 +57,7 @@ content/
 data/
 ├── systematik/{gesetz}.yaml          ← Gliederung der Artikelübersicht
 ├── wortlaut/{gesetz}/art-{nr}.json   ← Gesetzeswortlaut aus amtlicher Quelle (scripts/wortlaut.py)
+├── aenderungen.json                  ← ERZEUGT vor dem Build, nicht versioniert (scripts/aenderungen.py, siehe «Änderungen hervorheben»)
 └── sachgebiete/                      ← Sachgebiete nach BGer-Geschäftsverteilung (siehe „Sachgebiete")
     ├── bger.yaml                     ← ERZEUGT aus bger-update (scripts/sachgebiete.py)
     ├── eigene.yaml                   ← eigene Schlüssel von Glossagens (Grundlagen, Staatsorganisation …)
@@ -489,6 +490,30 @@ Wer in diesen Skripten die Trefferliste anfasst, nimmt die **sichtbare**
 `feld.closest(…)`: Navbar- und Sidebar-Feld stehen beide im DOM, nur eines ist
 je nach Breite eingeblendet — sonst landet der Eintrag in der unsichtbaren
 Liste.
+
+## Änderungen hervorheben
+
+Kommentar-, Rechtsprechungs- und Themenseiten zeigen unter dem Titel «Zuletzt bearbeitet am …
+(wer)» und den Schalter «Änderungen hervorheben». Er markiert in der Seite selbst, was die
+**letzte Revision** geändert hat: neue Absätze, Listenpunkte, Tabellenzeilen und Überschriften
+grün, geänderte mit Wortvergleich (`<ins>`/`<del>`), gestrichene durchgestrichen an ihrer
+Stelle; dazu ein Link «Wort für Wort» auf `/entwurf/?pfad=…&von=…&bis=…`.
+
+- **Vergleichsbasis** ist die Fassung vor dem obersten `revisions`-Eintrag, nicht der letzte
+  Commit — Sammel-Commits ohne Revision (Links, Formalien) gelten nicht als Bearbeitung.
+  Ohne `revisions` zählt der vorletzte Commit.
+- `scripts/aenderungen.py` (nur Standardbibliothek, < 1 s) schreibt `data/aenderungen.json`:
+  je Datei `stand`, `basis`, `datum`, `von`. Es läuft in `deploy.yml`, `pr-build.yml` und
+  `build-check.sh` vor `hugo`; die Datei ist nicht versioniert. Fehlt sie (lokaler
+  `hugo server`), erscheinen weder Zeile noch Schalter. Braucht die volle Historie
+  (`fetch-depth: 0`); in einem flachen Klon schreibt es eine leere Datei.
+- Eingebunden in `layouts/_partials/custom/head-end.html`, Logik in
+  `assets/js/letzte-aenderung.js`. Beide Fassungen kommen erst auf Klick von
+  raw.githubusercontent.com, dazu markdown-it und jsdiff vom CDN.
+- Zerlegen und Vergleichen teilen sich Seite und Entwurfsansicht: `assets/js/vergleich.js`.
+  Zugeordnet wird über den Text (nur Buchstaben und Ziffern), weil Hugo das Markdown umbaut
+  (Normlinks, Anker, Typografie). Was sich nicht zuordnen lässt, nennt die Bilanz und zeigt
+  «Wort für Wort».
 
 ## MCP-Server (`mcp/`)
 
