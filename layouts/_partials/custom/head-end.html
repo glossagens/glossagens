@@ -13,7 +13,7 @@
      fehlt die Datei (lokaler hugo server), bleibt die Seite wie sie ist. */ -}}
 {{- if and .File (or (and (eq .Section "kommentar") (gt $tiefe 2)) (and (eq .Section "themen") (gt $tiefe 1))) }}
 {{- $pfad := printf "content/%s" (replace .File.Path "\\" "/") -}}
-{{- with index (site.Data.aenderungen | default dict) $pfad }}
+{{- with index (hugo.Data.aenderungen | default dict) $pfad }}
 {{- $a := . -}}
 {{- $vergleich := resources.Get "js/vergleich.js" | minify | fingerprint -}}
 {{- with resources.Get "js/letzte-aenderung.js" | minify | fingerprint }}
