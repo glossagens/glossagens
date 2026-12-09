@@ -105,6 +105,7 @@
     zustand.ersetzt.forEach(function (x) { x.el.innerHTML = x.html; });
     document.querySelectorAll('.gl-ae-weg').forEach(function (x) { x.remove(); });
     document.querySelectorAll('.gl-ae-mark').forEach(function (x) { x.classList.remove('gl-ae-mark', 'gl-ae-neu', 'gl-ae-geaendert'); });
+    document.querySelectorAll('.gl-ae-aktuell').forEach(function (x) { x.classList.remove('gl-ae-aktuell'); });
     zustand = null;
   }
 
@@ -132,12 +133,29 @@
     return neu;
   }
 
+  // Stellen in Lesereihenfolge; unmittelbar aufeinanderfolgende Elemente
+  // (Tabellenzeilen, Überschrift samt neuem Absatz, gestrichener Block neben
+  // seinem Ersatz) bilden eine Änderung, damit «weiter» nicht jede Zeile einzeln anspringt.
+  function gruppieren(stellen) {
+    var sortiert = stellen.slice().sort(function (a, b) {
+      return a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1;
+    });
+    var gruppen = [];
+    sortiert.forEach(function (n) {
+      var g = gruppen[gruppen.length - 1];
+      var letzte = g && g[g.length - 1];
+      if (letzte && letzte.nextElementSibling === n) g.push(n);
+      else gruppen.push([n]);
+    });
+    return gruppen;
+  }
+
   function markieren(alt, neu, wurzel, V) {
     var bl = V.vergleiche(V.teile(alt).body, V.teile(neu).body, true);
     var seite = kandidaten(wurzel);
     var zeiger = 0, letztes = null;
     var bilanz = { markiert: 0, entfernt: 0, ohne: 0 };
-    var ersetzt = [], erste = null;
+    var ersetzt = [], stellen = [];
 
     function finde(key) {
       if (!key) return null;
@@ -152,7 +170,7 @@
         var w = entferntEinfuegen(b.md, letztes, wurzel, V);
         letztes = w; // Mehrere gestrichene Blöcke in ihrer Reihenfolge
         bilanz.entfernt++;
-        erste = erste || w;
+        stellen.push(w);
         return;
       }
       var quelle = b.art === 'geaendert' ? b.neu : b.md;
@@ -167,14 +185,49 @@
       if (b.art === 'gleich') return;
       n.classList.add('gl-ae-mark', b.art === 'neu' ? 'gl-ae-neu' : 'gl-ae-geaendert');
       bilanz.markiert++;
-      erste = erste || n;
+      stellen.push(n);
       // Wortvergleich in Absätzen und einfachen Listenpunkten.
       if (b.art === 'geaendert' && (n.tagName === 'P' || (n.tagName === 'LI' && !n.querySelector('ul, ol')))) {
         ersetzt.push({ el: n, html: n.innerHTML });
         n.innerHTML = V.parser().renderInline(innen(b.md));
       }
     });
-    return { bilanz: bilanz, ersetzt: ersetzt, erste: erste };
+    return { bilanz: bilanz, ersetzt: ersetzt, gruppen: gruppieren(stellen), aktuell: -1 };
+  }
+
+  // «‹ Änderung 3 von 12 ›»: springt von Änderung zu Änderung, mit
+  // Rundlauf: nach der letzten Änderung folgt wieder die erste.
+  function navigation(status) {
+    var box = el('span', 'gl-ae-nav');
+    var zurueck = el('button', 'gl-ae-knopf gl-ae-pfeil', '‹');
+    var vor = el('button', 'gl-ae-knopf gl-ae-pfeil', '›');
+    var zaehler = el('span', 'gl-ae-zaehler');
+    zurueck.type = vor.type = 'button';
+    zurueck.setAttribute('aria-label', 'Vorherige Änderung');
+    vor.setAttribute('aria-label', 'Nächste Änderung');
+    var n = zustand.gruppen.length;
+    function zeige() {
+      zaehler.textContent = zustand.aktuell < 0 ? n + (n === 1 ? ' Änderung' : ' Änderungen')
+        : 'Änderung ' + (zustand.aktuell + 1) + ' von ' + n;
+    }
+    function gehe(schritt) {
+      document.querySelectorAll('.gl-ae-aktuell').forEach(function (x) { x.classList.remove('gl-ae-aktuell'); });
+      zustand.aktuell = zustand.aktuell < 0
+        ? (schritt > 0 ? 0 : n - 1)
+        : (zustand.aktuell + schritt + n) % n;
+      var g = zustand.gruppen[zustand.aktuell];
+      g.forEach(function (x) { x.classList.add('gl-ae-aktuell'); });
+      g[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+      zeige();
+    }
+    zurueck.addEventListener('click', function () { gehe(-1); });
+    vor.addEventListener('click', function () { gehe(1); });
+    zeige();
+    box.appendChild(document.createTextNode(' '));
+    box.appendChild(zurueck);
+    box.appendChild(zaehler);
+    box.appendChild(vor);
+    status.appendChild(box);
   }
 
   function wortFuerWort() {
@@ -233,14 +286,7 @@
           a.href = wortFuerWort();
           status.appendChild(a);
           if (b.ohne) status.appendChild(document.createTextNode(' sichtbar.'));
-          if (zustand.erste) {
-            status.appendChild(document.createTextNode(' '));
-            var z = el('button', 'gl-ae-knopf', 'Zur ersten Änderung');
-            z.type = 'button';
-            var ziel = zustand.erste;
-            z.addEventListener('click', function () { ziel.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
-            status.appendChild(z);
-          }
+          if (zustand.gruppen.length) navigation(status);
         })
         .catch(function (e) {
           status.textContent = ' — Die Fassungen konnten nicht geladen werden (' + e.message + '). ';

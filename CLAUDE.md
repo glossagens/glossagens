@@ -498,6 +498,9 @@ Kommentar-, Rechtsprechungs- und Themenseiten zeigen unter dem Titel «Zuletzt b
 **letzte Revision** geändert hat: neue Absätze, Listenpunkte, Tabellenzeilen und Überschriften
 grün, geänderte mit Wortvergleich (`<ins>`/`<del>`), gestrichene durchgestrichen an ihrer
 Stelle; dazu ein Link «Wort für Wort» auf `/entwurf/?pfad=…&von=…&bis=…`.
+Mit «‹ Änderung 3 von 12 ›» springt man von Änderung zu Änderung (Rundlauf); aufeinanderfolgende
+Elemente — Tabellenzeilen, Überschrift samt neuem Absatz — zählen als eine Änderung. Während die
+Markierung aktiv ist, bleibt die Leiste unter der Navigationsleiste haften.
 
 - **Vergleichsbasis** ist die Fassung vor dem obersten `revisions`-Eintrag, nicht der letzte
   Commit — Sammel-Commits ohne Revision (Links, Formalien) gelten nicht als Bearbeitung.

@@ -771,3 +771,11 @@ tr.gl-ae-neu { outline-color: rgba(46,139,61,.6); }
 div.gl-ae-weg { margin: .75rem 0; }
 .dark .gl-ae-aktiv ins { background: rgba(80,180,95,.25); }
 .dark .gl-ae-aktiv del { background: rgba(220,80,80,.25); }
+
+.gl-ae-nav { white-space: nowrap; margin-left: .4rem; }
+.gl-ae-zaehler { margin: 0 .35rem; }
+.gl-ae-pfeil { font-size: 1.15rem; line-height: 1; padding: 0 .3rem; text-decoration: none; }
+.gl-ae-aktuell { outline: 2px solid #c9a227; outline-offset: 3px; border-radius: 3px; }
+/* Leiste bleibt beim Durchblättern sichtbar */
+.gl-ae-aktiv .gl-ae-leiste { position: sticky; top: var(--navbar-height, 4rem); z-index: 5; background: var(--gg-paper); padding: .35rem 0; border-bottom: 1px solid var(--gg-rule); }
+.dark .gl-ae-aktiv .gl-ae-leiste { background: #111; border-bottom-color: #333; }
