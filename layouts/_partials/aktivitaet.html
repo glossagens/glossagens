@@ -83,13 +83,15 @@
 {{- range $bundles -}}
   {{- $p := .page -}}
   {{- $geaendert := $p.Lastmod -}}
+  {{- $ziel := $p -}}
   {{- range $p.Pages -}}
-    {{- if .Lastmod.After $geaendert -}}{{- $geaendert = .Lastmod -}}{{- end -}}
+    {{- if .Lastmod.After $geaendert -}}{{- $geaendert = .Lastmod -}}{{- $ziel = . -}}{{- end -}}
   {{- end -}}
   {{- $tag := $p.Date.Format "2006-01-02" -}}
   {{- $revidiert := gt ($geaendert.Format "2006-01-02") $tag -}}
   {{- $artikel = $artikel | append (dict
     "page" $p
+    "ziel" $ziel
     "label" .label
     "datum" $p.Date
     "geaendert" $geaendert
@@ -347,7 +349,11 @@
             {{- $p := .page -}}
             {{- $wann := cond (eq $feld "datum") .datum .geaendert -}}
             <li>
-              <a class="gl-toc-azeile" href="{{ $p.RelPermalink }}">
+              {{- /* «Kürzlich geändert» öffnet die Seite, die zuletzt geändert wurde (auch
+                     rechtsprechung.md), gleich im Änderungsmodus (assets/js/letzte-aenderung.js). */ -}}
+              {{- $href := $p.RelPermalink -}}
+              {{- if eq $feld "geaendert" -}}{{- $href = printf "%s?aenderungen=1" .ziel.RelPermalink -}}{{- end -}}
+              <a class="gl-toc-azeile" href="{{ $href }}">
                 <span class="gl-toc-atitel">{{ $p.Title }}</span>
                 <span class="gl-toc-ameta">
                   <span class="gl-toc-gesetz">{{ .label }}</span>

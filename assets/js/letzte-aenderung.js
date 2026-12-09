@@ -228,6 +228,7 @@
     box.appendChild(zaehler);
     box.appendChild(vor);
     status.appendChild(box);
+    return vor;
   }
 
   function wortFuerWort() {
@@ -248,6 +249,7 @@
     h1.insertAdjacentElement('afterend', leiste);
     if (!d.basis) return;
 
+    var automatisch = /[?&]aenderungen=1(&|$)/.test(location.search);
     var knopf = el('button', 'gl-ae-knopf', 'Änderungen hervorheben');
     knopf.type = 'button';
     knopf.setAttribute('aria-pressed', 'false');
@@ -286,7 +288,9 @@
           a.href = wortFuerWort();
           status.appendChild(a);
           if (b.ohne) status.appendChild(document.createTextNode(' sichtbar.'));
-          if (zustand.gruppen.length) navigation(status);
+          var vor = zustand.gruppen.length ? navigation(status) : null;
+          // Link aus «Kürzlich geändert» (?aenderungen=1): gleich zur ersten Änderung.
+          if (vor && automatisch) vor.click();
         })
         .catch(function (e) {
           status.textContent = ' — Die Fassungen konnten nicht geladen werden (' + e.message + '). ';
@@ -296,6 +300,7 @@
         })
         .then(function () { knopf.disabled = false; });
     });
+    if (automatisch) knopf.click();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);

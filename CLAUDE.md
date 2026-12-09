@@ -501,6 +501,10 @@ Stelle; dazu ein Link «Wort für Wort» auf `/entwurf/?pfad=…&von=…&bis=…
 Mit «‹ Änderung 3 von 12 ›» springt man von Änderung zu Änderung (Rundlauf); aufeinanderfolgende
 Elemente — Tabellenzeilen, Überschrift samt neuem Absatz — zählen als eine Änderung. Während die
 Markierung aktiv ist, bleibt die Leiste unter der Navigationsleiste haften.
+`?aenderungen=1` an der Seiten-URL schaltet die Markierung gleich ein und springt zur ersten
+Änderung; die Listen «Kürzlich geändert» auf `/kommentar/` und `/themen/`
+(`layouts/_partials/aktivitaet.html`) verlinken so, und zwar auf die Seite des Bundles, die
+zuletzt geändert wurde (auch `rechtsprechung.md`). «Neueste …» verlinkt unverändert.
 
 - **Vergleichsbasis** ist die Fassung vor dem obersten `revisions`-Eintrag, nicht der letzte
   Commit — Sammel-Commits ohne Revision (Links, Formalien) gelten nicht als Bearbeitung.
