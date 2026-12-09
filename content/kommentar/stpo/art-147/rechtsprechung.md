@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 147 StPO"
 weight: 147
 date: "2026-05-24"
-lastmod: "2026-11-07"
+lastmod: "2026-12-09"
 description: "Systematische Rechtsprechungsübersicht zu Art. 147 StPO (Teilnahmerechte, Konfrontationsanspruch, Verwertungsverbote, kritische Lehre, materieller Beschuldigtenstatus und Wiederholungsverlangen)."
-tags: ["Rechtsprechung", "StPO", "Teilnahmerecht", "Konfrontationsrecht", "Verwertungsverbot", "Parteiöffentlichkeit", "materieller Beschuldigtenstatus", "Lehrmeinungen"]
+tags: ["Rechtsprechung", "StPO", "Teilnahmerecht", "Konfrontationsrecht", "Verwertungsverbot", "Parteiöffentlichkeit", "materieller Beschuldigtenstatus", "Lehrmeinungen", "Art. 154 StPO"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_409/2026 vom 12. November 2026 unter II. Weitere Bundesgerichtsentscheide und IV. Top-Entscheide im Überblick (Vorrang von Art. 154 StPO vor Art. 147 StPO bei Kindeseinvernahmen, Wahrung des Fragerechts durch Videoeinsicht und schriftliche Ergänzungsfragen sowie konkludenter Verzicht durch prozessuales Schweigen im erstinstanzlichen und Berufungsverfahren). Prüfweg: search_by_case_number auf entscheidsuche.ch (total: 0), Abruf des französischen Originalvolltexts ab bger.ch (ISO-8859-1); Linkziel gemäss Teil D.2a auf opencaselaw.ch gesetzt; Sachverhalt, Kernaussage und Pinpoints (E. 1.1–1.2) gegen den Volltext geprüft."
   - date: 2026-11-07
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -89,6 +93,14 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 6B_409/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_409_2026) — 12. November 2026
+**Vorrang von Art. 154 StPO vor Art. 147 StPO bei Kindesaussagen; konkludenter Verzicht auf das Konfrontationsrecht durch prozessuales Schweigen**
+- **Sachverhalt**: Ein Mann wurde wegen sexueller Handlungen mit der neun- bzw. zehnjährigen Tochter seiner Cousine bei einer Familienfeier im Haus seiner Eltern sowie an einem gemeinsamen Wochenende im Chalet seiner Mutter verurteilt. Die einzige Einvernahme des Kindes fand während der polizeilichen Ermittlungen in Abwesenheit der Parteien statt und wurde nach Art. 154 Abs. 4 lit. d StPO auf Video aufgezeichnet. Im Laufe des Verfahrens konnte der anwaltlich vertretene Beschuldigte diese Videoaufzeichnung über seinen Rechtsbeistand einsehen. Weder im erstinstanzlichen Verfahren noch vor dem Waadtländer Berufungsgericht beantragte er eine zweite Einvernahme oder reichte schriftliche Ergänzungsfragen ein; erst vor Bundesgericht rügte er eine Verletzung von Art. 147 StPO und seines Fragerechts.
+- **Kernaussage**: Die Anwendung der Kindesschutzbestimmung von Art. 154 StPO — die greift, sobald bei einer Einvernahme oder Konfrontation eine schwere psychische Belastung des Kindes nicht ausgeschlossen werden kann — schliesst die Anwendung von Art. 147 StPO aus. Die Rechte der beschuldigten Person sind bei einer aufgezeichneten Kindeseinvernahme insbesondere auch dann gewahrt, wenn sie die Videoaufzeichnung im Laufe des Verfahrens einsieht und schriftliche Ergänzungsfragen stellen kann; das blosse Filmen allein vermag eine Verletzung des Fragerechts hingegen nicht zu heilen (E. 1.1). Erhebt ein anwaltlich vertretener Beschuldigter vor den kantonalen Instanzen keinerlei Antrag oder Einwand betreffend sein Fragerecht, verzichtet er konkludent auf die Ausübung dieses Rechts; die erstmalige Rüge vor Bundesgericht ist verspätet und verstösst gegen Treu und Glauben im Verfahren, zumal er auch nicht darlegt, welche konkreten Fragen er dem Kind hätte stellen wollen (E. 1.2).
+- **Einschlägig für**: Art. 147 Abs. 1 StPO, Art. 154 Abs. 4 lit. a und d StPO, Art. 6 Ziff. 3 lit. d EMRK, Art. 32 Abs. 2 BV.
+
+---
 
 ### [BGer 6B_783/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-783-2024_2026-03-31.html) — 31. März 2026
 **Aussageverweigerung in der Hauptverhandlung führt zur Unverwertbarkeit der Erstaussagen; keine Fiktion des Verzichts**
@@ -230,7 +242,8 @@ revisions:
 | 14 | **BS BES.2015.18** | 2015 | Taktische Verfahrenstrennung zur Umgehung von Art. 147 StPO ist rechtsmissbräuchlich. |
 | 15 | **VD CREP 652** | 2026 | Eröffnung «gegen unbekannt» umgeht Teilnahmerecht nicht; absolute Unverwertbarkeit (BGE 150 IV 345). |
 | 16 | **VD CREP 736** | 2026 | Vor Eröffnung erstellter Administrativbericht fällt nicht unter Art. 147 StPO; kein Verwertungsverbot. |
+| 17 | **BGer 6B_409/2026** | 2026 | Art. 154 StPO schliesst Art. 147 StPO aus; Schweigen in kantonalen Instanzen gilt als konkludenter Verzicht. |
 
 ---
 
-*Zuletzt aktualisiert: 15. Oktober 2026*
+*Zuletzt aktualisiert: 9. Dezember 2026*

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 273 ZGB"
 weight: 2
 date: 2026-05-23
-lastmod: 2026-12-05
+lastmod: 2026-12-09
 description: "Umfassende Rechtsprechungsübersicht zum persönlichen Verkehr / Besuchsrecht nach Art. 273 ZGB"
 tags: ["ZGB", "Besuchsrecht", "persönlicher Verkehr", "Kindeswohl", "Rechtsprechung"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Nr. 28 BGer 5A_744/2026 vom 25. November 2026 ergänzt (begleitete Videokontakte, stufenweiser Aufbau, verdeckte Unterbringung bei Entführungsgefahr nach Entführung, mangelnde Bindungstoleranz, Undelegierbarkeit der Besuchsrechtsregelung, Art. 314a ZGB); Sachverhalt sowie E. 3.1–3.3, 4.1, 4.3, 5.1–5.3 und Dispositiv direkt über bger.ch (JumpCGI) im Volltext geprüft (entscheidsuche total: 0; Link auf opencaselaw-Rückfall ohne Anker)."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -270,5 +274,13 @@ Die Tochter nicht verheirateter Eltern (geb. 2019) verweigerte im März 2023 zum
 
 ---
 
-*Letzte Aktualisierung: 2026-12-05*
+#### 28. [BGer 5A_744/2026 vom 25. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_744_2026) — Begleitetes Videokontaktrecht und verdeckte Unterbringung bei Entführungsgefahr
+
+Nach dem Entzug des Aufenthaltsbestimmungsrechts und der Heimunterbringung seiner 2015 geborenen Tochter brachte der Vater das Kind im Januar 2025 nach einem Besuchswochenende nicht zurück und wurde drei Tage später mit ihm in Deutschland aufgegriffen. Die KESB Basel-Stadt ordnete die verdeckte Unterbringung an, gewährte dem Vater ab Januar 2026 einmal pro Woche einen begleiteten Kontakt per Video-Telefonie und sah über die Beiständin eine stufenweise Ausweitung bis hin zu begleiteten Besuchen vor. Das Bundesgericht wies die Beschwerde des Vaters ab, soweit es darauf eintrat. Bei fortbestehender Entführungsgefahr – mangels nachhaltiger Verhaltensänderung und Abbruch der Gewaltberatung nach einem Termin – blieb die verdeckte Unterbringung als ultima ratio nach Art. 310 Abs. 1 ZGB zulässig (E. 4.1, 4.3). Zwar schliesst eine verdeckte Platzierung begleitete persönliche Besuche nicht zwingend aus; die Beschränkung auf begleitete Videokontakte verletzte hier aber kein Ermessen (Art. 4 ZGB, Art. 273 Abs. 1 ZGB), weil der Schutz vor Negativbeeinflussung bei mangelnder Bindungstoleranz (Aufbau von Videokontakten zur Mutter im geschützten Setting) so wirksamer gesichert wurde und nach über einem Jahr ohne persönlichen Kontakt eine Überforderung drohte, wie der belastende Ablauf des ersten Videokontakts zeigte (E. 5.1–5.3). Auf die der Beiständin übertragene Ausweitungskompetenz trat das Bundesgericht mangels Rüge nicht ein, merkte aber am Rande die grundsätzliche Undelegierbarkeit der Besuchsrechtsregelung an (E. 5.3). Zudem durfte das Appellationsgericht nach Anhörung durch die KESB auf eine erneute Kindesanhörung verzichten (Art. 314a ZGB; E. 3.1–3.3).
+
+*Einschlägig für:* Art. 273 Abs. 1 ZGB; Art. 274 Abs. 2 ZGB; Art. 310 Abs. 1 ZGB; Art. 314a ZGB; Videokontakte; Entführungsgefahr; verdeckte Unterbringung; Bindungstoleranz; stufenweiser Aufbau
+
+---
+
+*Letzte Aktualisierung: 2026-12-09*
 

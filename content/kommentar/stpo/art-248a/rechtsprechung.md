@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 248a StPO"
 weight: 99
 date: "2024-01-01"
-lastmod: "2026-11-13"
+lastmod: "2026-12-09"
 description: "Übersicht der massgeblichen Rechtsprechung des Bundesgerichts zu Art. 248a StPO (Zuständigkeit, Verfahren, Substanziierung, Fristen, Sachverständigenbeizug, Kostenverlegung, Triage-Pflichten)."
-tags: ["Rechtsprechung", "StPO", "Entsiegelung", "Zwangsmassnahmengericht", "Geheimnisschutz", "Art. 248a StPO", "BGer 7B_1409/2025", "BGer 7B_815/2026", "BGer 7B_978/2025"]
+tags: ["Rechtsprechung", "StPO", "Entsiegelung", "Zwangsmassnahmengericht", "Geheimnisschutz", "Art. 248a StPO", "BGer 7B_1409/2025", "BGer 7B_815/2026", "BGer 7B_978/2025", "BGer 7B_1029/2026"]
 revisions:
+  - date: "2026-12-09"
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_1029/2026 vom 23.11.2026 (publiziert 09.12.2026): Anforderungen an die Substanziierungsobliegenheit und gerichtliche Triagepflicht beim ärztlichen Berufsgeheimnis auf dem Mobiltelefon des Patienten (Art. 264 Abs. 1 lit. c i.V.m. Art. 171 StPO, Art. 6 StPO), Reichweite der Suchpflicht (E-Mail-Postfach und Download-Ordner, keine Pflicht für ungenannte Apps/Cloud), Unzulässigkeit der Abweisung anhand mutmasslicher Gepflogenheiten sowie Drittlegitimation (E. 1.4.2) und Verhältnismässigkeit bei schweren Sexualdelikten (E. 2.4). Volltext direkt ab bger.ch abgerufen und alle Erwägungen geprüft (entscheidsuche.ch noch total: 0, Rückfall-URL mcp.opencaselaw.ch)."
   - date: "2026-11-13"
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -315,6 +319,24 @@ revisions:
 - **E. 2.1:** Bestätigung der Grundsatzentscheidung 7B_11/2026 vom 25. Juni 2026: Das Entsiegelungsverfahren ist ein selbstständiges erstinstanzliches gerichtliches Verfahren. Das Gericht muss bei Verfahrensabschluss zwingend über die Kosten des Entsiegelungsverfahrens entscheiden; ein Verweis der Kostenfolgen an die Hauptsache ist bundesrechtswidrig, wenn das Hauptverfahren durch die Verwaltungsbehörde erledigt werden kann.
 - **E. 2.2:** Für die Kostenverlegung im Entsiegelungsverfahren gelten die Art. 417–426 StPO. Weder Art. 428 StPO (Rechtsmittelkosten) noch Art. 25 Abs. 4 VStrR sind anwendbar.
 - **E. 2.3:** Schutz unbeteiligter Dritter vor Kostenfolgen: Eine Kostenauferlegung an Dritte (Nichtbeschuldigte) kann sich einzig auf die restriktiven Bestimmungen von Art. 417 StPO (vorsätzliche oder grobfahrlässige Bewirkung von Kosten) und Art. 420 StPO stützen.
+
+---
+
+### 20. [BGer 7B_1029/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1029_2026) vom 23.11.2026 — Substanziierungsobliegenheit und gerichtliche Triagepflicht beim Arztgeheimnis auf einem Mobiltelefon
+
+**Datum:** 23. November 2026 | **Signatur:** [BGer 7B_1029/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1029_2026) | **Besetzung:** II. strafrechtliche Abteilung (van de Graaf, Koch, Kölz; Gerichtsschreiberin Bernet)
+
+**Kernsatz:** Beruft sich die beschuldigte Person bei der Entsiegelung ihres Mobiltelefons auf das ärztliche Berufsgeheimnis (Art. 264 Abs. 1 lit. c i.V.m. Art. 171 StPO), genügt sie ihrer Substanziierungsobliegenheit im Regelfall durch Angabe der Namen und Praxen bzw. Arbeitsorte der behandelnden Medizinalpersonen (hier Hausarzt und Psychotherapeutin) sowie des Behandlungszeitraums, sofern die Behandlungsverhältnisse unbestritten sind. Auf dieser Grundlage ist das ZMG gehalten, auch ohne Nennung konkreter E-Mail-Adressen die E-Mail-Applikation sowie den Download-Ordner nach geschützter Korrespondenz und Anhängen zu durchsuchen; mangels Bezeichnung weiterer Speicherorte oder Applikationen (z.B. Cloud-Dienste oder WhatsApp) besteht hingegen keine Pflicht zur Durchsuchung sämtlicher theoretisch möglicher Anwendungen. Das ZMG darf glaubhaft gemachte Geheimnisinteressen nicht unter Verweis auf mutmassliche Gepflogenheiten (wie den üblichen Papierversand von Rezepten) verneinen. Zudem kann sich die beschuldigte Person nicht im eigenen Namen auf allfällige Rechte von Drittpersonen (hier intime Aufnahmen mit ihrer Freundin) berufen.
+
+**Sachverhalt:** In einer Strafuntersuchung wegen Vergewaltigung und sexueller Nötigung stellte die Staatsanwaltschaft Winterthur/Unterland das Mobiltelefon des Beschuldigten sicher, der dessen Siegelung verlangte. Im Entsiegelungsverfahren nannte der Beschuldigte die Namen und Praxen bzw. Arbeitsorte seines Hausarztes und seiner Psychotherapeutin sowie den Zeitraum seit ca. Juni 2023 und machte geltend, auf dem Gerät befänden sich entsprechende E-Mails, Berichte, Zeugnisse und Rezepte (daneben auch intime Aufnahmen mit seiner Freundin). Das Bezirksgericht Winterthur als Zwangsmassnahmengericht bewilligte die vollständige Entsiegelung mangels Angabe konkreter E-Mail-Adressen, Speicherorte und Suchbegriffe sowie unter Hinweis auf mutmassliche Praxisgepflogenheiten bei Krankenakten und Rezepten. Das Bundesgericht hiess die Beschwerde teilweise gut, hob den Entscheid auf und wies die Sache zur Triage der geschützten Arztkorrespondenz (E-Mails und Dokumente) an das ZMG zurück.
+
+**Erwägungen:**
+- **E. 1.4.1–1.4.2:** Eintreten wegen substanziierter Berufung auf Arztkorrespondenz (Art. 264 Abs. 1 lit. c i.V.m. Art. 171 StPO); Nichteintreten mangels Berechtigung, sich im eigenen Namen auf Rechte Dritter (intime Fotos/Videos der Freundin) zu berufen, sowie mangels Darlegung eines überwiegenden Privatinteresses nach Art. 264 Abs. 1 lit. b StPO.
+- **E. 2.2–2.4:** Bejahung des Deliktskonnexes und Ablehnung einer zeitlichen Beschränkung der Entsiegelung angesichts der Schwere der Tatvorwürfe (Art. 190 und Art. 189 StGB) sowie fortbestehenden Kontakts nach der Tat.
+- **E. 3.2.2:** Grundsätze zur Substanziierungsobliegenheit bei Berufsgeheimnissen nicht selbst geheimnistragender Personen (Name des Geheimnisträgers, ggf. Zeitraum und Speicherort; Schranke des Untersuchungsgrundsatzes nach Art. 6 StPO).
+- **E. 3.4.1–3.4.2:** Ausreichen von Namen, Praxen/Arbeitsorten und Zeitraum bei unbestrittenem Behandlungsverhältnis für die Suche in der E-Mail-Applikation auch ohne Nennung konkreter E-Mail-Adressen.
+- **E. 3.4.3:** Durchsuchungspflicht erstreckt sich auf den Download-Ordner für heruntergeladene E-Mail-Anhänge; ohne Benennung weiterer Apps oder Cloud-Dienste keine Suchpflicht in sämtlichen theoretisch in Betracht kommenden Anwendungen.
+- **E. 3.4.4–3.4.5:** Unzulässigkeit des Abstellens auf mutmassliche Gepflogenheiten (Papierversand von Rezepten, Nichtversand von Krankenakten) und keine Pflicht zur inhaltlichen Offenlegung der Geheimnisse; Verletzung von Art. 6 StPO durch Überspannen der Substanziierungsanforderungen.
 
 
 

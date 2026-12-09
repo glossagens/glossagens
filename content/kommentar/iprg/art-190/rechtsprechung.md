@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 190 IPRG"
 weight: 99
 date: '2026-09-20'
-lastmod: '2026-10-01'
+lastmod: '2026-12-09'
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 190 IPRG (Anfechtung des Schiedsentscheids)."
 tags: ["Rechtsprechung", "IPRG", "Schiedsgerichtsbarkeit", "Ordre public", "Rechtliches Gehör", "Forclusion"]
 revisions:
+  - date: '2026-12-09'
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 4A_516/2025 vom 3. November 2026 (TAS/Doping: Strict-Liability-Doktrin, keine probatio diabolica unter Art. 190 Abs. 2 lit. d/e IPRG, Subsidiarität des verfahrensrechtlichen Ordre public, keine Erweiterung des Rügenkatalogs durch EGMR Semenya gegen Schweiz). Volltext direkt ab bger.ch abgerufen; Pinpoints und Kernaussagen gegen den französischen Originaltext geprüft (Rückfall-URL gemäss Teil D.2a, da auf entscheidsuche.ch noch nicht indexiert)."
   - date: '2026-10-01'
     by: "Glossagens Agent"
     model: "glm-5.2"
@@ -83,6 +87,19 @@ revisions:
 
 ---
 
+### [BGer 4A_516/2025 vom 3. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_516_2025), E. 5, E. 6.3–6.4 und E. 7.1.2–7.2
+- **Thema**: Art. 190 Abs. 2 lit. d und e IPRG im TAS-Dopingverfahren; *Strict-Liability*-Doktrin, *probatio diabolica* und Tragweite des EGMR-Urteils *Semenya gegen Schweiz*.
+- **Sachverhalt**: Bei einem US-amerikanischen Sprinter wurde bei einer ausserhalb des Wettkampfs durchgeführten Kontrolle durch die USADA Epitrenbolon (Metabolit des verbotenen anabolen Steroids Trenbolon) in der Urinprobe nachgewiesen. Nachdem ihn das erstinstanzliche Schiedsgericht mangels Verschuldens von einer Sperre verschont hatte, verhängte das TAS auf Berufung von World Athletics und der WADA eine vierjährige Sperre sowie die Disqualifikation der Resultate zwischen dem 26. März und 12. April 2024: Die vom Athleten behauptete Lebensmittelkontamination durch ein Ochsenschwanzgericht sei nicht mit überwiegender Wahrscheinlichkeit belegt, weil zwei analysierte Fleischproben aus dem betreffenden Betrieb deutlich tiefere Trenbolonwerte aufwiesen als für den gemessenen Urinwert erforderlich. Vor Bundesgericht rügte der Athlet gestützt auf Art. 6 Ziff. 1 EMRK (unter Verweis auf EGMR *Semenya gegen Schweiz*) eine Verletzung der Waffengleichheit bzw. des rechtlichen Gehörs (lit. d) sowie des verfahrensrechtlichen Ordre public (lit. e), da ihm eine *probatio diabolica* auferlegt worden sei.
+- **Kernaussagen**:
+  - Das Urteil der Grossen Kammer des EGMR vom 10. Juli 2025 i.S. *Semenya gegen Schweiz* (Nr. 10934/21) erweitert weder den abschliessenden Katalog der Beschwerdegründe nach Art. 190 Abs. 2 IPRG in der Zwangssportschiedsgerichtsbarkeit noch ändert es die erhöhten Begründungsanforderungen gemäss Art. 77 Abs. 3 BGG. Eine Verletzung der EMRK ist kein eigenständiger Beschwerdegrund; Konventionsgarantien können lediglich zur Konkretisierung des Ordre public (lit. e) herangezogen werden. Wer eine besonders eingehende Prüfung im Sinne von *Semenya* verlangt, muss alle drei kumulativen Voraussetzungen (Zwangsschiedsgerichtsbarkeit, zivilrechtliche Ansprüche nach Art. 6 Ziff. 1 EMRK, Entsprechung zu materiellen Grundrechten) dartun (E. 5).
+  - Die im Dopingrecht geltende *Strict-Liability*-Doktrin (verschuldensunabhängige Vermutung eines Dopingverstosses bei positivem Analyseergebnis, die der Athlet widerlegen muss) verstösst nicht gegen den Ordre public, sondern dient dem Gesundheitsschutz und der Fairness im Sport. Da private Anti-Doping-Organisationen über keine hoheitlichen Ermittlungs- und Zwangsbefugnisse verfügen, finden die Unschuldsvermutung, *in dubio pro reo* und entsprechende strafrechtliche EMRK-Garantien in privatrechtlichen Sportdisziplinarverfahren keine Anwendung (E. 6.3).
+  - Die Pflicht des Athleten, die Herkunft einer verbotenen Substanz zu belegen, stellt eine zulässige, verhältnismässige Beweislastverteilung und keine *probatio diabolica* dar, wenn das TAS weder die Analyse der längst verzehrten Mahlzeit noch eine landesweite Testkampagne verlangt, sondern die vorgebrachte Kontaminationsthese anhand der vorgelegten Proben als unplausibel würdigt (E. 6.4).
+  - Der verfahrensrechtliche Ordre public nach Art. 190 Abs. 2 lit. e IPRG ist eine bloss subsidiäre Garantie gegenüber den spezifischen Rügegründen von lit. a–d; die blosse Wiederholung der unter lit. d erhobenen Einwände zur Beweislast und Beweiswürdigung vermag keinen Ordre-public-Verstoss zu begründen (E. 7.1.2 und E. 7.2).
+- **Einschlägig für**: Art. 190 Abs. 2 lit. d IPRG (rechtliches Gehör, Waffengleichheit); Art. 190 Abs. 2 lit. e IPRG (verfahrensrechtlicher Ordre public, Subsidiarität, Verhältnis zu Art. 6 Ziff. 1 EMRK).
+- **Link**: [BGer 4A_516/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_516_2025)
+
+---
+
 ### [BGer 4A_19/2026 vom 10. September 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-19-2026_2026-09-10.html), E. 5.1 und 5.2.2
 - **Thema**: Art. 190 Abs. 2 lit. d IPRG i.V.m. Art. 182 Abs. 4 IPRG; Forclusion bei verspäteter Gehörsrüge im TAS-Schiedsverfahren (Doping/Fussball).
 - **Sachverhalt**: Ein ägyptischer Fussballprofi rügte unter dem Titel der Verletzung des rechtlichen Gehörs (Art. 190 Abs. 2 lit. d IPRG) die Ablehnung eines Beweisangebots durch den TAS-Einzelschiedsrichter. Der Schiedsrichter hatte das Beweisangebot am 19. Mai 2025 abgelehnt; der Spieler erhob die Rüge erst im kantonalen Beschwerdeverfahren nach Erlass des Schiedsspruchs (über sechs Monate später), nicht aber unverzüglich bei der Ablehnung.
@@ -149,4 +166,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-20*
+*Letzte Aktualisierung: 2026-12-09*

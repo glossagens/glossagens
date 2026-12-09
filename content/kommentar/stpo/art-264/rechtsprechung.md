@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 264 StPO"
 weight: 99
 date: 2025-07-16
-lastmod: 2026-10-29
+lastmod: 2026-12-09
 description: "Übersicht der verifizierten Entscheide zu Art. 264 StPO – Einschränkungen der Beschlagnahme, Siegelungsverfahren, Inhouse Counsel und Berufsgeheimnisse"
 tags: ["Rechtsprechung", "StPO", "Beschlagnahme", "Anwaltsgeheimnis", "Siegelung", "Inhouse Privilege", "Quellenschutz", "Smartphones", "Triage"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_1029/2026 vom 23. November 2026 eingearbeitet (Substanziierungsobliegenheit bei ärztlicher Korrespondenz auf Mobiltelefonen nach Art. 264 Abs. 1 lit. c StPO); Volltext direkt über bger.ch abgerufen und E. 1.4, 2.2–2.4 sowie 3.2–3.4 geprüft (Rückfall-URL opencaselaw mangels Indexierung auf entscheidsuche.ch)."
   - date: 2026-10-29
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -169,6 +173,15 @@ Alle nachstehenden Entscheide sind im Volltext verifiziert; die Kernaussagen st�
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Praxis)
 
+### [BGer 7B_1029/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1029_2026) — E. 1.4, E. 2.2–2.4 und E. 3.2–3.4
+- **Thema**: Substanziierungsobliegenheit bei ärztlicher Korrespondenz auf Mobiltelefonen (Art. 264 Abs. 1 lit. c StPO); keine Überspannung der Mitwirkungspflicht (Art. 6 StPO); Triage in E-Mail-Applikation und Download-Ordner
+- **Sachverhalt**: Die Staatsanwaltschaft Winterthur/Unterland führte gegen A. eine Strafuntersuchung wegen Vergewaltigung und sexueller Nötigung und stellte sein Mobiltelefon (Samsung) sicher. A. verlangte die Siegelung und nannte in seiner Stellungnahme an das Zwangsmassnahmengericht des Bezirksgerichts Winterthur den Namen und die Praxis seines Hausarztes (Dr. med. B., C.) sowie seiner Psychotherapeutin (D., E.), den Zeitraum (seit ca. Juni 2023) und die Art der Kommunikation (Telefonate, E-Mails, ärztliche Berichte, Zeugnisse, Rezepte, Berichte über den Gesundheitszustand); zudem berief er sich auf intime Fotos und Videos mit seiner Freundin. Das ZMG bewilligte die vollständige Entsiegelung wegen angeblich ungenügender Substanziierung (fehlende Angaben zu E-Mail-Adressen, Online-Konten, lokalen Speicherorten und Suchbegriffliste; Verweis auf übliche Gepflogenheiten bei Krankenakten und Papierrezepten).
+- **Kernaussage**: Auf die Rüge betreffend persönliche Aufzeichnungen bzw. intime Aufnahmen mit der Freundin tritt das Bundesgericht nicht ein, da sich die beschuldigte Person nicht im eigenen Namen auf Drittrechte berufen kann und ein überwiegendes Persönlichkeitsschutzinteresse nach Art. 264 Abs. 1 lit. b StPO angesichts der Schwere der Vorwürfe weder dargetan noch ersichtlich ist (E. 1.4.2; vgl. zur Verhältnismässigkeit E. 2.2–2.4). Hinsichtlich der geltend gemachten Arzt- und Psychotherapeutenkorrespondenz nach Art. 264 Abs. 1 lit. c i.V.m. Art. 171 StPO überspannt die Vorinstanz die Mitwirkungs- und Substanziierungsobliegenheit und verletzt damit den Untersuchungsgrundsatz nach Art. 6 StPO (E. 3.2.2, E. 3.4.5). Die Nennung von Name und Praxis bzw. Arbeitsort der behandelnden Medizinalpersonen, des Zeitraums und der Kommunikationsart genügt für eine sachgerechte Triage in der E-Mail-Applikation auch ohne E-Mail-Adressen oder Suchbegrifflisten (E. 3.4.1 f.) und ermöglicht zudem die Suche nach heruntergeladenen Anhängen im Download-Ordner; ohne Nennung weiterer Speicherorte ist das ZMG indes nicht verpflichtet, sämtliche theoretisch denkbaren Anwendungen zu durchsuchen (E. 3.4.3). Mutmassliche Gepflogenheiten bei der Zustellung von Krankenakten oder Rezepten sind unbeachtlich; die Geheimnisse müssen inhaltlich nicht offengelegt werden (E. 3.4.4).
+- **Ausgang**: Teilweise Gutheissung der Beschwerde, Aufhebung der Verfügung des ZMG Winterthur und Rückweisung zur Aussonderung der geschützten Arztkorrespondenz (E-Mails und Dokumente); Abweisung im Übrigen, soweit darauf einzutreten war.
+- **Einschlägig für**: Abs. 1 lit. c (und lit. b), Abs. 3; Art. 171 StPO, Art. 6 StPO
+
+---
+
 ### [BGer 7B_165/2026 vom 5. August 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-165-2026_2026-08-05.html) — E. 2.4.1–2.4.4
 - **Thema**: Form des Entsiegelungsgesuchs; analoge Anwendung von Art. 110 StPO
 - **Sachverhalt**: Die Staatsanwaltschaft Limmattal/Albis reichte am 4. August 2025 ein eingescanntes, handschriftlich unterzeichnetes, aber nicht elektronisch signiertes Entsiegelungsgesuch per E-Mail beim Zwangsmassnahmengericht ein. Das ZMG trat mangels gültiger Form nicht ein. Die Beschuldigte hatte zwei Mobiltelefone, drei Laptops und Akten gleichentags siegeln lassen; die 20-tägige Frist von Art. 248 Abs. 3 StPO war abgelaufen.
@@ -229,4 +242,4 @@ Alle nachstehenden Entscheide sind im Volltext verifiziert; die Kernaussagen st�
 
 ---
 
-*Letzte Aktualisierung: 12. September 2026*
+*Letzte Aktualisierung: 9. Dezember 2026*

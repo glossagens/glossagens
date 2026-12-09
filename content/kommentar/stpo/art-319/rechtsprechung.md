@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 319 StPO"
 weight: 99
 date: "2026-07-03"
-lastmod: "2026-09-09"
+lastmod: 2026-12-09
 description: "Umfassende Rechtsprechungsübersicht zu Art. 319 StPO: Leitentscheide des Bundesgerichts und kantonale Rechtsprechung zu in dubio pro duriore, Aussage gegen Aussage, Tatverdacht, Rechtfertigungsgründen, Verjährung, Opportunität, ne bis in idem und Opferschutz."
 tags: ["Rechtsprechung", "Einstellung", "in dubio pro duriore", "Tatverdacht", "Teileinstellung", "ne bis in idem", "Opferschutz", "Rechtsmittel"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_495/2026 vom 23. November 2026 (inkonklusives aussagepsychologisches Gutachten bei Aussage gegen Aussage) unter II. ergänzt. Prüfweg: entscheidsuche-Suche ergab total 0; Originalvolltext direkt ab bger.ch abgerufen und Sachverhalt, Kernaussage sowie Pinpoints (E. 4.6.1 f., 4.7) gegen den Wortlaut geprüft; Rückfall-Link auf mcp.opencaselaw.ch gesetzt."
   - date: 2026-09-09
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -112,6 +116,13 @@ revisions:
 - **Sachverhalt**: Die Staatsanwaltschaft stellte ein Verfahren wegen sexueller Übergriffe auf Minderjährige bei Aussage gegen Aussage ein.
 - **Kernaussage**: Die Einstellung verletzt *in dubio pro duriore*, wenn widersprüchliche Aussagen der Beteiligten einer vertieften Würdigung durch den Sachrichter bedürfen und die Glaubhaftigkeit im Vorverfahren nicht abschliessend verneint werden konnte.
 - **Einschlägig für**: Abs. 1 lit. a; Art. 187 StGB
+
+### [BGer 7B_495/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_495_2026)
+- **Gericht**: Bundesgericht, II. strafrechtliche Abteilung
+- **Thema**: *In dubio pro duriore* (Abs. 1 lit. a), Aussage gegen Aussage bei schweren Sexualdelikten, inkonklusives aussagepsychologisches Gutachten («methodische Nichtentscheidbarkeit»)
+- **Sachverhalt**: Eine Privatklägerin erstattete Strafanzeige wegen mehrfacher Vergewaltigung (eventualiter Schändung), qualifizierter einfacher Körperverletzung und Gefährdung des Lebens. In einer «Aussage-gegen-Aussage-Situation» ohne objektive Sachbeweise hielt eine aussagepsychologische Stellungnahme (Aktengutachten) fest, es sei methodisch nicht überprüfbar, ob die Aussagen dem tatsächlich Erlebten entsprächen; weder eine bewusste noch eine (auto-)suggestive Verfälschung könne ausgeschlossen werden. Die Staatsanwaltschaft stellte das Verfahren ein und das Appellationsgericht Basel-Stadt bestätigte die Einstellung.
+- **Kernaussage**: Hält ein aussagepsychologisches Gutachten die Beweisfrage ausdrücklich offen («methodische Nichtentscheidbarkeit»), liegt keine eindeutige, sondern eine zweifelhafte Beweislage vor. Dass eine Verfälschung methodisch nicht ausgeschlossen werden kann, besagt nicht, dass sie wahrscheinlicher wäre als eine tatsächlich erlebte Aussage. Bei schweren Sexualstraftaten in einer «Aussage-gegen-Aussage-Situation» obliegt die Würdigung der Aussagen und möglicher Motive dem Sachgericht und darf nicht an die sachverständige Person delegiert werden; die Einstellung verletzt *in dubio pro duriore* (E. 4.6.1 f., 4.7).
+- **Einschlägig für**: Abs. 1 lit. a; Art. 10 Abs. 2 StPO
 
 ### [BGer 6B_726/2025 vom 15. Mai 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-726-2025_2026-05-15.html)
 - **Gericht**: Bundesgericht, I. strafrechtliche Abteilung

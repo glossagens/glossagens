@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 227 StPO"
 weight: 99
 date: "2026-08-30"
-lastmod: 2026-12-05
+lastmod: 2026-12-09
 description: "Übersicht der Rechtsprechung zu Art. 227 StPO – Haftverlängerungsgesuch: Verfahren vor dem Zwangsmassnahmengericht, Fristen, Akteneinsicht, Beschleunigungsgebot und Überhaftverbot."
 tags: ["Rechtsprechung", "StPO", "Haftverlängerung", "Untersuchungshaft", "Zwangsmassnahmengericht", "Beschleunigungsgebot", "Überhaft", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Nachtrag BGer 7B_1405/2026 vom 24.11.2026 (E. 4.2.2–4.2.3, 4.4, 5.2–5.4) zu Folgen verspäteter Haftverlängerungsgesuche (Abs. 2): Sachverhalt (Bst. A.b, B.a, B.b) und Kernaussage gegen den direkt über bger.ch bezogenen französischen Originalvolltext geprüft (D.1); Abfrage auf entscheidsuche.ch ergab total: 0, daher Rückfall-Link auf mcp.opencaselaw.ch gesetzt."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -50,6 +54,11 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 7B_1405/2026 vom 24.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1405_2026) E. 4.2.2–4.2.3, 4.4, 5.2–5.4
+- **Thema**: Folgen eines verspäteten Haftverlängerungsgesuchs nach Ablauf der bewilligten Haftdauer (Abs. 2)
+- **Sachverhalt**: Die bis zum 6. Juli 2026 verlängerte Untersuchungshaft von A.________ wurde nicht fristgerecht weiterverlängert; erst nachdem A.________ am 22. Juli 2026 seine sofortige Freilassung beantragt hatte, ersuchte die Staatsanwaltschaft am 23. Juli 2026 um Haftverlängerung, worauf das Zwangsmassnahmengericht des Kantons Wallis am 24. Juli 2026 die provisorische Fortdauer und am 27. Juli 2026 die Verlängerung der Untersuchungshaft anordnete. Das Walliser Kantonsgericht stellte auf Beschwerde hin die Rechtswidrigkeit der Haft vom 7. bis 26. Juli 2026 fest und sprach dem Verteidiger eine Entschädigung für das Verfahren vor dem ZMG zu, wies die Beschwerde aber im Übrigen ab.
+- **Kernaussage**: Die viertägige Einreichungsfrist gemäss Art. 227 Abs. 2 StPO bildet eine Ordnungsvorschrift; unterlässt es die Staatsanwaltschaft jedoch, die Haftverlängerung vor Ablauf der bewilligten Haftdauer zu beantragen, wird die Inhaftierung ab Fristablauf bis zum neuen Haftentscheid mangels gültigen Hafttitels rechtswidrig und kann durch einen späteren Entscheid nicht rückwirkend geheilt werden (E. 4.2.2–4.2.3). Die zwischenzeitliche Rechtswidrigkeit ist im Haftprüfungsverfahren festzustellen (nebst Kosten- und Verfahrensentschädigungsfolgen), während mögliche weitere Folgen (z. B. Entschädigung nach Art. 431 StPO oder Strafreduktion) vom Sachgericht zu prüfen sind; sie führt jedoch nicht zur sofortigen Haftentlassung, sofern die materiellen Haftvoraussetzungen nach Art. 221 StPO sowie die Formalitäten einer neuen Haftanordnung unter Wahrung des rechtlichen Gehörs erfüllt sind (E. 4.2.3, 4.4). Auch ein durch das Versäumnis bewirkter Verstoss gegen das Beschleunigungsgebot (Art. 5 StPO) rechtfertigt keine Freilassung, solange keine besonders schwere Pflichtverletzung vorliegt, welche zudem erkennen lässt, dass die Strafverfolgungsbehörde das Verfahren nicht mehr innert angemessener Frist abschliessen kann (E. 5.2–5.4).
 
 ### [BGer 7B_1440/2026 vom 19.11.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1440-2026_2026-11-19.html) E. 2.2
 - **Thema**: Mündliche Verhandlung im Haftverlängerungs- und Beschwerdeverfahren (Abs. 6)
@@ -132,4 +141,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-30*
+*Letzte Aktualisierung: 2026-12-09*

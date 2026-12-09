@@ -2,10 +2,14 @@
 title: "Art. 164 StGB — Gläubigerschädigung durch Vermögensminderung"
 weight: 164
 date: "2026-10-21"
-lastmod: "2026-10-21"
+lastmod: "2026-12-09"
 description: "Praxiskommentar zu Art. 164 StGB: Echte Verminderung des Haftungssubstrats, Tatmodalitäten, Bewertungsgrenzen bei unterpreisigen Veräusserungen, Auffanggesellschaften, Nichtigkeit von Verlustscheinen und Straflosigkeit des Erwerbers bei notwendiger Teilnahme."
 tags: ["StGB", "Konkursdelikte", "Gläubigerschädigung", "Vermögensminderung", "Haftungssubstrat", "Schuldner", "Auffanggesellschaft", "Verlustschein", "Pauliana", "Notwendige Teilnahme"]
 revisions:
+  - date: "2026-12-09"
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 6B_574/2026 vom 12. November 2026 (E. 4–5) zu privaten Luxusausgaben zulasten einer überschuldeten GmbH (Verbuchung auf dem Gesellschafterkonto), zum Konkurrenzverhältnis zu Art. 158 StGB sowie zur 15-jährigen Verjährung der Ersatzforderung; gegen den auf bger.ch abgerufenen französischen Originalvolltext geprüft (Link auf Rückfall-URL)."
   - date: "2026-10-21"
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -106,13 +110,19 @@ Ein Alleinaktionär einer notleidenden Aktiengesellschaft (M. AG) verkaufte am 1
 Das Bundesgericht bestätigte die Verurteilung wegen Art. 164 Ziff. 1 StGB:
 > «Der Beschwerdeführer hat die Liegenschaft für die M. AG für 4,8 Millionen Franken an die C. GmbH verkauft, obschon er wusste, dass er mit einem Verkauf an die S. AG einen um 1,7 Millionen Franken höheren Preis hätte lösen können. […] Der Verkaufspreis von 4,8 Millionen Franken stellt im Verhältnis zum Preis von 6,5 Millionen Franken eine Leistung mit offensichtlich geringerem Wert im Sinne von Art. 164 Ziff. 1 Abs. 3 StGB dar.» ([BGer 6S.349/2006 E. 6.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6S-349-2006_2006-11-03.html))
 
-#### 2. Verwerfungsfall: Schuldtilgung und Passivenabbau
+#### 2. Anwendungsfall: Private Luxusausgaben zulasten einer überschuldeten GmbH und Verbuchung auf dem Gesellschafterkonto
+
+Der alleinige Gesellschafter und Geschäftsführer einer überschuldeten Genfer GmbH (Sàrl) entnahm dem Gesellschaftskonto unter anderem CHF 1'413.30 für seine Privatmiete sowie weitere Beträge für private Rechnungen und Barbezüge ohne geschäftlichen Nachweis. Zudem belastete er die Gesellschaft zwischen 2011 und 2015 mit ungerechtfertigten Ausgaben ohne Gegenleistung – insbesondere Unterhaltskosten für ausschliesslich privat genutzte Luxusautos sowie Besuche in Nachtclubs, Luxusrestaurants und Luxushotels –, die allein im Jahr 2011 über CHF 64'000.- betrugen ([BGer 6B_574/2026 vom 12. November 2026, Sachverhalt A.a–A.b](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026)).
+
+Vor Bundesgericht wandte der Beschuldigte ein, die Gesellschaftsschulden gegenüber Dritten seien lediglich erhöht und die betreffenden Beträge – bis auf zwei Kreditkartenrechnungen – auf dem Gesellschafter-Kontokorrent («compte courant associé») gutgeschrieben worden, ohne dass ihm Vermögenswerte übertragen worden wären. Das Bundesgericht verwarf diese Argumentation: Soweit die Auslagen nicht ohnehin direkt durch die Gesellschaft bezahlt wurden, erhielt der Gesellschafter sie vollumfänglich durch Barbezüge ersetzt, und die Buchhaltung 2011 wies gegenüber ihm eine Forderung von CHF 32'654.28 – keine Schuld – aus. Da es sich um im alleinigen Privatinteresse des Gesellschafters liegende, angesichts von Umsatz und Lohn offensichtlich übermässige Ausgaben ohne Gegenleistung handelte, nahmen die Gesellschaftsaktiven tatsächlich ab. Auch wenn entsprechende Beträge «fiktiv» dem Gesellschafter-Kontokorrent gutgeschrieben worden sein sollten, änderte dies nichts daran, dass sie aus Sicht der Schuldnergesellschaft «des prestations de valeur manifestement inférieure au sens de l'art. 164 ch. 1 CP» darstellten ([BGer 6B_574/2026 E. 4](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026)).
+
+#### 3. Verwerfungsfall: Schuldtilgung und Passivenabbau
 
 Demgegenüber scheidet eine unentgeltliche oder unterpreisige Veräusserung aus, wenn der Leistung der Gesellschaft das Erlöschen einer echten, fälligen und durchsetzbaren Verbindlichkeit gegenübersteht ([BGE 131 IV 49 E. 1.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-49_2005.html)). 
 
 Zwar verringern sich die liquiden Aktiven, doch sinken im gleichen Umfang die Passiven. Da das Reinvermögen rechnerisch unverändert bleibt, liegt keine Schmälerung des Haftungssubstrats im Sinne von Art. 164 StGB vor. Ein solches Verhalten kann allenfalls den Tatbestand der Gläubigerbevorzugung (Art. 167 StGB) oder eine Anfechtung nach Art. 288 SchKG begründen, ist jedoch nicht unter Art. 164 StGB subsumierbar ([BGE 131 IV 49 E. 1.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-49_2005.html)).
 
-#### 3. Zivilrechtliche Gültigkeit des verpönten Geschäfts (BGE 134 III 52)
+#### 4. Zivilrechtliche Gültigkeit des verpönten Geschäfts (BGE 134 III 52)
 
 Verstösst ein Vertrag gegen Art. 164 StGB, stellt sich die praxisentscheidende Frage nach dessen zivilrechtlicher Wirksamkeit. Ein Schuldner trat während laufender Betreibungen eine Werklohnforderung über CHF 37'522.75 unentgeltlich an seine Ehefrau ab; hernach wurden Verlustscheine ausgestellt. Das Obergericht des Kantons Aargau erachtete die Zession gestützt auf Art. 20 Abs. 1 OR wegen Widerrechtlichkeit als nichtig und wies die Klage der Ehefrau mangels Aktivlegitimation ab ([BGE 134 III 52 Sachverhalt B](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-52_2008.html)).
 
@@ -127,8 +137,9 @@ Das Bundesgericht hob den Entscheid auf:
 | Überweisung von CHF 537'962.80 an Organ zur Tilgung eines echten, fälligen Gesellschafterdarlehens | **Nicht** erfüllt: Passivenminderung gleicht Aktivenabgang aus; allenfalls Art. 167 StGB | [BGE 131 IV 49 E. 1.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-49_2005.html) |
 | Unentgeltliche Zession einer Forderung an Ehefrau zur Umgehung von Verlustscheinen | Erfüllt Art. 164 StGB; Zession ist zivilrechtlich jedoch **nicht nichtig** nach Art. 20 OR | [BGE 134 III 52 E. 1.3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-52_2008.html) |
 | Übertragung von Maschinen auf Auffanggesellschaft gegen marktkonforme Bewertung | **Nicht** erfüllt: Vollwertige Gegenleistung schliesst Vermögensminderung aus | [BGer 6B_635/2010 E. 3.2.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-635-2010_2011-04-19.html) |
+| Begleichung privater Luxusausgaben (Autos, Restaurants, Hotels) durch überschuldete GmbH trotz Verbuchung auf Gesellschafter-Kontokorrent | Erfüllt: Tatsächlicher Aktivenabfluss durch Zahlungen/Barbezüge ohne Gegenleistung | [BGer 6B_574/2026 E. 4](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026) |
 
-> **Leitsatz.** Die Rückzahlung einer echten, fälligen Schuld vermindert das Reinvermögen nicht und erfüllt Art. 164 StGB selbst bei Bevorzugung von Organen nicht; vertragliche Minderungshandlungen sind zivilrechtlich wirksam und ausschliesslich über die Pauliana nach Art. 285 ff. SchKG anfechtbar.
+> **Leitsatz.** Die Rückzahlung einer echten, fälligen Schuld vermindert das Reinvermögen nicht und erfüllt Art. 164 StGB selbst bei Bevorzugung von Organen nicht; private Luxusausgaben zulasten einer überschuldeten Gesellschaft mit faktischem Aktivenabfluss erfüllen hingegen Art. 164 StGB auch bei Verbuchung auf dem Gesellschafterkonto. Vertragliche Minderungshandlungen sind zivilrechtlich wirksam und ausschliesslich über die Pauliana nach Art. 285 ff. SchKG anfechtbar.
 
 ---
 
@@ -222,6 +233,8 @@ Der Dritte macht sich strafbar (nach Art. 164 Ziff. 2 i.V.m. Art. 24 bzw. Art. 2
 | **Art. 165 StGB (Misswirtschaft)** | Herbeiführung/Verschlimmerung der Überschuldung durch Misswirtschaft | Grundsätzlich **unechte Konkurrenz** (Art. 164 StGB geht als lex specialis vor); **echte Konkurrenz** bei selbständigen Misswirtschaftshandlungen ([OG AG SST.2025.65](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_008_SST-2025-65_2026-01-12.pdf)) |
 | **Art. 167 StGB (Gläubigerbevorzugung)** | Begleichung echter Verbindlichkeiten unter Verletzung des Gleichbehandlungsgrundsatzes | **Echtes Ausschlussverhältnis**: Wer echte Schulden tilgt, vermindert das Reinvermögen nicht; Art. 164 StGB entfällt ([BGE 131 IV 49 E. 1.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-49_2005.html)) |
 
+Praktisch bedeutsam ist das Verhältnis zu Art. 158 StGB auch bei der **Verjährung und Einziehung**: Aufgrund der Strafdrohung von Art. 164 Ziff. 1 StGB (Freiheitsstrafe bis zu fünf Jahren) gilt gemäss Art. 97 Abs. 1 lit. b StGB eine **15-jährige Verjährungsfrist**. Diese Frist bestimmt nach Art. 70 Abs. 3 StGB auch die Verjährung für die Anordnung einer Ersatzforderung nach Art. 71 StGB – sodass eine Ersatzforderung wegen Art. 164 StGB selbst dann noch ausgesprochen werden kann, wenn die gleichen Vorgänge unter dem Blickwinkel der ungetreuen Geschäftsbesorgung (Art. 158 StGB) bereits verjährt sind ([BGer 6B_574/2026 vom 12. November 2026, E. 5](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026)).
+
 > **Leitsatz.** Schädigt ein Organ zugleich das Gesellschaftsvermögen und die Befriedigungschancen der Gläubiger, besteht echte Idealkonkurrenz zwischen Art. 158 und Art. 164 StGB; hingegen schliesst die Tilgung echter Verbindlichkeiten Art. 164 StGB zugunsten von Art. 167 StGB aus.
 
 ---
@@ -240,6 +253,9 @@ Die Übertragung von Aktiven auf eine Auffanggesellschaft zur Rettung rentabler 
 ### 3. Adhäsionsklage und Schätzung des Quotenschadens (Art. 126 StPO)
 Gläubiger können sich im Strafverfahren als Privatkläger konstituieren. Der durch Art. 164 StGB verursachte Schaden entspricht jedoch nicht dem Nennwert der entzogenen Aktiven, sondern ausschliesslich der **Einbusse an der hypothetischen Konkursdividende**. Kann dieser Quotenschaden im Strafverfahren nicht ohne aufwendige Nachforschungen über Massekosten und Gläubigerklassen beziffert werden, spricht das Gericht die Zivilforderung lediglich dem Grundsatz nach zu und verweist die Bezifferung auf den Zivilweg ([OG BE SK 2023 532 E. 22](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_005_SK-2023-532_2024-11-15.pdf)).
 
+### 4. Gesellschafterkonto, verdeckte Privatbezüge und Verjährung der Ersatzforderung
+In Verfahren gegen Organe überschuldeter Kapitalgesellschaften (insbesondere GmbH/Sàrl) beruft sich die Verteidigung häufig darauf, private Auslagen seien bloss über das Gesellschafter-Kontokorrent («compte courant associé») verbucht oder vorgeschossen worden, ohne dass Aktiven abgeflossen seien. Fliesst jedoch Gesellschaftsvermögen durch Zahlungen oder Barbezüge effektiv zur Deckung betriebsfremder Luxus- oder Privatausgaben ohne Gegenleistung ab, erfüllt dies Art. 164 Ziff. 1 StGB ungeachtet einer allfälligen «fiktiven» Gutschrift auf dem Gesellschafterkonto ([BGer 6B_574/2026 E. 4](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026)). Da Art. 164 Ziff. 1 StGB – und damit über Art. 70 Abs. 3 i.V.m. Art. 97 Abs. 1 lit. b StGB auch das Recht auf Anordnung einer Ersatzforderung (Art. 71 StGB) – erst in **15 Jahren** verjährt, kann eine Ersatzforderung auch dann noch angeordnet werden, wenn parallele Vorwürfe nach Art. 158 StGB bereits verjährt sind; bei der Prüfung eines Verzichts nach Art. 71 Abs. 2 StGB verfügen die Gerichte über einen weiten Ermessensspielraum und haben Zurückhaltung zu üben ([BGer 6B_574/2026 E. 5](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026)).
+
 ---
 
 ## Praxishinweise
@@ -247,10 +263,11 @@ Gläubiger können sich im Strafverfahren als Privatkläger konstituieren. Der d
 **Für die beschuldigte Person und ihre Verteidigung:**
 
 1. Den Verlustschein und das Konkursdekret sofort auf betreibungsrechtliche Nichtigkeitsgründe prüfen. Fehlt es an einer ordnungsgemässen Pfändung oder liegt ein Nichtigkeitsgrund vor, entfällt die objektive Strafbarkeitsbedingung und es ist Freispruch zu beantragen ([OG AR O1S-14-16 E. 2.1](https://entscheidsuche.ch/docs/AR_Gerichte/AR_OG_001_OG-O1S-14-16_2015-08-25.pdf); [BGE 89 IV 77 E. I/1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-89-IV-77_1963-03-27.html)).
-2. Nachweisen, dass Vermögensabflüssen eine echte Gegenleistung oder ein entsprechender Passivenabbau gegenüberstand. Die Tilgung fälliger Darlehen erfüllt Art. 164 StGB nicht ([BGE 131 IV 49 E. 1.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-49_2005.html)).
+2. Nachweisen, dass Vermögensabflüssen eine echte Gegenleistung oder ein entsprechender Passivenabbau gegenüberstand. Die Tilgung fälliger Darlehen erfüllt Art. 164 StGB nicht ([BGE 131 IV 49 E. 1.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-49_2005.html)); blosse Verbuchungen privater Ausgaben auf dem Gesellschafterkonto genügen hingegen nicht als Entlastung, wenn effektive Zahlungen oder Barbezüge ohne betriebliche Rechtfertigung erfolgten ([BGer 6B_574/2026 E. 4](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026)).
 3. Für Dritterwerber auf den Grundsatz der Straflosigkeit bei notwendiger Teilnahme berufen. Die blosse Annahme eines günstigen Kaufangebots begründet keine Strafbarkeit nach Ziff. 2 ([BGE 126 IV 5 E. 2d](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-126-IV-5_2000-02-01.html)).
 4. Fremdeigentum und Leasingverträge konsequent aus dem angeklagten Deliktsbetrag ausscheiden lassen ([OG BE SK 2023 532 E. 24.1.3](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_005_SK-2023-532_2024-11-15.pdf)).
 5. Zeitnahe Sanierungsunterlagen und Dokumentationen zur Überlebensfähigkeit der Gesellschaft vorlegen, um den Schädigungsvorsatz zu widerlegen ([OG ZH SB230135](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_SB230135_2024-09-25.pdf)).
+6. Bei länger zurückliegenden Vorgängen prüfen, ob die 15-jährige Verjährungsfrist von Art. 164 Ziff. 1 StGB für den Schuldspruch und eine allfällige Ersatzforderung nach Art. 70 Abs. 3, Art. 71 StGB noch läuft – selbst wenn Art. 158 StGB bereits verjährt ist ([BGer 6B_574/2026 E. 5](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026)).
 
 **Für die Gläubiger- und Privatklägerschaft:**
 
@@ -263,3 +280,4 @@ Gläubiger können sich im Strafverfahren als Privatkläger konstituieren. Der d
 1. Den tatsächlichen Verkehrswert veräusserter Aktiven stichtagsbezogen ermitteln und Gutachten einholen; blosse Buchwerte genügen nicht zum Nachweis einer offensichtlichen Disparität ([BGer 6S.349/2006 E. 4.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6S-349-2006_2006-11-03.html)).
 2. In der Anklageschrift klar zwischen fiktiver Minderung (Art. 163 StGB), realer Schmälerung (Art. 164 StGB) und Gläubigerbevorzugung (Art. 167 StGB) differenzieren, um Verstösse gegen das Anklageprinzip zu vermeiden ([BGer 6B_778/2011 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-778-2011_2012-04-03.html)).
 3. Vor Anklageerhebung die formelle Rechtskraft und zwingende Gültigkeit des Verlustscheins in den Akten des Betreibungsamtes verifizieren ([OG AR O1S-14-16 E. 2.1](https://entscheidsuche.ch/docs/AR_Gerichte/AR_OG_001_OG-O1S-14-16_2015-08-25.pdf)).
+4. Gesellschafter-Kontokorrente und Spesenabrechnungen überschuldeter Gesellschaften auf effektive Zahlungen und Barbezüge für private Luxusausgaben prüfen und für die Ersatzforderung (Art. 70 Abs. 3, Art. 71 StGB) die 15-jährige Verjährungsfrist von Art. 164 Ziff. 1 StGB auch bei Verjährung von Art. 158 StGB ausschöpfen ([BGer 6B_574/2026 E. 4–5](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026)).

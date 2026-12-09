@@ -2,10 +2,14 @@
 title: "Art. 227 StPO — Haftverlängerungsgesuch"
 weight: 227
 date: "2026-08-30"
-lastmod: 2026-12-05
+lastmod: 2026-12-09
 description: "Kommentar zu Art. 227 StPO – Haftverlängerungsgesuch: Gesuch der Staatsanwaltschaft spätestens 4 Tage vor Haftablauf (Abs. 1/2), Akteneinsicht und 3-tägige Frist zur Stellungnahme (Abs. 3), provisorische Haftfortdauer (Abs. 4), 5-tägige Entscheidfrist und Weisungsbefugnis des ZMG (Abs. 5), schriftliches Verfahren und mündliche Verhandlung (Abs. 6) sowie maximale Verlängerungsdauer von 3 bzw. 6 Monaten (Abs. 7)."
 tags: ["StPO", "Haftverlängerung", "Untersuchungshaft", "Zwangsmassnahmengericht", "Haftdauer", "Beschleunigungsgebot", "Überhaft", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Nachtrag BGer 7B_1405/2026 vom 24. November 2026 (E. 4.2.2–4.2.3, 4.4, 5.2–5.4) zu Rechtsfolgen verspäteter Haftverlängerungsgesuche nach Art. 227 Abs. 2 StPO (Rz. 3a): Aussagen gegen den direkt über bger.ch bezogenen französischen Originalvolltext geprüft (D.1); Abfrage auf entscheidsuche.ch ergab total: 0, daher Rückfall-Link auf mcp.opencaselaw.ch gesetzt."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -43,6 +47,8 @@ revisions:
 ## Das Verfahren vor dem Zwangsmassnahmengericht (Abs. 1 bis 6)
 
 **Rz. 3** **1. Gesuch der Staatsanwaltschaft (Abs. 1 und 2):** Spätestens **4 Tage vor Ablauf der Haftdauer** hat die Staatsanwaltschaft ein schriftliches, substantiiert begründetes Verlängerungsgesuch samt den aktuellen Ermittlungsakten beim ZMG einzureichen. Sie muss darlegen, welche Ermittlungshandlungen seit dem letzten Entscheid vorgenommen wurden und welche weiteren Schritte die Haftfortdauer rechtfertigen ([SZ Kantonsgericht BEK 2024 96 vom 12. Juni 2024](https://entscheidsuche.ch/docs/SZ_Gerichte/SZ_KG_004_BEK-2024-96_2024-06-12.pdf)).
+
+**Rz. 3a** **Rechtsfolgen verspäteter Haftverlängerungsgesuche (Abs. 2):** Die viertägige Einreichungsfrist gemäss Art. 227 Abs. 2 StPO stellt nach der bundesgerichtlichen Rechtsprechung eine Ordnungsfrist dar ([BGer 7B_1405/2026 vom 24. November 2026 E. 4.2.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_1405_2026)). Unterlässt es die Staatsanwaltschaft jedoch, die Verlängerung rechtzeitig vor Ablauf der bewilligten Haftdauer zu beantragen, und entscheidet das ZMG nicht vor Fristablauf über die Verlängerung oder Freilassung, wird die Inhaftierung ab Fristablauf mangels gültigen Hafttitels rechtswidrig; ein nachträglicher Verlängerungsentscheid entfaltet keine Rückwirkung und heilt die Rechtswidrigkeit dieser Zwischenzeit nicht ([BGer 7B_1405/2026 vom 24. November 2026 E. 4.2.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_1405_2026)). Dennoch erlangt die Haft wieder eine rechtmässige Grundlage und führt die verfahrensfehlerhafte Zwischenzeit nicht zur sofortigen Haftentlassung, sofern die materiellen Haftvoraussetzungen (Art. 221 StPO) sowie die Formalitäten einer neuen Haftanordnung unter Wahrung des rechtlichen Gehörs erfüllt sind; eine aktuell materiell gerechtfertigte Zwangsmassnahme ist nicht allein deshalb aufzuheben, weil während eines zurückliegenden Zeitraums kein formeller Hafttitel vorlag, was gemäss Bundesgericht auch mit dem Legalitätsprinzip nach Art. 5 Ziff. 1 EMRK vereinbar ist ([BGer 7B_1405/2026 vom 24. November 2026 E. 4.2.3 und 4.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_1405_2026)). Der Verfahrensmangel ist im Haftprüfungsverfahren grundsätzlich durch einen Feststellungsentscheid (nebst angemessener Kosten- und Verfahrensentschädigungsregelung) wiedergutzumachen, während allfällige weitere Rechtsfolgen – etwa eine Entschädigung nach Art. 431 StPO oder eine Strafreduktion – vom Sachgericht zu prüfen sind ([BGer 7B_1405/2026 vom 24. November 2026 E. 4.2.3 und 4.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_1405_2026)). Auch ein durch die Säumnis der Staatsanwaltschaft bewirkter Verstoss gegen das Beschleunigungsgebot in Haftsachen (Art. 5 Abs. 2 StPO) rechtfertigt keine Haftentlassung, solange keine besonders schwere Pflichtverletzung vorliegt, welche zudem erkennen lässt, dass die Strafverfolgungsbehörde nicht mehr in der Lage ist, das Verfahren innert angemessener Frist abzuschliessen ([BGer 7B_1405/2026 vom 24. November 2026 E. 5.2–5.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_1405_2026)).
 
 **Rz. 4** **2. Akteneinsicht und Stellungnahme der Verteidigung (Abs. 3):** Das ZMG stellt das Gesuch unverzüglich der Verteidigung zu und setzt eine Frist von **3 Tagen** zur Stellungnahme an ([BGE 137 IV 122](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-137-IV-122_2011.html) E. 4.3).
 

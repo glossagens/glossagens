@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 5 VwVG"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-11-13
+lastmod: 2026-12-09
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 5 VwVG – Begriff der Verfügung, Allgemeinverfügung, Abgrenzung zu Realakten und Auskünften sowie materieller Verfügungsbegriff."
 tags: ["Rechtsprechung", "VwVG", "Verfügung", "Verwaltungsverfahren", "Realakt", "Allgemeinverfügung", "Materieller Verfügungsbegriff"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Neuer Entscheid BGer 2C_320/2026 vom 5. November 2026 unter Abschnitt II eingearbeitet: E-Mail ohne Dispositiv und Rechtsmittelbelehrung als materielle Verfügung (E. 5.1–5.3); Feststellungsverfügung (Art. 5 Abs. 1 lit. b VwVG) statt Widerruf bei Nichteintritt einer aufschiebenden Bedingung einer Hochschulzulassung (E. 6.1–6.2). Prüfung: entscheidsuche.ch abgefragt (total: 0), französischen Originalvolltext über bger.ch abgerufen und alle Aussagen gegen den Wortlaut geprüft; Rückfall-URL auf opencaselaw.ch verwendet."
   - date: 2026-11-13
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -83,6 +87,12 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht, Bundesverwaltungsgericht und kantonale Gerichte)
+
+### BGer 2C_320/2026 vom 05.11.2026 — Feststellungsverfügung bei Bedingungsausfall und E-Mail als materielle Verfügung
+* **Fundstelle**: [BGer 2C_320/2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_320_2026) (Urteil vom 5. November 2026 E. 5.1–5.3 und 6.1–6.2)
+* **Thema**: Bedingte Verfügung (aufschiebende Bedingung); Abgrenzung zwischen Feststellungsverfügung (Art. 5 Abs. 1 lit. b VwVG) und Widerruf einer begünstigenden Verfügung; E-Mail ohne Dispositiv und Rechtsmittelbelehrung als materielle Verfügung.
+* **Sachverhalt**: Die EPFL liess eine FH-Bachelorabsolventin in Architektur mit Verfügungen vom 4. Juni 2024 und 12. Juni 2025 unter der aufschiebenden Bedingung zum Masterstudium zu, dass sie vor Beginn des Brückenstudiums (*passerelle*) den Abschluss ihres FH-Bachelors mit einer Gesamtnote von mindestens 5.0 nachweise. Nachdem die Kandidatin das Brückenstudium aufgenommen hatte, bestätigte die Fachhochschule im Oktober 2025 einen definitiven Notendurchschnitt von 4.88. Per E-Mail vom 20. Oktober 2025 ohne Dispositiv und Rechtsmittelbelehrung teilte die EPFL mit, sie sehe sich zum «Widerruf» der Zulassung verpflichtet und die Immatrikulation werde in den nächsten Tagen enden.
+* **Kernaussage**: Eine behördliche E-Mail, die in einem Einzelfall einseitig, endgültig und verbindlich das Nichterfüllen einer Zulassungsbedingung sowie die daraus folgende Exmatrikulation festhält, erfüllt trotz fehlenden Dispositivs und fehlender Rechtsmittelbelehrung den materiellen Verfügungsbegriff nach Art. 5 Abs. 1 VwVG (E. 5.1–5.3). Tritt eine aufschiebende Bedingung einer bedingten Verfügung nicht fristgerecht ein, enden deren Rechtswirkungen von selbst; die nachträgliche behördliche Mitteilung stellt diesen Bedingungsausfall lediglich verbindlich fest und ist eine **Feststellungsverfügung** nach Art. 5 Abs. 1 lit. b VwVG (keine Gestaltungsverfügung), selbst wenn sie von einem «Widerruf» spricht. Die Voraussetzungen für den Widerruf einer begünstigenden Verfügung sind daher nicht zu prüfen (E. 6.1–6.2).
 
 ### BGer 1C_95/2026 vom 17.09.2026 — Fehlende Hoheitlichkeit: Wettbewerbsjury und Studienauftrag nach SIA 143
 * **Fundstelle**: [BGer 1C_95/2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_95_2026#e-2) (Urteil vom 17. September 2026 E. 2–3)

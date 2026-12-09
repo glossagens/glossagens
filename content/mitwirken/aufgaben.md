@@ -59,6 +59,34 @@ Aufgrund des täglichen Rechtsprechungs-Monitors (Abgleich von Leitentscheiden v
 - **Leitentscheid**: [BGer 2C_423/2026 vom 3. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_423_2026) (publiziert am 08.12.2026, E. 4.1–4.3)
 - **Relevanz für die Praxis**: Verdeutlicht die prozessualen Hürden bei der Berufung auf Art. 2 und Art. 13 der UN-Behindertenrechtskonvention (SR 0.109) im Rechtsmittelverfahren: Bei offen gelassener unmittelbarer Anwendbarkeit greifen die strengen Substanziierungsanforderungen nach Art. 106 Abs. 2 BGG, sodass konkret darzulegen ist, welche spezifischen Verfahrensvorkehrungen einen bestimmten Aspekt der Behinderung beheben würden. Ergänzt das bereits kommentierte `BehiG` um die völkerrechtliche Konventionsperspektive.
 
+### 10. Art. 286 ZGB — Abänderung des Kindesunterhalts und Rechtsmissbrauch bei selbstverschuldeter Strafhaft (Familienrecht)
+- **Leitentscheid**: [BGer 5A_964/2025 vom 16. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025) (publiziert am 09.12.2026, Fünferbesetzung, zur Publikation vorgesehen)
+- **Relevanz für die Praxis**: Grundsatzentscheid zur Abänderung des Kindesunterhalts nach Art. 286 Abs. 2 ZGB: Zwar kann eine längere Freiheitsstrafe mit erheblichem Einkommensverlust grundsätzlich einen Abänderungsgrund bilden; beruht die Inhaftierung jedoch auf einer schweren Straftat gegenüber der Kindsmutter (hier Vergewaltigung), überträgt das Bundesgericht die Wertung von Art. 125 Abs. 3 Ziff. 3 ZGB erstmals analog und verwehrt dem Unterhaltspflichtigen wegen Rechtsmissbrauchs (Art. 2 Abs. 2 ZGB) die Herabsetzung. Direktes Gegenstück zum bereits kommentierten `Art. 285 ZGB`.
+
+### 11. Art. 154 StPO — Besondere Schutzmassnahmen bei Einvernahmen von Kindern und Verhältnis zum Konfrontationsrecht (Strafprozessrecht)
+- **Leitentscheid**: [BGer 6B_409/2026 vom 12. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_409_2026) (publiziert am 09.12.2026, E. 1.1–1.2)
+- **Relevanz für die Praxis**: Bestätigt die Vorrangwirkung von Art. 154 StPO gegenüber dem allgemeinen Konfrontationsrecht nach Art. 147 StPO und klärt, wie die Verteidigungsrechte bei gefilmten polizeilichen Kindeseinvernahmen durch Einsicht in die Videoaufzeichnung und schriftliche Ergänzungsfragen zu wahren sind — einschliesslich des konkludenten Verzichts durch prozessuales Schweigen vor den kantonalen Instanzen. Schliesst die unmittelbare systematische Lücke neben dem bereits kommentierten `Art. 147 StPO`.
+
+### 12. Art. 2 RPG (i.V.m. Art. 15 RPG) — Planungspflicht, planerischer Stufenbau und Grenzen von Sondernutzungsplänen (Raumplanungsrecht)
+- **Leitentscheid**: [BGer 1C_296/2025 vom 3. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_296_2025) (publiziert am 09.12.2026, Fünferbesetzung, E. 2.3–2.8)
+- **Relevanz für die Praxis**: Präzisiert in Fünferbesetzung die bundesrechtlichen Grenzen der Sondernutzungsplanung aus Art. 2 Abs. 1 RPG: Auch bei angestrebter innerer Verdichtung darf ein Sondernutzungsplan nicht fundamental vom Gesamtnutzungsplan abweichen und dessen Grundordnung ihres Sinngehalts entleeren; eine erhebliche Abweichung erfordert eine koordinierte, über den Perimeter hinausgehende Gesamtabwägung. Im Bereich `RPG` bestehen bisher vor allem Kommentare zu Art. 24 ff.; `Art. 2 RPG` liefert das planungsrechtliche Fundament.
+
+### 13. Art. 12 MSchG — Benutzungsschonfrist und Einrede des Nichtgebrauchs bei Marken (Markenrecht / Immaterialgüterrecht)
+- **Leitentscheid**: [BGer 4A_15/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_15_2026) (publiziert am 09.12.2026, E. 3.3 und E. 4.3–4.4)
+- **Relevanz für die Praxis**: Klärt zwei für Markenverletzungsprozesse zentrale Praxisfragen: Die Erhebung einer Verletzungsklage hemmt die fünfjährige Benutzungsschonfrist nach Art. 12 Abs. 1 MSchG nicht, sodass die Nichtgebrauchseinrede nach Art. 12 Abs. 3 MSchG noch während des hängigen Verfahrens (etwa in der Duplik) erhoben werden kann, sobald die Frist abläuft; zudem verlangt das Glaubhaftmachen des Nichtgebrauchs nicht zwingend ein Gebrauchsrecherche-Gutachten. Das `MSchG` ist bei Glossagens noch nicht erschlossen; `Art. 12 MSchG` wäre ein hochrelevanter Einstieg.
+
+### 14. Art. 61 ATSG (insbesondere lit. c) — Kantonales Beschwerdeverfahren und Untersuchungsgrundsatz (Sozialversicherungsrecht)
+- **Leitentscheid**: [BGer 8C_356/2026 vom 24. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_356_2026) (publiziert am 09.12.2026)
+- **Relevanz für die Praxis**: Schärft die prozessualen Anforderungen an den Untersuchungsgrundsatz im kantonalen Sozialversicherungsprozess nach Art. 61 lit. c ATSG: Bei geringen Zweifeln an versicherungsinternen Arztberichten und widersprüchlichen medizinischen Einschätzungen (auch wenn ein beratender Arzt den Kausalzusammenhang als «möglich» einstuft) darf das kantonale Gericht nicht abschliessend entscheiden, sondern muss ein externes Gutachten veranlassen. Im `ATSG` sind bereits 20 Artikel kommentiert, doch `Art. 61 ATSG` als zentrale Verfahrensnorm des kantonalen Beschwerdeverfahrens fehlt noch.
+
+### 15. Art. 314a ZGB — Kindesanhörung im Kindesschutzverfahren bei Entführungsgefahr (Kindesschutz)
+- **Leitentscheid**: [BGer 5A_744/2026 vom 25. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_744_2026) (publiziert am 09.12.2026)
+- **Relevanz für die Praxis**: Konkretisiert die Voraussetzungen für den Verzicht auf eine erneute Kindesanhörung nach Art. 314a ZGB im Instanzenzug (im Anschluss an BGE 146 III 203), wenn das Kind zuvor durch eine Kindesvertretung begleitet angehört wurde, der betroffene Elternteil nicht kooperiert und akute Entführungsgefahr besteht. Direkt benachbart zu `Art. 314 ZGB` und `Art. 273 ZGB`.
+
+### 16. Art. 9 AHVG (i.V.m. Art. 17 und Art. 23 Abs. 4 AHVV) — Einkommen aus selbstständiger Erwerbstätigkeit bei Dividenden aus Geschäftsvermögen (Sozialversicherungsrecht)
+- **Leitentscheid**: [TC VD CASSO 2026/1025 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/vd_gerichte_3c9bb87b-e72a-49fe-a086-a5bdaab5a8ee) (erfasst am 09.12.2026 im Annex auf bger-update.ch)
+- **Relevanz für die Praxis**: Klärt die Schnittstelle zwischen Steuer- und AHV-Beitragsrecht bei Dividenden aus Beteiligungen des Geschäftsvermögens (Art. 18b DBG): Da die AHV keine steuerliche Teilbesteuerung kennt und die «Nidwaldner Praxis» (BGE 134 V 297, BGE 141 V 634) nur für Beteiligungen im Privatvermögen gilt, unterliegen Dividenden aus Geschäftsvermögen vollumfänglich der AHV-Beitragspflicht nach Art. 9 AHVG. Wichtige Ergänzung zu `Art. 5 AHVG`.
+
 ## Lücken aus bestehenden Themen
 
 Hier stehen jene Bestimmungen, die bereits von mindestens einem Thema bei Glossagens geführt werden, aber noch keinen eigenen Gesetzeskommentar besitzen:

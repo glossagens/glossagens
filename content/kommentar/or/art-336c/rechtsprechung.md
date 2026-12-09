@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 336c OR"
 weight: 99
 date: 2026-08-29
-lastmod: 2026-08-29
+lastmod: 2026-12-09
 description: "Übersicht der Rechtsprechung zu Art. 336c OR – Kündigung zur Unzeit und Sperrfristen"
 tags: ["Rechtsprechung", "OR", "Arbeitsrecht", "Kündigungsschutz", "Sperrfrist", "Kündigung zur Unzeit"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 4A_236/2026 vom 17.11.2026 (neue, unfallunabhängige Erkrankung und Beweisführung mittels Indizienbündel); Entscheidsuche-Abfrage ergab 0 Treffer, vollständiger französischer Originaltext direkt auf bger.ch abgerufen und Kernaussage gegen E. 3.2.2, 3.3.1 und 3.3.3 geprüft (Rückfall-Link auf mcp.opencaselaw.ch)."
   - date: 2026-08-29
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -42,6 +46,12 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und kantonal)
+
+### [BGer 4A_236/2026 vom 17.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_236_2026), E. 3.2.2, 3.3.1, 3.3.3
+- **Thema**: Neue Sperrfrist bei unabhängiger Erkrankung nach Arbeitsunfall und Beweisführung
+- **Sachverhalt**: Ein im ersten Dienstjahr stehender Krankenpfleger erlitt am 9. Januar 2022 bei einem Treppensturz ein Schläfenhämatom sowie Kopf-, Knie- und Schulterschmerzen und war deswegen unfallbedingt bis zum 14. Februar 2022 zunächst voll und danach zu 50 % arbeitsunfähig. Am 16. Februar 2022 ging ihm die ordentliche Kündigung zu; am 18. Februar 2022 legte er dem Vertrauensarzt ein neues Arztzeugnis vom 14. Februar 2022 (Arbeitsunfähigkeit vom 14. bis 21. Februar 2022 bei psychischer Erschöpfung und Lendenschmerzen) vor, wobei er eine klinische Untersuchung ablehnte, der Vertrauensarzt die Arbeitsunfähigkeit jedoch unter Verweis auf eine «neue Pathologie» akzeptierte.
+- **Kernaussage**: Die Beweislast für das Fehlen eines Zusammenhangs zwischen zwei aufeinanderfolgenden Arbeitsunfähigkeiten liegt beim Arbeitnehmer, wobei keine überspannten Anforderungen an den Nachweis völliger Zusammenhanglosigkeit zu stellen sind. Die Unabhängigkeit einer neuen Erkrankung von einem vorangegangenen Arbeitsunfall kann durch ein Bündel konvergierender Indizien (hier insbesondere die andersartige Symptomatik sowie die vertrauensärztliche Einschätzung einer neuen Pathologie) nachgewiesen werden und löst eine eigenständige Sperrfrist nach Art. 336c Abs. 1 lit. b OR aus, weshalb eine während dieser Zeit zugestellte Kündigung nichtig ist.
+- **Einschlägig für**: Art. 336c Abs. 1 lit. b und Abs. 2 OR
 
 ### [BGer 4A_395/2021 vom 04.04.2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-395-2021_2022-04-04.html), E. 3
 - **Thema**: Arbeitsplatzbezogene Arbeitsunfähigkeit
@@ -84,4 +94,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-09*

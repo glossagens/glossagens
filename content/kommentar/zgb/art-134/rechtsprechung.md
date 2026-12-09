@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 134 ZGB"
 weight: 99
 date: "2026-08-28"
-lastmod: 2026-12-02
+lastmod: 2026-12-09
 description: "Übersicht der Rechtsprechung zu Art. 134 ZGB – Abänderung von Scheidungsurteilen betreffend elterliche Sorge, Obhut, Kindesunterhalt und Besuchsrecht sowie Zuständigkeit zwischen Zivilgericht und KESB"
 tags: ["Rechtsprechung", "ZGB", "Elterliche Sorge", "Obhut", "Kindesunterhalt", "Besuchsrecht", "KESB", "Scheidung", "Gerichtsstand"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_586/2026 vom 18. November 2026 (vorsorgliche Obhutsübertragung bei Bindungsintoleranz durch unbewiesene Missbrauchsvorwürfe, Bestätigung von BGE 142 III 617) und BGer 5A_964/2025 vom 16. Oktober 2026 (rechtsmissbräuchliche Unterhaltsabänderungsklage bei Strafhaft nach schwerer Straftat gegen die Kindsmutter, Analogie zu Art. 125 Abs. 3 Ziff. 3 ZGB; unentgeltliche Rechtspflege) unter II. Weitere Entscheide ergänzt. Prüfweg: Suche auf entscheidsuche (search_by_case_number) ergab für beide BGer-Entscheide total: 0 (CH_BGer), daher Originalvolltexte direkt ab bger.ch (JumpCGI, ISO-8859-1) abgerufen, Sachverhalt, Kernaussage und Pinpoints gegen den wörtlichen Entscheidtext geprüft und gemäss D.2a auf die Rückfall-URL bei opencaselaw verlinkt; ergänzend BGE 143 III 233 E. 3.4 über entscheidsuche (fetch_document) und BGE 142 III 617 über entscheidsuche geprüft; bestehende frühere Entscheide nicht erneut geprüft."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -61,6 +65,20 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und Kantone)
+
+### **Vorsorgliche Obhutsübertragung bei Bindungsintoleranz durch unbewiesene Missbrauchsvorwürfe (Art. 134 Abs. 1 und 2 ZGB)**
+[BGer 5A_586/2026 vom 18. November 2026 E. 4.1–4.2, 5, 6.3.1, 6.8–6.10.2, 7.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_586_2026)
+* **Sachverhalt:** Im Scheidungsurteil von 2019 wurde die elterliche Sorge gemeinsam belassen und die Obhut über den 2015 geborenen Sohn der Mutter zugeteilt, während dem Vater ein Besuchsrecht eingeräumt wurde. Ab Ende 2018 erhob die Mutter wiederholt Verdächtigungen wegen angeblichen sexuellen Missbrauchs durch den Vater; ein Strafverfahren wurde Ende 2020 eingestellt, und auch eine Notfalluntersuchung Ende 2023 ergab keine klinischen Hinweise, woraufhin die Mutter das Besuchsrecht verweigerte. Gestützt auf einen Gefährdungsbericht der DGEJ und ein kinderpsychiatrisches Gutachten übertrug das Waadtländer Kantonsgericht im Rahmen vorsorglicher Massnahmen während des hängigen Abänderungsverfahrens die faktische Obhut auf den Vater; die Mutter erhob Beschwerde ans Bundesgericht.
+* **Kernaussage:** Die Abänderung der elterlichen Sorge richtet sich nach Art. 134 Abs. 1 ZGB und jene der Obhut nach Art. 134 Abs. 2 ZGB; beide setzen wesentliche neue Tatsachen sowie eine ernstliche Gefährdung des Kindeswohls voraus, bei der das Beibehalten der bisherigen Regelung dem Kind mehr schadet als der Kontinuitätsverlust (E. 4.1). Unter Bestätigung der Kriterien von [BGE 142 III 617 E. 3.2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-617_2016.html#consideration_3.2.3) hält das Bundesgericht fest, dass eine angemessene physische und schulische Betreuung nicht ausschliesst, dass ein Elternteil durch fehlende Bindungstoleranz – konkret die Unfähigkeit, unbewiesene Missbrauchsvorwürfe trotz gegenteiliger Feststellungen von Strafbehörden und Fachpersonen zu hinterfragen – ein emotional toxisches Umfeld schafft und damit keine gleichwertige Erziehungsfähigkeit mehr aufweist (E. 4.2, 5, 6.3.1, 6.8). Der Kindeswille darf aufgrund von Alter, Misstrauensklima und Loyalitätskonflikt relativiert werden, eine bloss verstärkte sozialpädagogische Begleitung bei der Mutter bildet keine gangbare mildere Massnahme, und bei drohender Verfestigung des toxischen Umfelds ist auch die dringliche Übertragung mittels vorsorglicher Massnahme zulässig (E. 6.9, 6.10.2, 7.2).
+
+---
+
+### **Abänderung des Kinderunterhalts bei Strafhaft nach schwerer Straftat gegen die Kindsmutter (Art. 134 Abs. 2, Art. 286 Abs. 2, Art. 2 Abs. 2 ZGB)**
+[BGer 5A_964/2025 vom 16. Oktober 2026 E. 3.1, 3.4–3.5.3, 4.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025)
+* **Sachverhalt:** Ein 2017 geschiedener Vater, der zur Leistung eines monatlichen Kinderunterhaltsbeitrags von Fr. 1'200.-- für den 2010 geborenen Sohn verpflichtet war, wurde im März 2022 wegen Vergewaltigung und mehrfacher Drohung zum Nachteil der Kindsmutter zu einer Freiheitsstrafe von vier Jahren verurteilt, die er im Juni 2023 antrat. Mit Abänderungsklage beantragte er die Aufhebung seiner Unterhaltspflicht für die Dauer des Strafvollzugs. Die Solothurner Gerichte wiesen sowohl die Abänderungsklage wegen Rechtsmissbrauchs als auch das Gesuch um unentgeltliche Rechtspflege für das Berufungsverfahren wegen Aussichtslosigkeit ab.
+* **Kernaussage:** Obwohl bei freiwilliger bzw. selbstverschuldeter, nicht mehr rückgängig zu machender Einkommensverminderung der Ausschluss einer Unterhaltsabänderung grundsätzlich Schädigungsabsicht voraussetzt (E. 3.4, Verweis auf [BGE 143 III 233 E. 3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-233_2017.html#consideration_3.4)) und diese dem wegen eines Verbrechens Inhaftierten regelmässig fehlt, ist die Klage auf Aufhebung des Kinderunterhalts während des Strafvollzugs nach Art. 2 Abs. 2 ZGB rechtsmissbräuchlich, wenn die Freiheitsstrafe auf einer schweren Straftat gegen die dem unterhaltsberechtigten Kind nahestehende Mutter beruht (E. 3.5.3). In Übertragung der gesetzgeberischen Wertung von Art. 125 Abs. 3 Ziff. 3 ZGB sind die wirtschaftlichen Auswirkungen auf das Vermögen des Opfers dieselben, ob es aktiv eine Zuwendung an den Straftäter leisten muss oder passiv deren Ausfall hinzunehmen hat (E. 3.5.3). Da sich die Vorinstanz für diese Auslegung von Art. 2 Abs. 2 ZGB nicht auf eine klare Rechtsprechung stützen konnte, war die Berufung jedoch nicht aussichtslos, weshalb dem Vater für das Berufungsverfahren die unentgeltliche Rechtspflege zu gewähren war (E. 4.3).
+
+---
 
 ### **Örtlicher Gerichtsstand bei direkter Abänderungsklage eines Elternteils gegen das Kind (Art. 23 Abs. 1 ZPO)**
 [BGer 5A_206/2026 vom 9. September 2026 E. 4.3.1–4.3.5](https://mcp.opencaselaw.ch/entscheid/bger_5A_206_2026)
@@ -129,4 +147,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-02*
+*Letzte Aktualisierung: 2026-12-09*

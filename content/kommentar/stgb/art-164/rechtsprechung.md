@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 164 StGB"
 weight: 99
 date: "2026-10-21"
-lastmod: "2026-10-21"
+lastmod: "2026-12-09"
 description: "Rechtsprechungsübersicht zu Art. 164 StGB — Gläubigerschädigung durch Vermögensminderung: Leitentscheide des Bundesgerichts, bundesgerichtliche Urteile und kantonale Praxis."
 tags: ["Rechtsprechung", "StGB", "Konkursdelikte", "Gläubigerschädigung", "Vermögensminderung", "Haftungssubstrat", "Auffanggesellschaft", "Verlustschein"]
 revisions:
+  - date: "2026-12-09"
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_574/2026 vom 12. November 2026 (E. 4–5) in Abschnitt II ergänzt; Sachverhalt, Pinpoints und Kernaussage gegen den auf bger.ch abgerufenen französischen Originalvolltext geprüft (Entscheid noch nicht auf entscheidsuche.ch indexiert, daher Rückfall-URL auf mcp.opencaselaw.ch gesetzt)."
   - date: "2026-10-21"
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -42,6 +46,11 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (BGer und Kantone)
+
+### Private Luxusausgaben zulasten einer überschuldeten GmbH, Gesellschafterkonto und Verjährung der Ersatzforderung
+- [BGer 6B_574/2026 vom 12. November 2026, E. 4–5](https://mcp.opencaselaw.ch/entscheid/bger_6B_574_2026):
+  **Sachverhalt:** Der alleinige Gesellschafter und Geschäftsführer einer überschuldeten Genfer GmbH (Sàrl) entnahm dem Gesellschaftskonto im Jahr 2011 ohne geschäftliche Rechtfertigung Gelder für private Zwecke (darunter CHF 1'413.30 für seine Privatmiete sowie Barbezüge und Zahlungen privater Rechnungen) und belastete die Gesellschaft zwischen 2011 und 2015 mit weiteren ungerechtfertigten Ausgaben ohne Gegenleistung – namentlich Unterhaltskosten für ausschliesslich privat genutzte Luxusautos sowie Besuche in Nachtclubs, Luxusrestaurants und Luxushotels von allein im Jahr 2011 über CHF 64'000.-. Die Cour de justice des Kantons Genf verurteilte ihn wegen qualifizierter ungetreuer Geschäftsbesorgung und Gläubigerschädigung durch Vermögensminderung (Art. 164 StGB) zu einer bedingten Geldstrafe von 30 Tagessätzen zu CHF 30.- und verpflichtete ihn zu einer Ersatzforderung von CHF 50'000.-.
+  **Kernaussage:** Das Bundesgericht bestätigte den Schuldspruch nach Art. 164 Ziff. 1 StGB sowie die Ersatzforderung. Soweit die Gesellschaftsaktiven durch Zahlungen oder Barbezüge tatsächlich geschmälert wurden, um im alleinigen Privatinteresse liegende, im Verhältnis zu Umsatz und Salär offensichtlich übermässige Ausgaben ohne Gegenleistung zu begleichen, ändert auch eine allfällige «fiktive» Gutschrift auf dem Gesellschafter-Kontokorrent («compte courant associé») nichts daran, dass aus Sicht der Schuldnergesellschaft Leistungen von offensichtlich geringerem Wert im Sinne von Art. 164 Ziff. 1 StGB vorlagen (zumal die Buchhaltung 2011 eine Forderung der Gesellschaft gegen den Gesellschafter von CHF 32'654.28 auswies). Ferner verjährt das Recht auf Anordnung einer Ersatzforderung (Art. 70 Abs. 3 i.V.m. Art. 97 Abs. 1 lit. b und Art. 164 Ziff. 1 StGB) in 15 Jahren, weshalb die Ersatzforderung auch für jene Taten angeordnet werden konnte, die unter Art. 158 StGB bereits verjährt waren; bei einem Verzicht nach Art. 71 Abs. 2 StGB ist Zurückhaltung geboten.
 
 ### Liegenschaftsverkauf an eigene GmbH zum Buchwert bei höherem Drittangebot
 - [BGer 6S.349/2006 vom 3. November 2006, E. 4–6](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6S-349-2006_2006-11-03.html):

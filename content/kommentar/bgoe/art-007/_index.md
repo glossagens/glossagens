@@ -2,10 +2,14 @@
 title: "Art. 7 BGÖ — Ausnahmen"
 weight: 7
 date: 2026-10-05
-lastmod: 2026-11-04
+lastmod: 2026-12-09
 description: "Praxiskommentar zu Art. 7 BGÖ: Die gesetzlichen Ausnahme- und Geheimhaltungstatbestände des Öffentlichkeitsgesetzes (freie Meinungsbildung, behördliche Massnahmen, innere und äussere Sicherheit, Aussenpolitik, Geschäfts- und Fabrikationsgeheimnisse, vertrauliche Drittinformationen und Schutz der Privatsphäre) — mit detaillierter Kasuistik, Schwellenwerten für das Schadensrisiko und taktischen Praxishinweisen."
 tags: ["BGÖ", "Ausnahmen", "Geheimhaltung", "Geschäftsgeheimnis", "Innere Sicherheit", "Aussenpolitik", "Meinungsbildung", "Privatsphäre", "Datenschutz", "Beweislast"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung der EDÖB Empfehlung vom 26. November 2026 (ETH Zürich / Dokumente zur ETH Spin-off-Qualifikation eines Unternehmens) bei Art. 7 Abs. 1 lit. g BGÖ (Konkretisierungspflicht, fehlendes Schadensrisiko bei Business Summary/Project Sheet, fehlende Drittanhörung zum subjektiven Geheimhaltungswillen) und Art. 7 Abs. 2 i.V.m. Art. 9 Abs. 2 BGÖ (Pflicht zur konkreten Interessenabwägung, geringere Schutzbedürftigkeit juristischer Personen, keine Auffangfunktion für Art. 7 Abs. 1 lit. g BGÖ, Anhörung nach Art. 11 BGÖ). Primärtext anhand des offiziellen PDFs auf edoeb.admin.ch (HTTP 200, Ziff. 1–46) verifiziert; entscheidsuche.ch ohne Treffer, Verlinkung über Rückfall-URL auf opencaselaw.ch (HTTP 200)."
   - date: 2026-11-04
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -178,6 +182,8 @@ Ein Geschäfts- oder Fabrikationsgeheimnis erfordert kumulativ:
 
 Kein Geschäftsgeheimnis liegt vor bei Tatsachen, deren Veröffentlichung bloss zu einem Imageverlust oder zu allgemeiner öffentlicher Kritik führt (z.B. festgestellte Sicherheitsmängel bei Konsumgütern; [BGE 146 II 265 E. 5.2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-146-II-265_2020.html#consideration_5.2.2)).
 
+**Konkretisierungs- und Anhörungspflicht**: Die Beweislast trifft die zuständige Behörde bzw. den angehörten Geheimnisherrn. Ein pauschaler Verweis auf Geschäftsgeheimnisse oder blosse Inhaltskategorien genügt nicht; es ist konkret und im Detail (gegebenenfalls anhand von Kategorien) darzulegen, weshalb einzelne Angaben bei Offenlegung zu einer Marktverzerrung sowie einem gewichtigen und ernsthaften Wettbewerbsnachteil (Schadensrisiko) führen ([EDÖB Empfehlung vom 26. November 2026, Ziff. 23–25, 28 f.](https://mcp.opencaselaw.ch/entscheid/edoeb_empfehlung-vom-26-november-2026-eth-zuerich-dokumente-zur-eth-spin-off-qualifika-2026-11-26)). Ebenso ersetzt eine bloss von der Behörde aus Art und Inhalt der Unterlagen abgeleitete Annahme nicht den subjektiven Geheimhaltungswillen des betroffenen Unternehmens ohne dessen vorgängige Anhörung nach Art. 11 BGÖ ([EDÖB Empfehlung vom 26. November 2026, Ziff. 27, 30](https://mcp.opencaselaw.ch/entscheid/edoeb_empfehlung-vom-26-november-2026-eth-zuerich-dokumente-zur-eth-spin-off-qualifika-2026-11-26)).
+
 #### 2. Grenzkasuistik: Wo Geschäftsgeheimnisse bejaht und wo sie verworfen wurden
 
 | Sachverhalt / Information | Rechtliche Qualifikation | Entscheid |
@@ -186,6 +192,7 @@ Kein Geschäftsgeheimnis liegt vor bei Tatsachen, deren Veröffentlichung bloss 
 | **Prüfberichte über Sicherheitsmängel von Wickelkommoden**: BFU verweigert Einsicht wegen Imageschäden der geprüften Möbelhäuser | **Geschäftsgeheimnis verneint**: Blosser Reputationsschaden wegen mangelhafter Produkte ist kein schützenswertes Geheimnis | [BGE 146 II 265 E. 5.2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-146-II-265_2020.html#consideration_5.2.2) |
 | **Pauschalpreise bei öffentlichen Rüstungs- und IT-Vergaben**: Gesuchsteller verlangt Zuschlagspreise und Gesamtoffertensummen | **Geschäftsgeheimnis verneint**: Endpreise und Gesamtnoten sind offenzulegen; nur Detailkalkulationen und Stückkosten bleiben geheim | [BVGer A-700/2015 E. 8](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-700-2015_2015-05-26.pdf) |
 | **Importmengen und Herkunft von Goldlieferungen (BAZG)**: NGO verlangt Zollakten zu Goldimporten aus Risikoländern | **Geschäftsgeheimnis bejaht**: Handelsströme und Lieferantenbeziehungen einzelner Raffinerien geniessen Vertraulichkeit | [BGE 150 II 191 E. 3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-191_2023.html#consideration_3.4) |
+| **Business Summary und Project Sheet zur «ETH Spin-off»-Qualifikation**: ETH Zürich verweigert Einsicht mit pauschalen Verweisen auf Technologie-, Markt-, Finanzierungs- und Teamangaben | **Geschäftsgeheimnis verneint**: Ohne konkrete Darlegung von Marktverzerrungen und ernsthaftem Schadensrisiko bei einzelnen Angaben fehlt das objektive Geheimhaltungsinteresse; behördliche Annahme ersetzt fehlende Drittanhörung nicht | [EDÖB Empfehlung vom 26. November 2026, Ziff. 26–29](https://mcp.opencaselaw.ch/entscheid/edoeb_empfehlung-vom-26-november-2026-eth-zuerich-dokumente-zur-eth-spin-off-qualifika-2026-11-26) |
 
 > **Leitsatz.** Der Begriff des Geschäftsgeheimnisses nach Art. 7 Abs. 1 lit. g BGÖ schützt das wirtschaftliche Wettbewerbsergebnis und betriebswirtschaftliche Know-how privater Marktteilnehmer. Er bildet kein Schutzschild gegen behördliche Kontrollberichte, die Mängel oder Pflichtverletzungen eines Unternehmens aufdecken.
 
@@ -207,10 +214,19 @@ Art. 7 Abs. 2 BGÖ konkretisiert das Grundrecht auf Schutz der Privatsphäre und
 1. das Dokument wird wirksam **anonymisiert** (Art. 9 Abs. 1 BGÖ); oder
 2. das **öffentliche Interesse am Zugang überwiegt** das private Geheimhaltungsinteresse (Art. 7 Abs. 2 Halbsatz 2 BGÖ i.V.m. Art. 36 DSG).
 
-#### 2. Kasuistik: Outlook-Agenda des Rüstungschefs
-Ein Journalist verlangte beim Bundesamt für Rüstung (armasuisse) vollständige Einsicht in den Outlook-Kalender des ehemaligen Rüstungschefs über einen Zeitraum von mehreren Jahren. armasuisse verweigerte den Zugang unter Berufung auf Art. 7 Abs. 2 BGÖ und Art. 13 BV.
+#### 2. Kasuistik: Outlook-Agenda des Rüstungschefs und «ETH Spin-off»-Dokumente
+* **Outlook-Agenda des Rüstungschefs**:  
+  Ein Journalist verlangte beim Bundesamt für Rüstung (armasuisse) vollständige Einsicht in den Outlook-Kalender des ehemaligen Rüstungschefs über einen Zeitraum von mehreren Jahren. armasuisse verweigerte den Zugang unter Berufung auf Art. 7 Abs. 2 BGÖ und Art. 13 BV.
 
-Das Bundesgericht fällte einen Grundsatzentscheid: Die dienstliche Agenda eines Spitzenbeamten ist ein amtliches Dokument (Art. 5 Abs. 1 BGÖ). Rein private Termine (Arztbesuche, Familienfeiern) fallen unter Art. 13 BV und sind zwingend abzudecken. Bei dienstlichen Kontakten mit Rüstungslobbyisten und Industrievertretern überwiegt demgegenüber das öffentliche Interesse an Transparenz und Befangenheitskontrolle, weshalb die Diensttermine offenzulegen sind ([BGE 142 II 324 E. 3.6 f.](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-324_2016.html#consideration_3.6)).
+  Das Bundesgericht fällte einen Grundsatzentscheid: Die dienstliche Agenda eines Spitzenbeamten ist ein amtliches Dokument (Art. 5 Abs. 1 BGÖ). Rein private Termine (Arztbesuche, Familienfeiern) fallen unter Art. 13 BV und sind zwingend abzudecken. Bei dienstlichen Kontakten mit Rüstungslobbyisten und Industrievertretern überwiegt demgegenüber das öffentliche Interesse an Transparenz und Befangenheitskontrolle, weshalb die Diensttermine offenzulegen sind ([BGE 142 II 324 E. 3.6 f.](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-324_2016.html#consideration_3.6)).
+* **Dokumente zur «ETH Spin-off»-Qualifikation (Interessenabwägung und Abgrenzung zu lit. g)**:  
+  Eine Privatperson verlangte bei der ETH Zürich Einsicht in Unterlagen zur Prüfung, Bewilligung und Verwendung des Labels «ETH Spin-off» durch eine namentlich genannte Aktiengesellschaft sowie zu einem allfälligen Verwendungsuntersagungsverfahren gegen ein Verwaltungsratsmitglied. Die ETH Zürich verweigerte den Zugang pauschal gestützt auf Art. 9 Abs. 2 BGÖ (i.V.m. Art. 36 DSG bzw. Art. 57s RVOG) mangels Anonymisierbarkeit und mangels überwiegenden öffentlichen Interesses.
+
+  Der EDÖB präzisierte die Anforderungen an die Interessenabwägung und das Verhältnis zu Geschäftsgeheimnissen ([EDÖB Empfehlung vom 26. November 2026, Ziff. 33–39](https://mcp.opencaselaw.ch/entscheid/edoeb_empfehlung-vom-26-november-2026-eth-zuerich-dokumente-zur-eth-spin-off-qualifika-2026-11-26)):
+  * **Anonymisierungsgrenzen**: Verlangt die gesuchstellende Person explizit Dokumente über namentlich genannte natürliche und juristische Personen, ist eine Anonymisierung hinsichtlich dieser Personen nicht möglich; für *weitere* im Dossier enthaltene Personendaten (etwa von Hochschulangehörigen oder Dritten) hat die Behörde hingegen konkret zu klären und darzulegen, ob und inwieweit sie anonymisierbar sind (Ziff. 33 f.).
+  * **Substantiierte Güterabwägung statt Ergebnisbehauptung**: Die blosse Behauptung, es fehle an einem überwiegenden öffentlichen Interesse, reicht nicht aus. Aufseiten der privaten Interessen sind konkrete privatsphäregefährdende Angaben zu bezeichnen, wobei Daten juristischer Personen naturgemäss weniger schutzbedürftig sind als Daten natürlicher Personen; aufseiten der öffentlichen Interessen ist etwa das Kontrollinteresse an der Vergabe und Überwachung eines von der ETH Zürich verliehenen Labels («ETH Spin-off»), aus dem Unternehmen bedeutende Vorteile erwachsen können (vgl. Art. 6 Abs. 2 lit. c VBGÖ), einzubeziehen (Ziff. 35–38).
+  * **Keine Auffangfunktion für Art. 7 Abs. 1 lit. g BGÖ**: Art. 7 Abs. 2 bzw. Art. 9 Abs. 2 BGÖ i.V.m. Art. 57s Abs. 4 RVOG darf nicht als Auffangbestimmung herangezogen werden, um Informationen zurückzuhalten, die nach Prüfung von Art. 7 Abs. 1 lit. g BGÖ zugänglich zu machen wären (Ziff. 36).
+  * **Anhörung Dritter und Verfahrensökonomie**: Bestehen Anhaltspunkte für schützenswerte Interessen Dritter, hat die Behörde deren Anhörung nach Art. 11 BGÖ zu prüfen; schränkt sie den Zugang nach der Anhörung ein, empfiehlt sich aus Gründen des Beschleunigungsgebots der direkte Erlass einer Verfügung nach Art. 5 VwVG (Ziff. 39).
 
 #### 3. Abwägungskriterien zwischen Privatsphäre und Transparenz
 
@@ -262,7 +278,7 @@ Die Behörde muss für jede Schwärzung in der summarischen Begründung nach Art
 
 1. **Substantiierungspflicht erfüllen**: Wollen Sie den Zugang gestützt auf Art. 7 BGÖ verweigern, begründen Sie für jede einzelne Textpassage schriftlich, welches Rechtsgut gefährdet ist und warum kein Teilzugang durch Schwärzung infrage kommt ([BGE 142 II 324 E. 3.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-324_2016.html#consideration_3.7)).
 2. **Nach Abschluss der Willensbildung freigeben**: Verweigern Sie Vorbereitungspapiere und Diskussionsentwürfe nicht mehr nach Art. 7 Abs. 1 lit. a BGÖ, wenn der formelle Entscheid bereits gefallen ist ([BGE 133 II 209 E. 4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-133-II-209_2007.html#consideration_4.2)).
-3. **Drittkonsultation nach Art. 11 BGÖ einleiten**: Sobald Sie erwägen, Unterlagen freizugeben, die Betriebsgeheimnisse oder Personendaten privater Dritter enthalten, setzen Sie diesen zwingend eine 10-Tagesfrist zur Stellungnahme (Art. 11 Abs. 1 BGÖ).
+3. **Drittkonsultation nach Art. 11 BGÖ einleiten**: Sobald Sie erwägen, Unterlagen freizugeben, die Betriebsgeheimnisse oder Personendaten privater Dritter enthalten, setzen Sie diesen zwingend eine 10-Tagesfrist zur Stellungnahme (Art. 11 Abs. 1 BGÖ). Ohne Anhörung lässt sich regelmässig auch kein subjektiver Geheimhaltungswille des betroffenen Unternehmens belegen ([EDÖB Empfehlung vom 26. November 2026, Ziff. 27, 30, 39](https://mcp.opencaselaw.ch/entscheid/edoeb_empfehlung-vom-26-november-2026-eth-zuerich-dokumente-zur-eth-spin-off-qualifika-2026-11-26)).
 4. **Keine Scheingarantien abgeben**: Sichern Sie Dritten niemals Geheimhaltung zu, wenn diese einer gesetzlichen Berichts- oder Meldepflicht unterstehen; Art. 7 Abs. 1 lit. h BGÖ schützt nur freiwillige Angaben ([BGE 150 II 191 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-191_2023.html#consideration_3.2)).
 
 ### Für betroffene Dritte (Unternehmen, Behördenangestellte):

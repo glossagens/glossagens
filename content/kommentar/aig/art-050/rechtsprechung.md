@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 AIG"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-12-01
+lastmod: 2026-12-09
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und kantonaler Urteile zu Art. 50 AIG (Nachaufenthaltsrecht, Dreijahresfrist, häusliche Gewalt und nachehelicher Härtefall)."
 tags: ["Rechtsprechung", "Aufenthaltsbewilligung", "AIG", "Nachaufenthaltsrecht", "häusliche Gewalt", "Härtefall"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_181/2026 vom 1. Oktober 2026 (publiziert am 9. Dezember 2026): Verneinung des nachehelichen Aufenthaltsanspruchs nach Art. 50 Abs. 1 lit. a i.V.m. Art. 58a Abs. 1 lit. a und d AIG bei über 20 Jahre andauernder Straffälligkeit (inkl. Einbezug von vor einer Verwarnung begangenen, erst später abgeurteilten Delikten), mutwilliger Verschuldung (29 Verlustscheine über Fr. 35'902.40; Schwelle von Fr. 10'000.--) und wiederholter Sozialhilfeabhängigkeit (E. 3.3, 4.1–4.7). Volltext direkt über bger.ch abgerufen und gegen den deutschen Originaltext geprüft (D.1); entscheidsuche ohne Treffer für 2C_181/2026, daher Rückfall-URL."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -162,6 +166,13 @@ revisions:
 - **Einschlägig für**: Abs. 1 (Verhältnis zum FZA / Erlöschen des abgeleiteten Aufenthaltsanspruchs); Abs. 1 lit. b i.V.m. Abs. 2 lit. c (nachehelicher Härtefall und Wiedereingliederung); Art. 8 EMRK.
 - **Link**: [BGer 2C_738/2025 vom 5. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_738_2025)
 
+### [BGer 2C_181/2026 vom 1. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_181_2026) E. 3.3 und 4.1–4.7
+- **Thema**: Scheitern der Integration nach Art. 50 Abs. 1 lit. a i.V.m. Art. 58a Abs. 1 lit. a und d AIG bei über zwei Jahrzehnte andauernder Straffälligkeit, mutwilliger Verschuldung und wiederholter Sozialhilfeabhängigkeit.
+- **Sachverhalt**: Ein 1976 geborener tunesischer Staatsangehöriger war in Deutschland aufgewachsen und nach Verbüssung einer siebenjährigen Jugendstrafe (1995) nach Tunesien abgeschoben worden. 2012 heiratete er im Kanton Basel-Landschaft eine Schweizerin; nach über siebenjähriger Ehe trennte sich das Paar im November 2019 und wurde 2020 geschieden. Zwischen 1992 und 2015 delinquierte er wiederholt (u.a. zwei deutsche Betäubungsmittel-Geldstrafen, schweizerische Verkehrsdelikte, 16 Monate bedingte Freiheitsstrafe in Zug 2015 sowie ein erst 2022 erlassener Strafbefehl wegen 2014/2015 begangener Urkundenfälschungen, obwohl das Kantonsgericht 2018 eine frühere Nichtverlängerung aufgehoben und eine Verwarnung ausgesprochen hatte). Per 23. Mai 2025 bestanden 29 Verlustscheine über Fr. 35'902.40 (mit Neuschulden bis Mai 2025 und lediglich Fr. 5'400.-- Rückzahlungen seit 2019); zudem arbeitete er seit 2014 in acht häufig kurzen Anstellungen und bezog wiederholt Sozialhilfe (Fr. 15'546.85 zwischen 2019 und 2024 sowie erneut ab Februar 2025).
+- **Kernaussage**: Bei der Prüfung der Integration nach Art. 58a Abs. 1 AIG ist eine Gesamtbeurteilung vorzunehmen; sehr gute Sprachkenntnisse und ein Engagement als Schiedsrichter vermögen deutliche Mängel bei anderen Kriterien nicht auszugleichen (E. 3.3, 4.7). Für das Kriterium der öffentlichen Sicherheit und Ordnung (Art. 58a Abs. 1 lit. a AIG) dürfen auch über zehn Jahre zurückliegende sowie ausländische Verurteilungen und vor einer früheren Verwarnung begangene, damals aber noch nicht berücksichtigte Delikte einbezogen werden (E. 4.1, 4.4). Eine Verschuldung nach Art. 77a Abs. 1 lit. b VZAE ist ab Fr. 10'000.-- nennenswert (in Abgrenzung zur «erheblichen» Verschuldung beim Widerruf nach Art. 62 Abs. 1 lit. c AIG) und fällt bei fehlender ernsthafter Erwerbsbemühung sowie fortdauernder Neuverschuldung trotz sporadischer Zahlungen als mutwillig ins Gewicht (E. 4.2, 4.5); wiederholte, nicht durch persönliche Umstände entschuldigte Sozialhilfeabhängigkeit schliesst auch die Teilnahme am Wirtschaftsleben nach Art. 58a Abs. 1 lit. d AIG aus (E. 4.3, 4.6).
+- **Einschlägig für**: Abs. 1 lit. a (Integrationskriterien nach Art. 58a Abs. 1 lit. a und d AIG: Straffälligkeit, Verschuldung und Sozialhilfeabhängigkeit).
+- **Link**: [BGer 2C_181/2026 vom 1. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_181_2026)
+
 ---
 
-*Stand der Rechtsprechung: 1. Dezember 2026*
+*Stand der Rechtsprechung: 9. Dezember 2026*

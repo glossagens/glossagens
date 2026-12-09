@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 UVG"
 weight: 99
 date: 2026-07-03
-lastmod: 2026-12-02
+lastmod: 2026-12-09
 description: "Übersicht der Entscheide zu Art. 6 UVG: Unfallbegriff und ungewöhnlicher äusserer Faktor, Schreckereignis, ärztlicher Eingriff, Listenverletzung nach Abs. 2 und Entlastungsbeweis, Behandlungsschäden nach Abs. 3, Status quo sine sowie Beweiswert versicherungsinterner Berichte."
 tags: ["Rechtsprechung", "UVG", "Unfallversicherung", "Unfallbegriff", "Ungewöhnlichkeit", "Listenverletzung", "Entlastungsbeweis", "Status quo sine", "Schreckereignis", "Behandlungsschaden", "Beweiswert"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_356/2026 vom 24. November 2026 (E. 2, 3.1, 3.3, 4.1, 5.1–5.2, 6) zu mittelbaren Unfallfolgen, Teilursächlichkeit/Gelegenheitsursache und Notwendigkeit eines versicherungsexternen Gutachtens bei geringen Zweifeln und widersprüchlichen ärztlichen Beurteilungen (Bizepssehnenläsion nach Humerusfraktur); Entscheid auf entscheidsuche.ch geprüft (noch nicht indexiert — nur Vorinstanz BL KG 725 25 23 vom 13.11.2025 gefunden; Rückfall auf mcp.opencaselaw.ch/entscheid/bger_8C_356_2026), Sachverhalt, Kernaussagen und Pinpoints gegen den Volltext direkt ab relevancy.bger.ch (ISO-8859-1) verifiziert."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -194,6 +198,19 @@ revisions:
   - Eine Jahre zurückliegende Sprunggelenksverstauchung (2008), die folgenlos und ohne Instabilität ausheilte und seither eine berufliche Gehleistung über tausende Kilometer ohne Einschränkung erlaubte, stellt keinen durch den Unfall dekompensierten krankhaften Vorzustand dar (E. 4). Eine Bandruptur nach Sprunggelenksdistorsion kann Heilungsdauern von über sechs Monaten beanspruchen, zumal bei Fortsetzung einer mit täglichem Gehen verbundenen Tätigkeit (E. 4, E. 6.4).
   - Von den Schlussfolgerungen eines **Gerichtsgutachtens** weicht das Gericht grundsätzlich nicht ohne zwingende Gründe («motifs impérieux») ab (E. 3.2). Eine von Animosität geprägte parteiärztliche Stellungnahme zu nicht arbeitsunfähigkeitsrelevanten Nebendiagnosen erschüttert das Gerichtsgutachten nicht (E. 4, E. 5.2, E. 6.2 f.).
 - **Einschlägig für**: Merkmale 11, 12 und 14
+
+---
+
+### [BGer 8C_356/2026 vom 24. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_356_2026)
+- **Thema**: Unfallkausalität einer Läsion der langen Bizepssehne nach Humerusfraktur; Notwendigkeit eines versicherungsexternen Gutachtens bei geringen Zweifeln und widersprüchlichen Arztberichten
+- **Sachverhalt**: Eine 1968 geborene kaufmännische Angestellte rutschte am 10. Dezember 2022 auf Schnee aus, stürzte auf die rechte Schulter und erlitt eine mehrfragmentäre subkapitale Humerusfraktur, die am 19. Dezember 2022 mittels Plattenosteosynthese versorgt wurde. Am 16. Februar 2023 meldete sie, am 12. Februar 2023 sei beim Entleeren eines ca. 2 kg schweren Topfes die Bizepssehne gerissen. Während der MR-Arthro-Bericht vom 16. März 2023 eine degenerative Tendinopathie bei noch erhaltener Kontinuität beschrieb, stellte der Operateur am 20. April 2023 eine nicht näher begründete traumatische Läsion der langen Bizepssehne fest. Die Solida verneinte die Leistungspflicht betreffend das (ebenfalls diagnostizierte) zervikoradikuläre Schmerzsyndrom und die Bizepssehnenläsion. Das Kantonsgericht Basel-Landschaft wies die Sache betreffend das Schmerzsyndrom zur versicherungsexternen Begutachtung zurück, bejahte aber die indirekte Unfallkausalität der Bizepssehnenläsion abschliessend.
+- **Kernaussagen**:
+  - Die Leistungspflicht des obligatorischen Unfallversicherers erstreckt sich bei genügender Teilursächlichkeit auch auf **mittelbare bzw. indirekte Unfallfolgen** (einschliesslich allfälliger Spät- oder Sekundärkomplikationen nach osteosynthetischer Versorgung), sofern der Unfall keine blosse Gelegenheits- oder Zufallsursache bildet (E. 3.1, E. 5.1).
+  - Berichte versicherungsinterner Ärztinnen und Ärzte haben nicht dieselbe Beweiskraft wie ein Gutachten nach Art. 44 ATSG oder ein Gerichtsgutachten; bestehen **auch nur geringe Zweifel** an ihrer Zuverlässigkeit und Schlüssigkeit, sind ergänzende Abklärungen vorzunehmen (E. 3.3).
+  - Stehen sich widersprüchliche und teilweise ungenügend begründete ärztliche Beurteilungen gegenüber (Verneinung durch eine Versicherungsmedizinerin; Bejahung durch den beratenden Arzt des Krankenversicherers ohne Kenntnis des MRT-Berichts; Einstufung als Sekundärkomplikation durch einen zweiten Versicherungsmediziner bei bloss «möglicher» reiner Unfallfolge sowie unbegründete Operationsdiagnose), verletzt das kantonale Gericht den Untersuchungsgrundsatz (Art. 61 lit. c ATSG), wenn es diese Widersprüche nicht auflöst, die Kausalität abschliessend bejaht und auf ein versicherungsexternes Gutachten verzichtet (E. 5.1 f.).
+  - Die Frage nach einer «reinen Unfallfolge» ist ungenau bzw. verwirrlich formuliert, da Teilursächlichkeit genügt; umgekehrt genügt eine bloss als «möglich» eingestufte Kausalität dem Beweismass der überwiegenden Wahrscheinlichkeit nicht (E. 5.1). Die Rückweisung zu erneuter Abklärung mit noch offenem Ausgang gilt auch hinsichtlich eines Teilaspekts als vollständiges Obsiegen der beschwerdeführenden Versicherung (E. 6).
+- **Vorinstanz**: [BL KG 725 25 23 vom 13. November 2025](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_002_725-25-23_2025-11-13.pdf) — teilweise abgeändert
+- **Einschlägig für**: Merkmale 11 und 14
 
 ---
 

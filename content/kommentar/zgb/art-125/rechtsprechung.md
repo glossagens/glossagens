@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 125 ZGB"
 weight: 99
 date: "2026-05-24"
-lastmod: "2026-08-28"
+lastmod: 2026-12-09
 description: "Übersicht der massgeblichen Entscheide des Bundesgerichts und der kantonalen Gerichte zu Art. 125 ZGB – Nachehelicher Unterhalt."
 tags: ["Rechtsprechung", "ZGB", "Familienrecht", "Unterhalt", "Nachehelicher Unterhalt"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_964/2025 vom 16. Oktober 2026 unter II. Weitere Bundesgerichtsentscheide ergänzt (Sachverhalt und Kernaussagen anhand des Originalvolltexts von bger.ch zu E. 3.4, 3.5 und 4.3 geprüft; entscheidsuche.ch lieferte total: 0 für BGer 5A_964/2025, daher Rückfall-URL mcp.opencaselaw.ch/entscheid/bger_5A_964_2025)."
   - date: 2026-08-28
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -67,6 +71,12 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 5A_964/2025 vom 16. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025), E. 3.4–3.5 und 4.3
+- **Thema**: Analoge Anwendung von Art. 125 Abs. 3 Ziff. 3 ZGB auf die Abänderung des Kindesunterhalts bei Strafhaft (Rechtsmissbrauch)
+- **Sachverhalt**: Ein geschiedener Vater, der gemäss Scheidungskonvention monatlichen Kindesunterhalt (Fr. 1'200.--) schuldete, wurde wegen Vergewaltigung und mehrfacher Drohung zum Nachteil der Kindsmutter zu vier Jahren Freiheitsstrafe verurteilt. Nach Strafantritt verlangte er mittels Abänderungsklage die Aufhebung der Kindesunterhaltspflicht für die Dauer des Strafvollzugs.
+- **Kernaussage**: Zwar setzt die bisherige Praxis zur freiwilligen Einkommensverminderung Schädigungsabsicht voraus, und nicht jedes widerrechtliche Verhalten, das kausal zum Erwerbsverlust führt, begründet Rechtsmissbrauch (E. 3.4, 3.5.2). Die Wertung von Art. 125 Abs. 3 Ziff. 3 ZGB als Konkretisierung des Rechtsmissbrauchsverbots (Art. 2 Abs. 2 ZGB) lässt sich jedoch in umgekehrter Rollenverteilung auf die Abänderung des Kindesunterhalts (Art. 134 Abs. 2 i.V.m. Art. 286 Abs. 2 ZGB) übertragen: Wer eine schwere Straftat gegen eine dem unterhaltsberechtigten Kind nahestehende Person (hier die Kindsmutter) begeht, handelt rechtsmissbräuchlich, wenn er sich zur Aufhebung seiner Unterhaltspflicht auf die dadurch verursachte Strafhaft beruft; wirtschaftlich ist für das Opfer unerheblich, ob es aktiv leisten oder passiv den Ausfall einer geschuldeten Zuwendung hinnehmen muss (E. 3.5.3). Im konkreten Fall war die Berufung indes nicht von vornherein aussichtslos i.S.v. Art. 117 Bst. b ZPO (E. 4.3).
+- **Einschlägig für**: Art. 125 Abs. 3 Ziff. 3 ZGB (analoge Ausstrahlung), Art. 2 Abs. 2, Art. 134 Abs. 2 und Art. 286 Abs. 2 ZGB
 
 ### [BGer 5A_793/2025 vom 7. August 2026](https://bger-update.ch/zusammenfassung/33611/) E. 3.2
 - **Thema**: Flexibilität des Schulstufenmodells und Anrechnung hypothetischen Einkommens
@@ -135,4 +145,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 28. August 2026*
+*Letzte Aktualisierung: 9. Dezember 2026*

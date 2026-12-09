@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 7 BGÖ"
 weight: 99
 date: 2026-10-05
-lastmod: 2026-10-05
+lastmod: 2026-12-09
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts, des Bundesverwaltungsgerichts und der kantonalen Gerichte zu Art. 7 BGÖ (Ausnahmetatbestände, Gefährdungsgrad, Meinungsbildung, Geschäftsgeheimnisse, Sicherheit und Schutz der Privatsphäre)."
 tags: ["Rechtsprechung", "BGÖ", "Ausnahmen", "Geheimhaltung", "Geschäftsgeheimnis", "Privatsphäre", "Leitentscheide"]
+revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Eintrag der EDÖB Empfehlung vom 26. November 2026 (ETH Zürich / Dokumente zur ETH Spin-off-Qualifikation eines Unternehmens, Ziff. 21–41) unter Abschnitt II ergänzt. Primärtext anhand des offiziellen PDFs auf edoeb.admin.ch (HTTP 200) verifiziert; entscheidsuche.ch ohne Treffer, Verlinkung über Rückfall-URL auf opencaselaw.ch (HTTP 200)."
 ---
 
 ## I. Leitentscheide des Bundesgerichts
@@ -46,7 +51,7 @@ tags: ["Rechtsprechung", "BGÖ", "Ausnahmen", "Geheimhaltung", "Geschäftsgeheim
 
 ---
 
-## II. Weitere Entscheide (Bundesgericht, Bundesverwaltungsgericht, Kantone)
+## II. Weitere Entscheide (Bundesgericht, Bundesverwaltungsgericht, EDÖB, Kantone)
 
 ### Schutz der Willensbildung erlischt nach Beschlussfassung (SECO)
 * **Entscheid**: [BVGer A-6313/2015 E. 5.7](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6313-2015_2016-04-27.pdf) vom 27. April 2016
@@ -72,6 +77,11 @@ tags: ["Rechtsprechung", "BGÖ", "Ausnahmen", "Geheimhaltung", "Geschäftsgeheim
 * **Entscheid**: [BVGer A-746/2016 E. 6](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-746-2016_2016-08-25.pdf) vom 25. August 2016
 * **Sachverhalt**: Ein Redaktor des Tages-Anzeigers verlangte beim SECO Auskunft und Statistiken über bewilligte Ausfuhren von Gütern zur Internet- und Mobilfunküberwachung in Drittstaaten. Das SECO verweigerte die Auskunft unter Verweis auf aussenpolitische Beziehungen.
 * **Kernaussage**: Reine statistische Übersichten und anonymisierte Fallzahlen gefährden die internationalen Beziehungen in der Regel nicht. Art. 7 Abs. 1 lit. d BGÖ rechtfertigt eine Geheimhaltung nur dort, wo konkrete bilaterale Absprachen oder diplomatische Rücksichten verletzt werden.
+
+### Konkretisierung von Geschäftsgeheimnissen und Interessenabwägung bei Personendaten (ETH Spin-off)
+* **Entscheid**: [EDÖB Empfehlung vom 26. November 2026, Ziff. 21–41](https://mcp.opencaselaw.ch/entscheid/edoeb_empfehlung-vom-26-november-2026-eth-zuerich-dokumente-zur-eth-spin-off-qualifika-2026-11-26) (ETH Zürich / Dokumente zur ETH Spin-off-Qualifikation eines Unternehmens)
+* **Sachverhalt**: Eine Privatperson ersuchte die ETH Zürich gestützt auf das BGÖ um Zugang zu Unterlagen betreffend die Prüfung, Bewilligung und Verwendung des Labels «ETH Spin-off» durch eine namentlich genannte Aktiengesellschaft sowie zu einem allfälligen Verwendungsuntersagungsverfahren gegen ein Verwaltungsratsmitglied. Die ETH Zürich verweigerte den Zugang vollständig und berief sich neben Rechtsmissbrauch auf Geschäftsgeheimnisse (namentlich im Business Summary und Project Sheet nach Art. 7 Abs. 1 lit. g BGÖ) sowie auf nicht anonymisierbare Personendaten und Daten juristischer Personen (Art. 7 Abs. 2 i.V.m. Art. 9 Abs. 2 BGÖ).
+* **Kernaussage**: Der EDÖB wies die Zugangsverweigerung zurück und empfahl vollständigen Zugang unter Prüfung einer vorgängigen Drittanhörung nach Art. 11 BGÖ. Für Geschäftsgeheimnisse nach Art. 7 Abs. 1 lit. g BGÖ genügt ein pauschaler Verweis auf Inhaltskategorien nicht: Die Behörde oder der angehörte Geheimnisherr muss konkret darlegen, welche einzelnen Angaben bei Offenlegung zu einer Marktverzerrung und einem ernsthaften Wettbewerbsnachteil führen; eine bloss aus den Unterlagen abgeleitete behördliche Annahme ersetzt zudem nicht den subjektiven Geheimhaltungswillen des ohne Anhörung übergangenen Unternehmens (Ziff. 25–29). Im Rahmen von Art. 7 Abs. 2 i.V.m. Art. 9 Abs. 2 BGÖ darf diese Bestimmung nicht als Auffangtatbestand für nach Art. 7 Abs. 1 lit. g BGÖ zugängliche Informationen dienen; zudem ist eine konkrete Abwägung zwischen privaten Schutzinteressen (bei geringerer Schutzbedürftigkeit juristischer Personen) und öffentlichen Kontrollinteressen — etwa an der Label-Vergabepraxis der ETH Zürich — vorzunehmen (Ziff. 33–38).
 
 ### Kantonale Praxis: Substanziierung von Geschäftsgeheimnissen (Zürich)
 * **Entscheid**: [ZH VG VB.2016.00201 E. 2.3](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2016-00201_2016-09-15.html) vom 15. September 2016

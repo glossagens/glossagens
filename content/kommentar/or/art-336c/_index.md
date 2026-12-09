@@ -2,10 +2,14 @@
 title: "Art. 336c OR — Kündigung zur Unzeit durch den Arbeitgeber"
 weight: 336
 date: 2026-08-29
-lastmod: 2026-10-15
+lastmod: 2026-12-09
 description: "Kommentar zu Art. 336c OR – Zeitlicher Kündigungsschutz, Sperrfristen bei Krankheit, Unfall, Schwangerschaft, Nichtigkeit und Fristverlängerung"
 tags: ["OR", "Arbeitsrecht", "Kündigungsschutz", "Sperrfrist", "Kündigung zur Unzeit", "Krankheit", "Schwangerschaft"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 4A_236/2026 vom 17.11.2026 zur eigenständigen Sperrfrist bei neuer, vom vorangehenden Unfall unabhängiger Erkrankung sowie zur Indizienbeweisführung; Entscheidsuche-Abfrage ergab 0 Treffer, vollständiger französischer Originaltext direkt auf bger.ch abgerufen und Belege gegen E. 3.2.2, 3.3.1 und 3.3.3 geprüft (Rückfall-Link auf mcp.opencaselaw.ch)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -70,6 +74,7 @@ Erfolgt die Kündigung vor Eintritt des Verhinderungsgrundes, ist sie gültig. T
 - **Begründung**: Da der Arbeitnehmer auf dem allgemeinen Arbeitsmarkt vermittelbar und voll einsatzfähig ist, besteht keine Benachteiligung bei der Stellensuche, womit der Schutzzweck von Art. 336c OR entfällt.
 
 ### 2. Mehrere Verhinderungsfälle und Rückfall (Krankheit vs. neues Ereignis)
-- Tritt während der Kündigungsfrist eine **neue, voneinander unabhängige Krankheit** oder ein Unfall ein, wird für jedes neue Ereignis eine **separate Sperrfrist** ausgelöst.
+- Tritt eine **neue, vom vorangehenden Verhinderungsgrund unabhängige Krankheit** (auch im Anschluss an einen Arbeitsunfall nach Ablauf der dadurch ausgelösten Sperrfrist) oder ein neuer Unfall ein, wird für jedes neue Ereignis eine **eigenständige Sperrfrist** ausgelöst; eine während dieser neuen Sperrfrist zugestellte Kündigung ist nichtig ([BGer 4A_236/2026 vom 17.11.2026 E. 3.2.2, 3.3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_236_2026)).
+- **Beweisführung und Beweisanforderungen**: Die Bestimmung von Unfall- bzw. Krankheitsursache und deren Zusammenhang ist eine Tatfrage; die Beweislast für das Fehlen eines Zusammenhangs zwischen zwei aufeinanderfolgenden Arbeitsunfähigkeiten trägt der Arbeitnehmer ([BGer 4A_236/2026 vom 17.11.2026 E. 3.2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_236_2026)). Dabei sind keine überspannten Anforderungen zu stellen, welche eine neue Sperrfrist vom Fehlen jeglicher Verbindung zur früheren Episode abhängig machen oder das jeweilige Gewicht der einzelnen Arbeitsunfähigkeitsfaktoren ausser Acht lassen ([BGer 4A_236/2026 vom 17.11.2026 E. 3.2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_236_2026)). Der Nachweis kann anhand eines konvergierenden Indizienbündels erfolgen — namentlich durch eine andersartige Symptomatik (z.B. psychische Erschöpfung und Lendenschmerzen nach vorangehendem Treppensturz mit Schläfenhämatom, Kopf-, Knie- und Schulterschmerzen) sowie die ärztliche bzw. vertrauensärztliche Einschätzung einer «neuen Pathologie», selbst wenn der Arbeitnehmer eine klinische Untersuchung durch den Vertrauensarzt abgelehnt hat und das Zeugnis erst nach Kenntnis der Kündigung vorlegte, sofern die Arbeitsunfähigkeit und die geltend gemachten Symptome als solche unbestritten bleiben ([BGer 4A_236/2026 vom 17.11.2026 E. 3.3.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_236_2026)).
 - Handelt es sich dagegen um einen **Rückfall** oder eine Fortdauer derselben Grundkrankheit, läuft keine neue Frist; es wird lediglich das noch verbleibende Restkontingent der ursprünglichen Sperrfrist aufgebraucht ([Kantonsgericht St. Gallen BO.2016.47](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BO-2016-47_2017-06-09.pdf)).
 - Der Übergang in ein neues Dienstjahr während einer andauernden Krankheit eröffnet **keine neue Sperrfrist**.

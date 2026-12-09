@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 6 BGÖ"
 weight: 99
 date: 2026-10-05
-lastmod: 2026-10-05
-description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts, des Bundesverwaltungsgerichts und der kantonalen Gerichte zu Art. 6 BGÖ (Öffentlichkeitsprinzip, Zugangsanspruch, Modalitäten, Urheberrecht und Erfüllungsfiktion)."
-tags: ["Rechtsprechung", "BGÖ", "Öffentlichkeitsprinzip", "Leitentscheide", "Kasuistik"]
+lastmod: 2026-12-09
+description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts, des Bundesverwaltungsgerichts, des EDÖB und der kantonalen Gerichte zu Art. 6 BGÖ (Öffentlichkeitsprinzip, Zugangsanspruch, Modalitäten, Urheberrecht und Erfüllungsfiktion)."
+tags: ["Rechtsprechung", "BGÖ", "Öffentlichkeitsprinzip", "Leitentscheide", "Kasuistik", "Rechtsmissbrauch"]
+revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung der EDÖB-Empfehlung vom 26. November 2026 (ETH Zürich / Dokumente zur ETH Spin-off-Qualifikation eines Unternehmens, Ziff. 17–20) unter Abschnitt II. Prüfung: entscheidsuche.ch ohne Treffer (CH_EDOEB); offizielles PDF auf edoeb.admin.ch im Volltext extrahiert und Ziff. 1–46 gegen den Text verifiziert (HTTP 200); Zusammenfassung auf bger-update.ch/weitere/6348/ sowie Rückfall-URL auf mcp.opencaselaw.ch (HTTP 200) geprüft."
 ---
 
 ## I. Leitentscheide des Bundesgerichts
@@ -46,7 +51,7 @@ tags: ["Rechtsprechung", "BGÖ", "Öffentlichkeitsprinzip", "Leitentscheide", "K
 
 ---
 
-## II. Weitere Entscheide (Bundesgericht, Bundesverwaltungsgericht, Kantone)
+## II. Weitere Entscheide (Bundesgericht, Bundesverwaltungsgericht, EDÖB, Kantone)
 
 ### Wahlrecht der gesuchstellenden Person zwischen Vor-Ort-Einsicht und Kopien
 * **Entscheid**: [BVGer A-6054/2013 E. 4.4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-6054-2013_2015-05-18.pdf) vom 18. Mai 2015
@@ -72,6 +77,11 @@ tags: ["Rechtsprechung", "BGÖ", "Öffentlichkeitsprinzip", "Leitentscheide", "K
 * **Entscheid**: [BGer 1C_446/2026 E. 1.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-446-2026_2026-08-28.html) vom 28. August 2026
 * **Sachverhalt**: Ein Gesuchsteller verlangte beim Bundesamt für Justiz (BJ) gestützt auf Art. 6 BGÖ die Zustellung verifizierter Kopien mehrerer Korrespondenzen. Das Bundesamt liess die gesetzliche 20-tägige Frist nach Art. 12 Abs. 1 BGÖ verstreichen, ohne eine Fristverlängerung mitzuteilen oder eine Stellungnahme abzugeben, worauf der Gesuchsteller Rechtsverzögerungsbeschwerde erhob.
 * **Kernaussage**: Das Bundesgericht betonte die Verbindlichkeit der Bearbeitungsfristen des BGÖ. Lässt die Behörde die Fristen des Art. 12 BGÖ ohne formelle Mitteilung verstreichen, begründet dies eine Rechtsverzögerung nach Art. 46a VwVG, sofern der Gesuchsteller zuvor das Schlichtungsverfahren vor dem EDÖB ordnungsgemäss initiiert hat.
+
+### Voraussetzungslosigkeit des Zugangsrechts und Ablehnung des Rechtsmissbrauchseinwands bei Beweisbeschaffung
+* **Entscheid**: [EDÖB-Empfehlung vom 26. November 2026 (ETH Zürich / Dokumente zur ETH Spin-off-Qualifikation eines Unternehmens) Ziff. 17–20](https://mcp.opencaselaw.ch/entscheid/edoeb_empfehlung-vom-26-november-2026-eth-zuerich-dokumente-zur-eth-spin-off-qualifika-2026-11-26) vom 26. November 2026
+* **Sachverhalt**: Die Rechtsvertretung einer Privatperson ersuchte die ETH Zürich gestützt auf das BGÖ um Zugang zu sämtlichen Informationen über die ETH-Spin-off-Qualifikation einer bestimmten Aktiengesellschaft sowie über eine allfällige Untersagung dieser Bezeichnung. Die ETH Zürich verweigerte den Zugang unter anderem mit dem Einwand, die Antragstellerin nutze das BGÖ rechtsmissbräuchlich zur Beschaffung von Beweismitteln für rechtliche Auseinandersetzungen gegen die ETH Zürich und weitere Personen.
+* **Kernaussage**: Der EDÖB hielt fest, dass der Zugangsanspruch nach Art. 6 Abs. 1 BGÖ grundsätzlich voraussetzungslos ausgestaltet ist und weder ein schutzwürdiges Interesse noch ein bestimmter Verwendungszweck verlangt werden. Das Rechtsmissbrauchsverbot nach Art. 2 Abs. 2 ZGB darf nicht leichthin und nur als *ultima ratio* herangezogen werden (Ziff. 17 f.). Selbst wenn eine gesuchstellende Person Dokumente für aktuelle oder zukünftige Rechtsverfahren beschaffen will, ist das Gesuch nicht ohne Weiteres rechtsmissbräuchlich, solange weder zivil-, straf- oder verwaltungsrechtliche Verfahrensvorschriften umgangen werden noch eine willentliche Störung des Funktionierens der Behörde ersichtlich ist; Rechtsprechung zu datenschutzrechtlichen Auskunftsbegehren lässt sich nicht ohne Weiteres auf das BGÖ-Verfahren übertragen (Ziff. 19).
 
 ### Kantonale Praxisfrage 1: Unverhältnismässiger Aufwand als Hürde (Zürich)
 * **Entscheid**: [ZH VG VB.2022.00146 E. 3.3](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2022-00146_2023-03-30.html) vom 30. März 2023

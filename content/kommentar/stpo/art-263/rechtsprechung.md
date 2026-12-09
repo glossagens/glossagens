@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 263 StPO"
 weight: 99
 date: 2026-07-04
-lastmod: 2026-11-04
+lastmod: 2026-12-09
 description: "Übersicht der Leitentscheide und kantonalen Rechtsprechung zu Art. 263 StPO (Beweis-, Rückgabe-, Einziehungs-, Kostendeckungs- und Ersatzforderungsbeschlagnahme sowie Ausschluss von DNS-Blocking)."
 tags: ["Rechtsprechung", "StPO", "Beschlagnahme", "Zwangsmassnahmen", "Einziehung", "Ersatzforderung", "DNS-Blocking"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_755/2024 und BGer 7B_756/2024 vom 18. November 2026 unter II. Weitere Entscheide (Ausschluss der Teilfreigabe mutmasslichen Deliktserlöses für Steuerschulden bzw. Lebenshaltungskosten bis zum Urteil des Sachgerichts). Prüfung: entscheidsuche.ch ohne Treffer (search_by_case_number), Volltextabruf direkt über bger.ch (JumpCGI), Sachverhalte und Kernaussagen gegen den Originalwortlaut geprüft; Verlinkung via opencaselaw-Rückfall-URLs."
   - date: 2026-11-04
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -82,6 +86,20 @@ revisions:
 ---
 
 ## II. Weitere Entscheide und kantonale Praxis
+
+### Keine Teilfreigabe mutmasslichen Deliktserlöses für Steuerschulden bis zum Sachurteil (Art. 263 Abs. 1 lit. c und d StPO)
+* **[BGer 7B_755/2024 vom 18. November 2026, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_755_2024)**
+* **Sachverhalt**: Im Rahmen einer Strafuntersuchung wegen gewerbsmässigen Betrugs beschlagnahmte die Staatsanwaltschaft III des Kantons Zürich diverse Vermögenswerte (insgesamt ca. Fr. 12,8 Mio.), darunter ein Bankkonto eines Beschuldigten und seiner früheren Ehefrau, bei dem es sich gemäss Anklage vollumfänglich um mutmasslichen Deliktserlös handelte. Das Bezirksgericht Zürich gab auf Antrag der Betroffenen Fr. 59'891.80 zur Bezahlung der Kantons- und Gemeindesteuern 2015 frei. Das Obergericht wies die Beschwerde der geschädigten Privatklägerin unter Hinweis auf eine sich abzeichnende Überbeschlagnahme gemäss einem – zwischenzeitlich wegen mangelhafter Anklage aufgehobenen – erstinstanzlichen Sachurteil ab.
+* **Kernaussage**: Handelt es sich bei einem beschlagnahmten Bankkonto gemäss Anklage vollumfänglich um mutmasslichen Deliktserlös, müssen die Vermögenswerte grundsätzlich bis zum Urteil des Sachgerichts vollumfänglich beschlagnahmt bleiben; eine teilweise Freigabe aus Verhältnismässigkeitsgründen fällt in der Regel ausser Betracht. Eine Beschwerdeinstanz verletzt Bundesrecht, wenn sie eine Teilfreigabe für Steuerschulden gestützt auf ein nicht rechtskräftiges bzw. aufgehobenes Sachurteil ohne Auseinandersetzung mit der deliktischen Herkunft schützt und keine Ausnahmegründe für die Verhältnismässigkeitsfreigabe darlegt. Zudem fällt das Rechtsschutzinteresse der Privatklägerin (Art. 81 Abs. 1, Art. 93 Abs. 1 lit. a BGG) durch den Rückzug des Freigabeantrags vor Bundesgericht nicht dahin, solange die Verfahrensleitung nicht auf die Teilaufhebung zurückgekommen ist (E. 1.1 f.).
+
+---
+
+### Keine Teilfreigabe mutmasslichen Deliktserlöses für Lebenshaltungskosten bis zum Sachurteil (Art. 263 Abs. 1 lit. c und d StPO)
+* **[BGer 7B_756/2024 vom 18. November 2026, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_756_2024)**
+* **Sachverhalt**: Im Parallelverfahren zum selben Wirtschaftsstraffall und demselben beschlagnahmten Bankkonto ordnete das Bezirksgericht Zürich mit Beschluss vom 1. Dezember 2022 an, dem Ende 2022 verstorbenen Beschuldigten seien Fr. 9'128.50 für Lebenshaltungskosten (Dezember 2022 bis Mai 2023) freizugeben. Die III. Strafkammer des Obergerichts des Kantons Zürich wies die Beschwerde der Privatklägerin am 5. Juni 2024 ab. Im bundesgerichtlichen Verfahren erklärten die Alleinerbin und die frühere Ehefrau, am Freigabeantrag nicht festzuhalten.
+* **Kernaussage**: Auch zur Bestreitung von Lebenshaltungskosten fällt eine teilweise Freigabe beschlagnahmter Vermögenswerte aus Verhältnismässigkeitsgründen bis zum Urteil des Sachgerichts in der Regel ausser Betracht, wenn das belastete Konto gemäss Anklage vollumfänglich aus mutmasslichem Deliktserlös stammt. Ohne Auseinandersetzung mit der deliktischen Herkunft des Kontos und ohne Darlegung von Ausnahmegründen riskiert die Aufrechterhaltung einer Teilfreigabe, dass Lebenshaltungskosten mit Mitteln aus deliktischer Herkunft bezahlt werden. Der Rückzug bzw. das Nichtfesthalten am Freigabeantrag im bundesgerichtlichen Verfahren macht die Beschwerde nicht gegenstandslos, solange die kantonale Verfahrensleitung nicht förmlich auf die Teilaufhebung zurückgekommen ist (E. 1.2).
+
+---
 
 ### Beschwerdelegitimation bei geleasten Luxusfahrzeugen: Vorrang des faktisch-ökonomischen Besitzers vor dem administrativen Fahrzeughalter
 * **[BGer 7B_1210/2025 vom 21. August 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1210-2025_2026-08-21.html)**

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 93 BGG"
 weight: 99
 date: 2026-07-09
-lastmod: 2026-12-01
+lastmod: 2026-12-09
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 93 BGG – Vor- und Zwischenentscheide, nicht wieder gutzumachender Nachteil (lit. a), Verfahrensökonomie (lit. b)"
 tags: ["Rechtsprechung", "BGG", "Zwischenentscheid", "nicht wieder gutzumachender Nachteil", "Verfahrensökonomie"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 1C_284/2026 vom 24. November 2026 (aufschiebend bedingte Baubewilligung mit Brandschutzauflagen bei verbundenen Bauvorhaben als Zwischenentscheid; fehlender Nachteil für Nachbarn und Anfechtungszeitpunkt nach Art. 93 Abs. 3 BGG). Entscheidsuche-Abfrage ergab total: 0; Volltext direkt über bger.ch (relevancy.bger.ch) abgerufen und Kernaussage sowie Sachverhalt gegen Originaltext geprüft; Rückfall-URL gemäss Teil D.2a gesetzt."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -188,6 +192,12 @@ revisions:
 - **Kernaussage**: In Bestätigung von BGE 150 II 566 (E. 2.2.2) und BGE 149 II 170 (E. 1.6 ff.) qualifiziert das Bundesgericht eine aufschiebend bedingt erteilte Baubewilligung als Zwischenentscheid nach Art. 93 BGG, wenn bei der Umsetzung von Nebenbestimmungen mit zusätzlichen Genehmigungen ein Spielraum verbleibt und noch nicht gebaut werden darf (E. 3). Den Nachbarn erwächst kein nicht wieder gutzumachender Nachteil nach Art. 93 Abs. 1 lit. a BGG, da sie ins weitere Bewilligungsverfahren einzubeziehen sind, ihnen die noch ausstehenden Bewilligungen eröffnet werden müssen und sie das verwaltungsgerichtliche Urteil nach Genehmigung der nachzureichenden Unterlagen (bzw. bei Beanstandung der nachträglichen Bewilligungen auf dem kantonalen Rechtsweg) anfechten können (E. 4, mit Verweis auf BGE 150 II 566 E. 2.7.2). Auch die Voraussetzungen von Art. 93 Abs. 1 lit. b BGG sind mangels deutlich überdurchschnittlichen Beweisaufwands nicht erfüllt (E. 4).
 - **Einschlägig für**: Abs. 1 (Baurecht / Nebenbestimmungen), Abs. 1 lit. a und lit. b
 
+### [BGer 1C_284/2026 vom 24. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_284_2026)
+- **Thema**: Aufschiebend bedingte Baubewilligung mit Brandschutzauflagen bei verbundenen Bauvorhaben; Abgrenzung zu Art. 90, 91 lit. a und 92 BGG; fehlender Nachteil für Nachbarn
+- **Sachverhalt**: Für ein Wohnhaus in Oetwil a.d.L. (ZH) erteilte der Bauvorstand am 14. Juni 2024 im Anzeigeverfahren eine nachträgliche Baubewilligung für Umbauänderungen (inkl. Decken- und Dachkonstruktion), während der Gemeinderat am 21. Oktober 2024 separat eine Projekterweiterung (rückwärtiger Anbau) unter Nebenbestimmungen bewilligte, die vor der Baufreigabe die Einreichung und Genehmigung überarbeiteter Brandschutzpläne (Treppenhaus/Fluchtweg sowie Materialisierung von Wänden, Decken und Dach) verlangten. Das Verwaltungsgericht des Kantons Zürich vereinigte beide Beschwerdeverfahren der Nachbarn und wies die Beschwerden ab; während des bundesgerichtlichen Verfahrens erteilte die Gemeinde die feuerpolizeiliche Bewilligung und die Baufreigabe, wogegen die Nachbarn kantonalen Rekurs erhoben.
+- **Kernaussage**: Verlangt eine Baubewilligung mittels Nebenbestimmungen die nachträgliche Einreichung und Genehmigung überarbeiteter Brandschutzpläne vor Baufreigabe und verbleibt der Bauherrschaft ein Gestaltungs- sowie der Behörde ein Entscheidungsspielraum, liegt eine aufschiebend bedingt erteilte Baubewilligung und damit ein Zwischenentscheid nach Art. 93 BGG vor (E. 1.3.1 f.). Auch hinsichtlich der separat erteilten nachträglichen Baubewilligung liegt kein selbständig anfechtbarer Teilentscheid nach Art. 91 lit. a BGG vor, wenn die im Erweiterungsverfahren nachzureichenden Brandschutzpläne auch die Decken- und Dachkonstruktion des ersten Vorhabens betreffen und die beiden Vorhaben baulich sowie rechtlich verknüpft sind (E. 1.4.1 f.). Art. 92 BGG ist unanwendbar, wenn die Vorinstanz über die Zuständigkeit nicht in einem selbständigen Zwischenentscheid, sondern zugleich in der Sache entscheidet (E. 1.5). Den Nachbarn erwächst kein nicht wieder gutzumachender Nachteil nach Art. 93 Abs. 1 lit. a BGG, da sie allfällige Rügen gegen die zusammenhängenden früheren Zwischenentscheide nach Art. 93 Abs. 3 BGG mit der Beschwerde gegen den Endentscheid vortragen können und vor rechtskräftiger Genehmigung der nachgereichten Pläne bzw. während des hängigen kantonalen Rekurses gegen die Baufreigabe kein Eingriff in die Bausubstanz droht (E. 1.6.1). Solange der nachgelagerte Entscheid über die Erfüllung der Nebenbestimmungen kantonal angefochten ist, fällt auch ein direkter Weiterzug des früheren Rechtsmittelentscheids an das Bundesgericht ausser Betracht (E. 2).
+- **Einschlägig für**: Abs. 1 (Abgrenzung zu Art. 90, 91 lit. a und 92 BGG / Baurecht mit Brandschutzauflagen), Abs. 1 lit. a und lit. b, Abs. 3
+
 ---
 
 ## III. Kantonale Entscheide
@@ -212,4 +222,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 1. Dezember 2026*
+*Letzte Aktualisierung: 9. Dezember 2026*

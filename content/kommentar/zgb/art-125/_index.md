@@ -2,10 +2,14 @@
 title: "Art. 125 — Nachehelicher Unterhalt"
 weight: 125
 date: "2026-05-24"
-lastmod: 2026-10-15
+lastmod: 2026-12-09
 description: "Kommentar zu Art. 125 ZGB – Nachehelicher Unterhalt: Voraussetzungen, zweistufig-konkrete Berechnungsmethode, Lebensprägung, Bemessungskriterien, Befristung und kantonale Praxisfragen."
 tags: ["ZGB", "Familienrecht", "Unterhalt", "Nachehelicher Unterhalt", "Scheidung", "Lebensprägung", "Zweistufige Methode"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_964/2025 vom 16. Oktober 2026 (analoge Ausstrahlung von Art. 125 Abs. 3 Ziff. 3 ZGB auf den Kindesunterhalt bei selbstverschuldeter Strafhaft / Rechtsmissbrauch nach Art. 2 Abs. 2 ZGB) in Abschn. VII und IX eingearbeitet; Entscheidsuche.ch ergab total: 0 für BGer 5A_964/2025 (nur Vorinstanz SO_OG ZKBER.2025.46 gefunden), daher Originalvolltext über bger.ch (relevancy.bger.ch) bezogen, Belege gegen E. 3.4, 3.5 und 4.3 geprüft und Rückfall-URL (mcp.opencaselaw.ch/entscheid/bger_5A_964_2025) gesetzt."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -131,6 +135,15 @@ Die Härtefallklausel von Art. 125 Abs. 3 ZGB ist als Ausnahmebestimmung **eng a
 3. **Schwere Straftat (Ziff. 3)**: Vorsätzliche Delikte von erheblichem Gewicht gegen Leib, Leben, Freiheit oder Vermögen des Pflichtigen oder ihm nahestehender Personen ([BGE 145 III 377 E. 3](https://mcp.opencaselaw.ch/entscheid/bge_BGE_145_III_377)).
 4. **Eheliche Untreue**: Ehebruch oder wiederholte Untreue stellt für sich allein **keinen** Verwirkungsgrund dar ([BGE 127 III 65 E. 2b](https://mcp.opencaselaw.ch/entscheid/bge_BGE_127_III_65)).
 
+#### Analoge Anwendung von Abs. 3 Ziff. 3 in umgekehrter Rollenverteilung (Kindesunterhalt)
+
+Das Bundesgericht versteht Art. 125 Abs. 3 Ziff. 3 ZGB als gesetzliche Konkretisierung des Rechtsmissbrauchsverbots nach Art. 2 Abs. 2 ZGB: Niemand soll Leistungen einfordern dürfen, deren Erbringung der verpflichteten Person aufgrund einer schweren Straftat gegen sie oder eine ihr nahestehende Person unzumutbar ist ([BGer 5A_964/2025 vom 16. Oktober 2026, E. 3.5.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025)). In [BGer 5A_964/2025 vom 16. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025) hat das Bundesgericht diese Wertung in umgekehrter Rollenverteilung auf die Abänderung des Kindesunterhalts (Art. 134 Abs. 2 i.V.m. Art. 286 Abs. 2 ZGB) übertragen:
+
+- **Keine Schädigungsabsicht erforderlich**: Bei einer nicht mehr rückgängig zu machenden Einkommensverminderung setzt die Anrechnung eines hypothetischen Einkommens nach der bisherigen Rechtsprechung grundsätzlich Schädigungsabsicht voraus, also den Zweck, den Zufluss finanzieller Mittel zum anderen Elternteil oder zum Kind zu unterbinden. Auch wenn dem Täter einer Straftat gegen die Kindsmutter keine auf die Unterhaltsreduktion gerichtete Schädigungsabsicht vorgeworfen werden kann, schliesst dies die Anwendung von Art. 2 Abs. 2 ZGB nicht aus ([BGer 5A_964/2025 vom 16. Oktober 2026, E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025)).
+- **Grenze bei blossem strafrechtlichem Fehlverhalten**: Aus Art. 2 Abs. 2 ZGB folgt kein allgemeines Prinzip, dass sich eine Partei jede natürlich kausale Erwerbsbeeinträchtigung infolge widerrechtlichen Verhaltens entgegenhalten lassen müsste ([BGer 5A_964/2025 vom 16. Oktober 2026, E. 3.5.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025)).
+- **Schwere Straftat gegen nahestehende Person als Abänderungsschranke**: Verbüsst der unterhaltspflichtige Elternteil eine mehrjährige Freiheitsstrafe wegen einer schweren Straftat gegen eine dem unterhaltsberechtigten Kind nahestehende Person (vorliegend Vergewaltigung und mehrfache Drohung zum Nachteil der Kindsmutter), ist es rechtsmissbräuchlich, sich zur Aufhebung der Kindesunterhaltspflicht auf den haftbedingten Einkommensverlust zu berufen. Zwar schützt Art. 125 Abs. 3 Ziff. 3 ZGB seinem Wortlaut nach die leistungspflichtige Person vor aktiver Zuwendung an den Straftäter; wirtschaftlich macht es für das Opfer einer schweren Straftat indessen keinen Unterschied, ob es aktiv eine Leistung erbringen oder passiv deren Ausfall hinnehmen muss ([BGer 5A_964/2025 vom 16. Oktober 2026, E. 3.5.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025)).
+- **Unentgeltliche Rechtspflege**: Da die bestehende Rechtsprechung Schädigungsabsicht verlangte und sich für die konkrete Auslegung von Art. 2 Abs. 2 ZGB noch keine klare Praxis gebildet hatte, war die Berufung des Pflichtigen nicht von vornherein aussichtslos im Sinne von Art. 117 Bst. b ZPO ([BGer 5A_964/2025 vom 16. Oktober 2026, E. 4.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025)).
+
 ---
 
 ### VIII. Kantonale Praxisfragen und Streitpunkte
@@ -150,6 +163,7 @@ In der kantonalen Gerichtspraxis besteht Uneinheitlichkeit bezüglich der Dauer 
 
 - **Ehelicher Unterhalt (Art. 163 / Art. 176 ZGB)**: Dient der Aufrechterhaltung der ehelichen Lebenshaltung während des Zusammen- oder Getrenntlebens ohne zwingenden Clean-Break-Zweck ([BGE 134 III 577 E. 3](https://mcp.opencaselaw.ch/entscheid/bge_BGE_134_III_577)).
 - **Betreuungsunterhalt (Art. 276 / Art. 285 ZGB)**: Gilt als Bestandteil des Kindesunterhalts und deckt den Betreuungsaufwand der Eltern ab; er ist vorrangig gegenüber dem nachehelichen Unterhalt zu decken ([BGE 147 III 265 E. 5](https://mcp.opencaselaw.ch/entscheid/bge_BGE_147_III_265); [BGE 148 III 161 E. 4](https://mcp.opencaselaw.ch/entscheid/bge_BGE_148_III_161)).
+- **Abänderung des Kindesunterhalts (Art. 134 Abs. 2 i.V.m. Art. 286 Abs. 2 ZGB)**: Obwohl Art. 125 Abs. 3 Ziff. 3 ZGB den nachehelichen Unterhalt betrifft, lässt sich seine gesetzgeberische Wertung über Art. 2 Abs. 2 ZGB in umgekehrter Rollenverteilung auf Abänderungsklagen betreffend den Kindesunterhalt übertragen, wenn der Unterhaltsschuldner seine Leistungsunfähigkeit durch Strafhaft wegen einer schweren Straftat gegen die Kindsmutter selbst verursacht hat ([BGer 5A_964/2025 vom 16. Oktober 2026, E. 3.5.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025)).
 - **Vorsorgeausgleich (Art. 122 ff. ZGB)**: Teilt die während der Ehe erworbenen Austrittsleistungen hälftig und ist strikt von den periodischen Rentenbeiträgen nach Art. 125 ZGB zu trennen ([BE OG ZK 2010 494 E. 2](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_001_ZK-2010-494_2011-08-26.pdf)).
 
 ---

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 141 StPO"
 weight: 99
 date: 2026-05-09
-lastmod: "2026-11-30"
+lastmod: "2026-12-09"
 description: "Erschöpfende Übersicht der Rechtsprechung zu Art. 141 StPO — Beweisverwertungsverbote bei rechtswidrig erlangten Beweisen"
-tags: ["Rechtsprechung", "Beweisverwertungsverbot", "StPO", "Art. 141", "Fernwirkung", "Aktenbereinigung", "Ordnungsvorschrift", "Gültigkeitsvorschrift"]
+tags: ["Rechtsprechung", "Beweisverwertungsverbot", "StPO", "Art. 141", "Fernwirkung", "Aktenbereinigung", "Ordnungsvorschrift", "Gültigkeitsvorschrift", "Auslandsbeweise", "SkyECC"]
 revisions:
+  - date: 2026-12-09
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme des zur Publikation vorgesehenen Leitentscheids BGer 6B_237/2026 vom 29.10.2026 (5er-Besetzung) in neuer Rubrik 8 (Im Ausland erhobene Beweise) sowie Querbezug bei SkyECC (Rubrik 7.2) und in der Übersichtstabelle (Rubrik 10), samt Abgrenzungsentscheiden BGer 6B_1353/2023, BGE 146 IV 36 und BGE 150 IV 308. Entscheidsuche lieferte für 6B_237/2026 total: 0 (Erstpublikation am 09.12.2026); vollständiger Originaltext von bger.ch abgerufen und alle Erwägungen/Kernaussagen verbatim geprüft (Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_6B_237_2026). BGE 146 IV 36, BGE 150 IV 308 und BGer 6B_1353/2023 über entscheidsuche.ch im Volltext geprüft."
   - date: 2026-11-30
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -214,7 +218,7 @@ Kantonsgericht Basel-Landschaft, 470 19 121 (2019) — *Kein Voreingreifen der B
 
 **[BGE 143 IV 475](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_IV_475)** (vom 5. Oktober 2017, 361 Zitate) — Die StPO-Beschwerde gegen einen Aktenentfernungsentscheid der Staatsanwaltschaft ist zulässig; Nichteintreten mangels irreparablen Nachteils verletzt Bundesrecht. → E. 2.
 
-**[BGer 7B_1429/2025](https://mcp.opencaselaw.ch/entscheid/bger_7B_1429_2025)** (vom 5. August 2026) — *SkyECC-Daten, Zwischenentscheid über Beweisverwertbarkeit*: Auf die Beschwerde der Oberstaatsanwaltschaft gegen einen obergerichtlichen Zwischenentscheid, der SkyECC-Daten als unverwertbar erklärt und ihre Entfernung aus den Akten anordnet, wird nicht eingetreten. Ein nicht wieder gutzumachender Nachteil i.S.v. Art. 93 Abs. 1 lit. a BGG liegt nicht vor, wenn die Staatsanwaltschaft das Vorverfahren abschliessen und Anklage erheben konnte und das erstinstanzliche Gericht die Beweise als verwertbar erachtete; der Zwischenentscheid kann mit dem Endentscheid nach Art. 93 Abs. 3 BGG angefochten werden (E. 1.5–1.8). — *Verfahrensrechtlicher Kontext*; der Entscheid bestätigt die Grundsätze von BGE 141 IV 289 zum irreparablen Nachteil bei Aktenbereinigung (Art. 141 Abs. 5 StPO).
+**[BGer 7B_1429/2025](https://mcp.opencaselaw.ch/entscheid/bger_7B_1429_2025)** (vom 5. August 2026) — *SkyECC-Daten, Zwischenentscheid über Beweisverwertbarkeit*: Auf die Beschwerde der Oberstaatsanwaltschaft gegen einen obergerichtlichen Zwischenentscheid, der SkyECC-Daten als unverwertbar erklärt und ihre Entfernung aus den Akten anordnet, wird nicht eingetreten. Ein nicht wieder gutzumachender Nachteil i.S.v. Art. 93 Abs. 1 lit. a BGG liegt nicht vor, wenn die Staatsanwaltschaft das Vorverfahren abschliessen und Anklage erheben konnte und das erstinstanzliche Gericht die Beweise als verwertbar erachtete; der Zwischenentscheid kann mit dem Endentscheid nach Art. 93 Abs. 3 BGG angefochten werden (E. 1.5–1.8). — *Verfahrensrechtlicher Kontext*; der Entscheid bestätigt die Grundsätze von BGE 141 IV 289 zum irreparablen Nachteil bei Aktenbereinigung (Art. 141 Abs. 5 StPO). Zur anschliessend entschiedenen materiellen Verwertbarkeit der SkyECC-Daten vgl. den Leitentscheid [BGer 6B_237/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_237_2026) (unten Ziff. 8).
 
 ### 7.3 Anwendungsbereich über das Kernstrafverfahren hinaus
 
@@ -226,7 +230,23 @@ Kantonsgericht Basel-Stadt, BES.2023.12 (2023) — *Verwertbarkeit Zeugeneinvern
 
 ---
 
-## 8. EGMR-Rechtsprechung
+## 8. Im Ausland erhobene Beweise (Rechtshilfe, Territorialitätsprinzip und «ordre public»)
+
+Bei Beweisen, die von ausländischen Strafbehörden erhoben und über die internationale Rechtshilfe oder nach einer Verfahrensübernahme in die Schweiz gelangen, trennt das Bundesgericht zwischen dem für die **Beweiserhebung** massgebenden Recht (primär ausländisches Recht) und dem für die **Verwertbarkeit** und die **Akteneinsicht** geltenden schweizerischen Recht, flankiert durch die Kontrolle am schweizerischen *ordre public* und an völkerrechtlichen Individualgarantien.
+
+**[BGer 6B_237/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_237_2026)** (vom 29. Oktober 2026, **BGer / zur Publikation vorgesehen**; 5er-Besetzung: Muschietti [Präsident], von Felten, Wohlhauser, Guidon, Glassey) — *SkyECC-Daten, Auslandsbeweise: anwendbares Erhebungsrecht (Lehrstreit Riedi/Graf vs. Wohlers), Territorialitätsprinzip bei MITM-Push-Nachrichten, «ordre public» und Datentriage*
+- **Sachverhalt:** Die französischen Strafverfolgungsbehörden überwachten ab 2019 mit gerichtlichen Genehmigungen (Lille und Paris) die in Roubaix stehenden Server der verschlüsselten Kommunikationsplattform SkyECC und installierten ab Dezember 2020 an den Servern eine «Man-in-the-Middle»-Vorrichtung (MITM), die beim Einloggen von Endgeräten mittels unsichtbarer Push-Nachrichten die auf den Telefonen gespeicherten Entschlüsselungselemente auslöste und abfing. Über den Rechtshilfeweg gelangten entschlüsselte Chatprotokolle in ein Basler Betäubungsmittelverfahren; das Appellationsgericht Basel-Stadt erklärte die SkyECC-Daten für unverwertbar. Das Bundesgericht hiess die Beschwerde der Staatsanwaltschaft gut und wies die Sache zurück.
+- **Kernaussage:** Über die Verwertbarkeit im Ausland erhobener Beweise befindet das schweizerische Gericht grundsätzlich nach schweizerischem Recht; die Frage, ob bei der Erhebung ein Verfahrensverstoss vorliegt, richtet sich jedoch — im Sinne von Riedi und Graf gegen Wohlers — primär nach dem ausländischen Recht des ersuchten Staates, ergänzt um eine Prüfung anhand des materiellen und verfahrensrechtlichen schweizerischen *ordre public* sowie völkerrechtlich verbindlicher Individualgarantien (E. 3.5.4–3.5.6). Der Einsatz der MITM-Technik über die französischen Server verletzte das Territorialitätsprinzip nicht, da die Kommunikation technisch innerhalb der französischen Serverumgebung verblieb, weder Trojaner-Software («Govware») installiert noch Schutzmechanismen durchbrochen wurden und die Intensität dem Nachrichtenversand nach BGE 150 IV 308 bzw. der Cloud-Recherche nach BGE 143 IV 270 entspricht (offengelassen, ob das Territorialitätsprinzip zum *ordre public* zählt; E. 3.7.4). Ebenso bestand angesichts konkreter kriminalistischer Verdachtsmomente gegen SkyECC und der Aussonderung privater Sequenzen keine *ordre-public*-widrige «fishing expedition» (E. 3.8.5–3.8.7). Schliesslich verletzt die Vorinstanz Art. 112 Abs. 1 lit. b BGG, wenn sie SkyECC-Daten wegen eingeschränkter Triage-Prüfbarkeit oder «Toolbox»-Aufbereitung ohne Feststellungen zu einem begründeten Einsichtsgesuch, zu Art. 108 Abs. 1 lit. b StPO, zur konkreten Unverwertbarkeitsnorm (Art. 141 Abs. 1 oder 2 StPO) und zur eigenen Beweiserhebung über den niederländischen Forensikbericht für unverwertbar erklärt (E. 3.9.2–3.9.3). → E. 3.4–3.9.
+
+**[BGer 6B_1353/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1353-2023_2024-11-06.html)** (vom 6. November 2024) — *Direkte Datenanfrage österreichischer Behörden in den USA ohne richterliche Bewilligung*: Hatten österreichische Strafverfolgungsbehörden Rand- und Verkehrsdaten direkt bei einer in den USA domizilierten Anbieterin abgeleiteter Kommunikationsdienste angefragt, ohne dass je eine nach schweizerischem wie äquivalentem österreichischem Recht erforderliche richterliche Bewilligung eingeholt worden war, sind diese Daten im von der Schweiz übernommenen Strafverfahren absolut unverwertbar. → E. 4.3.2, E. 4.4.3, E. 4.5.
+
+**[BGE 146 IV 36](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-146-IV-36_2020.html)** (vom 15. Dezember 2019) — *Territorialitätsprinzip bei technischen Überwachungen im Ausland*: Technische Überwachungsmassnahmen (Art. 280 StPO) dürfen ohne völkerrechtliche Grundlage oder vorgängige Rechtshilfezustimmung nicht auf fremdem Staatsgebiet vollzogen werden oder dort Wirkungen entfalten. Bei Unklarheit über den Aufzeichnungsort im Ausland ist die Verwertbarkeit zu verneinen und die Vernichtung anzuordnen. → E. 2.2, E. 2.5.
+
+**[BGE 150 IV 308](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-150-IV-308_2024.html)** (vom 2024) — *Verdeckte Ermittlung und Territorialitätsprinzip*: Das Versenden von Mobiltelefon-Nachrichten durch in der Schweiz tätige verdeckte Ermittler an eine mutmasslich im Ausland befindliche Person entfaltet keine verbindlichen hoheitlichen Wirkungen auf ausländischem Territorium und verstösst nicht gegen das Territorialitätsprinzip. → E. 2.8.1–2.8.3.
+
+---
+
+## 9. EGMR-Rechtsprechung
 
 Die EMRK kennt keine eigenständige, mit Art. 141 StPO vergleichbare Doktrin der Beweisverwertungsverbote. Der EGMR prüft im Rahmen von Art. 6 EMRK (fair trial), ob die Gesamtheit des Verfahrens fair ist; ein einzelner Beweisfehler führt nicht automatisch zur Verfahrensungleichheit.
 
@@ -236,10 +256,11 @@ Die EMRK kennt keine eigenständige, mit Art. 141 StPO vergleichbare Doktrin der
 
 ---
 
-## 9. Ausgewählte unveröffentlichte Bundesgerichtsentscheide
+## 10. Ausgewählte neuere und unveröffentlichte Bundesgerichtsentscheide
 
 | Geschäftsnummer | Datum | Kurzinhalt |
 |---|---|---|
+| BGer 6B_237/2026 | 29.10.2026 | Leitentscheid (zur Publikation vorgesehen, 5er-Besetzung): SkyECC-Daten, Auslandsbeweise (primär ausländisches Erhebungsrecht + *ordre public*, Lehrstreit Riedi/Graf vs. Wohlers), kein Territorialitätsverstoss bei MITM-Push-Nachrichten, keine «fishing expedition», unzureichende Begründung zu Triage/Rohdaten (Art. 112 Abs. 1 lit. b BGG, Art. 108 StPO) |
 | BGer 6B_702/2025 | 12.11.2026 | Private Smartphone-Aufnahme bei Beschleunigen auf 63 km/h innerorts unverwertbar; Schwelle der schweren Straftat bei Art. 90 Abs. 2 SVG grundsätzlich nicht erreicht (Art. 141 Abs. 2 StPO) |
 | BGer 6B_153/2026 | 22.09.2026 | Leitentscheid (5er-Besetzung): Vorwandskontrollen («fishing expeditions»), Racial Profiling, Interessenabwägung (Art. 141 Abs. 2 StPO); zwingende Aktenentfernung ohne finanzielles Surrogat (Art. 141 Abs. 5 StPO) |
 | BGer 6B_133/2025 | 11.08.2026 | Private Observationsaufnahmen aus IV-Verfahren, abstrakter Beurteilungsmassstab bei hypothetisch rechtmässiger Erlangbarkeit (Art. 141 Abs. 2 StPO) |
