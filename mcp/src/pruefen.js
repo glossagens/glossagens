@@ -401,8 +401,9 @@ export function zitatEnthalten(zitat, traeger) {
 
 // Belegstellen im (neuen) Text; bei Änderungen nur in Einheiten, die es im
 // bisherigen Text nicht gab. Nummern B1, B2 … in Textreihenfolge — beim
-// Einreichen entstehen aus demselben Text dieselben Nummern.
-export function belegstellenFinden(text, altText = null) {
+// Einreichen entstehen aus demselben Text dieselben Nummern. Die
+// Rechtsprechungsübersicht, die einen Kommentar begleitet, zählt R1, R2 ….
+export function belegstellenFinden(text, altText = null, praefix = "B") {
   const alt = new Set(altText == null ? [] : einheiten(altText).map((e) => normalisieren(e.text)));
   const stellen = [];
   const ohneLink = [];
@@ -419,7 +420,7 @@ export function belegstellenFinden(text, altText = null) {
       gesehen.add(l.url);
       const anker = l.url.match(/#consideration_([\d.]+)/)?.[1];
       stellen.push({
-        id: `B${stellen.length + 1}`,
+        id: `${praefix}${stellen.length + 1}`,
         einheit: einheitNr,
         zeile: e.zeile + l.zeile - 1,
         entscheid: ohneLinks(l.text).replace(/\s+/g, " ").trim(),

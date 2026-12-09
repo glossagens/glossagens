@@ -486,21 +486,55 @@ tags: ["Einziehung"]
 Text.
 `;
 
-await pruefe("beitrag_pruefen: neuer Artikel, revision als Parameter", async () => {
-  const e = await beitragPruefen({ gesetz: "StGB", artikel: "71", datei: NEU_071, revision: REVISION }, CTX);
+const RS_071 = `---
+title: "Rechtsprechung zu Art. 71 StGB"
+weight: 99
+date: ${heute()}
+lastmod: ${heute()}
+description: "Übersicht der Entscheide zu Art. 71 StGB"
+tags: ["Rechtsprechung"]
+---
+
+## Leitentscheide
+
+Noch keine.
+`;
+
+await pruefe("beitrag_pruefen: neuer Artikel mit Rechtsprechungsübersicht, revision als Parameter", async () => {
+  const e = await beitragPruefen({ gesetz: "StGB", artikel: "71", datei: NEU_071, rechtsprechung: { datei: RS_071 }, revision: REVISION }, CTX);
   assert.equal(e.neu, true);
   assert.equal(e.ziel.pfad, "content/kommentar/stgb/art-071/_index.md");
   assert.deepEqual(e.fehler, []);
   assert.match(e.warnungen.join(), /Wortlaut-Daten fehlen noch für stgb\/art-071/);
-  assert.match(e.hinweise.join(), /Rechtsprechungsübersicht \(rechtsprechung\.md\) legt die Redaktion/);
   assert.match(e.datei, /\nrevisions:\n  - date: \d{4}-\d{2}-\d{2}\n    by: "Claude \(claude\.ai\)"/);
+  assert.equal(e.begleitend.ziel.pfad, "content/kommentar/stgb/art-071/rechtsprechung.md");
+  assert.equal(e.begleitend.neu, true);
+  assert.deepEqual(e.begleitend.fehler, []);
+  assert.match(e.begleitend.datei, /\nrevisions:\n  - date: \d{4}-\d{2}-\d{2}\n    by: "Claude \(claude\.ai\)"/);
+});
+
+await pruefe("beitrag_pruefen: neuer Kommentar ohne Rechtsprechungsübersicht → Fehler", async () => {
+  const e = await beitragPruefen({ gesetz: "StGB", artikel: "71", datei: NEU_071, revision: REVISION }, CTX);
+  assert.match(e.fehler.join(), /Zu einem neuen Kommentar gehört die Rechtsprechungsübersicht/);
+  const r = await tool("beitrag_pruefen", { gesetz: "StGB", artikel: "71", datei: NEU_071, rechtsprechung: { datei: RS_071.replace("tags:", "agent_verified: true\ntags:") }, revision: REVISION });
+  assert.match(r.text, /^Ergebnis \(beide Dateien\): 1 Fehler/m);
+  assert.match(r.text, /^## Prüfung: content\/kommentar\/stgb\/art-071\/rechtsprechung\.md \(neue Datei\)/m);
+  await assert.rejects(beitragPruefen({ gesetz: "StGB", artikel: "71", teil: "rechtsprechung", datei: RS_071, rechtsprechung: { datei: RS_071 } }, CTX), /begleitet nur einen Kommentar/);
 });
 
 await pruefe("beitrag_pruefen: Rechtsprechung ohne Kommentar → Fehler", async () => {
-  const datei = "---\ntitle: \"Rechtsprechung zu Art. 71 StGB\"\nweight: 99\ndate: 2026-10-28\nlastmod: 2026-10-28\ndescription: \"Übersicht\"\ntags: [\"Rechtsprechung\"]\n---\n\n## Leitentscheide\n\nText.\n";
-  const e = await beitragPruefen({ gesetz: "StGB", artikel: "71", teil: "rechtsprechung", datei, revision: REVISION }, CTX);
-  assert.match(e.fehler.join(), /Zu art-071 gibt es noch keinen Kommentar\. Zuerst den Kommentar einreichen/);
+  const e = await beitragPruefen({ gesetz: "StGB", artikel: "71", teil: "rechtsprechung", datei: RS_071, revision: REVISION }, CTX);
+  assert.match(e.fehler.join(), /Zu art-071 gibt es noch keinen Kommentar\. Die Rechtsprechungsübersicht mit dem Kommentar zusammen einreichen/);
   assert.deepEqual(e.hinweise, []);
+});
+
+await pruefe("beitrag_pruefen: bestehender Kommentar — Übersicht fehlt bzw. neue Entscheide", async () => {
+  DATEIEN[`${RAW}/content/kommentar/stgb/art-305bis/_index.md`] = ART_070;
+  let e = await beitragPruefen({ gesetz: "StGB", artikel: "305bis", version: sha(ART_070), abschnitt: "Bruttoprinzip", text: "Neu.", revision: REVISION }, CTX);
+  assert.match(e.warnungen.join(), /Zu diesem Kommentar fehlt die Rechtsprechungsübersicht/);
+  delete DATEIEN[`${RAW}/content/kommentar/stgb/art-305bis/_index.md`];
+  e = await beitragPruefen({ gesetz: "StGB", artikel: "70", version: sha(ART_070), abschnitt: "Bruttoprinzip", text: `Neu ([BGE 140 IV 57](${BGE_URL})).`, revision: REVISION }, CTX);
+  assert.match(e.hinweise.join(), /verlinkt neue Entscheide\. Die Rechtsprechungsübersicht im selben Beitrag nachführen/);
 });
 
 await pruefe("beitrag_pruefen: unzulässige Inhalte", async () => {
@@ -521,7 +555,7 @@ await pruefe("beitrag_pruefen: unzulässige Inhalte", async () => {
 
 await pruefe("beitrag_pruefen: toter Link und falsches Linkziel", async () => {
   const datei = NEU_071.replace("Text.", `[BGE 999 IV 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-999-IV-1_2030.html) und [BGE 140 IV 57](${BGE_URL}).`);
-  const e = await beitragPruefen({ gesetz: "StGB", artikel: "71", datei, revision: REVISION }, CTX);
+  const e = await beitragPruefen({ gesetz: "StGB", artikel: "71", datei, rechtsprechung: { datei: RS_071 }, revision: REVISION }, CTX);
   assert.match(e.fehler.join(), /Link führt ins Leere \(HTTP 404\)/);
   assert.match(e.warnungen.join(), /Linktext nennt BGE 140 IV 57, der Link führt zu BGE 144 III 519/);
 });
@@ -652,7 +686,7 @@ await pruefe("beitrag_einreichen: Fehler nach dem Branch räumt ihn weg", async 
     return echt(url, init);
   };
   try {
-    const r = await tool("beitrag_einreichen", { gesetz: "StGB", artikel: "71", datei: NEU_071, revision: REVISION }, ENV_EIN);
+    const r = await tool("beitrag_einreichen", { gesetz: "StGB", artikel: "71", datei: NEU_071, rechtsprechung: { datei: RS_071 }, revision: REVISION }, ENV_EIN);
     assert.ok(r.fehler);
     assert.match(r.text, /Einreichen fehlgeschlagen; nichts wurde angelegt/);
     assert.match(geloescht, /\/git\/refs\/heads\/chat\/stgb-art-071-/);
@@ -810,26 +844,43 @@ await pruefe("beitrag_pruefen: Prüfauftrag im Bericht, Protokoll wird geprüft"
   DATEIEN[U1.split("#")[0]] = "<html></html>";
   DATEIEN[U2] = "<html></html>";
   const datei = NEU_071.replace("Text.", BELEGTEXT.replace("## Fluchtgefahr\n\n", ""));
-  let r = await tool("beitrag_pruefen", { gesetz: "StGB", artikel: "71", datei, revision: REVISION });
+  let r = await tool("beitrag_pruefen", { gesetz: "StGB", artikel: "71", datei, rechtsprechung: { datei: RS_071 }, revision: REVISION });
   assert.match(r.text, /^Ergebnis: keine Fehler\./m, "ohne Protokoll beim Prüfen kein Fehler");
   assert.match(r.text, /## Prüfauftrag: 3 Belegstelle\(n\)/);
   assert.match(r.text, /B1 · Zeile \d+ · BGE 146 IV 136 E\. 2\.2\n   https:\/\/entscheidsuche\.ch\/.*#consideration_2\.2\n   Aussage: Massgebend/);
   assert.match(r.text, /Zitate: «konkreter Anhaltspunkte für eine Flucht»/);
   assert.match(r.text, /Entscheide ohne Link: BGE 143 IV 160/);
-  r = await tool("beitrag_pruefen", { gesetz: "StGB", artikel: "71", datei, revision: REVISION, belege: BELEGE });
+  r = await tool("beitrag_pruefen", { gesetz: "StGB", artikel: "71", datei, rechtsprechung: { datei: RS_071 }, revision: REVISION, belege: BELEGE });
   assert.match(r.text, /Belegprotokoll: vollständig und stimmig\./);
   assert.ok(!r.text.includes("Aussage: Massgebend"), "vollständig: Liste nicht wiederholt");
 });
 
 await pruefe("beitrag_einreichen: ohne Protokoll nicht, mit Protokoll als Tabelle im PR", async () => {
   const angelegt = githubStandard();
+  const geschrieben = {};
+  githubApi["PUT /repos/o/r/contents/content/kommentar/stgb/art-071/_index.md"] = (b) => ((geschrieben.kommentar = b), [201, {}]);
+  githubApi["PUT /repos/o/r/contents/content/kommentar/stgb/art-071/rechtsprechung.md"] = (b) => ((geschrieben.rechtsprechung = b), [201, {}]);
   const datei = NEU_071.replace("Text.", BELEGTEXT.replace("## Fluchtgefahr\n\n", ""));
-  let r = await tool("beitrag_einreichen", { gesetz: "StGB", artikel: "71", datei, revision: REVISION }, ENV_EIN);
+  const rs = { datei: RS_071.replace("Noch keine.", `- [BGE 146 IV 136](${U1.split("#")[0]}): Fluchtgefahr nur bei konkreten Anhaltspunkten.`) };
+  let r = await tool("beitrag_einreichen", { gesetz: "StGB", artikel: "71", datei, rechtsprechung: rs, revision: REVISION }, ENV_EIN);
   assert.match(r.text, /^Nicht eingereicht/);
   assert.match(r.text, /Belegprotokoll fehlt \(`belege`\): Der Text verlinkt 3 Entscheid-Stelle\(n\)/);
+  assert.match(r.text, /Belegprotokoll fehlt \(`belege`\): Der Text verlinkt 1 Entscheid-Stelle\(n\)/);
+  assert.match(r.text, /R1 · Zeile \d+ · BGE 146 IV 136/);
   assert.ok(!angelegt.pr, "kein PR ohne Protokoll");
-  r = await tool("beitrag_einreichen", { gesetz: "StGB", artikel: "71", datei, revision: REVISION, belege: BELEGE }, ENV_EIN);
+  r = await tool("beitrag_einreichen", { gesetz: "StGB", artikel: "71", datei, rechtsprechung: rs, revision: REVISION, belege: BELEGE }, ENV_EIN);
+  assert.match(r.text, /^Nicht eingereicht/);
+  assert.match(r.text, /Belegprotokoll unvollständig: Es fehlen R1/);
+  const R1 = { id: "R1", fundstelle: "E. 2.2", traegersatz: TRAEGER, urteil: "traegt" };
+  r = await tool("beitrag_einreichen", { gesetz: "StGB", artikel: "71", datei, rechtsprechung: rs, revision: REVISION, belege: [...BELEGE, R1] }, ENV_EIN);
   assert.match(r.text, /^Eingereicht:/, r.text);
+  assert.match(r.text, /rechtsprechung\.md: 1 im Kommentar verlinkte\(r\) Entscheid\(e\) fehlen in der Rechtsprechungsübersicht/);
+  assert.ok(geschrieben.kommentar && geschrieben.rechtsprechung, "beide Dateien auf dem Branch");
+  assert.equal(geschrieben.kommentar.branch, geschrieben.rechtsprechung.branch);
+  assert.match(Buffer.from(geschrieben.rechtsprechung.content, "base64").toString("utf8"), /by: "Claude \(claude\.ai\)"[\s\S]*BGE 146 IV 136/);
+  assert.match(angelegt.pr.title, /^Chat: Art\. 71 StGB mit Rechtsprechung — neu$/);
+  assert.match(angelegt.pr.body, /\*\*Rechtsprechungsübersicht:\*\* `content\/kommentar\/stgb\/art-071\/rechtsprechung\.md` — neue Datei/);
+  assert.match(angelegt.pr.body, /### Belegprotokoll Rechtsprechungsübersicht \(vom Chat erstellt, ungeprüft\)[\s\S]*\| R1 \|/);
   assert.match(angelegt.pr.body, /### Belegprotokoll \(vom Chat erstellt, ungeprüft\)/);
   assert.match(angelegt.pr.body, /\| B1 \| \[BGE 146 IV 136 E\. 2\.2\]\(https:\/\/entscheidsuche[^)]*\) \| E\. 2\.2 \| trägt \| Massgebend .* \| Es bedarf konkreter Anhaltspunkte/);
   assert.match(angelegt.pr.body, /\| B2 \| .* \| teilweise: Arbeitsstelle nur ein Element\. \|/);

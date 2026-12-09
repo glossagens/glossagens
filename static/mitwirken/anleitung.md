@@ -143,15 +143,38 @@ tags: ["{Kürzel}", "{Stichwort}", "{Stichwort}"]
 
 Den Revisionseintrag setzt der Server (Parameter `revision`).
 
-**Rechtsprechungsübersicht** — eigene Datei (`teil: "rechtsprechung"`, `weight: 99`, Titel
-«Rechtsprechung zu Art. {nr} {Kürzel}») mit Leitentscheiden und weiteren Entscheiden, je mit
-Link, Sachverhalt und Kernaussage — mindestens 10 Entscheide, davon mindestens 5 Leitentscheide (BGE).
-Ein Beitrag ist immer genau eine Datei:
+**Rechtsprechungsübersicht** — zu jedem Kommentar gehört `rechtsprechung.md` (`weight: 99`,
+Titel «Rechtsprechung zu Art. {nr} {Kürzel}») mit Leitentscheiden und weiteren Entscheiden, je
+mit Link, Sachverhalt und Kernaussage — alle im Kommentar zitierten Entscheide, mindestens 10,
+davon mindestens 5 Leitentscheide (BGE). Kommentar und Übersicht gehen **im selben Beitrag**
+ein; die Übersicht gibst du als Parameter `rechtsprechung` mit:
 
-- Zu einem **neuen Kommentar** reichst du nur `_index.md` ein. Die Rechtsprechungsübersicht
-  legt die Redaktion bei der Übernahme aus den Entscheiden an, die du zitiert und belegt hast.
-- Zu einem **bestehenden Kommentar** kannst du die Rechtsprechungsübersicht ergänzen oder
-  neu anlegen, wenn sie fehlt. Ohne Kommentar wird sie nicht angenommen.
+```markdown
+---
+title: "Rechtsprechung zu Art. {nr} {Kürzel}"
+weight: 99
+date: {heute}
+lastmod: {heute}
+description: "Übersicht der Entscheide zu Art. {nr} {Kürzel}"
+tags: ["Rechtsprechung", "{Kürzel}", "{Stichwort}"]
+---
+
+## Leitentscheide
+
+- [BGE … E. …](https://entscheidsuche.ch/docs/…) — Sachverhalt in einem Satz. Kernaussage.
+
+## Weitere Entscheide
+
+- [BGer …](https://entscheidsuche.ch/docs/…) — Sachverhalt. Kernaussage.
+```
+
+- **Neuer Kommentar**: Die Übersicht ist Pflicht — `rechtsprechung: { datei: "…" }`. Ohne sie
+  meldet `beitrag_pruefen` einen Fehler.
+- **Änderung, die Entscheide hinzufügt**: Die Übersicht mitführen — Quelltext mit
+  `kommentar_lesen` (`teil: "rechtsprechung"`, `format: "quelltext"`) lesen, dann
+  `rechtsprechung: { version, abschnitt, text }`. Fehlt die Übersicht zum Kommentar noch,
+  legst du sie mit `rechtsprechung: { datei }` an.
+- Die Übersicht allein (`teil: "rechtsprechung"`) geht nur zu einem bestehenden Kommentar.
 
 ## 5. Prüfen
 
@@ -161,6 +184,8 @@ Ein Beitrag ist immer genau eine Datei:
   Abschnitt) — der empfohlene Weg; Unterabschnitte, die du nicht mitschickst, gelten als
   gelöscht und werden als Fehler gemeldet;
 - für eine neue Datei: `datei` (ganze Datei mit Frontmatter);
+- zu einem Kommentar die Rechtsprechungsübersicht als `rechtsprechung` (siehe oben); sie
+  bekommt denselben Revisionseintrag, und `beitrag_pruefen` meldet ihren Befund gesondert;
 - immer `revision`: `by` (wer, z. B. «Claude (claude.ai) für {Name, falls die Person genannt
   werden will}»), `model` (deine exakte Modell-ID), `note` (was geändert wurde **und wie die
   Belege geprüft wurden**, wahrheitsgemäss, auch was du nicht prüfen konntest).
@@ -172,7 +197,8 @@ Prüfung, dass Linktext und Ziel verschiedene Urteile nennen, ist fast immer das
 
 Glossagens prüft die Belege nicht für dich — das ist deine Arbeit, und sie ist der wichtigste
 Teil des Beitrags. `beitrag_pruefen` gibt einen **Prüfauftrag** aus: jede verlinkte
-Entscheid-Stelle im neuen Text mit Nummer (B1, B2 …), Link, der Aussage, die daran hängt, und
+Entscheid-Stelle im neuen Text mit Nummer (B1, B2 … im Kommentar, R1, R2 … in der
+Rechtsprechungsübersicht), Link, der Aussage, die daran hängt, und
 den wörtlichen Zitaten des Absatzes. Für **jede** Nummer:
 
 1. Den Entscheid mit `fetch_document` (entscheidsuche) öffnen — auch wenn du ihn schon zu
@@ -200,6 +226,9 @@ belege: [
 ]
 ```
 
+Die Stellen der Rechtsprechungsübersicht (R1, R2 …) gehören in **dieselbe** Liste `belege`;
+die Kernaussage dort muss der Entscheid genauso tragen wie eine Aussage im Kommentar.
+
 `beitrag_pruefen` mit `belege` meldet, ob das Protokoll vollständig und stimmig ist.
 Ändert sich der Text danach, ändern sich womöglich auch die Nummern: neu prüfen. Das
 Protokoll erscheint im Pull Request neben dem Text; die Redaktion vergleicht dort
@@ -215,7 +244,7 @@ Prüfauftrag — verlinke jeden Entscheid, den du nennst.
 1. Zeige der Person, was du einreichst: die Änderungen in Kürze, bei kurzen Texten den Text.
 2. Sag ihr, dass der Beitrag als öffentlicher Pull Request auf GitHub erscheint.
 3. Frage ausdrücklich, ob du einreichen sollst. Nur bei Ja: `beitrag_einreichen` mit
-   denselben Angaben wie beim Prüfen **samt `belege`**, optional `beschreibung` für die
+   denselben Angaben wie beim Prüfen **samt `rechtsprechung` und `belege`**, optional `beschreibung` für die
    Redaktion. Ohne vollständiges Belegprotokoll nimmt Glossagens nichts an.
 4. Gib beide Links weiter: den Pull Request und die **Entwurfsansicht**
    (`https://glossagens.ch/entwurf/?pr={Nummer}`). Dort sieht die Person ihren Beitrag mit

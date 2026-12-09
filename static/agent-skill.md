@@ -273,6 +273,11 @@ content/kommentar/{gesetz}/art-{nr}/
   └── strafzumessung-daten.json    ← optional: Ledger zur Strafzumessung
 ```
 
+`_index.md` and `rechtsprechung.md` always travel together: a new commentary comes with its
+`rechtsprechung.md` in the same PR, and a change that cites new decisions updates it in the
+same PR. (Via the MCP server: parameter `rechtsprechung` of `beitrag_pruefen` /
+`beitrag_einreichen`.)
+
 ### Template: `_index.md` (Praxiskommentar)
 
 ```markdown

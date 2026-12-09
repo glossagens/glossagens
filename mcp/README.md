@@ -31,6 +31,15 @@ Fehler mehr kommen.
 
 - **Ziel**: `gesetz` + `artikel` (+ `teil`) oder `thema`. Neue Artikel in einem
   bestehenden Gesetz und neue Themen sind zulässig, neue Gesetze nicht.
+- **Rechtsprechungsübersicht** (`rechtsprechung`, nur mit `teil: "kommentar"`): Kommentar
+  und `rechtsprechung.md` gehen im selben Beitrag ein. Das Objekt nimmt `datei` oder
+  `abschnitt` + `text` (+ `version` bei einer bestehenden Übersicht) und wird wie eine
+  eigene Datei geprüft, mit derselben `revision`. Bei einem **neuen Kommentar** ist es
+  Pflicht (Fehler ohne); fehlt zu einem bestehenden Kommentar die Übersicht, warnt die
+  Prüfung; bringt eine Änderung neue Entscheide, gibt sie einen Hinweis. Im Kommentar
+  verlinkte Entscheide, die in der Übersicht fehlen, sind eine Warnung. Die Übersicht allein
+  (`teil: "rechtsprechung"`) setzt einen bestehenden Kommentar voraus. Beide Prüfungen
+  teilen sich die Grenze von 30 Link-Abrufen.
 - **Abschnitt** (`abschnitt` + `text`, empfohlen): ersetzt denselben Bereich, den
   `kommentar_lesen` mit `abschnitt` liefert. Die Überschrift muss eindeutig passen.
   Fehlen im neuen Text Unterabschnitte, ist das ein Fehler — löschen nur bewusst über `datei`.
@@ -121,13 +130,13 @@ Der Worker schreibt als GitHub App **Glossagens Chat-Einreichung** (App-ID 55125
 Installation 176226314, nur dieses Repo, Rechte: Contents und Pull requests). Ablauf:
 
 1. Dieselbe Prüfung wie `beitrag_pruefen`; mit Fehlern wird nichts angelegt.
-2. Doppelte Einreichung (gleicher Pfad und Inhalt, 7 Tage) → Link auf den bestehenden PR.
+2. Doppelte Einreichung (gleiche Pfade und Inhalte, 7 Tage) → Link auf den bestehenden PR.
 3. Obergrenzen: 10 pro Stunde und 40 pro Tag insgesamt, 5 pro Stunde je IP. Die
    globalen Grenzen sind die eigentlichen: claude.ai ruft Connectors über die Server
    von Anthropic auf, alle Nutzer teilen sich wenige IPs.
-4. `version` gegen den `sha` der Datei auf `main` (GitHub-API, nicht raw).
-5. Branch `chat/{gesetz}-{art}[-teil]-{datum}-{zufall}` ab `main`, ein Commit mit der
-   einen Datei, Draft-PR mit Label `chat-einreichung`. Scheitert ein Schritt, wird der
+4. `version` (bzw. `rechtsprechung.version`) gegen den `sha` der Datei auf `main` (GitHub-API, nicht raw).
+5. Branch `chat/{gesetz}-{art}[-teil]-{datum}-{zufall}` ab `main`, ein Commit je Datei
+   (Kommentar, dann die begleitende `rechtsprechung.md`), Draft-PR mit Label `chat-einreichung`. Scheitert ein Schritt, wird der
    Branch wieder gelöscht.
 6. `pr-build.yml` ergänzt fehlende Wortlaut-Daten (`scripts/wortlaut.py --fehlende`) im
    PR und baut danach.
@@ -142,7 +151,8 @@ Der Server prüft Belege nicht selbst — das wäre bei vielen Volltexten je Bei
 
 1. `beitrag_pruefen` zieht mechanisch jede verlinkte Entscheid-Stelle aus dem neuen bzw.
    geänderten Text (Absätze, Listenpunkte, Tabellenzeilen; gleicher Link im selben Absatz
-   einmal) und gibt sie als **Prüfauftrag** aus: B1, B2 … mit Link, Aussage und den
+   einmal) und gibt sie als **Prüfauftrag** aus: B1, B2 … (in der begleitenden
+   Rechtsprechungsübersicht R1, R2 …, in derselben Liste `belege`) mit Link, Aussage und den
    «…»-Zitaten des Absatzes. Unverlinkte Entscheide (BGE-Nummern, Geschäftsnummern) meldet
    es als Warnung.
 2. Der Chat liest jeden Entscheid und legt je Stelle `fundstelle`, `traegersatz` (wörtlich),
