@@ -1,7 +1,7 @@
 ---
 title: "Natur- und Landschaftsschutz in der Schweiz: Verfassungsordnung, Bundesinventare, Biotopschutz und Verbandsbeschwerde"
 date: 2026-11-02
-lastmod: 2026-11-02
+lastmod: 2026-12-10
 description: "Systematische Darstellung des schweizerischen Natur- und Landschaftsschutzrechts: Kompetenzordnung (Art. 78 BV), Erfüllung von Bundesaufgaben (Art. 2 NHG), Schutz der Bundesinventare (BLN, ISOS nach Art. 5 f. NHG), ENHK-Gutachten, Biotop- und absoluter Moorschutz (Art. 78 Abs. 5 BV), Zielkonflikte mit erneuerbaren Energien und Verbandsbeschwerderecht (Art. 12 NHG)."
 tags: ["Natur- und Heimatschutz", "Landschaftsschutz", "NHG", "BLN", "ISOS", "Moorschutz", "Biotopschutz", "Verbandsbeschwerde", "ENHK", "Bundesaufgabe"]
 typ: institution
@@ -21,6 +21,10 @@ normen:
   - { gesetz: rpg, art: art-017 }
 stichworte: ["Natur- und Landschaftsschutz", "NHG", "Bundesinventare", "BLN", "ISOS", "Moorschutz", "Rothenthurm-Initiative", "ENHK", "Verbandsbeschwerde", "Bundesaufgabe", "Biotopschutz"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Urteil BGer 1C_548/2026 vom 26.11.2026 (Naturschutzgebiet Aaredelta am Bielersee) in Anwendungsfälle der Bundesaufgabe, Rechtsschutz/aufschiebende Wirkung bei Schutzerlassen, Praxishinweise und Leitentscheide eingearbeitet; Link auf /kommentar/nhg/art-012/ ergänzt. Prüfung: entscheidsuche (search_by_case_number) ergab 0 Treffer; Volltext von relevancy.bger.ch geladen und alle Erwägungen am Originaltext verifiziert; Verlinkung via Rückfall-URL mcp.opencaselaw.ch/entscheid/bger_1C_548_2026 ohne Guillemets; pruefen.py ausgeführt."
   - date: 2026-11-02
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -86,6 +90,7 @@ Das Bundesgericht hat die Reichweite der Bundesaufgabe in wegweisenden Leitentsc
 - **Zweitwohnungsbegrenzung (Art. 75b BV)**: Die Kontrolle des verfassungsrechtlichen Zweitwohnungsverbots stellt eine dem Natur- und Landschaftsschutz dienende Bundesaufgabe dar; Bewilligungen können durch Verbände angefochten werden ([BGE 139 II 271 E. 11.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-139-II-271_2013.html#consideration_11.4)).
 - **Solaranlagen auf Dächern im ISOS-Perimeter (Art. 18a Abs. 3 RPG)**: Auch innerhalb der Bauzone liegt bei der Bewilligung von Solaranlagen in geschützten Ortsbildern von nationaler Bedeutung eine Bundesaufgabe vor, da der Bundesgesetzgeber die Voraussetzungen direkt und detailliert geregelt hat: Der Beschluss betrifft «einen Bereich, der in die Zuständigkeit des Bundes fällt und bundesrechtlich geregelt ist» ([BGE 152 II 276 E. 6.](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-276_2026.html#consideration_6.)).
 - **Projektbezogene Sondernutzungspläne**: Legt ein Quartier- oder Gestaltungsplan die baulichen Parameter für ein konkretes Vorhaben verbindlich fest, entfaltet er die Wirkung einer Baubewilligung und unterliegt den Schutzanforderungen des NHG ([BGE 145 II 176](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-145-II-176_2019.html#consideration_4.) E. 4).
+- **Kantonale Schutzbeschlüsse für Biotope von nationaler Bedeutung**: Ein kantonaler Schutzbeschluss (Nutzungsplan bzw. Schutzzone nach Art. 14 und 17 RPG), der auch dem Schutz von Biotopen von nationaler Bedeutung und dem Artenschutz dient, ergeht in Erfüllung einer Bundesaufgabe nach Art. 78 Abs. 2 BV und Art. 2 NHG und unterliegt der Verbandsbeschwerde nach [Art. 12 NHG](/kommentar/nhg/art-012/) ([BGer 1C_548/2026 vom 26.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_548_2026) E. 1 und E. 3.3).
 
 ## Schutzobjekte und Bundesinventare {#schutzobjekte-bundesinventare}
 
@@ -166,7 +171,7 @@ Nach Art. 12 Abs. 1 des Energiegesetzes (EnG) liegt der Bau von Anlagen zur Nutz
 
 ## Rechtsschutz und Verbandsbeschwerderecht {#rechtsschutz-verbandsbeschwerde}
 
-Das ideelle Verbandsbeschwerderecht nach Art. 12 NHG bildet das schärfste Kontrollinstrument zur Durchsetzung des Natur-, Landschafts- und Denkmalschutzes.
+Das ideelle Verbandsbeschwerderecht nach [Art. 12 NHG](/kommentar/nhg/art-012/) bildet das schärfste Kontrollinstrument zur Durchsetzung des Natur-, Landschafts- und Denkmalschutzes.
 
 ### Voraussetzungen der Verbandsbeschwerde {#voraussetzungen-verbandsbeschwerde}
 
@@ -184,6 +189,14 @@ Die Verbände agieren als behördliche *Wächter* des Bundesrechts. Ihr Beschwer
 - **Konzentrierter Rügeumfang**: Verbände können ausschliesslich die Verletzung von Bundesrecht rügen, das dem Schutz von Natur, Landschaft, Umwelt oder Ortsbildern dient, sowie kantonale Ausführungsvorschriften hierzu. Rügen rein kantonaler oder kommunaler Bauvorschriften (wie Gebäudehöhen, Grenzabstände oder Ausnützungsziffern ohne Umweltbezug) sind unzulässig.
 - **Verwirkungs- und Mitwirkungsfristen (Art. 12c NHG)**: Wer Einwendungen nicht bereits im Einspracheverfahren erhoben hat, ist zur Beschwerde nicht mehr zugelassen.
 - **Verbot von Gegenleistungen (Art. 12d NHG)**: Vereinbarungen zwischen Bauherrschaft und Verbänden über finanzielle Leistungen oder Entschädigungen sind absolut unzulässig; Verstösse führen zur Nichtigkeit der Abreden.
+
+### Aufschiebende Wirkung bei Anfechtung von Schutzerlassen {#aufschiebende-wirkung-schutzerlasse}
+
+Ficht eine nach [Art. 12 NHG](/kommentar/nhg/art-012/) beschwerdeberechtigte Organisation einen kantonalen Naturschutzbeschluss an, weil dessen Ausnahmeregelungen hinter den bundesrechtlichen Vorgaben für Biotope von nationaler Bedeutung zurückbleiben, entsteht ein verfahrensrechtliches Dilemma: Der angefochtene Schutzerlass verbessert zwar den bestehenden Schutz, doch hemmt die ordentliche aufschiebende Wirkung des kantonalen Rechtsmittels sein Inkrafttreten bis zum rechtskräftigen Abschluss des Verfahrens. In [BGer 1C_548/2026 vom 26.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_548_2026) (Naturschutzgebiet *Aaredelta am Bielersee*) wies das Bundesgericht die Beschwerde von BirdLife Schweiz gegen die Verweigerung des Entzugs der aufschiebenden Wirkung ab und klärte die verfassungsrechtlichen Schranken:
+
+- **Kein genereller Anspruch auf vorläufige Teilwirksamkeit**: Aus dem Anspruch auf ein faires Verfahren (Art. 29 Abs. 1 BV) und der Rechtsweggarantie (Art. 29a BV) folgt kein unbedingter Anspruch darauf, dass einer Verbandsbeschwerde gegen einen Schutzerlass die aufschiebende Wirkung entzogen wird oder die unangefochtenen Teile vorab in Kraft treten (E. 3.2 f.). Bei einem Schutzbeschluss mit Nutzungsplan- und Schutzzonencharakter nach Art. 14 und 17 RPG ist im Zweifel eine gesamtheitliche Betrachtung geboten: Stehen strittige Ausnahmen – etwa zeitlich befristete Erholungs- und Badezonen – in einem sachlichen Zusammenhang mit den übrigen Schutzbestimmungen, kann diese Abhängigkeit einer Teilrechtskraft oder vorläufigen Teilwirksamkeit entgegenstehen, weil bei deren Aufhebung unter Umständen anderweitige Lockerungen zugunsten der Naherholung zu prüfen wären (E. 3.3).
+- **Kantonale Autonomie beim einstweiligen Rechtsschutz**: Verfassungsrechtlich geboten ist einzig, dass das kantonale Recht den einstweiligen Rechtsschutz zugunsten des Naturschutzes nicht generell ausschliesst, sondern etwa über Abweichungen von der aufschiebenden Wirkung oder vorsorgliche Massnahmen ermöglicht (E. 3.4.1). Ob Rechtsmitteln gegen Schutzmassnahmen von Gesetzes wegen keine aufschiebende Wirkung zukommt (wie nach § 211 Abs. 4 PBG/ZH), liegt in der kantonalen Organisations- und Verfahrensautonomie (E. 3.4.3).
+- **Dringlichkeit, Rechtssicherheit und beförderliche Behandlung**: Hält eine alte Schutzordnung bereits seit Jahrzehnten an, ohne dass um vorläufige Schutzmassnahmen ersucht wurde, spricht dies gegen eine akute Dringlichkeit; zudem darf die Behörde bei einem im Kompromissverfahren erarbeiteten Erlass dem Interesse an Rechtssicherheit und künftiger Vollzugsakzeptanz Gewicht beimessen. Fortbestehende Beeinträchtigungen durch die Erholungsnutzung gebieten jedoch eine beförderliche Behandlung der Hauptsache (E. 3.4.2).
 
 ## Stand der Gesetzgebung {#stand-der-gesetzgebung}
 
@@ -203,11 +216,13 @@ Für die juristische und planerische Praxis im Natur- und Landschaftsschutz gelt
 - **Rechtzeitige Einholung des ENHK-Gutachtens**: Bei Vorhaben mit spürbaren Auswirkungen auf BLN- oder ISOS-Objekte sollte das Gutachten nach Art. 7 Abs. 2 NHG möglichst frühzeitig im Vorverfahren beigezogen werden. Das Übergehen der Gutachtenpflicht stellt einen schweren Verfahrensfehler dar, der vor Bundesgericht zur Aufhebung der Pläne oder Bewilligungen führt.
 - **Keine Einzonungen ohne Kapazitätsnachweis**: Neueinzonungen müssen die strengen Anforderungen von Art. 15 RPG und den kantonalen Richtplanvorgaben erfüllen. Da Umweltverbände Einzonungsentscheide mit Verbandsbeschwerde anfechten können ([BGE 142 II 509 E. 2.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-509_2016.html#consideration_2.7)), müssen Begründung, Bedarfsnachweis und Kompensationsmassnahmen im Planungsbericht lückenlos dokumentiert sein.
 - **UVP und Sondernutzungsplanung koordinieren**: Enthält ein Sondernutzungsplan bereits verbindliche Leitplanken für ein bewilligungspflichtiges Grossprojekt (wie eine Deponie oder eine Industrieanlage), muss die Umweltverträglichkeitsprüfung und die Abklärung des Landschaftsschutzes bereits auf Stufe Nutzungsplan erfolgen ([BGE 150 II 133 E. 5.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-133_2024.html#consideration_5.5)).
+- **Prozessrisiko der aufschiebenden Wirkung bei Schutzerlassen einkalkulieren**: Wer einen kantonalen Naturschutzbeschluss wegen ungenügender Schutzbestimmungen nach [Art. 12 NHG](/kommentar/nhg/art-012/) anficht, muss bei gesamtheitlich zusammenhängenden Nutzungsplänen damit rechnen, dass eine vorzeitige Teilinkraftsetzung oder der Entzug der aufschiebenden Wirkung unterbleibt ([BGer 1C_548/2026 vom 26.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_548_2026) E. 3.3). Drohen während des Verfahrens akute ökologische Beeinträchtigungen, sind gezielte vorsorgliche Massnahmen oder Sofortmassnahmen nach kantonalem Recht frühzeitig und substanziiert zu beantragen (E. 3.4.1 f.).
 
 ## Leitentscheide {#leitentscheide}
 
 | Entscheid | Gegenstand | Kernaussage und Bedeutung |
 |---|---|---|
+| [BGer 1C_548/2026 vom 26.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_548_2026) | Kantonaler Schutzbeschluss *Aaredelta am Bielersee* (Art. 2 und 12 NHG, Art. 29a BV) | Schutzbeschlüsse für Biotope von nationaler Bedeutung erfüllen eine Bundesaufgabe und unterliegen der Verbandsbeschwerde (E. 1). Bei deren Anfechtung wegen zu weitgehender Ausnahmen besteht kein verfassungsrechtlicher Anspruch auf Entzug der aufschiebenden Wirkung oder vorläufige Teilwirksamkeit, wenn angefochtene und unangefochtene Regelungen planerisch zusammenhängen (E. 3.3–3.4; Abweisung). |
 | [BGE 152 II 276](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-276_2026.html#consideration_6.) | Solaranlagen auf Gebäuden im ISOS-Perimeter (Art. 18a Abs. 3 RPG) | Die Bewilligung einer Solaranlage im ISOS-Objekt mit Erhaltungsziel A stellt auch innerhalb der Bauzone eine Bundesaufgabe dar; die kantonale Fachstelle ist zwingend zur Notwendigkeit eines Fachgutachtens anzuhören. |
 | [BGE 150 II 133](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-133_2024.html#consideration_4.1.2) | Kantonale Deponiezone im BLN-Objekt Zugersee (Art. 6 NHG, VBLN) | Die Errichtung einer Deponie im BLN-Gebiet stellt einen schweren Eingriff dar; die Abweichung von der ungeschmälerten Erhaltung erfordert ein gleich- oder höherwertiges Interesse von nationaler Bedeutung. UVP bereits in der Sondernutzungsplanung erforderlich. |
 | [BGE 148 II 36](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-148-II-36_2022.html#consideration_13.5) | Windpark Grenchenberg (Art. 12 EnG, Biodiversitäts- und Artenschutz) | Ziel der Gesamtinteressenabwägung zwischen erneuerbarer Energie und Artenschutz ist eine Optimierung im Einzelfall; Pflicht zum Verzicht auf Standorte nahe bei Wanderfalkenhorsten und Anordnung von Fledermaus-Monitorings. |

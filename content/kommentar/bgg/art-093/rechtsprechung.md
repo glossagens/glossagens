@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 93 BGG"
 weight: 99
 date: 2026-07-09
-lastmod: 2026-12-09
+lastmod: 2026-12-10
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 93 BGG – Vor- und Zwischenentscheide, nicht wieder gutzumachender Nachteil (lit. a), Verfahrensökonomie (lit. b)"
 tags: ["Rechtsprechung", "BGG", "Zwischenentscheid", "nicht wieder gutzumachender Nachteil", "Verfahrensökonomie"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 1C_548/2026 vom 26. November 2026 (Zwischenentscheid über den verweigerten Entzug der aufschiebenden Wirkung einer Verbandsbeschwerde gegen das Naturschutzgebiet «Aaredelta am Bielersee»; Bejahung des nicht wieder gutzumachenden Nachteils nach Art. 93 Abs. 1 lit. a BGG wegen drohender Verzögerung der Umsetzung nationalen Biotop- und Artenschutzes sowie ökologischer Beeinträchtigungen, E. 1; Art. 98 BGG, E. 2). Entscheidsuche-Abfrage ergab total: 0; Volltext direkt über bger.ch (relevancy.bger.ch) abgerufen und Kernaussage sowie Sachverhalt gegen Originaltext geprüft; Rückfall-URL gemäss Teil D.2a gesetzt."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -198,6 +202,12 @@ revisions:
 - **Kernaussage**: Verlangt eine Baubewilligung mittels Nebenbestimmungen die nachträgliche Einreichung und Genehmigung überarbeiteter Brandschutzpläne vor Baufreigabe und verbleibt der Bauherrschaft ein Gestaltungs- sowie der Behörde ein Entscheidungsspielraum, liegt eine aufschiebend bedingt erteilte Baubewilligung und damit ein Zwischenentscheid nach Art. 93 BGG vor (E. 1.3.1 f.). Auch hinsichtlich der separat erteilten nachträglichen Baubewilligung liegt kein selbständig anfechtbarer Teilentscheid nach Art. 91 lit. a BGG vor, wenn die im Erweiterungsverfahren nachzureichenden Brandschutzpläne auch die Decken- und Dachkonstruktion des ersten Vorhabens betreffen und die beiden Vorhaben baulich sowie rechtlich verknüpft sind (E. 1.4.1 f.). Art. 92 BGG ist unanwendbar, wenn die Vorinstanz über die Zuständigkeit nicht in einem selbständigen Zwischenentscheid, sondern zugleich in der Sache entscheidet (E. 1.5). Den Nachbarn erwächst kein nicht wieder gutzumachender Nachteil nach Art. 93 Abs. 1 lit. a BGG, da sie allfällige Rügen gegen die zusammenhängenden früheren Zwischenentscheide nach Art. 93 Abs. 3 BGG mit der Beschwerde gegen den Endentscheid vortragen können und vor rechtskräftiger Genehmigung der nachgereichten Pläne bzw. während des hängigen kantonalen Rekurses gegen die Baufreigabe kein Eingriff in die Bausubstanz droht (E. 1.6.1). Solange der nachgelagerte Entscheid über die Erfüllung der Nebenbestimmungen kantonal angefochten ist, fällt auch ein direkter Weiterzug des früheren Rechtsmittelentscheids an das Bundesgericht ausser Betracht (E. 2).
 - **Einschlägig für**: Abs. 1 (Abgrenzung zu Art. 90, 91 lit. a und 92 BGG / Baurecht mit Brandschutzauflagen), Abs. 1 lit. a und lit. b, Abs. 3
 
+### [BGer 1C_548/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_548_2026)
+- **Thema**: Verweigerter Entzug der aufschiebenden Wirkung bei einer Verbandsbeschwerde gegen einen Naturschutzbeschluss («Aaredelta am Bielersee»); nicht wieder gutzumachender Nachteil bei Verzögerung nationalen Biotopschutzes
+- **Sachverhalt**: Mit Schutzbeschluss vom 18. Mai 2026 stellte die Wirtschafts-, Energie- und Umweltdirektion des Kantons Bern das «Aaredelta am Bielersee» unter kantonalen Schutz, sah dabei aber in den Zonen A (Gebiet im Bielersee) und B1 (Badebereich Hagneck) jeweils vom 1. Juni bis 30. September Ausnahmen von den Schutzbestimmungen vor. Der Schweizer Vogelschutz SVS/BirdLife Schweiz erhob am 26. Juni 2026 Beschwerde beim Verwaltungsgericht des Kantons Bern mit dem Ziel, die Zonen A und B1 streichen und die Schutzbestimmungen anpassen zu lassen, und beantragte insbesondere den Entzug der aufschiebenden Wirkung, damit der Schutzbeschluss bereits während des hängigen Verfahrens umgesetzt werden könne. Mit Verfügung vom 27. August 2026 wies die Instruktionsrichterin das Gesuch um Entzug der aufschiebenden Wirkung ab.
+- **Kernaussage**: Die instruktionsrichterliche Verfügung über den verweigerten Entzug der aufschiebenden Wirkung schliesst das Verfahren nicht ab, betrifft weder die Zuständigkeit noch den Ausstand (Art. 92 BGG) und ist damit ein selbständig eröffneter Zwischenentscheid nach Art. 93 BGG, wobei der Rechtsweg jenem der Hauptsache folgt (hier Verbandsbeschwerde nach Art. 12 NHG i.V.m. Art. 89 Abs. 2 lit. d BGG gegen eine Bundesaufgabe im Biotop- und Artenschutz; E. 1). Ein drohender irreparabler Nachteil nach Art. 93 Abs. 1 lit. a BGG ist zu bejahen, wenn der Beschwerdeführer hinreichend substanziiert geltend macht, der verweigerte Entzug der aufschiebenden Wirkung verzögere die bundesrechtlich gebotene Umsetzung des Schutzes einer Aue, eines Flachmoors und eines Wasser- und Zugvogelreservats je von nationaler Bedeutung um mehrere Monate, wenn nicht Jahre, und die daraus potenziell resultierenden ökologischen Beeinträchtigungen könnten selbst mit einem späteren günstigen Endentscheid nicht vollständig behoben werden (E. 1). In der Sache gilt gemäss Art. 98 BGG die Beschränkung auf Verfassungsrügen (E. 2); vorliegend wies das Bundesgericht die Beschwerde ab, weil die Verweigerung des Entzugs der aufschiebenden Wirkung weder Art. 29 Abs. 1 BV noch Art. 29a BV verletzte (E. 3 und 4).
+- **Einschlägig für**: Abs. 1 (Zwischenentscheid über aufschiebende Wirkung), Abs. 1 lit. a (nicht wieder gutzumachender Nachteil bei Verzögerung nationalen Biotopschutzes / Verbandsbeschwerde), Schnittstelle Art. 98 BGG
+
 ---
 
 ## III. Kantonale Entscheide
@@ -222,4 +232,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 9. Dezember 2026*
+*Letzte Aktualisierung: 10. Dezember 2026*

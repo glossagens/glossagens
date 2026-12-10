@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 EMRK"
 weight: 99
 date: 2026-05-10
-lastmod: 2026-12-07
-description: "Übersicht der massgeblichen Entscheide zu Art. 6 EMRK — faires Verfahren, Unschuldsvermutung, Verteidigungsrechte, Beschleunigungsgebot, Zugang zum Gericht, Konfrontationsrecht, nemo tenetur, Unabhängigkeit, Unparteiischkeit, Öffentlichkeit und mündliche Verhandlung (BGer 2C_477/2025, BGer 5A_640/2026), Beweisverwertungsverbote, Waffengleichheit, Replikrecht, Strafbefehlsverfahren und kantonale Praxisfragen"
-tags: ["Rechtsprechung", "EMRK", "faires Verfahren", "Unschuldsvermutung", "Verteidigungsrechte", "Beschleunigungsgebot", "Waffengleichheit", "Zugang zum Gericht", "Konfrontationsrecht", "nemo tenetur", "Beweisverwertungsverbote", "Replikrecht"]
+lastmod: 2026-12-10
+description: "Übersicht der massgeblichen Entscheide zu Art. 6 EMRK — faires Verfahren, Unschuldsvermutung, Verteidigungsrechte, Beschleunigungsgebot, Zugang zum Gericht, Konfrontationsrecht, Unmittelbarkeitsprinzip (BGer 6B_152/2024), nemo tenetur, Unabhängigkeit, Unparteiischkeit, Öffentlichkeit und mündliche Verhandlung (BGer 2C_477/2025, BGer 5A_640/2026), Beweisverwertungsverbote, Waffengleichheit, Replikrecht, Strafbefehlsverfahren und kantonale Praxisfragen"
+tags: ["Rechtsprechung", "EMRK", "faires Verfahren", "Unschuldsvermutung", "Verteidigungsrechte", "Beschleunigungsgebot", "Waffengleichheit", "Zugang zum Gericht", "Konfrontationsrecht", "Unmittelbarkeitsprinzip", "nemo tenetur", "Beweisverwertungsverbote", "Replikrecht"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_152/2024 vom 19. November 2026 (E. 1.2.3, 1.2.4, 1.3.4) zur Eingrenzung der EGMR-Rechtsprechung (Dan gegen Moldau, Lazu gegen Moldau, Hanu gegen Rumänien) beim Unmittelbarkeitsprinzip nach Art. 6 Ziff. 1 EMRK nach erstinstanzlichem Freispruch. Kernaussage gegen den Originalvolltext auf relevancy.bger.ch geprüft; entscheidsuche.ch lieferte total 0, Link auf opencaselaw."
   - date: 2026-12-07
     by: "Antigravity"
     model: "Antigravity"
@@ -135,6 +139,17 @@ revisions:
 - **[BGE 146 IV 226](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-146-IV-226_2020.html)** — Verwertbarkeit von privaten Dashcam-Aufnahmen im Strafprozess: Von Privaten rechtswidrig erlangte Beweise sind nach Art. 141 Abs. 2 StPO nur verwertbar, wenn sie von den Behörden rechtmässig hätten erlangt werden können und die Verwertung zur Aufklärung einer schweren Straftat unerlässlich ist (E. 2 ff.).
 
 - **[BGE 147 IV 9](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-147-IV-9_2021.html)** — Verwertbarkeit rechtswidrig erlangter Videoaufnahmen bei Landfriedensbruch: Für die Schwere der Tat nach Art. 141 Abs. 2 StPO ist das konkrete Tatgeschehen massgebend; Verwertung privater Aufnahmen bei Gewalttätigkeiten gegen den öffentlichen Frieden zulässig (E. 1.4).
+
+### Unmittelbarkeitsprinzip im Rechtsmittelverfahren
+
+### [BGer 6B_152/2024 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024)
+
+- **Thema**: Unmittelbarkeitsprinzip (Art. 6 Ziff. 1 EMRK) bei Aufhebung eines erstinstanzlichen Freispruchs; Eingrenzung von EGMR *Dan gegen Moldau*, *Lazu gegen Moldau* und *Hanu gegen Rumänien*
+- **Sachverhalt**: Das Bezirksgericht Luzern sprach den Beschuldigten vom Vorwurf der Gewalt und Drohung gegen Behörden und Beamte frei. Auf Berufung der Staatsanwaltschaft verurteilte ihn das Kantonsgericht Luzern zu einer bedingten Geldstrafe von 40 Tagessätzen zu Fr. 160.-- und einer Busse von Fr. 100.--, weil er nach seiner Festnahme gegen das Schienbein bzw. den Unterarm zweier Polizisten getreten hatte. Die beiden Polizisten waren ausschliesslich im Vorverfahren einvernommen worden; weder die erste noch die zweite kantonale Instanz befragte sie persönlich.
+- **Kernaussage**: Das Bundesgericht weist die Beschwerde ab, soweit es darauf eintritt, und grenzt die EGMR-Rechtsprechung (*Dan gegen Moldau*, *Lazu gegen Moldau*, *Hanu gegen Rumänien*) zum Unmittelbarkeitsprinzip aus Art. 6 Ziff. 1 EMRK ein (E. 1.2.4, 1.3.4): In jenen Strassburger Fällen hatte die erste Instanz vor Schranken abgelegte Aussagen der Belastungszeugen als nicht glaubhaft qualifiziert, bevor die Rechtsmittelinstanz ohne erneute Anhörung verurteilte. Verfügte hingegen bereits die erste Instanz über keinen unmittelbaren persönlichen Eindruck der im Vorverfahren einvernommenen Belastungszeugen, begründet die blosse Abweichung der Berufungsinstanz von der erstinstanzlichen Beweiswürdigung allein im Lichte von Art. 6 Ziff. 1 EMRK (und Art. 343 Abs. 3 i.V.m. Art. 405 Abs. 1 StPO) noch keine zwingende Einvernahmepflicht — dies jedenfalls dann nicht, wenn zudem der Zeitablauf seit der Tat ins Gewicht fällt, kein gravierender Tatvorwurf im Raum steht und der Schuldspruch auf mehreren Beweismitteln beruht (neben den Polizeiaussagen auf Polizeirapport, amtsärztlichem Bericht und namentlich dem anpassenden und unglaubhaften Aussageverhalten des Beschuldigten selbst; E. 1.3.4).
+- **Einschlägig für**: Art. 6 Abs. 1 EMRK (faires Verfahren, Unmittelbarkeitsprinzip im Rechtsmittelverfahren), Art. 343 Abs. 3 und Art. 405 Abs. 1 StPO.
+
+---
 
 ### Replikrecht und rechtliches Gehör
 
@@ -719,4 +734,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 07.12.2026*
+*Letzte Aktualisierung: 10.12.2026*

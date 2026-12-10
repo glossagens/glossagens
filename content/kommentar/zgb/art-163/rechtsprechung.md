@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 163 ZGB"
 weight: 99
 date: "2026-06-28"
-lastmod: "2026-08-09"
+lastmod: 2026-12-10
 description: "Rechtsprechungsübersicht zu Art. 163 ZGB – Unterhaltspflicht der Ehegatten: BGE-Entscheide thematisch geordnet"
 tags: ["ZGB", "Ehegattenunterhalt", "Rechtsprechung", "BGE", "Unterhaltspflicht"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_516/2026 vom 18. November 2026 in den Abschnitten B (Hypothetisches Einkommen) und H (Eheschutz und Unterhaltsbemessung). Prüfweg: mcp__entscheidsuche__search_by_case_number ohne Treffer (total: 0), offiziellen französischen Volltext direkt von relevancy.bger.ch geladen und die Aussagen sowie Pinpoints (E. 3.1–3.4, 4.2, 6.1–6.2) gegen den Originaltext geprüft; Verlinkung auf mcp.opencaselaw.ch/entscheid/bger_5A_516_2026; kein audit.py/hugo-Build."
   - date: "2026-08-09"
     by: "Hermes Agent"
     model: "glm-5.1"
@@ -37,6 +41,7 @@ revisions:
 | [BGE 119 II 314](https://mcp.opencaselaw.ch/entscheid/bge_BGE_119_II_314) | 1993-01-01 | Bei freiwilliger Einkommensverminderung kann auf hypothetisches Einkommen abgestellt werden, wenn höhere Erwerbstätigkeit möglich und zumutbar ist. |
 | [BGE 148 III 1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_148_III_1) | 2022-01-01 | Konkrete Einzelfallbeurteilung bei hypothetischem Einkommen erforderlich; allgemeine Arbeitsmarktfähigkeit genügt nicht; Vermittlungschüssen und zeitliche Nähe zur Arbeitsaufnahme massgebend. |
 | [BGE 145 III 441](https://mcp.opencaselaw.ch/entscheid/bge_BGE_145_III_441) | 2019-01-01 | Bei langjähriger Haushaltsführung ohne Erwerbstätigkeit kann vollumfängliche Aufnahme der Erwerbstätigkeit unzumutbar sein; Wiedereingliederung erschwert. |
+| [BGer 5A_516/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_516_2026) | 2026-11-18 | Zweistufenprüfung (Rechtsfrage der Zumutbarkeit, Tatfrage der tatsächlichen Möglichkeit); keine starre Altersgrenze (auch über 55-Jährigen ohne formelle Ausbildung zumutbar); mehrjährige, formal nicht entlöhnte Familienvermögens- und Liegenschaftsverwaltung begründet Berufserfahrung für ein hypothetisches Erwerbseinkommen; Anrechnung eines hypothetischen Vermögensertrags trotz grossem Vermögen des anderen Ehegatten nicht willkürlich (E. 3.1–3.4, 4.2). |
 
 ### C. Existenzminimum und Mankotragung
 
@@ -84,6 +89,7 @@ revisions:
 | [BGE 146 III 1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_146_III_1) | 2020-01-01 | Unterhaltsbemessung im Eheschutzverfahren; Ermessensspielraum des Eheschutzrichters; Willkürkontrolle. |
 | [BGE 134 III 233](https://mcp.opencaselaw.ch/entscheid/bge_BGE_134_III_233) | 2008-01-01 | Keine schematische Unterhaltsbemessung; individuelle Bedürfnisse und Umstände des Einzelfalls massgebend. |
 | [BGE 136 III 281](https://mcp.opencaselaw.ch/entscheid/bge_BGE_136_III_281) | 2010-01-01 | Disparitätengebot: Lebenshaltung beider Ehegatten darf sich nicht in unzumutbarer Weise auseinanderentwickeln. |
+| [BGer 5A_516/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_516_2026) | 2026-11-18 | Art. 163 ZGB bleibt im Eheschutz Grundlage der Unterhaltspflicht; die Lebensprägung der Ehe ist im Eheschutzverfahren nicht relevant, sondern nur beim nachehelichen Unterhalt nach Art. 125 ZGB (E. 3.3); Grundsatz der finanziellen Eigenständigkeit gilt ab Trennung ohne Aussicht auf Wiederaufnahme des Zusammenlebens (E. 3.1); dies a quo richtet sich danach, bis wann der Unterhalt tatsächlich durch den anderen Ehegatten sichergestellt war (E. 6.1–6.2). |
 
 ### I. Prozesskostenvorschuss
 

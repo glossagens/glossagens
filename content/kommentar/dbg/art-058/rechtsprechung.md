@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 58 DBG"
 weight: 99
 date: 2026-09-28
-lastmod: 2026-09-28
-description: "Rechtsprechungsübersicht zu Art. 58 Abs. 1 lit. b DBG – Geschäftsmässig begründeter Aufwand, verdeckte Gewinnausschüttungen, Normentheorie und Beweislast, fingierte Rechnungen, Aufrechnungen."
-tags: ["Rechtsprechung", "DBG", "geschäftsmässig begründeter Aufwand", "verdeckte Gewinnausschüttung", "Normentheorie", "Beweislast", "Aufrechnung"]
+lastmod: 2026-12-10
+description: "Rechtsprechungsübersicht zu Art. 58 Abs. 1 lit. b DBG – Geschäftsmässig begründeter Aufwand, verdeckte Gewinnausschüttungen, Normentheorie und Beweislast, fingierte Rechnungen, Auslandszahlungen an Conduit-Gesellschaften, Aufrechnungen."
+tags: ["Rechtsprechung", "DBG", "geschäftsmässig begründeter Aufwand", "verdeckte Gewinnausschüttung", "Normentheorie", "Beweislast", "Aufrechnung", "Auslandszahlungen", "Conduit-Gesellschaft"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 9C_602/2026 vom 23. November 2026 unter «Weitere Bundesgerichtsentscheide» ergänzt; Link auf entscheidsuche.ch gesucht (total: 0), Rückfalllink auf mcp.opencaselaw.ch gesetzt, Sachverhalt und Kernaussage am italienischen Originaltext (relevancy.bger.ch) verifiziert."
   - date: 2026-09-28
     by: "Glossagens Agent"
     model: "glm-5.2"
@@ -47,6 +51,13 @@ revisions:
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### [BGer 9C_602/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_602_2026) — Auslandszahlungen an funktionslose Durchlaufgesellschaft (E. 4.3, 5.5.2, 6.2.1–6.3, 7.1)
+
+- **Thema**: Geschäftsmässig begründeter Aufwand, Normentheorie (Art. 8 ZGB), fehlender Leistungsnachweis bei ausländischer Conduit-Gesellschaft ohne Personal, erhöhte Beweisstrenge bei Auslandszahlungen, Tax-Ruling-Vorbehalt
+- **Sachverhalt**: Eine Tessiner AG im Materialhandel für Ingenieurbauten in Panama verbuchte 2011–2014 gestützt auf ein «Service Agreement» Ingenieur- und Drittleistungskosten von Fr. 41'832'405.– zugunsten einer US-amerikanischen LLC. Ein Ruling des Tessiner Steueramts vom 11. November 2011 hatte einen solchen Abzug nur unter ausdrücklichem Vorbehalt der nachträglichen Dokumentation und wirtschaftlichen Rechtfertigung in Aussicht gestellt. Die Untersuchung der ESTV-Abteilung Strafsachen und Untersuchungen (DAPI) ergab, dass die US-LLC keine Angestellten beschäftigte, keine Löhne zahlte, nie einen Gewinn erzielte und sämtliche Mittel gestützt auf ein «Referral Agreement» an eine niederländische Gesellschaft weiterleitete, von der sie an zahlreiche Offshore-Gesellschaften mit unbekannten Endempfängern abflossen.
+- **Kernaussage**: Das Bundesgericht bestätigte die Aufrechnung von Fr. 41'832'405.– für die direkte Bundessteuer und die harmonisierten Tessiner Kantonssteuern (Art. 58–59 DBG; Art. 66, 67 Abs. 1, 68 LT/TI). Bestehen trotz buchhalterischer Verbuchung Indizien gegen die geschäftsmässige Begründetheit, obliegt der Nachweis sowohl der Existenz als auch der geschäftsmässigen Begründetheit des Aufwands nach der Normentheorie (Art. 8 ZGB) der steuerpflichtigen Gesellschaft, ohne dass die Steuerbehörden damit die unternehmerische Zweckmässigkeit beurteilen (E. 4.2, 4.3, 6.3). Die Beweislastregeln sind bei umfangreichen Zahlungen an ausländische Gesellschaften mit erhöhter Strenge («un rigore ancora maggiore») anzuwenden (E. 6.2.1 lit. e, 6.3); eine Umqualifizierung in Finanzierungskosten scheidet aus, wenn in den Büchern weder Darlehen noch Zinsen verbucht sind und die Endempfänger unbekannt bleiben (E. 6.2.1 lit. d, 6.2.3). Zudem obliegt das Beweisanerbieten zu steuermindernden Tatsachen im Veranlagungsverfahren trotz Art. 142 Abs. 4 DBG grundsätzlich der steuerpflichtigen Person (E. 5.5.2).
+- **Einschlägig für**: Art. 58 Abs. 1 lit. b DBG — Normentheorie, Auslandszahlungen an Durchlaufgesellschaften, Beweislast und Veranlagungsverfahren
 
 ### BGer 9C_604/2025 vom 28. August 2026 — Fingierte Rechnungen im Bausektor
 
@@ -131,4 +142,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 28. September 2026*
+*Letzte Aktualisierung: 10. Dezember 2026*

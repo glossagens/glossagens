@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 11 StGB"
 weight: 99
 date: 2026-07-24
-lastmod: "2026-08-07"
+lastmod: 2026-12-10
 description: "Übersicht der verifizierten Entscheide zu Art. 11 StGB — unechtes Unterlassungsdelikt, Garantenstellung, Ingerenz, Gleichwertigkeitsklausel"
 tags: ["Rechtsprechung", "StGB", "Unterlassungsdelikt", "Garantenstellung", "Ingerenz"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um Tribunal cantonal VD, CREP 2026/885 vom 16. November 2026 (Ingerenz bei R-BAU offengelassen, Unterbrechung des Kausalzusammenhangs); Volltext via entscheidsuche.ch (VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820) und opencaselaw-MCP (get_decision) geprüft"
   - date: 2026-07-24
     by: "Claude Code"
     model: "claude-sonnet-5"
@@ -99,6 +103,17 @@ revisions:
 
 ---
 
+## Kantonale Entscheide
+
+### [Tribunal cantonal VD, CREP 2026/885 v. 16.11.2026](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820.pdf), E. 2.2.2–2.2.3, 2.4
+- **Thema**: Fahrlässige Tötung durch Unterlassen (Nichtanhandnahme); Ingerenz bei Pannenstreifenreaktivierung (R-BAU); Unterbrechung des adäquaten Kausalzusammenhangs
+- **Sachverhalt**: Ein Lenker befuhr abends den zu diesem Zeitpunkt für den Verkehr geschlossenen Pannenstreifen einer mit temporärer Pannenstreifenreaktivierung (R-BAU) ausgestatteten Autobahn mit über 100 km/h, weil die Signalbildschirme dunkel waren (kein rotes Kreuz), obwohl ein Überkopfportal 800 m zuvor mittels Signal «Fahrstreifenanordnung» (SSV 4.77) und Distanztafel auf die Schliessung hinwies. Als er zum Spurwechsel nach hinten blickte, übersah er ein mit Warnblinkern stillstehendes weisses Pannenfahrzeug und prallte ungebremst mit rund 101 km/h in dieses, wobei D.________ verstarb. Der Vater von D.________ erstattete Strafanzeige gegen den Direktor des ASTRA und den Kommandanten der Waadtländer Gendarmerie wegen fahrlässiger Tötung durch Unterlassen (Art. 117 i.V.m. Art. 11 StGB), weil sie das aus seiner Sicht irreführende R-BAU-System trotz bekannter Risiken unverändert weiterbetrieben hätten.
+- **Kernaussage**: Die Chambre des recours pénale bestätigte die Nichtanhandnahmeverfügung (Art. 310 Abs. 1 lit. a StPO). Zwar schloss sie nicht aus, dass die Koexistenz zweier Signalisierungsmodi für die Schliessung des Pannenstreifens (rotes Leuchtkreuz einerseits, dunkle Signalbildschirme andererseits) Automobilisten irreführen könnte, und hielt fest, dass die Frage, ob dieses System einen gefährlichen Zustand im Sinne von Art. 11 Abs. 2 lit. d StGB schafft, der zusätzliche Sicherheitsmassnahmen geböte, an sich Untersuchungsmassnahmen erfordert hätte (E. 2.4). Sowohl diese Frage als auch die Garantenstellung der angezeigten Behördenvertreter nach Art. 11 StGB liess das Gericht jedoch ausdrücklich offen, weil die Kumulation schwerer Pflichtverletzungen des Lenkers — mangelnde Aufmerksamkeit und fehlende Fahrzeugbeherrschung, ungebremste Kollision mit einem auf dem Pannenstreifen zu erwartenden, beleuchteten Hindernis — allfällige Systemmängel und behördliche Unterlassungen in den Hintergrund drängte und den Kausalzusammenhang unterbrach (E. 2.2.3, 2.4).
+- **Einschlägig für**: Art. 11 Abs. 2 lit. d StGB (Ingerenz; Offenlassen bei Unterbrechung des adäquaten Kausalzusammenhangs durch grobes Drittverschulden)
+- **Verifiziert via**: entscheidsuche.ch (VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820) und opencaselaw-MCP (get_decision)
+
+---
+
 ## Verwandte Entscheide (Fahrlässigkeit / Vorsatz bei Unterlassung)
 
 ### [BGE 143 IV 361](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_IV_361), E. 4.9–4.11
@@ -111,4 +126,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-07-24*
+*Letzte Aktualisierung: 2026-12-10*

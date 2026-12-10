@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 5 BV"
 weight: 99
 date: 2026-05-24
-lastmod: "2026-10-23"
+lastmod: 2026-12-10
 description: "Übersicht der Entscheide zu Art. 5 BV — Legalitätsprinzip, Verhältnismässigkeit, Treu und Glauben, Völkerrecht"
 tags: ["Rechtsprechung", "BV", "Legalitätsprinzip", "Verhältnismässigkeit", "Treu und Glauben", "Völkerrecht"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 2C_726/2025 vom 8. Oktober 2026 unter Abs. 3 aufgenommen (prozessualer Vertrauensschutz bei unangefochtenem Rückweisungsentscheid im zweiten Rechtsgang). Prüfweg: mcp__entscheidsuche__search_by_case_number ergab total: 0; offiziellen Volltext direkt ab bger.ch (08.10.2026_2C_726/2025, ISO-8859-1) abgerufen und Kernaussage sowie Sachverhalt gegen Bst. A.d, B.a, B.d und E. 4.2, 4.3, 4.7.1–4.7.4 verifiziert; Rückfall-Link auf mcp.opencaselaw.ch/entscheid/bger_2C_726_2025."
   - date: 2026-10-23
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -207,6 +211,18 @@ Jeder Block nennt die Kernaussage in der Fassung, in der sie gegen den Entscheid
 **Bedeutung**: Zeigt die Wirkung von Abs. 3 gegenüber Privaten im Strafverfahren; zum Anspruch auf einen Verteidiger bei den ersten polizeilichen Einvernahmen.
 
 - **Link**: [BGE 138 I 97, E. 4.1.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-138-I-97_2012.html#consideration_4.1.5)
+
+---
+
+#### BGer 2C_726/2025 (8. Oktober 2026) — Prozessualer Vertrauensschutz bei unangefochtenem Rückweisungsentscheid
+
+**Sachverhalt**: Im Streit um die Bewertung einer Dissertation an der Universität St. Gallen hob der Universitätsrat im ersten Rechtsgang die Benotung auf und wies die Sache mit unangefochtenem Rückweisungsentscheid an die Rekurskommission zurück, weil Hinweise auf eine Befangenheit des Referenten ein unabhängiges Drittgutachten erforderten. Im mehrjährigen zweiten Rechtsgang wurden zwei Drittgutachten eingeholt; vor dem schliesslich angerufenen Verwaltungsgericht des Kantons St. Gallen stellte keine Partei die Befangenheit mehr infrage. Das Verwaltungsgericht überprüfte den Rückweisungsentscheid dennoch ohne Parteiantrag von Amtes wegen, verneinte eine Befangenheit, liess die Drittgutachten unberücksichtigt und bestätigte die ursprüngliche Note (4.75).
+
+**Kernaussage**: Der Vertrauensschutz nach Art. 5 Abs. 3 BV gilt auch in prozessualer Hinsicht als Teil der durch Art. 29 Abs. 1 BV geschützten Verfahrensfairness. Die Anordnungen eines unangefochten gebliebenen Rückweisungsentscheids binden im zweiten Rechtsgang nicht nur die untergeordnete Instanz, sondern auch die Rechtsmittelinstanz und ein übergeordnetes Gericht. Überprüft die Rechtsmittelinstanz einen solchen rechtskräftigen Rückweisungsentscheid ohne gesetzliche Grundlage und ohne Parteiantrag von Amtes wegen und hebt ihn faktisch auf, indem sie ihm die Rechtswirkung versagt, liegt darin ein schwerwiegender Verstoss gegen die Verfahrensfairness und den prozessualen Vertrauensschutz (Verletzung von Art. 29 Abs. 1 BV und Art. 5 Abs. 3 BV). Die fehlende vorgängige Anhörung zu dieser überraschenden Rechtsauffassung verletzt zudem Art. 29 Abs. 2 BV, hätte aber am Verstoss gegen Art. 29 Abs. 1 und Art. 5 Abs. 3 BV nichts geändert.
+
+**Bedeutung**: Klärender Entscheid zur Bindungswirkung von Rückweisungsentscheiden über Instanzenwechsel hinweg und zum Schutz der Parteien vor einem amtswegigen Wiederaufrollen rechtskräftig erledigter Verfahrensfragen im zweiten Rechtsgang.
+
+- **Link**: [BGer 2C_726/2025 vom 8. Oktober 2026, E. 4.2, E. 4.3 und E. 4.7.1–4.7.4](https://mcp.opencaselaw.ch/entscheid/bger_2C_726_2025)
 
 ---
 

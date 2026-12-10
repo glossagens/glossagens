@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 113 StPO"
 weight: 99
 date: "2026-07-04"
-lastmod: "2026-07-04"
+lastmod: 2026-12-10
 description: "Übersicht der Entscheide zu Art. 113 StPO: Selbstbelastungsfreiheit und Stellung der beschuldigten Person."
 tags: ["Rechtsprechung", "nemo tenetur", "Selbstbelastungsfreiheit", "Aussageverweigerung"]
+revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_508/2026 vom 20. November 2026 (E. 3.4.2) unter den nicht publizierten Bundesgerichtsentscheiden. Prüfweg: entscheidsuche.ch ohne Treffer (total: 0), offizieller Volltext direkt ab bger.ch (relevancy.bger.ch) abgerufen und Sachverhalt sowie Kernaussage wörtlich gegen E. 3.3–3.4 geprüft."
 ---
 
 ## Bundesgerichtsentscheide (BGE)
@@ -36,6 +41,12 @@ tags: ["Rechtsprechung", "nemo tenetur", "Selbstbelastungsfreiheit", "Aussagever
 
 ## Bundesgerichtsentscheide (nicht publiziert)
 
+### [BGer 6B_508/2026 vom 20. November 2026, E. 3.4.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_508_2026)
+- **Thema**: Nemo tenetur, Verbot der Beweislastumkehr, hypothetisches Einkommen (Art. 217 Abs. 1 StGB)
+- **Sachverhalt**: Dem seit 2012 arbeitslosen, lediglich von einer Pensionskassenrente lebenden Beschwerdeführer war im Zivilverfahren ein hypothetisches Einkommen angerechnet worden, weil er keine Arztzeugnisse oder Stellenbewerbungen eingereicht hatte. Die Vorinstanz verurteilte ihn wegen Vernachlässigung von Unterhaltspflichten (Art. 217 Abs. 1 StGB) und hielt ihm unter anderem vor, für die behauptete Arbeitsunfähigkeit fehlten Belege.
+- **Kernaussage**: Im Strafverfahren darf das Schweigen der beschuldigten Person wegen des Grundsatzes «nemo tenetur» (Art. 113 Abs. 1 StPO) nicht als Schuldindiz gewertet werden, und aufgrund der Unschuldsvermutung (Art. 10 StPO) obliegt der Schuldbeweis der Anklagebehörde. Der beschuldigten Person darf strafrechtlich nicht vorgehalten werden, sie habe ihre behauptete Arbeitsunfähigkeit nicht oder nur ungenügend belegt, und ein im Zivilverfahren angerechnetes hypothetisches Einkommen begründet keinen Nachweis faktischer Leistungsfähigkeit; vielmehr muss das Strafgericht Gesundheitszustand und Erwerbsmöglichkeiten von Amtes wegen abklären. Legt die beschuldigte Person ihre finanziellen Verhältnisse und gesundheitlichen Probleme im Strafverfahren hinreichend dar, greift auch die Ausnahme der erklärungsbedürftigen Konstellation nicht.
+- **Einschlägig für**: Abs. 1 und 2
+
 ### [BGer 6B 1018/2021 vom 24. August 2022, E. 1.3.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_1018_2021#e-1-3-2)
 - **Thema**: Erklärungsbedürftige Konstellationen, Beweiswürdigung
 - **Kernaussage**: Art. 113 StPO verleiht keine über den konventionsrechtlichen Minimalstandard hinausgehende Garantie. Ruft die Beweislage nach einer Erklärung (Halterschaft bei Geschwindigkeitsüberschreitung), darf das Ausbleiben einer plausiblen Erklärung in die Beweiswürdigung einbezogen werden.
@@ -43,4 +54,4 @@ tags: ["Rechtsprechung", "nemo tenetur", "Selbstbelastungsfreiheit", "Aussagever
 
 ---
 
-*Letzte Aktualisierung: 4.7.2026*
+*Letzte Aktualisierung: 10.12.2026*

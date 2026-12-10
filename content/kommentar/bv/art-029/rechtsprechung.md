@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 29 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-08
-description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025), Wiedererwägungsanspruch sowie unentgeltliche Rechtspflege und Rechtsverbeiständung (BGer 2C_423/2026)."
+lastmod: 2026-12-10
+description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025, BGer 2C_726/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025) und Rückweisungsentscheid (BGer 2C_726/2025), Wiedererwägungs- und Neubeurteilungsanspruch (BGer 2C_333/2026, 2C_524/2024) sowie unentgeltliche Rechtspflege und Rechtsverbeiständung (BGer 2C_423/2026)."
 tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "überspitzter Formalismus", "Wiedererwägung", "unentgeltliche Rechtspflege", "unentgeltliche Verbeiständung", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme der am 10.12.2026 publizierten Entscheide in Abschnitt II (Weitere Entscheide): (1) BGer 2C_726/2025 vom 8. Oktober 2026 (Bindungswirkung eines unangefochtenen Rückweisungsentscheids auch für die Rechtsmittelinstanz im zweiten Rechtsgang; Verletzung von Art. 29 Abs. 1 BV, Art. 5 Abs. 3 BV und Art. 29 Abs. 2 BV); (2) BGer 2C_333/2026, 2C_524/2024 vom 23. September 2026 (kein Neubeurteilungsanspruch nach Art. 29 Abs. 1 BV bei neuem Aufenthaltsgesuch nach rechtskräftigem Bewilligungswiderruf ohne Ausreise und ohne wesentliche Änderung der Umstände). entscheidsuche.ch ohne Treffer (total: 0), Volltexte direkt via relevancy.bger.ch geladen (/tmp/bger_2C_726_2025.txt und /tmp/bger_2C_524_2024.txt), Rückfall-URLs via swiss-caselaw__get_decision geprüft (bger_2C_726_2025 bzw. bger_2C_524_2024 gemäss Rubrum 2C_333/2026, 2C_524/2024); Kernaussagen, Sachverhalte, Dispositiv und Pinpoints gegen die deutschen Originalvolltexte geprüft."
   - date: 2026-12-08
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -286,6 +290,22 @@ revisions:
 
 ---
 
+#### [BGer 2C_726/2025 vom 8. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_726_2025)
+- **Thema**: Bindungswirkung unangefochtener Rückweisungsentscheide auch für die Rechtsmittelinstanz im zweiten Rechtsgang (HSG-Dissertationsbenotung); formelle Rechtsverweigerung, prozessualer Vertrauensschutz und Überraschungsverbot
+- **Kernaussage**: Das Verbot der formellen Rechtsverweigerung nach Art. 29 Abs. 1 BV schützt die willkürfreie Anwendung des Verfahrensrechts und ist verletzt, wenn verbindliche Erwägungen eines unangefochten gebliebenen Rückweisungsentscheids missachtet werden; diese Bindungswirkung gilt im zweiten Rechtsgang nicht nur für die untere Instanz, sondern auch für die erneut befasste Rechtsmittelinstanz (E. 4.2). Hebt ein kantonales Verwaltungsgericht (das nach einer geänderten universitätsinternen Rechtspflegeordnung erstmals befasst ist) im zweiten Rechtsgang ohne kantonale Rechtsgrundlage und ohne Parteiantrag von Amtes wegen einen unangefochten gebliebenen Rückweisungsentscheid des Universitätsrates zur Befangenheit eines Dissertationsreferenten auf und lässt die gestützt darauf eingeholten Drittgutachten unberücksichtigt, überschreitet es den Streitgegenstand und verletzt das Verbot der formellen Rechtsverweigerung (Art. 29 Abs. 1 BV) sowie den prozessualen Vertrauensschutz (Art. 5 Abs. 3 BV) (E. 4.7.1–4.7.3). Indem es dem Beschwerdeführer zudem keine Gelegenheit gab, sich zu dieser überraschenden Rechtsauffassung zu äussern, und sich nicht mit dessen früher erfolgreich vorgetragenen Argumenten auseinandersetzte, verletzte es zugleich das rechtliche Gehör (Art. 29 Abs. 2 BV; Überraschungsverbot und Begründungspflicht) (E. 4.4, E. 4.7.4). Als formelle Mängel führen diese Verletzungen unabhängig von der materiellen Begründetheit zur Gutheissung der Beschwerde in öffentlich-rechtlichen Angelegenheiten (zulässig trotz Art. 83 lit. t BGG wegen verfahrensrechtlicher Rügen, E. 1.3.1 f.) und Rückweisung an die Vorinstanz (E. 4.1, E. 4.8, E. 5.1; Dispositiv Ziff. 1).
+- **Einschlägig für**: Art. 29 Abs. 1 BV; Art. 29 Abs. 2 BV; Art. 5 Abs. 3 BV; formelle Rechtsverweigerung; Rückweisungsentscheid; Bindungswirkung im zweiten Rechtsgang; prozessualer Vertrauensschutz; Überraschungsverbot; Dissertationsbewertung
+- **Relevante Erwägungen**: E. 1.3.1 f., E. 4.1–4.4, E. 4.7.1–4.8 und E. 5.1
+
+---
+
+#### [BGer 2C_333/2026, 2C_524/2024 vom 23. September 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_524_2024)
+- **Thema**: Anspruch auf Neubeurteilung (Wiedererwägung) nach Art. 29 Abs. 1 BV bei neuem ausländerrechtlichen Aufenthaltsgesuch nach rechtskräftigem Bewilligungswiderruf ohne Ausreise
+- **Kernaussage**: Wurde eine ausländerrechtliche Bewilligung wegen Straffälligkeit rechtskräftig widerrufen, besteht grundsätzlich erst dann eine Pflicht zum Eintreten auf ein neues Bewilligungsgesuch, wenn den in der Schweiz anwesenheitsberechtigten Angehörigen die Pflege des Familienlebens im Heimatstaat unzumutbar ist und sich der Betroffene während in der Regel fünf Jahren seit dem Widerruf im Ausland klaglos bewährt hat (E. 4.1). Hat die betroffene Person die Schweiz nicht verlassen, besteht aus Art. 29 Abs. 1 BV bloss ausnahmsweise ein Anspruch auf Neubeurteilung, falls sich die entscheiderheblichen Umstände seit dem damaligen kantonal letztinstanzlichen Entscheid wesentlich geändert haben, sodass ein günstigeres Ergebnis ernstlich in Betracht fällt; neuen Sachumständen, die allein darauf beruhen, dass einer rechtskräftigen Wegweisung nicht Folge geleistet wurde, kommt dabei lediglich reduziertes Gewicht zu (E. 4.1; gilt auch im Anwendungsbereich des FZA, E. 4.3). Verbleibt ein wegen 14 strafrechtlicher Verurteilungen rechtskräftig weggewiesener deutscher Staatsangehöriger nach dem bundesgerichtlichen Widerrufsurteil in der Schweiz und stellt sechs Wochen später ein neues Gesuch um Aufenthaltsbewilligung EU/EFTA, begründen weder das seitherige Wohlverhalten (einschliesslich Schuldensanierung, Strafregisterlöschung und Wiedererlangung des Führerausweises rund viereinhalb Jahre nach dem kantonalen Erstentscheid) noch die Intensivierung der familiären Integration (Niederlassungsbewilligung der Ehefrau, Einbürgerung des Sohns) noch eine ohne Nachweis fehlender Behandlungsmöglichkeiten im Heimatstaat geltend gemachte Augenerkrankung (fortgeschrittenes Irismelanom) eine wesentliche Änderung (E. 5.1–5.4). Bestätigung des Nichteintretens und Abweisung der Beschwerde im Verfahren 2C_333/2026; Abschreibung des den prozeduralen Aufenthalt betreffenden Verfahrens 2C_524/2024 als gegenstandslos (E. 2.6, E. 5.5; Dispositiv Ziff. 2 f.).
+- **Einschlägig für**: Art. 29 Abs. 1 BV; Wiedererwägung; Neubeurteilungsanspruch; Ausländerrecht; Bewilligungswiderruf wegen Straffälligkeit; FZA; reduziertes Gewicht bei Verbleib ohne Ausreise; Nichteintreten
+- **Relevante Erwägungen**: E. 2.3, E. 2.6, E. 4.1–4.3 und E. 5.1–5.5
+
+---
+
 #### [BVGer A-3785/2025 vom 30. September 2026](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-3785-2025_2026-09-30.pdf)
 - **Thema**: Rechtliches Gehör und Überraschungsverbot vor fristloser Kündigung im öffentlich-rechtlichen Dienstverhältnis
 - **Kernaussage**: Der verfassungsrechtliche Anspruch auf rechtliches Gehör nach Art. 29 Abs. 2 BV i.V.m. Art. 30 Abs. 1 VwVG verlangt, dass dem Angestellten vor dem Erlass einer fristlosen Kündigung die konkreten Vorwürfe eröffnet werden und ihm Gelegenheit geboten wird, sich dazu zu äussern. Eine fristlose Auflösung des öffentlich-rechtlichen Arbeitsverhältnisses ohne vorgängige Anhörung stellt eine schwerwiegende Verletzung des Gehörsanspruchs dar.
@@ -305,4 +325,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 8. Dezember 2026*
+*Letzte Aktualisierung: 10. Dezember 2026*

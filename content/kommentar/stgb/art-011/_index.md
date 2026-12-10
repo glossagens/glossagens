@@ -2,10 +2,14 @@
 title: "Art. 11 — Begehung durch Unterlassen"
 weight: 11
 date: 2026-07-24
-lastmod: 2026-10-15
+lastmod: 2026-12-10
 description: "Kommentar zu Art. 11 StGB — unechtes Unterlassungsdelikt, Garantenstellung aus Gesetz, Vertrag, Gefahrengemeinschaft und Ingerenz, Gleichwertigkeitsklausel, fakultative Strafmilderung"
 tags: ["StGB", "Unterlassungsdelikt", "Garantenstellung", "Ingerenz", "Allgemeiner Teil"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von Tribunal cantonal VD, CREP 2026/885 vom 16. November 2026 (Ingerenz nach Art. 11 Abs. 2 lit. d StGB bei R-BAU offengelassen, Unterbrechung des adäquaten Kausalzusammenhangs durch grobe Lenkerfahrlässigkeit); Volltext via entscheidsuche.ch (VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820) und opencaselaw-MCP (get_decision) geprüft"
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -74,6 +78,8 @@ revisions:
 
 **16** **Abgrenzung zu Eventualvorsatz.** Wer nach der Schaffung einer Gefahr im Sinne von Abs. 2 lit. d passiv bleibt, begeht dadurch eine Fahrlässigkeit im Sinne von Art. 12 Abs. 3 StGB, sofern sein Nichthandeln nicht aus einer Hinnahme der vorhersehbaren Konsequenzen der vorangehenden Handlung (dann: Eventualvorsatz), sondern aus einer Unaufmerksamkeit oder einem vorwerfbaren Mangel an Anstrengung resultiert (BGE 134 IV 255, E. 4.2.3; → [Art. 12 N 88](../../art-012/)).
 
+**16a** **Ingerenz und Unterbrechung des Kausalzusammenhangs bei behördlicher Verkehrsinfrastruktur.** Wird Behördenvertretern (hier: Direktor des Bundesamts für Strassen ASTRA und Kommandant der Waadtländer Gendarmerie) eine fahrlässige Tötung durch Unterlassen (Art. 117 i.V.m. Art. 11 Abs. 2 lit. d StGB) wegen Schaffung oder Aufrechterhaltung eines gefährlichen Zustands im Zusammenhang mit der temporären Pannenstreifenreaktivierung (R-BAU) vorgeworfen, kann sowohl die Frage, ob eine uneinheitliche Signalisierung (Nebeneinander von rotem Leuchtkreuz und dunklen Bildschirmen bei geschlossenem Pannenstreifen) einen gefährlichen Zustand begründet, als auch die Garantenstellung der Verantwortlichen offengelassen werden, wenn eine Kumulation grober Pflichtverletzungen des Unfalllenkers den adäquaten Kausalzusammenhang unterbricht ([Tribunal cantonal VD, CREP 2026/885 v. 16.11.2026](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820.pdf), E. 2.4). Ein solches Zurücktreten allfälliger behördlicher Unterlassungen bejahte die Chambre des recours pénale dort, wo die Schliessung des Pannenstreifens 800 m zuvor durch das Signal «Fahrstreifenanordnung» (Art. 59 Abs. 1 SSV; Signal 4.77) sichtbar angekündigt war und der Lenker den Blick für den Spurwechsel nach hinten wandte und ohne Brems- oder Ausweichmanöver mit rund 101 km/h in ein mit Warnblinkern stillstehendes Pannenfahrzeug prallte ([Tribunal cantonal VD, CREP 2026/885 v. 16.11.2026](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820.pdf), E. 2.4; zu den Kausalitätsanforderungen beim Unterlassungsdelikt E. 2.2.3).
+
 ### III. Absatz 3 — Gleichwertigkeitsklausel
 
 **17** **Doppelfilter.** Neben der Garantenstellung verlangt Abs. 3 zusätzlich, dass dem Täter nach den Umständen der Tat derselbe Vorwurf gemacht werden kann wie bei aktivem Tun. Bezogen auf den Betrugstatbestand bedeutet dies: Ein Betrug durch Unterlassen setzt eine gesteigerte Verantwortlichkeit **und zugleich** voraus, dass das Unterlassen dem Tun gleichwertig ist (BGE 140 IV 11, E. 2.4.2; BGer, 6B_760/2024 v. 24.6.2026, E. 4.3.4).
@@ -90,7 +96,7 @@ revisions:
 
 **21** **Geldwäscherei (Art. 305bis StGB).** Ein Finanzintermediär kann sich der Geldwäscherei durch Unterlassen schuldig machen: Seit Inkrafttreten des GwG befinden sich Finanzintermediäre in einer besonderen Rechtsstellung, die sie unter anderem verpflichtet, den wirtschaftlichen Hintergrund und Zweck einer Geschäftsbeziehung abzuklären und verdächtige Transaktionen zu melden; diese gesetzlichen Pflichten begründen eine Garantenstellung (BGE 136 IV 188, E. 6.2, 6.2.2).
 
-**22** **Fahrlässige Tötung und Körperverletzung (Art. 117, 125 StGB).** Ein für die Lawinensicherheit auf einer Baustelle Verantwortlicher, dem diese Aufgabe in einem Notfallkonzept übertragen wurde, ist Garant gegenüber den auf dem Areal tätigen Drittfirmen, auch ohne förmlichen Vertrag mit diesen, sofern er die Stellung faktisch übernommen hat (BGE 141 IV 249, E. 1.4.1 f.). Ein Arzt, der eine Erstanamnese durchführt und die Patientin erfolglos zur Nachreichung fehlender Krankenunterlagen auffordert, ist nicht darüber hinaus verpflichtet, die Unterlagen selbst aktiv zu beschaffen; die Sorgfaltspflicht findet hier ihre Grenze (BGE 148 IV 39, E. 2.4.2, 2.8).
+**22** **Fahrlässige Tötung und Körperverletzung (Art. 117, 125 StGB).** Ein für die Lawinensicherheit auf einer Baustelle Verantwortlicher, dem diese Aufgabe in einem Notfallkonzept übertragen wurde, ist Garant gegenüber den auf dem Areal tätigen Drittfirmen, auch ohne förmlichen Vertrag mit diesen, sofern er die Stellung faktisch übernommen hat (BGE 141 IV 249, E. 1.4.1 f.). Ein Arzt, der eine Erstanamnese durchführt und die Patientin erfolglos zur Nachreichung fehlender Krankenunterlagen auffordert, ist nicht darüber hinaus verpflichtet, die Unterlagen selbst aktiv zu beschaffen; die Sorgfaltspflicht findet hier ihre Grenze (BGE 148 IV 39, E. 2.4.2, 2.8). Bei einer Strafanzeige wegen fahrlässiger Tötung durch Unterlassen gegen Behördenverantwortliche im Strassenverkehr (temporäre Pannenstreifenreaktivierung R-BAU) liess das Waadtländer Kantonsgericht die Garantenstellung aus Ingerenz offen, weil grobe Aufmerksamkeits- und Beherrschungspflichtverletzungen des Unfalllenkers den Kausalzusammenhang unterbrachen ([Tribunal cantonal VD, CREP 2026/885 v. 16.11.2026](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820.pdf), E. 2.4; vgl. oben N 16a).
 
 **23** **Verkehrs- und Gefährdungsdelikte.** Wer eine Gefahrenquelle im öffentlichen Verkehr geschaffen hat (hier: eine im Fluss belassene Spundwand nach Bauarbeiten), muss diese beseitigen lassen; unterlässt er dies pflichtwidrig, haftet er für die fahrlässige Störung des öffentlichen Verkehrs (Art. 237 Ziff. 2 StGB) durch Unterlassen (BGE 134 IV 255).
 
@@ -120,4 +126,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-07-24 — Neuanlage anlässlich BGer 6B_760/2024 (bger-update KW29-30)*
+*Letzte Aktualisierung: 2026-12-10 — Ergänzung um Tribunal cantonal VD, CREP 2026/885 vom 16. November 2026 (bger-update)*

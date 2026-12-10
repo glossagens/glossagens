@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 176 ZGB"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-11-17
+lastmod: 2026-12-10
 description: "Übersicht der Rechtsprechung zu Art. 176 ZGB (Eheschutz/Getrenntleben): Leitentscheide zu Unterhaltsbemessung, hypothetischem Einkommen, Schulstufenmodell, Erwerbsobliegenheit, Konkubinat, Mankotragung, Wohnungs- und Hausratzuteilung (inkl. Begriff der Familienwohnung), Gütertrennung sowie Kinderbelangen und alternierender Obhut, mit kantonalen Entscheiden zu Hausrat, Auszugsfrist und Verfahrensfragen."
 tags: ["Rechtsprechung", "ZGB", "Eheschutz", "Getrenntleben", "Unterhalt", "Schulstufenmodell", "Wohnungszuteilung", "Familienwohnung", "Hausrat", "Gütertrennung", "Obhut", "alternierende Obhut"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 5A_516/2026 vom 18.11.2026 (veröffentlicht am 10.12.2026, unter II. Weitere Bundesgerichtsentscheide): Eigenverantwortung im Eheschutz (Art. 176 Abs. 1 Ziff. 1 i.V.m. Art. 163 ZGB), Unbeachtlichkeit der Lebensprägung im Eheschutz, Zweistufenprüfung beim hypothetischen Einkommen aus erwerbsähnlicher Vermögensverwaltung, Anrechnung von Vermögens- und Mietertrag sowie dies a quo bei späterem Auszug. Prüfweg: mcp__entscheidsuche__search_by_case_number (total: 0), offiziellen französischen Volltext ab relevancy.bger.ch via curl (ISO-8859-1) abgerufen und E. 1–7 am Originaltext geprüft; Link auf mcp.opencaselaw.ch/entscheid/bger_5A_516_2026; kein audit.py/hugo-Build/Commit."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -152,6 +156,15 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 5A_516/2026 vom 18. November 2026 — Eigenverantwortung im Eheschutz, keine «Lebensprägung», hypothetisches Einkommen aus Vermögensverwaltung, Vermögensertrag und dies a quo](https://mcp.opencaselaw.ch/entscheid/bger_5A_516_2026)
+- **Thema**: Eheschutzunterhalt (Art. 176 Abs. 1 Ziff. 1 i.V.m. Art. 163 ZGB); Grundsatz der wirtschaftlichen Eigenverantwortung; Unbeachtlichkeit der Lebensprägung im Eheschutz; Zweistufenprüfung bei hypothetischem Einkommen; Vermögens- und Mietertrag; *dies a quo*; Rügeprinzip (Art. 98, Art. 106 Abs. 2 BGG)
+- **Kernaussage**: Auch im Eheschutz bleibt Art. 163 ZGB die Grundlage der Unterhaltspflicht, doch greift bereits ab der Trennung der Grundsatz der wirtschaftlichen Eigenverantwortung (*principe de l'indépendance financière*), wenn keine vernünftige Aussicht auf Wiederaufnahme des Zusammenlebens mehr besteht; ein Ehegatte hat nur Anspruch auf Unterhalt, soweit er trotz zumutbarer Anstrengungen nicht selbst für seinen gebührenden Unterhalt aufkommen kann (E. 3.1). Auf die Lebensprägung der Ehe (*l'influence du mariage sur les conditions de vie des époux*) kann sich ein Ehegatte im Eheschutz nicht berufen, da diese Frage nur beim nachehelichen Unterhalt nach Art. 125 ZGB relevant ist (E. 3.3). Bei der Anrechnung eines hypothetischen Einkommens sind Zumutbarkeit (Rechtsfrage) und tatsächliche Möglichkeit (Tatfrage) zweistufig zu prüfen (E. 3.1). Hat ein Ehemann (53 bzw. 56 Jahre alt, ohne Berufsdiplom, ohne bezahlte Stelle seit Ende 2010 wegen Pauschalbesteuerung) während der Ehe faktisch ein 100%-Family-Office für das Familien- und Immobilienvermögen geführt, durfte ihm gestützt auf die SECO-Statistik nach einer Übergangsfrist bis 31. Dezember 2026 ein hypothetisches Einkommen von Fr. 5'065 netto/Mt. angerechnet werden; es gibt keine starre Altersgrenze über 55 Jahren (E. 3.2–3.4). Die Eigenverantwortung umfasst zudem zumutbare Erträge des eigenen beweglichen Vermögens (Fr. 1'200/Mt.) und einen hypothetischen Mietertrag (Fr. 600/Mt.), selbst bei grossem Vermögen der Gegenseite (E. 4.2, 5). Der *dies a quo* des Unterhalts durfte auf den Monat nach dem Auszug aus der ehelichen Wohnung festgesetzt werden, da der Unterhalt bis dahin faktisch noch sichergestellt blieb (E. 6.1–6.2).
+- **E. 3.3** (wörtlich): «Il est en outre mal fondé de sa part d'invoquer l'influence du mariage sur les conditions de vie des époux au stade des mesures protectrices, dans la mesure où cette question n'est pertinente que dans le cadre de l'entretien post-divorce (arrêts 5A_631/2024, 5A_643/2024 précité consid. 4.3; 5A_144/2023 du 26 mai 2023 consid. 5.2 et la référence).»
+- **Hinweis**: Link über opencaselaw als Rückfallebene, da entscheidsuche.ch den am 10.12.2026 veröffentlichten Entscheid noch nicht führt; Volltext und Erwägungen am französischen Originaltext ab `relevancy.bger.ch` geprüft.
+- **Einschlägig für**: Abs. 1 Ziff. 1 (Art. 163 ZGB); Verfahren (Art. 98, Art. 106 Abs. 2 BGG)
+
+---
 
 ### [BGer 5A_254/2026 — Erwerbsobliegenheit und strikte Begründungspflicht bei Abweichung vom Schulstufenmodell](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.09.2026_5A_254/2026)
 - **Thema**: Eheschutzunterhalt (Art. 176 Abs. 1 Ziff. 1 ZGB); Anrechnung eines hypothetischen Einkommens; Schulstufenmodell; Begründungspflicht (Art. 29 Abs. 2 BV); alternierende Obhut
@@ -479,4 +492,4 @@ Die Kommentierung zu Art. 176 ZGB weist drei echte Divergenzen auf, die in der �
 
 ---
 
-*Letzte Aktualisierung: 17. November 2026. Bestand vom 24. September 2026 sowie seither ergänzte Entscheide (inkl. BGer 5A_621/2025) im Volltext geprüft; Linkziel für BGer 5A_621/2025 über opencaselaw als Rückfallebene.*
+*Letzte Aktualisierung: 10. Dezember 2026. Bestand vom 24. September 2026 sowie seither ergänzte Entscheide (inkl. BGer 5A_516/2026) im Volltext geprüft; Linkziel für BGer 5A_516/2026 und BGer 5A_621/2025 über opencaselaw als Rückfallebene.*

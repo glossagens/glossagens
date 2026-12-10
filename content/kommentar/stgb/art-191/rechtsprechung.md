@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 191 StGB"
 weight: 99
 date: 2026-06-02
-lastmod: 2026-12-07
-description: "Übersicht der Entscheide zu Art. 191 StGB — Schändung, Widerstandsunfähigkeit, Urteilsunfähigkeit, Missbrauch"
+lastmod: 2026-12-10
+description: "Übersicht der Entscheide zu Art. 191 StGB — Schändung, Widerstandsunfähigkeit, Urteilsunfähigkeit, Missbrauch, untauglicher Versuch"
 tags: ["Rechtsprechung", "StGB", "Schändung", "Sexualstrafrecht"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_394/2026 vom 16. November 2026 (E. 1.1–1.4, 2.1.3–2.3): untauglicher Versuch der Schändung (Art. 191 aStGB i.V.m. Art. 22 Abs. 1 StGB) bei vorgetäuschtem Schlaf der wach gebliebenen Geschädigten; Klarstellung zu «harmlos»/«inoffensif» trotz tatsächlicher Rechtsgutsverletzung; Abgrenzung zum alten Sexualstrafrecht ohne Nötigung; Eventualvorsatz. Sachverhalt und Kernaussage gegen den französischen Originalvolltext (bger.ch) geprüft (total: 0 bei entscheidsuche); Rückfall-URL opencaselaw."
   - date: 2026-12-07
     by: "Antigravity Agent"
     model: "Antigravity"
@@ -120,4 +124,18 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 7. Dezember 2026*
+### BGer 6B_394/2026 vom 16. November 2026
+- **Thema**: Untauglicher Versuch der Schändung (Art. 191 aStGB i.V.m. Art. 22 Abs. 1 StGB); vorgetäuschter Schlaf einer wach gebliebenen Geschädigten; «Harmlosigkeit» (*inoffensif*) trotz tatsächlicher Rechtsgutsverletzung; Eventualvorsatz
+- **Besetzung**: I. strafrechtliche Abteilung, Fünferbesetzung (Muschietti [Präsident], von Felten, Wohlhauser, Guidon, Glassey)
+- **Sachverhalt**: Am Abend des 28. August 2021 begab sich die damals minderjährige Geschädigte in die Wohnung des Beschwerdeführers, eines langjährigen Freundes («Seelenbruder»). Nachdem beide einige Gläser Alkohol konsumiert hatten — ohne dass ihre Bewusstseins- oder Willensfähigkeit beeinträchtigt war —, legte sich die Geschädigte gegen 02:30 Uhr auf eine Matratze am Boden im Zimmer des Beschwerdeführers. Dieser kam fünf bis zehn Minuten später hinzu, legte sich ins eigene Bett und fragte sie nach kurzem Moment zweimal leise, ob sie schlafe. Weil sie schläfrig war und kein Gespräch beginnen wollte, antwortete sie nicht und täuschte Schlaf vor. Der Beschwerdeführer masturbierte daraufhin nach entsprechender Ankündigung neben ihr auf seinem Bett und legte sich anschliessend hinter sie auf ihre Matratze, während die verängstigte und unter Schock stehende Geschädigte weiterhin Schlaf simulierte und unbeweglich sowie mit geschlossenen Augen liegen blieb («gelähmt» durch die Situation). Der Beschwerdeführer streichelte ihre Knöchel und Oberschenkel, drang mit einem, dann zwei Fingern vaginal in sie ein und vollzog schliesslich während mehrerer Minuten den vaginalen Beischlaf. Das Genfer Tribunal correctionnel (Urteil vom 26. August 2025) verurteilte ihn wegen untauglichen Versuchs der Schändung (Art. 22 i.V.m. Art. 191 aStGB) zu einer bedingten Freiheitsstrafe von zwei Jahren (Probezeit: drei Jahre) und zu einer Genugtuung von Fr. 7'000.– nebst Zins zu 5 % ab 29. August 2021; die Chambre pénale d'appel et de révision der Cour de justice des Kantons Genf wies seine Berufung am 24. April 2026 ab.
+- **Kernaussage**:
+  - Für Taten vor dem 1. Juli 2024 (vorliegend August 2021) ist gemäss Art. 2 Abs. 1 und 2 StGB weiterhin Art. 191 aStGB anwendbar (E. 1.1).
+  - Täuscht die tatsächlich wach gebliebene geschädigte Person Schlaf vor, fehlt objektiv das Tatbestandsmerkmal der Urteils- oder Widerstandsunfähigkeit im Sinne von Art. 191 aStGB, weshalb das Delikt von vornherein nicht vollendet werden kann. Glaubt der Täter im Zeitpunkt der Ausführungshandlungen (Masturbation neben dem Opfer, Streicheln im Genitalbereich, digitale und vaginale Penetration) jedoch, das Opfer schlafe, oder schliesst er diese Möglichkeit zumindest nicht aus (Eventualvorsatz), liegt ein umgekehrter Tatbestandsirrtum zuungunsten des Täters vor, der den Tatbestand des untauglichen Versuchs der Schändung nach Art. 191 aStGB i.V.m. Art. 22 Abs. 1 StGB erfüllt (E. 1.2.2, 1.4).
+  - Das in der Rechtsprechung zur Charakterisierung des untauglichen Versuchs verwendete Merkmal, wonach das Verhalten «harmlos» (*inoffensif*) sei (vgl. BGE 140 IV 150 E. 3.5; BGE 124 IV 97 E. 2a), stellt keine selbständige Tatbestandsvoraussetzung des untauglichen Versuchs nach Art. 22 Abs. 1 Var. 3 StGB dar, sondern ist lediglich die notwendige Folge der Unmöglichkeit, mindestens ein objektives Tatbestandsmerkmal des versuchten Delikts zu verwirklichen (E. 1.4). Dass die sexuelle Integrität der Geschädigten tatsächlich verletzt wurde (nicht einvernehmliche sexuelle Handlungen), schliesst die Strafbarkeit wegen untauglichen Versuchs nicht aus; ebenso wenig umgeht diese Verurteilung die gesetzgeberische Entscheidung, vor dem 1. Juli 2024 Vergewaltigung ohne Nötigung nicht unter Strafe zu stellen (E. 1.3.3, 1.4).
+  - Was der Täter wusste, in Betracht zog, wollte oder in Kauf nahm, ist als innere Tatsache (*faits «internes»*) eine vom Bundesgericht nur auf Willkür prüfbare Tatfrage (E. 2.1.3). Für den Eventualvorsatz genügt es, dass der Täter das Opfer im Zeitpunkt der ersten sexuellen Handlung für schlafend hielt (E. 2.2); weder ein vorheriger nüchterner Zustand der Geschädigten noch der Zeitabstand von rund zehn Minuten nach dem Zubettgehen, eine enge Freundschaft, das Fehlen früherer Gewalt oder das Ausbleiben physischen Zwangs machen die Annahme eventualvorsätzlichen Ausnützens willkürlich (E. 2.2, 2.3).
+- **Einschlägig für**: Untauglicher Versuch (Art. 22 Abs. 1 StGB); vorgetäuschter Schlaf; fehlendes objektives Tatbestandsmerkmal trotz Rechtsgutsverletzung («harmlos» / *inoffensif*); Eventualvorsatz bei inneren Tatsachen; Übergangsrecht Art. 191 aStGB / Sexualstrafrechtsrevision 2024
+- **Fundstelle**: [BGer 6B_394/2026 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_394_2026)
+
+---
+
+*Letzte Aktualisierung: 10. Dezember 2026*

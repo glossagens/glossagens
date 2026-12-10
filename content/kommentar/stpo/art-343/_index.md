@@ -2,10 +2,14 @@
 title: "Art. 343 StPO — Beweisabnahme"
 weight: 343
 date: "2026-07-17"
-lastmod: 2026-10-15
+lastmod: 2026-12-10
 description: "Praxiskommentar zu Art. 343 StPO: Gerichtliche Beweisabnahme, beschränktes Unmittelbarkeitsprinzip, neue und unvollständige Beweise (Abs. 1), zwingende Wiederholung mangelhafter Vorverfahrensbeweise nach BGE 150 IV 345 (Abs. 2), Notwendigkeit der unmittelbaren Kenntnis bei Aussage-gegen-Aussage-Konstellationen (Abs. 3) sowie die Schranken der Rückweisung an die Staatsanwaltschaft (BGE 141 IV 39)."
 tags: ["StPO", "Beweisabnahme", "Unmittelbarkeitsprinzip", "Hauptverhandlung", "Aussage gegen Aussage", "Beweiswürdigung", "Teilnahmerechte", "Berufungsverfahren"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 6B_152/2024 vom 19. November 2026 (Grenzen des Unmittelbarkeitsprinzips im Berufungsverfahren nach erstinstanzlichem Freispruch gemäss Art. 343 Abs. 3 i.V.m. Art. 389 Abs. 3 StPO und Art. 6 Ziff. 1 EMRK). Prüfweg: entscheidsuche.ch ergab 0 Treffer; Volltextabruf direkt von bger.ch (relevancy.bger.ch) und Verifikation aller Aussagen an E. 1.2.3, E. 1.2.4 und E. 1.3.4."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -110,7 +114,7 @@ Das Bundesgericht hat die Voraussetzungen für diese Notwendigkeit in ständiger
 1. **Einfluss auf den Verfahrensausgang**: Die unmittelbare Kenntnis ist notwendig, wenn sie den Ausgang des Verfahrens beeinflussen kann.
 2. **Entscheidende Bedeutung des Eindrucks**: Dies trifft zu, wenn die Beweiskraft in entscheidender Weise vom Eindruck abhängt, der bei der Präsentation des Beweismittels entsteht.
 3. **«Wie sie es sagt» statt «Was sie sagt»**: Allein der Inhalt einer Aussage rechtfertigt keine Wiederholung. Massgebend ist, ob das Urteil in entscheidender Weise vom **Aussageverhalten** (Gestik, Mimik, Spontaneität, nonverbale Kommunikation) abhängt.
-4. **Einziges direktes Beweismittel**: Dies ist namentlich der Fall, wenn keine objektiven Sachbeweise vorliegen und eine klassische **«Aussage gegen Aussage»-Situation** (Vier-Augen-Delikt) gegeben ist.
+4. **Einziges direktes Beweismittel**: Dies ist namentlich der Fall, wenn keine objektiven Sachbeweise vorliegen und eine klassische **«Aussage gegen Aussage»-Situation** (Vier-Augen-Delikt) gegeben ist. Bei solchen Konstellationen ist eine unmittelbare Beweisabnahme zwecks Abklärung der Glaubwürdigkeit bzw. Glaubhaftigkeit insbesondere dann geboten, wenn den belastenden Aussagen grundlegende Bedeutung zukommt, es um schwere Vorwürfe geht und die belastenden Aussagen zudem Widersprüche und Ungereimtheiten aufweisen ([BGer 6B_152/2024 vom 19. November 2026, E. 1.2.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024)).
 
 #### 2. Zweiseitige Grenzkasuistik: Angewandt vs. Verworfen
 
@@ -127,6 +131,7 @@ Das Bundesgericht hat die Voraussetzungen für diese Notwendigkeit in ständiger
 * **Gegenüberstellung zweier Opfer im selben Verfahren ([BGer 6B_318/2015 vom 28. Oktober 2015](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-318-2015_2015-10-28.html))**: In einem Schwyzer Strafverfahren wegen Sexualdelikten gegenüber zwei Frauen wies das Kantonsgericht die Beweisanträge auf Befragung beider Frauen ab. Das Bundesgericht differenzierte präzise:
   - *Opfer A*: War bereits an der erstinstanzlichen Hauptverhandlung gerichtlich befragt worden. Da das Kantonsgericht nicht von den erstinstanzlichen Sachverhaltsfeststellungen abwich, war eine nochmalige Einvernahme nicht notwendig (**Verzicht geschützt**, [E. 1.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-318-2015_2015-10-28.html)).
   - *Opfer B*: Wollte die Anzeige zurückziehen und war noch nie gerichtlich einvernommen worden. Hier war die Abweisung bundesrechtswidrig (**Verletzung von Art. 343 Abs. 3 StPO bejaht**, [E. 1.5](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-318-2015_2015-10-28.html)).
+* **Tätlicher Angriff auf Polizeibeamte nach Festnahme in Luzern ([BGer 6B_152/2024 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024))**: Nach seiner Festnahme soll der angetrunkene Beschuldigte im Hauptgebäude der Luzerner Polizei bzw. bei einer zwangsweisen Leibesvisitation zwei Polizisten absichtlich gegen das Schienbein und den Unterarm getreten haben. Das Bezirksgericht sprach ihn vom Vorwurf der Gewalt und Drohung gegen Behörden und Beamte frei; auf Berufung der Staatsanwaltschaft verurteilte ihn das Kantonsgericht Luzern zu einer bedingten Geldstrafe von 40 Tagessätzen zu Fr. 160.-- und einer Busse von Fr. 100.--, ohne die beiden im Vorverfahren einvernommenen Polizisten selbst zu befragen. Das Bundesgericht schützte den Verzicht: Das Kantonsgericht stützte sich nicht bloss auf die Zeugenaussagen der Polizisten, sondern zusätzlich auf den Polizeirapport, einen amtsärztlichen Bericht sowie entscheidend auf das sich schrittweise anpassende, unglaubhafte Aussageverhalten des Beschuldigten selbst (der den Körperkontakt einräumte und lediglich die Absicht bestritt). Zudem handelte es sich nicht um einen gravierenden Tatvorwurf ([E. 1.3.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024)).
 
 #### 3. Vergleichstabelle zur Grenzkasuistik von Art. 343 Abs. 3 StPO
 
@@ -139,6 +144,7 @@ Das Bundesgericht hat die Voraussetzungen für diese Notwendigkeit in ständiger
 | **Sexualdelikte Schwyz (Opfer A)** | [BGer 6B_318/2015](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-318-2015_2015-10-28.html) | Opfer bereits vor Bezirksgericht ausführlich gerichtlich befragt; Berufungsgericht bestätigt Beweiswürdigung | Grundsatz der einmaligen Unmittelbarkeit greift; Zweitbefragung vor Obergericht entbehrlich | **Notwendigkeit verneint** (Bestätigt) |
 | **Zigaretten-Hehlerei Bern** | [BGer 6B_17/2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-17-2026_2026-08-04.html) | Ankauf von Diebesgut; Belastung durch zwei Auskunftspersonen gestützt auf objektive Beute und Kioskbeschreibung | Keine reine Aussage-gegen-Aussage-Lage; kein neuer Erkenntnisgewinn zu erwarten; Antrag unterlassen | **Notwendigkeit verneint** (Bestätigt) |
 | **Winterthurer Jugend-Sexualdelikte** | [BGer 6B_558/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-558-2025_2026-04-07.html) | Mehrfache Übergriffe; Opfer im Vorverfahren mehrfach audiovisuell mit Fachbegleitung einvernommen | Videoaufzeichnungen vermitteln vollen Eindruck von Mimik und Aussageverhalten; erneute Befragung unnötig | **Notwendigkeit verneint** (Bestätigt) |
+| **Tätlicher Angriff auf Polizisten Luzern** | [BGer 6B_152/2024](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024) | Vorwurf vorsätzlicher Tritte nach Festnahme; 1. Instanz spricht frei, 2. Instanz verurteilt gestützt auf Polizeiaussagen, Rapport, Arztbericht und Aussagen des Beschuldigten | Keine reine «Aussage gegen Aussage»-Lage; kein gravierender Vorwurf; keine Instanz hatte unmittelbaren Zeugeneindruck | **Notwendigkeit verneint** (Bestätigt) |
 
 > **Leitsatz.** Bei Vier-Augen-Delikten («Aussage gegen Aussage») ohne entscheidende Sachbeweise ist die unmittelbare gerichtliche Einvernahme des Hauptbelastungszeugen gemäss Art. 343 Abs. 3 StPO für die Urteilsfällung zwingend notwendig, sofern sich bisher noch kein urteilendes Gericht einen persönlichen Eindruck von dessen Aussageverhalten verschaffen konnte.
 
@@ -171,9 +177,14 @@ Das Berufungsverfahren beruht gemäss Art. 389 Abs. 1 StPO auf den Beweisen des 
 Das Berufungsgericht muss Beweise in Anwendung von Art. 389 Abs. 2 und 3 i.V.m. Art. 343 StPO dennoch unmittelbar abnehmen, wenn:
 1. Beweisvorschriften verletzt wurden, die Erhebungen unvollständig waren oder die Akten unzuverlässig erscheinen (Art. 389 Abs. 2 lit. a–c StPO);
 2. eine unmittelbare Beweisabnahme vor erster Instanz pflichtwidrig unterblieben ist ([BGer 6B_318/2015 E. 1.5](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-318-2015_2015-10-28.html));
-3. das Berufungsgericht von den erstinstanzlichen Sachverhaltsfeststellungen oder der Beurteilung der persönlichen Glaubwürdigkeit **zuungunsten des Beschuldigten abweichen will** (z.B. Verurteilung nach erstinstanzlichem Freispruch; [BGE 140 IV 196 E. 4.4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-196_2014.html#consideration_4.4.1)).
+3. das Berufungsgericht von den erstinstanzlichen Sachverhaltsfeststellungen oder der Beurteilung der persönlichen Glaubwürdigkeit **zuungunsten des Beschuldigten abweichen will** (z.B. Verurteilung nach erstinstanzlichem Freispruch; [BGE 140 IV 196 E. 4.4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-196_2014.html#consideration_4.4.1); zu den Grenzen bei fehlender erstinstanzlicher Zeugenanhörung siehe Ziff. 3).
 
-#### 3. Die persönliche Befragung der beschuldigten Person (BGE 143 IV 288)
+#### 3. Grenzen bei Umkehr eines erstinstanzlichen Freispruchs (BGer 6B_152/2024 und Art. 6 Ziff. 1 EMRK)
+Das Unmittelbarkeitsprinzip fliesst nach der Rechtsprechung des EGMR auch aus dem Anspruch auf ein faires Verfahren gemäss Art. 6 Ziff. 1 EMRK. Insbesondere darf ein zweitinstanzliches Gericht nach einem erstinstanzlichen Freispruch grundsätzlich nicht ohne erneute Befragung des Hauptbelastungszeugen zu einem Schuldspruch gelangen, wenn das erstinstanzliche Gericht dessen Aussagen nach einer persönlichen Anhörung vor Schranken als nicht glaubhaft qualifiziert hat ([BGer 6B_152/2024 vom 19. November 2026, E. 1.2.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024)).
+
+In **BGer 6B_152/2024** hat das Bundesgericht diese Pflicht jedoch klar begrenzt: Wurden die Belastungszeugen (hier zwei Polizeibeamte) ausschliesslich im Vorverfahren einvernommen und verfügte **keine der kantonalen Instanzen** über einen unmittelbaren persönlichen Eindruck von ihnen, begründet die blosse Abweichung von der erstinstanzlichen Beweiswürdigung (Verurteilung nach Freispruch) auch im Lichte von Art. 6 Ziff. 1 EMRK keine zwingende Pflicht des Berufungsgerichts zur Zeugenbefragung. Dies gilt jedenfalls dann, wenn ein erheblicher Zeitablauf zwischen Tat und Berufungsverhandlung vorliegt, kein gravierender Tatvorwurf im Raum steht und sich der Schuldspruch nicht allein auf die Zeugenaussagen, sondern auf mehrere Beweismittel stützt — einschliesslich des eigenen, sich anpassenden Aussageverhaltens der beschuldigten Person ([BGer 6B_152/2024 vom 19. November 2026, E. 1.3.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024)).
+
+#### 4. Die persönliche Befragung der beschuldigten Person (BGE 143 IV 288)
 Unabhängig von Art. 389 StPO ordnet Art. 405 Abs. 1 StPO die sinngemässe Anwendung der Regeln über die erstinstanzliche Hauptverhandlung an. Daraus folgt die Geltung von Art. 341 Abs. 3 StPO:
 
 > «Art. 341 Abs. 3 StPO findet grundsätzlich auch im mündlichen Berufungsverfahren Anwendung. Art. 389 StPO führt auch dann nicht zu einem Verzicht auf Befragung der beschuldigten Person in der Berufungsverhandlung, wenn diese im erstinstanzlichen Verfahren zur Sache und Person befragt wurde.»
@@ -232,6 +243,7 @@ Das Obergericht des Kantons Zürich stellte mit Beschluss vom 19. Oktober 2022 k
 2. **Keine Verwirkung im Rechtsmittelverfahren:** Wurde ein Beweisantrag von der ersten Instanz abgewiesen, muss er in der Berufungserklärung und an der Berufungsverhandlung zwingend erneuert werden. Wird der Antrag im Rechtsmittelverfahren nicht ausdrücklich gestellt, gilt die Rüge vor Bundesgericht als verwirkt ([BGer 6B_17/2026 E. 2.3.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-17-2026_2026-08-04.html)).
 3. **Verwertungsverbot nach Wiederholung einfordern:** Wurde eine Einvernahme nach Art. 343 Abs. 2 StPO vor Gericht wiederholt, weil im Vorverfahren Art. 147 Abs. 1 StPO verletzt worden war, ist strikt darauf zu achten, dass das Gericht ausschliesslich das vor Schranken Deponierte verwertet. Jeder Vorhalt aus den früheren, unverwertbaren Einvernahmen ist unzulässig ([BGE 150 IV 345 E. 1.6.7.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-150-IV-345_2024.html#consideration_1.6.7.4)).
 4. **Auf mündlicher Berufungsverhandlung beharren:** Bei bestrittenem Sachverhalt darf das Berufungsverfahren nicht ins schriftliche Verfahren überführt werden; die beschuldigte Person hat Anspruch auf persönliche Befragung zur Sache vor Schranken ([BGE 143 IV 288 E. 1.4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-288_2017.html#consideration_1.4.2); [BGer 6B_1189/2018 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1189-2018_2019-09-12.html)).
+5. **Grenzen der Zeugenunmittelbarkeit bei Umkehr eines Freispruchs kennen:** Hat bereits die erste Instanz die Belastungszeugen nicht persönlich angehört, begründet die Abweichung der Berufungsinstanz vom Freispruch allein weder nach Art. 343 Abs. 3 StPO noch nach Art. 6 Ziff. 1 EMRK zwingend eine Pflicht zur Zeugeneinvernahme, sofern sich der Schuldspruch auf weitere Beweismittel abstützt und kein gravierender Tatvorwurf vorliegt ([BGer 6B_152/2024 E. 1.3.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024)).
 
 **Für die Privatklägerschaft:**
 

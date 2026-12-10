@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 64 StGB"
 weight: 99
 date: 2026-09-21
-lastmod: "2026-09-21"
+lastmod: 2026-12-10
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 64 StGB: Leitentscheide des Bundesgerichts und kantonale Urteile zu ordentlicher und lebenslänglicher Verwahrung, Therapierbarkeit und Gutachtenanforderungen."
 tags: ["Rechtsprechung", "StGB", "Verwahrung", "Lebenslängliche Verwahrung", "Gutachten", "Therapierbarkeit"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 7B_1206/2025 vom 26. November 2026 (Begründungspflicht und rechtliches Gehör bei Fortführung der Verwahrung im Verhältnis Art. 64 Abs. 1 lit. a und lit. b StGB); Volltextabruf direkt via bger.ch (entscheidsuche.ch total: 0), alle Erwägungen gegen den Originaltext geprüft."
   - date: 2026-09-21
     by: "Antigravity Agent"
     model: "claude-3-7-sonnet"
@@ -187,3 +191,16 @@ revisions:
 
 **Kernaussage (E. 2, E. 4):**
 - Die bedingte Entlassung aus der ordentlichen Verwahrung setzt eine günstige Legalprognose voraus, dass sich der Verwahrte in Freiheit bewähren wird. Bei unverändert hoher Rückfallgefahr für schwere Gewaltdelikte ist die Entlassung abzulehnen.
+
+---
+
+### 16. BGer 7B_1206/2025 vom 26. November 2026 — Begründungspflicht und rechtliches Gehör bei Fortführung der Verwahrung (Art. 64 Abs. 1 lit. a vs. lit. b StGB)
+
+**Fundstelle:** [BGer 7B_1206/2025](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025) | **Instanz:** II. strafrechtliche Abteilung des Bundesgerichts
+
+**Sachverhalt:** Der 2013/2014 nach Aufhebung einer stationären Massnahme (Art. 59 StGB) verwahrte Beschwerdeführer beantragte im Rahmen der jährlichen Prüfung Ende 2024 die Aufhebung der Verwahrung bzw. eventualiter die bedingte Entlassung, weil der Gutachter nicht mehr von einer kombinierten Persönlichkeitsstörung, sondern lediglich noch von einer Akzentuierung der Persönlichkeit ausging. Das Obergericht des Kantons Bern wies die Beschwerde ab (unter Anordnung unverzüglicher stufenweiser Vollzugslockerungen) und erwog, die ursprüngliche Verwahrungsanordnung habe auf Art. 64 Abs. 1 StGB ohne explizite Erwähnung von lit. b basiert und die Begründung der Verwahrung sei bereits damals (auch) über Persönlichkeitsmerkmale, Tatumstände und gesamte Lebensumstände erfolgt, weshalb «eben auch» die Voraussetzungen von Art. 64 Abs. 1 lit. a StGB erfüllt seien und gewesen seien.
+
+**Kernaussage (E. 4.2.2, E. 4.3.1–4.3.3):**
+- Die Voraussetzungen von Art. 56 Abs. 1 und 2 StGB — einschliesslich jener von Art. 64 StGB — müssen stets vorliegen und auch im Rahmen von Folgeentscheidungen beachtet werden; sind sie nicht mehr erfüllt, ist die Massnahme gemäss Art. 56 Abs. 6 StGB aufzuheben.
+- Ein kantonaler Überprüfungsentscheid genügt den Anforderungen von Art. 112 Abs. 1 lit. b BGG nicht, wenn sich aus der Begründung nicht zweifelsfrei ergibt, ob das Gericht die Fortführung der Verwahrung nur (noch) auf Art. 64 Abs. 1 lit. a oder auch auf lit. b StGB stützt, und aufgrund welcher konkreten Befundtatsachen und Faktoren es auf die Erfüllung der Voraussetzungen von Art. 64 Abs. 1 lit. a StGB schliesst.
+- Will das Gericht die Fortführung der Verwahrung auf Art. 64 Abs. 1 lit. a StGB stützen, hat es dem Betroffenen vorgängig in Anwendung von Art. 29 Abs. 2 BV die Gelegenheit einzuräumen, sich zu dieser Grundlage zu äussern. Teilweise Gutheissung, Aufhebung und Rückweisung nach Art. 112 Abs. 3 BGG.

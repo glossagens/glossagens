@@ -2,10 +2,14 @@
 title: "Art. 5 BV — Grundsätze rechtsstaatlichen Handelns"
 weight: 5
 date: 2026-05-24
-lastmod: 2026-10-23
+lastmod: 2026-12-10
 description: "Praxiskommentar zu Art. 5 BV — Legalitätsprinzip (Normstufe, Bestimmtheit, Polizeigeneralklausel), öffentliches Interesse und Verhältnismässigkeit, Treu und Glauben (Behörden und Private), Vorrang des Völkerrechts (Schubert-Praxis)"
 tags: ["BV", "Legalitätsprinzip", "Verhältnismässigkeit", "Treu und Glauben", "Vertrauensschutz", "Völkerrecht", "Rechtsstaatlichkeit"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 2C_726/2025 vom 8. Oktober 2026 eingearbeitet (N 22a: prozessualer Vertrauensschutz bei unangefochtenem Rückweisungsentscheid im zweiten Rechtsgang; Querverweis in der Übersicht zu Art. 29 Abs. 1 BV). Prüfweg: mcp__entscheidsuche__search_by_case_number ergab total: 0; offiziellen Volltext direkt ab bger.ch (08.10.2026_2C_726/2025, ISO-8859-1) abgerufen und alle Aussagen sowie wörtlichen Zitate gegen Bst. A.d, B.a, B.d und E. 4.2, 4.3, 4.7.1–4.7.4, 5.1 verifiziert; Rückfall-Link auf mcp.opencaselaw.ch/entscheid/bger_2C_726_2025."
   - date: 2026-10-23
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -141,6 +145,8 @@ Diese fünf Punkte bilden das Prüfschema. [BGE 151 II 364 E. 5.1.2](https://ent
 
 **N 22** Der Grundsatz greift im Verwaltungsverfahren. Lädt die für die Einbürgerung zuständige Gemeindebehörde die Bewerber zu einem Gespräch ein, das ausdrücklich dem Kennenlernen und der Erläuterung ihrer Motive dienen soll, und wird bei diesem Gespräch unangekündigt eine Prüfung des Allgemeinwissens durchgeführt, verstösst dies gegen Treu und Glauben und die Fairness im Verfahren ([BGE 140 I 99](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-140-I-99_2014.html)). «Zum fairen Verfahren gehört sodann die Beachtung des Grundsatzes von Treu und Glauben gemäss Art. 5 Abs. 3 BV» (E. 3.6, [Link](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-140-I-99_2014.html)). Die Behörde ist an die von ihr selbst geweckte Erwartung gebunden.
 
+**N 22a** **Prozessualer Vertrauensschutz im zweiten Rechtsgang**: «Der Vertrauensschutz gilt auch in prozessualer Hinsicht» ([BGer 2C_726/2025 vom 8. Oktober 2026 E. 4.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_726_2025)). Die Bindung an einen unangefochten gebliebenen Rückweisungsentscheid gilt nicht nur für die untergeordnete Instanz, sondern auch für die Rechtsmittelinstanz selbst und für ein im zweiten Rechtsgang neu befasstes übergeordnetes Gericht, weil die dort entschiedenen Fragen ausserhalb des Streitgegenstands des zweiten Rechtsgangs liegen ([BGer 2C_726/2025 vom 8. Oktober 2026 E. 4.2 und 4.7.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_726_2025)). Im Fall eines St. Galler Doktoranden hatte der Universitätsrat im ersten Rechtsgang mit rechtskräftigem Rückweisungsentscheid Anhaltspunkte für eine Befangenheit des Dissertationsreferenten bejaht und ein unabhängiges Drittgutachten angeordnet; im anschliessenden mehrjährigen zweiten Rechtsgang wurden einvernehmlich zwei Drittgutachten eingeholt, ohne dass eine Partei die Befangenheit noch infrage stellte (Bst. A.d, B.a, E. 4.7.1). Als das kantonale Verwaltungsgericht die Beschwerde dennoch abwies, indem es den unangefochtenen Rückweisungsentscheid ohne Rechtsgrundlage und ohne Parteiantrag von Amtes wegen überprüfte, mangels Befangenheit für ungerechtfertigt erklärte, die Drittgutachten unberücksichtigt liess und allein auf die ursprünglichen Referentennoten abstellte, hob das Bundesgericht das Urteil auf (Bst. B.d, E. 4.7.2, E. 5.1): Die faktische Aufhebung des unangefochtenen Rückweisungsentscheids stellte einen «schwerwiegenden Verstoss gegen die Verfahrensfairness und den prozessualen Vertrauensschutz» dar und verletzte Art. 29 Abs. 1 BV sowie Art. 5 Abs. 3 BV ([BGer 2C_726/2025 vom 8. Oktober 2026 E. 4.7.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_726_2025)). Dass die Vorinstanz dem Beschwerdeführer zudem keine Gelegenheit zur Stellungnahme zu dieser überraschenden Rechtsauffassung gegeben hatte, begründete zusätzlich eine Verletzung des rechtlichen Gehörs (Art. 29 Abs. 2 BV), wobei auch eine vorgängige Anhörung an der Verletzung von Art. 29 Abs. 1 BV und Art. 5 Abs. 3 BV nichts geändert hätte (E. 4.7.4).
+
 ### Treu und Glauben der Privaten
 
 **N 23** «Auch der Private ist im Verkehr mit den Behörden an Treu und Glauben gebunden (Art. 5 Abs. 3 BV)» ([BGE 143 V 66 E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-143-V-66_2017.html#consideration_4.3)). Zwei Ausprägungen haben praktisch grösste Bedeutung:
@@ -196,7 +202,7 @@ Diese fünf Punkte bilden das Prüfschema. [BGE 151 II 364 E. 5.1.2](https://ent
 | Norm | Verhältnis |
 |---|---|
 | Art. 9 BV | Willkürverbot und Vertrauensschutz — eigenes verfassungsmässiges Recht; Auffangnorm, wo Art. 5 mangels Grundrechtsqualität nicht selbständig gerügt werden kann |
-| Art. 29 Abs. 1 BV | Verbot des überspitzten Formalismus und Verfahrensfairness; ergänzt Art. 5 Abs. 3 BV im Verfahren |
+| Art. 29 Abs. 1 BV | Verbot des überspitzten Formalismus und Verfahrensfairness; ergänzt Art. 5 Abs. 3 BV im Verfahren (N 22, N 22a) |
 | Art. 36 BV | Konkretisiert die Schranken von Art. 5 Abs. 1 und 2 BV für Grundrechtseingriffe; dort volle Kognition statt der Willkürschranke von N 15 |
 | Art. 127 Abs. 1 BV | Legalitätsprinzip im Abgaberecht — dort hat es, anders als nach Art. 5 Abs. 1 BV, den Charakter eines selbständig anrufbaren Rechts |
 | Art. 164 BV | Konkretisiert das Legalitätsprinzip auf Bundesebene für die Normstufe (N 5) |

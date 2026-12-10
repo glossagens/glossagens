@@ -1,7 +1,7 @@
 ---
 title: "Internationale Steueramtshilfe: Rechtsgrundlagen, Verfahren und Rechtsschutz"
 date: 2026-11-10
-lastmod: 2026-11-10
+lastmod: 2026-12-10
 description: "Wie die grenzüberschreitende Amtshilfe in Steuersachen funktioniert: Rechtsquellen (DBA, MAC, StAhiG, AIAG), die drei Formen des Informationsaustauschs, materielle Schranken (voraussichtliche Erheblichkeit, Verbot von Fishing Expeditions, Treu und Glauben bei gestohlenen Daten), Verfahrensablauf der ESTV und Rechtsschutz vor BVGer und BGer (Art. 84a BGG)."
 tags:
   - Steueramtshilfe
@@ -40,6 +40,10 @@ stichworte:
   - Bundesverwaltungsgericht
   - Bundesgericht
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BVGer A-359/2024 vom 25. November 2026 (zeitlicher Umfang der voraussichtlichen Erheblichkeit bei Bankunterlagen aus Folgejahren, Subsidiaritätsprinzip als blosse Verweigerungsbefugnis auch unter einem DBA, Abgrenzung bei verfügungsberechtigten Personen). Volltext über entscheidsuche.ch (search_by_case_number, fetch_document sowie PDF via pdftotext) verifiziert; Zitate, Links und Anker mit pruefen.py geprüft."
   - date: 2026-11-10
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -123,6 +127,8 @@ Massgebend für die Prüfung der Erheblichkeit durch die ESTV ist in erster Lini
 
 > «Il découle de ces principes que c'est avant tout le contenu de la demande formée par l'Etat requérant qui va permettre à l'Etat requis d'évaluer la condition de la pertinence vraisemblable».
 
+Zum **zeitlichen Umfang** der voraussichtlichen Erheblichkeit stellte das Bundesverwaltungsgericht in [BVGer A-359/2024 vom 25. November 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-359-2024_2026-11-25.pdf) (E. 4.2.1–4.2.4, E. 4.5) klar, dass die blosse Nennung eines Zeitraums im Ersuchensformular für sich allein zwar noch keine Erheblichkeit begründet, Unterlagen aus Folgejahren eines steuerbaren Vorgangs gleichwohl voraussichtlich erheblich sein können: Betrifft das Ersuchen einen Beteiligungsverkauf (2015) über eine später aufgelöste ausländische Gesellschaft (2018) mit mutmasslicher Vermögensverteilung, sind auch spätere Bankunterlagen (hier Kontoauszüge ab Kontoeröffnung im Oktober 2018 sowie Portfoliobewertungen per Ende 2018 und Ende 2019) geeignet und verhältnismässig, um Geldflüsse, Vermögenszuflüsse und Bestandsvergleiche nachzuvollziehen. Für jedes einzelne Jahr, aus dem Unterlagen verlangt werden, muss kein eigenständiger steuerbarer Vorgang bezeichnet werden (E. 4.2.3); ebenso wenig beseitigen ein nachträglicher Wegzug aus dem ersuchenden Staat oder der Einwand eines bloss treuhänderischen Haltens der Beteiligung den Zusammenhang im Rahmen der blossen Plausibilitätskontrolle (E. 4.2.1 f.).
+
 ### B. Verbot von Fishing Expeditions und Zulässigkeit von Gruppenersuchen {#verbot-von-fishing-expeditions-und-gruppenersuchen}
 Beweisausforschungen aufs Geratewohl sind völkerrechtlich unzulässig. Wie das Bundesgericht klarstellte, ist die Erheblichkeit das direkte Gegenstück zur verbotenen Suchaktion ([BGE 143 II 185](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-143-II-185_2017.html#consideration_3.3.1) E. 3.3.1):
 
@@ -150,10 +156,14 @@ Vor dem Stellen eines Ersuchens hat der ersuchende Staat die in seinem innerstaa
 
 Der ersuchende Staat muss jedoch nur Massnahmen ergreifen, die realistisch und verhältnismässig sind; er muss keine aussichtslosen Schritte unternehmen.
 
+In Bestätigung von BGE 152 II 75 (dort E. 7.3 und 7.6 zum MAC) hielt das Bundesverwaltungsgericht in [BVGer A-359/2024 vom 25. November 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-359-2024_2026-11-25.pdf) (E. 3.3.1 f., E. 4.3.1 f.) fest, dass die Verweigerung der Amtshilfe wegen Missachtung des Subsidiaritätsprinzips lediglich eine **Befugnis**, aber keine **Verpflichtung** der Schweiz darstellt – und dies auch bei auf ein Doppelbesteuerungsabkommen gestützten Ersuchen gilt (hier Ziff. 3 Bst. a Protokoll 2012 zum DBA CH-DE, dem Art. 6 Abs. 2 Bst. g StAhiG gemäss Art. 1 Abs. 2 StAhiG nachgeht). Da das StAhiG die Amtshilfe bei Verletzung des Subsidiaritätsprinzips nicht untersagt, darf die Schweiz selbst bei ungenügender Ausschöpfung innerstaatlicher Quellen Auskunft erteilen; gestützt auf das Vertrauensprinzip darf die ESTV grundsätzlich auf die Erklärung der ersuchenden Behörde abstellen und muss ohne konkrete Zweifel keine Rückfragen zu den im Ausland geführten Ermittlungen vornehmen (E. 4.3.1 f.).
+
 ### E. Schutz nicht betroffener Dritter und Schwärzung {#schutz-dritter-und-schwaerzung}
 Bankunterlagen enthalten regelmässig Namen und Angaben von Angestellten, Rechtsanwälten, Bevollmächtigten oder unbeteiligten Drittpersonen. Solche Informationen sind für das Steuerverfahren im Ausland nicht erheblich und müssen geschwärzt werden (*caviardage*). Zur Durchsetzung dieses Schutzes erkennt die Rechtsprechung Dritten Parteistatus zu ([BGE 146 I 172](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-146-I-172_2020.html#consideration_7.3.3) E. 7.3.3):
 
 > «Enfin, il n'est certes pas exclu que des personnes dont la qualité pour recourir ne ressort pas de manière évidente du dossier s'annoncent auprès de l'Administration fédérale pour demander le caviardage de renseignements les concernant […] Dans sa pratique, l'Administration fédérale admet la qualité de partie de telles personnes».
+
+Nicht als unbeteiligte Dritte geschwärzt werden hingegen Personen, die über das streitbetroffene Konto verfügungsberechtigt sind: Ihre Identität ist gemäss Art. 4 Abs. 3 StAhiG voraussichtlich erheblich, soweit sie zur Klärung beitragen kann, wer über die vereinnahmten Mittel verfügen konnte und wem sie zuzurechnen sind – unabhängig davon, ob sie im Ersuchen namentlich genannt sind oder gegen sie ein eigenes Steuerverfahren läuft; zudem fehlt der vom Ersuchen betroffenen Person die Legitimation, stellvertretend die persönlichen Interessen solcher Dritter geltend zu machen ([BVGer A-359/2024 vom 25. November 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-359-2024_2026-11-25.pdf) E. 1.5, E. 4.4.1 f.).
 
 ## Ablauf des Steueramtshilfeverfahrens {#ablauf-des-steueramtshilfeverfahrens}
 
@@ -272,6 +282,7 @@ Das System des internationalen Informationsaustauschs unterliegt einer stetigen 
 | [BGE 142 II 218](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-218_2016.html#consideration_2.7.1) | Mindestfrist für rechtliches Gehör (Art. 15 StAhiG, Art. 29 BV) | Das Beschleunigungsgebot darf das Gehör nicht aushöhlen: Zur Stellungnahme auf den Verfügungsentwurf der ESTV muss den Betroffenen eine Frist von mindestens zehn Tagen gewährt werden. |
 | [BGE 146 II 150](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-146-II-150_2020.html#consideration_7.1) | Listenersuchen / Vertrauensprinzip zwischen Staaten (Art. 26 VRK) | Das Vertrauensprinzip verpflichtet die Schweiz zur Annahme, dass der ersuchende Staat nach Treu und Glauben handelt und Spezialitätsprinzip sowie Geheimhaltung respektiert, solange keine gegenteiligen Anhaltspunkte vorliegen. |
 | [BGE 152 II 75](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-75_2026.html#consideration_7.1) | Subsidiaritätsprinzip unter der multilateralen Konvention (MAC) | Art. 21 Abs. 2 lit. g MAC verlangt die Erschöpfung zumutbarer innerstaatlicher Ermittlungsmassnahmen im ersuchenden Staat; aussichtslose Schritte müssen jedoch nicht unternommen werden. |
+| [BVGer A-359/2024](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-359-2024_2026-11-25.pdf) | Zeitlicher Umfang der Erheblichkeit & Subsidiarität (DBA CH-DE) | Bankunterlagen aus Folgejahren eines Beteiligungsverkaufs bleiben zur Nachverfolgung von Geldflüssen und Vermögensverteilungen voraussichtlich erheblich (E. 4.2.1–4.2.4); das Subsidiaritätsprinzip begründet auch unter einem DBA nur eine Verweigerungsbefugnis, keine Verweigerungspflicht (E. 3.3.2, E. 4.3.1). |
 
 ## Literatur {#literatur}
 

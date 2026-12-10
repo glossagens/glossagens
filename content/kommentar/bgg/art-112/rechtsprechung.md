@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 112 BGG"
 weight: 99
 date: 2026-09-18
-lastmod: 2026-09-18
+lastmod: 2026-12-10
 description: "Übersicht der Leitentscheide und Bundesgerichtsurteile zu Art. 112 BGG (Eröffnung der Entscheide, Mindestinhalt, Begründungspflicht und Streitwertangabe)."
 tags: ["Rechtsprechung", "BGG", "Eröffnung", "Begründungspflicht", "Dispositiv", "Streitwert"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Neuaufnahme von BGer 7B_1206/2025 vom 26. November 2026 unter II. Weitere Entscheide (BGer). Da entscheidsuche.ch noch 0 Treffer lieferte, wurde der offizielle Volltext von relevancy.bger.ch abgerufen und Kernaussage, Pinpoints (E. 4.3.1, 4.3.3, 5) sowie Belegstelle gegen das Original geprüft; Verlinkung gemäss Rückfallregel auf mcp.opencaselaw.ch."
   - date: 2026-09-18
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -136,4 +140,12 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-18*
+### [BGer 7B_1206/2025 vom 26. November 2026, E. 4.3.1, 4.3.3 & 5](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-4-3-3)
+- **Thema**: Mangelhafte Begründung der Fortführung einer Verwahrung (unklare Rechtsgrundlage nach Art. 64 Abs. 1 lit. a/b StGB und fehlende Befundtatsachen)
+- **Kernaussage**: Lässt die Begründung eines kantonalen Gerichts zur Fortführung einer Verwahrung nicht zweifelsfrei erkennen, ob es sich nur (noch) auf Art. 64 Abs. 1 lit. a oder auch auf lit. b StGB stützt und aufgrund welcher konkreter Befundtatsachen und Faktoren es die Voraussetzungen von Art. 64 Abs. 1 lit. a StGB bejaht, ist dem Bundesgericht die Überprüfung auf Rechtmässigkeit verwehrt. Der Entscheid verletzt Art. 112 Abs. 1 lit. b BGG und ist nach Art. 112 Abs. 3 BGG aufzuheben und zurückzuweisen; da die Sache damit nicht präjudiziert wird, kann das Bundesgericht auf das Einholen von Vernehmlassungen verzichten (E. 5).
+- **Einschlägig für**: Art. 112 Abs. 1 lit. b und Abs. 3 BGG
+- **Belegstelle**: «Indessen ergibt sich aus der Begründung der Vorinstanz nicht zweifelsfrei, ob sie die Fortführung der Verwahrung nur (noch) auf lit. a oder auch auf lit. b von Art. 64 Abs. 1 StGB stützt, und - gegebenenfalls - aufgrund welcher konkreter Befundtatsachen und Faktoren sie darauf schliesst, die gesetzlichen Voraussetzungen der Fortführung der Verwahrung gemäss Art. 64 Abs. 1 lit. a StGB seien erfüllt. Damit ist es dem Bundesgericht nicht möglich, den Beschluss der Vorinstanz auf dessen Rechtmässigkeit hin zu überprüfen.» (E. 4.3.3).
+
+---
+
+*Letzte Aktualisierung: 2026-12-10*

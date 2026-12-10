@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 117 StGB"
 weight: 99
 date: 2026-08-30
-lastmod: "2026-08-30"
-description: "Übersicht der Rechtsprechung zu Art. 117 StGB — Fahrlässige Tötung: ärztliche Sorgfaltspflicht, Eventualvorsatz-Abgrenzung, Selbstgefährdung, Bergwanderung, Vertrauensgrundsatz."
+lastmod: 2026-12-10
+description: "Übersicht der Rechtsprechung zu Art. 117 StGB — Fahrlässige Tötung: ärztliche Sorgfaltspflicht, Eventualvorsatz-Abgrenzung, Selbstgefährdung, Bergwanderung, Vertrauensgrundsatz, Unterbrechung des Kausalzusammenhangs."
 tags: ["Rechtsprechung", "StGB", "Fahrlässige Tötung", "Sorgfaltspflicht", "Eventualvorsatz", "Selbstgefährdung", "Arztstrafrecht", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um Gericht VD CREP 2026/885 vom 16. November 2026 (R-BAU-Unfall: Unterbrechung des adäquaten Kausalzusammenhangs durch grobe Lenkerfahrlässigkeit, Nichtanhandnahme bei Strafanzeige gegen ASTRA-Direktor und Waadtländer Gendarmerie-Kommandanten); Sachverhalt und Kernaussage am Volltext auf entscheidsuche.ch (VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820) sowie Zitierstring über swiss-caselaw MCP geprüft."
   - date: 2026-08-30
     by: "Claude Code"
     model: "glm-5.1"
@@ -74,3 +78,11 @@ revisions:
 
 - **Kernaussage**: Die vom Fahrzeuglenker auf Grund von Art. 26 Abs. 2 SVG gegenüber einem Kind aufzubringende erhöhte Sorgfalt (Misstrauensgrundsatz) ist auch zu beachten, wenn es von einer erwachsenen Person begleitet wird. Der Lenker darf auf korrektes Verhalten nur vertrauen, wenn die Begleitperson das Kind erkennbar an der Hand hält oder in anderer Weise festhält (E. 2, 3).
 - **Einschlägig für**: Art. 117 StGB, Art. 26 Abs. 2 SVG (Vertrauensgrundsatz, Misstrauensgrundsatz gegenüber Kindern).
+
+---
+
+### [Gericht VD CREP 2026/885 vom 16. November 2026](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_013_235a61ae-b32e-48e8-8404-298e7f9a0820.pdf) — Fahrlässige Tötung durch Unterlassen (R-BAU); Unterbrechung des Kausalzusammenhangs durch grobe Lenkerfahrlässigkeit
+
+- **Sachverhalt**: Am Abend des 7. Dezember 2024 gegen 20:20 Uhr befuhr C.________ auf einer Waadtländer Autobahn mit 102–104 km/h den seit 19:21 Uhr für den Verkehr geschlossenen Pannenstreifen (BAU), weil über dem Streifen kein rotes Leuchtkreuz erschien und die drei Anzeigebildschirme schwarz waren (obschon ein Signalportal 800 m zuvor nach Art. 59 Abs. 1 SSV auf die Schliessung hinwies und die Sensorik das rote Kreuz erst beim Passieren zweier aufeinanderfolgender Portale über 80 km/h auslöst). Um sich vor der nächsten Ausfahrt wieder nach links einzuordnen, blickte C.________ nach hinten, übersah den mit eingeschalteter Warnblinkanlage auf dem Pannenstreifen stillstehenden weissen Fiat von D.________ und prallte ungebremst mit ca. 101 km/h auf diesen; D.________ verstarb am selben Tag. Der Vater von D.________ erstattete Strafanzeige wegen fahrlässiger Tötung durch Unterlassen (Art. 117 i.V.m. Art. 11 StGB) gegen den Direktor des ASTRA und den Kommandanten der Waadtländer Gendarmerie wegen Untätigkeit gegenüber einer angeblich irreführenden R-BAU-Signalisation. Die Staatsanwaltschaft Lausanne verfügte am 29. Januar 2026 die Nichtanhandnahme (Art. 310 Abs. 1 lit. a StPO).
+- **Kernaussage**: Die Chambre des recours pénale des Tribunal cantonal du canton de Vaud wies die Beschwerde ab und bestätigte die Nichtanhandnahme. Zwar liess sich nicht ausschliessen, dass das Nebeneinander zweier Signalisationsmodi für einen geschlossenen Pannenstreifen (leuchtendes rotes Kreuz einerseits, schwarze Bildschirme andererseits) gewisse Lenker irreführen könnte und an sich Untersuchungshandlungen zur Frage einer Gefahrenlage im Sinne von Art. 11 StGB erfordert hätte. Diese Frage sowie das Bestehen einer Garantenstellung der angezeigten Behördenvertreter durften jedoch offenbleiben, weil der adäquate Kausalzusammenhang unterbrochen wurde: Die Häufung schwerer Fahrfehler des Unfalllenkers — völliger Mangel an Aufmerksamkeit (Art. 3 Abs. 1 VRV) und fehlende Fahrzeugbeherrschung (Art. 31 Abs. 1 SVG) beim Auffahren auf ein auf dem Pannenstreifen stets zu erwartendes Pannenfahrzeug — drängte allfällige Unzulänglichkeiten des R-BAU-Systems und mögliche behördliche Unterlassungen als ausschlaggebende Unfallursache vollständig in den Hintergrund.
+- **Einschlägig für**: Art. 117, Art. 11, Art. 12 Abs. 3 StGB, Art. 310 Abs. 1 lit. a StPO, Art. 31 Abs. 1 SVG, Art. 3 Abs. 1 VRV (unechte Unterlassung, Behördenverantwortlichkeit, Unterbrechung des adäquaten Kausalzusammenhangs, R-BAU).

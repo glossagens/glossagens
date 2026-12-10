@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 343 StPO"
 weight: 99
 date: "2026-07-17"
-lastmod: "2026-09-09"
+lastmod: 2026-12-10
 description: "Übersicht der Rechtsprechung zu Art. 343 StPO — Beweisabnahme durch das Gericht, Unmittelbarkeitsprinzip und Wiederholung von Beweisen"
 tags: ["Rechtsprechung", "StPO", "Beweisabnahme", "Unmittelbarkeitsprinzip", "Aussage gegen Aussage"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_152/2024 vom 19. November 2026 in Abschnitt II (Grenzen des Unmittelbarkeitsprinzips im Berufungsverfahren nach erstinstanzlichem Freispruch). Prüfweg: entscheidsuche.ch ergab 0 Treffer; Volltextabruf direkt von bger.ch (relevancy.bger.ch) und Verifikation aller Aussagen an E. 1.2.3, E. 1.2.4 und E. 1.3.4."
   - date: 2026-09-09
     by: "Glossagens Agent"
     model: "gemini-3.8-flash"
@@ -75,6 +79,11 @@ Zurück zum Kommentar: [Art. 343 StPO — Beweisabnahme](./)
 - **Kernaussage**: Liegen im Vorverfahren mehrfach durchgeführte und durch Fachpersonen begleitete Videoeinvernahmen des Opfers vor, darf das Gericht Anträge auf ergänzende Befragung nach Art. 343 Abs. 1 StPO und Einholung eines Glaubhaftigkeitsgutachtens in antizipierter Beweiswürdigung abweisen, da sich das Gericht den persönlichen Eindruck von Mimik und Aussageverhalten unmittelbar anhand der Videoaufzeichnungen verschaffen kann.
 - **Einschlägig für**: Art. 343 Abs. 1 StPO; audiovisuelle Aufzeichnungen; antizipierte Beweiswürdigung.
 
+### [BGer 6B_152/2024 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_152_2024)
+- **Thema**: Grenzen des Unmittelbarkeitsprinzips im Berufungsverfahren nach erstinstanzlichem Freispruch (Art. 343 Abs. 3 i.V.m. Art. 389 Abs. 3 StPO und Art. 6 Ziff. 1 EMRK)
+- **Kernaussage**: Nach einem erstinstanzlichen Freispruch wegen Gewalt und Drohung gegen Behörden und Beamte verurteilte das Kantonsgericht Luzern den Beschuldigten zu einer bedingten Geldstrafe von 40 Tagessätzen zu Fr. 160.--, ohne die im Vorverfahren einvernommenen Polizeibeamten selbst zu befragen. Das Bundesgericht schützte den Verzicht: Da sich die Vorinstanz neben den Aussagen der Polizisten zusätzlich auf den Polizeirapport, einen amtsärztlichen Bericht sowie entscheidend auf das eigene, sich schrittweise anpassende Aussageverhalten des Beschuldigten stützte und kein gravierender Tatvorwurf vorlag, verletzte sie ihr Ermessen nach Art. 343 Abs. 3 i.V.m. Art. 389 Abs. 3 StPO nicht. Auch aus Art. 6 Ziff. 1 EMRK folgt bei einer Umkehr eines erstinstanzlichen Freispruchs keine zwingende Pflicht zur erneuten Zeugenbefragung, wenn keine der kantonalen Instanzen über einen unmittelbaren persönlichen Eindruck der Belastungszeugen verfügte (Abgrenzung zu EGMR-Fällen nach erstinstanzlicher Anhörung vor Schranken) und sich der Schuldspruch auf mehrere Beweismittel stützt (E. 1.2.3, E. 1.2.4 und E. 1.3.4).
+- **Einschlägig für**: Art. 343 Abs. 3 i.V.m. Art. 389 Abs. 3 StPO; Art. 6 Ziff. 1 EMRK; Grenzen der Unmittelbarkeit bei Aufhebung eines erstinstanzlichen Freispruchs.
+
 ---
 
 ## III. Kantonale Entscheide
@@ -93,4 +102,4 @@ Zurück zum Kommentar: [Art. 343 StPO — Beweisabnahme](./)
 
 ---
 
-*Letzte Aktualisierung: 9. September 2026*
+*Letzte Aktualisierung: 10. Dezember 2026*

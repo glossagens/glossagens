@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 22 StGB"
 weight: 99
 date: 2026-06-28
-lastmod: 2026-09-05
-description: "Übersicht der massgebenden Rechtsprechung zu Art. 22 StGB — Schwellentheorie, Point of no Return, zweiseitige Grenzkasuistik, untauglicher Versuch, minimale Gefährlichkeit, Eventualvorsatz und Strafmilderungsmethodik."
+lastmod: 2026-12-10
+description: "Übersicht der massgebenden Rechtsprechung zu Art. 22 StGB — Schwellentheorie, Point of no Return, zweiseitige Grenzkasuistik, untauglicher Versuch (inkl. Tätigkeitsdelikte), minimale Gefährlichkeit, Eventualvorsatz und Strafmilderungsmethodik."
 tags: ["Rechtsprechung", "StGB", "Versuch", "Schwellentheorie", "Point of no Return", "Untauglicher Versuch", "Eventualvorsatz", "Allgemeiner Teil"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung von BGer 6B_394/2026 vom 16. November 2026 (untauglicher Versuch bei Formal-/Tätigkeitsdelikten trotz Rechtsgutsverletzung; Klarstellung zu «harmlos/inoffensif») in Abschnitt II; Sachverhalt und Kernaussage gegen den französischen Originalvolltext von bger.ch geprüft (entscheidsuche.ch noch ohne Treffer, Link auf mcp.opencaselaw.ch)."
   - date: 2026-09-05
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -79,6 +83,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und kantonale Praxis
+
+### [BGer 6B_394/2026 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_394_2026) E. 1.3.2–1.4 — Untauglicher Versuch bei Formal- bzw. Tätigkeitsdelikten trotz Rechtsgutsverletzung (vorgetäuschter Schlaf bei Art. 191 aStGB)
+
+- **Sachverhalt**: B.________ legte sich im Zimmer ihres langjährigen Freundes A.________ schlafen und stellte sich schlafend, als A.________ sie leise fragte, ob sie schlafe. Während B.________ verängstigt und wie gelähmt regungslos mit geschlossenen Augen verharrte, masturbierte A.________ neben ihr, streichelte ihren Intimbereich und drang mit Fingern und Penis vaginal in sie ein. Objektiv fehlte es mangels tatsächlichen Schlafs an einer Widerstandsunfähigkeit i.S.v. Art. 191 aStGB, doch hielt A.________ B.________ zumindest eventualvorsätzlich für schlafend und wollte diesen Zustand ausnützen.
+- **Kernaussage**: Bei einem Formal- bzw. Tätigkeitsdelikt wie Art. 191 aStGB ist der untaugliche Versuch nach Art. 22 Abs. 1 StGB (im Unterschied zum vollendeten Versuch) möglich, und zwar auch dann, wenn das geschützte Rechtsgut (die sexuelle Integrität) tatsächlich verletzt wurde (E. 1.3.3, 1.4). Das in der Rechtsprechung zur Umschreibung des untauglichen Versuchs verwendete Prädikat «harmlos» (*inoffensif*; BGE 140 IV 150 E. 3.5; 124 IV 97 E. 2a) bildet keine eigenständige Tatbestandsvoraussetzung, sondern lediglich die notwendige Folge der objektiven Unmöglichkeit, mindestens ein objektives Tatbestandsmerkmal der versuchten Norm zu verwirklichen (E. 1.4).
+- **Einschlägig für**: Art. 22 Abs. 1 StGB, Art. 191 aStGB — untauglicher Versuch, Formal-/Tätigkeitsdelikt, fehlende Tatbestandsmässigkeit trotz Rechtsgutsverletzung.
+
+---
 
 ### [BGer 6B_525/2024 vom 15. Januar 2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-525-2024_2025-01-15.html) E. 3.3, 3.4 — Schwellentheorie: Verwerfung des Versuchs bei unkonkreten Online-Chats
 

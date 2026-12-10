@@ -2,10 +2,14 @@
 title: "Art. 112 BGG — Eröffnung der Entscheide"
 weight: 112
 date: 2026-09-18
-lastmod: 2026-10-15
+lastmod: 2026-12-10
 description: "Praxiskommentar zu Art. 112 BGG: Formelle Mindestanforderungen an kantonale Entscheide (Parteivorbringen, Begründung, Dispositiv, Rechtsmittelbelehrung und Streitwert), Eröffnung ohne Begründung samt Vollstreckbarkeitshemmung (Revision 2025) sowie Kassation vs. Rückweisung zur Verbesserung."
 tags: ["BGG", "Eröffnung", "Begründungspflicht", "Dispositiv", "Rechtsmittelbelehrung", "Streitwert", "Vollstreckbarkeit", "Rückweisung", "Kassation"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 7B_1206/2025 vom 26. November 2026 (Begründungsanforderungen bei Fortführung einer Verwahrung nach Art. 112 Abs. 1 lit. b BGG, Aufhebung nach Abs. 3 und Verzicht auf Vernehmlassungen). Da entscheidsuche.ch noch 0 Treffer lieferte, wurde der offizielle Volltext von relevancy.bger.ch abgerufen und alle Erwägungen (E. 4.3.1–4.3.3, E. 5) sowie wörtlichen Zitate gegen das Original geprüft; Verlinkung gemäss Rückfallregel auf mcp.opencaselaw.ch."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -116,6 +120,14 @@ Das Bundesgericht hob den Entscheid auf ([BGer 5A_34/2015 vom 29. Juni 2015, E. 
 **Begründungsanforderungen bei strafprozessualer Haft:**  
 Auch im Haftprüfungsverfahren gelten die Anforderungen von Art. 112 Abs. 1 lit. b BGG uneingeschränkt ([BGE 138 IV 81 E. 2.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_138_IV_81#e-2-2)). Ein Entscheid über die Anordnung von Sicherheitshaft muss die tatsächlichen Umstände, welche den dringenden Tatverdacht und den besonderen Haftgrund (Flucht-, Kollusions- oder Wiederholungsgefahr) stützen, konkret darlegen; formelhafte Wendungen genügen nicht.
 
+**Unklare Rechtsgrundlage und fehlende Befundtatsachen bei Fortführung der Verwahrung:**  
+In einem Verfahren betreffend Aufhebung oder bedingte Entlassung aus der Verwahrung wies das Obergericht des Kantons Bern das Aufhebungsbegehren des Verwahrten ab, obwohl der Gutachter nicht mehr von einer kombinierten Persönlichkeitsstörung, sondern von einer Akzentuierung der Persönlichkeit ausging. Das Obergericht hielt die Voraussetzungen der Verwahrung «nichtsdestotrotz» für weiterhin gegeben: Die ursprüngliche Anordnung habe auf Art. 64 Abs. 1 StGB ohne explizite Nennung von lit. b beruht, sodass über die Persönlichkeitsmerkmale, Tatumstände und gesamten Lebensumstände «eben auch» die Voraussetzungen von Art. 64 Abs. 1 lit. a StGB erfüllt seien ([BGer 7B_1206/2025 vom 26. November 2026, E. 4.3.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-4-3-2)).  
+Das Bundesgericht hob den Beschluss gestützt auf Art. 112 Abs. 3 i.V.m. Abs. 1 lit. b BGG auf:
+
+> «Indessen ergibt sich aus der Begründung der Vorinstanz nicht zweifelsfrei, ob sie die Fortführung der Verwahrung nur (noch) auf lit. a oder auch auf lit. b von Art. 64 Abs. 1 StGB stützt, und - gegebenenfalls - aufgrund welcher konkreter Befundtatsachen und Faktoren sie darauf schliesst, die gesetzlichen Voraussetzungen der Fortführung der Verwahrung gemäss Art. 64 Abs. 1 lit. a StGB seien erfüllt. Damit ist es dem Bundesgericht nicht möglich, den Beschluss der Vorinstanz auf dessen Rechtmässigkeit hin zu überprüfen.»
+
+([BGer 7B_1206/2025 vom 26. November 2026, E. 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-4-3-3)). Will die Vorinstanz nach der Rückweisung die Fortführung der Verwahrung auf Art. 64 Abs. 1 lit. a StGB stützen, muss sie dies nicht nur anhand konkreter Befundtatsachen und Faktoren nachvollziehbar begründen, sondern dem Beschwerdeführer ausserdem gemäss Art. 29 Abs. 2 BV Gelegenheit zur Äusserung zu dieser Grundlage einräumen.
+
 #### Kasuistiktabelle: Begründungspflicht nach Art. 112 Abs. 1 lit. b BGG
 
 | Konstellation / Rüge | Beurteilung durch das BGer | Entscheid |
@@ -123,6 +135,7 @@ Auch im Haftprüfungsverfahren gelten die Anforderungen von Art. 112 Abs. 1 lit.
 | Obergericht verweist bei reformatorischer Berufung pauschal auf Vorinstanz, fällt aber Teilfreisprüche und ändert Strafmass | **Verletzung von lit. b**: Aufhebung; Erwägungen müssen aus sich selbst heraus verständlich sein | [BGE 141 IV 244 E. 1.3](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_IV_244#e-1-3) |
 | Fehlende Tatsachenfeststellung über anrechenbares Einkommen bei Unterhaltsbemessung | **Verletzung von lit. b**: Aufhebung; Subsumtion ohne tatsächliches Zahlenfundament unmöglich | [BGer 5A_34/2015 E. 7.3.5](https://mcp.opencaselaw.ch/entscheid/bger_5A_34_2015#e-7-3-5) |
 | Triage bei Siegelung: 17 von 18 Treffern pauschal ohne Begründung als irrelevant erklärt | **Verletzung von lit. b**: Aufhebung; fehlende Begründung für Entfallen des Anwaltsgeheimnisses | [BGer 7B_450/2025 E. 2.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_450_2025#e-2-3) |
+| Fortführung einer Verwahrung lässt offen, ob sie sich auf Art. 64 Abs. 1 lit. a oder lit. b StGB stützt, und nennt keine konkreten Befundtatsachen für lit. a | **Verletzung von lit. b**: Aufhebung nach Abs. 3; Rechtsgrundlage und tragende Faktoren müssen zweifelsfrei feststehen | [BGer 7B_1206/2025 E. 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-4-3-3) |
 | Ablehnung unentgeltlicher Rechtspflege ohne Prüfung der Bedürftigkeit bei bejahter Erfolgsaussicht | **Verletzung von lit. b**: Aufhebung; Fehlen tragender tatsächlicher Entscheidungselemente | [BGer 8C_204/2018 E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_8C_204_2018#e-3-4) |
 | Kürzere Erwägungen der Rechtsmittelinstanz bei Bestätigung vollumfänglich geteilter Argumente | **Keine Verletzung**: Zulässig, sofern Begründung der Erstinstanz die Kritik der Partei abdeckt | [BGer 6B_9/2018 E. 1.1](https://mcp.opencaselaw.ch/entscheid/bger_6B_9_2018#e-1-1) |
 
@@ -244,10 +257,10 @@ Eine Rückweisung zur Verbesserung ohne Aufhebung des Entscheids darf nach stän
 - Das Bundesgericht bleibt in diesem Fall mit der Beschwerde hängig, während die Vorinstanz den formalen Makel heilt.
 
 **Die Zwingendheit der Aufhebung bei inhaltlichen Begründungsmängeln:**  
-Fehlt es hingegen an wesentlichen Sachverhaltselementen oder an der rechtlichen Subsumtion (Art. 112 Abs. 1 lit. b BGG), «besteht für eine Rückweisung zur Verbesserung kein Raum» ([BGer 2C_354/2023 vom 14. Februar 2024, E. 5.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_354_2023#e-5-2); [BGer 8C_204/2018 vom 27. April 2018, E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_8C_204_2018#e-3-4)). Der Entscheid **muss zwingend aufgehoben** werden ([BGE 141 IV 244 E. 1.2.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_IV_244#e-1-2-1); [BGer 6B_109/2018 vom 13. Juni 2018, E. 6](https://mcp.opencaselaw.ch/entscheid/bger_6B_109_2018#e-6)).
+Fehlt es hingegen an wesentlichen Sachverhaltselementen oder an der rechtlichen Subsumtion (Art. 112 Abs. 1 lit. b BGG), «besteht für eine Rückweisung zur Verbesserung kein Raum» ([BGer 2C_354/2023 vom 14. Februar 2024, E. 5.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_354_2023#e-5-2); [BGer 8C_204/2018 vom 27. April 2018, E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_8C_204_2018#e-3-4)). Der Entscheid **muss zwingend aufgehoben** werden ([BGE 141 IV 244 E. 1.2.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_IV_244#e-1-2-1); [BGer 6B_109/2018 vom 13. Juni 2018, E. 6](https://mcp.opencaselaw.ch/entscheid/bger_6B_109_2018#e-6); [BGer 7B_1206/2025 vom 26. November 2026, E. 4.3.1 und E. 5](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-5)).
 
 **Der dogmatische Grund:**  
-Würde die Vorinstanz materielle Gründe nachschieben, ohne dass ihr Urteil aufgehoben ist, würde den Parteien das rechtliche Gehör zu den neuen Erwägungen abgeschnitten und der Instanzenzug verkürzt. Das Bundesgericht darf sich nicht an die Stelle der säumigen Vorinstanz setzen.
+Würde die Vorinstanz materielle Gründe nachschieben, ohne dass ihr Urteil aufgehoben ist, würde den Parteien das rechtliche Gehör zu den neuen Erwägungen abgeschnitten und der Instanzenzug verkürzt. Das Bundesgericht darf sich nicht an die Stelle der säumigen Vorinstanz setzen. Erfolgt die Aufhebung und Rückweisung mangels hinreichender Begründung im Sinne von Art. 112 Abs. 1 lit. b i.V.m. Abs. 3 BGG, wird die Sache damit nicht präjudiziert, sodass das Bundesgericht auf eine Einladung zu Vernehmlassungen verzichten kann ([BGer 7B_1206/2025 vom 26. November 2026, E. 5](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-5)).
 
 #### Vergleichstabelle: Kassation vs. Verbesserung nach Art. 112 Abs. 3 BGG
 
@@ -256,8 +269,8 @@ Würde die Vorinstanz materielle Gründe nachschieben, ohne dass ihr Urteil aufg
 | **Voraussetzung** | Behebung tangiert Ausgang sicher nicht; rein kanzleimässiges Versehen | Tragende tatsächliche oder rechtliche Erwägungen fehlen oder sind widersprüchlich |
 | **Verfahrensstand BGer** | Sache bleibt beim Bundesgericht hängig | Bundesgerichtliches Verfahren wird durch Urteil formell abgeschlossen |
 | **Kostenfolgen** | Vorbehalt des Endentscheids; Gerichtskosten zulasten des Kantons möglich | Regelmässig keine Gerichtskosten (Art. 66 Abs. 4 BGG); Parteientschädigung zulasten Kanton |
-| **Typische Fälle** | Kanzleiversehen, Schreibfehler im Rubrum, fehlendes Aktenverzeichnis | Widersprüchliche Strafzumessung, fehlendes Tatsachenfundament für Unterhalt |
-| **Leitentscheide** | [BGer 8C_742/2016 E. 2.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_742_2016#e-2-2); [BGer 6B_1438/2017 E. 2.3.1](https://mcp.opencaselaw.ch/entscheid/bger_6B_1438_2017#e-2-3-1) | [BGE 141 IV 244 E. 1.2.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_IV_244#e-1-2-1); [BGer 2C_354/2023 E. 5.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_354_2023#e-5-2) |
+| **Typische Fälle** | Kanzleiversehen, Schreibfehler im Rubrum, fehlendes Aktenverzeichnis | Widersprüchliche Strafzumessung, fehlendes Tatsachenfundament für Unterhalt, unklare Rechtsgrundlage bei Verwahrung |
+| **Leitentscheide** | [BGer 8C_742/2016 E. 2.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_742_2016#e-2-2); [BGer 6B_1438/2017 E. 2.3.1](https://mcp.opencaselaw.ch/entscheid/bger_6B_1438_2017#e-2-3-1) | [BGE 141 IV 244 E. 1.2.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_IV_244#e-1-2-1); [BGer 2C_354/2023 E. 5.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_354_2023#e-5-2); [BGer 7B_1206/2025 E. 5](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-5) |
 
 > **Leitsatz.** Eine Rückweisung zur Verbesserung ohne Aufhebung des Entscheids ist auf reine Kanzleiversehen beschränkt; sobald eine Nachbesserung von Tatsachen oder Rechtsgründen den Verfahrensausgang beeinflussen könnte, muss der Entscheid nach Art. 112 Abs. 3 BGG aufgehoben werden.
 

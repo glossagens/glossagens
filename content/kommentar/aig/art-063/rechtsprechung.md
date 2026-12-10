@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 63 AIG"
 weight: 99
 date: 2026-06-06
-lastmod: 2026-11-13
+lastmod: 2026-12-10
 description: "Strukturierte Rechtsprechungsübersicht zu Art. 63 AIG (Widerruf der Niederlassungsbewilligung und Rückstufung): Leitentscheide des Bundesgerichts sowie ausgewählte Urteile kantonaler Obergerichte und Verwaltungsgerichte."
 tags: ["Rechtsprechung", "AIG", "Niederlassungsbewilligung", "Widerruf", "Rückstufung", "Sozialhilfe", "Dualismusverbot", "Integration"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_333/2026, 2C_524/2024 vom 23. September 2026 (publiziert am 10. Dezember 2026): kein Neubeurteilungsanspruch nach rechtskräftigem Widerruf einer Niederlassungsbewilligung wegen wiederholter Straffälligkeit ohne Ausreise; reduziertes Gewicht von Veränderungen während Verbleibs entgegen Wegweisung trotz prozeduraler Duldung (E. 4.1, E. 5.3), Bedeutung eines sistierten SEM-Einreiseverbots sowie Abgrenzung zu EGMR P.J. und R.J. gegen die Schweiz (E. 5.2), gesundheitliche Verschlechterung (E. 5.4) und Abschreibung des prozeduralen Aufenthaltsverfahrens (E. 2.6). Prüfweg: entscheidsuche.ch und opencaselaw am 10.12.2026 ohne Treffer (total: 0), Sachverhalt und Kernaussagen vollständig am offiziellen BGer-Volltext (relevancy.bger.ch, id=23.09.2026_2C_524/2024) geprüft."
   - date: 2026-11-13
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -86,6 +90,15 @@ Zurück zum Hauptkommentar: [Art. 63 AIG — Widerruf der Niederlassungsbewillig
 
 ## II. Weitere Entscheide des Bundesgerichts und kantonaler Gerichte
 
+### [BGer 2C_333/2026, 2C_524/2024](https://mcp.opencaselaw.ch/entscheid/bger_2C_524_2024) (23.09.2026)
+* **Thema**: Kein Neubeurteilungsanspruch nach rechtskräftigem Widerruf einer Niederlassungsbewilligung wegen wiederholter Straffälligkeit ohne Ausreise; reduziertes Gewicht von Entwicklungen während unrechtmässigen Verbleibs; Einreiseverbot und Abgrenzung zu EGMR *P.J. und R.J. gegen die Schweiz*.
+* **Sachverhalt**: Ein deutscher Staatsangehöriger (geb. 1971, seit 2009 im Besitz einer Niederlassungsbewilligung) erwirkte bis 2017 insgesamt 14 strafrechtliche Verurteilungen, darunter 2013 eine bedingte Freiheitsstrafe von 16 Monaten (Veruntreuung, versuchter Betrug, Urkundenfälschung, falsche Beweisaussage, mehrfache Anstiftung zu falschem Zeugnis) sowie mehrere Strassenverkehrsdelikte bis Ende 2017. Nach letztinstanzlicher Bestätigung des Widerrufs der Niederlassungsbewilligung (BGer 2C_836/2021 vom 20. September 2023) reiste er nicht aus, sondern stellte am 3. November 2023 mit seiner niedergelassenen polnischen Ehefrau und dem gemeinsamen, inzwischen eingebürgerten Sohn (geb. 2013) ein neues Gesuch um eine Aufenthaltsbewilligung EU/EFTA (Art. 6 Abs. 1 Anhang I FZA; Art. 8 EMRK; Art. 43 AIG). Das Migrationsamt des Kantons Luzern verweigerte den prozeduralen Aufenthalt (Verfahren `2C_524/2024`) und trat auf das Gesuch nicht ein; zudem verfügte das SEM ein vierjähriges Einreiseverbot (derzeit sistiert und vor Bundesverwaltungsgericht angefochten). Das Kantonsgericht Luzern bestätigte das Nichteintreten (Verfahren `2C_333/2026`).
+* **Kernaussage**:
+  1. *Kein Neubeurteilungsanspruch ohne Ausreise und reduziertes Gewicht (E. 4.1, E. 4.3, E. 5.1, E. 5.3)*: Nach einem strafrechtlich begründeten Widerruf setzt eine Pflicht zum Eintreten auf ein neues Gesuch grundsätzlich eine rund fünfjährige klaglose Bewährung im Ausland voraus (vorausgesetzt, den Angehörigen ist das Familienleben im Heimatstaat unzumutbar). Ohne Ausreise besteht nach Art. 29 Abs. 1 BV (auch im Bereich des FZA und von Art. 8 EMRK bzw. Art. 3 Abs. 1 KRK) nur ausnahmsweise ein Neubeurteilungsanspruch bei wesentlicher Veränderung der Umstände. Entwicklungen, die auf der Missachtung der rechtskräftigen Wegweisung beruhen — etwa die Intensivierung der Beziehung zur niedergelassenen Ehefrau und zum eingebürgerten Sohn —, tragen nur reduziertes Gewicht, selbst wenn der Beschwerdeführer den Ausgang bundesgerichtlicher Verfahren prozedural in der Schweiz abwarten durfte.
+  2. *Zeitablauf, Einreiseverbot und Abgrenzung zu EGMR P.J. und R.J. (E. 5.2)*: Klagloses Verhalten seit rund viereinhalb Jahren, Schuldensanierungsbemühungen, die Löschung von Strafregistereinträgen und die Wiedererlangung des Führerausweises überschreiten nicht die mit Zeitablauf und hängigem Verfahren erwartbare Entwicklung. Ein trotz Zeitablaufs vom SEM verfügtes Einreiseverbot akzentuiert das Fernhalteinteresse selbst dann, wenn es sistiert und angefochten ist. Gegenüber EGMR *P.J. und R.J. gegen die Schweiz* (Nr. 52232/20) fehlt es bei wiederholter Straffälligkeit und verneinter positiver Legalprognose an einer vergleichbaren Ausgangslage, sodass im blossen Eintretensverfahren keine umfassende neue Rückfallrisikoprüfung nach Art. 5 Anhang I FZA vorzunehmen war.
+  3. *Gesundheitliche Verschlechterung und prozeduraler Aufenthalt (E. 2.6, E. 5.4)*: Ein fortgeschrittenes Irismelanom begründet keine wesentliche Änderung der Umstände, wenn weder mangelnde medizinische Versorgung im Heimatstaat noch aktuelle Pflegebedürftigkeit durch Angehörige dargetan sind. Nach dem kantonalen Sachentscheid ist das separate Verfahren zum prozeduralen Aufenthalt (`2C_524/2024`) als gegenstandslos abzuschreiben (`2C_333/2026` abgewiesen).
+* **Einschlägig für**: Rechtsfolgen nach rechtskräftigem Widerruf (Art. 63 AIG), Neubeurteilungsanspruch, Art. 8 EMRK, Art. 5 Anhang I FZA.
+
 ### [BGer 2C_188/2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_188_2026#e-4) (18.09.2026)
 * **Thema**: Rückstufung der Niederlassungsbewilligung (Art. 63 Abs. 2 AIG) trotz strafrichterlichem Härtefallverzicht auf Landesverweisung (Art. 63 Abs. 3 AIG); Verhältnismässigkeit bei schwerer Suchterkrankung.
 * **Sachverhalt**: Ein Ausländer mit Niederlassungsbewilligung fiel durch wiederholte Straftaten auf, die im Zusammenhang mit einer langjährigen, schweren Suchterkrankung standen, über eine reine Beschaffungskriminalität jedoch hinausgingen. Das Strafgericht sah wegen eines persönlichen Härtefalls nach Art. 66a Abs. 2 StGB von einer Landesverweisung ab. Die Migrationsbehörde stufte seine Niederlassungsbewilligung gestützt auf Art. 63 Abs. 2 i.V.m. Art. 58a Abs. 1 lit. a AIG auf eine befristete Aufenthaltsbewilligung zurück. Der Betroffene rügte eine Verletzung des Dualismusverbots (Art. 63 Abs. 3 AIG) sowie die Unverhältnismässigkeit und Ungeeignetheit der Massnahme angesichts seiner Suchterkrankung.
@@ -146,4 +159,4 @@ Zurück zum Hauptkommentar: [Art. 63 AIG — Widerruf der Niederlassungsbewillig
 
 ---
 
-*Stand der Rechtsprechung: September 2026*
+*Stand der Rechtsprechung: Dezember 2026*

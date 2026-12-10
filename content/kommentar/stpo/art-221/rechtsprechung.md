@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 221 StPO"
 weight: 99
 date: 2026-08-30
-lastmod: 2026-12-05
+lastmod: 2026-12-10
 description: "Übersicht der Rechtsprechung zu Art. 221 StPO – Dringender Tatverdacht, Fluchtgefahr, Kollusionsgefahr, einfache und qualifizierte Wiederholungsgefahr (Abs. 1bis n.F.), Ausführungsgefahr und Ersatzmassnahmen."
 tags: ["Rechtsprechung", "StPO", "Haft", "Untersuchungshaft", "Sicherheitshaft", "Tatverdacht", "Fluchtgefahr", "Kollusionsgefahr", "Wiederholungsgefahr", "Ausführungsgefahr", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_1064/2026 vom 30. November 2026 (Fünferbesetzung: Haftzweck bei Ausführungsgefahr nach Art. 221 Abs. 2 StPO ist die Verhinderung der angedrohten Tat, nicht weiterer Drohungen/Kontaktaufnahmen; abgesenkter Massstab bei Tötungsdrohung trotz Zeitablaufs; konkrete Prüfpflicht für aktives 24h-Electronic Monitoring bei mehrstündiger räumlicher Distanz und über einjähriger Haftdauer; E. 3.1.2, 3.3, 3.4.2, 3.5.2) sowie von BGer 7B_1433/2026 vom 30. November 2026 (Dringender Tatverdacht inkl. Taten aus der Minderjährigkeit; Kollusionsgefahr bei gewerbs- und bandenmässigem Diebstahl trotz Telefoncode-Bekanntgabe und jungem Alter; Handyauswertung vor Konfrontation; Untauglichkeit eines Kontaktverbots bei offenem Personenkreis und fehlender Verlässlichkeit; E. 3.3, 4.3.2, 4.4, 5.4) unter II. Weitere Bundesgerichtsentscheide. Prüfweg: entscheidsuche.ch (search_by_case_number) mit total: 0; amtliche Volltexte ab relevancy.bger.ch geladen; Verlinkung auf Rückfall-URLs https://mcp.opencaselaw.ch/entscheid/bger_7B_1064_2026 bzw. bger_7B_1433_2026; alle Aussagen und Pinpoints gegen die Originaltexte geprüft."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -156,6 +160,28 @@ revisions:
 - **Ergebnis**: Abweisung der Beschwerde, soweit darauf eingetreten wird; Gutheissung des Gesuchs um unentgeltliche Rechtspflege.
 - **Einschlägig für**: Abs. 1 lit. b und Art. 237 StPO
 
+### [BGer 7B_1064/2026 vom 30. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1064_2026) E. 3.1–3.5 (Fünferbesetzung)
+- **Thema**: Ausführungsgefahr bei Tötungsdrohungen, Zeitablauf, Haftzweck nach Art. 221 Abs. 2 StPO und verschärfte Prüfpflicht für aktives Electronic Monitoring
+- **Sachverhalt**: Die Staatsanwaltschaft Bischofszell (TG) ermittelte gegen den Beschwerdeführer wegen Verdachts der Drohung (Art. 180 StGB) und weiterer schwerer Delikte (u.a. schwere Körperverletzung, Erpressung, mehrfache Nötigung und sexuelle Nötigung). Er soll zwischen März 2024 und September 2025 wiederholt aus Papier ausgeschnittene Buchstaben vor der Wohnung der Privatklägerin und deren Elternhaus abgelegt bzw. per Post zugestellt haben, die zu massiven Tötungs- und Vergewaltigungsdrohungen zusammengesetzt worden seien. Er wurde am 13. Oktober 2025 verhaftet und befand sich seither über ein Jahr in Präventivhaft; ein amtliches forensisch-psychiatrisches Gutachten diagnostizierte eine emotional-instabile Borderline-Persönlichkeitsstörung mit komorbiden Störungen und attestierte hohe Ausführungsgefahr. Das Obergericht des Kantons Thurgau wies seine Beschwerden gegen Haftverlängerung und Abweisung des Haftentlassungsgesuchs ab und verwarf Ersatzmassnahmen mit dem Argument, sie könnten weitere Drohungen oder digitale Kontaktaufnahmen nicht verhindern.
+- **Kernaussage**:
+  1. *Nachweis der Drohung*: Aktenkundige WhatsApp-Entschuldigungen für Drohungen, Wutausbrüche und Aggressionen sowie eine Zeugenaussage zum Ablegen der Papierbuchstaben mit gelben Gummihandschuhen tragen den Nachweis einer Drohung i.S.v. Art. 221 Abs. 2 StPO; fehlende DNA-/Fingerabdruckspuren auf den Buchstaben entkräften die Zeugenaussage wegen der Gummihandschuhe nicht (E. 3.3).
+  2. *Massstab bei drohender Tötung und Zeitablauf*: Bei zu befürchtender vorsätzlicher Tötung ist kein allzu hoher Massstab anzulegen; es genügt eine «deutliche Ausführungsgefahr» (E. 3.1.2). Dass zwischen den Drohungen und der Verhaftung rund 20 Monate bzw. mehrere Wochen ohne Ausführung verstrichen und inzwischen ein Jahr Haft vergangen ist, spricht grundsätzlich gegen eine unmittelbare Gefahr, wird aber angesichts der gutachterlich festgestellten Störung und des aggressiven Verhaltens gerade noch überwogen (E. 3.4.2).
+  3. *Haftzweck nach Art. 221 Abs. 2 StPO*: Zweck der Haft wegen Ausführungsgefahr ist nicht die Verhinderung weiterer Drohungen oder digitaler Kontaktaufnahmen, sondern die Verhinderung der **angedrohten Delikte** (hier Vergewaltigung und Tötung; E. 3.5.2 mit Hinweis auf BGE 151 IV 185 E. 2.8.1). Ein gewisses Restrisiko hat der Gesetzgeber in Kauf genommen; massgebend ist, ob es durch Ersatzmassnahmen auf ein zumutbares Mass reduziert werden kann (E. 3.5.2).
+  4. *Prüfpflicht für aktives Electronic Monitoring bei grosser Distanz*: Liegen die Lebensmittelpunkte von Beschuldigtem und potentiellem Opfer rund 2,5 bis 3 Stunden Reisezeit auseinander und dauert die Präventivhaft bereits über ein Jahr, muss die Vorinstanz konkret und sorgfältig prüfen, ob eine Kombination aus Kontaktverbot (Art. 237 Abs. 2 lit. g StPO) und elektronisch überwachter Ein- bzw. Ausgrenzung (Art. 237 Abs. 2 lit. c, Abs. 3 StPO) mit **aktiver elektronischer Überwachung** (24h-Echtzeitüberwachung) das Ausführungsrisiko auf ein zumutbares Mass senkt — weil sie abschreckend wirkt (Art. 237 Abs. 5 StPO) und bei mehrstündiger Anreisezeit im Alarmfall Zeit für eine polizeiliche Intervention lassen kann (E. 3.5.2).
+- **Ergebnis**: Teilweise Gutheissung der Beschwerde, Aufhebung des Beschlusses des Obergerichts des Kantons Thurgau und Rückweisung zur bundesrechtskonformen Prüfung möglicher Ersatzmassnahmen; im Übrigen Abweisung, soweit darauf eingetreten wird.
+- **Einschlägig für**: Abs. 2 und Art. 237 StPO
+
+### [BGer 7B_1433/2026 vom 30. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1433_2026) E. 3.3, E. 4.3–4.4 und E. 5.4
+- **Thema**: Dringender Tatverdacht (inkl. Jugendstraftaten), Kollusionsgefahr bei gewerbs- und bandenmässigem Diebstahl mit offenem Personenkreis und Untauglichkeit eines Kontaktverbots
+- **Sachverhalt**: Ein 2008 geborener, nicht im Strafregister verzeichneter Schweizer (der Jugendstrafjustiz wegen Fahrzeugdiebstählen bekannt und unter persönlicher Betreuung nach Art. 13 JStG) wurde am 26. August 2026 in Genf in einem Lokal festgenommen, als er mit vier weiteren Personen (darunter zwei Minderjährige und ein Komplize, dem der Kontakt zu ihm als jugendstrafrechtliche Ersatzmassnahme untersagt war) ein kurz zuvor geraubtes Motorrad zerlegte. Ihm wurden gewerbs- und bandenmässiger Diebstahl (Art. 139 Ziff. 3 StGB) sowie betrügerischer Missbrauch einer Datenverarbeitungsanlage mit einer gestohlenen Manor-Karte (Art. 147 StGB) vorgeworfen. Obwohl er sein Mobiltelefon mitsamt Zugangscodes herausgegeben hatte, bestätigte die Chambre pénale de recours (Genf) am 16. Oktober 2026 die Verlängerung der Untersuchungshaft wegen Kollusionsgefahr.
+- **Kernaussage**:
+  1. *Tatverdacht und Delikte aus der Minderjährigkeit*: Bei Verdacht auf gewerbs- und bandenmässigen Motorraddiebstahl dürfen im Haftprüfungsverfahren auch Verdachtsmomente für frühere Diebstähle mitberücksichtigt werden, die der Beschuldigte noch als Minderjähriger begangen haben soll, um die Indizien zu verdichten (E. 3.3).
+  2. *Bestreiten, Telefoncode und junges Alter bei Kollusionsgefahr*: Auch wenn das Bestreiten als Verteidigungsrecht geschützt ist, darf es bei noch ungeklärtem Sachverhalt und widersprüchlichen Aussagen der Beteiligten bei der Kollusionsprüfung einbezogen werden (E. 4.3.2). Die Bekanntgabe der Telefon-Zugangscodes und die Beschlagnahme des Geräts beseitigen die Gefahr nicht, dass der Beschuldigte auf anderem Weg mit nicht inhaftierten Mitbeschuldigten, dem Geschädigten oder noch nicht identifizierten Akteuren (zweiter Raubtäter, Lieferant der Manor-Karte) kommuniziert; auch das junge Alter (Jg. 2008) mindert die Kollusionsgefahr nicht (E. 4.3.1 f.).
+  3. *Handyauswertung vor Konfrontation*: Das Zuwarten mit den Konfrontationseinvernahmen bis nach der Analyse der Mobiltelefone mehrerer Beteiligter ist keine *fishing expedition* und verletzt bei zügiger Aktenführung weder Verteidigungsrechte noch das Beschleunigungsgebot (Art. 5 StPO; E. 4.3.2 und E. 5.4).
+  4. *Untauglichkeit eines Kontaktverbots (Art. 237 Abs. 2 lit. g StPO)*: Ein Kontaktverbot setzt grundsätzlich **bestimmte Personen** (*personnes déterminées*) voraus und ist untauglich, solange der Kreis der Beteiligten im Verlauf der Ermittlungen noch offen ist; zudem fehlt die erforderliche Verlässlichkeit (auch trotz Betreuung nach Art. 13 JStG), wenn der Beschuldigte bei seiner Festnahme bereits mit einem Komplizen angetroffen wurde, dem der Kontakt zu ihm gerichtlich verboten war (E. 4.4).
+- **Ergebnis**: Abweisung der Beschwerde (Bestätigung der Untersuchungshaft); Gutheissung der unentgeltlichen Rechtspflege.
+- **Einschlägig für**: Abs. 1 Ingress, Abs. 1 lit. b, Art. 237 Abs. 2 lit. g und Art. 5 StPO
+
 ### [BGer 7B_708/2026 vom 17.06.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-708-2026_2026-06-17.html) E. 3–5
 - **Thema**: Qualifizierte Wiederholungsgefahr bei Sexualdelikten (Abs. 1bis) und Voraussetzungen für Ersatzmassnahmen
 - **Kernaussage**: Werden einem Beschuldigten Vergewaltigungen zum Nachteil zweier vormaliger Partnerinnen vorgeworfen und diagnostiziert die Psychiatrie dranghafte Sexualität sowie dissoziale Züge, entfällt die Wiederholungsgefahr nicht mit dem Einwand, die Partnerschaften seien beendet; die Risikofaktoren aktualisieren sich bei jeder neuen Bekanntschaft. Ersatzmassnahmen (wie Sexualitäts- und Deeskalations-Coachings) können Haft erst ersetzen, wenn sie bereits in Haft begonnen wurden und erste verlässliche Berichte über die Kooperationsbereitschaft vorliegen.
@@ -219,4 +245,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-02*
+*Letzte Aktualisierung: 2026-12-10*

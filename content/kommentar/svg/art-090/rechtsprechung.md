@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 90 SVG"
 weight: 99
 date: 2026-09-05
-lastmod: 2026-10-01
+lastmod: 2026-12-10
 description: "Rechtsprechungssammlung zu Art. 90 SVG: Leitentscheide des Bundesgerichts und kantonale Praxis zu einfacher, grober und qualifiziert grober Verkehrsregelverletzung (Raserparagraf), Geschwindigkeitsschwellenwerten, Rechtsüberholen, Abstandsdelikten, Rotlicht, Vorsatzentkopplung und Ersttäterprivileg (Abs. 3ter)."
 tags: ["Rechtsprechung", "SVG", "Verkehrsregelverletzung", "Raser", "Eventualvorsatz", "qualifizierte grobe Verkehrsregelverletzung", "Ersttäterprivileg", "Strafzumessung", "Rechtsüberholen", "Abstand", "Rotlicht"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung BGE 151 IV 357 (Strafzumessung beim Ersttäterprivileg nach Art. 90 Abs. 3ter SVG, Pflicht zur Anwendung des erweiterten Strafrahmens ohne Anspruch auf Geldstrafe) und BGer 6B_414/2026 vom 16. November 2026 (5er-Besetzung; Bestätigung von 10 Monaten Freiheitsstrafe im Anschluss an BGE 151 IV 357, Nichtanwendbarkeit von Art. 41 StGB). Belege für BGE 151 IV 357 via entscheidsuche und für BGer 6B_414/2026 anhand des französischen Originaltexts (bger.ch) geprüft."
   - date: 2026-10-01
     by: "Glossagens Agent"
     model: "glm-5.2"
@@ -40,6 +44,13 @@ revisions:
 - **Kernaussage**: Abs. 3ter SVG ist eine «Kann-Vorschrift» ([E. 2.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-88_2025.html#consideration_2.6)). Die Prüfung der innerhalb der letzten zehn Jahre vor der Tat erfolgten Verurteilungen hängt nicht vom Datum der Erteilung des Führerausweises oder der Anzahl Jahre Fahrpraxis ab. Das Gericht ist nicht verpflichtet, die Mindeststrafe zu unterschreiten, selbst wenn die Voraussetzungen erfüllt sind.
 - **Einschlägig für**: Abs. 3ter (Ersttäterprivileg; Kann-Vorschrift; keine zwingende Strafmilderung)
 - **Link**: [BGE 151 IV 88](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-88_2025.html)
+
+### BGE 151 IV 357 (2025)
+- **Thema**: Art. 90 Abs. 3 und 3ter SVG i.V.m. Art. 41 und 47 StGB; Strafzumessung beim Raserdelikt; Erweiterter Strafrahmen; Kann-Vorschrift
+- **Sachverhalt**: Ein nicht vorbestrafter Student (Jahrgang 2002) fuhr im Oktober 2022 innerorts mit netto 103 km/h statt erlaubter 50 km/h (+53 km/h; Art. 90 Abs. 4 lit. b SVG). Die erste Instanz verurteilte ihn zu einer bedingten Geldstrafe von 180 Tagessätzen; das Waadtländer Kantonsgericht erhöhte auf Berufung der Staatsanwaltschaft auf eine bedingte Freiheitsstrafe von einem Jahr, weil kein «Härtefall» vorliege, um von Abs. 3 abzuweichen.
+- **Kernaussage**: Art. 90 Abs. 3ter SVG stellt eine «Kann-Vorschrift» in dem Sinne dar, dass das Gericht bei Ersttätern eine Freiheitsstrafe unter einem Jahr oder eine Geldstrafe aussprechen kann, dazu aber nicht verpflichtet ist; die Strafmilderung ist nicht obligatorisch und es besteht **kein Anspruch auf eine Geldstrafe** ([E. 2.1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-357_2025.html#consideration_2.1.1)). Sind die Voraussetzungen von Abs. 3ter erfüllt, darf das Gericht jedoch nicht frei zwischen dem Strafrahmen von Abs. 3 und jenem von Abs. 3ter wählen, sondern ist **verpflichtet**, den erweiterten Strafrahmen bei der Strafzumessung nach Art. 47 StGB zu berücksichtigen ([E. 2.1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-357_2025.html#consideration_2.1.1) und [E. 2.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-357_2025.html#consideration_2.3.3)). Kommt eine Geldstrafe in Betracht, richtet sich die Wahl einer Freiheitsstrafe nach Art. 41 Abs. 1 StGB und bedarf einer einlässlichen Begründung nach Art. 41 Abs. 2 StGB ([E. 2.1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-357_2025.html#consideration_2.1.2) und [E. 2.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-357_2025.html#consideration_2.3.3)). Aufhebung des vorinstanzlichen Urteils und Rückweisung.
+- **Einschlägig für**: Abs. 3ter (Ersttäterprivileg; Pflicht zur Berücksichtigung des erweiterten Strafrahmens; Verhältnis zu Art. 41 und 47 StGB; *lex mitior*)
+- **Link**: [BGE 151 IV 357](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-357_2025.html)
 
 ### BGE 142 IV 137 (2016)
 - **Thema**: Art. 90 Abs. 3 und 4 SVG; qualifiziert grobe Verkehrsregelverletzung; subjektive Voraussetzungen; Praxisänderung
@@ -106,6 +117,17 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und kantonale Rechtsprechung
+
+### BGer 6B_414/2026 vom 16. November 2026 (5er-Besetzung)
+- **Abteilung**: I. strafrechtliche Abteilung, 5er-Besetzung
+- **Thema**: Art. 90 Abs. 3ter SVG; Strafzumessung beim Raserdelikt; kein Anspruch auf Geldstrafe; Nichtanwendbarkeit von Art. 41 StGB bei zehn Monaten Freiheitsstrafe
+- **Sachverhalt**: Nach der Rückweisung durch [BGE 151 IV 357](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-357_2025.html) (innerorts netto 103 km/h statt 50 km/h im geliehenen Fahrzeug des Vaters) setzte die Cour d'appel pénale des Waadtländer Kantonsgerichts am 17. März 2026 unter Anwendung des erweiterten Strafrahmens von Art. 90 Abs. 3ter SVG eine bedingte Freiheitsstrafe von zehn Monaten (Probezeit drei Jahre) nebst einer Verbindungsbusse von Fr. 1'080.— fest. Der Beschuldigte verlangte vor Bundesgericht erneut eine Geldstrafe (180 Tagessätze). Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat.
+- **Kernaussagen**:
+  - Die Verhängung einer zehnmonatigen Freiheitsstrafe (unterhalb der einjährigen Mindeststrafe von Abs. 3) zeigt, dass die Vorinstanz den erweiterten Strafrahmen von Art. 90 Abs. 3ter SVG konkret angewendet und die Vorgaben des Rückweisungsentscheids beachtet hat (E. 1.3.2, E. 1.3.4).
+  - Art. 41 StGB und die erhöhte Begründungspflicht nach Art. 41 Abs. 2 StGB greifen nur dann, wenn eine auf höchstens 180 Tagessätze (sechs Monate) beschränkte Geldstrafe nach Art. 34 Abs. 1 StGB überhaupt in Betracht kommt. Erfordert die schuldangemessene Strafe zehn Monate, ist eine Geldstrafe von vornherein ausgeschlossen (E. 1.3.2, E. 1.3.5).
+  - Trotz knapper Schwellenwertüberschreitung (+53 km/h nach Art. 90 Abs. 4 lit. b SVG), jungen Alters und seitherigen Wohlverhaltens überschritt das Sachgericht sein weites Ermessen nach Art. 47 StGB nicht, indem es angesichts des nichtigen Beweggrunds (blosses Fahrvergnügen), der fehlenden Einsicht in die Gefährlichkeit des Verhaltens und der bloss relativen Kooperation (Bestreiten bis zur Konfrontation mit der Radaraufnahme in der erstinstanzlichen Verhandlung) auf ein schweres Verschulden und zehn Monate Freiheitsstrafe erkannte; die Berücksichtigung fehlender Reue/Einsicht verletzt *nemo tenetur* nicht (E. 1.2, E. 1.3.3, E. 1.3.5). Das Fehlen von Vorstrafen wirkt bei der Strafzumessung neutral (E. 1.1.2, E. 1.3.5).
+- **Einschlägig für**: Abs. 3ter (Strafzumessung nach Art. 47 StGB; Abgrenzung zu Art. 41 StGB und Art. 34 Abs. 1 StGB; Freiheitsstrafe unter einem Jahr)
+- **Link**: [BGer 6B_414/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_414_2026)
 
 ### BGer 6B_966/2025 vom 8. Juni 2026 (5er-Besetzung, zur Publikation vorgesehen)
 - **Abteilung**: I. strafrechtliche Abteilung, 5er-Besetzung
@@ -274,4 +296,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-12*
+*Letzte Aktualisierung: 2026-12-10*

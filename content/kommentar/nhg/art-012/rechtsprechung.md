@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 12 NHG"
 weight: 99
 date: 2026-12-09
-lastmod: 2026-12-09
-description: "Übersicht der Entscheide zu Art. 12 NHG (Bundesgericht, kantonale Instanz): Bundesaufgabe als Voraussetzung, Gemeindebeschwerde, ideeller Zweck, gesamtschweizerische Tätigkeit, Rügebereich, Abs. 1bis, VBO, Ermächtigung der Sektionen, Einsprachebeteiligung, Kosten."
+lastmod: 2026-12-10
+description: "Übersicht der Entscheide zu Art. 12 NHG (Bundesgericht, kantonale Instanz): Bundesaufgabe als Voraussetzung, Gemeindebeschwerde, ideeller Zweck, gesamtschweizerische Tätigkeit, Rügebereich, Abs. 1bis, VBO, Ermächtigung der Sektionen, Einsprachebeteiligung, aufschiebende Wirkung, Kosten."
 tags: ["Rechtsprechung", "NHG", "Verbandsbeschwerde", "Natur- und Heimatschutz"]
 revisions:
+  - date: 2026-12-10
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 1C_548/2026 vom 26.11.2026 ergänzt. Volltext direkt von relevancy.bger.ch abgerufen (noch nicht auf entscheidsuche.ch); Sachverhalt, E. 1–4 und Dispositiv im Volltext gelesen und gegen den Originaltext geprüft."
   - date: 2026-12-09
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -175,6 +179,16 @@ revisions:
 ---
 
 ## II. Bundesgericht: weitere Urteile
+
+### [BGer 1C_548/2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_548_2026)
+
+**Urteil vom 26. November 2026 (BirdLife Schweiz, Naturschutzgebiet «Aaredelta am Bielersee»)**
+
+**Kernsatz:** Ein kantonaler Schutzbeschluss, der dem Schutz von Biotopen von nationaler Bedeutung und dem Artenschutz dient, ergeht in Erfüllung einer Bundesaufgabe (Art. 78 Abs. 2 BV, Art. 2 NHG); der im Anhang der VBO aufgeführte Schweizer Vogelschutz SVS/BirdLife Schweiz ist nach Art. 12 NHG i.V.m. Art. 89 Abs. 2 lit. d BGG beschwerdeberechtigt, und bei drohender Verzögerung des bundesrechtlich gebotenen Biotopschutzes kann ein nicht wieder gutzumachender Nachteil nach Art. 93 Abs. 1 lit. a BGG bejaht werden (E. 1). Ficht eine Organisation einen aus ihrer Sicht ungenügenden Schutzerlass an, begründet die Verweigerung des Entzugs der aufschiebenden Wirkung keine Verletzung von Art. 29 Abs. 1 oder Art. 29a BV und keine faktische Vereitelung des Verbandsbeschwerderechts, sofern das kantonale Recht einstweilige Regelungsmassnahmen zulässt, bei planerischen Erlassen eine Abhängigkeit zum unangefochtenen Teil bestehen kann und Rechtssicherheit sowie Akzeptanz der Kompromisslösung gegen wiederholte kurzfristige Regelungswechsel sprechen (E. 3.2–3.5). Abweisung; Gerichtskosten Fr. 1'000.-- (E. 4, Dispositiv).
+
+*Gelesen: Sachverhalt, E. 1–4; Dispositiv (Volltextabruf über relevancy.bger.ch).*
+
+---
 
 ### [BGer 1C_250/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-250-2026_2026-09-14.html)
 
