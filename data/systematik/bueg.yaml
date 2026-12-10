@@ -1,0 +1,42 @@
+# Systematik-Gliederung BüG (SR 141.0) — Grundlage der generierten Artikelübersicht.
+# Gliederung aus der Fedlex-Konsolidierung vom 1.9.2023 übernommen (Titel und Kapitel).
+# Zuordnung über die Artikelnummer im Verzeichnisnamen; ein Artikel landet in der engsten Gruppe.
+gruppen:
+  - name: "1. Titel: Erwerb und Verlust von Gesetzes wegen"
+    von: 1
+    bis: 8
+  - name: "2. Titel: Erwerb und Verlust durch behördlichen Beschluss"
+    von: 9
+    bis: 42
+  - name: "Ordentliche Einbürgerung"
+    von: 9
+    bis: 19
+    ebene: 2
+  - name: "Erleichterte Einbürgerung"
+    von: 20
+    bis: 25
+    ebene: 2
+  - name: "Wiedereinbürgerung"
+    von: 26
+    bis: 29
+    ebene: 2
+  - name: "Gemeinsame Bestimmungen"
+    von: 30
+    bis: 36
+    ebene: 2
+  - name: "Entlassung und Entzug"
+    von: 37
+    bis: 42
+    ebene: 2
+  - name: "3. Titel: Feststellungsverfahren"
+    von: 43
+    bis: 43
+  - name: "4. Titel: Bearbeitung von Personendaten und Amtshilfe"
+    von: 44
+    bis: 45
+  - name: "5. Titel: Rechtsschutz"
+    von: 46
+    bis: 47
+  - name: "6. Titel: Schlussbestimmungen"
+    von: 48
+    bis: 52

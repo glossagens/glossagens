@@ -1,0 +1,12 @@
+# Systematik-Gliederung BG-KKE (SR 211.222.32) — Grundlage der generierten Artikelübersicht.
+# Gliederung aus der Fedlex-Konsolidierung vom 1.7.2009 übernommen (Abschnitte).
+gruppen:
+  - name: "1. Abschnitt: Allgemeine Bestimmungen"
+    von: 1
+    bis: 2
+  - name: "2. Abschnitt: Internationale Kindesentführung"
+    von: 3
+    bis: 14
+  - name: "3. Abschnitt: Schlussbestimmungen"
+    von: 15
+    bis: 16

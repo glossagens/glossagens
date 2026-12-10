@@ -68,6 +68,9 @@ betmg:
 bewg:
   standard: [verwaltungsrecht, sachenrecht]
 
+bg-kke:
+  standard: [familienrecht.kinder, ipr]
+
 bgbb:
   standard: [baeuerliches_bodenrecht]
   artikel:
@@ -197,6 +200,9 @@ nhg:
 
 ndg:
   standard: [staatsorganisation.behoerden, verwaltungsrecht]
+
+bueg:
+  standard: [buergerrecht]
 
 ohg:
   standard: [strafprozess, verwaltungsrecht]
