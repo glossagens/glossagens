@@ -33,6 +33,11 @@ defaultContentLanguage = "de"
 # treffen kann.
 enableGitInfo = true
 
+# Keine RSS-Feeds (`index.xml` wird nirgends verlinkt; spart ~57 MB und ~1'100 Dateien)
+# und keine internen Audit-Protokolle in die öffentliche Ausgabe kopieren (~23 MB).
+disableKinds = ['RSS']
+ignoreFiles = ['audit-report\.json$']
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]

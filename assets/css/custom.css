@@ -201,6 +201,58 @@ aside.hextra-sidebar,
   font-size: 13.5px;
 }
 
+/* Ausgelagerte Sidebar-Link-Klassen (layouts/_partials/sidebar.html) */
+.gl-sb-a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  flex-grow: 1;
+  cursor: pointer;
+  border-radius: .125rem;
+  padding: .375rem .5rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  transition: color .15s, background-color .15s;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+.gl-sb-a:focus-visible,
+.gl-sb-toc-a:focus-visible {
+  outline: 2px solid var(--gg-accent, #92400e);
+  outline-offset: -2px;
+}
+.gl-sb-a-ch { padding-right: 2rem; }
+.gl-sb-a-def { color: #6b7280; }
+.gl-sb-a-def:hover { background-color: #f3f4f6; color: #111827; }
+.dark .gl-sb-a-def { color: #a3a3a3; }
+.dark .gl-sb-a-def:hover { background-color: rgba(255,255,255,.05); color: #f9fafb; }
+.gl-sb-a-act {
+  background-color: rgba(180,83,9,.1);
+  font-weight: 600;
+  color: var(--gg-accent, #92400e);
+}
+.dark .gl-sb-a-act {
+  background-color: rgba(217,119,6,.15);
+  color: #f59e0b;
+}
+.gl-sb-toc-a {
+  display: flex;
+  gap: .5rem;
+  cursor: pointer;
+  border-radius: .125rem;
+  padding: .375rem .5rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  word-break: break-word;
+  color: #6b7280;
+  transition: color .15s, background-color .15s;
+}
+.gl-sb-toc-a::before { content: '#'; opacity: .25; }
+.gl-sb-toc-a:hover { background-color: #f3f4f6; color: #111827; }
+.dark .gl-sb-toc-a { color: #a3a3a3; }
+.dark .gl-sb-toc-a:hover { background-color: rgba(255,255,255,.05); color: #f9fafb; }
+
 /* Sticky-Bottom-Blöcke (Edit-Link, Theme-Toggle) im Sidebar/TOC
    → kein weisses Kasten-Overlay, kein weisser Schlagschatten */
 .hextra-toc .hx\:sticky.hx\:bottom-0,
