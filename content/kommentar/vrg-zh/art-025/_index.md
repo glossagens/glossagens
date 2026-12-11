@@ -17,6 +17,8 @@ revisions:
     note: "Neukommentierung von § 25 VRG ZH (aufschiebende Wirkung). 17 Entscheide (16 des Verwaltungsgerichts, BGE 129 II 286) auf entscheidsuche.ch im Volltext gelesen; je Fundstelle wörtlicher Trägersatz protokolliert. Lehre (Kiener) nur über die Zitierung in den Entscheiden erfasst, Werke nicht geprüft. Stand der Gesetzgebung nicht geprüft; Abs. 2 lit. b (Stimmrechtssachen) mangels Entscheiden nicht kommentiert. Gesetzeswortlaut nicht abgeschrieben (Shortcode)."
 ---
 
+## Gesetzeswortlaut
+
 {{< wortlaut >}}
 
 ## I. Überblick und Bedeutung
