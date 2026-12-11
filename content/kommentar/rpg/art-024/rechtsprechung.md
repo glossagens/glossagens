@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 24 RPG"
 weight: 99
 date: 2026-05-17
-lastmod: 2026-09-17
+lastmod: 2026-12-11
 description: "Übersicht der Rechtsprechung zu Art. 24 RPG: Leitentscheide und kantonale Praxis zu Standortgebundenheit, Alternativenprüfung, negativer Standortgebundenheit und Planungspflicht."
 tags: ["Rechtsprechung", "RPG", "Standortgebundenheit", "Ausnahmebewilligung", "Bauen ausserhalb der Bauzonen", "Praxiskommentar"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 1C_58/2026 vom 17. November 2026 (publiziert am 11.12.2026, E. 2–3) zu betoniertem Wasserreservoir, Tank-/Füll-/Waschplatz und Ressourcenkreislauf auf Fruchtfolgeflächen. Geprüft anhand des offiziellen BGer-Volltextes (1C_58_2026.txt); entscheidsuche.ch-Abfrage ohne Treffer, Verlinkung gemäss Rückfallregel auf opencaselaw."
   - date: 2026-09-17
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -59,6 +63,11 @@ revisions:
 
 ## II. Weitere Entscheide (Kasuistik, Detailfragen und kantonale Praxis)
 
+### Betoniertes Wasserreservoir und Ressourcenkreislauf auf Fruchtfolgeflächen
+**[BGer 1C_58/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_58_2026)**  
+*Sachverhalt*: Der Betreiber eines landwirtschaftlichen Nebenbetriebs mit einer Walnussplantage (1,5 ha) und offener Ackerfläche (3,1 ha) auf einer als Fruchtfolgefläche erfassten Parzelle in Pieterlen (BE) ersuchte um eine Teilbaubewilligung für ein 300 m² grosses betoniertes Untergeschoss (765 m³ Wasserreservoir mit Schmutz- und Sauberwasserzellen sowie knapp 19 m² Gefahrenstofflager/Technikraum) mit einem darüberliegenden 54 m² grossen Tank-, Füll- und Waschplatz für Pflanzenschutzspritzen, Motorfahrzeuge und Walnüsse sowie einem 310 m² grossen bekiesten Vorplatz (E. 2). Er machte geltend, die massive Bauweise sei für die Wasserqualität und einen geschlossenen Ressourcenkreislauf (Wiederverwendung des Abwassers zur Bewässerung) objektiv notwendig bzw. standortgebunden.  
+*Kernaussage*: Zwar kann ein Wasserreservoir zur Bewässerung dem Grundsatz nach objektiv begründet sein (etwa als offenes Folienbecken oder Teich), doch fehlt es für die mit der Betonierung von Kulturland einhergehende Massivbauweise an der objektiven Notwendigkeit (E. 3.2–3.4). Ein geltend gemachter Ressourcenkreislauf vermag die Standortgebundenheit nicht zu begründen, wenn das BAFU aus ökologischer Sicht gewichtige Bedenken gegen das Ausbringen von mit Pflanzenschutzmitteln belastetem Spül- und Reinigungswasser auf dem Feld erhebt (E. 3.5). Damit stehen dem Vorhaben auch überwiegende Interessen des Bundesumweltschutzrechts (Art. 17 GSchG) entgegen, weshalb sowohl eine ordentliche Bewilligung (Art. 16a Abs. 1 RPG i.V.m. Art. 34 Abs. 4 lit. b RPV) als auch eine Ausnahmebewilligung nach Art. 24 Abs. 1 lit. b RPG ausgeschlossen sind (E. 3.6). Eine im Baubewilligungsverfahren erteilte kantonale Gewässerschutzbewilligung entfaltet mangels Bewilligungsfähigkeit des Gesamtvorhabens keine Rechtswirkungen (E. 3.5).
+
 ### Gastronomie und Beherbergung: Hotel Uto Kulm auf dem Uetliberg
 **[BGer 1C_328/2010 vom 7. März 2011](https://mcp.opencaselaw.ch/entscheid/bger_1C_328_2010)**  
 *Sachverhalt*: Der Wirt des Hotel-Restaurants Uto Kulm auf dem Uetliberg (Landwirtschaftszone) verglaste und überdachte ohne Bewilligung die Süd- und Rondoterrasse für den ganzjährigen Seminar- und Bankettbetrieb. Nachträglich berief er sich auf Art. 24 RPG und frühere Ausnahmebewilligungen.  
@@ -106,4 +115,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-17*
+*Letzte Aktualisierung: 2026-12-11*

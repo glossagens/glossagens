@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 20 OR — Nichtigkeit"
 weight: 99
 date: "2026-07-17"
-lastmod: 2026-08-18
+lastmod: 2026-12-11
 description: "Wichtige Bundesgerichtsentscheide zu Art. 20 OR: Nichtigkeit bei unmöglichem, widerrechtlichem oder sittenwidrigem Inhalt, Teilnichtigkeit, Rückabwicklung nichtiger Verträge."
 tags: ["Rechtsprechung", "OR", "Nichtigkeit", "Sittenwidrigkeit", "Widerrechtlichkeit", "Teilnichtigkeit", "Rückabwicklung", "Bereicherung"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 4A_82/2026 vom 2. Oktober 2026 (E. 3, 4, 6.1–6.5) unter Abschnitt V (Rechtsfolgen — Rückabwicklung) und Abschnitt VIII (Zeitstrahl): Formmangel bei Grundstückkaufvertrag (Art. 216 Abs. 1 OR), Vertragserhaltung bei Bereicherungsausgleich nach Treu und Glauben statt vollständiger Rückabwicklung. Prüfweg: Suche auf entscheidsuche.ch ohne Treffer (Rückfalllink auf opencaselaw); Volltextabgleich gegen amtlichen BGer-Entscheidtext."
   - date: 2026-08-18
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -61,6 +65,7 @@ Zurück zum Kommentar: [Art. 20 OR — Nichtigkeit](./)
 | Bezug | Jahr | Kurzbeschreibung | Erwägung |
 |-------|------|------------------|----------|
 | [BGE 134 III 438](https://mcp.opencaselaw.ch/entscheid/bge_BGE_134_III_438) | 2008 | **Rückabwicklung und subjektive Bewertung (Leitentscheid):** Art. 20 OR; Rückabwicklung nichtiger Verträge. Betrifft der Mangel nicht das Synallagma, sind Dienstleistungen oder Unterlassungen nach der subjektiven Bewertung der Parteien bereicherungsrechtlich zurückzuerstatten. Einschränkende Auslegung von Art. 66 OR auf die Fälle des eigentlichen Gaunerlohns (Änderung der Rechtsprechung) | E. 2.4, 3.2 |
+| [BGer 4A_82/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_82_2026) | 2026 | **Formmangel bei Grundstückkauf und Vertragserhaltung (Urteil vom 2. Oktober 2026):** Ungenügende Beurkundung einer Steuerüberwälzungsklausel als Teil des Kaufpreises (Art. 216 Abs. 1 OR). Trotz grundsätzlicher Ungültigkeit des gesamten Vertrags keine vollständige Rückabwicklung nach Abparzellierung, weitgehendem Vollzug und Umbauten der Käufer; stattdessen Vertragserhaltung bei Entschädigung nach Treu und Glauben bzw. Bereicherungsausgleich (Fr. 10'000.– ohne Zins statt Fr. 48'442.80) | E. 3, 4, 6.1–6.5 |
 
 ## VI. AGB und Vertragsfreiheit im Verhältnis zu Art. 20 OR
 
@@ -100,5 +105,6 @@ Zurück zum Kommentar: [Art. 20 OR — Nichtigkeit](./)
 | 2020 | BGE 146 III 225 | Sittenwidrigkeit bei markenrechtlichen Ansprüchen im Internet |
 | 2022 | BGE 148 III 57 | AGB-Geltung und -Auslegung |
 | 2024 | BGE 150 III 1 | Formmangel vs. inhaltliche Nichtigkeit |
+| 2026 | BGer 4A_82/2026 | Keine vollständige Rückabwicklung eines formungültigen Grundstückkaufvertrags nach weitgehendem Vollzug und Umbauten; Vertragserhaltung mit Bereicherungsausgleich nach Treu und Glauben |
 
-*Letzte Aktualisierung: 9.8.2026 · [Diese Seite bearbeiten](https://github.com/glossagens/glossagens/edit/main/content/kommentar/or/art-020/rechtsprechung.md) · [Anregung einreichen](/einreichung)*
+*Letzte Aktualisierung: 11.12.2026 · [Diese Seite bearbeiten](https://github.com/glossagens/glossagens/edit/main/content/kommentar/or/art-020/rechtsprechung.md) · [Anregung einreichen](/einreichung)*

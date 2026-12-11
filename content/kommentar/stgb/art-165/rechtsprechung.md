@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 165 StGB"
 weight: 99
 date: 2026-09-03
-lastmod: 2026-11-30
+lastmod: 2026-12-11
 description: "Übersicht der Rechtsprechung zu Art. 165 StGB — Misswirtschaft, Konkursverschleppung, Organhaftung und unternehmerisches Risiko."
 tags: ["Rechtsprechung", "StGB", "Misswirtschaft", "Konkursverschleppung", "Organhaftung"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 7B_768/2025 vom 26. Oktober 2026 (E. 3.3–3.4): Zwischenbilanz- und Anzeigepflicht des GmbH-Geschäftsführers bei begründeter Besorgnis der Überschuldung sowie Klarstellung, dass Misswirtschaft objektiv nicht zwingend eine Überschuldung voraussetzt. Prüfweg: search_by_case_number auf entscheidsuche.ch ohne Treffer (0 Treffer); Abgleich anhand des offiziellen BGer-Volltexts, Verlinkung über Rückfallregel auf opencaselaw."
   - date: 2026-11-30
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -55,6 +59,12 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 7B_768/2025 vom 26. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_768_2025), E. 3.3–3.4
+- **Thema**: Zwischenbilanz- und Anzeigepflicht eines GmbH-Geschäftsführers; Verschlimmerung der Vermögenslage bei Zahlungsunfähigkeit als Taterfolg
+- **Sachverhalt**: Der einzige Gesellschafter und Geschäftsführer einer GmbH liess trotz eines bereits in der Bilanz 2017 ausgewiesenen Kapitalverlusts, zweier Betreibungen im Juli 2018 (darunter einer mangels Kontodeckung zur Konkursandrohung führenden Pensionskassenforderung über CHF 20'182.90) sowie akuter Liquiditätsengpässe keine Zwischenbilanz erstellen und prüfen. Auch als die Gesellschaft spätestens per 31. Dezember 2019 überschuldet war, unterliess er die Benachrichtigung des Gerichts und belastete die GmbH durch die Betriebsfortführung mit weiteren Verbindlichkeiten (Fixkosten, Covid-19-Kredit), bis am 6. Oktober 2020 der Konkurs eröffnet wurde.
+- **Kernaussage**: Die Verletzung der gesellschaftsrechtlichen Pflicht des einzigen Geschäftsführers einer GmbH, bei begründeter Besorgnis der Überschuldung eine Zwischenbilanz zu erstellen und diese einem zugelassenen Revisor zur Prüfung zu unterbreiten (aArt. 820 Abs. 1 i.V.m. aArt. 725 Abs. 2 Satz 1 OR; heute Art. 820 i.V.m. Art. 725b OR), oder der Pflicht zur Benachrichtigung des Gerichts bei Überschuldung (aArt. 810 Abs. 2 Ziff. 7 OR) begründet eine arge Nachlässigkeit nach Art. 165 Ziff. 1 StGB. Bei Unterlassungen ist der Kausalzusammenhang erfüllt, wenn der Erfolg ohne das arg nachlässige Verhalten nach dem gewöhnlichen Lauf der Dinge mit grosser Wahrscheinlichkeit hätte vermieden werden können, wobei ein mitursächliches Verhalten genügt. Zudem setzt Art. 165 Ziff. 1 StGB in objektiver Hinsicht nicht zwingend das Vorliegen einer Überschuldung voraus; als tatbestandsmässiger Erfolg kommt auch die Verschlimmerung der Vermögenslage im Bewusstsein der Zahlungsunfähigkeit in Betracht.
+- **Einschlägig für**: Abs. 1 (Arge Nachlässigkeit des GmbH-Geschäftsführers, Taterfolg bei Zahlungsunfähigkeit, Unterlassungskausalität, Eventualvorsatz)
 
 ### [BGer 6B_455/2026 vom 21. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=21.10.2026_6B_455/2026), E. 2.1 ff.
 - **Thema**: Kausalitätsanforderungen bei Misswirtschaft (Mitursächlichkeit) und echte Konkurrenz zu Art. 164 StGB
@@ -122,4 +132,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-11-30*
+*Letzte Aktualisierung: 2026-12-11*

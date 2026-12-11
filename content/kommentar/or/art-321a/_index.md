@@ -2,10 +2,14 @@
 title: "Art. 321a OR — Sorgfalts- und Treuepflicht"
 weight: 321
 date: 2026-08-29
-lastmod: 2026-10-15
+lastmod: 2026-12-11
 description: "Kommentar zu Art. 321a OR – Allgemeine Treuepflicht des Arbeitnehmers, Nebentätigkeiten, Schwarzarbeit, Geschäftsgeheimnisse und Herausgabepflicht"
 tags: ["OR", "Arbeitsrecht", "Treuepflicht", "Sorgfaltspflicht", "Nebentätigkeit", "Geheimhaltung", "Schwarzarbeit", "Retrozessionen"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 4A_448/2025 vom 03.11.2026 (E. 4.2–4.3, E. 5.2) zur vertragswidrigen Nebentätigkeit ohne konkrete Interessenbeeinträchtigung und zur Abgrenzung von der fristlosen Kündigung. Prüfung: Abfrage über entscheidsuche.ch (noch nicht indexiert), Verifikation sämtlicher Pinpoints und Aussagen anhand des offiziellen französischen Volltexts (4A_448_2025.txt); Verlinkung gemäss Rückfallregel auf opencaselaw."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -42,6 +46,8 @@ Eine entgeltliche oder unentgeltliche Nebentätigkeit ist grundsätzlich zuläss
 - die Arbeitsleistung für den Hauptarbeitgeber nicht beeinträchtigt (z.B. durch Übermüdung oder Verletzung der Höchstarbeitszeiten nach ArG);
 - den Hauptarbeitgeber **nicht konkurrenziert**;
 - keine berechtigten betrieblichen oder Reputationsinteressen verletzt.
+
+**Vertragswidrige Nebentätigkeit und fristlose Kündigung (Art. 321a Abs. 1 und 3 OR i.V.m. Art. 337 OR)**: Verstösst eine Nebentätigkeit zugunsten Dritter gegen ein vertragliches Nebentätigkeits- oder Konkurrenzverbot, berührt dies zwar die Treuepflicht nach Art. 321a Abs. 1 und 3 OR, rechtfertigt jedoch nicht ohne Weiteres eine fristlose Entlassung als *ultima ratio*. Wie das Bundesgericht im Urteil [BGer 4A_448/2025 vom 03.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_448_2025) (E. 5.2, insb. E. 5.2.2; vgl. auch E. 5.1.2) bestätigt hat, fehlt es an einer objektiven, unheilbaren Zerstörung des Vertrauensverhältnisses, solange die Nebentätigkeit die Interessen des Arbeitgebers nicht konkret beeinträchtigt — namentlich weil sie weder auf die geschuldete Arbeitszeit übergreift noch Betriebsmittel des Arbeitgebers beansprucht — und der Arbeitnehmer im Betrieb keine gehobene Verantwortung trägt (im konkreten Fall eines Betriebsmitarbeiters bei zweimonatiger ordentlicher Kündigungsfrist). Ebenso wenig begründet der blosse Fund einer Visitenkarte eines Drittunternehmens oder die unbewiesene Behauptung eines Dritten am Arbeitsort über eine angebliche Entgeltzahlung eine Treuepflichtverletzung, wenn weder die tatsächliche Verwendung der Karte zur Leistungsanbahnung noch ein effektiver Zahlungseingang nachgewiesen ist (E. 4.2–4.3).
 
 ### 2. Absolutes Konkurrenzverbot während des bestehenden Vertrags
 Während der Dauer des Arbeitsverhältnisses gilt ein **gesetzliches, auch ohne schriftliche Abrede wirksames Konkurrenzverbot** ([BGE 134 III 433 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-433_2008.html#consideration_3)).

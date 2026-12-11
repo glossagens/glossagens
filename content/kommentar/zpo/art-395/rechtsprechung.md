@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 395 ZPO"
 weight: 395
 date: 2026-11-27
-lastmod: 2026-11-27
-description: "Rechtsprechungsübersicht zu Art. 395 ZPO: Leitentscheide des Bundesgerichts und kantonale Rechtsprechung zur kassatorischen Natur der Schiedsbeschwerde, Unzulässigkeit reformatorischer Leistungsbegehren, Rückweisungsbindung, Teilkassation und Honorarreform."
-tags: ["ZPO", "Schiedsgerichtsbarkeit", "Binnenschiedsgerichtsbarkeit", "Rechtsprechung", "Art. 395 ZPO", "Kassation", "BGer 4A_342/2026"]
+lastmod: 2026-12-11
+description: "Rechtsprechungsübersicht zu Art. 395 ZPO: Leitentscheide des Bundesgerichts und kantonale Rechtsprechung zur kassatorischen Natur der Schiedsbeschwerde, Unzulässigkeit reformatorischer Leistungsbegehren, Rückweisungsbindung (BGer 4A_304/2025), Teilkassation und Honorarreform."
+tags: ["ZPO", "Schiedsgerichtsbarkeit", "Binnenschiedsgerichtsbarkeit", "Rechtsprechung", "Art. 395 ZPO", "Kassation", "Rückweisungsbindung", "BGer 4A_342/2026", "BGer 4A_304/2025"]
+revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 4A_304/2025 vom 28.10.2026 (E. 5.1–5.6, Fünferbesetzung) zur Bindungswirkung von Rückweisungsentscheiden nach Art. 395 Abs. 2 ZPO ergänzt; entscheidsuche.ch geprüft (nicht indexiert), Sachverhalt und Kernaussage gegen den offiziellen französischen Volltext verifiziert, Rückfall-Link auf mcp.opencaselaw.ch gesetzt."
 ---
 
 ## I. Leitentscheide
@@ -33,6 +38,11 @@ tags: ["ZPO", "Schiedsgerichtsbarkeit", "Binnenschiedsgerichtsbarkeit", "Rechtsp
 **[BGer 4A_390/2014 vom 20.02.2015 E. 2.2](https://entscheidsuche.ch/view/CH_BGer_004_4A-390-2014_2015-02-20)**  
 - **Sachverhalt:** Anfechtung eines Zwischenschiedsspruchs über die Gültigkeit einer Schiedsklausel und die Schiedsfähigkeit des Streits.
 - **Kernaussage:** Bestätigung der rein kassatorischen Funktion der Schiedsbeschwerde nach Art. 389–395 ZPO i.V.m. Art. 77 Abs. 2 BGG. Die staatliche Rechtsmittelinstanz greift nicht in das Schiedsurteil ein, sondern hebt dieses im Mängelfall auf, damit das Schiedsgericht unter Beachtung der Rechtsauffassung des oberen Gerichts neu entscheidet.
+
+### Bindung an Rückweisungsentscheid, Verstoss gegen Art. 395 Abs. 2 ZPO und Ergebniswillkür
+**[BGer 4A_304/2025 vom 28.10.2026 E. 5.1–5.6](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025)**  
+- **Sachverhalt:** Nach Aufhebung bzw. Abänderung eines Zuständigkeitsentscheids in einem Genfer Ad-hoc-Binnenschiedsverfahren zwischen Gesellschaftern einer Privatbank und Nachkommen der Gründerfamilie hatte das Bundesgericht im Rückweisungsentscheid vom 7. Dezember 2020 (4A_528/2019) die These des Schiedsgerichts verworfen, wonach eine «dynastische Klausel» (*stipulation pour autrui*) unwiderruflich geworden sei. Im Zwischen- und Endschiedsspruch hielt das Schiedsgericht gleichwohl an dieser Unwiderruflichkeitsthese fest, stützte die Schadenersatzpflicht der Beklagten aber zugleich selbständig auf die Verletzung einer aus Treu und Glauben (Art. 2 ZGB; bestätigt nach Billigkeit) abgeleiteten Informationspflicht vor der Fusion von 1991.
+- **Kernaussage:** Ein Binnenschiedsgericht ist gemäss Art. 395 Abs. 2 ZPO an die Erwägungen des Rückweisungsentscheids gebunden, darf nur die offengelassenen Fragen prüfen und bleibt auch an seinen eigenen ersten Entscheid gebunden (E. 5.1.2). Greift es eine vom Bundesgericht im Rückweisungsentscheid bereits verworfene These erneut auf, verstösst es gegen Art. 395 Abs. 2 ZPO und handelt willkürlich im Sinne von Art. 393 lit. e ZPO (E. 5.6.1). Die Beschwerde wurde gleichwohl abgewiesen, weil der Schiedsspruch auf einer selbständigen, rechtlich und billigkeitsmässig nicht willkürlichen Alternativbegründung (Verletzung einer vorbestehenden Informationspflicht aus Treu und Glauben) beruhte und somit im Ergebnis nicht willkürlich war (E. 5.6.1–5.6.3).
 
 ---
 

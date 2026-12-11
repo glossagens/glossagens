@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 426 StPO"
 weight: 99
 date: 2026-07-11
-lastmod: 2026-11-23
-description: "Übersicht der Leitentscheide und kantonalen Rechtsprechung zu Art. 426 StPO – Kostentragungspflicht der beschuldigten Person und der Partei im selbstständigen Massnahmeverfahren."
-tags: ["Rechtsprechung", "StPO", "Kosten", "Verfahrenskosten", "Kostentragung", "Freispruch", "Einstellung", "Teilfreispruch", "Beschleunigungsgebot", "BGer 7B_155/2025", "BGer 7B_1239/2025", "Fürsorgepflicht"]
+lastmod: 2026-12-11
+description: "Übersicht der Leitentscheide und weiteren Rechtsprechung zu Art. 426 StPO – Kostentragungspflicht der beschuldigten Person und der Partei im selbstständigen Massnahmeverfahren."
+tags: ["Rechtsprechung", "StPO", "Kosten", "Verfahrenskosten", "Kostentragung", "Freispruch", "Einstellung", "Teilfreispruch", "Beschleunigungsgebot", "BGer 7B_155/2025", "BGer 7B_1239/2025", "BStGer BB.2025.4", "Fürsorgepflicht"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BStGer BB.2025.4 vom 30. November 2026 unter «II. Weitere Entscheide» ergänzt: Kostenauflage nach Art. 426 Abs. 2 StPO bei Verfahrenseinstellung (Verjährung) erfordert kein kontradiktorisches Beweisverfahren, sondern eine Würdigung der vorhandenen Akten unter Wahrung des rechtlichen Gehörs zu den Nebenfolgen (Volltextprüfung via entscheidsuche.ch)."
   - date: 2026-11-23
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -97,7 +101,17 @@ revisions:
 
 ---
 
-## II. Weitere Bundesgerichts- und Kantonsgerichtsentscheide
+## II. Weitere Entscheide
+
+### BStGer BB.2025.4 vom 30. November 2026, E. 3.3.1–3.4
+
+- **Thema**: Kostenauflage bei Verfahrenseinstellung wegen Verjährung nach Art. 426 Abs. 2 StPO; Beweiswürdigung anhand der vorhandenen Akten statt kontradiktorischem Beweisverfahren
+- **Sachverhalt**: Strafverfahren gegen drei Mitglieder des Präsidiums des Organisationskomitees der Fussball-Weltmeisterschaft 2006 (OK WM 2006) sowie den damaligen FIFA-Generalsekretär wegen Betrugs bzw. Gehilfenschaft zu Betrug im Zusammenhang mit einer Zahlung von CHF 6.7 Mio. im Jahr 2005 aus Mitteln des DFB e.V. Die Strafkammer des Bundesstrafgerichts stellte das Verfahren wegen Verjährungseintritts ein (`SK.2019.45`) und lehnte nach einer Rückweisung (`BB.2021.153`) mit Beschluss `SK.2022.32` vom 23. Dezember 2024 eine Kostenauflage nach Art. 426 Abs. 2 StPO ab, weil nach Abbruch der Hauptverhandlung kein kontradiktorisches Beweisverfahren stattgefunden habe und die Beschuldigten mehrheitlich die Aussage verweigert hätten.
+- **Kernaussage**: Eine Kostenauflage nach Art. 426 Abs. 2 StPO bei Verfahrenseinstellung (auch wegen Verjährungseintritts) setzt kein kontradiktorisches gerichtliches Beweisverfahren voraus (E. 3.3.1 f.). Da sich die Kostenauflage auf unbestrittene oder bereits klar nachgewiesene Umstände stützen muss und auch ein bestrittener Sachverhalt klar nachgewiesen sein kann, ist die Strafbehörde bzw. das Gericht befugt und verpflichtet, eine Würdigung aller im Entscheidzeitpunkt vorliegenden Beweismittel vorzunehmen (E. 3.3.2). Weil es im Kosten- und Entschädigungsverfahren nur um die Nebenfolgen der eingestellten Strafuntersuchung geht, finden Art. 331 Abs. 3 und Art. 341 Abs. 3 StPO sowie das Konfrontationsrecht keine Anwendung; gewahrt bleiben muss jedoch der Anspruch auf rechtliches Gehör zu den Kosten- und Entschädigungsfolgen im Schriftenwechsel (E. 3.3.3). Die Beschwerdekammer hob den Entscheid auf und wies die Sache zur Würdigung der vorhandenen Akten an die Strafkammer zurück (E. 3.4, 4).
+- **Einschlägig für**: Abs. 2 (Kostentragung bei Einstellung wegen Verjährung); Beweismass und Aktenwürdigung; Verhältnis zu Art. 331 Abs. 3 und Art. 341 Abs. 3 StPO; rechtliches Gehör bei Nebenfolgen
+- **URL**: [BStGer BB.2025.4](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2025-4_2026-11-30.pdf)
+
+---
 
 ### BGer 7B_1239/2025 vom 30. September 2026, E. 2.2–2.3.4
 
@@ -228,4 +242,4 @@ revisions:
 
 ## Prüfvermerk
 
-Die auf dieser Seite zitierten Urteile wurden am 23.10.2026 im Volltext über die Urteilsdatenbank `entscheidsuche.ch` bzw. am 23.11.2026 via `bger.ch` (BGer 7B_1239/2025) abgeglichen. Die Erwägungsanker `#consideration_X.Y` sind nur bei HTML-Dokumenten (BGE) gesetzt, bei denen sie im Quelltext nachgewiesen sind.
+Die auf dieser Seite zitierten Urteile wurden am 23.10.2026 und 11.12.2026 (BStGer BB.2025.4) im Volltext über die Urteilsdatenbank `entscheidsuche.ch` bzw. am 23.11.2026 via `bger.ch` (BGer 7B_1239/2025) abgeglichen. Die Erwägungsanker `#consideration_X.Y` sind nur bei HTML-Dokumenten (BGE) gesetzt, bei denen sie im Quelltext nachgewiesen sind; PDF-Dokumente (z.B. kantonale Entscheide und BStGer BB.2025.4) werden ohne Anker verlinkt.

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 163 ZGB"
 weight: 99
 date: "2026-06-28"
-lastmod: 2026-12-10
+lastmod: 2026-12-11
 description: "Rechtsprechungsübersicht zu Art. 163 ZGB – Unterhaltspflicht der Ehegatten: BGE-Entscheide thematisch geordnet"
 tags: ["ZGB", "Ehegattenunterhalt", "Rechtsprechung", "BGE", "Unterhaltspflicht"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_997/2025 vom 25. November 2026 in Abschnitt C (Existenzminimum und Mankotragung): Berücksichtigung der Vermögenssteuer im familienrechtlichen Existenzminimum bei günstigen finanziellen Verhältnissen, jedenfalls bei Anrechnung von Vermögenserträgen. Prüfweg: mcp__entscheidsuche__search_by_case_number ohne Treffer (total: 0), offiziellen französischen Volltext (E. 3.1–3.3) aus 5A_997_2025.txt gelesen und Pinpoints gegen den Originaltext geprüft; Verlinkung auf mcp.opencaselaw.ch/entscheid/bger_5A_997_2025."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -52,6 +56,7 @@ revisions:
 | [BGE 137 III 59](https://mcp.opencaselaw.ch/entscheid/bge_BGE_137_III_59) | 2010-11-30 | Schutz des Existenzminimums des Unterhaltsschuldners und Gleichbehandlung unterhaltsberechtigter Kinder bei Bemessung nach Art. 285 ZGB. |
 | [BGE 141 III 433](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_III_433) | 2015-01-01 | Erweitertes Existenzminimum und Bedürftigkeitsprüfung; angemessene Wohnkosten können über dem betreibungsrechtlichen Existenzminimum liegen. |
 | [BGE 143 III 233](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_III_233) | 2017-01-01 | Konkrete Einzelfallwürdigung bei Bedürftigkeitsprüfung; nicht schematische Anwendung des betreibungsrechtlichen Existenzminimums. |
+| [BGer 5A_997/2025](https://mcp.opencaselaw.ch/entscheid/bger_5A_997_2025) | 2026-11-25 | Bei günstigen finanziellen Verhältnissen zählt auch die tatsächlich bezahlte Vermögenssteuer zu den laufenden Steuern im familienrechtlichen Existenzminimum — insbesondere, aber nicht nur, wenn das Vermögen über seine Erträge dem Familienunterhalt dient; ihre Nichtberücksichtigung bei gleichzeitiger Anrechnung eines Vermögensertrags im Einkommen verletzt Art. 9 BV (E. 3.1–3.3). |
 
 ### D. Beitragsarten und Aufgabenverteilung
 

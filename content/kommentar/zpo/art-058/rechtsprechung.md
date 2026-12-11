@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 58 ZPO"
 weight: 2
 date: 2026-05-23
-lastmod: "2026-08-14"
+lastmod: 2026-12-11
 description: "Übersicht der Rechtsprechung zu Art. 58 ZPO — Dispositionsgrundsatz, Bestimmtheit der Rechtsbegehren, Streitgegenstand, Zusammenspiel mit der Untersuchungsmaxime im Familienrecht."
 tags: ["Rechtsprechung", "ZPO", "Dispositionsgrundsatz", "Offizialgrundsatz", "Untersuchungsmaxime"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 4A_188/2026 vom 12. Oktober 2026 (E. 2.2) zur Präjudiz-Abgrenzung bei antragsbedingter Beschränkung nach Art. 58 Abs. 1 ZPO. Prüfweg: Suche auf entscheidsuche.ch via mcp__entscheidsuche__search_by_case_number ohne Treffer (total: 0); Abgleich gegen offiziellen BGer-Volltext (4A_188_2026.txt, E. 2.2) und Verlinkung gemäss Rückfallregel auf opencaselaw; 4A_454/2025 via entscheidsuche.ch (search_by_case_number / fetch_document) verifiziert."
   - date: 2026-08-13
     by: "Claude Code"
     model: "claude-opus-5"
@@ -51,6 +55,16 @@ Die Bindung wirkt nicht nur gegen ein Zuviel im Dispositiv, sondern auch gegen e
 **Kernaussage**: Für den im Rahmen des Scheidungsverfahrens festzusetzenden nachehelichen Unterhalt gilt grundsätzlich die Dispositions- und Verhandlungsmaxime (Art. 58 Abs. 1 und Art. 277 Abs. 1 ZPO). Der eheliche Unterhalt unterliegt ebenfalls der Dispositionsmaxime; für die Sachverhaltsfeststellung gilt dort jedoch die beschränkte (soziale) Untersuchungsmaxime.
 
 Zeigt die praktisch wichtigste Gemengelage: Innerhalb eines einzigen Entscheids können für Kindesunterhalt, ehelichen und nachehelichen Unterhalt unterschiedliche Maximen gelten.
+
+## V. Tragweite antragsbedingter Beschränkungen in Präjudizien
+
+### [BGer 4A_188/2026, E. 2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_188_2026) (12.10.2026)
+
+**Sachverhalt**: Das Handelsgericht des Kantons Bern verpflichtete die PostFinance AG, das Postkonto eines auf der US-Sanktionsliste (OFAC) stehenden russischen Staatsbürgers in Schweizer Franken für den inländischen Zahlungsverkehr ohne betragsmässige Einschränkung weiterzuführen. Vor Bundesgericht berief sich die PostFinance auf das Urteil [BGer 4A_454/2025 vom 3. März 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-454-2025_2026-03-03.html) (zur Publikation vorgesehen) und machte geltend, ihre Kontoführungspflicht gegenüber einer US-sanktionierten Person sei auf Gutschriften und Lastschriften von maximal je Fr. 15'000.– pro Monat beschränkt.
+
+**Kernaussage**: Eine im Dispositiv eines früheren Leitentscheids enthaltene betragsmässige Beschränkung (hier auf Gutschriften und Lastschriften von maximal Fr. 15'000.– pro Monat sowie monatliche Bareinzahlungen von bis zu Fr. 15'000.– für QR-Rechnungen gemäss [BGer 4A_454/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-454-2025_2026-03-03.html), Sachverhalt lit. B.a) begründet keine allgemeine materielle Betragsobergrenze für spätere Fälle, wenn sie einzig darauf beruhte, dass der dortige Kläger sein Rechtsbegehren entsprechend eingeschränkt hatte und das Gericht wegen der Dispositionsmaxime (Art. 58 Abs. 1 ZPO) nicht mehr zusprechen durfte, als dieser verlangt hatte.
+
+Die Entscheidung verdeutlicht die Präjudiz-Abgrenzung anhand von Art. 58 Abs. 1 ZPO: Was ein Gericht aufgrund der Bindung an ein eingeschränktes Parteiantragsbegehren nicht übersteigen durfte, darf in späteren Verfahren mit unbeschränktem Rechtsbegehren nicht als materiell-rechtliche Schranke umgedeutet werden.
 
 ## Audit-Protokoll
 

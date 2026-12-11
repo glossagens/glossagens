@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 30 BV"
 weight: 99
 date: 2026-05-17
-lastmod: 2026-09-22
-description: "Übersicht der Rechtsprechung zu Art. 30 BV: Gesetzlicher Richter, Unabhängigkeit, Unparteiischkeit, Befangenheitsgründe, Vorbefassung, Vergleichsverhandlungen, Ausnahmegerichte, Wohnsitzrichter und Justizöffentlichkeit."
-tags: ["Rechtsprechung", "BV", "Gerichtliche Verfahren", "Gesetzlicher Richter", "Unabhängigkeit", "Unparteiischkeit", "Befangenheit", "Wohnsitzrichter", "Justizöffentlichkeit", "Art. 30"]
+lastmod: 2026-12-11
+description: "Übersicht der Rechtsprechung zu Art. 30 BV: Gesetzlicher Richter, Unabhängigkeit, Unvereinbarkeit, Unparteiischkeit, Befangenheitsgründe, Vorbefassung, Vergleichsverhandlungen, Ausnahmegerichte, Wohnsitzrichter und Justizöffentlichkeit."
+tags: ["Rechtsprechung", "BV", "Gerichtliche Verfahren", "Gesetzlicher Richter", "Unabhängigkeit", "Unvereinbarkeit", "Unparteiischkeit", "Befangenheit", "Wohnsitzrichter", "Justizöffentlichkeit", "Art. 30"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um die heute veröffentlichten Entscheide BGer 7F_68/2026 vom 5. November 2026 (zur Publikation vorgesehen, unter I. Leitentscheide) und BGer 7B_601/2026 vom 16. November 2026 (unter II. Weitere Entscheide). entscheidsuche.ch lieferte für beide Urteile keinen Treffer (zu 7F_68/2026 nur Zwischenverfügung vom 13.10.2026), daher Rückfallverlinkung auf https://mcp.opencaselaw.ch/entscheid/bger_7F_68_2026 bzw. bger_7B_601_2026; Sachverhalte, Kernaussagen und Pinpoints (7F_68/2026: E. 1.1–1.2, 3–4, 6.4–6.5, 8.2, 9; 7B_601/2026: E. 3.1–3.4) direkt gegen die offiziellen BGer-Volltexte geprüft."
   - date: 2026-09-22
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -23,6 +27,13 @@ revisions:
 # Rechtsprechung zu Art. 30 BV
 
 ## I. Leitentscheide
+
+### Innergerichtliche Unabhängigkeit, persönliche Unvereinbarkeit (Art. 8 Abs. 1 Bst. a BGG) und Revisionsgrund nach Art. 121 Bst. a BGG
+[BGer 7F_68/2026 vom 5. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7F_68_2026) (zur Publikation vorgesehen)  
+* **Sachverhalt**: Ein wegen versuchter vorsätzlicher Tötung verurteilter Beschwerdeführer verlangte die Revision des bundesgerichtlichen Urteils 7B_80/2025 vom 29. Mai 2026 (Spruchkörperbestimmung am 1. April 2026 unter dem Vorsitz von Bundesrichterin Beatrice van de Graaf; Zustellung am 9. Juli 2026). Ein Expertenbericht ergab, dass zwischen ihr (II. strafrechtliche Abteilung) und Bundesrichter Yves Donzallaz (II. öffentlich-rechtliche Abteilung) von Mai 2025 bis Ostern 2026 (5. April 2026) eine elfmonatige Paarbeziehung mit regelmässigen Übernachtungen, Hausschlüssel, gemeinsamen Ferien und familiären Kontakten bestanden hatte, bei Beibehaltung getrennter Wohnungen und ohne finanzielle Verflechtung. Nach Gesamtausstand der II. strafrechtlichen Abteilung wies der Bundesgerichtspräsident das Revisionsverfahren der II. zivilrechtlichen Abteilung zu.
+* **Kernaussage**: Das Bundesgericht hiess das Revisionsgesuch gut und hob das Urteil 7B_80/2025 auf. Bei Gesamtausstand einer Abteilung bezeichnet der Bundesgerichtspräsident in sinngemässer Anwendung von Art. 18 Abs. 3, Art. 32 Abs. 1 und Art. 37 Abs. 3 BGG sowie Art. 36 Abs. 3 BGerR den Ersatzspruchkörper aus einer anderen Abteilung (E. 1.1). Persönliche Unvereinbarkeiten (Art. 8 BGG) sichern auf institutioneller Ebene die innergerichtliche Unabhängigkeit («richterliche Sozialfreiheit») und untersagen bei ihrem Vorliegen beiden Gerichtsmitgliedern die Amtsausübung — auch in verschiedenen Spruchkörpern; die Mitwirkung verletzt Art. 30 Abs. 1 BV und bildet einen Revisionsgrund nach Art. 121 Bst. a BGG, dessen Frist erst mit Entdeckung und Urteilszustellung läuft (E. 1.2, 3–4, 6.4.1–6.4.2). Nach Koordinationsverfahren (Art. 23 Abs. 2 BGG) gilt für eine «dauernde Lebensgemeinschaft» nach Art. 8 Abs. 1 Bst. a BGG ein tieferer Massstab als im Familienrecht (einstimmig); es genügt bei objektiver Betrachtung bereits der Anschein einer auf Dauer angelegten Paarbeziehung (mit 26 gegen 5 Stimmen), unabhängig davon, dass die Beziehung am Urteilstag bereits geendet hatte (E. 6.4.3–6.5, 9).
+
+---
 
 ### Grenzen der Befangenheit bei gerichtlichen Vergleichsverhandlungen (Art. 124 Abs. 3 ZPO)
 [BGE 152 III 61](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-61_2026.html) (Urteil 4A_237/2025 vom 4. August 2025)  
@@ -142,3 +153,10 @@ revisions:
 [BGer 1C_84/2026 vom 15. Januar 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-84-2026_2026-01-15.html); [BGer 7B_64/2026 vom 31. Juli 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-64-2026_2026-07-31.html)  
 * **Sachverhalt**: Parteien verlangten den Ausstand von Gerichtspersonen wegen Parteizugehörigkeit (SVP) oder richteten pauschale Ausstandsgesuche gegen ganze Spruchkörper nach abgewiesenen Zwischenverfügungen.
 * **Kernaussage**: Die Parteizugehörigkeit einer Justizperson begründet für sich allein keinen Anschein der Befangenheit. Unvorteilhafte Zwischenentscheide stellen keine schwere Amtspflichtverletzung dar; pauschale Ausstandsgesuche gegen unbeteiligte Richter sind unzulässig.
+
+---
+
+### Einzelner fehlerhafter Zwischenentscheid über die amtliche Verteidigung begründet keinen Befangenheitsanschein
+[BGer 7B_601/2026 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_601_2026)  
+* **Sachverhalt**: In einem Genfer Berufungsstrafverfahren mit 92 Bundesordnern Aktenumfang bewilligte die Verfahrensleiterin kurz nach Fallübernahme die Freigabe einer Kaution von Fr. 250'000.-- an eine frühere Anwältin und wies kurz darauf das Gesuch des Beschuldigten um amtliche Verteidigung ab, weil diese Mittel ihm zugerechnet werden müssten. Nachdem der Beschuldigte ihren Ausstand wegen Vorabfestlegung verlangt hatte, anerkannte die Richterin, zwei Aktenstücke von 2017 übersehen zu haben, wonach die frühere Anwältin die Kaution selbst vorgeschossen hatte, und bot spontan eine Wiedererwägung an.
+* **Kernaussage**: Das Bundesgericht wies die Beschwerde ab, soweit darauf einzutreten war. Art. 56 lit. f StPO konkretisiert Art. 30 Abs. 1 BV und Art. 6 Ziff. 1 EMRK (E. 3.2.1). Ein einzelner, nachträglich als fehlerhaft erkannter Zwischenentscheid begründet für sich allein keinen objektiven Anschein der Befangenheit; nur besonders schwere oder wiederholte Amtspflichtverletzungen zuungunsten derselben Partei wecken den Verdacht der Parteilichkeit (E. 3.2.3). Vorliegend lag angesichts des aussergewöhnlichen Aktenumfangs, der unüblichen Vorschusskonstellation und der Passivität des Verteidigers ein blosses Versehen ohne endgültige Vorabfestlegung vor, zumal die Richterin ihren Irrtum sofort einräumte und zur Wiedererwägung bereit war (E. 3.3–3.4.3).

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 NHG"
 weight: 99
 date: 2026-12-09
-lastmod: 2026-12-09
+lastmod: 2026-12-11
 description: "Übersicht der Entscheide zu Art. 6 NHG (Bundesgericht, Bundesverwaltungsgericht, kantonale Gerichte): Inventare des Bundes, leichter und schwerer Eingriff, nationales Eingriffsinteresse, Variantenprüfung, Gutachten ENHK/EKD."
 tags: ["Rechtsprechung", "NHG", "Bundesinventare", "BLN", "ISOS"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um TC VD CDAP AC.2026.0035 vom 03.11.2026 (mittelbare Schutzwirkung des ISOS bei kommunaler Baubewilligung im Verhältnis zu Ästhetikklauseln und Verdichtung). Entscheid via entscheidsuche (search_by_case_number, fetch_document ID VD_TC_031_AC-2026-0035_2026-11-03) im Volltext (E. 1–4, Dispositiv) gelesen; HTML-Anker geprüft (keine consideration_-IDs)."
   - date: 2026-12-09
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -204,5 +208,17 @@ revisions:
 **Kernsatz:** Abgrenzung von Art. 3 und Art. 6 NHG innerhalb einer Anlage.
 
 *Nur Treffer-Ausschnitt.*
+
+---
+
+### [TC VD CDAP AC.2026.0035](https://www.entscheidsuche.ch/docs/VD_Omni/VD_TC_031_AC-2026-0035_2026-11-03.html)
+
+**Urteil vom 3. November 2026 (Wohnbauprojekt Avenue Jolimont, Lausanne; ISOS-Perimeter 73/74)**
+
+**Sachverhalt:** Die Eigentümerin einer Parzelle in der «zone mixte de forte densité» und in den ISOS-Perimetern 73 und 74 (Erhaltungsziel B) beantragte nach Aufhebung eines früheren Vorhabens durch das Bundesgericht (1C_126/2020) ein redimensioniertes Mehrfamilienhaus mit zehn Wohnungen (Grundfläche unter 200 m², 10 m Abstand zum südlichen Biotop, von der kantonalen DGE-BIODIV unter Auflagen bewilligt). Die Stadt Lausanne verweigerte die Baubewilligung gestützt auf die Ästhetikklauseln (Art. 86 LATC/VD, Art. 69 RPGA) in Verbindung mit dem ISOS.
+
+**Kernsatz:** Bei einer ordentlichen kommunalen Baubewilligung in der Bauzone liegt keine Bundesaufgabe vor; das ISOS wirkt nur mittelbar als objektive Datengrundlage bei der Auslegung von Ästhetikklauseln (Art. 11 VISOS). Ohne konkrete, überwiegende Schutzinteressen und bei geringer Sichtbarkeit bzw. fehlender wesentlicher Strukturbeeinträchtigung überwiegen die Interessen an der Siedlungsentwicklung nach innen (Art. 3 Abs. 3 lit. abis RPG) an zentraler, gut mit dem ÖV erschlossener Lage (E. 2a–f).
+
+*Gelesen: Volltext (E. 1–4, Dispositiv: Beschwerde gutgeheissen, Bauabschlag aufgehoben und Sache zurückgewiesen).*
 
 ---

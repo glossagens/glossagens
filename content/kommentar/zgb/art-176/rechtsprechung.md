@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 176 ZGB"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-12-10
+lastmod: 2026-12-11
 description: "Übersicht der Rechtsprechung zu Art. 176 ZGB (Eheschutz/Getrenntleben): Leitentscheide zu Unterhaltsbemessung, hypothetischem Einkommen, Schulstufenmodell, Erwerbsobliegenheit, Konkubinat, Mankotragung, Wohnungs- und Hausratzuteilung (inkl. Begriff der Familienwohnung), Gütertrennung sowie Kinderbelangen und alternierender Obhut, mit kantonalen Entscheiden zu Hausrat, Auszugsfrist und Verfahrensfragen."
 tags: ["Rechtsprechung", "ZGB", "Eheschutz", "Getrenntleben", "Unterhalt", "Schulstufenmodell", "Wohnungszuteilung", "Familienwohnung", "Hausrat", "Gütertrennung", "Obhut", "alternierende Obhut"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 5A_997/2025 vom 25.11.2026 (publiziert am 11.12.2026, unter II. Weitere Bundesgerichtsentscheide): Einbezug der Vermögenssteuer in die laufenden Steuern des familienrechtlichen Existenzminimums bei günstigen Verhältnissen (Präzisierung zu BGE 148 III 353 E. 7.3.2); Willkür bei einseitiger Anrechnung von Vermögenserträgen ohne Abzug der Vermögenssteuer (E. 3.1–3.3). Prüfweg: mcp__entscheidsuche__search_by_case_number (total: 0), offiziellen französischen Volltext (E. 1–4) aus 5A_997_2025.txt geprüft; Link auf mcp.opencaselaw.ch/entscheid/bger_5A_997_2025."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -156,6 +160,15 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 5A_997/2025 vom 25. November 2026 — Vermögenssteuer im familienrechtlichen Existenzminimum bei günstigen Verhältnissen](https://mcp.opencaselaw.ch/entscheid/bger_5A_997_2025)
+- **Thema**: Eheschutzunterhalt (Art. 176 Abs. 1 Ziff. 1 i.V.m. Art. 163 ZGB); familienrechtliches Existenzminimum bei günstigen Verhältnissen; Einbezug der Vermögenssteuer in die laufende Steuerlast; Willkürverbot (Art. 9 BV, Art. 98 BGG)
+- **Kernaussage**: Erlauben es die finanziellen Mittel, das betreibungsrechtliche Existenzminimum zu überschreiten, ist bei der Unterhaltsbemessung die Steuerlast im familienrechtlichen Existenzminimum der Eltern und Kinder zu berücksichtigen; diese umfasst nicht nur die Einkommenssteuer, sondern sämtliche tatsächlich bezahlten laufenden Steuerschulden — einschliesslich der Vermögenssteuer (Präzisierung zu BGE 148 III 353 E. 7.3.2), insbesondere wenn das Vermögen zur Deckung des Familienunterhalts dient (E. 3.1). Im konkreten Fall hatten die Waadtländer Instanzen beim Ehemann neben seinem übrigen Einkommen einen monatlichen Vermögensertrag von Fr. 1'012.20 (1 % auf dem beweglichen Vermögen von Fr. 1'214'629) angerechnet, die in der Veranlagung ausgewiesene Vermögenssteuer im Bedarf jedoch mit der Begründung ausgeschlossen, das Vermögen selbst werde nicht in die Unterhaltsberechnung einbezogen und die Steuer könne aus liquiden Anlagen bestritten werden (E. 3.2). Das Bundesgericht hiess die Beschwerde des Ehemannes gut und wies die Sache zur Abklärung der tatsächlich bezahlten Steuern einschliesslich der Vermögenssteuer sowie zur Neufestsetzung des Ehegattenunterhalts zurück: Ohne auf diese Konstellation beschränkt zu sein, gehört die Vermögenssteuer jedenfalls dann zwingend in die Bedarfsrechnung, wenn das Vermögen zumindest über seinen Ertrag dem Unterhalt der Familie dient; eine einseitige Einbeziehung des Vermögensertrags in das Einkommen bei gleichzeitigem Ausschluss der Vermögenssteuer ist willkürlich (E. 3.3, 4).
+- **E. 3.3** (wörtlich): «Or, selon la jurisprudence, sans que sa prise en compte soit limitée à cette hypothèse, lorsque la fortune sert à l'entretien de la famille - ce qui est le cas ici à tout le mois [recte: moins] s'agissant de son rendement - l'impôt sur la fortune doit être inclus dans les charges (cf. supra consid. 3.1). Il suit de là qu'en refusant d'inclure dans la charge fiscale du recourant l'impôt sur la fortune alors même que le rendement de celle-ci a été intégré à ses revenus, le Juge unique a appliqué de manière arbitraire le droit fédéral.»
+- **Hinweis**: Link über opencaselaw als Rückfallebene, da entscheidsuche.ch den am 11.12.2026 veröffentlichten Entscheid noch nicht führt; Volltext (E. 1–4) am offiziellen französischen Originaltext geprüft.
+- **Einschlägig für**: Abs. 1 Ziff. 1 (Art. 163 ZGB; Bedarfsrechnung / laufende Steuern); Verfahren (Art. 98 BGG)
+
+---
 
 ### [BGer 5A_516/2026 vom 18. November 2026 — Eigenverantwortung im Eheschutz, keine «Lebensprägung», hypothetisches Einkommen aus Vermögensverwaltung, Vermögensertrag und dies a quo](https://mcp.opencaselaw.ch/entscheid/bger_5A_516_2026)
 - **Thema**: Eheschutzunterhalt (Art. 176 Abs. 1 Ziff. 1 i.V.m. Art. 163 ZGB); Grundsatz der wirtschaftlichen Eigenverantwortung; Unbeachtlichkeit der Lebensprägung im Eheschutz; Zweistufenprüfung bei hypothetischem Einkommen; Vermögens- und Mietertrag; *dies a quo*; Rügeprinzip (Art. 98, Art. 106 Abs. 2 BGG)
@@ -492,4 +505,4 @@ Die Kommentierung zu Art. 176 ZGB weist drei echte Divergenzen auf, die in der �
 
 ---
 
-*Letzte Aktualisierung: 10. Dezember 2026. Bestand vom 24. September 2026 sowie seither ergänzte Entscheide (inkl. BGer 5A_516/2026) im Volltext geprüft; Linkziel für BGer 5A_516/2026 und BGer 5A_621/2025 über opencaselaw als Rückfallebene.*
+*Letzte Aktualisierung: 11. Dezember 2026. Bestand vom 24. September 2026 sowie seither ergänzte Entscheide (inkl. BGer 5A_997/2025 und BGer 5A_516/2026) im Volltext geprüft; Linkziel für BGer 5A_997/2025, BGer 5A_516/2026 und BGer 5A_621/2025 über opencaselaw als Rückfallebene.*

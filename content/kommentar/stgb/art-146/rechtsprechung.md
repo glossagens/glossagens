@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 146 StGB"
 weight: 99
 date: 2026-06-07
-lastmod: 2026-11-17
-description: "Übersicht der Rechtsprechung zu Art. 146 StGB — Arglist, Lügengebäude, besondere Machenschaften, Opfermitverantwortung, Sozialhilfebetrug (BGer 6B_238/2026), Motivationszusammenhang, umfassende Judikatur zu Covid-19-Krediten und Kurzarbeitsentschädigung (BGE 150 IV 169, BGE 151 IV 113, BGE 151 IV 201, BGer 6B_148/2026, BGer 6B_403/2025), Arglistverneinung bei erfahrenen Rohstoffhändlern (BGer 7B_20/2025), Prozessbetrug und Gewerbsmässigkeit."
+lastmod: 2026-12-11
+description: "Übersicht der Rechtsprechung zu Art. 146 StGB — Arglist, Lügengebäude, besondere Machenschaften, Opfermitverantwortung, Sozialhilfebetrug (BGer 6B_238/2026), Motivationszusammenhang, umfassende Judikatur zu Covid-19-Krediten und Kurzarbeitsentschädigung (BGE 150 IV 169, BGE 151 IV 113, BGE 151 IV 201, BGer 6B_148/2026, BGer 6B_403/2025, BGer 7B_768/2025), Arglistverneinung bei erfahrenen Rohstoffhändlern (BGer 7B_20/2025), Prozessbetrug und Gewerbsmässigkeit."
 tags: ["Rechtsprechung", "StGB", "Betrug", "Arglist", "Motivationszusammenhang", "Opfermitverantwortung", "Sozialhilfebetrug", "Vermögensdelikte", "Covid-19-Kredit", "Kurzarbeitsentschädigung", "Sanktionsgeschäft", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_768/2025 vom 26. Oktober 2026 (E. 5.2–5.4) zum Covid-19-Kreditbetrug: Täuschung über innere Tatsachen (fehlender Rückzahlungswille und Zweckentfremdung) sowie Indizienbeweis anhand des raschen Verbrauchs der Kreditsumme (innert ca. drei Wochen), sogleich erfolgter Barabhebungen, privater Zahlung und sofortiger Einstellung des Zahlungsverkehrs. entscheidsuche.ch ergab 0 Treffer; Volltext anhand des offiziellen BGer-Entscheids (E. 5.2–5.4) verifiziert und gemäss Rückfallregel auf https://mcp.opencaselaw.ch/entscheid/bger_7B_768_2025 verlinkt."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -160,6 +164,13 @@ revisions:
 
 ---
 
+### [BGer 7B_768/2025 vom 26. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_768_2025) E. 5.2–5.4 — Fehlender Rückzahlungswille und Zweckentfremdung beim Covid-19-Kredit
+- **Thema**: Indizienbeweis für Täuschung über innere Tatsachen (fehlender Rückzahlungswille / geplante Betriebsstilllegung) durch raschen Kreditverbrauch, private Zahlung und sofortige Zahlungseinstellung.
+- **Kernaussage**: Beantragt der einzige Gesellschafter und Geschäftsführer einer bereits zuvor überschuldeten GmbH (Überschuldung per 31. Dezember 2019; Betreibungen ohne Rechtsvorschlag über Fr. 66'045.52 im ersten Quartal 2020; wiederholt im fünfstelligen Bereich negativer Kontokorrent) am 26. März 2020 einen Covid-19-Kredit über Fr. 150'000.– unter Zusicherung der Rückzahlung innert 60 Monaten und der ausschliesslichen Verwendung für laufende Liquiditätsbedürfnisse, so lässt sich auf fehlenden Rückzahlungswillen, vorausgesehene Rückzahlungsunfähigkeit und eine bereits beabsichtigte Stilllegung der Gesellschaft willkürfrei schliessen, wenn der Kredit ab dem 30. März 2020 verfügbar war, ein Grossteil sogleich bar abgehoben wurde, der gesamte Betrag innert ca. drei Wochen bis zum 27. April 2020 aufgebraucht war, eine Zahlung privater Natur aus Kreditmitteln erfolgte, die letzte Lohnzahlung am 30. März 2020 stattfand und unmittelbar nach Aufbrauchen der Kreditmittel der gesamte Zahlungsverkehr eingestellt wurde (E. 5.3–5.4). Für den Vermögensschaden genügt bereits eine vorübergehende Verringerung des Gesamtwerts des Vermögens (E. 5.2.1); im subjektiven Tatbestand genügen Eventualvorsatz bzw. Eventualabsicht, wobei die unrechtmässige Bereicherung darin liegt, im Wissen um die fehlende Prüfung im Selbstdeklarationsverfahren einen zinslosen Kredit für die Gesellschaft zu erlangen (E. 5.2.2, 5.3).
+- **Einschlägig für**: Art. 146 Abs. 1 StGB — Covid-19-Kreditbetrug, Täuschung über innere Tatsachen (Rückzahlungswille und Verwendungszweck), Indizienbeweis, vorübergehender Vermögensschaden, Eventualvorsatz.
+
+---
+
 ### [BGer 6B_403/2025 vom 16. September 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.09.2026_6B_403/2025) E. 4.3.5 und 4.4 — Arglist bei Covid-19-Kurzarbeitsentschädigung und Suspendierung der Opfermitverantwortung trotz Prüfpflicht der Arbeitslosenkasse
 - **Thema**: Übertragung der Arglist-Dogmatik von BGE 150 IV 169 (Covid-19-Kredit) auf die Kurzarbeitsentschädigung nach AVIG/LACI; einfache Falschangaben als arglistig bei pandemiebedingt eingeschränkten Kontrollmöglichkeiten.
 - **Kernaussage**: Muss eine Arbeitslosenkasse aufgrund einer ausserordentlichen Lage (wie der Covid-19-Pandemie) innert kurzer Zeit eine massive Zahl von Gesuchen um Kurzarbeitsentschädigung bearbeiten und kann sie deshalb keine besonderen Einzelfallkontrollen vornehmen, begründet der Umstand, dass sie sich auf die Angaben der Gesuchsteller verlässt, auch dann keine die Arglist ausschliessende Opfermitverantwortung, wenn sie grundsätzlich zu gewissen Kontrollen verpflichtet ist. Wer um diese eingeschränkten Kontrollmöglichkeiten weiss und die ausserordentliche Situation durch falsche Angaben gezielt ausnutzt, handelt arglistig. Im konkreten Fall hatte der Geschäftsführer einer AG Kurzarbeit für sich, seine Ehefrau und eine dritte Person beantragt, obwohl nur er selbst (und dieser nicht in Kurzarbeit) Arbeitnehmer war; das Bundesgericht bestätigte den Schuldspruch wegen mehrfachen Betrugs. Für die Annahme von Arglist bedarf es unter diesen Umständen weder eines Lügengebäudes noch besonderer Machenschaften (E. 4.4). Der Einwand, die Behörden hätten «Zugriff auf sämtliche Informationen» gehabt, wird zurückgewiesen — entscheidend ist die Zumutbarkeit der Überprüfung unter den konkreten ausserordentlichen Umständen.
@@ -228,4 +239,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-11-17*
+*Letzte Aktualisierung: 2026-12-11*

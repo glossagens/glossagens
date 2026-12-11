@@ -1,7 +1,7 @@
 ---
 title: "Pragmatischer Methodenpluralismus"
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-11
 description: "Wie das Bundesgericht Gesetze auslegt: Auslegungselemente ohne feste Rangordnung, Ausgangspunkt Wortlaut, Grenzen durch klaren Gesetzeswillen, Art. 190 BV und das strafrechtliche Legalitätsprinzip; Übergang zur Lückenfüllung nach Art. 1 ZGB."
 tags: ["Methodenlehre", "Gesetzesauslegung", "Methodenpluralismus", "Lückenfüllung", "teleologische Reduktion", "verfassungskonforme Auslegung"]
 typ: grundlage
@@ -14,6 +14,10 @@ normen:
   - { gesetz: or, art: art-018 }
 stichworte: ["Methodenpluralismus", "Gesetzesauslegung", "Auslegungselemente", "grammatikalische Auslegung", "historische Auslegung", "teleologische Auslegung", "systematische Auslegung", "teleologische Reduktion", "Gesetzeslücke", "qualifiziertes Schweigen", "verfassungskonforme Auslegung", "Analogie"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung der am 11.12.2026 veröffentlichten Leitentscheide BGer 7F_68/2026 vom 5.11.2026 (E. 4.2, 6: Dreisprachenvergleich und systematisch-teleologische Anscheinsprüfung zu Art. 8 Abs. 1 Bst. a / Art. 121 Bst. a BGG) und BGer 4A_134/2026 vom 18.11.2026 (E. 2.2: historisch-teleologische Auslegung einer rein redaktionellen Gesetzesrevision bei Art. 192 Abs. 1 IPRG). Prüfung: Abfrage entscheidsuche.ch via search_by_case_number (beide Entscheide noch nicht indexiert), Abgleich aller Aussagen gegen die offiziellen BGer-Volltexte; Rückfallverlinkung auf mcp.opencaselaw.ch ohne Guillemets-Zitate; Kommentarlink auf /kommentar/bgg/art-121/."
   - date: 2026-10-24
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -64,6 +68,8 @@ Die Auslegung beginnt beim Text. Dabei sind die **drei Amtssprachen gleichwertig
 
 An einen klaren Wortlaut ist die rechtsanwendende Behörde gebunden, «sofern dieser den wirklichen Sinn der Norm wiedergibt» (BGE 125 III 57 E. 2b). Dieser Vorbehalt ist der Kern des Pluralismus: Auch der klare Wortlaut steht unter dem Vorbehalt des Sinns (unten [Keine Rangordnung](#keine-rangordnung)).
 
+Ein aktuelles Beispiel für den Dreisprachenvergleich liefert [BGer 7F_68/2026](https://mcp.opencaselaw.ch/entscheid/bger_7F_68_2026) vom 5. November 2026 zur persönlichen Unvereinbarkeit von Bundesrichterinnen und Bundesrichtern nach Art. 8 Abs. 1 Bst. a BGG: Während der deutsche Text (*in dauernder Lebensgemeinschaft leben*) und der italienische Text (*convivono stabilmente*) eine auf Dauer angelegte bzw. stabile Paarbeziehung umschreiben, lässt die vom Haushalt abgeleitete französische Wendung (*font durablement ménage commun*) auf ein Zusammenleben unter demselben Dach schliessen (E. 6.1.1–6.1.3). Weil die französische Formulierung zu eng gefasst ist und der Wortlaut allein zentrale Fragen wie eine Mindestdauer oder einen gemeinsamen Haushalt offenlässt, müssen Entstehungsgeschichte, Systematik und Zweck den Normgehalt bestimmen (E. 6.1.3, 6.5).
+
 ### Systematik {#systematik}
 
 Eine Norm wird im Zusammenhang gelesen, in den sie der Gesetzgeber gestellt hat: Stellung im Erlass, Titel und Randtitel, Verhältnis zu benachbarten und übergeordneten Bestimmungen. In BGE 150 V 454 ergab sich die Beschränkung auf den Arbeitsort Schweiz auch daraus, dass Art. 2 UVG die Entsendung ins Ausland als Ausnahme regelt – was voraussetzt, dass Art. 1a UVG grundsätzlich an die Tätigkeit in der Schweiz anknüpft (E. 7.2.3).
@@ -74,9 +80,13 @@ Die Materialien – Botschaft, parlamentarische Beratungen – sind «zwar nicht
 
 Wie stark die Materialien wirken können, zeigt [BGE 144 IV 168](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-168_2018.html#consideration_1.4.1) E. 1.4.1: Art. 66a Abs. 1 StGB erwähnt den Versuch nicht. Das Bundesgericht entnahm der Botschaft zur Umsetzung der Ausschaffungsinitiative, dass die Landesverweisung unabhängig davon greifen sollte, ob es beim Versuch geblieben ist, und schloss aus dem späteren Verzicht des Parlaments auf eine Mindeststrafgrenze, dass der Gesetzgeber die Bestimmung verschärfen, nicht einschränken wollte. Der versuchte Katalogtatbestand führt deshalb ebenfalls zur obligatorischen Landesverweisung.
 
+Umgekehrt verhindern die Materialien, dass eine bloss redaktionelle Wortlautänderung als Praxiswende missverstanden wird. In [BGer 4A_134/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026) vom 18. November 2026 (E. 2.2) war umstritten, ob die Revision von Art. 192 Abs. 1 IPRG per 1. Januar 2021 – welche statt einer *ausdrücklichen Erklärung* nur noch eine *Erklärung* verlangt – die restriktive Rechtsprechung zum Rechtsmittelverzicht gegen internationale Schiedsentscheide gelockert hat. Gestützt auf die Botschaft zur IPRG-Revision (BBl 2018 7173 f., 7187 f.) und den systematischen Verweis auf die Formvorschrift von Art. 178 Abs. 1 IPRG stellte das Bundesgericht fest, dass lediglich eine sprachliche Vereinheitlichung zur Erhöhung der Anwenderfreundlichkeit bezweckt war und ein blosser Verweis in der Schiedsvereinbarung auf eine Schiedsordnung weiterhin nicht genügt (E. 2.2.4 f.).
+
 ### Sinn und Zweck {#zweck}
 
 Das teleologische Element fragt nach dem durch die Norm geschützten Interesse und den ihr zugrunde liegenden Wertungen. Es ist das Element, auf das die übrigen hinführen: Nach BGE 121 III 219 E. 1d/aa ist die Auslegung «auf die ratio legis» auszurichten. Weil sich der Zweck aber nicht «aus sich selbst begründen» lässt, sondern aus den Absichten des Gesetzgebers abzuleiten ist, bleibt das teleologische Element an das historische gebunden (a.a.O.; BGE 140 I 305 E. 6.2).
+
+Wie stark der Normzweck die Begriffsbildung im systematischen Verbund lenkt, zeigt BGer 7F_68/2026 (E. 4.2, 6.3–6.5) anhand des Zusammenspiels von Unvereinbarkeit (Art. 8 Abs. 1 Bst. a BGG) und Revision wegen vorschriftswidriger Gerichtsbesetzung ([Art. 121 Bst. a BGG](/kommentar/bgg/art-121/#a-vorschriftswidrige-besetzung-des-gerichts-und-verletzung-von-ausstandsvorschriften-lit-a)): Weil Art. 8 BGG die innergerichtliche Unabhängigkeit schützen, Machtkonzentrationen vorbeugen und das Vertrauen in die Justiz wahren soll, darf die *dauernde Lebensgemeinschaft* dort nicht an die hohen Voraussetzungen des familienrechtlichen Konkubinats geknüpft werden (E. 6.4.1–6.4.3). Aus systematischen und teleologischen Gründen – insbesondere der Parallele zum Ausstandsrecht (Art. 34 BGG) und der Unbestimmtheit des Begriffs – genügt eine objektive Anscheinsprüfung, ob die Personen als auf Dauer angelegte Paarbeziehung wahrgenommen werden (E. 6.4.4, 6.5). Zudem bildet die Mitwirkung eines persönlich unvereinbaren Gerichtsmitglieds einen Revisionsgrund nach Art. 121 Bst. a BGG, weil der Anspruch auf den gesetzlichen Richter nach Art. 30 Abs. 1 BV und Art. 6 Ziff. 1 EMRK auf nationaler Ebene sonst ohne Rechtsschutz bliebe (E. 4.2.4 f.).
 
 ### Zeitgemässe Auslegung {#zeitgemaess}
 
@@ -173,6 +183,8 @@ In der Sache verlagert der Pluralismus die Begründungslast: Er verlangt nicht d
 | [BGE 150 V 454](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-150-V-454_2024.html#consideration_7.1) E. 7.1 | Versicherteneigenschaft, Art. 1a UVG | Heutige Fassung der Formel; Musterprüfung aller Elemente |
 | [BGE 151 IV 228](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-228_2025.html#consideration_9.3.1) E. 9.3.1 | Erfüllungsbetrug, Art. 14 VStrR | Strafbarkeitslücke bleibt dem Gesetzgeber überlassen |
 | [BGE 151 V 129](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-151-V-129_2025.html#consideration_5.) E. 5 | Betreuungs- und Mutterschaftsentschädigung | Abweichen nur aus triftigen Gründen; Grenze der verfassungskonformen Auslegung |
+| [BGer 7F_68/2026](https://mcp.opencaselaw.ch/entscheid/bger_7F_68_2026) vom 5.11.2026 E. 4.2, 6 | Gerichtsbesetzung und dauernde Lebensgemeinschaft, Art. 8 Abs. 1 Bst. a, Art. 121 Bst. a BGG | Dreisprachenvergleich mit zu engem französischem Text; systematisch-teleologische Anscheinsprüfung nach Normzweck |
+| [BGer 4A_134/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026) vom 18.11.2026 E. 2.2 | Rechtsmittelverzicht im Schiedsrecht, Art. 192 Abs. 1 IPRG | Historisch-teleologische Auslegung einer Gesetzesrevision: redaktionelle Wortlautänderung ohne Praxisänderung |
 
 ## Literatur {#literatur}
 

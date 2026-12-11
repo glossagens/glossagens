@@ -1,7 +1,7 @@
 ---
 title: "Schuldbetreibungs- und Konkursrecht im Überblick"
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-11
 description: "Überblick über das Schuldbetreibungs- und Konkursrecht (SchKG): Organisation der Betreibungs- und Konkursämter, Beschwerde und Nichtigkeit, die drei Betreibungsarten, Einleitungsverfahren mit Zahlungsbefehl, Rechtsvorschlag und Rechtsöffnung, Betreibung auf Pfändung und Pfandverwertung, Konkursbetreibung und Konkursverfahren, Arrest, paulianische Anfechtung, Nachlassverfahren sowie Rechtsweg und Fristen."
 tags: ["SchKG", "Schuldbetreibung", "Konkurs", "Zahlungsbefehl", "Rechtsvorschlag", "Rechtsöffnung", "Pfändung", "Existenzminimum", "Verlustschein", "Konkursverfahren", "Kollokation", "Arrest", "Anfechtung", "Nachlassverfahren", "Betreibungsamt"]
 typ: verfahren
@@ -51,6 +51,10 @@ normen:
   - { gesetz: schkg, art: art-333 }
 stichworte: ["Schuldbetreibung", "Betreibungsamt", "Konkursamt", "Aufsichtsbehörde", "Betreibungsbegehren", "Zahlungsbefehl", "Rechtsvorschlag", "Rechtsöffnung", "Anerkennungsklage", "Aberkennungsklage", "Fortsetzungsbegehren", "Pfändung", "Existenzminimum", "Widerspruchsverfahren", "Verlustschein", "Konkursandrohung", "Konkurseröffnung", "Insolvenzerklärung", "Kollokationsplan", "Abtretung nach Art. 260 SchKG", "neues Vermögen", "Arrest", "paulianische Anfechtung", "Nachlassstundung", "Nachlassvertrag", "Betreibungsregister"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Aktualisierung um BGer 4A_182/2026 vom 29.9.2026 (E. 5.2–5.4, Vertragsauslegung bei der provisorischen Rechtsöffnung) und BGer 5A_945/2026 vom 12.10.2026 (E. 2.2 und 3.3, Existenzminimum bei faktischer Doppelversicherung und Art. 93 Abs. 4 SchKG). Verfügbarkeit auf entscheidsuche.ch über search_by_case_number geprüft (noch nicht indexiert); beide Urteile im offiziellen Volltext gelesen, ohne wörtliche Zitate (pruefen.py) eingearbeitet und auf mcp.opencaselaw.ch verlinkt; Verifikation mit hugo, pruefen.py und build-check.sh."
   - date: 2026-10-24
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -147,6 +151,8 @@ Nach einem Rechtsvorschlag kann der Gläubiger die Betreibung nur fortsetzen, we
 
 Das Rechtsöffnungsverfahren ist «ein reines Vollstreckungsverfahren bzw. ein rein betreibungsrechtliches Verfahren»: Das Gericht prüft nur, ob ein genügender Titel vorliegt, nicht ob die Forderung materiell besteht. «Das Rechtsöffnungsurteil entfaltet keine materielle Rechtskraft für den Forderungsprozess» (BGE 148 III 30 E. 2.2). Anerkennungsklage und Rechtsöffnung haben deshalb ein unterschiedliches Prozessthema; eine hängige Anerkennungsklage hindert ein Rechtsöffnungsverfahren nicht (a.a.O.). Öffentlich-rechtliche Gläubiger, etwa Steuerbehörden und Sozialversicherer, können den Rechtsvorschlag mit eigener Verfügung beseitigen (Art. 79 SchKG).
 
+Auch wenn die provisorische Rechtsöffnung ([Art. 82 SchKG](/kommentar/schkg/art-082/)) nur auf einem liquiden Titel erteilt werden darf, ist dem Rechtsöffnungsgericht die *Vertragsauslegung* nach dem *Vertrauensprinzip* nicht verwehrt: Lässt sich der Sinn einer Klausel aus Wortlaut, Zusammenhang und Vertragszweck klar ermitteln, darf es darüber entscheiden und muss den Gläubiger nicht an das ordentliche Gericht verweisen ([BGer 4A_182/2026 vom 29. September 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_182_2026) E. 5.2.4). Im konkreten Fall berechtigte eine Hypothekarklausel zur ausserordentlichen Kündigung bei Pfändung der finanzierten Liegenschaft; das Bundesgericht bestätigte die Auslegung, wonach ihr die Pfändung sämtlicher *Miteigentumsanteile* gleichsteht, weil das Betreibungsamt auch dann die ganze Liegenschaft verwerten kann (a.a.O. E. 5.2.3–5.2.5 und 5.4).
+
 ### Rechtsbehelfe des Schuldners gegen die Forderung {#schuldner-klagen}
 
 Unabhängig vom Rechtsvorschlag stehen dem Betriebenen gerichtliche Wege offen:
@@ -163,7 +169,7 @@ Unabhängig vom Rechtsvorschlag stehen dem Betriebenen gerichtliche Wege offen:
 Auf das **Fortsetzungsbegehren** – frühestens 20 Tage und spätestens ein Jahr nach Zustellung des Zahlungsbefehls; die Frist steht während eines Verfahrens zur Beseitigung des Rechtsvorschlags still (Art. 88 Abs. 1 und 2 SchKG) – pfändet das Betreibungsamt unverzüglich (Art. 89 SchKG). Der Schuldner muss bei Straffolge der Pfändung beiwohnen und sein Vermögen offenlegen; Dritte und Behörden sind im gleichen Umfang auskunftspflichtig (Art. 91 SchKG).
 
 - **Unpfändbar** sind namentlich die unentbehrlichen Gegenstände des persönlichen Gebrauchs, die für den Beruf notwendigen Werkzeuge, AHV- und IV-Renten, Ergänzungsleistungen und Vorsorgeansprüche vor Fälligkeit (Art. 92 Abs. 1 SchKG).
-- **Beschränkt pfändbar** sind Erwerbseinkommen, Renten und andere Leistungen, die einen Erwerbsausfall abgelten, soweit sie für den Schuldner und seine Familie nicht unbedingt notwendig sind; die Einkommenspfändung dauert höchstens ein Jahr ([Art. 93 Abs. 1 und 2 SchKG](/kommentar/schkg/art-093/#ii-berechnung-des-notbedarfs-existenzminimum)). Das betreibungsrechtliche Existenzminimum soll dem Schuldner und seiner Familie ein menschenwürdiges Dasein sichern, schützt aber nicht vor dem Verlust von Annehmlichkeiten; massgebend sind die Bedürfnisse eines durchschnittlichen Schuldners, berücksichtigt werden objektive, nicht subjektive besondere Umstände. Im entschiedenen Fall zählte das Bundesgericht nur die Prämien der obligatorischen Krankenversicherung zum Notbedarf, nicht jene einer Zusatzversicherung ([BGE 134 III 323](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-323_2008.html#consideration_2.) E. 2 und 3).
+- **Beschränkt pfändbar** sind Erwerbseinkommen, Renten und andere Leistungen, die einen Erwerbsausfall abgelten, soweit sie für den Schuldner und seine Familie nicht unbedingt notwendig sind; die Einkommenspfändung dauert höchstens ein Jahr ([Art. 93 Abs. 1 und 2 SchKG](/kommentar/schkg/art-093/#ii-berechnung-des-notbedarfs-existenzminimum)). Das betreibungsrechtliche Existenzminimum soll dem Schuldner und seiner Familie ein menschenwürdiges Dasein sichern, schützt aber nicht vor dem Verlust von Annehmlichkeiten; massgebend sind die Bedürfnisse eines durchschnittlichen Schuldners, berücksichtigt werden objektive, nicht subjektive besondere Umstände. Im entschiedenen Fall zählte das Bundesgericht nur die Prämien der obligatorischen Krankenversicherung zum Notbedarf, nicht jene einer Zusatzversicherung ([BGE 134 III 323](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-323_2008.html#consideration_2.) E. 2 und 3). Auch bei einer wegen Zahlungsrückstands entstandenen faktischen Doppelversicherung in der obligatorischen Krankenpflegeversicherung wird nur eine OKP-Prämie in den Notbedarf eingerechnet; die Direktüberweisung nach [Art. 93 Abs. 4 SchKG](/kommentar/schkg/art-093/) greift zudem im Stadium der blossen *Pfändungsankündigung* vor Festsetzung der pfändbaren Quote noch nicht und setzt die vorherige Bestimmung der zum *Existenzminimum* gehörenden Prämie voraus ([BGer 5A_945/2026 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_945_2026) E. 2.2 und 3.3).
 - **Reihenfolge**: zuerst bewegliches Vermögen samt Forderungen und Lohn, Grundstücke nur soweit das bewegliche Vermögen nicht reicht, zuletzt verarrestierte oder von Dritten beanspruchte Vermögensstücke (Art. 95 SchKG).
 
 ### Ansprüche Dritter und Gläubigergruppen {#widerspruch}

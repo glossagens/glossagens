@@ -2,10 +2,14 @@
 title: "Art. 163 — Ehegattenunterhalt / Familienunterhalt"
 weight: 163
 date: "2026-06-28"
-lastmod: 2026-12-10
+lastmod: 2026-12-11
 description: "Kommentar zu Art. 163 ZGB – Unterhaltspflicht der Ehegatten: Familienunterhalt, Beitragsarten, Bemessungsgrundsätze, Existenzminimum, hypothetisches Einkommen"
 tags: ["ZGB", "Ehegattenunterhalt", "Familienunterhalt", "Eherecht", "Unterhaltspflicht", "Existenzminimum"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 5A_997/2025 vom 25. November 2026 (Rz. 16a): Bei günstigen finanziellen Verhältnissen gehört neben der Einkommenssteuer auch die tatsächlich bezahlte Vermögenssteuer zu den laufenden Steuern im familienrechtlichen Existenzminimum, insbesondere (aber nicht ausschliesslich) wenn das Vermögen über seine Erträge dem Familienunterhalt dient. Prüfweg: mcp__entscheidsuche__search_by_case_number ohne Treffer (total: 0), offiziellen französischen Volltext (E. 3.1–3.3) aus 5A_997_2025.txt gelesen und jede Aussage sowie jeden Pinpoint gegen den Originaltext geprüft; Verlinkung auf mcp.opencaselaw.ch/entscheid/bger_5A_997_2025."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -89,6 +93,8 @@ revisions:
 **15** **Schutz des Existenzminimums.** Dem Unterhaltsverpflichteten ist in jedem Fall das **Existenzminimum** zu belassen. Dies ist ein verfassungsrechtlich geschützter Grundsatz, der sich aus Art. 9 BV (Willkürverbot) ergibt. Ein allfälliges Manko — wenn die Unterhaltsverpflichtungen das verfügbare Einkommen übersteigen — ist einseitig von den Unterhaltsberechtigten zu tragen, nicht vom Unterhaltspflichtigen ([BGE 135 III 66](https://mcp.opencaselaw.ch/entscheid/bge_BGE_135_III_66)).
 
 **16** **Steuern und Leasingraten.** Die Berücksichtigung der laufenden und aufgelaufenen Steuern im betreibungsrechtlichen Existenzminimum des Unterhaltsschuldners ist willkürlich und verletzt Art. 9 BV. Verfassungskonform ist hingegen die Aufnahme der vollen Raten für ein geleastes Fahrzeug mit Kompetenzcharakter in das Existenzminimum ([BGE 140 III 337](https://mcp.opencaselaw.ch/entscheid/bge_BGE_140_III_337)).
+
+**16a** **Laufende Steuern und Vermögenssteuer im familienrechtlichen Existenzminimum.** Anders als im betreibungsrechtlichen Existenzminimum (Rz. 16) ist bei günstigen finanziellen Verhältnissen, die ein Überschreiten des betreibungsrechtlichen Existenzminimums erlauben, die Steuerlast in das familienrechtliche Existenzminimum der Eltern (und allfälliger Kinder) einzurechnen ([BGer 5A_997/2025 vom 25. November 2026 E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_997_2025)). Zur Bestimmung der Leistungsfähigkeit für den Familienunterhalt nach Art. 163 ZGB beschränkt sich die massgebende Steuerlast nicht auf die Einkommenssteuern, sondern erfasst sämtliche tatsächlich bezahlten laufenden Steuerschulden — einschliesslich der **Vermögenssteuer**, insbesondere (aber nicht ausschliesslich) dann, wenn das Vermögen zur Deckung des Familienunterhalts dient (E. 3.1, 3.3). Wird bei der Einkommensermittlung des Unterhaltspflichtigen ein Vermögensertrag berücksichtigt (im entschiedenen Fall monatlich Fr. 1'012.20 entsprechend 1 % auf Wertschriften und anderen Anlagen von Fr. 1'214'629.–), dient das Vermögen jedenfalls über seinen Ertrag dem Familienunterhalt; es verstösst deshalb gegen das Willkürverbot (Art. 9 BV), die tatsächlich bezahlte Vermögenssteuer mit dem Argument aus der Bedarfsrechnung auszuklammern, das Vermögen werde für die Unterhaltsbemessung nicht herangezogen und die Vermögenssteuer sei aus der Vermögenssubstanz zu begleichen (E. 3.2–3.3).
 
 **17** **Erweitertes Existenzminimum und Bedürftigkeitsprüfung.** Das Bundesgericht hat die Grenzen des betreibungsrechtlichen Existenzminimums im Kontext des Ehegattenunterhalts wiederholt präzisiert. Die Bedürftigkeitsprüfung im Sinne von Art. 92 Abs. 1 SchKG erfordert eine konkrete Einzelfallwürdigung. Dabei hat die für den Unterhaltspflichtigen massgebliche Existenzminimumsgrenze auch die Notwendigkeit angemessener Wohnkosten zu berücksichtigen, selbst wenn diese über dem betreibungsrechtlichen Existenzminimum liegen ([BGE 141 III 433](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_III_433); [BGE 143 III 233](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_III_233)).
 

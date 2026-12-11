@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 298b ZGB"
 weight: 99
 date: 2026-09-10
-lastmod: 2026-12-05
+lastmod: 2026-12-11
 description: "Übersicht der Leitentscheide des Bundesgerichts und der kantonalen Gerichtspraxis zu Art. 298b ZGB: Gemeinsame elterliche Sorge als Regelfall, Schwellenwerte für Alleinsorge, richterliche Kompetenzattraktion und alternierende Obhut."
 tags: ["Rechtsprechung", "ZGB", "Elterliche Sorge", "Gemeinsame Sorge", "Alleinsorge", "Kompetenzattraktion", "Alternierende Obhut"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Eintrag zu BGer 5A_235/2026 vom 26. November 2026 (kuratiertes Besuchsrecht bei erheblichem Elternkonflikt vs. alternierende Obhut, Kleinkindstabilität, Gleichwertigkeit von Eigen- und Fremdbetreuung sowie Kriterien für Übertragung der alleinigen Obhut, E. 5–6) ergänzt. Suche auf entscheidsuche.ch ergab keinen Treffer; französischer Volltext anhand des offiziellen BGer-Urteilstexts geprüft und gemäss Rückfallregel auf mcp.opencaselaw.ch verlinkt; übrige Einträge nicht erneut geprüft."
   - date: 2026-12-05
     by: "Claude Code (Commentary Editor)"
     model: "claude-opus-5-5"
@@ -71,6 +75,13 @@ revisions:
 **[BGer 5A_972/2023 vom 23. Mai 2024 E. 3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-972-2023_2024-05-23.html)**  
 *Sachverhalt:* Im Rahmen einer gerichtlichen Unterhaltsklage verlangte der Vater eines 23 Monate alten Knaben gestützt auf Art. 298b Abs. 3 und 3ter ZGB vorsorglich eine alternierende Betreuung und zwei Übernachtungen alle zwei Wochen. Das Obergericht Zürich beschränkte das Recht auf eine Übernachtung monatlich.  
 *Kernaussage:* Art. 298b Abs. 3ter ZGB gelangt auch dann zur Anwendung, wenn ein Elternteil Betreuungsanteile unter der Woche verlangt, da dies die Ausgestaltung der Obhut selbst betrifft ([E. 3.1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-972-2023_2024-05-23.html)). Im Kleinkindalter steht das Stabilitätsgebot im Vordergrund; die schrittweise Angewöhnung von Übernachtungen beim nicht hauptbetreuenden Elternteil ist bundesrechtskonform ([E. 3.2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-972-2023_2024-05-23.html)).
+
+---
+
+### Kuratiertes Besuchsrecht bei erheblichem Elternkonflikt vs. alternierende Obhut; Übertragung der alleinigen Obhut
+**[BGer 5A_235/2026 vom 26. November 2026 E. 5–6](https://mcp.opencaselaw.ch/entscheid/bger_5A_235_2026)**  
+*Sachverhalt:* Die unverheirateten Eltern eines 2022 geborenen Knaben trennten sich im November 2022; die Mutter betreute das Kind (zusammen mit einem älteren Halbgeschwister) seither hauptsächlich. Im hängigen Unterhaltsverfahren beantragte der Vater vorsorglich die alternierende Obhut, subsidiär die alleinige Obhut, gestützt auf frühere Vereinbarungen aus den Jahren 2022/2023, eine Pensumsreduktion, eine Wohnung in Kindesnähe sowie den Umstand, dass das Kind dreieinhalb Tage wöchentlich die Krippe besuchte. Die Vorinstanzen (APEA und Kantonsgericht Neuenburg) beliessen die alleinige Obhut bei der Mutter und weiteten das bisher über *Point Rencontre* und mit anhaltender Mitwirkung des Beistands durchgeführte Besuchsrecht (ohne direkte Elternkommunikation) auf ein erweitertes Wochenend- und Wochentagsbesuchsrecht mit Übergaben via Krippe und *Point-Échange* aus.  
+*Kernaussage:* Bei Säuglingen und Kleinkindern haben Stabilität und persönliche Betreuungsmöglichkeit präponderantes Gewicht; massgebend ist die tatsächlich gelebte Betreuungspraxis statt bloss anfänglich ins Auge gefasster Regelungen (E. 5.1.1, 5.5.2). Ein in betreutem Rahmen funktionierendes und schrittweise erweitertes Besuchsrecht gebietet bei erheblichen Kommunikations- und Organisationsschwierigkeiten keine sofortige alternierende Obhut (E. 5.3.2). Eigen- und Fremdbetreuung sind grundsätzlich gleichwertig (E. 5.1.1, 5.6.2). Scheidet die alternierende Obhut aus, setzt die Zuteilung oder Übertragung der alleinigen Obhut keine schwere oder vitale Gefährdung des Kindes voraus; massgebend sind vielmehr dieselben Kriterien wie bei der alternierenden Obhut zuzüglich der Bindungstoleranz, wobei der gelebten Kontinuität starkes Gewicht zukommt (E. 5.1.2, 6.3).
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 321a OR"
 weight: 99
 date: 2026-08-29
-lastmod: 2026-08-29
+lastmod: 2026-12-11
 description: "Übersicht der Rechtsprechung zu Art. 321a OR – Sorgfalts- und Treuepflicht des Arbeitnehmers"
 tags: ["Rechtsprechung", "OR", "Arbeitsrecht", "Treuepflicht", "Geheimhaltung", "Konkurrenzverbot", "Retrozessionen"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 4A_448/2025 vom 03.11.2026 (E. 4.2–4.3, E. 5.2) in die Rechtsprechungsübersicht. Prüfung: Abfrage über entscheidsuche.ch (noch nicht indexiert), Verifikation von Sachverhalt, Kernaussage und Pinpoints anhand des offiziellen französischen Volltexts (4A_448_2025.txt); Verlinkung gemäss Rückfallregel auf opencaselaw."
   - date: 2026-08-29
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -43,6 +47,12 @@ revisions:
 
 ## II. Weitere Entscheide (Bundesgericht und kantonal)
 
+### [BGer 4A_448/2025 vom 03.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_448_2025), E. 4.2–4.3, E. 5.2
+- **Thema**: Vertragswidrige Nebentätigkeit ohne konkrete Interessenbeeinträchtigung und Beweisanforderungen bei behaupteter Akquisition am Arbeitsort
+- **Sachverhalt**: Eine Gebäudewartungs- und Reinigungsunternehmung kündigte einem in einem Einkaufszentrum eingesetzten Betriebsmitarbeiter (*agent d'exploitation*) fristlos und berief sich im Prozess unter anderem auf eine vertragswidrige Nebentätigkeit für Dritte (gemäss aufgefundener Stundennotiz) sowie auf die Behauptung, der Mitarbeiter habe einem am Arbeitsort tätigen Automatenbetreiber eine Visitenkarte einer Drittfirma übergeben und für das Wegräumen eines Automaten 300 Fr. verlangt bzw. erhalten.
+- **Kernaussage**: Eine gegen ein vertragliches Verbot verstossende Nebentätigkeit für Dritte begründet keine fristlose Kündigung nach Art. 337 OR, wenn sie die Interessen des Arbeitgebers nicht konkret beeinträchtigt — insbesondere weder die geschuldete Arbeitszeit schmälert noch Betriebsmittel des Arbeitgebers beansprucht — und der Arbeitnehmer keine gehobene Verantwortung trägt (E. 5.2.2; vgl. zur Treuepflicht und zum Konkurrenzverbot E. 5.1.2). Soweit der Arbeitgeber ein konkurrenzierendes Leistungsangebot mittels Visitenkarte einer Drittfirma sowie eine Entgeltannahme geltend macht, liegt ohne Nachweis der tatsächlichen Kartenverwendung zur Akquisition oder einer effektiven Zahlung keine erstellte Treuepflichtverletzung vor (E. 4.2–4.3).
+- **Einschlägig für**: Art. 321a Abs. 1 und 3 OR
+
 ### [BGer 4A_567/2020 vom 03.05.2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-567-2020_2021-05-03.html), E. 3
 - **Thema**: Verletzung der Treuepflicht durch Abwerbung von Kunden
 - **Kernaussage**: Die gezielte Vorbereitung der Abwerbung von Kunden und Überleitung von Geschäftschancen auf eine neue Gesellschaft während der Kündigungsfrist stellt eine schwerwiegende Treuepflichtverletzung dar.
@@ -72,4 +82,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-11*

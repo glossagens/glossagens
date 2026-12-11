@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 8 IVG"
 weight: 99
 date: 2026-07-20
-lastmod: 2026-07-20
-description: "Übersicht der Rechtsprechung zu Art. 8 IVG (Eingliederungsmassnahmen; Hilfsmittel; Umschulung; Anspruchsbegründende Mindesterwerbseinbusse; Integrationsmassnahmen)"
-tags: ["Rechtsprechung", "IVG", "Eingliederungsmassnahmen", "Hilfsmittel", "Umschulung"]
+lastmod: 2026-12-11
+description: "Übersicht der Rechtsprechung zu Art. 8 IVG (Eingliederungsmassnahmen; Hilfsmittel; Umschulung; Anspruchsbegründende Mindesterwerbseinbusse; Integrationsmassnahmen; Berufsberatung)"
+tags: ["Rechtsprechung", "IVG", "Eingliederungsmassnahmen", "Hilfsmittel", "Umschulung", "Berufsberatung"]
+revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_250/2026 vom 13. November 2026 (publiziert am 11.12.2026, E. 5.3–5.6) in Abschnitt II: Massnahmenspezifische Differenzierung nach Art. 8 Abs. 1 IVG (Umschulung vs. Berufsberatung nach Art. 15 IVG), Verneinung der Berufsberatung bei bereits selbst identifizierten Tätigkeitsfeldern, Rechtsfrage vs. medizinische Einschätzung und Gegenstandslosigkeit von «Eingliederung vor Rente» bei 0 % IV-Grad. Volltext (frz.) via swiss-caselaw (get_decision) geprüft; entscheidsuche.ch ohne Treffer, Link auf opencaselaw gemäss Rückfallregel."
 ---
 
 # Rechtsprechungssammlung zu Art. 8 IVG
@@ -45,6 +50,12 @@ tags: ["Rechtsprechung", "IVG", "Eingliederungsmassnahmen", "Hilfsmittel", "Umsc
 
 ## II. Weitere Entscheide
 
+### BGer 8C_250/2026 (13. November 2026, publiziert am 11. Dezember 2026, IV. öffentlich-rechtliche Abteilung)
+- **Thema**: Art. 8 Abs. 1, Art. 15 und 17 IVG; Art. 7 und 16 ATSG; Differenzierung der Eingliederungsvoraussetzungen nach Massnahme, Berufsberatung bei selbst identifizierten Tätigkeitsfeldern, Rechtsfrage vs. medizinische Einschätzung, «Eingliederung vor Rente»
+- **Sachverhalt**: Ein gelernter Sanitärinstallateur (Jahrgang 1992), der zuletzt als Gebäudereiniger tätig war, erlitt im Juni 2019 bei einem Berufsunfall eine innere Meniskusläsion an beiden Knien. Der RAD bescheinigte ihm ab 1. April 2021 eine 100%ige Arbeitsfähigkeit in einer angepassten, vorwiegend sitzenden Tätigkeit. Am 12. Dezember 2024 ersuchte der Versicherte die IV-Stelle Genf um Unterstützung bei der beruflichen Wiedereingliederung und nannte dabei u.a. sein Interesse an der Uhrmacherei sowie an der Reparatur im Informatik- und Elektronikbereich. Die IV-Stelle verneinte mit Verfügung vom 8. September 2025 sowohl einen Rentenanspruch (Invaliditätsgrad 0 %) als auch berufliche Massnahmen; die Cour de justice des Kantons Genf wies die Beschwerde am 17. März 2026 ab. Das Bundesgericht wies die Beschwerde in öffentlich-rechtlichen Angelegenheiten ab.
+- **Kernaussage**: Nach Art. 8 Abs. 1 IVG bestimmt sich der Invaliditätsbegriff je nach der betroffenen Eingliederungsmassnahme: Während die Umschulung (Art. 17 IVG) praxisgemäss einen Mindestinvaliditätsgrad von rund 20 % erfordert, unterstehen andere Massnahmen weniger restriktiven Voraussetzungen ohne Mindestschwelle (E. 5.3.1). Für die Berufsberatung nach Art. 15 IVG müssen sowohl die allgemeinen Voraussetzungen nach Art. 8 Abs. 1 IVG als auch die besonderen Voraussetzungen von Art. 15 IVG erfüllt sein; es genügt zwar eine leichte, nicht unbedeutende Behinderung bei der Berufswahl (E. 5.3.2). Der Anspruch scheitert jedoch, wenn der Gesundheitsschaden die versicherte Person konkret nicht an der Berufswahl hindert, weil sie bereits selbst konkrete, mit ihren funktionellen Einschränkungen vereinbare Tätigkeitsfelder (hier Uhrmacherei sowie Elektronik- und Informatikreparatur bei Knieschonung in sitzender Tätigkeit) identifiziert hat — unabhängig davon, ob auf den ausgeglichenen (Art. 16 ATSG) oder den effektiven Arbeitsmarkt abgestellt wird (E. 5.4). Die Beurteilung des Anspruchs auf Berufsberatung ist eine der Behörde obliegende Rechtsfrage; die ärztliche Erwähnung einer angepassten Tätigkeit «mit vorzusehender Ausbildung» bindet nicht (E. 5.5). Schliesslich bleibt der Grundsatz «Eingliederung vor Rente» (Art. 7 ATSG) gegenstandslos und vermag keinen Anspruch auf Berufsberatung zu begründen, wenn unangefochten ein Invaliditätsgrad von 0 % und damit das Fehlen einer Erwerbsunfähigkeit feststeht (E. 5.6).
+- **Link**: [BGer 8C_250/2026 vom 13. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_250_2026)
+
 ### BGE 122 V 77 (1996, I. sozialrechtliche Abteilung)
 - **Thema**: Art. 17 Abs. 1 IVG; Anspruch auf Umschulung; Erfordernis der gleichwertigen Tätigkeit
 - **Zitate**: 652
@@ -59,4 +70,4 @@ tags: ["Rechtsprechung", "IVG", "Eingliederungsmassnahmen", "Hilfsmittel", "Umsc
 
 ---
 
-*Letzte Aktualisierung: 2026-07-20*
+*Letzte Aktualisierung: 2026-12-11*

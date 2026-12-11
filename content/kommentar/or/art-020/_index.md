@@ -2,10 +2,14 @@
 title: "Art. 20 OR — Nichtigkeit bei unmöglichem, widerrechtlichem oder sittenwidrigem Inhalt"
 weight: 20
 date: "2026-07-17"
-lastmod: 2026-10-15
+lastmod: 2026-12-11
 description: "Kommentar zu Art. 20 OR: Nichtigkeit von Verträgen mit unmöglichem, widerrechtlichem oder sittenwidrigem Inhalt; Teilnichtigkeit (Abs. 2); Rückabwicklung nichtiger Verträge; Abgrenzung zu Art. 19, 21 OR."
 tags: ["OR", "Vertragsrecht", "Nichtigkeit", "Sittenwidrigkeit", "Widerrechtlichkeit", "Unmöglichkeit", "Teilnichtigkeit", "gute Sitten", "Rückabwicklung", "Bereicherung", "AGB", "Konventionalstrafe"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 4A_82/2026 vom 2. Oktober 2026 (E. 3, 4, 6): Rechtsfolgen eines Formmangels beim Grundstückkauf (Art. 216 Abs. 1 OR, ungenügend beurkundete Steuerüberwälzungsklausel) — Vertragserhaltung mit Bereicherungsausgleich nach Treu und Glauben statt vollständiger Rückabwicklung nach Abparzellierung, weitgehendem Vollzug und Umbauten. Prüfweg: Suche auf entscheidsuche.ch ohne Treffer (Rückfalllink auf opencaselaw); Volltextabgleich gegen amtlichen BGer-Entscheidtext."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -93,6 +97,8 @@ Die Beurteilung des hypothetischen Parteiwillens erfolgt nach objektiven Kriteri
 
 **17** **Abgrenzung zum Formmangel (Art. 19 OR).** Die Nichtigkeit wegen Formmangels (Art. 19 OR) ist von der inhaltlichen Nichtigkeit nach Art. 20 OR zu unterscheiden. Während Art. 19 OR die Einhaltung einer vorgeschriebenen Form verlangt, betrifft Art. 20 OR den inhaltlichen Mangel des Vertrages. Beide Nichtigkeitsgründe können nebeneinander bestehen. Bei erbrechtlichen Formvorschriften hat das Bundesgericht die Zwecke der Formerfordernisse betont und die blosse Namensangabe am Anfang eines Dokuments als Unterschrift qualifiziert ([BGE 150 III 1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_150_III_1) E. 3–4).
 
+**18** **Rechtsfolgen des Formmangels beim Grundstückkauf (Art. 216 Abs. 1 OR) — Vertragserhaltung statt Rückabwicklung.** Nach der bundesgerichtlichen Rechtsprechung zieht ein Formmangel grundsätzlich die Ungültigkeit des gesamten Vertrags nach sich ([BGer 4A_82/2026 vom 2. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_82_2026) E. 6). Bei Grundstückkaufverträgen (Art. 216 Abs. 1 OR) gilt dies namentlich, wenn der Kaufpreis als Gesamtheit aller geldwerten Gegenleistungen — einschliesslich einer Steuerüberwälzungsklausel für die Grundstückgewinnsteuer — nicht hinreichend bestimmt oder für die Käuferschaft mangels Kenntnis zentraler Bemessungsfaktoren (etwa des ursprünglichen Erwerbspreises und der Auswirkungen einer Abparzellierung) in seiner Tragweite nicht abschätzbar beurkundet wurde (E. 3, 4.1, 4.4.4, 4.5.1). Zwar darf Art. 2 ZGB nicht pauschal zur Behebung eines Formmangels herangezogen werden, doch lehnt das Bundesgericht eine starre Regel ab und verlangt eine Würdigung aller Umstände des Einzelfalls (E. 6.1). Wurde ein formungültiger Grundstückkaufvertrag im Vertrauen auf seine Gültigkeit und in Unkenntnis des Mangels bereits weitgehend vollzogen (Kaufpreiszahlung, Grundbucheintrag, längerfristige Nutzung) und haben die Käufer Umbauarbeiten vorgenommen, widerspricht es weder Treu und Glauben, wenn sich die Käufer gegenüber einer Nachforderung auf die Ungültigkeit berufen und gleichwohl am Vertrag festhalten wollen, noch rechtfertigt sich eine vollständige Rückabwicklung, die den Nutzen ihrer Umbauten zerstören würde (E. 6.2). Droht der Verkäufer, der die Unklarheit durch eine in seinem Interesse erfolgte Abparzellierung und unzureichende Auskünfte selbst mitverursacht hat, mit der Rückabwicklung bloss zur Durchsetzung seiner vollen Steuerüberwälzungsforderung, ohne eine Entschädigung für die Umbauten anzubieten, erweist sich dies als zweckwidrig und rechtsmissbräuchlich (E. 6.3, 6.4.1–6.4.4). In Anlehnung an den Rechtsgedanken von Art. 672 f. ZGB bleibt der Vertrag bestehen, wobei den Parteien zur Vermeidung einer ungerechtfertigten Bereicherung ein wertmässiger Ausgleich nach Treu und Glauben aufzuerlegen ist — im entschiedenen Fall eine pauschale Zahlung von Fr. 10'000.– ohne Zins statt der eingeklagten Fr. 48'442.80, da die Käufer immerhin mit bis zu Fr. 3'000.– gerechnet und auf vorgängige Abklärungen verzichtet hatten (E. 6.4–6.5).
+
 ## Literaturhinweise
 
 - **VON BÜREN**, Berner Kommentar, N. ad Art. 20 OR
@@ -100,4 +106,4 @@ Die Beurteilung des hypothetischen Parteiwillens erfolgt nach objektiven Kriteri
 - **TERCIER**, Les contrats spéciaux, 4. Aufl., N. 43 ff.
 - **SCHMID / HONSELL**, Commentaire romand, N. ad Art. 20 OR
 
-*Zuletzt aktualisiert: 9. August 2026 · [Diese Seite bearbeiten](https://github.com/glossagens/glossagens/edit/main/content/kommentar/or/art-020/_index.md) · [Anregung einreichen](/einreichung)*
+*Zuletzt aktualisiert: 11. Dezember 2026 · [Diese Seite bearbeiten](https://github.com/glossagens/glossagens/edit/main/content/kommentar/or/art-020/_index.md) · [Anregung einreichen](/einreichung)*

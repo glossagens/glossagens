@@ -2,10 +2,14 @@
 title: "Art. 8 IVG — Grundsatz (Eingliederungsmassnahmen)"
 weight: 8
 date: 2026-07-20
-lastmod: 2026-10-15
+lastmod: 2026-12-11
 description: "Kommentar zu Art. 8 IVG: Grundsatz der Eingliederungsmassnahmen — Anspruchsvoraussetzungen (Abs. 1), Unabhängigkeit von Erwerbstätigkeit (Abs. 1bis), Massnahmenkatalog (Abs. 3); Verhältnis zu ATSG und IVV."
-tags: ["IVG", "Invalidenversicherung", "Eingliederungsmassnahmen", "Hilfsmittel", "Umschulung", "Integrationsmassnahmen"]
+tags: ["IVG", "Invalidenversicherung", "Eingliederungsmassnahmen", "Hilfsmittel", "Umschulung", "Integrationsmassnahmen", "Berufsberatung"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 8C_250/2026 vom 13. November 2026 (publiziert am 11.12.2026, E. 5.3–5.6): Massnahmenspezifische Differenzierung des Invaliditätsbegriffs und der Anspruchsvoraussetzungen nach Art. 8 Abs. 1 IVG (Umschulung nach Art. 17 IVG vs. Berufsberatung nach Art. 15 IVG ohne Mindestschwelle), Verneinung der Berufsberatung bei bereits selbst identifizierten Tätigkeitsfeldern, Abgrenzung Rechtsfrage vs. medizinische Einschätzung sowie Gegenstandslosigkeit von «Eingliederung vor Rente» bei fehlender Erwerbsunfähigkeit (0 % IV-Grad). Volltext (frz.) via swiss-caselaw (get_decision) gegen E. 5.3–5.6 geprüft; entscheidsuche.ch ohne Treffer, Link auf opencaselaw gemäss Rückfallregel."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -42,6 +46,10 @@ revisions:
 
 **7** **Wiederherstellung, Erhaltung oder Verbesserung.** Die Massnahme kann auf drei Stufen wirken: (1) **Wiederherstellung** der verlorenen Erwerbsfähigkeit (z.B. durch medizinische Behandlung oder Umschulung), (2) **Erhaltung** der bestehenden Erwerbsfähigkeit (z.B. durch Hilfsmittel), (3) **Verbesserung** der Erwerbsfähigkeit (z.B. durch Weiterbildung). Die IV hat den Vorrang der Eingliederung vor der Rente zu beachten.
 
+### Massnahmenspezifische Differenzierung und besondere Voraussetzungen (lit. b)
+
+**7a** **Differenzierter Invaliditätsbegriff je nach Massnahme.** Nach Art. 8 Abs. 1 IVG besteht der Anspruch nur, wenn die Massnahme notwendig und geeignet ist (lit. a) und kumulativ die besonderen Anspruchsvoraussetzungen der jeweiligen Massnahme erfüllt sind (lit. b). Der Begriff der Invalidität bestimmt sich dabei nach der betroffenen Eingliederungsmassnahme: Während das Bundesgericht für die Umschulung (Art. 17 IVG) praxisgemäss einen Mindestinvaliditätsgrad von rund 20 % verlangt, unterstehen andere Eingliederungsmassnahmen weniger restriktiven Voraussetzungen und setzen keine solche Mindestschwelle voraus — so etwa die Berufsberatung nach Art. 15 IVG ([BGer 8C_250/2026 vom 13. November 2026 E. 5.3.1](https://mcp.opencaselaw.ch/entscheid/bger_8C_250_2026)).
+
 ---
 
 ## Abs. 1bis — Unabhängigkeit von Erwerbstätigkeit
@@ -76,6 +84,8 @@ revisions:
 
 **14** **Berufliche Eingliederung.** Die Massnahmen beruflicher Art umfassen die Umschulung (Art. 17 IVG), die Eingliederung auf dem Arbeitsmarkt (Art. 15 IVG), die Arbeitsvermittlung und die Berufshilfe. Die **Umschulung** setzt eine dauernde, invaliditätsbedingte Mindereinbusse von ca. 20 % voraus ([BGE 130 V 488](https://mcp.opencaselaw.ch/entscheid/bge_BGE_130_V_488) E. 4; [BGE 122 V 77](https://mcp.opencaselaw.ch/entscheid/bge_BGE_122_V_77); [BGE 118 V 7](https://mcp.opencaselaw.ch/entscheid/bge_BGE_118_V_7)).
 
+**14a** **Berufsberatung (Art. 15 IVG) im Besonderen.** Der Anspruch auf Berufsberatung setzt voraus, dass sowohl die allgemeinen Voraussetzungen von Art. 8 Abs. 1 IVG als auch die besonderen Voraussetzungen nach Art. 15 IVG erfüllt sind. Im Unterschied zur Umschulung nach Art. 17 IVG verlangt Art. 15 IVG keine Mindesterwerbseinbusse von rund 20 %; es genügt bereits eine leichte, nicht unbedeutende Behinderung bei der Berufswahl, sofern die versicherte Person noch keine neue Berufswahl getroffen hat, obwohl sie dazu an sich fähig wäre, und ihr die Kenntnisse über ihre Neigungen, beruflichen Fähigkeiten und Möglichkeiten keine behinderungsangepasste Berufswahl erlauben ([BGer 8C_250/2026 vom 13. November 2026 E. 5.3.1–5.3.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_250_2026)). Der Anspruch scheitert jedoch, wenn der Gesundheitsschaden die versicherte Person konkret nicht an der Berufswahl hindert — namentlich wenn sie bereits selbst konkrete, mit ihren funktionellen Einschränkungen vereinbare Tätigkeitsfelder identifiziert hat (im entschiedenen Fall Uhrmacherei sowie Elektronik- und Informatikreparatur bei Knieschonung in vorwiegend sitzender Tätigkeit, unabhängig davon, ob auf den ausgeglichenen Arbeitsmarkt nach Art. 16 ATSG oder den effektiven Arbeitsmarkt abgestellt wird; [BGer 8C_250/2026 vom 13. November 2026 E. 5.4](https://mcp.opencaselaw.ch/entscheid/bger_8C_250_2026)). Die Beurteilung des Anspruchs auf Berufsberatung ist eine Rechtsfrage, die der Behörde obliegt; eine ärztliche Erwähnung einer angepassten Tätigkeit «mit vorzusehender Ausbildung» vermag für sich keinen Anspruch zu begründen ([BGer 8C_250/2026 vom 13. November 2026 E. 5.5](https://mcp.opencaselaw.ch/entscheid/bger_8C_250_2026)).
+
 ### Hilfsmittel (lit. d)
 
 **15** **Hilfsmittel.** Die Abgabe von Hilfsmitteln richtet sich nach Art. 21 IVG. Hilfsmittel sind Gegenstände und Vorrichtungen, die der Kompensation einer Funktionsstörung oder der Erleichterung der beruflichen oder alltäglichen Verrichtung dienen. Die Voraussetzungen und der Hilfsmittelkatalog werden in der HVI (Hilfsmittelverordnung) geregelt. Das **Cochlea-Implantat** fällt nicht unter den Begriff des Hilfsmittels nach Art. 21 IVG ([BGE 115 V 191](https://mcp.opencaselaw.ch/entscheid/bge_BGE_115_V_191)).
@@ -91,6 +101,8 @@ revisions:
 ## Verhältnis zu Art. 28 IVG (Invalidenrente)
 
 **17** **Eingliederung vor Rente.** Die Eingliederungsmassnahmen nach Art. 8 IVG haben Vorrang vor der Invalidenrente nach Art. 28 IVG. Eine Rente wird nur zugesprochen, wenn Eingliederungsmassnahmen nicht möglich oder nicht erfolgversprechend sind, oder wenn die Eingliederung aus anderen Gründen unterbleibt. Der Rentenanspruch setzt eine dauernde Invalidität voraus, die durch Eingliederung nicht behoben werden kann.
+
+**17a** **Grenze bei fehlender Erwerbsunfähigkeit.** Der Grundsatz «Eingliederung vor Rente» (Art. 7 ATSG) bezweckt die Wiederherstellung der Erwerbsfähigkeit, um eine Invalidenrente zu vermeiden oder zu begrenzen. Steht (unangefochten) ein Invaliditätsgrad von 0 % und damit das Fehlen einer Erwerbsunfähigkeit fest, ist ein Rentenanspruch von vornherein ausgeschlossen und die Vorrangregel als Voraussetzung vor der Rente gegenstandslos; sie vermag daher keinen Anspruch auf Berufsberatung zu begründen ([BGer 8C_250/2026 vom 13. November 2026 E. 5.6](https://mcp.opencaselaw.ch/entscheid/bger_8C_250_2026)).
 
 ---
 

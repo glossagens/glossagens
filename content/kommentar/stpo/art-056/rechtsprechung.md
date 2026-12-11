@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 56 StPO"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-11-19
+lastmod: 2026-12-11
 description: "Übersicht der massgebenden Rechtsprechung des Bundesgerichts und kantonaler Gerichte zu Art. 56 StPO: Leitentscheide zu persönlichem Interesse, Vorbefassung, Verwandtschaft und Befangenheitsanschein."
 tags: ["Rechtsprechung", "StPO", "Strafprozess", "Ausstand", "Befangenheit", "Vorbefassung", "Unparteilichkeit", "Gerichtsschreiber"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_601/2026 vom 16. November 2026 (einzelner fehlerhafter Zwischenentscheid zur Ablehnung der amtlichen Verteidigung wegen falsch zugeordneter Sicherheitsleistung begründet keinen Befangenheitsanschein nach Art. 56 lit. f StPO; Ausstandsverfahren dient nicht der Überprüfung der Verfahrensführung). Entscheid auf entscheidsuche.ch noch nicht indexiert; Link via opencaselaw-Rückfall (https://mcp.opencaselaw.ch/entscheid/bger_7B_601_2026); Belege gegen den offiziellen französischen Volltext (E. 3.1–3.4) geprüft."
   - date: 2026-11-19
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -200,6 +204,18 @@ revisions:
   4. Die Wahrung des Untersuchungsgeheimnisses Dritter (Art. 73 Abs. 1 StPO) und der Verzicht auf Einvernahmen zu rechtskräftig eingestellten Delikten (Art. 320 Abs. 4 StPO) stellen keine Pflichtverletzung dar. Ebenso wenig begründet das Zuwarten mit dem Strafregisterbeizug (Art. 318 Abs. 1 StPO) Befangenheit ([E. 2.4 und 2.5](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=13.10.2026_7B_885/2026)).
   5. Scharfe Abgrenzung zu Fällen persönlicher Befangenheit ([BGer 7B_261/2026 vom 29. Mai 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=29.05.2026_7B_261/2026), Ausstand desselben Generalprokurators wegen Opferstellung seines Vaters nach Art. 56 lit. a StPO) und Bestätigung der Grenzziehung zur Kumulationsdoktrin ([BGer 7B_890/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.09.2026_7B_890/2026)): Vertretbare Ermessensentscheide der Verfahrensleitung begründen weder einzeln noch in ihrer Gesamtschau einen Ausstandsgrund ([E. 2.6](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=13.10.2026_7B_885/2026)).
 - **Einschlägig für**: Art. 56 lit. f StPO i.V.m. Art. 29, 30 und Art. 73 Abs. 1 StPO (Staatsanwaltschaft, Handlungen der Verfahrensleitung, Verfahrenseinheit, Untersuchungsgeheimnis, keine Verfahrenskontrolle)
+
+---
+
+### [BGer 7B_601/2026 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_601_2026)
+- **Thema**: Einzelner fehlerhafter Zwischenentscheid zur amtlichen Verteidigung (Sicherheitsleistung) kein Ausstandsgrund; keine Überprüfung der Verfahrensführung im Ausstandsverfahren (lit. f)
+- **Sachverhalt**: Im Genfer Berufungsverfahren (Aktenumfang: 92 Bundesordner, sechs Archivschachteln und diverse Mappen) beantragte der Beschuldigte eine amtliche Verteidigung. Die neu eingesetzte Präsidentin der Berufungskammer gab am 3. Dezember 2025 eine 2017 geleistete Sicherheitsleistung von CHF 250'000 zugunsten einer Rechtsanwältin (auf das Konto ihrer englischen Kanzlei) frei, wies den Verteidiger dabei aber schriftlich darauf hin, dass diese Zahlung bei der Prüfung der unentgeltlichen Rechtspflege berücksichtigt werde, da die Mittel «zwingend» (*«devaient forcément»*) dem Klienten zugutekommen müssten. Nachdem weder der Verteidiger noch der Beschuldigte auf diese Ankündigung reagiert hatten, lehnte die Richterin das Gesuch um amtliche Verteidigung am 13. Januar 2026 ohne weitere Abklärung der finanziellen Verhältnisse ab. Im Ausstandsgesuch vom 21. Januar 2026 machte der Beschuldigte geltend, die Kaution habe gemäss Akten von 2017 nicht ihm gehört; die Richterin habe sich zu seinen Vermögensverhältnissen vorverurteilt. Die Richterin räumte ihr Versehen sofort ein und fragte an, ob das Gesuch als Wiedererwägungsantrag zu behandeln sei; die Verweigerung der amtlichen Verteidigung wurde später vom Bundesgericht im ordentlichen Rechtsmittelweg aufgehoben (Urteil 7B_192/2026 vom 30. September 2026). Die Berufungskammer wies das Ausstandsgesuch ab.
+- **Kernaussage**:
+  1. Nachträglich als fehlerhaft erkannte Entscheide oder Verfahrenshandlungen begründen für sich allein keinen objektiven Anschein der Befangenheit. Erst besonders schwere oder wiederholte Fehler zulasten derselben Partei, die einer gravierenden Verletzung der richterlichen Amtspflichten gleichkommen, rechtfertigen den Verdacht der Parteilichkeit ([E. 3.2.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_601_2026), unter Verweis auf [BGE 143 IV 69 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-69_2017.html#consideration_3.2)).
+  2. Das Ausstandsverfahren dient nicht dazu, die Art der Instruktion zu beanstanden und Zwischenentscheide der Verfahrensleitung überprüfen zu lassen; für die Feststellung und Berichtigung solcher Fehler stehen die ordentlichen Rechtsmittel zur Verfügung ([E. 3.2.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_601_2026)).
+  3. Die versehentliche Ablehnung der amtlichen Verteidigung stellte keinen groben Fehler (*erreur grossière*) dar: Sie betraf lediglich einen Zwischenentscheid (nicht die Hauptsache), beruhte auf einer einfachen Unaufmerksamkeit (*simple inadvertance*) angesichts des umfangreichen Dossiers und der ungewöhnlichen Vorschussleistung einer Anwältin zugunsten ihres Klienten und hätte durch eine rechtzeitige Reaktion des zweimal passiv gebliebenen Verteidigers vermieden werden können ([E. 3.3 und 3.4.1](https://mcp.opencaselaw.ch/entscheid/bger_7B_601_2026)).
+  4. Indem die Präsidentin sofort nach Kenntnisnahme des Irrtums von sich aus eine Wiedererwägung anbot, zeigte sich, dass sie sich über die finanzielle Situation des Beschuldigten keine endgültige oder kategorische Meinung gebildet hatte. Eine Verletzung von Art. 56 lit. f StPO lag nicht vor ([E. 3.4.1 und 3.4.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_601_2026)).
+- **Einschlägig für**: Art. 56 lit. f StPO i.V.m. Art. 30 Abs. 1 BV und Art. 6 Ziff. 1 EMRK (Richterlicher Zwischenentscheid, amtliche Verteidigung, einfacher Rechts- bzw. Sachverhaltsirrtum, keine Verfahrenskontrolle)
 
 ---
 

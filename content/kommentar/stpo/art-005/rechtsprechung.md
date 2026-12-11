@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 5 StPO — Beschleunigungsgebot"
 weight: 99
 date: 2026-05-09
-lastmod: 2026-09-24
+lastmod: 2026-12-11
 description: "Übersicht der massgeblichen Leitentscheide und Urteile zu Art. 5 StPO: Kaskade der Rechtsfolgen, Stillstandszeiten, Ordnungsfristen, Rügeobliegenheiten und Haftbeschleunigung."
 tags: ["Rechtsprechung", "Beschleunigungsgebot", "Haftverfahren", "Verfahrensdauer", "Strafreduktion", "Haftentlassung"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7F_68/2026 vom 5. November 2026 (E. 14.1–14.4, Dispositiv Ziff. 2/1) zur siebenjährigen Verfahrensdauer, Strafreduktion und gerichtlich durchsetzbaren Dispositiv-Feststellung ohne separates Rechtsbegehren. Prüfung: entscheidsuche.ch via search_by_case_number ohne Treffer für den Entscheid vom 05.11.2026; Verifikation anhand des offiziellen Volltexts (7F_68_2026.txt) und Verlinkung gemäss Rückfallregel auf mcp.opencaselaw.ch."
   - date: 2026-09-24
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -95,6 +99,18 @@ Dem Beschleunigungsgebot kommt im Jugendstrafrecht herausragende Bedeutung zu, d
 ---
 
 ## II. Weitere Entscheide zur Praxis und Dogmatik
+
+### BGer 7F_68/2026 vom 5. November 2026 — Luzerner Tötungsversuch: Über sieben Jahre Verfahrensdauer, Strafreduktion und gerichtlich durchsetzbare Dispositiv-Feststellung ohne separates Rechtsbegehren
+
+**Normbezug:** Art. 5 Abs. 1 StPO, Art. 29 Abs. 1 BV, Art. 6 Ziff. 1 EMRK, Art. 47 f. StGB, Art. 81 Abs. 1 BGG
+
+**Sachverhalt & Entscheid:**
+In einem Strafverfahren wegen versuchter vorsätzlicher Tötung (Messerstich in den Unterbauch vor einer Bar) dauerte das Verfahren von der Eröffnung der Strafuntersuchung (Anfang September 2017) bis zum Vorliegen des begründeten erstinstanzlichen Urteils (11. März 2021) rund dreieinhalb Jahre; die beiden Berufungsverfahren vor dem Kantonsgericht Luzern und das zwischenzeitliche bundesgerichtliche Verfahren nahmen weitere vier Jahre in Anspruch (Gesamtdauer von über sieben Jahren). Das Kantonsgericht Luzern gewährte dafür eine Strafreduktion um neun Monate und kündigte in seinen Erwägungen an, die Verletzung des Beschleunigungsgebots im Urteilsdispositiv festzuhalten, unterliess dies jedoch im Dispositiv (E. 14.1, 14.4.2).
+Im Rahmen der nach Gutheissung eines Revisionsgesuchs durchgeführten Neubeurteilung des Beschwerdeverfahrens 7B_80/2025 weist das Bundesgericht die Rüge gegen das Mass der Strafreduktion mangels hinreichender Begründung (Art. 42 Abs. 2 BGG) ab; das Argument, bei stärkerer Reduktion wäre ein teilbedingter Strafvollzug möglich, ist sachfremd (E. 14.3.2). Hingegen bestätigt das Bundesgericht, dass das Gericht verpflichtet ist, eine Verletzung des Beschleunigungsgebots ausdrücklich im Urteilsdispositiv festzuhalten. Diese Feststellung dient der moralischen Wiedergutmachung und kann bei der Prozesskostenverteilung relevant sein; aus Art. 29 Abs. 1 BV folgt das Recht, sie gerichtlich durchzusetzen, ohne ein zusätzliches spezifisches Interesse nachweisen zu müssen. Dass der Beschwerdeführer kein separates ausdrückliches Rechtsbegehren gestellt hat, schadet ihm nicht, solange die Beanstandung hinreichend deutlich aus der Beschwerdebegründung hervorgeht. Das Bundesgericht stellt die deutliche Verletzung des Beschleunigungsgebots im neu gefassten Dispositiv fest (E. 14.4.1–14.4.2, Dispositiv Ziff. 2/1).
+
+*[BGer 7F_68/2026 vom 5. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7F_68_2026)*
+
+---
 
 ### BGer 7B_985/2025 vom 16. Oktober 2025 — St. Galler Tötungsdelikt: 18 Monate Ruhen der Akten nach Ermittlungsabschluss in Haftsache
 

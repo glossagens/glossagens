@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 82 SchKG"
 weight: 99
 date: 2026-09-12
-lastmod: 2026-10-08
-description: "Übersicht der Rechtsprechung zu Art. 82 SchKG — Provisorische Rechtsöffnung, Schuldanerkennung, synallagmatische Verträge, zusammengesetzte Urkunden, Kontokorrent, Einwendungen, Glaubhaftmachung, Prüfungsbefugnis, vertragliche Mediationsklausel."
+lastmod: 2026-12-11
+description: "Übersicht der Rechtsprechung zu Art. 82 SchKG — Provisorische Rechtsöffnung, Schuldanerkennung, synallagmatische Verträge, zusammengesetzte Urkunden, Kontokorrent, Einwendungen, Glaubhaftmachung, Prüfungsbefugnis, Vertragsauslegung, vertragliche Mediationsklausel."
 tags: ["Rechtsprechung", "SchKG", "Rechtsöffnung", "provisorische Rechtsöffnung", "Schuldanerkennung", "Glaubhaftmachung", "synallagmatischer Vertrag", "zusammengesetzte Urkunde"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 4A_182/2026 vom 29.9.2026 (E. 4–5) zur Auslegung von Vertragsklauseln im provisorischen Rechtsöffnungsverfahren, zu Kündigungsvoraussetzungen bei Festhypothek und Schuldbriefen (Pfändung sämtlicher Miteigentumsanteile) sowie zum Einwand treuwidrigen Verhaltens; Prüfung anhand des offiziellen Volltexts, Verlinkung via opencaselaw-Rückfallregel (noch nicht auf entscheidsuche.ch indexiert)."
   - date: 2026-10-08
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -135,6 +139,19 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
+### [BGer 4A_182/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_182_2026) (29. September 2026)
+- **Thema**: Vertragsauslegung im provisorischen Rechtsöffnungsverfahren; ausserordentliche Kündigung von Festhypothek und Schuldbriefen bei Pfändung sämtlicher Miteigentumsanteile; Einwand treuwidrigen Verhaltens
+- **Kernaussage**:
+  1. Bei der Betreibung auf Grundpfandverwertung wird bei einem Rechtsvorschlag ohne gegenteiligen Vermerk angenommen, er beziehe sich sowohl auf die Forderung als auch auf das Pfandrecht (Art. 85 VZG; E. 4).
+  2. Das Rechtsöffnungsgericht darf Vertragsklauseln nach dem Vertrauensprinzip auslegen, sofern sich ihr Sinn aus Wortlaut, Sinngefüge, Zusammenhang, Vertragszweck und den gesamten Umständen klar ermitteln lässt; nur wenn der Sinn durch Auslegung nicht klar zu ermitteln ist, ist die provisorische Rechtsöffnung zu verweigern und das ordentliche Gericht anzurufen (E. 5.2.4).
+  3. Sieht ein Darlehensvertrag ein ausserordentliches Kündigungsrecht vor, «wenn die finanzierte Liegenschaft gepfändet wird», ist die Pfändung sämtlicher Miteigentumsanteile an der Liegenschaft im Hinblick auf Zwangsverwertung und Gläubigerinteressen der Pfändung der Liegenschaft selbst gleichzustellen und berechtigt klarerweise zur Kündigung (E. 5.2.3–5.2.4).
+  4. Der Nachweis der Pfändung kann durch Auskünfte des Betreibungsamts in Verbindung mit einem über eine kantonale Abrufplattform (Art. 949d Abs. 1 Ziff. 1 ZGB) bezogenen Grundbuchauszug erbracht werden (E. 5.2.2).
+  5. Weitere Zinsbelastungen, Fälligkeitsanzeigen oder E-Banking-Hinweise nach erfolgter Kündigung begründen kein treuwidriges Verhalten des Gläubigers, wenn dem Schuldner zuvor schriftlich das Festhalten an der Kündigung mitgeteilt und überdies die Zahlungsbefehle für die Kreditrückforderung zugestellt wurden (E. 5.3.2).
+- **Konkreter Sachverhalt**: Darlehensgeberin kündigte eine durch zwei sicherheitshalber übertragene Inhaberschuldbriefe (nom. Fr. 1'000'000.-- und Fr. 500'000.--) gesicherte Festhypothek über Fr. 1'300'000.-- ausserordentlich, nachdem sämtliche Miteigentumsanteile beider Schuldner gepfändet worden waren, und verlangte in den Betreibungen auf Grundpfandverwertung provisorische Rechtsöffnung für Forderung und Pfandrecht.
+- **Einschlägig für**: Art. 82 Abs. 1 und 2 SchKG; Art. 85 VZG; Art. 949d Abs. 1 Ziff. 1 ZGB
+
+---
+
 ## III. Kantonale Rechtsprechung
 
 ### [SG Kantonsgericht, BES.2021.26](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BES-2021-26_2022-01-04.pdf) (2022)
@@ -158,4 +175,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-09-12*
+*Letzte Aktualisierung: 2026-12-11*

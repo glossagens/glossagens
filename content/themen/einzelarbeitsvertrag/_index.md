@@ -1,7 +1,7 @@
 ---
 title: "Der Einzelarbeitsvertrag im Überblick"
 date: 2026-10-31
-lastmod: 2026-10-31
+lastmod: 2026-12-11
 description: "Systematische Darstellung des schweizerischen Einzelarbeitsvertrags (Art. 319 ff. OR): Gesetzlicher Begriff, Subordinationsverhältnis, Stufenordnung der Rechtsquellen, Pflichtengefüge von Arbeitnehmer und Arbeitgeber, Kündigungsschutz und Beendigung."
 tags: ["Arbeitsrecht", "Einzelarbeitsvertrag", "OR", "Subordination", "Weisungsrecht", "Lohnzahlung", "Fürsorgepflicht", "Treuepflicht", "Kündigungsschutz"]
 typ: grundlage
@@ -25,6 +25,10 @@ normen:
   - { gesetz: or, art: art-362 }
 stichworte: ["Einzelarbeitsvertrag", "Subordination", "Weisungsrecht", "Treuepflicht", "Fürsorgepflicht", "Kündigungsfreiheit", "Lohnfortzahlung", "Probezeit", "Kettenarbeitsvertrag", "Arbeit auf Abruf", "Scheinselbständigkeit", "Zwingendes Recht"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 4A_448/2025 vom 3. November 2026 (E. 4.1, 4.2, 5.2–5.3) zu vertragswidriger Nebentätigkeit ohne konkrete Schädigung der Arbeitgeberinteressen, organisatorischen Defiziten beim Einsatzplan und ungleichartiger Vorverwarnung unter Treuepflicht ({#pflichten-arbeitnehmer}), fristloser Kündigung ({#fristlose-kuendigung}), Praxishinweisen und Leitentscheiden; Verlinkung auf /kommentar/or/art-337/ und /kommentar/or/art-321a/. Prüfung: search_by_case_number und search auf entscheidsuche.ch ergaben 0 Treffer für 4A_448/2025; offizieller französischer Volltext verifiziert, Verlinkung via Rückfall-URL mcp.opencaselaw.ch/entscheid/bger_4A_448_2025 ohne Guillemets; pruefen.py und ./scripts/build-check.sh ausgeführt."
   - date: 2026-10-31
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -164,7 +168,7 @@ Der Arbeitnehmer hat die geschuldete Arbeitsleistung in eigener Person zu erbrin
 
 #### 2. Sorgfalts- und Treuepflicht (Art. 321a OR)
 Der Arbeitnehmer hat die ihm übertragene Arbeit sorgfältig auszuführen und die berechtigten Interessen des Arbeitgebers in guten Treuen zu wahren ([Art. 321a Abs. 1 OR](/kommentar/or/art-321a/)). Daraus fliessen zentrale Nebenpflichten:
-* **Verbot von Konkurrenzarbeit:** Während der Dauer des Arbeitsverhältnisses darf der Arbeitnehmer keine entgeltliche Arbeit für Dritte leisten, die den Arbeitgeber konkurrenziert oder die Leistungsfähigkeit beeinträchtigt (Art. 321a Abs. 3 OR).
+* **Verbot von Konkurrenzarbeit:** Während der Dauer des Arbeitsverhältnisses darf der Arbeitnehmer keine entgeltliche Arbeit für Dritte leisten, die den Arbeitgeber konkurrenziert oder die Leistungsfähigkeit beeinträchtigt (Art. 321a Abs. 3 OR). Nicht jede vertragswidrige Nebentätigkeit erreicht jedoch die für eine fristlose Entlassung nach [Art. 337 OR](/kommentar/or/art-337/) erforderliche Schwere, solange weder Arbeitszeit noch Betriebsressourcen des Arbeitgebers beansprucht werden und keine konkrete Interessenschädigung eintritt ([BGer 4A_448/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_448_2025) vom 3. November 2026 E. 5.1.2 und E. 5.2.2).
 * **Geheimhaltungspflicht:** Fabrikations- und Geschäftsgeheimnisse dürfen während und – soweit zur Wahrung berechtigter Interessen erforderlich – auch nach Beendigung des Arbeitsverhältnisses weder verwertet noch Dritten offenbart werden (Art. 321a Abs. 4 OR; [BGE 138 III 67 E. 2.3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-67_2012.html#consideration_2.3.1)).
 * **Zulässige Vorbereitungshandlungen:**
 > «Die Treuepflicht des Arbeitnehmers erlischt mangels anderslautender gesetzlicher Vorschrift mit Ablauf des Arbeitsvertrags. Der Arbeitnehmer, der gemeinsam mit anderen die Gründung eines Konkurrenzunternehmens ins Auge fasst und hiezu noch vor Ablauf des Arbeitsvertrags Vorbereitungshandlungen vornimmt, verletzt seine Treuepflicht nicht, solange er seinen Arbeitgeber nicht zu konkurrenzieren bzw. dessen Arbeitnehmer oder Kundschaft abzuwerben beginnt.»
@@ -285,6 +289,8 @@ Aus wichtigen Gründen kann sowohl der Arbeitgeber als auch der Arbeitnehmer das
 
 Die fristlose Entlassung ist die **schärfste Sanktion (ultima ratio)** des Arbeitsrechts. Sie setzt nach der Praxis des Bundesgerichts eine besonders schwere Pflichtverletzung voraus, die das gegenseitige Vertrauen unwiederbringlich zerstört hat ([BGE 130 III 28 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-28_2003-10-21.html#consideration_4.1)). Bei weniger gravierenden Verfehlungen ist zwingend eine vorgängige schriftliche Abmahnung mit Kündigungsandrohung erforderlich.
 
+So bildet selbst eine vertragswidrige *Nebentätigkeit* für Dritte (vorliegend zudem ohne nachgewiesene Akquisition über eine Visitenkarte einer Drittgesellschaft) keinen wichtigen Grund im Sinne von [Art. 337 OR](/kommentar/or/art-337/) i.V.m. [Art. 321a OR](/kommentar/or/art-321a/), wenn die Tätigkeit ausserhalb der geschuldeten Arbeitszeit und ohne Inanspruchnahme betrieblicher Ressourcen erfolgt und keine konkrete Schädigung der Arbeitgeberinteressen verursacht — zumal bei einem Mitarbeitenden ohne gehobene Kaderverantwortung und einer ordentlichen Kündigungsfrist von lediglich zwei Monaten ([BGer 4A_448/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_448_2025) vom 3. November 2026 E. 4.2 und E. 5.2.2). Ebenso wenig dürfen organisatorische Defizite beim Einsatzplan — etwa fehlender Zugang zum Online-Kalender, ausgehängte Schichtpläne ohne personelle und örtliche Zuordnung oder eine unterlassene Stellvertretungsplanung bei frühzeitig angekündigtem Geburtstermin — dem Arbeitnehmer als schuldhafte Absenz angelastet werden; ein einzelnes leichtes Versehen (Vergessen eines Notfallschlüssels bei vorhandenem Zweitschlüssel) rechtfertigt auch in Verbindung mit einer früheren Verwarnung wegen eines andersartigen Verstosses (Nichtumleiten einer Telefonleitung) keine sofortige Auflösung (E. 4.1 und E. 5.3.2).
+
 Wird fristlos ohne wichtigen Grund entlassen, endet das Arbeitsverhältnis zwar sofort, der Arbeitnehmer hat jedoch Anspruch auf vollen Lohnersatz bis zum ordentlichen Vertragsende sowie in der Regel auf eine Strafentschädigung von bis zu sechs Monatslöhnen ([Art. 337c OR](/kommentar/or/art-337c/)).
 
 ### Aufhebungsvertrag und Verzichtsverbot (Art. 341 OR) {#aufhebungsvertrag-und-verzichtsverbot}
@@ -322,6 +328,7 @@ Zugleich steht das Individualarbeitsrecht vor tiefgreifenden Herausforderungen:
 * **Freiwilligkeitsvorbehalt bei Boni:** Soll eine Sondervergütung eine echte Gratifikation (Art. 322d OR) und kein Lohnbestandteil sein, muss der Arbeitgeber sich das Ermessen bezüglich Auszahlung und Höhe sowohl vertraglich als auch bei jeder einzelnen Auszahlung schriftlich vorbehalten.
 * **Risiko von Abrufverträgen beachten:** Einseitige Abwälzungen des Auslastungsrisikos auf den Arbeitnehmer sind unzulässig. Wird ein Arbeitnehmer über längere Zeit in festem Umfang beschäftigt, verdichtet sich das Pensum; eine plötzliche Reduktion auf null verletzt Art. 324 OR und die Kündigungsfristen.
 * **Einhaltung von Kündigungssperrfristen prüfen:** Vor jeder Kündigung ist lückenlos abzuklären, ob eine Arbeitsunfähigkeit oder Schwangerschaft vorliegt. Eine Kündigung während einer Sperrfrist ist absolut nichtig und muss nach Fristablauf neu ausgesprochen werden.
+* **Einsatzplanung eindeutig dokumentieren und einschlägig abmahnen:** Vor einer fristlosen Entlassung wegen unentschuldigter Abwesenheit muss feststehen, dass der Einsatz- oder Stellvertretungsplan dem Arbeitnehmer zugänglich und eindeutig zugeordnet war; organisatorische Defizite in der Planung fallen dem Arbeitgeber zur Last ([BGer 4A_448/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_448_2025) vom 3. November 2026 E. 4.1). Eine vorgängige Abmahnung trägt eine spätere fristlose Kündigung nur bei gleichartigen Pflichtverletzungen (E. 5.3.2).
 
 ### Für Arbeitnehmer {#fuer-arbeitnehmer}
 
@@ -353,6 +360,7 @@ Zugleich steht das Individualarbeitsrecht vor tiefgreifenden Herausforderungen:
 | [BGE 121 III 60](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-121-III-60_1995-01-19.html#consideration_3.) E. 3 | Kündigungsfreiheit | Die Wirksamkeit einer Kündigung hängt nicht davon ab, ob der Begründungspflicht nach Art. 335 Abs. 2 OR nachgekommen wird. |
 | [BGE 136 III 96](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-136-III-96_2010.html#consideration_2.2) E. 2.2 | Schriftliche Einsprache bei Kündigung | Die schriftliche Einsprache vor Ablauf der Kündigungsfrist ist zwingende Verwirkungsvoraussetzung für Entschädigungen nach Art. 336a OR. |
 | [BGE 130 III 28](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-28_2003-10-21.html#consideration_4.1) E. 4.1 | Fristlose Entlassung | Fristlose Kündigung als schwerwiegende ultima ratio bei unheilbarer Zerstörung der Vertrauensgrundlage. |
+| [BGer 4A_448/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_448_2025) vom 3.11.2026 E. 4.1, 5.2–5.3 | Fristlose Kündigung und Treuepflicht | Eine vertragswidrige Nebentätigkeit ohne Beanspruchung von Arbeitszeit oder Betriebsressourcen und ohne konkrete Schädigung der Arbeitgeberinteressen bildet keinen wichtigen Grund nach Art. 337 OR; organisatorische Defizite beim Einsatzplan und andersartige Vorverwarnungen tragen keine sofortige Entlassung. |
 | [BGE 144 III 235](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-235_2018.html#consideration_2.2.1) E. 2.2.1 | Schutzcharakter von Art. 341 OR | Unverzichtbarkeit zwingender Ansprüche während des Arbeitsverhältnisses und eines Monats danach; Schiedsunfähigkeit vor Fristablauf. |
 | [BGE 110 II 168](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-110-II-168_1984-06-18.html#consideration_3.) E. 3 | Schranken von Aufhebungsverträgen | Ein Aufhebungsvertrag ist unwirksam, wenn der Arbeitnehmer ohne gleichwertige Gegenleistung auf den zwingenden Kündigungsschutz verzichtet. |
 

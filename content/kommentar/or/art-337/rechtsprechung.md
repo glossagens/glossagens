@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 337 OR"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-10-16
+lastmod: 2026-12-11
 description: "Übersicht der Rechtsprechung zu Art. 337 OR — Leitentscheide des Bundesgerichts und kantonale Judikatur zur fristlosen Kündigung aus wichtigem Grund."
 tags: ["Rechtsprechung", "OR", "Arbeitsrecht", "fristlose Kündigung", "wichtiger Grund"]
+revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 4A_448/2025 vom 3. November 2026 (publiziert am 11.12.2026) unter «II. Weitere Entscheide». Prüfweg: entscheidsuche.ch abgefragt (noch nicht indexiert), Volltext anhand des offiziellen französischen Bundesgerichtsurteils verifiziert, Rückfall-Link auf OpenCaseLaw."
 ---
 
 Die Rechtsprechung zu Art. 337 OR ist von einer äusserst reichhaltigen und kasuistischen Kasuistik geprägt. Während schwerwiegende Straftaten und fundamentale Treuebrüche die sofortige Beendigung auch ohne Vorwarnung rechtfertigen, verlangt das Bundesgericht bei weniger gravierenden Leistungs- oder Verhaltensmängeln zwingend eine vorgängige, unmissverständliche Verwarnung. Besondere Beachtung verdienen die vom Bundesgericht entwickelten strengen Schranken der Verdachtskündigung sowie das drakonische Unverzüglichkeitsgebot (Regelfrist 2–3 Arbeitstage).
@@ -70,6 +75,13 @@ Die Rechtsprechung zu Art. 337 OR ist von einer äusserst reichhaltigen und kasu
 ---
 
 ## II. Weitere Entscheide
+
+### Vertragswidrige Nebentätigkeit ohne konkrete Interessenschädigung und fehlende Einschlägigkeit der Vorwarnung
+* **Entscheid:** [BGer 4A_448/2025 vom 3. November 2026 E. 5](https://mcp.opencaselaw.ch/entscheid/bger_4A_448_2025)
+* **Sachverhalt:** Ein Gebäudeunterhaltsunternehmen entliess einen als Betriebsmitarbeiter («agent d'exploitation») in einem Einkaufszentrum tätigen Arbeitnehmer (ordentliche Kündigungsfrist zwei Monate) fristlos. Als Gründe führte die Arbeitgeberin im Schreiben vom 15. April 2023 das Fernbleiben an zwei Samstagen (8. und 15. April 2023, rund um die Geburt seiner Tochter), das Nichthinterlegen eines Notfallschlüssels im vorgesehenen Kasten sowie zwei frühere Verwarnungen (u. a. wegen Nichtumleitung einer Telefonleitung) an. Im Prozess machte sie zudem geltend, der Arbeitnehmer habe trotz vertraglichen Verbots für Dritte gearbeitet (belegt durch einen Zettel mit Arbeitsstunden; der Vorwurf der Akquise mittels einer fremden Visitenkarte blieb unbewiesen). Bezüglich der Samstage war nicht erstellt, dass der Arbeitnehmer Zugang zum Online-Einsatzplan hatte oder rechtzeitig informiert worden war.
+* **Kernaussage:** Das Bundesgericht bestätigte die Unrechtmässigkeit der fristlosen Entlassung. Eine vertragswidrige Nebentätigkeit für Dritte rechtfertigt keine fristlose Kündigung, wenn sie weder auf die geschuldete Arbeitszeit übergreift noch Betriebsmittel der Arbeitgeberin beansprucht und deren Interessen nicht konkret schädigt — zumal bei fehlender Kaderverantwortung und kurzer zweimonatiger Kündigungsfrist (E. 5.2.2). Ebenso wenig genügte das einmalige Vergessen eines Notfallschlüssels (von dem der Vorgesetzte ein Doppel besass), und eine frühere Verwarnung wegen Nichtumleitung einer Telefonleitung deckte keinen andersartigen Vorfall ab (E. 5.3.2). Soweit sich die Arbeitgeberin auf nicht erstellte Absenzen oder eigene Planungsmängel stützte, blieb sie ohne Erfolg (E. 3, 4.1, 5.4).
+
+---
 
 ### Verdachtskündigung: Verletzung der Abklärungs- und Anhörungspflicht bei Diebstahlsverdacht
 * **Entscheid:** [BGer 4A_524/2025 vom 11. Mai 2026 E. 4.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_524_2025)

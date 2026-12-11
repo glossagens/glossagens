@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 29 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-10
-description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025, BGer 2C_726/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot, unbedingtes Replikrecht, Zustellungsnachweis und Massnahmeverfahren (BGer 5A_527/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025) und Rückweisungsentscheid (BGer 2C_726/2025), Wiedererwägungs- und Neubeurteilungsanspruch (BGer 2C_333/2026, 2C_524/2024) sowie unentgeltliche Rechtspflege und Rechtsverbeiständung (BGer 2C_423/2026)."
+lastmod: 2026-12-11
+description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025, BGer 2C_726/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot und Feststellungsanspruch im Dispositiv (BGer 7F_68/2026), unbedingtes Replikrecht, Zustellungsnachweis, Massnahmeverfahren und Entscheidrelevanz (BGer 5A_527/2026, BGer 5A_235/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), Überraschungsverbot bei Kündigung (BVGer A-3785/2025) und Rückweisungsentscheid (BGer 2C_726/2025), Wiedererwägungs- und Neubeurteilungsanspruch (BGer 2C_333/2026, 2C_524/2024) sowie unentgeltliche Rechtspflege und Rechtsverbeiständung (BGer 2C_423/2026)."
 tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "überspitzter Formalismus", "Wiedererwägung", "unentgeltliche Rechtspflege", "unentgeltliche Verbeiständung", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme der am 11.12.2026 publizierten Entscheide in Abschnitt II (Weitere Entscheide): (1) BGer 7F_68/2026 vom 5. November 2026 (durchsetzbarer Anspruch aus Art. 29 Abs. 1 BV auf ausdrückliche Feststellung der Verletzung des Beschleunigungsgebots im Urteilsdispositiv als moralische Wiedergutmachung und mit Relevanz für die Prozesskostenverteilung, auch ohne separates formelles Rechtsbegehren); (2) BGer 5A_235/2026 vom 26. November 2026 (Verletzung des unbedingten Replikrechts nach Art. 29 Abs. 2 BV bei Ausweisung einer wegen fehlenden Warnhinweises gemäss Art. 145 Abs. 3 ZPO fristgerechten Duplik; keine Heilung, aber Verweigerung der Aufhebung mangels dargelegter Entscheidrelevanz bei der Obhut bzw. wegen Unzulässigkeit der Unterhaltsrüge nach Art. 93 Abs. 1 lit. a BGG). entscheidsuche.ch via search_by_case_number geprüft (7F_68/2026 nur als Ausstandsverfügung vom 13.10.2026 indexiert, Urteil vom 05.11.2026 nicht indexiert; 5A_235/2026 total: 0); Kernaussagen, Sachverhalte, Dispositiv und Pinpoints gegen die offiziellen Volltexte (7F_68_2026.txt, E. 14.1–14.4.2, E. 18.1–18.2, Dispositiv Ziff. 1–2; 5A_235_2026.txt, E. 1.2.2, E. 3.1–3.8.2) geprüft und Rückfall-URLs (bger_7F_68_2026 bzw. bger_5A_235_2026) verwendet."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -306,6 +310,22 @@ revisions:
 
 ---
 
+#### [BGer 7F_68/2026 vom 5. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7F_68_2026)
+- **Thema**: Beschleunigungsgebot (Art. 29 Abs. 1 BV); gerichtlich durchsetzbarer Anspruch auf ausdrückliche Feststellung der Verletzung im Urteilsdispositiv (moralische Wiedergutmachung; Prozesskostenverteilung)
+- **Kernaussage**: Wird eine Verletzung des Beschleunigungsgebots festgestellt, ist das Gericht verpflichtet, dies ausdrücklich im Urteilsdispositiv festzuhalten und gegebenenfalls das Ausmass der Berücksichtigung (z.B. Strafreduktion) darzulegen (E. 14.4.1). Die Feststellung im Urteilsspruch dient als moralische Wiedergutmachung und kann zudem für die Prozesskostenverteilung bedeutsam sein; aus Art. 29 Abs. 1 BV folgt daher das gerichtlich durchsetzbare Recht, die Aufnahme dieser Feststellung im Dispositiv zu erzwingen, ohne ein spezifisches zusätzliches Interesse nachweisen zu müssen (E. 14.4.1; vgl. auch E. 18.2 zur Auswirkung auf die unentgeltliche Rechtspflege). Der Beschwerdeführer muss sich nicht damit zufriedengeben, dass die Verletzung lediglich in den Entscheidgründen bejaht wird; ebenso wenig schadet es ihm, wenn er kein separates ausdrückliches Rechtsbegehren gestellt hat, sofern die Beanstandung hinreichend deutlich aus der Beschwerdebegründung hervorgeht (E. 14.4.2). Nach Gutheissung der Revision des früheren Urteils `7B_80/2025` wegen Verletzung von Art. 8 Abs. 1 lit. a BGG (Art. 121 lit. a BGG, E. 9.4, Dispositiv Ziff. 1) berichtigte das Bundesgericht das offensichtliche Versehen des Kantonsgerichts Luzern (das die Verletzung bei 9 Monaten Strafreduktion zwar in den Erwägungen festgehalten, im Dispositiv aber ausgelassen hatte) und stellte die deutliche Verletzung von Art. 6 Ziff. 1 EMRK und Art. 29 Abs. 1 BV im neu gefassten Dispositiv ausdrücklich fest (E. 14.1 f., E. 14.4.2; Dispositiv Ziff. 2, neu Ziff. 1).
+- **Einschlägig für**: Art. 29 Abs. 1 BV; Art. 6 Ziff. 1 EMRK; Beschleunigungsgebot; Rechtsverzögerung; Feststellung im Urteilsdispositiv; moralische Wiedergutmachung; Prozesskostenverteilung; Rechtsschutzinteresse (Art. 81 Abs. 1 BGG)
+- **Relevante Erwägungen**: E. 9.4, E. 14.1–14.4.2, E. 18.1–18.2 und Dispositiv Ziff. 1–2
+
+---
+
+#### [BGer 5A_235/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_235_2026)
+- **Thema**: Unbedingtes Replikrecht (Art. 29 Abs. 2 BV) bei fehlendem Warnhinweis zum Wegfall der Gerichtsferien im summarischen Verfahren (Art. 145 Abs. 3 ZPO); keine Heilung, aber Verweigerung der Aufhebung mangels dargelegter Entscheidrelevanz
+- **Kernaussage**: Im summarischen Verfahren (hier vorsorgliche Massnahmen betreffend Obhut, Besuchsrecht und Kinderunterhalt) ist die Behörde nach der Gültigkeitsvorschrift von Art. 145 Abs. 3 ZPO verpflichtet, die Parteien über den Wegfall des Fristenstillstands (Art. 145 Abs. 2 lit. b ZPO) zu informieren; unterbleibt dieser Warnhinweis in der Fristansetzung zum unbedingten Duplikrecht, laufen die Weihnachtsgerichtsferien (Art. 145 Abs. 1 lit. c ZPO), sodass die am 6. Januar 2026 eingereichte Duplik fristgerecht erfolgte und ihre Ausweisung aus dem Recht Art. 145 Abs. 3 ZPO willkürlich missachtete sowie das unbedingte Replikrecht aus Art. 29 Abs. 2 BV verletzte (E. 3.1–3.5). Das Bundesgericht heilt diese Gehörsverletzung nicht, sondern stellt den Verstoss gegen Art. 29 Abs. 2 BV ausdrücklich fest, sieht aber mangels erkennbaren Einflusses auf das Verfahren von einer Aufhebung ab, weil die Wahrung des rechtlichen Gehörs kein Selbstzweck ist und eine Rückweisung zu einer blossen Leerformel würde (E. 3.6, E. 3.8.1). Hinsichtlich der Obhut hatte der Beschwerdeführer in der Duplik zu den neuen Nebentätigkeiten der Mutter keine konkrete Verminderung der persönlichen Betreuungsverfügbarkeit behauptet und die Argumente seiner Duplik vor Bundesgericht nicht im Einzelnen dargelegt (E. 3.7, E. 3.8.1); soweit der Kinderunterhalt betroffen war, prüfte das Bundesgericht die Relevanz nicht, da die Beschwerde mangels nicht wieder gutzumachenden Nachteils (Art. 93 Abs. 1 lit. a BGG) insoweit unzulässig war, wovon auch eine Gehörsrüge nicht befreit (E. 1.2.2, E. 3.8.2). Abweisung der Beschwerde, soweit darauf eingetreten (E. 8, Dispositiv Ziff. 1).
+- **Einschlägig für**: Art. 29 Abs. 2 BV; Art. 6 Ziff. 1 EMRK; unbedingtes Replikrecht; Art. 145 Abs. 3 ZPO; Gerichtsferien im summarischen Verfahren; Gehör kein Selbstzweck; fehlende Entscheidrelevanz; keine Heilung; Art. 93 Abs. 1 lit. a BGG
+- **Relevante Erwägungen**: E. 1.2.2, E. 3.1–3.8.2 und E. 8
+
+---
+
 #### [BVGer A-3785/2025 vom 30. September 2026](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-3785-2025_2026-09-30.pdf)
 - **Thema**: Rechtliches Gehör und Überraschungsverbot vor fristloser Kündigung im öffentlich-rechtlichen Dienstverhältnis
 - **Kernaussage**: Der verfassungsrechtliche Anspruch auf rechtliches Gehör nach Art. 29 Abs. 2 BV i.V.m. Art. 30 Abs. 1 VwVG verlangt, dass dem Angestellten vor dem Erlass einer fristlosen Kündigung die konkreten Vorwürfe eröffnet werden und ihm Gelegenheit geboten wird, sich dazu zu äussern. Eine fristlose Auflösung des öffentlich-rechtlichen Arbeitsverhältnisses ohne vorgängige Anhörung stellt eine schwerwiegende Verletzung des Gehörsanspruchs dar.
@@ -325,4 +345,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 10. Dezember 2026*
+*Letzte Aktualisierung: 11. Dezember 2026*

@@ -1,7 +1,7 @@
 ---
 title: "Schiedsgerichtsbarkeit in der Schweiz"
 date: 2026-11-03
-lastmod: 2026-11-03
+lastmod: 2026-12-11
 description: "Das duale System der Schiedsgerichtsbarkeit in der Schweiz: Abgrenzung zwischen IPRG (12. Kapitel) und ZPO (3. Teil), Schiedsfähigkeit, Schiedsvereinbarung, Kompetenz-Kompetenz und das Rechtsmittelverfahren vor Bundesgericht."
 tags: ["Schiedsgerichtsbarkeit", "IPRG", "ZPO", "Schiedsvereinbarung", "Kompetenz-Kompetenz", "Ordre public", "Bundesgericht"]
 typ: institution
@@ -19,9 +19,14 @@ normen:
   - { gesetz: zpo, art: art-354 }
   - { gesetz: zpo, art: art-358 }
   - { gesetz: zpo, art: art-393 }
+  - { gesetz: zpo, art: art-395 }
   - { gesetz: bgg, art: art-077 }
 stichworte: ["Duales System", "Internationale Schiedsgerichtsbarkeit", "Binnenschiedsgerichtsbarkeit", "Schiedsklausel", "Schiedsvereinbarung", "Arbitrabilität", "Kompetenz-Kompetenz", "Juge d'appui", "Ordre public", "Rechtsmittelverzicht"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung der Fünferentscheide BGer 4A_134/2026 vom 18. November 2026 (E. 2.2: rein redaktionelle Natur der Neufassung von Art. 192 Abs. 1 IPRG per 1.1.2021, Fortgeltung der strengen Praxis zum indirekten Rechtsmittelverzicht) und BGer 4A_304/2025 vom 28. Oktober 2026 (E. 5.1.2, 5.6.1: Bindungswirkung von Rückweisungsentscheiden nach Art. 395 Abs. 2 ZPO und deren Durchsetzung über die Willkürrüge gemäss Art. 393 lit. e ZPO); Normen um zpo/art-395 ergänzt. Volltexte direkt ab bger.ch geprüft; Links als Rückfall-URL auf mcp.opencaselaw.ch gesetzt, da beide Entscheide am 11.12.2026 noch nicht auf entscheidsuche.ch indexiert waren."
   - date: 2026-11-03
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -232,13 +237,17 @@ In der Binnenschiedsgerichtsbarkeit entsprechen die Rügen der lit. a–d weitge
 
 *Zentraler Unterschied*: Anstelle der engen Ordre-public-Klausel kennt die ZPO in Art. 393 lit. e ZPO die **Willkürrüge**: Der Schiedsspruch kann angefochten werden, wenn er im Ergebnis willkürlich ist, weil er auf offensichtlich aktenwidrigen tatsächlichen Feststellungen oder auf einer offensichtlichen Verletzung des Rechts oder der Billigkeit beruht. Zwar verlangt das Bundesgericht auch hier qualifizierte Rügen und schützt Entscheide bei vertretbaren Erwägungen ([BGE 142 III 284](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-284_2016.html) E. 3.2), die Kontrolldichte ist jedoch spürbar weiter als im IPRG.
 
+Über Art. 393 lit. e ZPO lässt sich namentlich auch die Missachtung der **Bindungswirkung eines bundesgerichtlichen Rückweisungsentscheids** (*autorité de l'arrêt de renvoi*) durchsetzen: Hebt das Rechtsmittelgericht den Schiedsspruch auf, so entscheidet das Schiedsgericht gemäss [Art. 395 Abs. 2 ZPO](/kommentar/zpo/art-395/#1-bindungswirkung-der-erwägungen-des-rückweisungsentscheids-satz-1) nach Massgabe der Erwägungen im Rückweisungsentscheid neu; es darf nur die dort offengelassenen Fragen prüfen und bleibt im Übrigen an seinen ersten Entscheid gebunden ([BGer 4A_304/2025 vom 28. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025) E. 5.1.2). Greift das Schiedsgericht dennoch eine bereits vom Bundesgericht verworfene Rechtsauffassung wieder auf – etwa unter Berufung auf einen angeblichen hypothetischen Parteiwillen entgegen einer dispositiven Gesetzesnorm oder mit dem Einwand, der frühere Entscheid habe nur die Zuständigkeit betroffen –, verfällt es in Willkür im Sinne von Art. 393 lit. e ZPO ([BGer 4A_304/2025 vom 28. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025) E. 5.6.1). Da diese Rüge jedoch Willkür *im Ergebnis* voraussetzt, bleibt der Schiedsspruch gleichwohl bestehen, wenn er von einer zweiten, selbständigen und willkürfreien Haftungsgrundlage getragen wird (BGer 4A_304/2025 E. 5.6.1–5.6.3).
+
 ### Rechtsmittelverzicht (*Waiver*, Art. 192 IPRG) {#rechtsmittelverzicht}
 
 {{< wortlaut gesetz="iprg" art="art-192" >}}
 
-Haben beide Parteien weder Wohnsitz noch gewöhnlichen Aufenthalt noch eine Niederlassung in der Schweiz, können sie die Anfechtung vor Bundesgericht durch eine **ausdrückliche Erklärung** vollständig oder teilweise ausschliessen.
+Haben beide Parteien weder Wohnsitz noch gewöhnlichen Aufenthalt noch eine Niederlassung in der Schweiz, können sie Rechtsmittel gegen Schiedsentscheide durch eine **Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft** (in der Form gemäss Art. 178 Abs. 1 IPRG) vollständig oder teilweise ausschliessen.
 
 Das Bundesgericht verlangt eine unmissverständliche Willensäusserung ([BGE 148 III 436](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-148-III-436_2022.html#consideration_4.3.1) E. 4.3.1). Formulierungen wie *awards shall be final and binding* genügen nicht als Verzicht auf Rechtsmittel; erforderlich ist der ausdrückliche Ausschluss gerichtlicher Beschwerdewege (z. B. *there shall be no appeal to any court*). Ein solcher Verzicht erfasst im Zweifel auch das Gesuch um Revision nach Art. 190a Abs. 1 lit. a IPRG, es sei denn, der Schiedsspruch wurde durch ein Verbrechen oder Vergehen beeinflusst (Art. 192 Abs. 1 zweiter Satz IPRG).
+
+In [BGer 4A_134/2026 vom 18. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026) E. 2.2 klärte das Bundesgericht in Fünferbesetzung eine in der Lehre umstrittene Frage zur IPRG-Revision 2021: Dass Art. 192 Abs. 1 IPRG seit dem 1. Januar 2021 nur noch von einer *Erklärung* statt von einer *ausdrücklichen Erklärung* spricht, ist rein redaktioneller Natur und bezweckte einzig die sprachliche Vereinheitlichung der Formerfordernisse mit der Schiedsvereinbarung (Art. 178 Abs. 1 IPRG) und dem Opting-out (Art. 176 Abs. 2 IPRG). Die bisherige strenge Praxis gilt damit unverändert fort: Der Verzicht muss ausdrücklich in der Schiedsvereinbarung oder einer späteren Übereinkunft selbst erklärt werden. Ein indirekter Verzicht durch blossen Verweis auf eine institutionelle Schiedsordnung mit allgemeiner Verzichtsklausel (im konkreten Fall die *WIPO Expedited Arbitration Rules*) genügt ebenso wenig wie die Abrede, Streitigkeiten würden *endgültig* (*finally determined*) schiedsgerichtlich entschieden, zumal [Art. 190 Abs. 1 IPRG](/kommentar/iprg/art-190/#a-anfechtungsobjekt-endgültigkeit-und-rügeobliegenheiten-abs-1) selbst den mit Beschwerde anfechtbaren Schiedsentscheid als endgültig bezeichnet (BGer 4A_134/2026 E. 2.2.4 f.).
 
 In der Binnenschiedsgerichtsbarkeit ist ein vollständiger Rechtsmittelverzicht ausgeschlossen.
 
@@ -266,8 +275,9 @@ Die schweizerische Schiedsgerichtsbarkeit verdankt ihre weltweite Attraktivität
 
 1. **Gestaltung von Schiedsklauseln**: Standard-Schiedsklauseln anerkannter Institutionen (z. B. der *Swiss Rules* des Swiss Arbitration Centre) verwenden. Individuelle Zusätze sollten sich auf die Festlegung des Schiedsorts (*Sitz des Schiedsgerichts ist Zürich/Genf*), die Sprache des Verfahrens und die Anzahl der Schiedsrichter (ein oder drei) beschränken. Sogenannte pathologische Schiedsklauseln (z. B. ungenaue Bezeichnungen wie *Schiedsgericht der Handelskammer Schweiz*) schaffen unnötige Zuständigkeitsstreitigkeiten.
 2. **Opting-in / Opting-out bewusst einsetzen**: Schweizer Vertragsparteien sollten prüfen, ob sie in komplexen Handelsverträgen ein Opting-in in das IPRG nach Art. 353 Abs. 2 ZPO vereinbaren wollen. Damit wird die Willkürrüge nach Art. 393 lit. e ZPO ausgeschlossen und der Schiedsspruch vor Bundesgericht der restriktiven Ordre-public-Prüfung unterstellt, was die Vollstreckungssicherheit erhöht.
-3. **Sorgfalt bei Rechtsmittelverzichten (Waiver)**: Ein Rechtsmittelverzicht nach Art. 192 IPRG muss glasklar formuliert sein (*jede Anfechtung vor dem Schweizer Bundesgericht wird ausgeschlossen*). Es ist sorgfältig abzuwägen, ob auf die minimalen Kontrollrechte (wie Unabhängigkeit des Schiedsrichters oder rechtliches Gehör) tatsächlich im Voraus verzichtet werden soll.
+3. **Sorgfalt bei Rechtsmittelverzichten (Waiver)**: Ein Rechtsmittelverzicht nach Art. 192 IPRG muss ausdrücklich und unmittelbar in der Schiedsvereinbarung (oder einer späteren Übereinkunft in Textform) selbst formuliert sein (*jede Anfechtung vor dem Schweizer Bundesgericht wird ausgeschlossen*); ein blosser Verweis auf institutionelle Schiedsregeln mit Waiver-Klausel genügt auch nach der Neufassung von Art. 192 Abs. 1 IPRG nicht ([BGer 4A_134/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026) E. 2.2). Es ist sorgfältig abzuwägen, ob auf die minimalen Kontrollrechte (wie Unabhängigkeit des Schiedsrichters oder rechtliches Gehör) tatsächlich im Voraus verzichtet werden soll.
 4. **Schiedseinrede unverzüglich erheben**: Wer vor einem staatlichen Gericht verklagt wird, obwohl eine Schiedsabrede besteht, muss die Schiedseinrede zwingend vor jeglicher Einlassung zur Hauptsache vorbringen (Art. 61 lit. a ZPO, Art. 7 lit. a IPRG). Jede sachliche Vernehmlassung begründet die Zuständigkeit des staatlichen Gerichts durch Einlassung.
+5. **Bindungswirkung nach Rückweisung in der Binnenschiedsgerichtsbarkeit**: Wird ein Binnenschiedsspruch aufgehoben, bleibt das Schiedsgericht nach [Art. 395 Abs. 2 ZPO](/kommentar/zpo/art-395/#1-bindungswirkung-der-erwägungen-des-rückweisungsentscheids-satz-1) an die Erwägungen des Rückweisungsentscheids gebunden. Setzt es sich darüber hinweg, lässt sich dies über die Willkürrüge nach Art. 393 lit. e ZPO angreifen, wobei die Aufhebung voraussetzt, dass der Entscheid nicht unabhängig davon im Ergebnis haltbar bleibt ([BGer 4A_304/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025) E. 5.1.2, 5.6.1).
 
 ---
 
@@ -286,6 +296,8 @@ Die schweizerische Schiedsgerichtsbarkeit verdankt ihre weltweite Attraktivität
 | [BGE 141 III 229](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-229_2015.html#consideration_3.2.1) E. 3.2.1 | Verfahrensrechtlicher Ordre public und materielle Rechtskraft | Verletzung von fundamentalen Prozessprinzipien, namentlich Missachtung der Bindungswirkung früherer Schiedssprüche (*res iudicata*). |
 | [BGE 148 III 436](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-148-III-436_2022.html#consideration_4.3.1) E. 4.3.1 | Rechtsmittelverzicht nach Art. 192 IPRG und Revision (Art. 190a IPRG) | Ein Verzicht auf gerichtliche Anfechtung erfordert eine ausdrückliche Formulierung und erstreckt sich im Zweifel auch auf das Rechtsmittel der Revision. |
 | [BGE 142 III 220](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-220_2016.html#consideration_3.1) E. 3.1 | Schiedsfähigkeit (Art. 354 ZPO) und Zuständigkeitsrüge (Art. 393 lit. b ZPO) | Vermögende Ansprüche aus Miteigentum sind schiedsfähig; bundesgerichtliche Kognition bei Zuständigkeitsrügen in der Binnenschiedsgerichtsbarkeit. |
+| [BGer 4A_134/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026) vom 18.11.2026 E. 2.2 | Rechtsmittelverzicht nach revidiertem Art. 192 Abs. 1 IPRG | Die Änderung von *ausdrückliche Erklärung* zu *Erklärung* per 1.1.2021 ist rein redaktionell; ein indirekter Verzicht durch Verweis auf Schiedsordnungen (hier WIPO Rules) bleibt ungenügend. |
+| [BGer 4A_304/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025) vom 28.10.2026 E. 5.1.2, 5.6.1 | Bindungswirkung des Rückweisungsentscheids (Art. 395 Abs. 2 ZPO) und Willkürrüge (Art. 393 lit. e ZPO) | Das Binnenschiedsgericht ist an die Erwägungen des bundesgerichtlichen Rückweisungsentscheids gebunden; deren Missachtung begründet Willkür nach Art. 393 lit. e ZPO, führt aber nur zur Aufhebung, wenn der Entscheid auch im Ergebnis unhaltbar ist. |
 
 ---
 

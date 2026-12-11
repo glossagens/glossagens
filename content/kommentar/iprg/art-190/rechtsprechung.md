@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 190 IPRG"
 weight: 99
 date: '2026-09-20'
-lastmod: '2026-12-09'
+lastmod: 2026-12-11
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 190 IPRG (Anfechtung des Schiedsentscheids)."
 tags: ["Rechtsprechung", "IPRG", "Schiedsgerichtsbarkeit", "Ordre public", "Rechtliches Gehör", "Forclusion"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 4A_134/2026 vom 18. November 2026 (zur Publikation vorgesehen, 5er-Besetzung: Verfahrenssprache bei englischsprachiger Beschwerde nach Art. 77 Abs. 2bis BGG in E. 1; Fortgeltung der strengen Anforderungen an den Rechtsmittelverzicht nach Art. 192 Abs. 1 IPRG trotz redaktioneller Neufassung per 1. Januar 2021 und Unzulänglichkeit eines Verweises auf die WIPO Expedited Arbitration Rules in E. 2.2; Repliknoven nach Fristablauf in E. 3.1; minimale Prüfungspflicht und Verbot der als Gehörsrüge getarnten Sachrüge unter Art. 190 Abs. 2 lit. d IPRG in E. 4). Volltext ab bger.ch geprüft; Pinpoints und Kernaussagen gegen den deutschen Originaltext verifiziert (Rückfall-URL auf mcp.opencaselaw.ch, da auf entscheidsuche.ch noch nicht indexiert)."
   - date: '2026-12-09'
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -84,6 +88,20 @@ revisions:
 - **Thema**: Gehörsanspruch und kontradiktorisches Verfahren (Art. 190 Abs. 2 lit. d IPRG).
 - **Kernaussage**: Art. 190 Abs. 2 lit. d IPRG garantiert das Recht der Parteien, sich zu allen wesentlichen Vorbringen der Gegenseite zu äussern. Es besteht jedoch kein absoluter Anspruch auf einen zweiten Schriftenwechsel, sofern den Parteien Gelegenheit gegeben wurde, ihre Argumente vollumfänglich einzubringen.
 - **Einschlägig für**: Art. 190 Abs. 2 lit. d IPRG (rechtliches Gehör).
+
+---
+
+### [BGer 4A_134/2026 vom 18. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026), E. 1, E. 2.2, E. 3.1 und E. 4 (zur Publikation vorgesehen; 5er-Besetzung)
+- **Thema**: Rechtsmittelverzicht durch Verweis auf Schiedsordnung trotz Revision 2021 (Art. 192 Abs. 1 IPRG), Verfahrenssprache bei englischsprachiger Beschwerde (Art. 77 Abs. 2bis BGG), Repliknoven und minimale Prüfungspflicht unter dem Gehörsanspruch (Art. 190 Abs. 2 lit. d IPRG).
+- **Sachverhalt**: Eine US-amerikanische Brennstoffzellenherstellerin (Delaware) und zwei Zuliefergesellschaften aus Österreich und den USA stritten in einem WIPO-Schiedsverfahren mit Sitz in Genf und englischer Verfahrenssprache über Patentverletzungen, Lizenzgebühren sowie die Miterfinderschaft eines Ingenieurs der Beklagten an zwei US-Patenten. Ziffer 3.2 des *IP Agreement* sah vor, Streitigkeiten seien *«finally determined by arbitration in accordance with the WIPO Expedited Arbitration Rules»*, deren Art. 57(a) bzw. Art. 59(a) einen weitgehenden Rechtsmittelverzicht enthalten. Gegen den abweisenden Teilschiedsspruch vom 9. Februar 2026 erhob die Beklagte auf Englisch Beschwerde beim Bundesgericht und rügte unter Art. 190 Abs. 2 lit. d IPRG, der Einzelschiedsrichter habe ihre Vorbringen zum US-amerikanischen *Pannu*-Standard sowie zu 35 U.S.C. §§ 116 und 256 übergangen. Die Beschwerdegegnerinnen beantragten Nichteintreten wegen Rechtsmittelverzichts nach Art. 192 Abs. 1 IPRG.
+- **Kernaussagen**:
+  - Sind sowohl der angefochtene Schiedsentscheid als auch die Beschwerde (Art. 77 Abs. 2bis BGG) in englischer Sprache abgefasst, bestimmt das Bundesgericht die Verfahrenssprache gemäss Art. 54 Abs. 1 BGG nach freiem Ermessen und kann dabei im Interesse des Beschleunigungsgebots (Art. 29 Abs. 1 BV) die ausgewogene Arbeitsbelastung der sprachlichen Sektionen der Abteilung berücksichtigen (E. 1; Urteil auf Deutsch nach deutschem Instruktionsverfahren).
+  - Die Streichung des Adjektivs «ausdrücklich» in Art. 192 Abs. 1 IPRG per 1. Januar 2021 («Erklärung» statt «ausdrückliche Erklärung») ist rein redaktioneller Natur und diente anhand der Materialien (BBl 2018 7173 f., 7187 f.) lediglich der sprachlichen Vereinheitlichung der Formanforderungen mit Art. 176 Abs. 2 und Art. 178 Abs. 1 IPRG. Da die Verzichtserklärung weiterhin der Form von Art. 178 Abs. 1 IPRG genügen und unmittelbar *«in der Schiedsvereinbarung oder in einer späteren Übereinkunft»* erfolgen muss, gelten die strengen Anforderungen der bisherigen Rechtsprechung unverändert fort (E. 2.2.4).
+  - Ein indirekter Verzicht durch blossen Verweis in der Schiedsklausel auf eine Schiedsordnung (hier: WIPO Expedited Arbitration Rules) sowie eine Klausel über eine «endgültige» (*«finally determined»*) Streiterledigung genügen nicht für einen gültigen Rechtsmittelverzicht nach Art. 192 Abs. 1 IPRG (E. 2.2.4–2.2.6).
+  - Wegen der nicht erstreckbaren 30-tägigen Beschwerdefrist (Art. 190 Abs. 4 IPRG i.V.m. Art. 47 Abs. 1 BGG) dürfen in der Replik weder neue Rügegründe vorgebracht noch unzureichende Begründungen nach Fristablauf ergänzt werden (E. 3.1).
+  - Art. 190 Abs. 2 lit. d IPRG begründet keinen Anspruch auf Urteilsbegründung, sondern lediglich eine minimale Pflicht zur Prüfung entscheiderheblicher Fragen. Hat der Einzelschiedsrichter die Vorbringen einer Partei (hier zum US-*Pannu*-Standard) im Schiedsentscheid wiedergegeben und eigene rechtliche Schlüsse gezogen, liegt keine Gehörsverletzung vor; das Vorbringen bildet eine unter lit. d unzulässige, als Gehörsrüge getarnte Sachrüge (E. 4.1–4.3).
+- **Einschlägig für**: Art. 190 Abs. 1 i.V.m. Art. 192 Abs. 1 IPRG (Zulässigkeit, Rechtsmittelverzicht); Art. 190 Abs. 2 lit. d IPRG (rechtliches Gehör); Art. 190 Abs. 4 IPRG sowie Art. 77 Abs. 2bis und Abs. 3 BGG.
+- **Link**: [BGer 4A_134/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026)
 
 ---
 
@@ -166,4 +184,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-09*
+*Letzte Aktualisierung: 2026-12-11*

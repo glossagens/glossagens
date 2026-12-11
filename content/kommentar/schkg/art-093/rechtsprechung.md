@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 93 SchKG"
 weight: 99
 date: 2026-09-12
-lastmod: 2026-09-13
+lastmod: 2026-12-11
 description: "Übersicht der Rechtsprechung zu Art. 93 SchKG — Beschränkt pfändbare Vermögenswerte, Existenzminimum, Notbedarfsberechnung, Krankenkassenprämien, BVG-Leistungen, Säule 3a, IV-Taggelder, Einjahresfrist, Konkubinat, Mitwirkungspflicht."
 tags: ["Rechtsprechung", "SchKG", "Lohnpfändung", "Existenzminimum", "Notbedarf", "Krankenkassenprämien", "BVG-Leistungen", "Säule 3a", "IV-Taggelder", "Konkubinat", "Mitwirkungspflicht"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_945/2026 vom 12. Oktober 2026 (publiziert am 11.12.2026): Berücksichtigung nur einer OKP-Prämie bei faktischer Doppelversicherung sowie Unanwendbarkeit von Art. 93 Abs. 4 SchKG im Stadium der Pfändungsankündigung. Volltext über offiziellen BGer-Text geprüft (auf entscheidsuche.ch noch nicht indexiert; Rückfall-Verlinkung auf mcp.opencaselaw.ch)."
   - date: 2026-09-13
     by: "Claude Code"
     model: "glm-5.1"
@@ -146,6 +150,17 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
+### [BGer 5A_945/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_945_2026) (12. Oktober 2026)
+- **Thema**: Nur eine OKP-Prämie im Existenzminimum bei faktischer Doppelversicherung; Unanwendbarkeit von Art. 93 Abs. 4 SchKG im Stadium der Pfändungsankündigung
+- **Kernaussage**:
+  1. Auch wenn die Schuldnerin infolge Zahlungsverzugs bei der Kündigung der bisherigen Krankenkasse faktisch bei zwei Versicherern grundversichert ist, kann bei der Berechnung des Existenzminimums nach Art. 93 SchKG nur eine einzige OKP-Prämie berücksichtigt werden (hier jene, die tatsächlich an den neuen Versicherer bezahlt wurde; E. 2.2, 3.3).
+  2. Art. 93 Abs. 4 SchKG (Direktüberweisung der Krankenkassenprämien) ist im Stadium der Pfändungsankündigung (*avis de saisie*), in welchem die pfändbare Quote noch nicht berechnet ist, noch nicht anwendbar (E. 2.2, 3.3).
+  3. Zudem verweist Art. 93 Abs. 4 SchKG ausdrücklich auf Prämien, die «zum Existenzminimum des Schuldners gehören»; die Bestimmung setzt somit die vorgängige Festlegung der zum Existenzminimum zählenden Auslagen voraus und steht dem Ausschluss einer zweiten OKP-Prämie nicht entgegen (E. 3.3).
+- **Konkreter Sachverhalt**: Schuldnerin kündigte ihre bisherige OKP, blieb mangels vollständiger Bezahlung von Ausständen aber weiter dort versichert und schloss parallel eine neue Grundversicherung ab. Sie focht zwei Pfändungsankündigungen an und verlangte die Anrechnung beider Prämien sowie eine Prüfung im Lichte von Art. 93 Abs. 4 SchKG.
+- **Einschlägig für**: Art. 93 Abs. 1 und 4 SchKG; Art. 29 Abs. 2 BV; KVG
+
+---
+
 ## III. Kantonale Rechtsprechung
 
 ### [BE Aufsichtsbehörde, ABS 2018 180](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_007_ABS-2018-180_2019-03-13.pdf) (2019)
@@ -155,4 +170,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-09-13*
+*Letzte Aktualisierung: 2026-12-11*

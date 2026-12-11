@@ -2,10 +2,14 @@
 title: "Art. 58 — Dispositions- und Offizialgrundsatz"
 weight: 58
 date: 2026-07-17
-lastmod: 2026-10-15
+lastmod: 2026-12-11
 description: "Kommentar zu Art. 58 ZPO: Dispositions- und Offizialgrundsatz; Bindung des Gerichts an Parteianträge; Ausnahmen durch gesetzliche Offizialmaximen; Auswirkungen auf Kindesunterhalt und nachheblichen Unterhalt."
 tags: ["ZPO", "Zivilprozessordnung", "Dispositionsgrundsatz", "Offizialgrundsatz", "Prozessmaximen", "Parteianträge", "Bezifferung", "Unterhalt"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 4A_188/2026 vom 12. Oktober 2026 (E. 2.2) zur Präjudiz-Abgrenzung bei antragsbedingter Beschränkung nach Art. 58 Abs. 1 ZPO. Prüfweg: Suche auf entscheidsuche.ch via mcp__entscheidsuche__search_by_case_number ohne Treffer (total: 0); Abgleich gegen offiziellen BGer-Volltext (4A_188_2026.txt, E. 2.2) und Verlinkung gemäss Rückfallregel auf opencaselaw; 4A_454/2025 via entscheidsuche.ch (search_by_case_number / fetch_document) verifiziert."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -48,6 +52,8 @@ Die Norm ist die dogmatische Grundlage für das Verhältnis von Parteiherrschaft
 
 **Innerhalb eines Entscheids können unterschiedliche Maximen gelten.** Für Kindesunterhalt, ehelichen und nachehelichen Unterhalt beurteilt sich die Bindung des Gerichts je gesondert. Das ist die praktisch wichtigste Gemengelage im Anwendungsbereich von Art. 58 ZPO.
 
+**Antragsbedingte Beschränkung in Präjudizien begründet keine materielle Obergrenze.** Schränkt eine klagende Partei ihr Rechtsbegehren betragsmässig ein, darf das Gericht gemäss Art. 58 Abs. 1 ZPO nicht mehr zusprechen als verlangt. Eine solche prozessuale Begrenzung des Dispositivs entfaltet in späteren Verfahren mit unbeschränktem Begehren keine materiell-rechtliche Schrankenwirkung. So beruhte die im Leitentscheid [BGer 4A_454/2025 vom 3. März 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-454-2025_2026-03-03.html) (Sachverhalt lit. B.a) auf Fr. 15'000.– pro Monat beschränkte Verpflichtung der PostFinance zur Kontoführung einzig darauf, dass der dortige Kläger sein Rechtsbegehren entsprechend eingeschränkt hatte und das Handelsgericht wegen Art. 58 Abs. 1 ZPO nicht mehr zusprechen durfte; sie begründet daher keine allgemeine materielle Betragsobergrenze für spätere Fälle mit unbeschränktem Begehren ([BGer 4A_188/2026 vom 12. Oktober 2026, E. 2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_188_2026)).
+
 ### Kasuistik
 
 - **Gehalt des Grundsatzes**: Das Gericht darf einer Partei nicht mehr und nichts anderes zusprechen, als sie verlangt, und nicht weniger, als die Gegenpartei anerkannt hat; der Grundsatz ist Ausdruck der Privatautonomie ([BGE 149 III 172, E. 3.4.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_149_III_172#e-3-4-1)).
@@ -57,6 +63,8 @@ Die Norm ist die dogmatische Grundlage für das Verhältnis von Parteiherrschaft
 - **Lebenssachverhalt ausserhalb des Streitgegenstands**: Stützt das Gericht seinen Entscheid darauf, verletzt es die Dispositionsmaxime ([BGE 149 III 268, E. 4.3](https://mcp.opencaselaw.ch/entscheid/bge_BGE_149_III_268#e-4-3)).
 
 - **Unterhaltsarten und Maximen**: Nachehelicher Unterhalt untersteht der Dispositions- und Verhandlungsmaxime; beim ehelichen Unterhalt tritt für die Sachverhaltsfeststellung die beschränkte Untersuchungsmaxime hinzu ([BGE 147 III 301, E. 2.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_147_III_301#e-2-2)).
+
+- **Präjudiz-Abgrenzung bei beschränktem Rechtsbegehren**: Die im Entscheid [BGer 4A_454/2025 vom 3. März 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-454-2025_2026-03-03.html) (Sachverhalt lit. B.a) auf Fr. 15'000.– pro Monat beschränkte Kontoführungspflicht der PostFinance beruhte allein auf der Einschränkung des dortigen klägerischen Rechtsbegehrens (Art. 58 Abs. 1 ZPO) und begründet keine allgemeine materielle Betragsobergrenze für spätere Verfahren mit unbeschränktem Begehren ([BGer 4A_188/2026 vom 12. Oktober 2026, E. 2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_188_2026)).
 
 ### Materialien
 

@@ -2,10 +2,14 @@
 title: "Art. 93 SchKG — Beschränkt pfändbare Vermögenswerte"
 weight: 93
 date: 2026-09-01
-lastmod: 2026-10-15
+lastmod: 2026-12-11
 description: "Praxiskommentar zu Art. 93 SchKG: Lohn- und Erwerbseinkommenspfändung, Existenzminimum, Notbedarfsberechnung, Einjahresfrist, Anpassung bei veränderten Verhältnissen, Direktüberweisung von Krankenkassenprämien (Abs. 4), Säule 3a, BVG-Freizügigkeitsleistungen, IV-Taggelder, Grenzkasuistik."
 tags: ["SchKG", "Lohnpfändung", "Existenzminimum", "Notbedarf", "Erwerbseinkommen", "Krankenkassenprämien", "Einkommenspfändung", "Säule 3a", "BVG", "IV-Taggelder", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-11
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 5A_945/2026 vom 12. Oktober 2026 (publiziert am 11.12.2026) in _index.md (Rz. 8a, 11, 14a, Praxisfrage 9) und rechtsprechung.md: Beschränkung auf eine OKP-Prämie bei faktischer Doppelversicherung sowie Unanwendbarkeit von Art. 93 Abs. 4 SchKG im Stadium der Pfändungsankündigung. Volltext über offiziellen BGer-Text geprüft (auf entscheidsuche.ch noch nicht indexiert; Rückfall-Verlinkung auf mcp.opencaselaw.ch)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -81,6 +85,8 @@ revisions:
 
 **Rz. 8** **Krankenkassenprämien (BGE 134 III 323)**: Bei der Berechnung des Notbedarfs können **nur die Prämien der obligatorischen Krankenversicherung (KVG/OKP)** berücksichtigt werden, nicht jedoch die Prämien der Kranken-Zusatzversicherung (VVG; [BGE 134 III 323 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-323_2008.html)). Die Zusatzversicherung ist eine freiwillige Leistung, die nicht zum unumgänglichen Lebensbedarf gehört.
 
+**Rz. 8a** **Faktische Doppelversicherung in der OKP (BGer 5A_945/2026)**: Auch wenn der Schuldner — etwa infolge Zahlungsverzugs bei der Kündigung der bisherigen Krankenkasse — faktisch bei zwei Versicherern obligatorisch krankenversichert ist und von beiden Prämienrechnungen erhält, kann im Existenzminimum grundsätzlich **nur eine einzige OKP-Prämie** berücksichtigt werden (konkret jene, die an den aktuellen Versicherer tatsächlich bezahlt wird; [BGer 5A_945/2026 vom 12. Oktober 2026 E. 2.2 und 3.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_945_2026)).
+
 ---
 
 ### III. Dauer der Pfändung und Anschlusspfändung (Abs. 2)
@@ -101,6 +107,7 @@ revisions:
 - **Voraussetzungen**: Antrag des Schuldners, laufende Einkommenspfändung, Prämien und Kostenbeteiligungen gehören zum Existenzminimum.
 - **Wirkung**: Die Direktüberweisung sichert die Prämienzahlung und verhindert einen Leistungsaufschub durch die Krankenkasse (Art. 64a KVG).
 - **Umsetzung**: Das Betreibungsamt übernimmt die Zahlung unmittelbar an den Versicherer; der Schuldner muss sich nicht um die Prämienzahlung kümmern.
+- **Verfahrensstadium und Bindung an das Existenzminimum**: Art. 93 Abs. 4 SchKG ist im Stadium der **Pfändungsankündigung** (*avis de saisie*) noch nicht anwendbar, sondern greift erst beim Pfändungsvollzug nach Festsetzung des Existenzminimums und der pfändbaren Quote. Da die Norm ausdrücklich auf Prämien verweist, die «zum Existenzminimum des Schuldners gehören», setzt sie die vorgängige Bestimmung der anrechenbaren Notbedarfspositionen voraus und begründet keinen Anspruch auf Berücksichtigung einer zweiten OKP-Prämie ([BGer 5A_945/2026 vom 12. Oktober 2026 E. 2.2 und 3.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_945_2026)).
 
 ---
 
@@ -129,6 +136,8 @@ revisions:
 **Rz. 13 — Steuern im Notbedarf sind willkürlich (BGE 140 III 337)**: In [BGE 140 III 337 E. 4.2–4.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-337_2014.html#consideration_4.2) hatte die Vorinstanz laufende und aufgelaufene Steuern in das betreibungsrechtliche Existenzminimum des Unterhaltsschuldners einbezogen. Das Bundesgericht qualifizierte dies als willkürlich: Steuern gehören nicht zum unumgänglichen Lebensbedarf im Sinne von Art. 93 Abs. 1 SchKG. Verfassungskonform war hingegen die Aufnahme der vollen Raten für ein geleastes Fahrzeug mit Kompetenzcharakter (E. 5).
 
 **Rz. 14 — Krankenkassenprämien: Nur OKP, nicht Zusatzversicherung (BGE 134 III 323)**: In [BGE 134 III 323 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-323_2008.html) hatte der Schuldner Prämien für die Kranken-Zusatzversicherung (VVG) in das Existenzminimum einbezogen. Das Bundesgericht hielt fest, dass nur die Prämien der obligatorischen Grundversicherung (KVG/OKP) berücksichtigt werden können. Die Zusatzversicherung ist eine freiwillige Leistung und gehört nicht zum unumgänglichen Lebensbedarf. Praxisfolge: Prämien für Zusatzversicherungen (z.B. freie Wahl des Spitals, Zahnbehandlung) sind im Notbedarf nicht zu berücksichtigen.
+
+**Rz. 14a — Faktische Doppelversicherung in der OKP und Pfändungsankündigung (BGer 5A_945/2026)**: Im Fall [BGer 5A_945/2026 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_945_2026) kündigte die Schuldnerin ihre bisherige OKP und schloss eine neue Grundversicherung ab; mangels vollständiger Bezahlung fälliger Prämien und Kostenbeteiligungen blieb der bisherige Vertrag indes bestehen (vgl. E. 1.2). Nach Zustellung von zwei Pfändungsankündigungen (*avis de saisie*) verlangte sie die Berücksichtigung beider OKP-Prämien im Existenzminimum und rügte eine Verletzung von Art. 93 Abs. 4 SchKG. Das Bundesgericht schützte die vorinstanzliche Beurteilung, wonach im Existenzminimum nach Art. 93 SchKG auch bei faktischer Doppelversicherung nur eine einzige OKP-Prämie (hier die tatsächlich an den neuen Versicherer bezahlte) angerechnet werden kann (E. 2.2, 3.3). Zudem stellte es klar, dass Art. 93 Abs. 4 SchKG im Stadium der Pfändungsankündigung noch nicht anwendbar ist und sich ausdrücklich nur auf jene Prämien bezieht, die vorgängig als Teil des Existenzminimums anerkannt wurden (E. 3.3). Praxisfolge: Parallel bestehende Prämienforderungen einer früheren Kasse erhöhen bei faktischer Doppelversicherung das Existenzminimum nicht; Begehren nach Art. 93 Abs. 4 SchKG sind erst beim Pfändungsvollzug auf Grundlage des festgesetzten Notbedarfs zu beurteilen.
 
 **Rz. 15 — Konkubinat und Notbedarfsberechnung (BGE 128 III 159)**: In [BGE 128 III 159 E. 3b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-128-III-159_2002.html) lebte der Schuldner im Konkubinat. Das Bundesgericht stellte klar, dass bei Konkubinatspaaren kein voller Einzelgrundbetrag gewährt wird, wenn durch das gemeinsame Wohnen und Wirtschaften finanzielle Synergien (z.B. Einsparungen bei Miete und Haushalt) erzielt werden. Praxisfolge: Die Notbedarfsberechnung hat die tatsächlichen wirtschaftlichen Verhältnisse des Konkubinatspaars zu berücksichtigen; ein pauschaler Abzug ist unzulässig.
 
@@ -163,6 +172,9 @@ AHV- und IV-Renten sind absolut unpfändbar (Art. 92 Abs. 1 Ziff. 9a SchKG). Ihr
 
 ### 8. Kann der Drittschuldner gegen die Lohnpfändung Beschwerde erführen?
 Nein. Der Drittschuldner (z.B. IV-Stelle) ist nicht legitimiert, Beschwerde gegen die Pfändung zu führen. Er kann ausschliesslich die Pfändung von absolut unpfändbaren Vermögenswerten (Art. 92 SchKG) anzeigen ([BGE 130 III 400 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-400_2004.html)). Beschränkt pfändbares Einkommen nach Art. 93 SchKG kann er nicht beanstanden.
+
+### 9. Werden bei faktischer Doppelversicherung zwei OKP-Prämien berücksichtigt und gilt Art. 93 Abs. 4 SchKG bereits bei der Pfändungsankündigung?
+Nein. Auch wenn ein Schuldner infolge eines Kündigungs- bzw. Zahlungsverzugskonflikts faktisch bei zwei Krankenkassen grundversichert ist, kann im Existenzminimum nach Art. 93 SchKG grundsätzlich nur eine einzige OKP-Prämie angerechnet werden (konkret die an den aktuellen Versicherer tatsächlich bezahlte Prämie; [BGer 5A_945/2026 vom 12. Oktober 2026 E. 2.2 und 3.3](https://mcp.opencaselaw.ch/entscheid/bger_5A_945_2026)). Zudem ist Art. 93 Abs. 4 SchKG im Stadium der Pfändungsankündigung (*avis de saisie*) noch nicht anwendbar und setzt eine vorgängige Zuordnung der Prämie zum Existenzminimum voraus (E. 3.3).
 
 ---
 
