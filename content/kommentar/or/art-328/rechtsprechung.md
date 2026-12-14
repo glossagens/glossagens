@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 328 OR"
 weight: 99
 date: 2026-06-13
-lastmod: 2026-09-04
+lastmod: 2026-12-14
 description: "Übersicht der Leitentscheide und kantonalen Praxis zu Art. 328 OR — Fürsorgepflicht, Persönlichkeitsschutz, Mobbing, sexuelle Belästigung, Gesundheitsschutz, Burnout und Überwachung."
 tags: ["Rechtsprechung", "OR", "Persönlichkeitsschutz", "Fürsorgepflicht", "Arbeitsrecht", "Mobbing", "sexuelle Belästigung", "Gesundheitsschutz"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 4A_193/2026 vom 12. Oktober 2026 unter II. Weitere Entscheide ergänzt (Unfallverhütung, Überwachungspflicht, hypothetischer Kausalzusammenhang). Prüfablauf: entscheidsuche.ch abgefragt (total: 0, daher Rückfall-Link mcp.opencaselaw.ch); Volltext von bger.ch abgerufen und Sachverhalt, Kernaussage sowie Pinpoints gegen den Urteilstext geprüft."
   - date: 2026-09-04
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -75,6 +79,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Praxis)
+
+### Unfallverhütung / Überwachungspflicht bei erfahrenen Arbeitnehmern / Hypothetischer Kausalzusammenhang bei Unterlassung
+**[BGer 4A_193/2026 vom 12. Oktober 2026 E. 4.1–4.3 und 11.1–11.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)**
+- **Sachverhalt**: Ein seit 1999 angestellter, auf den Freileitungsbau spezialisierter und entsprechend geschulter Netzelektriker stürzte im November 2017 beim Abstücken eines Baumes mit einer Kettensäge ab und erlitt schwerste Hirnverletzungen. Er hatte sich entgegen den ihm bekannten Sicherheitsvorschriften und seiner sonstigen Praxis ausnahmsweise nur mit einem statt zwei Halteseilen gesichert und dieses Stahlkernsicherungsseil versehentlich mit der Kettensäge durchtrennt. Er klagte auf Schadenersatz und Genugtuung (Fr. 121'440.-) wegen mangelhaften Materials sowie Verletzung der Instruktions- und Überwachungspflicht.
+- **Kernaussage**: Auch bei erfahrenen Arbeitnehmern lässt weder eine grundsätzliche Sicherheitskultur noch die Ausbildung die Überwachungspflicht nach Art. 328 Abs. 2 OR vollständig entfallen; ein Minimum an regelmässiger Kontrolle muss gewahrt bleiben (Vorinstanz bestätigte eine Überwachungspflichtverletzung). Aus Art. 328 Abs. 2 OR, Art. 6 ArG, Art. 82 UVG sowie Art. 5 Abs. 1, Art. 6 Abs. 3 und Art. 8 Abs. 1 Satz 2 VUV folgt aber auch bei gefährlichen Baumarbeiten mit der Kettensäge keine Pflicht zu engmaschiger Überwachung jedes Arbeitseinsatzes (sondern grundsätzlich zu periodischen Kontrollen), und bei Mitarbeit eines Kollegen liegt kein Alleinarbeiten vor. Zudem entfällt die Haftung mangels hypothetischen Kausalzusammenhangs, weil ein einmaliges Versehen eines sonst regelkonformen Arbeitnehmers durch periodische (halbjährliche) Kontrollen nicht mit überwiegender Wahrscheinlichkeit verhindert worden wäre. Für das Arbeitsmaterial gilt ein objektiver Massstab (technisch Unmögliches ist nicht geschuldet), und nach Art. 6 Abs. 1 VUV besteht keine generelle Instruktionspflicht vor jedem einzelnen Einsatz.
+- **Einschlägig für**: Art. 328 Abs. 2 OR, Art. 6 ArG, Art. 82 UVG, Art. 5, 6 und 8 VUV, hypothetische Kausalität bei Unterlassung.
+
+---
 
 ### Mobbingschutzpflicht gegenüber Dritten (Kunden/Aktionären) / Verhältnismässigkeit von Schutzmassnahmen
 **[BGer 4A_441/2024 vom 24. März 2025 E. 2.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-441-2024_2025-03-24.html)**

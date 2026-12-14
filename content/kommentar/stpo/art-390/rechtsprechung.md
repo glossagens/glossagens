@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 390 StPO"
 weight: 99
 date: "2026-08-30"
-lastmod: "2026-08-30"
+lastmod: 2026-12-14
 description: "Übersicht der Rechtsprechung zu Art. 390 StPO – Schriftliches Verfahren im Rechtsmittelverfahren: Schriftenwechsel, unbedingtes Replikrecht, Zirkularbeschlüsse und Verhandlungsanordnung."
 tags: ["Rechtsprechung", "StPO", "schriftliches Verfahren", "Schriftenwechsel", "Replikrecht", "Zirkularweg", "Rechtsmittelverfahren", "Beschwerde"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Nachtrag BGer 6B_1021/2025 vom 13. November 2026 (Fünferbesetzung, E. 3.3.2, 3.4.1–3.4.2) zum zwingenden Schriftenwechsel nach Art. 390 Abs. 2 StPO (i.V.m. Art. 406 Abs. 3 und 4 StPO) und zur Unheilbarkeit der Gehörsverletzung. entscheidsuche.ch via search_by_case_number geprüft (total: 0), daher Rückfall-Link https://mcp.opencaselaw.ch/entscheid/bger_6B_1021_2025 verwendet; Sachverhalt und Kernaussage gemäss Teil D.1 gegen den von relevancy.bger.ch geladenen offiziellen Volltext (latin-1 -> utf-8) geprüft."
   - date: "2026-08-30"
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -42,6 +46,11 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 6B_1021/2025 vom 13.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_1021_2025) E. 3.3.2, 3.4.1–3.4.2
+- **Thema**: Zwingender Schriftenwechsel im schriftlichen Berufungsverfahren (Art. 406 Abs. 3 und 4 i.V.m. Art. 390 Abs. 2 StPO) und fehlende Heilbarkeit der Gehörsverletzung (Art. 29 Abs. 2 BV)
+- **Sachverhalt**: Das Kantonsgericht Glarus verurteilte A.________ am 31. August 2022 wegen einfacher Verletzung der Verkehrsregeln zu einer Busse von Fr. 350.--. Auf Berufung von A.________ sprach ihn das Obergericht des Kantons Glarus am 21. November 2023 im schriftlichen Verfahren ohne Berufungsverhandlung und ohne Einholung einer schriftlichen Berufungsbegründung frei; auf Beschwerde der Staatsanwaltschaft hob das Bundesgericht dieses Urteil am 21. Mai 2024 auf und wies die Sache zurück (Verfahren `6B_16/2024`). Im zweiten Berufungsverfahren ordnete das Obergericht das schriftliche Verfahren nach Art. 406 Abs. 1 lit. c StPO an und setzte A.________ Frist zur Berufungsbegründung an, nahm diese Frist nach mehreren Erstreckungen jedoch einstweilen ab, sistierte das Verfahren bis zum Entscheid in Parallelverfahren und sprach A.________ am 19. November 2025 ohne materiellen Schriftenwechsel direkt im Zirkularverfahren erneut frei, da sich nicht rechtsgenüglich feststellen lasse, ob eine vorübergehende Tempobeschränkung auf 50 km/h über das Osterwochenende 2021 signalisiert gewesen sei.
+- **Kernaussage**: Im schriftlichen Berufungsverfahren bei reinen Übertretungsurteilen (Art. 406 Abs. 1 lit. c StPO) richtet sich das an die Berufungsbegründung (Art. 406 Abs. 3 StPO) anschliessende Verfahren nach Art. 390 Abs. 2–4 StPO (Art. 406 Abs. 4 StPO), weshalb die Rechtsmittelschrift — sofern nicht offensichtlich unzulässig oder unbegründet — den anderen Parteien und der Vorinstanz zwingend zur Stellungnahme zuzustellen ist (E. 3.3.2). Nimmt das Berufungsgericht nach einem Rückweisungsentscheid die Frist zur schriftlichen Berufungsbegründung wieder ab, sistiert das Verfahren und entscheidet anschliessend ohne materiellen Schriftenwechsel direkt in der Sache, verletzt dies Art. 406 Abs. 3 und 4 i.V.m. Art. 390 Abs. 2 StPO sowie Art. 29 Abs. 2 BV, da die Parteien ihre Parteirechte nicht wahrnehmen konnten; die gesetzlichen Verfahrensvorschriften stehen nicht zur Disposition der Strafbehörden (Art. 2 Abs. 2 StPO; E. 3.4.2). Eine Heilung der Gehörsverletzung vor Bundesgericht kommt nur bei ausschliesslich mit freier Kognition prüfbaren Rechtsfragen ohne Nachteil oder bei Vermeidung eines formalistischen Leerlaufs in Betracht (E. 3.3.2); vorliegend dient das rechtliche Gehör der Sachaufklärung und kann grundsätzlich nicht geheilt werden, was zur Gutheissung und Aufhebung führt (E. 3.4.2, E. 4). Formelle Verfahrensmängel eines früheren Prozessstadiums sind nach Treu und Glauben (Art. 5 Abs. 3 BV) bei der ersten Gelegenheit zu rügen und dürfen nicht für ein späteres Rechtsmittelverfahren aufgespart werden (E. 3.4.1).
 
 ### [BGer 6B_606/2018 vom 12.07.2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-606-2018_2019-07-12.html) E. 2.1
 - **Thema**: Wahrung des Replikrechts vor Urteilsfällung
@@ -113,4 +122,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-30*
+*Letzte Aktualisierung: 2026-12-14*

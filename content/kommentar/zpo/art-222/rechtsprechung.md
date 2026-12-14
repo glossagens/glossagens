@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 222 ZPO"
 weight: 99
 date: 2026-07-18
-lastmod: 2026-09-09
+lastmod: 2026-12-14
 description: "Übersicht der Rechtsprechung zu Art. 222 ZPO — Klageantwort, substanziierte Bestreitungslast (BGE 144 III 519 vs. 4A_443/2017), Bestreiten mit Nichtwissen (BGer 4A_489/2024), Fristansetzung vor Kostenvorschuss (BGE 140 III 159), Widerklage (BGE 146 III 413) und Säumnisfolgen (BGE 138 III 483)."
 tags: ["Rechtsprechung", "ZPO", "Klageantwort", "Bestreitungslast", "Substanziierung", "Bestreiten mit Nichtwissen", "Widerklage", "Säumnis", "Kasuistik"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 4A_198/2026 vom 19.10.2026 (E. 3.2–3.3 zu Art. 222 Abs. 3 i.V.m. Art. 125 lit. a ZPO) unter II. Weitere Entscheide des Bundesgerichts; Sachverhalt und Kernaussage gegen den offiziellen Volltext auf relevancy.bger.ch geprüft (entscheidsuche.ch total: 0, Rückfall-Link mcp.opencaselaw.ch)."
   - date: 2026-09-09
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -94,6 +98,14 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ## II. Weitere Entscheide des Bundesgerichts
 
+### [BGer 4A_198/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_198_2026) (19. Oktober 2026)
+- **Thema**: Beschränkung der Klageantwort auf die fehlende Klagebewilligung und fehlender konkludenter Verzicht durch vorgängiges Sistierungsgesuch (Art. 222 Abs. 3 i.V.m. Art. 125 lit. a ZPO)
+- **Kernaussage**: Beschränkt das Gericht die Klageantwort gestützt auf Art. 222 Abs. 3 i.V.m. Art. 125 lit. a ZPO auf einzelne Fragen (hier die fehlende Klagebewilligung), verengt es das Prozessthema auf diese klar umrissenen Aspekte, sodass sich die Parteien nur innerhalb dieses Rahmens zu äussern haben (E. 3.2). Ersucht die beklagte Partei vor Einreichung der beschränkten Klageantwort um Sistierung des Verfahrens, um einen Mitarbeiter beziehungsweise Vertreter aus gesetzlichen oder regulatorischen Gründen von der Schweigepflicht entbinden zu lassen und so den Sachverhalt zur Instruktion ihres Rechtsvertreters zu ermitteln, handelt es sich um einen parteiinternen Vorgang und keine nach aussen gerichtete Prozesserklärung; darin liegt kein konkludenter Verzicht auf das Schlichtungsverfahren im Sinne von Art. 199 Abs. 1 ZPO, weshalb die Einrede der fehlenden Klagebewilligung wirksam in der beschränkten Klageantwort erhoben werden kann (E. 3.3).
+- **Konkreter Sachverhalt**: Ein ehemaliger Mönch klagte beim Kantonsgericht Obwalden direkt — ohne vorgängiges Schlichtungsverfahren — gegen sein Kloster auf Schadenersatz aus Vorsorgeausfall und Rückzahlung von Ordenseintrittsgeldern über insgesamt CHF 377'452. Die Verfahrensleitung setzte dem Kloster Frist für eine auf die Prozessvoraussetzungen (insbesondere Klagebewilligung und Vertretungsbefugnis) beschränkte Klageantwort an. Das Kloster beantragte zunächst die Sistierung des Verfahrens zur Entbindung seines Abtes vom Berufsgeheimnis und erhob nach Aufhebung der Sistierung in der beschränkten Klageantwort die Einrede der fehlenden Klagebewilligung. Das Kantonsgericht trat auf die Klage nicht ein, was sowohl das Obergericht Obwalden als auch das Bundesgericht schützten.
+- **Einschlägig für**: Art. 222 Abs. 3 ZPO, Art. 125 lit. a ZPO, Art. 199 Abs. 1 ZPO, Prozessvoraussetzungen, Klagebewilligung
+
+---
+
 ### [BGer 4A_443/2017](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-443-2017_2018-04-30.html) (30. April 2018)
 - **Thema**: Hinreichende Bestreitung von Stundenrapporten durch Aufzeigen konkreter Diskrepanzen
 - **Kernaussage**: Die Obliegenheit, substanziiert zu bestreiten, bedeutet nicht, dass der Beklagte jede einzelne Zeile einer Abrechnung widerlegen muss. Zeigt die beklagte Partei konkrete sachliche Diskrepanzen auf (z.B. Ferienabwesenheit, ausschliessliche Rundung auf ganze Stunden, Anwesenheit wegen Fremdbaustellen), ist die Abrechnung wirksam im Ganzen bestritten. Eine Verpflichtung zur detaillierten Einzelbestreitung würde auf eine unzulässige Umkehr der Beweislast hinauslaufen.
@@ -176,4 +188,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-09-09*
+*Letzte Aktualisierung: 2026-12-14*

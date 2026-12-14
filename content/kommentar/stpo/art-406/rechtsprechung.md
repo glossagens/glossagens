@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 406 StPO"
 weight: 99
 date: "2026-09-22"
-lastmod: "2026-09-22"
+lastmod: 2026-12-14
 description: "Übersicht der Rechtsprechung zu Art. 406 StPO – Leitentscheide und kantonale Praxis zum schriftlichen Berufungsverfahren, Katalogsachverhalten, Parteizustimmung und Schriftenwechsel."
 tags: ["Rechtsprechung", "StPO", "Berufungsverfahren", "schriftliches Verfahren", "Rechtsfragen", "Übertretungen", "Parteizustimmung", "Landesverweisung", "Rechtsmittel"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 6B_1021/2025 vom 13. November 2026 (Fünferbesetzung) unter II. Weitere Entscheide (Abnahme der Begründungsfrist nach Rückweisung, Sistierung und Zirkularentscheid ohne materiellen Schriftenwechsel; Unheilbarkeit der Gehörsverletzung; Verwirkung verspäteter formeller Rügen). Prüfweg: Suche auf entscheidsuche.ch ergab total 0 (Rückfall-Link mcp.opencaselaw.ch gesetzt); vollständiger Urteilstext über das offizielle Bundesgerichts-HTML (relevancy.bger.ch) bezogen und Kernaussagen sowie Pinpoints (E. 1.1, 3.3.2, 3.4, 3.4.1, 3.4.2) gegen den Wortlaut geprüft (Teil D.1); kein Audit-Skript ausgeführt."
   - date: "2026-09-22"
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -47,6 +51,11 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und Kantonsgerichte)
+
+### [BGer 6B_1021/2025 vom 13. November 2026 E. 3.4.1–3.4.2](https://mcp.opencaselaw.ch/entscheid/bger_6B_1021_2025)
+- **Thema**: **Unzulässiger Sachentscheid nach Abnahme der Begründungsfrist und Sistierung ohne materiellen Schriftenwechsel; Rügeverwirkung**
+- **Sachverhalt**: Nach einem bundesgerichtlichen Rückweisungsentscheid betreffend eine Geschwindigkeitsübertretung auf der Kerenzerbergstrasse nahm das Obergericht des Kantons Glarus das Verfahren schriftlich nach Art. 406 Abs. 1 lit. c StPO wieder auf und setzte dem Berufungskläger Frist zur Berufungsbegründung an. Später nahm es diese Frist wieder ab, sistierte das Verfahren im Hinblick auf Parallelfälle, forderte lediglich die Honorarnote ein und fällte am 19. November 2025 ohne materiellen Schriftenwechsel einen erneuten Freispruch im Zirkularverfahren.
+- **Kernaussage**: Die Abnahme einer im schriftlichen Berufungsverfahren angesetzten Frist zur Berufungsbegründung, die Sistierung des Verfahrens und der anschliessende direkte Sachentscheid ohne materiellen Schriftenwechsel verletzen Art. 406 Abs. 3 und 4 i.V.m. Art. 390 Abs. 2 StPO sowie das rechtliche Gehör (Art. 29 Abs. 2 BV); die Einhaltung der gesetzlichen Verfahrensformen steht nicht zur Disposition der Strafbehörden (Art. 2 Abs. 2 StPO), und die Gehörsverletzung ist vor Bundesgericht grundsätzlich nicht heilbar (E. 3.4.2; Legitimation der Staatsanwaltschaft bejaht in E. 1.1). Formelle Mängel eines früheren Verfahrensabschnitts sind nach Treu und Glauben (Art. 5 Abs. 3 BV) bei erster Gelegenheit — auch in einer Vernehmlassung vor Bundesgericht — vorzubringen und dürfen nicht für den Fall eines ungünstigen Ausgangs aufgespart werden (E. 3.4.1).
 
 ### [BGer 6B_606/2018 vom 12.07.2019 E. 3.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-606-2018_2019-07-12.html#consideration_3.2)
 - **Thema**: **Fehlen der Einzelgerichtszuständigkeit schliesst schriftliches Verfahren nach Abs. 2 zwingend aus**
@@ -95,4 +104,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-22*
+*Letzte Aktualisierung: 2026-12-14*

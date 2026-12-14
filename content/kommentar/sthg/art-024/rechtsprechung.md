@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 24 StHG"
 weight: 99
 date: 2026-10-23
-lastmod: 2026-10-23
-description: "Rechtsprechungsübersicht zu Art. 24 StHG (SR 642.14) — Reingewinn juristischer Personen, Massgeblichkeitsprinzip, verdeckte Gewinnausschüttungen (vGA), Drittvergleich, Zinsen auf verdecktem Eigenkapital und steuerneutrale Umstrukturierungen (Betriebserfordernis)."
-tags: ["Rechtsprechung", "StHG", "Gewinnsteuer", "Massgeblichkeitsprinzip", "verdeckte Gewinnausschüttung", "Drittvergleich", "Umstrukturierung", "Betriebserfordernis", "verdecktes Eigenkapital"]
+lastmod: 2026-12-14
+description: "Rechtsprechungsübersicht zu Art. 24 StHG (SR 642.14) — Reingewinn juristischer Personen, Massgeblichkeitsprinzip, verdeckte Gewinnausschüttungen (vGA), Drittvergleich, Beweislastumkehr, Zinsen auf verdecktem Eigenkapital und steuerneutrale Umstrukturierungen (Betriebserfordernis)."
+tags: ["Rechtsprechung", "StHG", "Gewinnsteuer", "Massgeblichkeitsprinzip", "verdeckte Gewinnausschüttung", "Drittvergleich", "Beweislastumkehr", "Umstrukturierung", "Betriebserfordernis", "verdecktes Eigenkapital"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 9C_390/2026 vom 23.11.2026 unter II. Weitere Entscheide (Vermittlungskommissionen an personallose Schwestergesellschaft, Beweislastumkehr, Art. 24 Abs. 1 lit. a StHG i.V.m. Art. 81 Abs. 1 lit. a und b StG VS). entscheidsuche.ch ohne Treffer (Rückfall-Link auf opencaselaw); Belege gegen amtlichen französischen Volltext (relevancy.bger.ch) geprüft."
   - date: 2026-10-23
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -59,6 +63,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (BGer und Kantone)
+
+### BGer 9C_390/2026 vom 23.11.2026 — Vermittlungskommissionen an personallose Schwestergesellschaft als vGA und Beweislastumkehr
+
+- **Entscheid**: [BGer 9C_390/2026 E. 5.4.1, 5.4.2 und 6](https://mcp.opencaselaw.ch/entscheid/bger_9C_390_2026) vom 23. November 2026
+- **Thema**: Verdeckte Gewinnausschüttung (Art. 24 Abs. 1 lit. a StHG / Art. 81 Abs. 1 lit. a und b StG VS), Beweislastumkehr und subsidiäre Steuerumgehung bei Vermittlungskommissionen an eine personallose Schwestergesellschaft
+- **Sachverhalt**: Eine Walliser Bau- und Gipser-AG schloss mit ihrer Schwestergesellschaft, deren Alleinaktionär und einziger Verwaltungsrat identisch war, einen Geschäftsvermittlungsvertrag (*contrat d'apporteur d'affaires*) ab und zahlte ihr in den Steuerperioden 2020 und 2021 Kommissionen von CHF 298'000 bzw. CHF 497'000. Die Schwestergesellschaft beschäftigte kein Personal, verbuchte keine Spesen für eine Akquisitionstätigkeit und stellte Pauschalrechnungen ohne detaillierten Leistungsbeschrieb sowie mit vertraglich nicht vorgesehenen Akontozahlungen aus; zudem war der gemeinsame Alleinaktionär bei der leistenden Gesellschaft vollzeitlich angestellt.
+- **Kernaussage**: Beschäftigt die begünstigte Schwestergesellschaft kein Personal, verbucht sie keinerlei mit der Vermittlungstätigkeit verbundene Aufwendungen, sind die Rechnungen ohne Leistungsbeschrieb pauschal fakturiert und hätte der gemeinsame Alleinaktionär und Angestellte die Geschäfte direkt für die leistende Gesellschaft akquirieren können, darf ein Missverhältnis vermutet werden. Die Beweislast kehrt sich um: Die steuerpflichtige Gesellschaft muss beweisen, dass die Kommissionen geschäftsmässig begründet sind und dem Drittvergleich (*principe de pleine concurrence*) entsprechen (E. 5.4.1). Die Berufung auf die Doppelrolle (*«double casquette»*) des Alleinaktionärs genügt nicht als Gegenbeweis; subsidiär begründet die künstliche Zwischenschaltung der personallosen Schwestergesellschaft eine Steuerumgehung, wobei auch diesbezüglich die Beweislast auf die Steuerpflichtige übergeht (E. 5.4.1–5.4.2). Da Art. 81 Abs. 1 lit. a und b StG VS Art. 24 Abs. 1 lit. a StHG umsetzt und materiell Art. 58 Abs. 1 lit. b DBG entspricht und auch der Steuerumgehungsbegriff im kantonalen Steuerrecht gleichermassen gilt, führt dies zur vollumfänglichen Aufrechnung bei der direkten Bundessteuer wie bei den Kantons- und Gemeindesteuern (E. 6).
+- **Einschlägig für**: Art. 24 Abs. 1 lit. a StHG — Verdeckte Gewinnausschüttung, Beweislastumkehr und Steuerumgehung
 
 ### BGE 140 II 248 — Verlustverrechnung und steuerliche Folgen von Sanierungsmassnahmen
 

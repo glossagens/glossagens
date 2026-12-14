@@ -1,7 +1,7 @@
 ---
 title: "Das öffentliche Arbeitsschutzrecht im Überblick"
 date: 2026-10-31
-lastmod: 2026-10-31
+lastmod: 2026-12-14
 description: "Systematische Darstellung des schweizerischen öffentlichen Arbeitsschutzrechts: Arbeitsgesetz (ArG), Unfallversicherungsgesetz (UVG/Arbeitssicherheit), persönlicher und betrieblicher Geltungsbereich, Gesundheitsschutz, Arbeits- und Ruhezeiten, Sonderschutz, Vollzugsföderalismus und Schnittstellen zum Zivilrecht (Art. 328 und 342 OR)."
 tags: ["Arbeitsrecht", "Arbeitsschutzrecht", "Arbeitsgesetz", "ArG", "Gesundheitsschutz", "Arbeitssicherheit", "UVG", "Höchstarbeitszeit", "Überzeit", "Sonntagsarbeit", "Mutterschutz"]
 typ: grundlage
@@ -26,6 +26,10 @@ normen:
   - { gesetz: or, art: art-342 }
 stichworte: ["Arbeitsschutz", "Arbeitsgesetz", "Gesundheitsschutz", "Arbeitssicherheit", "Höchstarbeitszeit", "Überzeit", "Nachtarbeit", "Sonntagsarbeit", "Arbeitszeiterfassung", "Mutterschutz", "Arbeitsinspektorat", "SECO", "SUVA", "EKAS"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Entscheid BGer 4A_193/2026 vom 12. Oktober 2026 (Zusammenspiel von Art. 6 ArG, Art. 82 UVG, Art. 5/6/8 VUV und Art. 328 Abs. 2 OR: minimale Überwachungspflicht, Instruktions- und Materialanforderungen sowie hypothetischer Kausalzusammenhang) in Abschnitt Doppelnorm-Struktur, Praxishinweisen und Leitentscheide eingearbeitet und auf den aktualisierten Kommentar zu Art. 328 OR verwiesen. Prüfablauf: Suche via entscheidsuche.ch (total: 0 für den BGer-Entscheid, daher Rückfall-Link mcp.opencaselaw.ch); Volltext von bger.ch abgerufen und alle Aussagen sowie Pinpoints gegen den amtlichen Text geprüft. Stand der Gesetzgebung bei dieser punktuellen Entscheidnachführung nicht geprüft."
   - date: 2026-10-31
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -235,6 +239,10 @@ Ein zentrales Merkmal des schweizerischen Systems ist die Parallelität von öff
 
 Das Bundesgericht qualifiziert diese Verpflichtungen als Einheit: Die öffentlich-rechtlichen Bestimmungen des ArG und der ArGV 3 dienen unmittelbar der Auslegung und Konkretisierung der zivilrechtlichen Fürsorgepflicht nach Art. 328 Abs. 2 OR ([BGE 132 III 257 E. 5.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-132-III-257_2006.html#consideration_5.4)). Ein Verstoss gegen das Arbeitsgesetz begründet damit regelmässig zugleich eine Vertragsverletzung im Sinne des Zivilrechts.
 
+Diese Einheit gilt gleichermassen für das Zusammenspiel von öffentlich-rechtlicher Arbeitssicherheit (Art. 6 ArG, Art. 82 UVG, Art. 5, 6 und 8 VUV) und zivilrechtlicher Fürsorgepflicht (Art. 328 Abs. 2 OR), führt im Schadenersatzprozess aber nicht ohne Weiteres zur Haftung. In [BGer 4A_193/2026 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026) stürzte ein seit 1999 beschäftigter, auf den Freileitungsbau spezialisierter und einschlägig geschulter Netzelektriker beim Abstücken eines Baumes mit der Kettensäge ab, weil er sich entgegen den ihm bekannten Sicherheitsregeln ausnahmsweise nur mit einem statt zwei Seilen gesichert hatte und dieses Stahlkernsicherungsseil versehentlich durchtrennte. Das Bundesgericht bestätigte zwar die vorinstanzliche Beurteilung, dass weder eine grundsätzliche Sicherheitskultur noch die Ausbildung oder Erfahrung des Arbeitnehmers die Pflicht zu einem Minimum an regelmässiger Überwachung entfallen lassen (was die Arbeitgeberin mangels periodischer Kontrollen verletzt hatte, [E. 11.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)). Zugleich stellte es klar, dass Art. 328 Abs. 2 OR, Art. 6 ArG, Art. 82 UVG sowie Art. 5 Abs. 1 und Art. 6 Abs. 1 und 3 VUV selbst bei doppelt gefährlichen Arbeiten weder eine erneute Instruktion vor jedem Arbeitseinsatz noch eine engmaschige Überwachung jedes einzelnen Einsatzes verlangen ([E. 4.3.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026), [E. 10.1 f.](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026); bei Zusammenarbeit mit einem Kollegen und gewährleisteter Hilfeorganisation liegt auch kein Alleinarbeiten nach Art. 8 Abs. 1 Satz 2 VUV vor, [E. 11.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)).
+
+Trotz verletzter Überwachungspflicht scheiterte die Haftungsklage am hypothetischen Kausalzusammenhang: Da der Arbeitnehmer die doppelte Sicherungspflicht sowie die Durchtrennbarkeit des Stahlkernsicherungsseils kannte und die Sicherheitsvorschriften normalerweise einhielt, sprach keine überwiegende Wahrscheinlichkeit dafür, dass geschuldete periodische Kontrollen (im Verfahren anhand halbjährlicher Sicherheitschecks geprüft) sein einmaliges Versehen am konkreten Unfalltag verhindert hätten ([E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026), [E. 4.3.1–4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026); vertieft zum physischen Gesundheitsschutz und zur Kausalität bei Unterlassungen siehe [Art. 328 OR](/kommentar/or/art-328/#2-physischer-gesundheitsschutz-unfallverhütung-arbeitsmaterial-und-überwachungspflicht) sowie [Beweislast und hypothetischer Kausalzusammenhang](/kommentar/or/art-328/#3-beweislast-und-beweismass-in-der-praxis)).
+
 ### Die Rezeptionsklausel des Art. 342 Abs. 2 OR {#rezeptionsklausel}
 
 {{< wortlaut gesetz="or" art="art-342" >}}
@@ -261,11 +269,13 @@ Art. 342 Abs. 2 OR schlägt die dogmatische Brücke zwischen öffentlichem und p
 - **Überzeit streng überwachen:** Bei Annäherung an die wöchentliche Höchstarbeitszeit (45 bzw. 50 Stunden) müssen umgehend Massnahmen ergriffen werden. Ein vertraglicher Ausschluss des Überzeitzuschlags von 25 % ist absolut nichtig.
 - **Ausnahmetatbestände restriktiv beurteilen:** Die Qualifikation als höhere leitende Tätigkeit (Art. 3 lit. d ArG) verlangt tatsächliche unternehmerische Leitungsbefugnisse. Funktionsbezeichnungen wie *Head of* oder *Director* schützen im Streitfall nicht vor Nachforderungen.
 - **Präventiver Gesundheitsschutz:** Arbeitsplatzbezogene Risiken (z. B. Ergonomie, Lärm, psychische Belastungen) sind proaktiv zu evaluieren. Ein untätiges Zuwarten bei Mobbingvorwürfen verletzt Art. 6 ArG und Art. 328 OR gleicher massen.
+- **Periodische Sicherheitskontrollen auch bei Fachkräften durchführen:** Weder eine gelebte Sicherheitskultur noch langjährige Erfahrung oder Ausbildung entbinden von regelmässigen Kontrollen der Einhaltung von Sicherheitsvorschriften vor Ort. Das Fehlen einer solchen Überwachung begründet eine Fürsorgepflichtverletzung, selbst wenn eine Haftung im Einzelfall mangels hypothetischer Kausalität entfällt ([BGer 4A_193/2026 E. 4.2 und 11.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)).
 
 ### Für Arbeitnehmer und Personalvertretungen {#fuer-arbeitnehmer}
 - **Eigene Aufzeichnungen führen:** Auch wenn der Arbeitgeber die Zeiterfassung vernachlässigt, sollten Arbeitnehmende ihre geleisteten Arbeitsstunden, Pausen und Überzeiten zeitnah dokumentieren. Im Zivilprozess kann das Gericht auf schlüssige private Notizen abstellen.
 - **Wahlrechte beim Mutterschutz wahren:** Schwangere Frauen und Mütter bis zur 16. Woche nach der Niederkunft können Nachtarbeit ablehnen oder verlangen, ohne Lohnverlust versetzt zu werden (Art. 35b ArG). Vereinbarungen, die diese Rechte beschneiden, sind rechtsunwirksam.
 - **Kantonale Arbeitsinspektorate einschalten:** Bei gravierenden Missständen bezüglich Arbeitszeiten, Pausen oder Sicherheitsmängeln können sich Arbeitnehmende und Betriebskommissionen an das zuständige kantonale Arbeitsinspektorat wenden, das von Amtes wegen tätig wird.
+- **Schutzregeln ausnahmslos befolgen:** Persönliche Schutzausrüstungen und Sicherungsvorgaben (Art. 82 Abs. 3 UVG) konsequent anzuwenden, ist auch haftungsrechtlich entscheidend: Bei einem einmaligen eigenen Versehen entgegen bekannten Sicherheitsregeln schlägt das Argument ungenügender periodischer Überwachung mangels überwiegend wahrscheinlichen hypothetischen Kausalzusammenhangs regelmässig nicht durch ([BGer 4A_193/2026 E. 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)).
 
 ---
 
@@ -288,6 +298,7 @@ Art. 342 Abs. 2 OR schlägt die dogmatische Brücke zwischen öffentlichem und p
 | [BGE 98 Ib 344](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-98-IB-344_1972-06-23.html#consideration_2.) | Begriff der höheren leitenden Tätigkeit (Art. 3 lit. d ArG) | Restriktive Umschreibung des Ausnahmebegriffs: Weder Lohn noch Zeichnungsberechtigung genügen ohne echte unternehmerische Entscheidungsbefugnisse. |
 | [BGE 98 Ib 484](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-98-IB-484_1972-10-27.html#consideration_2.) | Plangenehmigung für industrielle Betriebe (Art. 7/8 ArG) | Sachliche Rechtfertigung der präventiven behördlichen Plangenehmigung bei industrieller Grossfertigung und automatisierten Prozessen. |
 | [BGer 4A_38/2020](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-38-2020_2020-07-22.html) | Leitende Angestellte nach Art. 3 lit. d ArG und Art. 9 ArGV 1 | Einzelfallbetrachtung bei Führungsfunktionen; schlichte GmbH-Teilhaberschaft oder Weisungsbefugnis genügen ohne nachhaltigen Einfluss auf den Geschäftsgang nicht. |
+| [BGer 4A_193/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026) | Überwachungspflicht und Kausalität (Art. 328 Abs. 2 OR, Art. 6 ArG, Art. 82 UVG, Art. 6 VUV) | Auch bei erfahrenen Fachkräften ist ein Minimum an regelmässiger Überwachung geschuldet, nicht aber eine engmaschige Kontrolle jedes Einsatzes. Bei ausnahmsweisem Eigenverstoss gegen bekannte Sicherheitsregeln fehlt der hypothetische Kausalzusammenhang. |
 
 ---
 

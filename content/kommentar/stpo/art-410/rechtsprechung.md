@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 410 StPO"
 weight: 99
 date: 2026-06-07
-lastmod: "2026-07-31"
+lastmod: 2026-12-14
 description: "Übersicht der Entscheide zu Art. 410 StPO — Zulässigkeit und Revisionsgründe"
-tags: ["Rechtsprechung", "StPO", "Revision", "Rechtskraft", "EMRK"]
+tags: ["Rechtsprechung", "StPO", "Revision", "Rechtskraft", "EMRK", "Rückweisungsverfahren", "Bindungswirkung"]
+revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_1019/2025 (sowie der Parallelentscheide 6B_1018/2025 und 6B_1020/2025) vom 13. November 2026 (Fünferbesetzung, «Kerenzerbergfälle») unter «XI. Neuere Entscheide (Dezember 2026)»: Zulässigkeit von Noven im zweiten Berufungsverfahren nach bundesgerichtlicher Rückweisung nur bei Erfüllung der Voraussetzungen der prozessualen Revision nach Art. 410 Abs. 1 lit. a StPO; Präzisierung von Art. 410 Abs. 1 lit. a und b StPO. Prüfung: entscheidsuche.ch via search_by_case_number ohne Treffer (total: 0, Erstpublikation am 14.12.2026); Sachverhalt und Kernaussage gegen die vollständigen deutschen Originaltexte von bger.ch (6B_1018_2025, 6B_1019_2025, 6B_1020_2025) geprüft; Verlinkung via Rückfallregel auf mcp.opencaselaw.ch."
 ---
 
 Zurück zum Kommentar: [Art. 410 StPO — Zulässigkeit und Revisionsgründe](./)
@@ -85,3 +90,23 @@ Zurück zum Kommentar: [Art. 410 StPO — Zulässigkeit und Revisionsgründe](./
 Bestätigung der Rechtsprechung: Ein neues Gutachten mit abweichender Diagnose auf denselben Befunden ist **keine neue Tatsache** nach Art. 410 Abs. 1 lit. a StPO. Nicht die Diagnose-Etikette, sondern das abweichende medizinische Substrat wäre eine neue Tatsache. Wenn das neue Gutachten auf denselben medizinischen Befunden beruht wie das ursprüngliche Gutachten und lediglich zu einer anderen Diagnose gelangt, liegt keine neue Tatsache vor, sondern eine andere Würdigung desselben Sachverhalts. Dies gilt namentlich für psychiatrische Gutachten, bei denen verschiedene Gutachter zu unterschiedlichen Diagnosen (z.B. dissoziale Persönlichkeitsstörung vs. andere Störungsbilder) gelangen können, ohne dass neue medizinische Befunde hinzugekommen sind.
 
 → [BGer 6B_151/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_151_2026)
+
+---
+
+## XI. Neuere Entscheide (Dezember 2026)
+
+### [BGer 6B_1019/2025 vom 13. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_1019_2025) E. 3.2.1–3.2.2, E. 3.4 und E. 4.3 (Fünferbesetzung)
+
+- **Thema**: Noven im zweiten Berufungsverfahren nach Rückweisung (Art. 107 Abs. 2 BGG) nur unter den Voraussetzungen der prozessualen Revision (Art. 410 Abs. 1 lit. a StPO); Sonderfall des Art. 410 Abs. 1 lit. b StPO
+- **Sachverhalt**: Am Karfreitag, 2. April 2021, wurde A.________ auf der Kerenzerbergstrasse bei Mollis (GL) mit einem Personenwagen bei einer temporär auf 50 km/h herabgesetzten Baustellenzone («Reservoir Paradisli») mit toleranzbereinigt 103 km/h gemessen. Nachdem das Kantonsgericht Glarus ihn wegen qualifiziert grober Verkehrsregelverletzung verurteilt hatte, büsste ihn das Obergericht Glarus im ersten Berufungsurteil vom 21. November 2023 nur wegen einfacher Verkehrsregelverletzung (Annahme: 80 km/h galten, Signal nicht erkennbar bzw. über Ostern nicht rechtmässig). Das Bundesgericht hob jenes Urteil am 21. Mai 2024 auf und wies die Sache zurück ([BGer 6B_14/2024 vom 21. Mai 2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-14-2024_2024-05-21.html): Signalisation leicht und rechtzeitig erkennbar und über Ostern rechtmässig). Im zweiten Berufungsurteil vom 19. November 2025 sprach das Obergericht erneut nur wegen einfacher Verkehrsregelverletzung schuldig, weil ein Abgleich aller fünf hängigen «Kerenzerbergfälle» ergeben habe, dass die im ersten Verfahren verwendeten Fotos nicht von der Polizei am Osterwochenende, sondern erst vom 7. bis 12. April 2021 von einem Lenker in einem Parallelverfahren stammten und sich die tatsächliche Beschilderung an den Messtagen nicht verlässlich erstellen lasse. Dagegen führte die Staats- und Jugendanwaltschaft Glarus Beschwerde in Strafsachen.
+- **Kernaussage**:
+  1. *Bindungswirkung und Revisionsvoraussetzungen im Rückweisungsverfahren (E. 3.2.1, E. 3.4)*: Nach einem bundesgerichtlichen Rückweisungsentscheid ist die kantonale Instanz an die materielle Tragweite der Rückweisung gebunden und darf grundsätzlich keine neue Beweiswürdigung vornehmen oder vom bisherigen Sachverhalt abweichen, da das Strafverfahren prinzipiell mit dem Urteil der oberen kantonalen Instanz abgeschlossen ist. **Noven sind im Rückweisungsverfahren nur zulässig, wenn die Voraussetzungen der prozessualen Revision erfüllt sind**; nachträglich entdeckte Tatsachen können dann unbesehen der Bindungswirkung berücksichtigt werden.
+  2. *Enge Voraussetzungen von Art. 410 Abs. 1 lit. a StPO (E. 3.2.2)*: Revisionsrechtlich neu sind Tatsachen, die bei früherem Urteil bereits bestanden, der Strafbehörde bei der Urteilsfällung aber nicht bekannt waren und ihr nicht in irgendeiner Form zur Beurteilung vorlagen; sie müssen zudem erheblich sein (Eignung, die tatsächlichen Grundlagen so zu erschüttern, dass ein wesentlich milderes Urteil möglich ist). Die Revision ist nur in engem Rahmen zulässig und dient nicht dazu, rechtskräftige Entscheide jederzeit infrage zu stellen oder frühere prozessuale Versäumnisse zu beheben.
+  3. *Art. 410 Abs. 1 lit. b StPO als Sonderfall (E. 3.2.2)*: Art. 410 Abs. 1 lit. b StPO bildet einen Sonderfall von lit. a und einen absoluten Revisionsgrund; die beiden Entscheide müssen denselben Sachverhalt betreffen und der Widerspruch kann sich nur auf ein tatsächliches Element beziehen (ein Widerspruch in der Rechtsanwendung oder eine nachträgliche Änderung der Rechtsprechung genügt nicht).
+  4. *Konkretes Ergebnis (E. 3.4, E. 4.2.1–4.3, Dispositiv Ziff. 1)*: Indem das Obergericht die bereits vorhandenen Beweise neu würdigte, verletzte es die Bindungswirkung des Rückweisungsentscheids. Das Bundesgericht liess indes ausdrücklich offen, ob aufgrund der geschilderten Umstände eine neue Tatsache im Sinne der prozessualen Revision vorgelegen hätte, weil die vorinstanzliche Beweiswürdigung ohnehin willkürlich (aktenwidrig) war: Der Signalträger war auf den Radarfotos vom Kontrolltag (Rückseite des Signals) sowie auf Aufnahmen vom 4. Oktober 2020 und vom 7.–12. April 2021 unverändert ausgewiesen. Gutheissung und erneute Rückweisung.
+- **Parallelentscheide vom gleichen Tag (gleiche Fünferbesetzung, «Kerenzerbergfälle»)**:
+  - [BGer 6B_1018/2025 vom 13. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_1018_2025) (Motorradlenker, 86 km/h am 2. April 2021; Rückweisungsentscheid `6B_15/2024`; identische Grundsätze zur Bindungswirkung und zu Art. 410 Abs. 1 lit. a/b StPO in E. 4.2.1–4.2.2 und E. 4.4; Willkür der Beweiswürdigung in E. 5.2.1–5.3; Nichteintreten auf erstmals vor Bundesgericht erhobene Rüge der Dokumentationspflicht in E. 2).
+  - [BGer 6B_1020/2025 vom 13. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_1020_2025) (Motorradlenker, 84 km/h am 4. April 2021; Rückweisungsentscheid `6B_13/2024`; identische Grundsätze zu Bindungswirkung und Art. 410 Abs. 1 lit. a/b StPO in E. 3.2.1–3.2.2 und E. 3.4; Willkür der Beweiswürdigung in E. 4.2.1–4.3).
+- **Einschlägig für**: Art. 410 Abs. 1 lit. a und lit. b StPO; Bindungswirkung von Rückweisungsentscheiden (Art. 107 Abs. 2 BGG); Verhältnis zwischen ordentlichem Rechtsmittelverfahren nach Rückweisung und prozessualer Revision
+
+*Letzte Aktualisierung: 2026-12-14*

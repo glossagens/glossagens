@@ -2,10 +2,14 @@
 title: "Art. 28 VwVG — Rechtliches Gehör bei Aktenverweigerung"
 weight: 28
 date: 2026-05-23
-lastmod: 2026-10-15
+lastmod: 2026-12-14
 description: "Kommentar zu Art. 28 VwVG: Rechtliches Gehör bei Aktenverweigerung — Verwertungsverbot geheimer Akten, wesentliche Inhaltsmitteilung, Gegenbeweis und Kasuistik."
 tags: ["VwVG", "rechtliches Gehör", "Akteneinsicht", "Geheimhaltung", "Verwertungsverbot", "Geschäftsgeheimnisse", "Kasuistik"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Kommentierung (Rz. 6, Rz. 6a, Kasuistik Rz. 10a und Praxisfrage 1 Rz. 11) um BGer 2C_409/2026 vom 25.11.2026 (Teilschwärzung kombiniert mit strafbewehrtem Weitergabeverbot nach Art. 292 StGB ohne ausdrückliche gesetzliche Grundlage sowie vertiefte Prüfung der Weitergabegefahr nach Art. 27 Abs. 1 lit. b VwVG; Bestätigung von BGE 147 I 103 E. 10.5) ergänzt; Belege gegen den amtlichen Volltext des Bundesgerichts (entscheidsuche.ch total: 0, Rückfall-Link auf opencaselaw.ch) bzw. entscheidsuche.ch (BGE 147 I 103 E. 10.5) geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -53,7 +57,10 @@ Die Bestimmung statuiert ein **bedingtes Verwertungsverbot**: Geheim gehaltene A
 
 **Rz. 6** **Geheimhaltungsgründe**:
 * **Öffentliche Interessen**: Innere und äussere Sicherheit der Eidgenossenschaft, Schutz nachrichtendienstlicher Quellen (NDB), laufende Ermittlungsverfahren ([BGer 1C_109/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-109-2023_2024-01-16.html)).
-* **Private Interessen Dritter**: Geschäfts- und Fabrikationsgeheimnisse von Konkurrenten (z.B. bei UMTS-Konzessionen oder WEKO-Kartelluntersuchungen; [BGE 132 II 485 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-132-II-485_2006.html#consideration_3.2)) sowie Patientengeheimnis und Persönlichkeitsschutz ([BGE 122 I 153](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-122-I-153_1996.html)).
+* **Private Interessen Dritter**: Geschäfts- und Fabrikationsgeheimnisse von Konkurrenten (z.B. bei UMTS-Konzessionen oder WEKO-Kartelluntersuchungen; [BGE 132 II 485 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-132-II-485_2006.html#consideration_3.2)), geschäftsbezogene Informationen wie kalkulatorische Grundlagen eines Versicherungstarifs im FINMA-Genehmigungsverfahren nach Art. 38 Abs. 1 VAG ([BGer 2C_409/2026 vom 25.11.2026 E. 4.5](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026)) sowie Patientengeheimnis und Persönlichkeitsschutz ([BGE 122 I 153](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-122-I-153_1996.html)).
+
+**Rz. 6a** **Interessenabwägung und Modalitäten der Akteneinsicht**:
+Eine Einschränkung des Akteneinsichtsrechts verlangt eine sorgfältige Einzelfallabwägung der gegenläufigen Interessen unter Wahrung des Verhältnismässigkeitsprinzips; die massgeblichen Verweigerungsgründe bestimmen dabei Umfang, Tragweite und konkrete Modalitäten der Akteneinsicht so, dass den gegenläufigen Interessen optimal Rechnung getragen wird ([BGer 2C_409/2026 vom 25.11.2026 E. 4.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026)). Als flankierende Begleitmassnahme zur Teilschwärzung kommt namentlich ein an die einsichtnehmende Partei gerichtetes, nach Art. 292 StGB strafbewehrtes Verbot der Weitergabe und anderweitigen Verwendung der gewonnenen Informationen in Betracht; eine solche Strafandrohung bedarf nach bundesgerichtlicher Rechtsprechung keiner ausdrücklichen und spezifischen gesetzlichen Grundlage ([BGer 2C_409/2026 vom 25.11.2026 E. 4.6](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026); Bestätigung von [BGE 147 I 103 E. 10.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-103_2021.html#consideration_10.5)).
 
 ## Kasuistik: Typische Anwendungsbereiche
 
@@ -69,10 +76,15 @@ In [BGE 122 I 153](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-122-I-15
 **Rz. 10** **Fallgruppe 4: Steueramtshilfe und Schutz von Drittangaben**
 In [BGer 2C_112/2015 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-112-2015_2015-08-27.html) bestätigte das Bundesgericht, dass im internationalen Steueramtshilfeverfahren Angaben über unbeteiligte Dritte in den Akten geschwärzt werden dürfen, soweit dies die Rechtswahrung des Betroffenen nicht vereitelt.
 
+**Rz. 10a** **Fallgruppe 5: Versicherungsaufsichtliche Tarifgenehmigung und Weitergabegefahr**
+In [BGer 2C_409/2026 vom 25.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026) fochten ein Listenspital und ein Versicherter eine FINMA-Tarifgenehmigung (Art. 38 VAG) beim Bundesverwaltungsgericht an. Während dem Spital mangels voraussichtlichen Eintretens keine Akteneinsicht gewährt wurde, sollte der Versicherte Einsicht in teilweise abgedeckte Akten erhalten; der Versicherer beantragte zudem ein nach Art. 292 StGB strafbewehrtes Verbot der Informationsweitergabe, weil der Versicherte über spezifisches Fachwissen verfüge und als Berater des Spitals tätig sei. Das Bundesgericht hob die Zwischenverfügung auf und wies die Sache zurück: Die Vorinstanz hätte die geltend gemachte Gefahr einer Auswertung geschwärzter Akten und deren Weitervergabe über Beratungsmandate in ihrer Interessenabwägung nach Art. 27 Abs. 1 lit. b VwVG berücksichtigen und vertieft prüfen müssen, ob die teilweise abgedeckte Akteneinsicht mit einer Anordnung nach Art. 292 StGB abzusichern ist ([E. 4.4–4.8](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026)).
+
 ## Kantonale und Eidgenössische Praxisfragen
 
-**Rz. 11** **Praxisfrage 1: Schwärzungstechnik vs. Zusammenfassung**
+**Rz. 11** **Praxisfrage 1: Schwärzungstechnik, flankierende Geheimhaltungsanordnung und Zusammenfassung**
 In der Praxis hat die Behörde vorrangig zu prüfen, ob die Geheimhaltungsinteressen durch **Teilschwärzungen** gewahrt werden können. Erst wenn auch geschwärzte Aktenstücke Rückschlüsse auf geschützte Daten zulassen, ist eine separate schriftliche Inhaltszusammenfassung zu erstellen.
+
+Genügt die Teilschwärzung für sich allein nach den Vorbringen des Geheimnisherrn nicht, weil die einsichtsberechtigte Person über besonderes Fachwissen verfügt oder aufgrund eines Nähe- bzw. Beratungsverhältnisses die konkrete Gefahr einer Weitervergabe an Dritte oder an eine von der Akteneinsicht ausgeschlossene Mitpartei besteht, darf die Behörde das Geheimhaltungsinteresse nicht pauschal mit dem Hinweis auf die Abdeckung abtun; sie hat vertieft zu prüfen, ob die Teilschwärzung mit einer nach Art. 292 StGB strafbewehrten Geheimhaltungs- und Nichtweitergabeanordnung zu verbinden ist ([BGer 2C_409/2026 vom 25.11.2026 E. 4.7 f.](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026)). Eine gerichtliche Zwischenverfügung, die eine (teilweise abgedeckte) Akteneinsicht ohne das beantragte Weitergabeverbot nach Art. 292 StGB anordnet, begründet für den Geheimnisherrn einen nicht wieder gutzumachenden Nachteil rechtlicher Natur im Sinne von Art. 93 Abs. 1 lit. a BGG, da die einmal erfolgte Offenlegung nicht mehr rückgängig gemacht werden kann ([BGer 2C_409/2026 vom 25.11.2026 E. 1.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026)).
 
 **Rz. 12** **Praxisfrage 2: Rechtsfolgen bei Gehörsverletzung**
 Stützt eine Behörde ihre Verfügung auf Akten, deren wesentlicher Inhalt der Partei nicht nach Art. 28 VwVG bekanntgegeben wurde, ist die Verfügung mangelhaft und grundsätzlich aufzuheben, es sei denn, der Mangel kann vor einer Rechtsmittelinstanz mit voller Kognition ausnahmsweise geheilt werden.

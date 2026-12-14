@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 49a KG"
 weight: 99
 date: 2026-10-19
-lastmod: 2026-10-19
+lastmod: 2026-12-14
 description: "Übersicht der Rechtsprechung zu Art. 49a KG: Direkte Verwaltungssanktionen, strafrechtsähnlicher Charakter (EMRK 6/7), Bemessung nach der SVKG, Kronzeugenregelung (Bonus), Verjährung und Safe-Harbour-Meldung."
 tags: ["Rechtsprechung", "KG", "Kartellrecht", "Verwaltungssanktionen", "SVKG", "Selbstanzeige", "Bonusregelung", "GABA", "BMW", "Swisscom"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um Leitentscheid BGer 2C_82/2024, 2C_83/2024 vom 19. November 2026 (zur Publikation vorgesehen, Fünferbesetzung) unter «II. Weitere Entscheide». entscheidsuche.ch via search_by_case_number ohne Treffer (total: 0), daher Rückfall-Link mcp.opencaselaw.ch; Sachverhalt, Kernaussage und Pinpoints gegen den amtlichen Volltext (relevancy.bger.ch) geprüft."
   - date: 2026-10-19
     by: "Glossagens Agent"
     model: "gemini-3.8-flash"
@@ -53,6 +57,12 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Markersetzung bei Feststellungskooperation, fehlende Sperrwirkung und «Bonus-Plus»-Chronologie
+[BGer 2C_82/2024, 2C_83/2024 vom 19. November 2026 E. 5.3, E. 7.3, E. 8, E. 9.4, E. 10.3–10.4 u. E. 11](https://mcp.opencaselaw.ch/entscheid/bger_2C_82_2024) (*Baukartell Engadin VI / VIII*, zur Publikation vorgesehen, Fünferbesetzung)
+
+* **Sachverhalt**: Nachdem das WEKO-Sekretariat am 30. Oktober 2012 die Untersuchung 22-0433 «Bau Unterengadin» (Hoch-, Tief- und Strassenbau) eröffnet hatte, reichte ein Bauunternehmen am 1. November 2012 einen Marker für den Strassenbau im Engadin ein, dehnte ihn am 7. November 2012 auf Hochbau-Abreden ausserhalb des Unterengadins aus und erklärte am 16. November 2012 ausdrücklich, im Engadin im Hochbau nicht tätig zu sein. Erst am 4. Dezember 2012 deckte eine Mitbeteiligte Stützofferten von 2011 bei den Unterengadiner Hochbauprojekten «Neubau B.________» und «Überbauung C.________» auf; die Beschwerdeführerin lieferte dazu erst am 18. November 2015 konkrete Angaben (und am 10. November 2016 lesbar gemachte E-Mail-Anhänge). Die WEKO verhängte gegen sie unter Anrechnung eines 30-%-Teilbonus Sanktionen von CHF 30'800 und CHF 119'000 sowie Unterlassungsanordnungen für Hoch- und Tiefbau; das Bundesverwaltungsgericht bestätigte dies, und das Bundesgericht wies die Beschwerden in Fünferbesetzung ab, soweit darauf einzutreten war.
+* **Kernaussage**: Läuft bereits eine Untersuchung nach Art. 27 KG, kommt nur noch eine Feststellungskooperation (Art. 8 Abs. 1 lit. b SVKG) in Betracht, die bereits bei der Markersetzung nach Art. 9 Abs. 3 SVKG sachlich, räumlich und zeitlich klar bestimmte Angaben verlangt (E. 5.3.4–5.3.6). Ein Marker entfaltet keine Sperrwirkung für nicht erfasste oder ausdrücklich ausgeschlossene Märkte, sodass eine drei Jahre später nachgereichte Meldung als eigenständige spätere Selbstanzeige gilt; auch ein Nachrücken auf die Vollimmunität scheitert jedenfalls an Art. 8 Abs. 4 lit. b SVKG, wenn die Behörde im Zeitpunkt der Meldung bereits über ausreichende Beweismittel einer anderen Quelle verfügt (E. 5.3.7–5.3.9, E. 7.3.2). Die «Bonus-Plus»-Reduktion bis zu 80 % nach Art. 12 Abs. 3 SVKG setzt zwingend eine chronologische Abfolge voraus und erfasst nur *nach* der Erstmeldung aufgedeckte, noch unbekannte Kartellverstösse, nicht bereits früher (2012/2013) erstattete Selbstanzeigen (E. 9.4.3–9.4.4). Dagegen stützt das nachträgliche Lesbarmachen von E-Mail-Anhängen mit Stützofferten als beweiserleichternder Mehrwert die 30-%-Reduktion nach Art. 12 Abs. 1 und 2 SVKG (E. 10.4.4–10.4.5); zudem wies das Bundesgericht die Rügen zum Basisbetrag (4.99 % für die Stützoffertenstellerin trotz fehlender Wettbewerbsbeseitigung, E. 10.3.4), zum Beschleunigungsgebot (rund elf Jahre Gesamtdauer bzw. fünf Jahre und zehn Monate vor BVGer bei komplexem Grossverfahren, E. 8.1–8.5) sowie zur marktübergreifenden Verhaltensanordnung nach Art. 30 Abs. 1 KG (E. 11.4) ab.
 
 ### Melde- und Widerspruchsverfahren als Safe Harbour gegen Sanktionen
 [BGE 135 II 60 E. 3.1–3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-135-II-60_2009.html#consideration_3.1) (*Maestro Interchange Fee*)

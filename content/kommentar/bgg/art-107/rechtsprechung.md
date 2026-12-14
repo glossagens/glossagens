@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 107 BGG"
 weight: 99
 date: 2026-12-08
-lastmod: 2026-12-08
+lastmod: 2026-12-14
 description: "Übersicht der Leitentscheide und weiteren Bundesgerichts- sowie kantonalen Entscheide zu Art. 107 BGG – Entscheid."
 tags: ["Rechtsprechung", "BGG", "Bundesgericht", "Rückweisung", "Bindungswirkung", "Dispositionsmaxime"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um die Kerenzerbergfälle (BGer 6B_1018/2025, 6B_1019/2025 und 6B_1020/2025 vom 13. November 2026, Fünferbesetzung); Sachverhalte und Kernaussagen gegen die offiziellen Volltexte (relevancy.bger.ch) geprüft, Verlinkung via opencaselaw-Rückfall (bei entscheidsuche.ch am 14.12.2026 noch total: 0)."
   - date: 2026-12-08
     by: "Antigravity"
     model: "antigravity"
@@ -107,6 +111,24 @@ revisions:
 
 * **Sachverhalt:** Nach einem Streit zwischen den Partnern A. und B. am 12. Juni 2021, bei dem A. B. zur Abwehr eines Bisses an den Hals griff und Petechien sowie Hämatome hinterliess, ohne dass B. das Bewusstsein verlor oder eine Sphinkterentspannung eintrat, verurteilte die Genfer CPAR A. wegen Gefährdung des Lebens (Art. 129 StGB). Auf erste Beschwerde hob das Bundesgericht (6B_131/2024) das Urteil zur Einholung eines rechtsmedizinischen Ergänzungsgutachtens auf, weil Bewusstseins- und Sphinkterverlust fehlten. Obwohl das Ergänzungsgutachten keine unmittelbare Lebensgefahr mit Gewissheit bestätigte, hielt die CPAR 2026 am Schuldspruch fest, indem sie nachträglich aktenkundige anamnestische Symptome der Geschädigten (Atemnot, Hals-, Kopf- und Schluckschmerzen, veränderte Stimme) neu in den Sachverhalt aufnahm.
 * **Kernaussage:** Der im ersten Rückweisungsentscheid zugrunde gelegte und unbestritten gebliebene Sachverhalt bindet das kantonale Gericht definitiv. Es verletzt die Bindungswirkung von Art. 107 Abs. 2 BGG, wenn die Vorinstanz nach Rückweisung zur Einholung eines Ergänzungsgutachtens weitere anamnestische Angaben der Geschädigten nachschiebt – insbesondere dann, wenn diese Angaben den Richtern und Gutachtern bereits im ersten Verfahren bekannt waren, dort aber nicht festgestellt worden waren.
+
+### Massgeblichkeit der materiellen Tragweite des Rückweisungsentscheids trotz «neuer Erkenntnisse» (Kerenzerbergfall I)
+[BGer 6B_1018/2025 vom 13. November 2026 E. 4.2.1–4.4 und 5.2–5.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_1018_2025)
+
+* **Sachverhalt:** Ein Motorradlenker wurde am 2. April 2021 auf der Kerenzerbergstrasse mit 86 km/h (toleranzbereinigt) im temporären 50 km/h-Bereich gemessen. Nachdem das Bundesgericht (6B_15/2024 vom 21. Mai 2024) die Erkennbarkeit und Rechtmässigkeit der Signalisation bejaht und zurückgewiesen hatte, legte das Obergericht Glarus am 19. November 2025 anhand einer Querschau über fünf Berufungsdossiers erneut 80 km/h zugrunde (Busse von Fr. 100.– wegen einfacher Verkehrsregelverletzung), weil der Standort des Signals am Messtag nicht dokumentiert gewesen sei.
+* **Kernaussage:** Der Umfang der Bindungswirkung im Neubeurteilungsverfahren (Art. 107 Abs. 2 BGG) richtet sich nach der materiellen Tragweite des bundesgerichtlichen Rückweisungsentscheids und nicht danach, welche Rügen im zweiten Beschwerdeverfahren erhoben werden (E. 4.2.1 und 4.4). Standen mit der Erkennbarkeit der Signalisation auch deren Vorhandensein und Standort fest, darf die Vorinstanz grundsätzlich keine neue Beweiswürdigung vornehmen, es sei denn, es lägen zulässige Noven im Sinne der prozessualen Revision (Art. 410 StPO) vor (E. 4.2.1 f. und 4.4); selbst bei Annahme eines solchen Novums ist eine Neuwürdigung aufzuheben, wenn sie zentrale Aktenstücke (Unfallfoto vom 4. Oktober 2020; Rückseite des Signals auf den Radarfotos) übergeht und damit willkürlich sowie aktenwidrig ausfällt (E. 5.2.1–5.3). Erst nach Erlass des zweiten Berufungsurteils entstandene Berichte und Medienartikel bleiben zudem als echte Noven nach Art. 99 Abs. 1 BGG unberücksichtigt (E. 1.5).
+
+### Novenschranke im Rückweisungsverfahren nur bei Erfüllung der Revisionsvoraussetzungen nach Art. 410 StPO (Kerenzerbergfall II)
+[BGer 6B_1019/2025 vom 13. November 2026 E. 3.2.1–3.4 und 4.2–4.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_1019_2025)
+
+* **Sachverhalt:** Ein Personenwagenlenker wurde am 2. April 2021 auf der Kerenzerbergstrasse mit 103 km/h (toleranzbereinigt) gemessen und erstinstanzlich wegen qualifiziert grober Verkehrsregelverletzung (Art. 90 Abs. 3 und 4 lit. b SVG) zu 14 Monaten bedingter Freiheitsstrafe verurteilt. Nach der Rückweisung durch das Bundesgericht (6B_14/2024 vom 21. Mai 2024) verurteilte ihn das Obergericht Glarus am 19. November 2025 unter Berufung auf eine vorgängige Verfahrensbeschränkung auf Rechtsfragen sowie angeblich manipulierte bzw. fehlende Fotobelege erneut bloss zu Fr. 400.– Busse wegen einfacher Verkehrsregelverletzung auf Basis von 80 km/h.
+* **Kernaussage:** Weist das Bundesgericht eine Strafsache lediglich zur neuen rechtlichen Würdigung zurück, bleibt der Vorinstanz eine neue Beweiswürdigung verwehrt, und nachträglich entdeckte Tatsachen durchbrechen die Bindungswirkung (Art. 107 Abs. 2 BGG) einzig dann, wenn die strengen Voraussetzungen der prozessualen Revision nach Art. 410 Abs. 1 lit. a oder lit. b StPO erfüllt sind (E. 3.2.1 f.). Erforderlich sind vor dem früheren Entscheid eingetretene, dem Gericht bislang unbekannte und erhebliche Tatsachen oder Beweismittel bzw. ein Widerspruch in einem tatsächlichen Element; die Revision dient nicht zur Behebung früherer prozessualer Versäumnisse (E. 3.2.2). Selbst bei unterstelltem Revisionsnovum hält die Verneinung des 50 km/h-Signals der Willkürrüge nicht stand, weil dessen Bestand vor, nach und – durch die auf den Radarfotos erkennbare Rückseite – an den Messtagen selbst ausgewiesen war (E. 3.4 und 4.2.1–4.3).
+
+### Unhaltbare Sachverhaltsneuwürdigung gegen aktenkundige Radarfotos nach Rückweisung (Kerenzerbergfall III)
+[BGer 6B_1020/2025 vom 13. November 2026 E. 3.2.1–3.4 und 4.2–4.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_1020_2025)
+
+* **Sachverhalt:** Ein Motorradlenker wurde am Ostersonntag, 4. April 2021, auf der Kerenzerbergstrasse mit 84 km/h (toleranzbereinigt) gemessen. Nach Aufhebung des ersten Berufungsurteils (6B_13/2024 vom 21. Mai 2024) verurteilte das Obergericht Glarus ihn am 19. November 2025 erneut nur zu einer Busse von Fr. 40.– wegen einfacher Verkehrsregelverletzung auf Basis von 80 km/h, da eine Temporeduktion über Ostern wegen fehlender Polizeifotos nicht erstellt und eine Abdeckung oder Entfernung der Tafel durch das Bauunternehmen denkbar sei.
+* **Kernaussage:** In Übereinstimmung mit den Parallelurteilen 6B_1018/2025 und 6B_1019/2025 verletzt das Zurückkommen auf die Sachverhaltsbasis nach einer auf die rechtliche Würdigung beschränkten Rückweisung die Bindungswirkung (Art. 107 Abs. 2 BGG), soweit keine Revisionsgründe nach Art. 410 StPO greifen (E. 3.2.1–3.4). Zudem ist die tatsächliche Annahme, es gebe kein Polizeifoto vom Messtag und die Signaltafel könne entfernt oder abgedeckt gewesen sein, aktenwidrig und offensichtlich unhaltbar (Art. 97 Abs. 1 BGG), weil das polizeiliche Radarfoto selbst die Rückseite der aufgestellten Signaltafel («Ende der Höchstgeschwindigkeit») am Scheitelpunkt der Kurve zeigt (E. 4.2.2–4.3).
 
 ### Bindung an die Anträge der beschwerdeführenden Partei im Strafprozess
 [BGer 6B_623/2007 vom 4. März 2008](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-623-2007_2008-03-04.html)

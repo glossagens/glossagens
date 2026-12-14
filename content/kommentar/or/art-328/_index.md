@@ -2,10 +2,14 @@
 title: "Art. 328 OR — Fürsorgepflicht, Persönlichkeitsschutz und Gesundheitsschutz"
 weight: 328
 date: 2026-06-13
-lastmod: 2026-10-15
+lastmod: 2026-12-14
 description: "Praxiskommentar zu Art. 328 OR: Fürsorgepflicht des Arbeitgebers, Schutz der psychischen Integrität (Mobbing, Bossing, Schikane), sexuelle Belästigung und Retorsionsverbot, Konfliktdeeskalationspflicht, physischer und psychischer Gesundheitsschutz (Burnout, Passivrauchen, Arbeitsplatzanpassung), Überwachung am Arbeitsplatz, Beschäftigungsanspruch und schonende Freistellung sowie Genugtuung und Beweislast — mit der Kasuistik der Gerichte zu jeder Fallgruppe."
 tags: ["OR", "Arbeitsvertrag", "Fürsorgepflicht", "Persönlichkeitsschutz", "Gesundheitsschutz", "Mobbing", "Bossing", "sexuelle Belästigung", "Burnout", "Überwachung", "Freistellung", "Genugtuung", "Konfliktdeeskalation"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Entscheid BGer 4A_193/2026 vom 12. Oktober 2026 (Überwachungspflicht, Instruktions- und Materialanforderungen nach Art. 328 Abs. 2 OR sowie hypothetischer Kausalzusammenhang bei Unterlassung) unter D.2 und G eingearbeitet. Prüfablauf: Urteil via entscheidsuche.ch gesucht (total: 0, daher Rückfall-Link mcp.opencaselaw.ch); vollständigen amtlichen Urteilstext von bger.ch abgerufen und alle Aussagen sowie Erwägungs-Pinpoints wörtlich gegen den Urteilstext geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -63,7 +67,7 @@ Daraus ergibt sich das massgebende Prüfschema für Streitigkeiten um Art. 328 O
 | **4** | Hat der Arbeitgeber die objektiv gebotenen **Massnahmen zum Gesundheitsschutz** (Arbeitsorganisation, Unfallverhütung, Passivrauchen, Burnout-Prävention) getroffen? | Arbeitnehmer (Gefährdung/Schaden); Arbeitgeber (Nachweis der getroffenen Massnahmen und Unzumutbarkeit) | Regelbeweis | → D |
 | **5** | Wurde der Arbeitnehmer unzulässig **überwacht** (Verhaltensüberwachung gemäss Art. 26 ArGV 3)? | Arbeitnehmer (Vorhandensein des Systems); Arbeitgeber (Rechtfertigungsgrund, reine Objektsicherung) | Regelbeweis | → E |
 | **6** | Wurde die Persönlichkeit durch **Entzug der Beschäftigung** oder herabwürdigende Freistellung/Entlassung verletzt? | Arbeitnehmer | Regelbeweis | → F |
-| **7** | Welche **Rechtsfolgen** greifen ein: Schadenersatz, Genugtuung, Leistungsverweigerung (Annahmeverzug) oder Pönale wegen missbräuchlicher Kündigung? | Anspruchsteller je nach Rechtsfolge | Regelbeweis; bei Genugtuung: Nachweis seelischen Schmerzes und Schwere | → G |
+| **7** | Welche **Rechtsfolgen** greifen ein: Schadenersatz, Genugtuung, Leistungsverweigerung (Annahmeverzug) oder Pönale wegen missbräuchlicher Kündigung? | Anspruchsteller je nach Rechtsfolge | Regelbeweis (bei Unterlassung: überwiegende Wahrscheinlichkeit des hypothetischen Kausalverlaufs); bei Genugtuung: Nachweis seelischen Schmerzes und Schwere | → G |
 
 ---
 
@@ -182,12 +186,23 @@ Art. 328 Abs. 2 OR verpflichtet den Arbeitgeber zu präventiven Schutzvorkehren 
 3. **Den Betriebsverhältnissen angemessen:** Rücksichtnahme auf Betriebsgrösse und Eigenheiten.
 4. **Billigerweise zumutbar:** Wirtschaftliche und betriebliche Verhältnismässigkeit.
 
-#### 2. Physischer Gesundheitsschutz: Der Gehörverlust am Seilhaken
+#### 2. Physischer Gesundheitsschutz: Unfallverhütung, Arbeitsmaterial und Überwachungspflicht
+Im Rahmen von Art. 328 Abs. 2 OR i.V.m. Art. 6 ArG, Art. 82 UVG sowie Art. 5, 6 und 8 VUV schuldet der Arbeitgeber sichere Arbeitsmittel, eine genügende Instruktion sowie ein Minimum an regelmässiger Überwachung, damit bekannte Sicherheitsvorschriften im Arbeitsalltag tatsächlich eingehalten werden ([BGer 4A_193/2026 vom 12. Oktober 2026 E. 4.2, 4.3.2 und 11.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)). Technisch nicht mögliche Sicherheitsvorkehrungen können ihm indes nicht vorgehalten werden, und eine generelle Pflicht zur engmaschigen Überwachung jedes einzelnen Arbeitseinsatzes besteht grundsätzlich nicht ([E. 4.3.2 und 7.2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)).
+
+##### a. Unterlassene Schutzvorrichtung bei bekannter Gefahrenquelle: Der Gehörverlust am Seilhaken
 Ein italienischer Gastarbeiter (Alberto de Girolamo) arbeitete in einer Giesserei. Beim Hantieren mit schweren Gussteilen verfing sich ein Aufhängekabel regelmässig an einem Haken, wodurch es unter extremer Spannung riss und mit ohrenbetäubendem Knall zurückschnellte. Obwohl die Arbeiter die Gefahr mehrfach gemeldet hatten, unterliess die Betriebsleitung die Anbringung einer einfachen Schutzvorrichtung. Bei einem erneuten Riss erlitt der Kläger ein schweres Knalltrauma, das zum dauerhaften Gehörverlust auf einem Ohr führte.
 
 Das Bundesgericht bejahte die Haftung nach Art. 328 Abs. 2 OR i.V.m. Art. 97 OR und Art. 49 OR ([BGE 110 II 163](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-110-II-163_1984-04-03.html)):
 - Der Arbeitgeber hatte eine nach der Erfahrung bekannte und technisch leicht vermeidbare Unfallquelle ignoriert.
 - Dem Kläger wurde eine Genugtuung wegen des Verlusts eines Sinnesorgans zugesprochen ([E. 2c](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-110-II-163_1984-04-03.html#consideration_2.c)).
+
+##### b. Überwachungspflicht und Grenzen der Haftung bei gefährlichen Arbeiten: Der Baumabsturz des Netzelektrikers
+Ein seit 1999 beschäftigter, auf den Freileitungsbau spezialisierter Netzelektriker mit einschlägigen Kursen für Baumarbeiten und Kettensägen (darunter einem Seilklettertechnik-Kurs sowie eigener interner Referententätigkeit zur Schutzausrüstung) stürzte im November 2017 beim Abstücken eines freileitungsnahen Baumes mit der Kettensäge ab und erlitt schwerste Hirnverletzungen. Er hatte sich am Unfalltag entgegen den ihm bekannten Sicherheitsregeln und entgegen seiner sonstigen Praxis bloss mit einem statt zwei Seilen gesichert und dieses Stahlkernsicherungsseil versehentlich mit der Kettensäge durchtrennt. Er klagte auf Schadenersatz und Genugtuung (Fr. 121'440.-) und machte geltend, die Arbeitgeberin habe ungenügendes Material abgegeben sowie ihre Instruktions- und Überwachungspflicht verletzt.
+
+Das Bundesgericht bestätigte die Klageabweisung ([BGer 4A_193/2026 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)):
+- **Arbeitsmaterial und Instruktion:** Für das Arbeitsmaterial gilt ein objektiver Sicherheitsmassstab; da das Stahlkernsicherungsseil den Vorgaben des SUVA-Factsheets entsprach und technisch keinen absoluten Durchtrennungsschutz gegen eine Kettensäge bietet, lag kein Materialmangel vor ([E. 7.1 und 7.2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)). Nach Art. 6 Abs. 1 VUV besteht zudem keine generelle Pflicht zur erneuten Instruktion vor jedem Arbeitseinsatz, wenn der erfahrene Arbeitnehmer die massgeblichen Sicherheitsregeln kennt ([E. 10.1 und 10.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)).
+- **Minimale Überwachungspflicht bejaht, engmaschige Einsatzkontrolle verneint:** Eine grundsätzliche Sicherheitskultur oder die Erfahrung des Arbeitnehmers lassen die Überwachungspflicht nicht vollständig entfallen; auch bei erfahrenen Arbeitnehmern muss ein Minimum an regelmässiger Kontrolle gewahrt bleiben, weshalb die Vorinstanzen eine Verletzung der Überwachungspflicht mangels periodischer Kontrollen bejahten ([E. 11.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)). Aus Art. 328 Abs. 2 OR, Art. 6 ArG, Art. 82 UVG sowie Art. 5 Abs. 1 und Art. 6 Abs. 3 VUV folgt aber selbst bei zweifach gefährlicher Arbeit (Beklettern eines Baumes und Kettensäge) keine Pflicht zur engmaschigen Überwachung jedes einzelnen Einsatzes; da ein Kollege mitarbeitete und die Hilfeorganisation gewährleistet war, lag auch kein Alleinarbeiten im Sinne von Art. 8 Abs. 1 Satz 2 VUV vor, das eine am Boden verbleibende Überwachungsperson erfordert hätte ([E. 4.3.2 und 11.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)).
+- **Scheitern am hypothetischen Kausalzusammenhang:** Trotz der ungenügenden periodischen Überwachung entfiel die Haftung, weil der Arbeitnehmer die Sicherheitsregeln normalerweise beachtete und das Fehlen des zweiten Seils am Unfalltag ein einmaliges Versehen war — damit fehlte die überwiegende Wahrscheinlichkeit, dass geschuldete periodische (im konkreten Verfahren anhand halbjährlicher Sicherheitschecks geprüfte) Kontrollen den Unfall am konkreten Tag verhindert hätten ([E. 4.2 und 4.3.1–4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026); zur Kausalität bei Unterlassungen siehe Abschnitt G.3).
 
 #### 3. Nichtraucherschutz und Allergien: Der Versuchsmechaniker
 Ein Versuchsmechaniker litt an einer schweren Rauchallergie. Die Arbeitgeberin verhängte zwar in den eigentlichen Arbeitsräumen ein Rauchverbot, liess das Rauchen jedoch in den Korridoren und im Sitzungszimmer ausserhalb der Sitzungen zu. Der Kläger erlitt wiederholt asthmatische Anfälle und fiel krankheitsbedingt aus. Als er auf ein lückenloses Rauchverbot klagte, kündigte ihm die Arbeitgeberin mit der Begründung, man habe einen besser geeigneten Mitarbeiter gefunden. Die Vorinstanzen wiesen seine Klage auf missbräuchliche Kündigung ab, da die Arbeitgeberin mit dem Teilverbot schon sehr viel getan habe.
@@ -266,7 +281,7 @@ Das Verwaltungsgericht Zürich stellte eine schwere Persönlichkeitsverletzung f
 | Rechtsbehelf | Normgrundlage | Voraussetzungen | Bemerkungen / Praxisgrenze |
 |---|---|---|---|
 | **Genugtuung (Schmerzensgeld)** | Art. 49 OR i.V.m. Art. 328 OR | Seelischer Schmerz von objektiver Schwere; ausserordentliche Kränkung | Schwelle liegt sehr hoch; blosse Verärgerung oder unberechtigte Verweise genügen nicht ([BGE 125 III 70](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-70_1998-10-13.html)). Beträge liegen in der Schweiz meist zwischen Fr. 2'000.- und Fr. 15'000.-. |
-| **Schadenersatz** | Art. 97 Abs. 1 OR / Art. 41 OR | Adäquat kausaler Vermögensschaden (Heilungskosten, Erwerbsausfall) | Verschulden des Arbeitgebers oder von Hilfspersonen (Art. 101 OR). |
+| **Schadenersatz** | Art. 97 Abs. 1 OR / Art. 41 OR | Adäquat kausaler Vermögensschaden (Heilungskosten, Erwerbsausfall); bei Unterlassung: hypothetischer Kausalverlauf | Verschulden des Arbeitgebers oder von Hilfspersonen (Art. 101 OR). Haftung scheitert, wenn geschuldete periodische Kontrollen ein einmaliges Versehen des Arbeitnehmers nicht überwiegend wahrscheinlich verhindert hätten ([BGer 4A_193/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)). |
 | **Leistungsverweigerungsrecht & Annahmeverzug** | Art. 82 OR analog i.V.m. Art. 324 OR | Unzumutbare Gesundheits- oder Integritätsgefährdung am Arbeitsplatz | Arbeitnehmer darf nach Abmahnung die Arbeit niederlegen; Arbeitgeber schuldet Lohnfortzahlung wegen Annahmeverzugs. |
 | **Kündigungspönale** | Art. 336 i.V.m. Art. 336a OR | Missbräuchliche Kündigung im Konfliktumfeld | Bis zu 6 Bruttomonatslöhne Pönale. |
 
@@ -279,6 +294,7 @@ Zusätzlicher Schadenersatz oder Genugtuung gestützt auf Art. 328 OR verlangt e
 1. **Regelbeweismass:** Der Arbeitnehmer trägt für die anspruchsbegründenden Tatsachen (Übergriffe, Gesundheitsschaden, Kausalität) die Beweislast nach Art. 8 ZGB.
 2. **Erleichterung bei sexueller Belästigung:** Bei Entschädigungsklagen nach Art. 5 Abs. 3 GlG gilt zwar nicht die Herabsetzung auf blosses Glaubhaftmachen (Art. 6 Satz 2 GlG schliesst Art. 4 GlG aus); die Gerichte verlangen jedoch keinen lückenlosen Videobeweis, sondern stellen auf Indizien (Aussagen von Vertrauenspersonen unmittelbar nach dem Vorfall, SMS-/WhatsApp-Nachrichten) ab. Den Arbeitgeber trifft der **volle Entlastungsbeweis** für hinreichende Schutzmassnahmen.
 3. **Innere Tatsachen beim Kündigungsmotiv:** Für das Motiv einer Konfliktkündigung genügt das Beweismass der überwiegenden Wahrscheinlichkeit ([BGE 130 III 699](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-699_2004-09-08.html)).
+4. **Hypothetischer Kausalzusammenhang bei Unterlassungen:** Macht der Arbeitnehmer eine Fürsorgepflichtverletzung durch Unterlassung (z.B. fehlende periodische Sicherheitskontrollen) geltend, bestimmt sich der Kausalzusammenhang danach, ob der Schaden auch bei Vornahme der unterlassenen Handlung eingetreten wäre; für diesen hypothetischen Kausalverlauf muss nach den Erfahrungen des Lebens und dem gewöhnlichen Lauf der Dinge eine überwiegende Wahrscheinlichkeit sprechen, wobei wertende Gesichtspunkte in der Regel bereits dort einfliessen und sich eine gesonderte Adäquanzprüfung erübrigt ([BGer 4A_193/2026 vom 12. Oktober 2026 E. 4.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)). Hält ein erfahrener Arbeitnehmer die ihm bekannten Sicherheitsvorschriften normalerweise ein und unterlässt er die erforderliche Sicherung nur ausnahmsweise aus Versehen, fehlt es an der überwiegenden Wahrscheinlichkeit, dass periodische Sicherheitskontrollen den Unfall am konkreten Tag verhindert hätten ([E. 4.2 und 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026); Sachverhalt in Abschnitt D.2).
 
 ---
 

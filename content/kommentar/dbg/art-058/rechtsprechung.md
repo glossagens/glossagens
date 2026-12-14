@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 58 DBG"
 weight: 99
 date: 2026-09-28
-lastmod: 2026-12-10
+lastmod: 2026-12-14
 description: "Rechtsprechungsübersicht zu Art. 58 Abs. 1 lit. b DBG – Geschäftsmässig begründeter Aufwand, verdeckte Gewinnausschüttungen, Normentheorie und Beweislast, fingierte Rechnungen, Auslandszahlungen an Conduit-Gesellschaften, Aufrechnungen."
-tags: ["Rechtsprechung", "DBG", "geschäftsmässig begründeter Aufwand", "verdeckte Gewinnausschüttung", "Normentheorie", "Beweislast", "Aufrechnung", "Auslandszahlungen", "Conduit-Gesellschaft"]
+tags: ["Rechtsprechung", "DBG", "geschäftsmässig begründeter Aufwand", "verdeckte Gewinnausschüttung", "Normentheorie", "Beweislast", "Aufrechnung", "Auslandszahlungen", "Conduit-Gesellschaft", "Steuerumgehung", "Vermittlungsprovision"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 9C_390/2026 vom 23. November 2026 unter «Weitere Bundesgerichtsentscheide» ergänzt; Link auf entscheidsuche.ch gesucht (total: 0), Rückfalllink auf mcp.opencaselaw.ch gesetzt, Sachverhalt und Kernaussage am französischen Originaltext (relevancy.bger.ch) verifiziert."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -51,6 +55,13 @@ revisions:
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### [BGer 9C_390/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_390_2026) — Vermittlungsprovisionen an personal- und kostenlose Schwestergesellschaft (E. 5.2, 5.4.1–5.4.2, 6)
+
+- **Thema**: Verdeckte Gewinnausschüttung, Beweislastumkehr bei fehlendem Personal und fehlenden Unkosten, pauschale Blockrechnungen ohne Leistungsnachweis, subsidiäre Steuerumgehung
+- **Sachverhalt**: Eine Walliser AG im Gipser-, Maler-, Gebäuderenovations- und Isolationsgewerbe schloss im September 2019 einen Vermittlungsvertrag (*contrat d'apporteur d'affaires*) mit einer ebenfalls im Wallis domizilierten Schwestergesellschaft, deren Alleinaktionär und einziger Verwaltungsrat wie bei der Steuerpflichtigen dieselbe natürliche Person war (zugleich Vollzeitangestellter und einziger Verwaltungsrat der Steuerpflichtigen). Für 2020 und 2021 verbuchte die Steuerpflichtige Vermittlungsprovisionen von Fr. 298'000.– (sieben Rechnungen) und Fr. 497'000.– (fünf Rechnungen, ursprünglich Fr. 515'000.–) bei einem deklarierten Reingewinn von Fr. 89'334.– bzw. Fr. 90'171.–. Nach zunächst bloss 15-prozentiger Aufrechnung verweigerte die Walliser Steuerbehörde im Einspracheverfahren via *reformatio in pejus* den Abzug sämtlicher Provisionen. Die Schwestergesellschaft beschäftigte kein Personal und hatte keine Unkosten (wie Fahrzeug-, Telefon- oder Repräsentationsspesen) verbucht; die Rechnungen enthielten zwar Objektnamen, fakturierten aber pauschal («en bloc») ohne Leistungsbeschrieb, Auftragssumme oder Provisionssatz und sahen vertraglich nicht vorgesehene Akontozahlungen vor.
+- **Kernaussage**: Das Bundesgericht bestätigte die vollständige Aufrechnung sowohl für die direkte Bundessteuer (Art. 58 Abs. 1 lit. b DBG) als auch für das harmonisierte Walliser Kantons- und Gemeindesteuerrecht (Art. 81 Abs. 1 lit. a und b StG/VS; E. 6). Weil die Schwestergesellschaft weder über Personal noch über verbuchte Unkosten verfügte, der gemeinsame Alleinaktionär als Vollzeitangestellter der Steuerpflichtigen dieser selbst Aufträge zuführen konnte und das gewählte Rechnungs- und Akontosystem keine realen Vermittlungsleistungen belegte, durfte ein Missverhältnis zwischen Leistung und Gegenleistung vermutet werden, was zur Beweislastumkehr zulasten der Steuerpflichtigen führte (E. 5.2, 5.4.1). Ebenso schützte das Bundesgericht die subsidiäre Annahme einer Steuerumgehung: Ungewöhnlich ist nicht die Existenz zweier getrennter Gesellschaften, sondern die künstliche Zwischenschaltung einer personallosen Schwestergesellschaft für Vermittlungen durch eine Person, über welche die Steuerpflichtige die Geschäfte direkt hätte akquirieren können, sodass auch insoweit die Steuerpflichtige die wirtschaftliche Begründetheit nachzuweisen hatte (E. 5.4.1, 5.4.2).
+- **Einschlägig für**: Art. 58 Abs. 1 lit. b DBG — Verdeckte Gewinnausschüttung, Beweislastumkehr bei Fremdleistungen unter Schwestergesellschaften, subsidiäre Steuerumgehung
 
 ### [BGer 9C_602/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_602_2026) — Auslandszahlungen an funktionslose Durchlaufgesellschaft (E. 4.3, 5.5.2, 6.2.1–6.3, 7.1)
 
@@ -142,4 +153,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 10. Dezember 2026*
+*Letzte Aktualisierung: 14. Dezember 2026*

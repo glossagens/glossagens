@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 28 VwVG"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-08-29
+lastmod: 2026-12-14
 description: "Übersicht der Rechtsprechung zu Art. 28 VwVG — Rechtliches Gehör bei Aktenverweigerung, Verwertungsverbot, Geschäftsgeheimnisse und Kasuistik."
 tags: ["Rechtsprechung", "VwVG", "rechtliches Gehör", "Akteneinsicht", "Geheimhaltung", "Verwertungsverbot", "Kasuistik"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Rechtsprechungsübersicht um BGer 2C_409/2026 vom 25.11.2026 (Teilschwärzung kombiniert mit strafbewehrtem Weitergabeverbot nach Art. 292 StGB bei Geschäftsgeheimnissen nach Art. 27 Abs. 1 lit. b VwVG) ergänzt; Kernaussage gegen den amtlichen Volltext des Bundesgerichts (entscheidsuche.ch total: 0, Rückfall-Link auf opencaselaw.ch) sowie BGE 147 I 103 E. 10.5 (entscheidsuche.ch) geprüft."
   - date: 2026-08-29
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -68,6 +72,14 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der Gerich
 
 ## II. Weitere Entscheide des Bundesgerichts
 
+### [BGer 2C_409/2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026) (25. November 2026)
+- **Thema**: Schutz von Geschäftsgeheimnissen durch Teilschwärzung und strafbewehrte Geheimhaltungsanordnung (Art. 292 StGB)
+- **Kernaussage**: Die Anordnung einer Strafandrohung nach Art. 292 StGB als Begleitmassnahme zur Akteneinsicht bedarf keiner ausdrücklichen und spezifischen gesetzlichen Grundlage (E. 4.6, Bestätigung von [BGE 147 I 103 E. 10.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-103_2021.html#consideration_10.5)). Wird bei einer Teilschwärzung substanziiert geltend gemacht, dass der einsichtsberechtigte Beteiligte aufgrund seines Fachwissens Rückschlüsse aus den abgedeckten Akten ziehen und Informationen über Beratungsmandate an eine von der Akteneinsicht ausgeschlossene Mitbeschwerdeführerin weitergeben könnte, muss die Behörde bzw. das Gericht diese Weitergabegefahr in der Interessenabwägung nach Art. 27 Abs. 1 lit. b VwVG berücksichtigen und vertieft prüfen, ob die Akteneinsicht mit einem strafbewehrten Weitergabeverbot gemäss Art. 292 StGB zu verbinden ist (E. 4.7 f.).
+- **Konkreter Sachverhalt**: Anfechtung einer FINMA-Tarifgenehmigung in der Spitalzusatzversicherung (Art. 38 VAG) durch ein Spital und einen Versicherten, wobei der Versicherer Beratungsmandate des Versicherten zugunsten des von der Akteneinsicht ausgeschlossenen Spitals geltend machte. Das Bundesgericht hiess die Beschwerde des Versicherers gut und wies die Sache an das Bundesverwaltungsgericht zurück, das die Teilschwärzung ohne Geheimhaltungsanordnung nach Art. 292 StGB verfügt hatte.
+- **Einschlägig für**: Art. 27 Abs. 1 lit. b VwVG i.V.m. Art. 28 VwVG und Art. 292 StGB
+
+---
+
 ### [BGer 1C_109/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-109-2023_2024-01-16.html) (16. Januar 2024)
 - **Thema**: Geheime NDB- und SEM-Erkenntnisse
 - **Kernaussage**: Beim Vorliegen von Sicherheitsinteressen des Bundes (Staatsschutz) darf die Originalakte zurückbehalten werden, sofern der wesentliche Vorwurf dem Betroffenen zur Anhörung offengelegt wird.
@@ -108,4 +120,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der Gerich
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-14*

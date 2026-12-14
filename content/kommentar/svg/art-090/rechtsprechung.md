@@ -2,14 +2,14 @@
 title: "Rechtsprechung zu Art. 90 SVG"
 weight: 99
 date: 2026-09-05
-lastmod: 2026-12-10
-description: "Rechtsprechungssammlung zu Art. 90 SVG: Leitentscheide des Bundesgerichts und kantonale Praxis zu einfacher, grober und qualifiziert grober Verkehrsregelverletzung (Raserparagraf), Geschwindigkeitsschwellenwerten, Rechtsüberholen, Abstandsdelikten, Rotlicht, Vorsatzentkopplung und Ersttäterprivileg (Abs. 3ter)."
-tags: ["Rechtsprechung", "SVG", "Verkehrsregelverletzung", "Raser", "Eventualvorsatz", "qualifizierte grobe Verkehrsregelverletzung", "Ersttäterprivileg", "Strafzumessung", "Rechtsüberholen", "Abstand", "Rotlicht"]
+lastmod: 2026-12-14
+description: "Rechtsprechungssammlung zu Art. 90 SVG: Leitentscheide des Bundesgerichts und kantonale Praxis zu einfacher, grober und qualifiziert grober Verkehrsregelverletzung (Raserparagraf), Geschwindigkeitsschwellenwerten, Signalverbindlichkeit und Erkennbarkeit temporärer Tempolimiten («Kerenzerbergfälle»), Rechtsüberholen, Abstandsdelikten, Rotlicht, Vorsatzentkopplung und Ersttäterprivileg (Abs. 3ter)."
+tags: ["Rechtsprechung", "SVG", "Verkehrsregelverletzung", "Raser", "Eventualvorsatz", "qualifizierte grobe Verkehrsregelverletzung", "Signalisation", "Ersttäterprivileg", "Strafzumessung", "Rechtsüberholen", "Abstand", "Rotlicht"]
 revisions:
-  - date: 2026-12-10
+  - date: 2026-12-14
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
-    note: "Ergänzung BGE 151 IV 357 (Strafzumessung beim Ersttäterprivileg nach Art. 90 Abs. 3ter SVG, Pflicht zur Anwendung des erweiterten Strafrahmens ohne Anspruch auf Geldstrafe) und BGer 6B_414/2026 vom 16. November 2026 (5er-Besetzung; Bestätigung von 10 Monaten Freiheitsstrafe im Anschluss an BGE 151 IV 357, Nichtanwendbarkeit von Art. 41 StGB). Belege für BGE 151 IV 357 via entscheidsuche und für BGer 6B_414/2026 anhand des französischen Originaltexts (bger.ch) geprüft."
+    note: "Ergänzung der vier Fünferbesetzung-Entscheide vom 13. November 2026 aus den «Kerenzerbergfällen» (BGer 6B_1017/2025, 6B_1019/2025, 6B_22/2026, 6B_23/2026) zu Beweis und Erkennbarkeit temporärer Geschwindigkeitsbegrenzungen sowie deren Folgen für Art. 90 Abs. 1, Abs. 2 und Abs. 3/4 lit. b SVG. Alle vier Urteile bei entscheidsuche nicht indexiert (total: 0, Rückfall-Link mcp.opencaselaw.ch); Kernaussagen und Pinpoints anhand der vollständigen Originaltexte von relevancy.bger.ch geprüft."
   - date: 2026-10-01
     by: "Glossagens Agent"
     model: "glm-5.2"
@@ -128,6 +128,48 @@ revisions:
   - Trotz knapper Schwellenwertüberschreitung (+53 km/h nach Art. 90 Abs. 4 lit. b SVG), jungen Alters und seitherigen Wohlverhaltens überschritt das Sachgericht sein weites Ermessen nach Art. 47 StGB nicht, indem es angesichts des nichtigen Beweggrunds (blosses Fahrvergnügen), der fehlenden Einsicht in die Gefährlichkeit des Verhaltens und der bloss relativen Kooperation (Bestreiten bis zur Konfrontation mit der Radaraufnahme in der erstinstanzlichen Verhandlung) auf ein schweres Verschulden und zehn Monate Freiheitsstrafe erkannte; die Berücksichtigung fehlender Reue/Einsicht verletzt *nemo tenetur* nicht (E. 1.2, E. 1.3.3, E. 1.3.5). Das Fehlen von Vorstrafen wirkt bei der Strafzumessung neutral (E. 1.1.2, E. 1.3.5).
 - **Einschlägig für**: Abs. 3ter (Strafzumessung nach Art. 47 StGB; Abgrenzung zu Art. 41 StGB und Art. 34 Abs. 1 StGB; Freiheitsstrafe unter einem Jahr)
 - **Link**: [BGer 6B_414/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_414_2026)
+
+### BGer 6B_1017/2025 vom 13. November 2026 (5er-Besetzung)
+- **Abteilung**: I. strafrechtliche Abteilung, 5er-Besetzung
+- **Thema**: Art. 90 Abs. 2 vs. Abs. 1 SVG; Beweis einer temporären Tempo-50-Signalisation durch Radarfotos und vor-/nachgängige Aufnahmen («Kerenzerbergfälle»)
+- **Sachverhalt**: Am Ostersonntag, 4. April 2021, wurde A. auf der Kerenzerbergstrasse oberhalb von Mollis talwärts auf einer rund 200 m langen Geraden nach einer 180-Grad-Linkskurve mit netto 94 km/h gemessen. Wegen einer Baupiste zur abseitigen Baustelle «Reservoir Paradisli» war die Höchstgeschwindigkeit dort vorübergehend von 80 auf 50 km/h herabgesetzt. Nach einem ersten Rückweisungsentscheid des Bundesgerichts (`6B_13-16/2024`) verurteilte das Kantonsgericht Glarus A. wegen Überschreitens um 44 km/h zu einer bedingten Geldstrafe und Busse; am 19. November 2025 stellte das Obergericht Glarus das ordentliche Verfahren jedoch ein und verurteilte A. nur wegen einfacher Verkehrsregelverletzung (Art. 90 Abs. 1 SVG; Ordnungsbusse Fr. 160.– für +14 km/h über 80 km/h), weil der Standort der 50er-Tafel über Ostern nicht zuverlässig feststellbar sei und ein Polizeifoto nachgestellt worden sein könnte.
+- **Kernaussagen**:
+  - Die von der Polizei eingereichte Aufnahme stammte nicht aus einer Nachstellung nach Ostern, sondern aus einer Unfallaufnahme vom 4. Oktober 2020 und zeigte denselben Standort und dieselbe Ausrichtung wie Aufnahmen eines anderen Lenkers vom 7.–12. April 2021 (E. 2.4.1).
+  - Auf dem Radarfoto vom Messtag selbst ist aus Blickrichtung Norden am rechten Fahrbahnrand im Scheitelpunkt der Haarnadelkurve die Rückseite des Signalträgers («Ende der Höchstgeschwindigkeit» für den Gegenverkehr, Art. 22 Abs. 1 SSV) erkennbar; das Signal war am Kontrolltag somit weder abgedeckt noch abmontiert (E. 2.4.2).
+  - Zusammen mit den übrigen Aufnahmen sind Bestand, Standort und deutliche Erkennbarkeit der temporären 50-km/h-Signalisation zweifelsfrei erstellt; die gegenteilige Beweiswürdigung des Obergerichts ist willkürlich (E. 2.5). Gutheissung der staatsanwaltschaftlichen Beschwerde und Rückweisung (E. 3).
+- **Einschlägig für**: Abs. 2 vs. Abs. 1 (Beweis temporärer Tempolimiten; Signalträger auf Radarfoto; Art. 9 VSKV-ASTRA)
+- **Link**: [BGer 6B_1017/2025](https://mcp.opencaselaw.ch/entscheid/bger_6B_1017_2025)
+
+### BGer 6B_1019/2025 vom 13. November 2026 (5er-Besetzung)
+- **Abteilung**: I. strafrechtliche Abteilung, 5er-Besetzung
+- **Thema**: Art. 90 Abs. 3 und Abs. 4 lit. b SVG vs. Abs. 1 SVG; Bindungswirkung bundesgerichtlicher Rückweisungsentscheide; Beweis temporärer Tempo-50-Signalisation («Kerenzerbergfälle»)
+- **Sachverhalt**: Am Karfreitag, 2. April 2021, wurde A. auf derselben talwärts führenden Messstrecke der Kerenzerbergstrasse bei vorübergehend signalisierten 50 km/h mit netto 103 km/h (+53 km/h) gemessen. Das Kantonsgericht Glarus verurteilte ihn am 27. April 2022 wegen qualifiziert grober Verkehrsregelverletzung nach Art. 90 Abs. 3 und Abs. 4 lit. b SVG zu 14 Monaten bedingter Freiheitsstrafe und Fr. 3'000.– Busse. Das Obergericht Glarus verurteilte A. am 21. November 2023 nur nach Art. 90 Abs. 1 SVG (Busse Fr. 400.– bei Tempo 80), was das Bundesgericht am 21. Mai 2024 aufhob (`6B_14/2024`). Im zweiten Berufungsurteil vom 19. November 2025 erkannte das Obergericht erneut nur auf Art. 90 Abs. 1 SVG (Fr. 400.–), weil das Vorhandensein der 50er-Tafel über Ostern nicht erstellt sei.
+- **Kernaussagen**:
+  - Mit der erneuten Beweiswürdigung zum Vorhandensein und Standort der 50-km/h-Tafel missachtete das Obergericht die materielle Bindungswirkung des Rückweisungsentscheids `6B_14/2024`, ohne dass zulässige Revisionsnoven nach Art. 410 Abs. 1 StPO vorlagen (E. 3.2–3.4).
+  - Unabhängig davon ist die vorinstanzliche Verneinung der Signalisation willkürlich, da Unfallaufnahme (4. Oktober 2020), private Fotos (7.–12. April 2021) und das Radarfoto vom 2. April 2021 (Rückseite des Signalträgers «Ende der Höchstgeschwindigkeit») Bestand und Erkennbarkeit der Tempo-50-Tafel eindeutig belegen (E. 4.2–4.3). Aufhebung und Rückweisung (E. 5).
+- **Einschlägig für**: Abs. 3 und Abs. 4 lit. b vs. Abs. 1 (temporäre Tempo-50-Strecke ausserorts; Beweis durch Radarfotos; Bindungswirkung nach Rückweisung)
+- **Link**: [BGer 6B_1019/2025](https://mcp.opencaselaw.ch/entscheid/bger_6B_1019_2025)
+
+### BGer 6B_22/2026 vom 13. November 2026 (5er-Besetzung)
+- **Abteilung**: I. strafrechtliche Abteilung, 5er-Besetzung
+- **Thema**: Art. 90 Abs. 1 vs. Abs. 2 SVG; Grenze der Signalverbindlichkeit nach Art. 27 Abs. 1 SVG und Art. 103 Abs. 1–2 SSV bei fehlender Erkennbarkeit am Ende einer Haltebucht («Kerenzerbergfälle»)
+- **Sachverhalt**: Am 2. und 4. April 2021 wurde Motorradlenker A. auf der Kerenzerbergstrasse bergwärts Richtung Filzbach mit netto 98 km/h und 90 km/h gemessen. Die temporäre 50er-Tafel war dort gemäss Polizeiangaben am Ende einer Haltebucht ohne Halte- oder Parkverbot aufgestellt; Fotos vom 2. oder 4. April 2021 fehlten (aktenkundig war einzig ein Foto vom 6. April 2021). Kantons- und Obergericht Glarus verurteilten A. lediglich wegen mehrfacher einfacher Verkehrsregelverletzung nach Art. 90 Abs. 1 SVG zu einer Ordnungsbusse von Fr. 340.– (Fr. 240.– für +18 km/h und Fr. 100.– für +10 km/h über 80 km/h).
+- **Kernaussagen**:
+  - Signale verpflichten Fahrzeuglenker nach Art. 27 Abs. 1 SVG und Art. 103 Abs. 1–2 SSV nur, wenn sie so aufgestellt sind, dass sie von einem vernünftigerweise aufmerksamen Lenker leicht und rechtzeitig erkannt werden können (E. 2.3.2).
+  - Mangels Bildmaterial von den Messtagen und angesichts der anhand von Augenscheinfotos belegten Möglichkeit, dass in der unbeschränkten Haltebucht abgestellte grossräumige Fahrzeuge (z.B. Wohnmobile, Lastwagen oder Anhänger) die 50er-Tafel verdeckten — während die Fahrbahn selbst hindernisfrei war —, ist die Anwendung von *in dubio pro reo* zugunsten der 80-km/h-Grundgeschwindigkeit nicht willkürlich (E. 2.2, E. 2.4–2.5).
+  - Die Streckenvertrautheit des Lenkers ändert an der fehlenden Erstelltheit der Erkennbarkeit nichts (E. 2.4). Abweisung der staatsanwaltschaftlichen Beschwerde, soweit darauf einzutreten ist (E. 3).
+- **Einschlägig für**: Abs. 1 vs. Abs. 2 (Signalverbindlichkeit; Erkennbarkeit und Verdeckung an Haltebucht; *in dubio pro reo*)
+- **Link**: [BGer 6B_22/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_22_2026)
+
+### BGer 6B_23/2026 vom 13. November 2026 (5er-Besetzung)
+- **Abteilung**: I. strafrechtliche Abteilung, 5er-Besetzung
+- **Thema**: Art. 90 Abs. 1 vs. Abs. 2 SVG; *in dubio pro reo* bei fehlender Bilddokumentation vom Messtag und Verdeckungsmöglichkeit an Haltebucht trotz Streckenkenntnis («Kerenzerbergfälle»)
+- **Sachverhalt**: Am Pfingstsonntag, 23. Mai 2021, wurde Automobilist A. auf der Kerenzerbergstrasse bergwärts Richtung Filzbach mit netto 81 km/h gemessen und überfuhr zugleich die Sicherheitslinie. Kantons- und Obergericht Glarus verneinten eine nachgewiesene Erkennbarkeit der temporären 50-km/h-Tafel am Ende der Haltebucht (kein Foto vom 23. Mai 2021; Amtsblattpublikation nannte «Bauende ca. Herbst 2020») und verurteilten ihn nur nach Art. 90 Abs. 1 SVG (Fr. 40.– für +1 km/h über 80 km/h nebst Fr. 200.– für das Überfahren der Sicherheitslinie nach Art. 34 Abs. 2 SVG und Art. 73 Abs. 6 lit. a SSV, asperiert auf Fr. 230.–).
+- **Kernaussagen**:
+  - Bestätigt die Grenze der Signalverbindlichkeit (Art. 27 Abs. 1 SVG, Art. 103 Abs. 1–2 SSV): Signale binden nur bei leichter und rechtzeitiger Erkennbarkeit (E. 2.3.2).
+  - Ohne Bildmaterial vom Messtag und bei konkreter Verdeckungsmöglichkeit der am Ende einer unbeschränkten Haltebucht stehenden Tafel durch abgestellte Grossfahrzeuge ist es unter Willkürgesichtspunkten vertretbar, *in dubio pro reo* eine hinreichend erkennbare 50-km/h-Signalisation zu verneinen und auf die allgemeine Ausserorts-Höchstgeschwindigkeit von 80 km/h abzustellen — selbst wenn der Lenker die Strecke regelmässig befuhr (E. 2.2, E. 2.4–2.5). Abweisung der Beschwerde der Staatsanwaltschaft, soweit darauf einzutreten ist (E. 3).
+- **Einschlägig für**: Abs. 1 vs. Abs. 2 (Erkennbarkeit temporärer Signale; *in dubio pro reo*; Streckenvertrautheit)
+- **Link**: [BGer 6B_23/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_23_2026)
 
 ### BGer 6B_966/2025 vom 8. Juni 2026 (5er-Besetzung, zur Publikation vorgesehen)
 - **Abteilung**: I. strafrechtliche Abteilung, 5er-Besetzung
@@ -296,4 +338,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-10*
+*Letzte Aktualisierung: 2026-12-14*

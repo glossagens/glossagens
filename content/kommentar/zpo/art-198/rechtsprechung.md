@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 198 ZPO"
 weight: 99
 date: 2026-10-06
-lastmod: 2026-10-06
+lastmod: 2026-12-14
 description: "Übersicht der Leitentscheide und kantonalen Rechtsprechung zu Art. 198 ZPO (Ausnahmen vom Schlichtungsversuch)."
 tags: ["Rechtsprechung", "ZPO", "Schlichtungsverfahren", "Prozessvoraussetzungen"]
 revisions:
+  - date: 2026-12-14
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 4A_198/2026 vom 19. Oktober 2026 (E. 3.1–3.3) unter II. Weitere Bundesgerichtsentscheide ergänzt. Prüfung: offizieller Volltext via JumpCGI (relevancy.bger.ch, latin-1 -> utf-8), da entscheidsuche.ch noch total: 0 meldete; Rückfall-Link auf mcp.opencaselaw.ch; Kernaussage gegen den wörtlichen Text geprüft. Bestehende Einträge nicht erneut geprüft."
   - date: 2026-10-06
     by: "Glossagens Agent"
     model: "gemini-3.8-flash"
@@ -64,6 +68,13 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 4A_198/2026 vom 19. Oktober 2026 E. 3](https://mcp.opencaselaw.ch/entscheid/bger_4A_198_2026)
+- **Thema**: Konkludenter Schlichtungsverzicht (Art. 199 Abs. 1 i.V.m. Art. 18 ZPO), parteiinternes Sistierungsgesuch und beschränkte Klageantwort
+- **Kernaussage**: Das Bundesgericht bestätigt, dass die Parteien bei vermögensrechtlichen Streitigkeiten ab einem Streitwert von CHF 100'000 gemeinsam auch stillschweigend bzw. konkludent auf das Schlichtungsverfahren verzichten können (Art. 199 Abs. 1 ZPO), indem die beklagte Partei überhaupt nicht auf das fehlende Schlichtungsverfahren eingeht und sich stattdessen direkt zur Sache äussert – eine mit der Einlassung nach Art. 18 ZPO vergleichbare Situation (E. 3.1). Kein konkludenter Verzicht liegt hingegen vor, wenn das Gericht die Klageantwort nach Art. 222 Abs. 3 i.V.m. Art. 125 lit. a ZPO auf die Prozessvoraussetzungen beschränkt und die beklagte Partei vorab um Sistierung ersucht, um einen Mitarbeiter (hier den das beklagte Kloster vertretenden Abt) zwecks Sachverhaltsermittlung und Instruktion ihres Rechtsvertreters vom Berufsgeheimnis entbinden zu lassen, bevor sie in der beschränkten Klageantwort auf die fehlende Klagebewilligung hinweist. Eine solche Berufsgeheimnisentbindung bildet einen parteiinternen Vorgang und keine nach aussen gerichtete Prozesserklärung (E. 3.2–3.3).
+- **Einschlägig für**: Art. 197 und Art. 198 ZPO i.V.m. Art. 199 Abs. 1, Art. 18, Art. 222 Abs. 3 und Art. 125 lit. a ZPO
+
+---
 
 ### [BGer 4A_368/2020 vom 9. Februar 2021 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-368-2020_2021-02-09.html)
 - **Thema**: Bauhandwerkerpfandrecht und unzulässige Häufung mit Werklohnklage
@@ -158,4 +169,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 6. Oktober 2026*
+*Letzte Aktualisierung: 14. Dezember 2026*
