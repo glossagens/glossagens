@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 117 StGB"
 weight: 99
 date: 2026-08-30
-lastmod: 2026-12-10
-description: "Übersicht der Rechtsprechung zu Art. 117 StGB — Fahrlässige Tötung: ärztliche Sorgfaltspflicht, Eventualvorsatz-Abgrenzung, Selbstgefährdung, Bergwanderung, Vertrauensgrundsatz, Unterbrechung des Kausalzusammenhangs."
-tags: ["Rechtsprechung", "StGB", "Fahrlässige Tötung", "Sorgfaltspflicht", "Eventualvorsatz", "Selbstgefährdung", "Arztstrafrecht", "Besonderer Teil"]
+lastmod: 2026-12-15
+description: "Übersicht der Rechtsprechung zu Art. 117 StGB — Fahrlässige Tötung: ärztliche Sorgfaltspflicht, Sorgfaltspflichten bei risikoreichen Sportarten, Eventualvorsatz-Abgrenzung, Selbstgefährdung, Bergwanderung, Vertrauensgrundsatz, Unterbrechung des Kausalzusammenhangs."
+tags: ["Rechtsprechung", "StGB", "Fahrlässige Tötung", "Sorgfaltspflicht", "Eventualvorsatz", "Selbstgefährdung", "Arztstrafrecht", "Sportstrafrecht", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 6B_71/2026 vom 26. November 2026 (Ausbildungstauchgang im Thunersee: Sorgfaltspflichten bei risikoreichen Sportarten, Ex-ante-Perspektive statt Rückschaufehler, Verbandsregeln vs. gutachterliche Empfehlungen, Freispruch); Sachverhalt und Kernaussage am offiziellen Urteilstext (relevancy.bger.ch; entscheidsuche.ch total: 0, Rückfall-Link mcp.opencaselaw.ch) anhand E. 2.1, 3.3.1, 4.2, 4.3.1–4.3.4, 5 geprüft."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -66,6 +70,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### [BGer 6B_71/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_71_2026) E. 4.2, 4.3.1–4.3.4 — Sorgfaltspflichten bei risikoreichen Sportarten (Ausbildungstauchgang); Ex-ante-Perspektive und Verbandsregeln vs. gutachterliche Empfehlungen
+
+- **Sachverhalt**: Am 23. September 2018 führte der Beschwerdeführer (ein «IDC Staff Instructor») im Thunersee mit drei Kursteilnehmenden einen Ausbildungstauchgang auf 35–40 m Tiefe zum «Specialty Deep Diver Instructor» durch und bildete mit D.B.________ — einem drei Monate zuvor brevetierten «PADI Open Water Scuba Instructor» — ein «Buddy-Team». D.B.________ erfüllte die PADI-Zulassungsbedingungen, wies gemäss Logbuch bei 156 Tauchgängen aber erst sieben Tieftauchgänge unterhalb von 30 m auf (davon zwei im Kaltwasser und einen im Trockentauchanzug vor eineinhalb Jahren; Maximaltiefe 33,2 m), wonach sich der Beschwerdeführer nicht ausdrücklich erkundigt hatte (E. 2.1.2, E. 4.3.1). Auf der Zieltiefe von 38 m gab D.B.________ ohne nähere Präzisierung das Zeichen «etwas stimmt nicht»; der Beschwerdeführer vermutete eine Inertgasnarkose und leitete umgehend den gemeinsamen, kontrollierten Aufstieg ein (E. 2.1.5). Auf ca. 30 m wiederholte D.B.________ auf Nachfrage völlig ruhig dasselbe Zeichen (E. 2.1.6). Am Übergang von der Steilwand zu einem Schlickhang bei 4–5 m Sichtweite orientierte sich der Beschwerdeführer mit dem Kompass, spürte einen Schlag an der Schulter, sah D.B.________ ca. 2 m über sich mit der Hand am Inflator — was er als Tarierung deutete — und blickte nochmals kurz auf den Kompass (E. 2.1.6). D.B.________ betätigte den Inflator während 2–5 Sekunden, schoss infolge der Inertgasnarkose unkontrolliert auf 6 m (bzw. 4,92 m) hinauf, verlor das Bewusstsein und verstarb nach erneutem Absinken an einem Lungenriss (E. 2.1.6–2.1.8). Regionalgericht Oberland und Obergericht des Kantons Bern sprachen den Beschwerdeführer der fahrlässigen Tötung schuldig.
+- **Kernaussage**: Das Bundesgericht (Fünferbesetzung) hiess die Beschwerde gut und sprach den Beschwerdeführer frei (E. 4.3.4, E. 5). Zwar begründet die Rolle als Instruktor und Tauch-Buddy eine Garantenstellung aus Vertrag und freiwilliger Gefahrengemeinschaft (Art. 11 Abs. 2 lit. b und c StGB; E. 4.2), und ein Sport- bzw. Tauchlehrer muss sich vorab über die individuellen Fähigkeiten seiner Schüler informieren — selbst wenn diese ihrerseits brevetierte Tauchlehrer sind und die eher tiefen Verbands-Zulassungsbedingungen (PADI-Standards) erfüllen (E. 4.3.1). Da jedoch die Vorinstanz eine hypothetische Kausalität dieser Unterlassung für den Tod im Ergebnis verneint hatte (E. 4.3.2), kam es auf das Verhalten während des Tauchgangs an. Fehlen konkrete Verbandsanweisungen für den Verdacht auf eine Inertgasnarkose, richtet sich die Sorgfalt nach den konkreten Umständen und persönlichen Verhältnissen (E. 3.3.1, E. 4.3.3.1). Die Sorgfaltspflichtverletzung ist eine Rechtsfrage des Gerichts (E. 4.3.3.4): Dass Gutachter rückblickend ein anderes Vorgehen als «besser» oder «zu empfehlen» bezeichnen, macht ein ex ante vertretbares Verhalten nicht pflichtwidrig (E. 4.3.3.4, E. 4.3.3.6). Ohne äusserlich erkennbare Warnsignale (Handlungsunfähigkeit, abnormale Reaktion oder Panik) besteht keine Pflicht, den Partner während eines geordneten Aufstiegs manuell zu sichern oder ununterbrochen im Blick zu behalten, um eine von aussen nicht wahrnehmbare Stressreaktion oder eine Fehlbedienung des auch zur Tarierung dienenden Inflators zu verhindern; auch die kurze Kompasspeilung bei schwierigen Sichtverhältnissen war zwischen zwei suboptimalen Optionen nicht sorgfaltspflichtwidrig (E. 4.3.3.4–4.3.3.6).
+- **Einschlägig für**: Art. 117, Art. 11 Abs. 2 lit. b und c, Art. 12 Abs. 3 StGB (Sorgfaltspflicht bei risikoreichen Sportarten, Ex-ante-Perspektive, Verbandsregeln/PADI-Standards, Abklärungspflicht gegenüber qualifizierten Teilnehmenden, Rechtsfrage vs. Gutachten).
+
+---
 
 ### [BGer 7B_854/2025 vom 28. Juli 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-854-2025_2026-07-28.html) — Ärztliche Sorgfalt und Ex-ante-Betrachtung
 

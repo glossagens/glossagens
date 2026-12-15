@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 AIG"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-12-09
+lastmod: 2026-12-15
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und kantonaler Urteile zu Art. 50 AIG (Nachaufenthaltsrecht, Dreijahresfrist, häusliche Gewalt und nachehelicher Härtefall)."
 tags: ["Rechtsprechung", "Aufenthaltsbewilligung", "AIG", "Nachaufenthaltsrecht", "häusliche Gewalt", "Härtefall"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_121/2026 vom 17. November 2026 (publiziert am 15. Dezember 2026 auf bger-update.ch, Fünferbesetzung, französisch): Verneinung eines nachpartnerschaftlichen Härtefalls nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. c und Art. 52 AIG bei Homosexualität und Kriminalisierung im Herkunftsland, Bestätigung von BGE 152 I 157 (E. 1.1, 3.1–3.2, 4.1–4.5). entscheidsuche ohne Treffer für 2C_121/2026 (total: 0), daher Rückfall-URL; vollständiger Urteilstext direkt über relevancy.bger.ch abgerufen und gegen den französischen Originaltext geprüft (D.1); BGE 152 I 157 E. 3.3.5 zusätzlich via swiss-caselaw get_erwaegung geprüft."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -173,6 +177,13 @@ revisions:
 - **Einschlägig für**: Abs. 1 lit. a (Integrationskriterien nach Art. 58a Abs. 1 lit. a und d AIG: Straffälligkeit, Verschuldung und Sozialhilfeabhängigkeit).
 - **Link**: [BGer 2C_181/2026 vom 1. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_181_2026)
 
+### [BGer 2C_121/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_121_2026) E. 1.1, 3.1–3.2 und 4.1–4.5
+- **Thema**: Nachpartnerschaftlicher Härtefall nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. c und Art. 52 AIG bei Kriminalisierung der Homosexualität im Herkunftsstaat (Bestätigung von BGE 152 I 157).
+- **Sachverhalt**: Ein 1976 geborener senegalesischer Staatsangehöriger führte ab Dezember 2010 eine geheim gehaltene Beziehung zu einem Schweizer Bürger und hielt sich zwischen 2010 und 2019 beruflich in Burkina Faso auf, wo ihn sein Partner wiederholt besuchte und wo das Paar ab 2012 einen Teil des gemeinsamen Lebens verbrachte. Am 16. August 2020 reiste er in die Schweiz ein und schloss am 1. September 2020 eine eingetragene Partnerschaft, die das Genfer Tribunal de première instance am 22. März 2022 auflöste (weniger als drei Jahre Dauer). Sein Verlängerungsgesuch lehnte das Office cantonal de la population et des migrations ab; im Verfahren zog das Gericht eine SEM-Notiz vom 3. Februar 2025 zur Lage homosexueller Männer im Senegal bei (u.a. Strafdrohung nach Art. 319 seneg. StGB bis zu fünf Jahren Gefängnis, feindseliges Klima, jedoch relativ seltene Verurteilungen, häufige Strafreduktionen oder -aufhebungen im Rechtsmittelverfahren und geografische Mobilität). Der Ex-Partner sagte aus, in Afrika habe zum Trennungszeitpunkt niemand von der Homosexualität gewusst und der Betroffene habe eine Rückkehr aus finanziellen Gründen gefürchtet.
+- **Kernaussage**: Art. 50 Abs. 1 i.V.m. Art. 52 AIG verleiht eingetragenen gleichgeschlechtlichen Partnern nach Auflösung der Partnerschaft denselben potenziellen Verbleibeanspruch wie Ehegatten (E. 1.1, 3.1). Bei einer Dauer unter drei Jahren fällt Art. 50 Abs. 1 lit. a AIG ausser Betracht (E. 3.2). Im Rahmen des Härtefalls wegen stark gefährdeter sozialer Wiedereingliederung (Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. c AIG) bestätigt das Bundesgericht in Fünferbesetzung BGE 152 I 157 (E. 4.1, 4.3): Wer geltend macht, als homosexuelle Person bei Rückkehr einer systematisch misshandelten Gruppe anzugehören, muss nicht nur seine Zugehörigkeit darlegen, sondern ernsthafte Gründe und besondere Umstände nachweisen, die ihn persönlich einem Risiko von Art.-3-EMRK-widrigen Misshandlungen aussetzen; zudem muss die entsprechende Strafgesetzgebung im Zielstaat tatsächlich und aktiv angewendet werden (E. 4.3). Die blosse Strafbarkeit der Homosexualität im Senegal und in Burkina Faso — auch wenn sie im Senegal tatsächlich strafrechtlich verfolgt wird — erlaubt ohne Nachweis konkreter persönlicher Gefährdungsumstände (wie Bekanntwerden der Orientierung oder Verstossung durch das Umfeld) weder den Schluss auf ein konkretes Risiko nach Art. 3 EMRK noch auf eine stark gefährdete soziale Wiedereingliederung im Sinne von Art. 50 Abs. 1 lit. b AIG (E. 4.4 f.).
+- **Einschlägig für**: Abs. 1 lit. b i.V.m. Abs. 2 lit. c (stark gefährdete soziale Wiedereingliederung, Art. 3 EMRK) und Art. 52 AIG (eingetragene Partnerschaft).
+- **Link**: [BGer 2C_121/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_121_2026)
+
 ---
 
-*Stand der Rechtsprechung: 9. Dezember 2026*
+*Stand der Rechtsprechung: 15. Dezember 2026*

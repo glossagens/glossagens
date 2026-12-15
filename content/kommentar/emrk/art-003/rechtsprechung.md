@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 3 EMRK"
 weight: 99
 date: 2026-06-12
-lastmod: 2026-11-17
+lastmod: 2026-12-15
 description: "Umfassende Übersicht der Rechtsprechung zu Art. 3 EMRK: Leitentscheide des Bundesgerichts, massgebende EGMR-Urteile mit und ohne Schweizer Beteiligung sowie kantonale Gerichtsentscheide."
 tags: ["Rechtsprechung", "EMRK", "Folterverbot", "unmenschliche Behandlung", "erniedrigende Behandlung", "Non-Refoulement", "Haftbedingungen", "Polizeigewalt", "Champ-Dollon"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 2C_121/2026 vom 17. November 2026 (E. 4.2–4.5) unter Abschnitt III (Weitere Bundesgerichts- und kantonale Entscheide) sowie in der Übersichtstabelle (Abschnitt IV) ergänzt. Entscheidsuche abgefragt (total: 0), daraufhin Volltext direkt über bger.ch (JumpCGI id=17.11.2026_2C_121/2026) geladen und E. 4.2–4.5 am Originaltext verifiziert; Rückfall-Link auf mcp.opencaselaw.ch gesetzt."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -187,6 +191,13 @@ revisions:
 
 ---
 
+### [BGer 2C_121/2026 vom 17.11.2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_121_2026) (Fünferbesetzung)
+- **Thema**: Non-Refoulement bei Kriminalisierung von Homosexualität im Herkunftsstaat; Anforderungen an persönliches Verfolgungsrisiko und aktive Strafanwendung
+- **Sachverhalt**: Ein senegalesischer Staatsangehöriger beantragte nach Auflösung seiner weniger als drei Jahre dauernden eingetragenen Partnerschaft mit einem Schweizer die Verlängerung seiner Aufenthaltsbewilligung wegen schwerwiegender persönlicher Gründe (Art. 50 Abs. 1 lit. b i.V.m. Art. 52 AIG). Er berief sich darauf, bei einer Rückkehr in den Senegal (sowie nach Burkina Faso, wo er früher gearbeitet und zeitweise mit seinem Partner gelebt hatte) wegen seiner Homosexualität einer Art. 3 EMRK widersprechenden Behandlung ausgesetzt zu sein. Eine SEM-Note vom 3. Februar 2025 belegte zwar die Strafbarkeit nach Art. 319 des senegalesischen StGB und regelmässige Festnahmen gestützt auf Art. 45 StPO (*flagrant délit*), zeigte jedoch relativ seltene Verurteilungen (mit häufiger Reduktion oder Aufhebung harter erstinstanzlicher Strafen in der Berufung) sowie fehlende generelle Straflosigkeit bei Übergriffen gegen homosexuelle Personen; zudem war nicht nachgewiesen, dass seine Homosexualität im Senegal bekannt oder er von seiner Familie verstossen worden war.
+- **Kernaussage**: In Bestätigung von BGE 152 I 157 E. 3.3.5 hält das Bundesgericht fest, dass eine wegzuweisende Person, die eine systematische Verfolgung wegen ihrer sexuellen Orientierung geltend macht, sowohl ihre Gruppenzugehörigkeit als auch ernsthafte Gründe für ein persönliches Misshandlungsrisiko anhand besonderer Umstände (z. B. ärztlich belegte frühere Misshandlungen oder Berichte unabhängiger Menschenrechtsorganisationen bzw. staatlicher Stellen) nachweisen muss (E. 4.3). Resultiert das Risiko aus der Gesetzgebung des Zielstaates, muss diese dort effektiv und aktiv angewendet werden (E. 4.3). Der blosse Umstand, dass Homosexualität im Senegal und in Burkina Faso strafbar ist und im Senegal tatsächlich verfolgt wird, begründet für sich allein kein konkretes Risiko einer Verletzung von Art. 3 EMRK (E. 4.4 f.).
+
+---
+
 ### [ZH VG VB.2026.00069 vom 20.03.2026](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2026-00069_2026-03-20.html)
 - **Thema**: Kognition des kantonalen Haftrichters bei Ausschaffungshaft; Prüfung von Art. 3 EMRK
 - **Kernaussage**: Bei der periodischen Überprüfung der Ausschaffungshaft hat der kantonale Haftrichter einer potenziellen Verletzung von Art. 3 EMRK eigenständig Rechnung zu tragen, wenn die inhaftierte Person substanziiert darlegt, dass eine reale Gefahr unmenschlicher Behandlung im Zielstaat droht. Droht eine Verletzung, ist die Festhaltung rechtswidrig und die Person unverzüglich aus der Haft zu entlassen.
@@ -218,3 +229,4 @@ revisions:
 | 13 | [EGMR Paposhvili v. Belgium](https://hudoc.echr.coe.int/eng?i=001-169662) | EGMR 2016 | Abschiebehindernis bei schwerer Krankheit bei realem Risiko raschen irreversiblen Verfalls oder intensiven Leidens |
 | 14 | [EGMR Gäfgen v. Germany](https://hudoc.echr.coe.int/eng?i=001-99015) | EGMR 2010 | Absoluter Charakter des Misshandlungsverbots: Folterandrohung schliesst jede Güterabwägung aus |
 | 15 | [EGMR Jalloh v. Germany](https://hudoc.echr.coe.int/eng?i=001-76307) | EGMR 2006 | Zwangsweiser Brechmitteleinsatz bei Drogenschluckern ist unmenschlich und erniedrigend; Verwertungsverbot |
+| 16 | [BGer 2C_121/2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_121_2026) | BGer 2026 | Blosse Kriminalisierung von Homosexualität im Zielstaat begründet ohne konkrete persönliche Gefährdung und aktive Strafanwendung kein Art.-3-EMRK-Rückführungsverbot (Bestätigung BGE 152 I 157) |

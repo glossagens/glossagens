@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 8 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-11-16
+lastmod: 2026-12-15
 description: "Übersicht der Leitentscheide und weiteren Judikate des Bundesgerichts zu Art. 8 BV: Rechtsgleichheit, Diskriminierungsverbot, Gleichstellung von Frau und Mann sowie Behindertengleichstellung."
-tags: ["Rechtsprechung", "BV", "Rechtsgleichheit", "Diskriminierungsverbot", "Lohngleichheit", "Gleichstellung", "Behindertengleichstellung"]
+tags: ["Rechtsprechung", "BV", "Rechtsgleichheit", "Diskriminierungsverbot", "Altersdiskriminierung", "Lohngleichheit", "Gleichstellung", "Behindertengleichstellung"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_595/2025 vom 5. Oktober 2026 (Fünferbesetzung) unter «II. Weitere Entscheide» (Altersgrenze von 12 Jahren nach Art. 62 Abs. 2 VZAE bei vorzeitiger Niederlassungsbewilligung nach Art. 34 Abs. 4 AIG unter Art. 8 Abs. 2 BV; prozessuale Abgrenzung zu Art. 8 Abs. 1 BV bei der subsidiären Verfassungsbeschwerde). Abfrage via search_by_case_number auf entscheidsuche.ch ergab total: 0; vollständiger Urteilstext direkt ab relevancy.bger.ch geladen, Sachverhalt, Pinpoints und Kernaussage gegen den Originaltext geprüft; Rückfall-Link auf mcp.opencaselaw.ch gesetzt."
   - date: 2026-11-16
     by: "Antigravity Subagent"
     model: "gemini-3.8-flash"
@@ -155,3 +159,11 @@ Die nachfolgende Übersicht dokumentiert die prägende Rechtsprechung des Bundes
 - **Thema**: Diskriminierungsverbot und Sonderschulzuweisung; Kindeswohl als qualifizierter Rechtfertigungsgrund (Art. 8 Abs. 2 BV i.V.m. BehiG).
 - **Sachverhalt**: Eltern eines Knaben mit schwerster cerebraler Lähmung forderten dessen Aufnahme in eine reguläre Einführungsklasse im Kanton Glarus statt der Zuweisung in eine Sonderschule.
 - **Kernaussage**: Art. 8 Abs. 2 BV schützt vor Stigmatisierung, verschafft jedoch keinen Anspruch auf Regelschulung um jeden Preis. Erfordert die Schwere der Behinderung eine gezielte sonderpädagogische Förderung, ist die Sonderschulung durch das Kindeswohl qualifiziert gerechtfertigt ([E. 6.1.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-130-I-352_2004.html#consideration_6.1.3)).
+
+---
+
+### 17. BGer 2C_595/2025 (2026) — Altersgrenze von 12 Jahren bei vorzeitiger Erteilung der Niederlassungsbewilligung
+- **Fundstelle**: [BGer 2C_595/2025 vom 5. Oktober 2026 E. 1.2–1.3](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025), [E. 4.3–4.4](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025), [E. 4.6–4.8](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025) (Fünferbesetzung)
+- **Thema**: Diskriminierungsverbot wegen des Alters (Art. 8 Abs. 2 BV); Besonderheit des Alters als atypischer Diskriminierungstatbestand; vorzeitige Erteilung der Niederlassungsbewilligung an unter 12-jährige Kinder (Art. 34 Abs. 4 AIG, Art. 62 Abs. 2 VZAE); Legitimation bei der subsidiären Verfassungsbeschwerde (Art. 115 lit. b BGG).
+- **Sachverhalt**: Ein 2017 in der Schweiz geborener kosovarischer Staatsangehöriger besuchte seit Sommer 2024 die Primarschule und besass seit dem 6. Oktober 2017 eine vom Vater abgeleitete Aufenthaltsbewilligung. Seine Eltern beantragten im September 2024 für ihn die vorzeitige Erteilung der Niederlassungsbewilligung nach Art. 34 Abs. 4 AIG. Das Migrationsamt, die Sicherheitsdirektion und das Verwaltungsgericht des Kantons Zürich wiesen das Gesuch ab, weil bei dem im Entscheidzeitpunkt achtjährigen Kind gemäss Art. 62 Abs. 2 VZAE sowie den Weisungen des Migrationsamts und des SEM nicht auf seine eigene, sondern auf die Integration der Eltern abzustellen sei und diese (namentlich wegen Schuldenwirtschaft und strafrechtlicher Verurteilungen) fehlte.
+- **Kernaussage**: Während gegen die Verweigerung einer Ermessensbewilligung nach Art. 34 Abs. 4 AIG keine Beschwerde in öffentlich-rechtlichen Angelegenheiten offensteht (Art. 83 lit. c Ziff. 2 BGG) und bei der subsidiären Verfassungsbeschwerde das rechtlich geschützte Interesse (Art. 115 lit. b BGG) für Rügen nach Art. 8 Abs. 1 BV fehlt, anerkennt das Bundesgericht ein solches Interesse für substanziierte Diskriminierungsrügen nach Art. 8 Abs. 2 BV ([E. 1.2.1–1.2.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025), [E. 1.3.2–1.3.4](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025)). Materiell bildet das Alter einen atypischen Diskriminierungstatbestand, bei dem die Rechtfertigungsgründe nicht über Art. 8 Abs. 1 BV hinausgehen und lediglich im Rahmen der Verhältnismässigkeit ein etwas strikterer Massstab gilt ([E. 4.4](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025)). Die in Art. 62 Abs. 2 VZAE und in den Weisungen verankerte Altersgrenze von 12 Jahren fügt sich in die Gesetzessystematik des AIG und BüG ein ([E. 4.6.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025)); das Abstellen auf die elterliche Integration bei jüngeren, personenbezogenen Kindern bezweckt keine Herabwürdigung, schützt Kinder (Art. 11 BV) vor übermässigen Integrationsanforderungen und verstösst weder direkt noch indirekt gegen Art. 8 Abs. 2 BV ([E. 4.6.3–4.8](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025)).

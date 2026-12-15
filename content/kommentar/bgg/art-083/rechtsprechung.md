@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 83 BGG — Ausnahmen von der Beschwerde"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-02
+lastmod: 2026-12-15
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 83 BGG: Leitentscheide des Bundesgerichts und weitere Urteile zu den Ausnahmebereichen — Grundsatz der Einheit des Verfahrens, Star-Praxis, Beschaffungen, öffentlich-rechtliche Arbeitsverhältnisse, Prüfungsentscheide, Asyl- (inkl. BGer 2C_395/2026) und Ausländerrecht."
 tags: ["Rechtsprechung", "BGG", "Beschwerdeunzulässigkeit", "Ausnahmekatalog", "Einheit des Verfahrens", "Star-Praxis", "Status S"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Neuaufnahme von BGer 2C_94/2026 vom 22. Oktober 2026 zu Art. 83 lit. k BGG (Rückforderung bereits zugesprochener Finanzhilfen) und BGer 2C_595/2025 vom 5. Oktober 2026 zu Art. 83 lit. c Ziff. 2 BGG (vorzeitige Niederlassungsbewilligung nach Art. 34 Abs. 4 AIG, Art. 8 Abs. 2 BV). Offizielle Volltexte direkt über relevancy.bger.ch geladen und Erwägungen geprüft; entscheidsuche ohne Treffer, Verlinkung im Rückfall auf mcp.opencaselaw.ch."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -64,6 +68,16 @@ Zurück zum Kommentar: [Art. 83 BGG — Ausnahmen von der Beschwerde](./)
 [BGer 2C_452/2026 vom 27. Oktober 2026, E. 1.1](https://mcp.opencaselaw.ch/entscheid/bger_2C_452_2026)
 * **Sachverhalt**: Eine Kandidatin focht das vom Waadtländer Bildungsdepartement bestätigte Nichtbestehen des Qualifikationsverfahrens für das EFZ als Fachfrau Gesundheit beim Kantonsgericht an. Während des hängigen Verfahrens wiederholte sie am 18. Juni 2026 die Prüfung, bestand diese und erhielt im Juli 2026 das EFZ. Das Kantonsgericht schrieb die Beschwerde daraufhin am 24. Juli 2026 als gegenstandslos geworden vom Register ab (*décision de radiation*).
 * **Kernaussage**: Art. 83 lit. t BGG schliesst die Beschwerde in öffentlich-rechtlichen Angelegenheiten nur aus, wenn der angefochtene Entscheid materiell die Bewertung geistiger oder körperlicher Fähigkeiten betrifft und diese Bewertung vor Bundesgericht streitig bleibt. Ein verfahrensrechtlicher Abschreibungsentscheid wegen Gegenstandslosigkeit kommt einem Nichteintretensentscheid aus prozessualen Gründen gleich und fällt nicht unter Art. 83 lit. t BGG, weshalb die Beschwerde in öffentlich-rechtlichen Angelegenheiten offensteht und die subsidiäre Verfassungsbeschwerde unzulässig ist (Art. 113 BGG *e contrario*; E. 1.1). In der Sache wies das Bundesgericht die Beschwerde ab, soweit darauf einzutreten war, da das aktuelle praktische Rechtsschutzinteresse (Art. 89 Abs. 1 lit. c BGG) mit dem nachträglichen Diplomerwerb dahingefallen war (E. 5.2.3).
+
+### Subventionen: Keine Anwendung von lit. k auf die Rückforderung bereits zugesprochener Finanzhilfen (lit. k)
+[BGer 2C_94/2026 vom 22. Oktober 2026, E. 1.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_94_2026)
+* **Sachverhalt**: Der Schweizerische Nationalfonds (SNF) hatte einer Autorin Publikationsbeiträge für mehrere Bücher zugesprochen (u.a. Fr. 25'000.-- und Fr. 15'000.--). Nach Feststellung mehrerer Plagiate widerrief der SNF die Beitragsverfügungen, ordnete die Rückzahlung der Beiträge an und schloss die Autorin für fünf Jahre von der weiteren Gesuchstellung aus. Das Bundesverwaltungsgericht bestätigte die Rückforderung für zwei Bücher sowie den Ausschluss.
+* **Kernaussage**: Die Ausschlussbestimmung von Art. 83 lit. k BGG (Subventionen, auf die kein Anspruch besteht) erfasst die erstmalige Gewährung von Subventionen, ist aber nicht anwendbar auf die Rückforderung von bereits zugesprochenen Finanzhilfen. Richtet sich die Beschwerde gegen die Rückforderung bereits zugesprochener SNF-Beiträge, steht die Beschwerde in öffentlich-rechtlichen Angelegenheiten unabhängig davon offen, ob auf diese Beiträge ein Anspruch besteht (E. 1.2).
+
+### Ausländerrecht: Vorzeitige Niederlassungsbewilligung und Berufung auf das Diskriminierungsverbot (lit. c Ziff. 2)
+[BGer 2C_595/2025 vom 5. Oktober 2026, E. 1.2.1–1.2.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025)
+* **Sachverhalt**: Ein 2017 in der Schweiz geborener kosovarischer Staatsangehöriger mit abgeleiteter Aufenthaltsbewilligung beantragte im Primarschulalter die vorzeitige Erteilung der Niederlassungsbewilligung nach Art. 34 Abs. 4 AIG. Das Migrationsamt, die Sicherheitsdirektion und das Verwaltungsgericht des Kantons Zürich wiesen das Gesuch ab; gestützt auf kantonale und SEM-Weisungen (vgl. Art. 62 Abs. 2 VZAE) prüften sie bei dem unter 12-jährigen Kind nicht dessen eigene, sondern die Integration der Eltern. Vor Bundesgericht rügte der Beschwerdeführer eine Altersdiskriminierung nach Art. 8 Abs. 2 BV.
+* **Kernaussage**: Fünferbesetzung: Art. 34 Abs. 4 AIG ist eine Kann-Bestimmung und begründet keinen Rechtsanspruch auf vorzeitige Erteilung der Niederlassungsbewilligung (E. 1.2.1). Auch die Berufung auf das Diskriminierungsverbot nach Art. 8 Abs. 2 BV verschafft keinen potenziellen Bewilligungsanspruch im Sinne von Art. 83 lit. c Ziff. 2 BGG, zumal die Behörde die Bewilligung in Ausübung ihres weiten Ermessens auch anhand anderer Kriterien verweigern könnte; auf die Beschwerde in öffentlich-rechtlichen Angelegenheiten ist daher nicht einzutreten (E. 1.2.2–1.2.3). Hingegen steht bei substanziierter Darlegung, die Vorinstanz habe sich entscheidend auf gesetzlich nicht vorgesehene und möglicherweise diskriminierende Kriterien gestützt, die subsidiäre Verfassungsbeschwerde zur Prüfung von Art. 8 Abs. 2 BV offen (Art. 115 lit. b BGG; E. 1.3.3–1.3.4; in der Sache abgewiesen, E. 4.6–4.8).
 
 ### Asylbereich: Schutzstatus S, Erstreckung auf Revisionsentscheide des BVGer und Ausschluss von Art. 94 BGG (lit. d Ziff. 1)
 [BGer 2C_395/2026 vom 10.09.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.09.2026_2C_395/2026)

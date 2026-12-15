@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 285 ZGB"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-08-20
+lastmod: 2026-12-15
 description: "Übersicht der Rechtsprechung zu Art. 285 ZGB – Kindesunterhalt, zweistufige Methode mit Überschussverteilung, Betreuungsunterhalt und Schulstufenmodell."
 tags: ["Rechtsprechung", "ZGB", "Kindesunterhalt", "Unterhalt", "Betreuungsunterhalt", "Schulstufenmodell"]
+revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_752/2025, 5A_788/2025 vom 12. November 2026 unter II. Weitere Entscheide ergänzt und Revisions-Block im Frontmatter eingeführt. Prüfweg: 5A_752/2025 auf entscheidsuche.ch nicht indexiert (total: 0), offiziellen Volltext ab bger.ch geladen und Erwägungen 3.3.1, 3.4, 4.1, 4.2.2, 4.3.1, 4.4, 5.2 sowie Dispositiv im Wortlaut geprüft (Rückfall-Link auf opencaselaw); 5A_280/2025 über entscheidsuche.ch im Volltext geprüft."
 ---
 
 # Rechtsprechung zu Art. 285 ZGB
@@ -42,6 +47,13 @@ tags: ["Rechtsprechung", "ZGB", "Kindesunterhalt", "Unterhalt", "Betreuungsunter
 ---
 
 ## II. Weitere Entscheide
+
+### **Selbstständigerwerbende (Abschreibungen), theoretisches Einkommen bei alternierender Obhut und 42-Einheiten-Modell**
+* **Fundstelle**: [BGer 5A_752/2025, 5A_788/2025 vom 12. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_752_2025) (E. 3.3.1, 3.4, 4.1, 4.2.2, 4.3.1, 4.4, 5.2)
+* **Sachverhalt:** In einem vorsorglichen Massnahmeverfahren unverheirateter Eltern betreffend den Unterhalt ihrer Zwillingskinder (ab Schulbeginn 2024/2025 in alternierender Obhut) kürzte das Kantonsgericht Freiburg nach einem ersten Rückweisungsurteil des Bundesgerichts die in der Erfolgsrechnung des selbstständigen Landwirts verbuchten Abschreibungen gestützt auf makroökonomische Agrarstatistiken pauschal um einen Viertel als ausserordentliche Abschreibungen und rechnete der Mutter unter Annahme eines Betreuungsanteils von 55 %/45 % ab Eintritt der Kinder in die obligatorische Schule ein theoretisches Erwerbseinkommen auf Basis eines 70 %-Pensums an. Beide Eltern erhoben Beschwerde in Zivilsachen; das Bundesgericht vereinigte die Verfahren, wies die Beschwerde der Mutter (5A_752/2025) ab, hiess jene des Vaters (5A_788/2025) gut und wies die Sache an die Vorinstanz zurück.
+* **Kernaussage:** Bei Selbstständigerwerbenden sind ausserordentliche Abschreibungen zum Gewinn aufzurechnen, ordentliche Abschreibungen über mehrere Jahre für notwendige und übliche Investitionen hingegen nicht; es ist willkürlich, gestützt auf statistische Durchschnittswerte abstrakt und ohne Würdigung der konkreten betrieblichen Verhältnisse einen Pauschalanteil als ausserordentliche Abschreibungen aufzurechnen (E. 3.3.1, 3.4). Zur Bestimmung der Betreuungsanteile bei alternierender Obhut wendet das Bundesgericht erstmals das im Grundsatzurteil [BGer 5A_280/2025 vom 26. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-280-2025_2026-10-26.html) (E. 5.4.4–5.4.6) vorgegebene 42-Einheiten-Modell («Vormittag / Nachmittag / Nacht» über zwei Wochen ohne Ferienzeit) an und lehnt eine stundenbasierte Berechnung als «scheingenau» ab; unter der uneingeschränkten Untersuchungsmaxime ist das Gericht zudem nicht an Parteizugeständnisse zur Betreuungsquote gebunden (E. 4.3.1). Die materielle Rüge gegen die kantonale Abgrenzung eines «theoretischen Einkommens» vom hypothetischen Einkommen blieb infolge Bindung an das erste Rückweisungsurteil ausserhalb des Streitgegenstands (E. 4.1, 4.2.2), während ein Festhalten am Schulstufenmodell bei drei schulpflichtigen Kindern ohne besondere Umstände nicht willkürlich ist (E. 4.4) und eine durch geänderte Unterhaltsbeiträge beeinflusste Prämienverbilligung nicht ausgeblendet werden darf (E. 5.2).
+
+---
 
 ### **Einkommensermittlung bei Selbstständigen und Einbezug von Elternzuwendungen**
 * **Fundstelle**: [BGer 5A_281/2026 vom 18. August 2026](https://bger-update.ch/zusammenfassung/33610/) E. 3 & 4

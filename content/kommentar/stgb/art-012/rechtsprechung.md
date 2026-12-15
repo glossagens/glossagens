@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 12 StGB"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-11-11
+lastmod: 2026-12-15
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 12 StGB — Vorsatz, Eventualvorsatz, Fahrlässigkeit, Sorgfaltsmassstab, Vertrauensgrundsatz, hypothetische Kausalität und Sachverhaltskasuistik."
 tags: ["Rechtsprechung", "StGB", "Vorsatz", "Fahrlässigkeit", "Eventualvorsatz", "Vertrauensgrundsatz", "Allgemeiner Teil", "Kasuistik"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_71/2026 vom 26. November 2026 (Fünferbesetzung, Freispruch beim tödlichen Tauchunfall im Thunersee: Sorgfaltsmassstab bei risikoreichen Sportarten, Ex-ante-Perspektive vs. Rückschaufehler, Rechtsfrage vs. bloss gutachterliche Optimierungsempfehlungen ohne Verbandsregelverstoss und erkennbare Warnsignale, vorgängige Abklärungspflicht ohne hypothetische Kausalität) in Abschnitt II eingefügt; Volltext direkt von relevancy.bger.ch bezogen (auf entscheidsuche.ch noch nicht indexiert, total: 0) und mit Rückfall-Link auf mcp.opencaselaw.ch verlinkt."
   - date: 2026-11-11
     by: "Antigravity (Commentary Editor)"
     model: "claude-opus-4-6"
@@ -138,6 +142,14 @@ revisions:
 
 ## II. Weitere Bundesgerichts- und kantonale Entscheide
 
+### [BGer 6B_71/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_71_2026) E. 3.3.1–3.3.2, 4.3.1–4.3.4 — Sorgfaltsmassstab bei risikoreichen Sportarten, Ex-ante-Perspektive und Unverbindlichkeit blosser gutachterlicher Empfehlungen (Tauchunfall im Thunersee)
+- **Thema**: Fahrlässige Tötung durch Unterlassen (Art. 117 i.V.m. Art. 11 und Art. 12 Abs. 3 StGB); Garantenstellung des Tauchinstruktors; PADI-Richtlinien; Ex-ante-Beurteilung vs. Rückschaufehler (*Hindsight Bias*); Abgrenzung von Rechtsfrage und gutachterlichen Optimierungsempfehlungen.
+- **Sachverhalt**: Bei einem Ausbildungstauchgang («Specialty Deep Diver Instructor») am 23. September 2018 im Thunersee bis auf 38 Meter Tiefe signalisierte der Kursteilnehmer (selbst seit rund drei Monaten als «Open Water Scuba Instructor» brevetiert mit geringer Kaltwasser-Tieftaucherfahrung, jedoch unter Erfüllung der formalen PADI-Zulassungsvoraussetzungen) ohne Präzisierung «etwas nicht in Ordnung». Der Instruktor vermutete eine Inertgasnarkose und leitete einen langsamen, kontrollierten Aufstieg ein. Auf rund 30 Metern Tiefe wiederholte der Schüler das Zeichen auf Nachfrage völlig ruhig. Weil dort die Steilwand in einen Schlickhang überging und bei 4–5 Metern Sichtweite die optische Referenz fehlte, orientierte sich der Instruktor mit dem Kompass. Als er einen Schlag an der Schulter spürte und den Schüler rund zwei Meter über sich mit der Hand am Inflator erblickte (wobei er eine Tarierungskorrektur annahm), blickte er für wenige Sekunden erneut auf den Kompass. Währenddessen betätigte der Schüler den Inflator 2–5 Sekunden lang aktiv, schoss innerhalb von 56 Sekunden von 30 auf 6 Meter empor und verstarb an einer Lungenüberdruckverletzung. Das Obergericht des Kantons Bern verurteilte den Instruktor wegen fahrlässiger Tötung.
+- **Kernaussage**: Das Bundesgericht hiess die Beschwerde in Fünferbesetzung gut und sprach den Instruktor frei. Zwar gehört es nach den PADI-Richtlinien und allgemein zu den elementaren Sorgfaltspflichten eines Sportlehrers, sich vorgängig über die konkreten Fähigkeiten und Erfahrungen der Schüler zu informieren — selbst wenn diese formale Zulassungsvoraussetzungen erfüllen und ihrerseits bereits Tauchlehrer sind (E. 4.3.1); mangels hypothetischen Kausalzusammenhangs war diese Unterlassung vorliegend jedoch nicht kausal für den Tod (E. 4.3.2). Für das Verhalten im Wasser bei Verdacht auf Inertgasnarkose und dem Zeichen «etwas nicht in Ordnung» fehlen konkrete Verbandsregeln (E. 4.3.3.1). Da der Schüler ruhig und ohne äusserliche Panik- oder Ausfallanzeichen aufstieg, bestand bei rund 30 Metern Tiefe und auch beim Erblicken der Hand am Inflator ex ante keine Eingriffspflicht; bei schlechter Sicht und drohendem Freiwasseraufstieg war auch das kurzzeitige Abwenden zur Kompasspeilung zwischen zwei suboptimalen Handlungsoptionen nicht sorgfaltspflichtwidrig (E. 4.3.3.4–4.3.3.6). Die Sorgfaltspflichtverletzung ist eine ausschliesslich vom Gericht zu entscheidende Rechtsfrage; dass die Gutachter rückblickend verstärkte Kommunikation und Körperkontakt als «besser» und «immer zu empfehlen» einstuften, begründet aus der massgeblichen Ex-ante-Perspektive keine strafrechtlich relevante Pflichtwidrigkeit (E. 4.3.3.4).
+- **Einschlägig für**: Art. 12 Abs. 3 StGB, Art. 117 StGB, Art. 11 Abs. 2 lit. b und c StGB.
+
+---
+
 ### [BGer 6B_102/2024 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_102_2024#e-1-4-2-4) E. 1.3.1.4, 1.4.2.4, 1.4.3 — Ausschluss des Vertrauensgrundsatzes bei Überwachungs- und Kontrollpflichten (Kranunfall auf Baustelle)
 - **Thema**: Fahrlässige schwere Körperverletzung durch Unterlassen; eigenständige Kontrollverantwortung des Kranführers nach Kranverordnung und VUV; Unanwendbarkeit des Vertrauensgrundsatzes gegenüber ungenügend instruierten Hilfspersonen eines Subunternehmens.
 - **Sachverhalt**: Ein ausgebildeter und zertifizierter Kranführer hievte auf einer Baustelle einen Flügelbock mit acht Fenstern (ca. 687 kg) zu einer Abladestelle auf grob planiertem, unebenem Grund, wo ein Mitarbeiter eines beigezogenen Subunternehmens (Drittfirma) als Einweiser bereitstand. Nachdem der Flügelbock kurz auf dem unebenen Boden abgesetzt worden war und zu kippen drohte, wiesen der Einweiser und ein Lehrling den Kranführer an, die Last nochmals anzuheben. Durch das Aufsetzen hatte sich mindestens eine Traggurte aus der Hakenvorrichtung gelöst; beim sofortigen Wiederanheben drehte und kippte der Flügelbock, und die herabrutschenden Fenster verursachten beim Einweiser eine Querschnittlähmung.
@@ -194,4 +206,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 11. November 2026*
+*Letzte Aktualisierung: 15. Dezember 2026*

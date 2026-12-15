@@ -1,7 +1,7 @@
 ---
 title: "Das System der strafrechtlichen Zurechnung"
 date: 2026-10-31
-lastmod: 2026-10-31
+lastmod: 2026-12-15
 description: "Der dreistufige Deliktsaufbau im schweizerischen Strafrecht: Tatbestandsmässigkeit, Rechtswidrigkeit und Schuldmässigkeit als Fundamente strafrechtlicher Zurechnung, Kausalitätslehre sowie Irrtumsdogmatik."
 tags: ["Strafrecht", "Deliktsaufbau", "Tatbestand", "Rechtswidrigkeit", "Schuld", "Zurechnung", "Kausalität", "Vorsatz", "Fahrlässigkeit", "Rechtfertigungsgrund", "Schuldfähigkeit", "Irrtumslehre"]
 typ: grundlage
@@ -20,8 +20,12 @@ normen:
   - { gesetz: stgb, art: art-019 }
   - { gesetz: stgb, art: art-021 }
   - { gesetz: stgb, art: art-022 }
-stichworte: ["dreistufiger Deliktsaufbau", "Tatbestandsmässigkeit", "Rechtswidrigkeit", "Schuldmässigkeit", "Schuldprinzip", "nulla poena sine culpa", "objektive Zurechnung", "adäquate Kausalität", "Pflichtwidrigkeitszusammenhang", "Garantenstellung", "Eventualvorsatz", "Rechtfertigungsgrund", "Notwehr", "Notstand", "Wahrung berechtigter Interessen", "Schuldfähigkeit", "Rechtsirrtum", "Sachverhaltsirrtum"]
+stichworte: ["dreistufiger Deliktsaufbau", "Tatbestandsmässigkeit", "Rechtswidrigkeit", "Schuldmässigkeit", "Schuldprinzip", "nulla poena sine culpa", "objektive Zurechnung", "adäquate Kausalität", "Pflichtwidrigkeitszusammenhang", "Sorgfaltspflicht", "Ex-ante-Perspektive", "Garantenstellung", "Eventualvorsatz", "Rechtfertigungsgrund", "Notwehr", "Notstand", "Wahrung berechtigter Interessen", "Schuldfähigkeit", "Rechtsirrtum", "Sachverhaltsirrtum"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Einarbeitung von BGer 6B_71/2026 vom 26. November 2026 (Fünferbesetzung, Freispruch beim tödlichen Ausbildungstauchgang im Thunersee: Verbandsstandards wie PADI und Gefahrensatz nach Art. 12 Abs. 3 StGB, Ex-ante-Sorgfaltsprüfung als Rechtsfrage ohne Hindsight Bias trotz gutachterlicher Optimierungsempfehlungen, Garantenstellung im Buddy-Team nach Art. 11 StGB und hypothetische Kausalität bei vorgängiger Abklärungspflicht) in die Abschnitte Zurechnungsausschluss, Unterlassungsdelikt, Praxishinweise und Leitentscheide; Verweise auf /kommentar/stgb/art-012/ und /kommentar/stgb/art-117/ ergänzt. Volltext über relevancy.bger.ch geprüft (entscheidsuche.ch total: 0, Rückfall-Link auf mcp.opencaselaw.ch); Stand der Gesetzgebung bei dieser punktuellen Entscheidnachführung nicht geprüft."
   - date: 2026-10-31
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -83,7 +87,7 @@ Die Unterscheidung zwischen Verbrechen und Vergehen richtet sich ausschliesslich
 
 {{< wortlaut gesetz="stgb" art="art-012" >}}
 
-Nach Art. 12 Abs. 1 StGB ist jedes Verbrechen und Vergehen grundsätzlich nur bei vorsätzlicher Begehung strafbar. Fahrlässiges Handeln zieht nur dann eine Strafe nach sich, wenn dies das Gesetz ausdrücklich anordnet (z. B. fahrlässige Tötung nach [Art. 117 StGB](/kommentar/stgb/art-117/) oder fahrlässige Körperverletzung nach [Art. 125 StGB](/kommentar/stgb/art-125/)).
+Nach [Art. 12 Abs. 1 StGB](/kommentar/stgb/art-012/) ist jedes Verbrechen und Vergehen grundsätzlich nur bei vorsätzlicher Begehung strafbar. Fahrlässiges Handeln zieht nur dann eine Strafe nach sich, wenn dies das Gesetz ausdrücklich anordnet (z. B. fahrlässige Tötung nach [Art. 117 StGB](/kommentar/stgb/art-117/) oder fahrlässige Körperverletzung nach [Art. 125 StGB](/kommentar/stgb/art-125/)).
 
 ### Art. 11 StGB: Begehung durch Unterlassung {#art-11-stgb}
 
@@ -158,15 +162,17 @@ Bei allen Erfolgsdelikten verlangt die objektive Zurechnung einen zweifachen Kau
 
 #### Zurechnungsausschluss und Pflichtwidrigkeitszusammenhang {#zurechnungsausschluss}
 
-Bei Fahrlässigkeitsdelikten genügt die Kausalität allein nicht. Hinzutreten muss der **Pflichtwidrigkeitszusammenhang**: Der Erfolg muss sich gerade als Realisierung desjenigen Risikos darstellen, zu dessen Vermeidung die verletzte Sorgfaltsnorm bestimmt war ([BGE 135 IV 56](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-56_2009.html#consideration_2.1) E. 2.1).
+Bei Fahrlässigkeitsdelikten genügt die Kausalität allein nicht; zunächst muss eine **Sorgfaltspflichtverletzung** ([Art. 12 Abs. 3 StGB](/kommentar/stgb/art-012/)) vorliegen. Fehlen besondere staatliche Schutznormen, können bei risikoreichen Aktivitäten wie dem Tauchsport allgemein anerkannte Verhaltensregeln privater oder halbprivater Vereinigungen (etwa Richtlinien des Tauchverbands PADI) sowie der allgemeine Gefahrensatz die gebotene Vorsicht konkretisieren; bei einem Ausbildungstauchgang zählt namentlich die vorgängige Abklärung der konkreten Fähigkeiten von Kursteilnehmenden zu den elementaren Pflichten eines Instruktors, selbst bei erfüllten formalen Zulassungsbedingungen ([BGer 6B_71/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_71_2026) E. 3.3.1, 4.3.1, 4.3.3.3). Ob eine Sorgfaltspflichtverletzung vorliegt, beurteilt das Gericht jedoch als reine **Rechtsfrage** strikt aus der **Ex-ante-Perspektive** ohne Rückschaufehler (*Hindsight Bias*): Fehlen klare Verbandsregeln für die konkrete Situation und sind äusserlich keine Warnsignale (wie Panik oder offensichtliche Handlungsunfähigkeit) erkennbar, begründen nachträgliche gutachterliche Optimierungsempfehlungen für sich allein keine strafbare Pflichtwidrigkeit, auch nicht bei der Wahl zwischen zwei suboptimalen Handlungsoptionen unter schwierigen Bedingungen (E. 4.3.3.4–4.3.3.6; eingehend [Art. 12](/kommentar/stgb/art-012/) und [Art. 117 StGB](/kommentar/stgb/art-117/)).
 
-Der Erfolg ist dem Täter nach der bundesgerichtlichen *Wahrscheinlichkeitstheorie* nur zuzurechnen, wenn er bei pflichtgemässem Alternativverhalten mit an Sicherheit grenzender Wahrscheinlichkeit vermieden worden wäre:
+Zur Sorgfaltspflichtverletzung hinzutreten muss der **Pflichtwidrigkeitszusammenhang**: Der Erfolg muss sich gerade als Realisierung desjenigen Risikos darstellen, zu dessen Vermeidung die verletzte Sorgfaltsnorm bestimmt war ([BGE 135 IV 56](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-56_2009.html#consideration_2.1) E. 2.1).
+
+Der Erfolg ist dem Täter nach der bundesgerichtlichen *Wahrscheinlichkeitstheorie* nur zuzurechnen, wenn er bei pflichtgemässem Alternativverhalten mit hoher Wahrscheinlichkeit vermieden worden wäre:
 
 > «Der tatbestandsmässige Erfolg ist dem sorgfaltswidrig handelnden Täter zurechenbar, wenn der Erfolg bei sorgfaltsgemässem Handeln mit hoher Wahrscheinlichkeit nicht eingetreten wäre»
 >
 > — [BGE 135 IV 56](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-56_2009.html#consideration_5.) E. 5.1
 
-Tritt ein völlig unvorhersehbares Dritt- oder Selbstverschulden hinzu, das als ganz aussergewöhnlich erscheint, kann der adäquate Zurechnungszusammenhang unterbrochen werden.
+Auch eine festgestellte Pflichtverletzung im Vorfeld — etwa die unterlassene vorgängige Abklärung der Tieftaucherfahrung eines Schülers — begründet daher keine Strafbarkeit nach [Art. 117 StGB](/kommentar/stgb/art-117/), wenn der tödliche Ausgang bei pflichtgemässer Information nicht mit hoher Wahrscheinlichkeit ausgeblieben wäre ([BGer 6B_71/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_71_2026) E. 3.3.2, 4.3.2). Tritt ein völlig unvorhersehbares Dritt- oder Selbstverschulden hinzu, das als ganz aussergewöhnlich erscheint, kann zudem der adäquate Zurechnungszusammenhang unterbrochen werden.
 
 #### Unechtes Unterlassungsdelikt (Art. 11 StGB) {#unterlassungsdelikt}
 
@@ -176,7 +182,7 @@ Wer durch Passivität einen tatbestandsmässigen Erfolg herbeiführt, haftet nac
 >
 > — [BGE 141 IV 249](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-249_2015.html#consideration_1.1) E. 1.1
 
-Das Gesetz statuiert Garantenstellungen namentlich aus Gesetz, Vertrag, freiwillig eingegangener Gefahrengemeinschaft oder Schaffung einer Gefahr (*Ingerenzprinzip*, Art. 11 Abs. 2 StGB). Anstelle der realen Kausalität tritt bei der Unterlassung die **hypothetische Kausalität**: Wäre der Erfolg bei Vornahme der gebotenen Handlung mit an Sicherheit grenzender Wahrscheinlichkeit entfallen?
+Das Gesetz statuiert Garantenstellungen namentlich aus Gesetz, Vertrag, freiwillig eingegangener Gefahrengemeinschaft oder Schaffung einer Gefahr (*Ingerenzprinzip*, Art. 11 Abs. 2 StGB); bei risikoreichen Sportarten trifft den Tauchinstruktor als Buddy eine Garantenstellung sowohl aus Vertrag als auch aus freiwillig eingegangener Gefahrengemeinschaft ([BGer 6B_71/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_71_2026) E. 4.2). Anstelle der realen Kausalität tritt bei der Unterlassung die **hypothetische Kausalität**: Der Erfolg muss bei Vornahme der gebotenen Handlung mit einem hohen Grad an Wahrscheinlichkeit ausgeblieben sein; eine blosse Möglichkeit der Erfolgsabwendung genügt nicht, wobei die Würdigung anhand konkreter Anhaltspunkte grundsätzlich Tatfrage bleibt ([BGer 6B_71/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_71_2026) E. 3.3.2, 4.3.2).
 
 #### Einverständnis als Tatbestandskorrektiv {#einverstaendnis}
 
@@ -418,7 +424,8 @@ Zugleich beweist das schweizerische System durch die funktionale Trennung von Un
 ## Praxishinweise {#praxishinweise}
 
 - **Prüfungsreihenfolge strikt einhalten**: In Plädoyers und Rechtsschriften niemals Argumente der Rechtfertigung (z. B. Notwehr) oder Entschuldigung (z. B. Affekt, Überforderung) vorbringen, bevor der objektive und subjektive Tatbestand widerlegt oder eingestanden ist. Ein vorzeitiges Berufen auf Notwehr wird von Gerichten oft als faktisches Geständnis der Tathandlung gewertet.
-- **Kausalität und Zurechnung isolieren**: Bei Fahrlässigkeits- und Erfolgsdelikten stets prüfen, ob das beanstandete Fehlverhalten den Erfolg tatsächlich nach dem Schutzzweck der verletzten Norm bewirkt hat. Scheitert der Nachweis, dass der Erfolg bei pflichtgemässem Verhalten mit hoher Wahrscheinlichkeit vermieden worden wäre, greift der Grundsatz *in dubio pro reo* zugunsten des Beschuldigten (BGE 135 IV 56 E. 5.1).
+- **Kausalität und Zurechnung isolieren**: Bei Fahrlässigkeits- und Erfolgsdelikten stets prüfen, ob das beanstandete Fehlverhalten den Erfolg tatsächlich nach dem Schutzzweck der verletzten Norm bewirkt hat. Scheitert bei Tun oder Unterlassen der Nachweis, dass der Erfolg bei pflichtgemässem Verhalten mit hoher Wahrscheinlichkeit vermieden worden wäre, greift der Grundsatz *in dubio pro reo* zugunsten des Beschuldigten (BGE 135 IV 56 E. 5.1; [BGer 6B_71/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_71_2026) E. 3.3.2, 4.3.2).
+- **Sorgfaltspflicht ex ante von Gutachterempfehlungen trennen**: Gerade bei risikoreichen Tätigkeiten ohne detaillierte Verbandsregeln strikt zwischen der Rechtsfrage der ex ante gebotenen Sorgfalt nach [Art. 12 Abs. 3 StGB](/kommentar/stgb/art-012/) und nachträglichen gutachterlichen Optimierungsempfehlungen unterscheiden; ohne äusserlich erkennbare Warnsignale begründet eine rückblickend bessere Alternative keine strafrechtliche Pflichtwidrigkeit nach [Art. 117 StGB](/kommentar/stgb/art-117/) (BGer 6B_71/2026 E. 4.3.3.4–4.3.3.6).
 - **Putativnotwehr als Tatbestandsirrtum rügen**: Glaubte der Beschuldigte irrig an einen rechtswidrigen Angriff, muss dieser Einwand als Sachverhaltsirrtum nach Art. 13 StGB vorgebracht werden (BGE 129 IV 238 E. 3.1). Dies führt zwingend zum Freispruch vom Vorsatzvorwurf und verlagert das Verfahren höchstens auf ein allfälliges Fahrlässigkeitsdelikt.
 - **Psychiatrische Gutachten auf die Fragestellung prüfen**: In Fällen verminderter Schuldfähigkeit oder Schuldunfähigkeit nach Art. 19 StGB darauf achten, dass der Sachverständige sowohl das biologische Kriterium (Diagnose nach ICD-10/11) als auch die beiden psychologischen Komponenten (Einsichts- und Steuerungsfähigkeit bezogen auf die konkrete Tat) gesondert beantwortet hat (BGE 133 IV 145 E. 3.3).
 - **Asthenischen Affekt bei Notwehr dokumentieren**: Bei Überschreitung der Notwehrgrenzen (Art. 16 Abs. 2 StGB) müssen Schreck, Bestürzung, Verwirrung und Todesangst detailliert dargelegt und belegt werden; Vorbringen, die auf Wut oder Vergeltung hindeuten, schliessen den Straflosigkeitsgrund des entschuldbaren Notwehrexzesses aus (BGE 142 IV 14 E. 5.3).
@@ -434,6 +441,7 @@ Zugleich beweist das schweizerische System durch die funktionale Trennung von Un
 | [BGE 134 IV 132](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-132_2008.html#consideration_6.1) E. 6.1 | Schuldfähigkeit und Strafzumessung | Die Bestimmungen über die Schuldfähigkeit sind Ausfluss des das gesamte Strafrecht beherrschenden Schuldprinzips; Straflosigkeit des Schuldunfähigen. |
 | [BGE 142 IV 237](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-142-IV-237_2016.html#consideration_1.5.1) E. 1.5.1, 1.5.2 | Natürliche und adäquate Kausalität | Natürliche Kausalität (*conditio sine qua non*) ist Tatfrage; adäquate Kausalität (Vorhersehbarkeit nach allgemeiner Lebenserfahrung) ist freie Rechtsfrage. |
 | [BGE 135 IV 56](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-56_2009.html#consideration_2.1) E. 2.1, 5.1 | Fahrlässigkeit und Zurechnungszusammenhang | Zurechnung des Erfolgs verlangt Pflichtwidrigkeitszusammenhang; Wahrscheinlichkeitstheorie bei hypothetischem Alternativverhalten. |
+| [BGer 6B_71/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_71_2026) vom 26.11.2026 E. 3.3.1 f., 4.2, 4.3 | Fahrlässige Tötung beim Ausbildungstauchgang (Art. 12 Abs. 3, Art. 11, Art. 117 StGB) | Private Verbandsstandards (PADI) und Gefahrensatz konkretisieren Sorgfaltspflichten im Risikosport; Prüfung der Pflichtwidrigkeit erfolgt strikt ex ante als Rechtsfrage ohne Rückschaufehler trotz gutachterlicher Optimierungsempfehlungen; keine Zurechnung vorgängiger Pflichtverletzung ohne hohe Vermeidbarkeitswahrscheinlichkeit. |
 | [BGE 141 IV 249](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-249_2015.html#consideration_1.1) E. 1.1 | Unechtes Unterlassungsdelikt (Art. 11 StGB) | Voraussetzungen des unechten Unterlassungsdelikts: Tatbestandliche Gleichwertigkeit, tatsächliche Abwendungsmöglichkeit und qualifizierte Garantenstellung. |
 | [BGE 135 IV 12](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-12_2009.html#consideration_2.3.1) E. 2.3.1, 2.3.2 | Eventualvorsatz (Art. 12 Abs. 2 StGB) | Wissens- und Willenskomponente; Verbot, unbesehen vom Wissen auf den Willen zu schliessen; Beweisanzeichen und Indizien für die Inkaufnahme. |
 | [BGE 136 IV 49](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-49_2010.html#consideration_3.2) E. 3.2 | Notwehr (Art. 15 StGB) | Rechtfertigende Notwehr verlangt Verhältnismässigkeit der Abwehr; Beurteilung aus der Ex-ante-Sicht des Angegriffenen unter Berücksichtigung der Gesamtsituation. |

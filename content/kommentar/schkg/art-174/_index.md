@@ -2,10 +2,14 @@
 title: "Art. 174 SchKG — Beschwerde gegen Konkurseröffnung"
 weight: 174
 date: 2026-07-31
-lastmod: 2026-10-15
+lastmod: 2026-12-15
 description: "Praxiskommentar zu Art. 174 SchKG: Beschwerde gegen Konkurseröffnung — Novenrecht, Konkurshinderungsgründe (Tilgung, Hinterlegung, Verzicht), Zahlungsfähigkeit, aufschiebende Wirkung, Grenzkasuistik."
 tags: ["SchKG", "Konkurs", "Konkurseröffnung", "Beschwerde", "Zahlungsfähigkeit", "Tilgung", "Hinterlegung", "Noven", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_613/2026 vom 18. November 2026 E. 3 eingearbeitet (Rz. 7, neue Rz. 17 zur Zahlungszuweisung an eine falsche Betreibung und Abgrenzung zu Art. 12/17 SchKG sowie Art. 86 OR, Praxisfrage 6 und Querverweise); entscheidsuche.ch ergab 0 Treffer, Volltext von relevancy.bger.ch abgerufen, Rückfall-Link auf mcp.opencaselaw.ch gesetzt, alle Aussagen gegen E. 3.1–3.5 geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -70,7 +74,7 @@ revisions:
 #### 2. Die drei alternativen Aufhebungsgründe (Ziff. 1–3)
 
 **Rz. 7** Der Schuldner muss durch Urkunden liquide beweisen, dass:
-1. **Vollständige Tilgung (Ziff. 1)**: Die gesamte Forderung nebst Zinsen, Betreibungskosten und **den Kosten des erstinstanzlichen Konkursgerichts** bezahlt wurde ([BGE 151 III 574 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-151-III-574_2025.html#consideration_3)). Die Tilgung muss die Kosten des Konkursgerichts einschliessen; eine teilweise Tilgung genügt nicht. Zu den tilgungspflichtigen Kosten gehören auch die Parteientschädigung für die Konkursverhandlung ([BGE 133 III 687 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-133-III-687_2007.html)).
+1. **Vollständige Tilgung (Ziff. 1)**: Die gesamte Forderung nebst Zinsen, Betreibungskosten und **den Kosten des erstinstanzlichen Konkursgerichts** bezahlt wurde ([BGE 151 III 574 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-151-III-574_2025.html#consideration_3)). Die Tilgung muss die Kosten des Konkursgerichts einschliessen; eine teilweise Tilgung genügt nicht. Zu den tilgungspflichtigen Kosten gehören auch die Parteientschädigung für die Konkursverhandlung ([BGE 133 III 687 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-133-III-687_2007.html)). Zudem muss der vorgelegte Zahlungsbeleg die **konkursauslösende Betreibung** ausweisen: Eine Quittung über eine Zahlung an das Betreibungsamt, die zugunsten einer anderen Betreibung verbucht wurde, erfüllt den Urkundenbeweis nach Art. 174 Abs. 2 Ziff. 1 SchKG nicht; Einwendungen gegen die Zahlungszuweisung (Art. 12 Abs. 1–2 SchKG, analog Art. 86 OR) sind als Betreibungshandlung grundsätzlich mittels Beschwerde an die Aufsichtsbehörde (Art. 17 Abs. 1 SchKG) vorzubringen ([BGer 5A_613/2026 vom 18.11.2026 E. 3.2 und E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_613_2026)).
 2. **Hinterlegung (Ziff. 2)**: Der geschuldete Gesamtbetrag beim oberen Gericht zuhanden des Gläubigers **bedingungslos** hinterlegt wurde ([BGE 135 III 31 E. 2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-135-III-31_2009.html#consideration_2.2)). Der Schuldner kann die Aushändigung an den Gläubiger ausnahmsweise vom Ausgang eines weiteren Prozesses abhängig machen, wenn die Konkursforderung strittig ist und der Konkurs ohne vorgängige Betreibung eröffnet wurde — nicht aber von seiner blossen Zustimmung.
 3. **Verzicht (Ziff. 3)**: Der betreibende Gläubiger **schriftlich** auf die Durchführung des Konkurses verzichtet hat.
 
@@ -105,6 +109,8 @@ revisions:
 
 **Rz. 16 — Friststrenge und Formnichtigkeit (BGer 5A_277/2010)**: In [BGer 5A_277/2010](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-277-2010_2010-06-14.html) stellte das Bundesgericht klar, dass die strikte Durchsetzung der 10-tägigen Frist zur Einreichung aller Hinderungsgründe und Zahlungsfähigkeitsbelege keinen überspitzten Formalismus dar. Die Friststrenge ist im öffentlichen Interesse gelegen, da die Konkurseröffnung erhebliche rechtliche Wirkungen entfaltet und die Rechtssicherheit eine rasche Klärung erfordert. Praxisfolge: Eine Fristwiederherstellung im Konkursbeschwerdeverfahren kommt nur bei ausserordentlichen Umständen in Betracht.
 
+**Rz. 17 — Zahlungsquittung für eine falsche Betreibung und Zuweisungskorrektur (BGer 5A_613/2026)**: In [BGer 5A_613/2026 vom 18.11.2026 E. 3](https://mcp.opencaselaw.ch/entscheid/bger_5A_613_2026) machte der Schuldner im kantonalen Beschwerdeverfahren geltend, die konkursauslösende Betreibung innert Frist durch zwei Teilzahlungen (CHF 2'400.– auf das Konto des Kantonsgerichts ohne Betreibungsangabe sowie CHF 1'564.15 an das Betreibungsamt) getilgt zu haben, wobei der Gesamtbetrag die erforderlichen CHF 3'566.70 überstieg. Die vorgelegte Quittung des Betreibungsamts wies den Betrag von CHF 1'564.15 jedoch für eine andere Betreibung derselben Unternehmensgruppe aus; erst vor Bundesgericht behauptete der Schuldner einen Schalterirrtum des Betreibungsamts sowie eine Verletzung von Art. 86 OR (E. 3.3 und 3.4). Das Bundesgericht schützte die Abweisung der Konkursbeschwerde: Ein Zahlungsbeleg, der eine vom Betreibungsamt zugunsten einer anderen Betreibung verbuchte Zahlung betrifft, beweist die Tilgung der konkursauslösenden Betreibung nach Art. 174 Abs. 2 Ziff. 1 SchKG nicht (E. 3.4). Da die Zahlungsentgegennahme nach Art. 12 Abs. 1–2 SchKG und die Quittungsausstellung Betreibungshandlungen sind, ist ein Streit über die Zahlungszuweisung — bei welcher das Amt eine präzise Schuldnerweisung analog Art. 86 Abs. 1 OR beachten muss und mangels Bezeichnung analog Art. 86 Abs. 2 OR nach Ermessen grundsätzlich auf die am weitesten fortgeschrittene Betreibung anrechnet — mittels Beschwerde an die Aufsichtsbehörde (Art. 17 Abs. 1 SchKG) auszutragen, unter Vorbehalt der gerichtlichen Klagen nach Art. 85 ff. SchKG (E. 3.2). Die ältere Rechtsprechung zum umgekehrten Fall (irrtümliche «Bezahlt»-Meldung des Amts zur konkursauslösenden Betreibung; BGer B.125/1988 E. 1 *in fine*, nicht publ. in BGE 114 III 49) ist hierauf nicht übertragbar (E. 3.4). Ob das Konkursbeschwerdegericht eine mit befreiender Wirkung (Art. 12 Abs. 2 SchKG) zugunsten einer anderen Betreibung geleistete Zahlung überhaupt berücksichtigen dürfte, liess das Bundesgericht offen, weil der erstmals vor Bundesgericht geltend gemachte Amtsfehler ein unzulässiges Novum war (Art. 99 Abs. 1 BGG), die Klärung eines solchen Fehlers voraussichtlich über den bei Art. 174 SchKG allein statthaften Urkundenbeweis hinausgehende Beweismittel erfordert hätte und der Schuldner die anderslautende Quittung bis zum kantonalen Entscheid widerspruchslos hinnahm (E. 3.4). Fehlt bereits der Urkundenbeweis der Tilgung, ist die Glaubhaftmachung der Zahlungsfähigkeit nicht mehr zu prüfen (E. 3.5). Praxisfolge: Schuldner müssen Quittungen des Betreibungsamts sofort auf die korrekte Betreibungsnummer kontrollieren, bei der Zahlung eine eindeutige Zuweisung erteilen und Fehlverbuchungen unverzüglich über Art. 17 SchKG bzw. beim Betreibungsamt berichtigen lassen; im Beschwerdeverfahren nach Art. 174 SchKG genügt eine auf eine andere Betreibung lautende Quittung nicht.
+
 ---
 
 ## Praxisfragen
@@ -127,10 +133,15 @@ Ja. Gläubiger sind beschwerdelegitimiert, wenn sie die Aufhebung wegen sachlich
 ### 5. Was passiert, wenn der Schuldner die Kosten des Konkursgerichts erst im Beschwerdeverfahren tilgt?
 Er muss zwingend seine Zahlungsfähigkeit glaubhaft machen ([BGE 151 III 574 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-151-III-574_2025.html#consideration_3)). Hat er die Hauptschuld vor Konkurseröffnung getilgt und fehlen nur die Gerichtskosten, kommt der Aufhebungsgrund unter Abs. 2 Ziff. 1 (nicht unter Art. 172 Ziff. 3 SchKG) zur Anwendung.
 
+### 6. Genügt eine Quittung des Betreibungsamts, die auf eine andere Betreibung lautet?
+Nein. Belegt die vorgelegte Quittung nur eine vom Betreibungsamt zugunsten einer anderen Betreibung verbuchte Zahlung, fehlt der Urkundenbeweis für die Tilgung der konkursauslösenden Betreibung nach Art. 174 Abs. 2 Ziff. 1 SchKG ([BGer 5A_613/2026 vom 18.11.2026 E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_613_2026)). Da die Zahlungsentgegennahme (Art. 12 Abs. 1–2 SchKG) und die Quittungsausstellung Betreibungshandlungen darstellen, ist eine fehlerhafte Zuweisung grundsätzlich beim Betreibungsamt bzw. mittels Beschwerde an die Aufsichtsbehörde nach Art. 17 Abs. 1 SchKG anzufechten (E. 3.2, E. 3.4); im Konkursbeschwerdeverfahren nach Art. 174 SchKG ist zur Zahlung nur der Urkundenbeweis zulässig (E. 3.4).
+
 ---
 
 ## Querverweise
 
+- [Art. 12 SchKG — Zahlungen an das Betreibungsamt](https://www.fedlex.admin.ch/eli/cc/11/529_488_529/de#art_12)
+- [Art. 17 SchKG — Beschwerde an die Aufsichtsbehörde](../art-017/)
 - [Art. 172 SchKG — Abweisung des Konkursbegehrens](../art-172/)
 - [Art. 191 SchKG — Konkurs auf Antrag des Schuldners](../art-191/)
 - [Art. 319 ff. ZPO — Beschwerde in Schuldbetreibungs- und Konkurssachen](https://www.fedlex.admin.ch/eli/cc/2010/549/de#art_319)

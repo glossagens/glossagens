@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 17 SchKG"
 weight: 99
 date: 2026-09-12
-lastmod: 2026-12-01
+lastmod: 2026-12-15
 description: "Übersicht der Rechtsprechung zu Art. 17 SchKG – Beschwerde an die Aufsichtsbehörde"
 tags: ["Rechtsprechung", "SchKG", "Aufsichtsbeschwerde"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 5A_613/2026 vom 18. November 2026 unter «Weitere Bundesgerichts- und kantonale Entscheide»; entscheidsuche.ch ergab 0 Treffer, vollständiger Urteilstext direkt über relevancy.bger.ch abgerufen, Sachverhalt, Kernaussage und Pinpoints (E. 3.2, 3.3, 3.4) gegen den französischen Originaltext verifiziert (Rückfall-URL opencaselaw.ch)."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -82,6 +86,15 @@ revisions:
 ---
 
 ## Weitere Bundesgerichts- und kantonale Entscheide
+
+### [BGer 5A_613/2026 vom 18. November 2026, E. 3.2 und 3.4](https://mcp.opencaselaw.ch/entscheid/bger_5A_613_2026)
+- **Gericht**: Bundesgericht, II. zivilrechtliche Abteilung
+- **Thema**: Quittungsausstellung und Zahlungsanrechnung durch das Betreibungsamt (Art. 12 SchKG) als Betreibungshandlungen i.S.v. Art. 17 SchKG; Abgrenzung zu Art. 85 SchKG und zur Konkursbeschwerde nach Art. 174 SchKG
+- **Sachverhalt**: Gegen ein im Kanton Neuenburg im Handelsregister eingetragenes Einzelunternehmen (Maurer- und Plattenlegerarbeiten) wurde am 3. März 2025 in der Betreibung Nr. xxx die Konkursandrohung über Fr. 3'346.– nebst Zins und Kosten zugestellt. Nach der Konkurseröffnung durch das Zivilgericht am 23. Oktober 2025 erhob der Schuldner am 7. November 2025 Konkursbeschwerde nach Art. 174 SchKG und machte geltend, die Forderung vollständig beglichen zu haben. Gemäss kantonaler Feststellung hatte er jedoch am 7. November 2025 Fr. 2'400.– ohne Betreibungsangabe auf das Konto des Kantonsgerichts überwiesen und Fr. 1'564.15 beim Betreibungsamt einbezahlt, worüber ihm das Amt eine Quittung für eine *andere* Betreibung (Nr. yyy) ausstellte (E. 3.3). Erst vor Bundesgericht rügte er ein offensichtliches Schalterversehen des Betreibungsamtes.
+- **Kernaussage**: Sowohl die Zahlung an das Betreibungsamt nach Art. 12 SchKG als auch die Ausstellung einer Quittung nach Art. 12 Abs. 1 SchKG sind keine privatrechtliche Erfüllung, sondern Betreibungshandlungen bzw. Amtshandlungen des Betreibungsamtes, die — vorbehältlich der Fälle des gesetzlich vorgeschriebenen gerichtlichen Klagewegs — mit Aufsichtsbeschwerde nach Art. 17 Abs. 1 SchKG anzufechten sind (E. 3.2, 3.4). Entsteht über die Zuweisung bzw. Anrechnung einer Zahlung an das Betreibungsamt auf eine von mehreren Betreibungen (analog Art. 86 OR) Streit, ist — unter Vorbehalt von Art. 85 ff. SchKG — die Aufsichtsbehörde zuständig, während bei einer Direktzahlung an den Gläubiger mit strittiger Anrechnung auf eine andere Forderung der Zivilrichter nach Art. 85 SchKG anzurufen ist (E. 3.2). Die frühere Praxis (Urteil B.125/1988 E. 1 in fine, nicht publ. in BGE 114 III 49) zur Korrektur einer irrtümlich als erledigt bezeichneten Betreibung durch den Konkursrichter ist auf die Verbuchung einer Zahlung zugunsten einer anderen Betreibung nicht übertragbar; obwohl das Bundesgericht offenliess, ob eine Konkursbeschwerdeinstanz nach Art. 174 SchKG eine zugunsten einer anderen Betreibung erfolgte Zahlung überhaupt berücksichtigen dürfte, scheiterte der Schuldner bereits am Novenverbot (Art. 99 Abs. 1 BGG), an der Beschränkung auf den Urkundenbeweis nach Art. 174 SchKG sowie an seiner Untätigkeit trotz anderslautender Quittung (E. 3.4).
+- **Einschlägig für**: Art. 17 Abs. 1 SchKG (Anfechtungsobjekt, Abgrenzung zu Art. 85 und Art. 174 SchKG)
+
+---
 
 ### [BGer 5A_527/2026 vom 10. November 2026, E. 3.1–3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_527_2026)
 - **Gericht**: Bundesgericht, II. zivilrechtliche Abteilung

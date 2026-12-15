@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 174 SchKG"
 weight: 99
 date: 2026-07-31
-lastmod: 2026-09-12
+lastmod: 2026-12-15
 description: "Übersicht der Rechtsprechung zu Art. 174 SchKG — Beschwerde gegen Konkurseröffnung, Novenrecht, Konkurshinderungsgründe, Zahlungsfähigkeitsnachweis, Hinterlegung unter Bedingung, Gläubigerbeschwerde bei Rechtsmissbrauch."
 tags: ["Rechtsprechung", "SchKG", "Konkurs", "Konkurseröffnung", "Konkurshinderungsgründe", "Zahlungsfähigkeit", "Novenrecht", "Hinterlegung", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_613/2026 vom 18. November 2026 unter «II. Weitere Entscheide des Bundesgerichts» aufgenommen; entscheidsuche.ch ergab 0 Treffer, Volltext direkt von relevancy.bger.ch geladen, Rückfall-Link auf mcp.opencaselaw.ch gesetzt, Sachverhalt und Kernaussage gegen E. 3.1–3.5 geprüft."
   - date: 2026-09-12
     by: "Claude Code"
     model: "glm-5.1"
@@ -107,6 +111,17 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ## II. Weitere Entscheide des Bundesgerichts
 
+### [BGer 5A_613/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_613_2026) (18. November 2026)
+- **Thema**: Quittung über Zahlung auf falsche Betreibung; Korrektur der Zuweisung über Art. 17 SchKG (Art. 174 Abs. 2 Ziff. 1, Art. 12 Abs. 1–2 SchKG, Art. 86 OR)
+- **Sachverhalt**: Ein Betriebener erhob gegen die Konkurseröffnung Beschwerde und legte neben einem Überweisungsbeleg über CHF 2'400.– an das Kantonsgericht (ohne Betreibungsangabe) eine Quittung des Betreibungsamts über CHF 1'564.15 vor, die jedoch auf eine andere Betreibung desselben Versicherungskonzerns lautete. Erst vor Bundesgericht rügte er einen angeblichen Schalterirrtum des Betreibungsamts und eine Verletzung von Art. 86 OR.
+- **Kernaussage**:
+  1. Ein Zahlungsbeleg, der eine vom Betreibungsamt zugunsten einer anderen Betreibung verbuchte Zahlung ausweist, erfüllt den Urkundenbeweis der Tilgung der konkursauslösenden Betreibung nach Art. 174 Abs. 2 Ziff. 1 SchKG nicht (E. 3.4).
+  2. Die Entgegennahme einer Zahlung (Art. 12 Abs. 1–2 SchKG) und die Ausstellung einer Quittung sind Betreibungshandlungen; Streitigkeiten über die Zahlungszuweisung (analog Art. 86 OR) unterliegen grundsätzlich der Beschwerde an die Aufsichtsbehörde nach Art. 17 Abs. 1 SchKG, unter Vorbehalt gerichtlicher Klagen nach Art. 85 ff. SchKG (E. 3.2, E. 3.4).
+  3. Das Bundesgericht liess offen, ob die Konkursbeschwerdeinstanz ausnahmsweise eine mit befreiender Wirkung (Art. 12 Abs. 2 SchKG) zugunsten einer anderen Betreibung erfolgte Zahlung berücksichtigen dürfte, da der erstmals vor Bundesgericht behauptete Amtsfehler ein unzulässiges Novum war (Art. 99 Abs. 1 BGG), dessen Abklärung über den nach Art. 174 SchKG allein zulässigen Urkundenbeweis hinausgehende Beweismittel erfordert hätte und der Schuldner die anderslautende Quittung bis zum kantonalen Entscheid widerspruchslos hinnahm (E. 3.4). Fehlt der Tilgungsnachweis, erübrigt sich die Prüfung der Zahlungsfähigkeit (E. 3.5).
+- **Einschlägig für**: Art. 174 Abs. 2 Ziff. 1 SchKG; Art. 12 Abs. 1–2 SchKG; Art. 17 Abs. 1 SchKG; Art. 86 OR
+
+---
+
 ### [BGer 5A_375/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-375-2025_2025-08-11.html) (11. August 2025)
 - **Thema**: Glaubhaftmachung der Zahlungsfähigkeit bei belastetem Betreibungsregister
 - **Kornaussage**: Weist der Betreibungsauszug offene Betreibungen oder Pfändungen aus, ist die Zahlungsfähigkeit nicht glaubhaft gemacht, wenn der Schuldner nicht für jede Forderung den Nachweis der Tilgung oder Bestreitung erbringt (E. 3.2).
@@ -137,4 +152,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-09-12*
+*Letzte Aktualisierung: 2026-12-15*

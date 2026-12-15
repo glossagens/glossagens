@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 191 StGB"
 weight: 99
 date: 2026-06-02
-lastmod: 2026-12-10
+lastmod: 2026-12-15
 description: "Übersicht der Entscheide zu Art. 191 StGB — Schändung, Widerstandsunfähigkeit, Urteilsunfähigkeit, Missbrauch, untauglicher Versuch"
 tags: ["Rechtsprechung", "StGB", "Schändung", "Sexualstrafrecht"]
 revisions:
+  - date: 2026-12-15
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_515/2026 vom 19. November 2026 (E. 2.1–2.3, 3.1–3.2.3, 5.1–5.4): Widerstandsunfähigkeit nach Art. 191 aStGB bei starker Alkoholisierung und extremer Erschöpfung trotz schwacher Abwehrzeichen; Erwachen während der Tat nach «Black-out»; toxikologischer Negativbefund nach zehn Stunden; Eventualvorsatz; Übergangsrecht. Sachverhalt und Kernaussage gegen den französischen Originalvolltext (bger.ch) geprüft (total: 0 bei entscheidsuche); Rückfall-URL opencaselaw."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -26,7 +30,7 @@ revisions:
 
 # Rechtsprechungssammlung zu Art. 191 StGB
 
-## Bundesgerichtsentscheide (BGE)
+## I. Leitentscheide
 
 ### BGE 103 IV 165
 - **Thema**: Widerstandsunfähigkeit — gynäkologischer Untersuchungsstuhl
@@ -57,7 +61,7 @@ revisions:
 
 ---
 
-## Bundesgerichtsentscheide (nicht publiziert)
+## II. Weitere Entscheide
 
 ### BGer 6B_327/2024 vom 11. Dezember 2024
 - **Thema**: Schlafende Person — Widerstandsunfähigkeit per se
@@ -138,4 +142,19 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 10. Dezember 2026*
+### BGer 6B_515/2026 vom 19. November 2026
+- **Thema**: Schändung (Art. 191 aStGB); starke Alkoholisierung und extreme Erschöpfung; schwache Gegenwehr; Erwachen während der Tat nach «Black-out»; Beweisfragen bei toxikologischer Untersuchung; Eventualvorsatz
+- **Besetzung**: I. strafrechtliche Abteilung, Dreierbesetzung (von Felten [Präsident], Guidon, Glassey)
+- **Sachverhalt**: Dem Beschwerdeführer lagen im hier relevanten Teil zwei Tatkomplexe aus dem August 2021 im Kanton Genf zur Last (neben einer Verurteilung wegen Vergewaltigung nach Art. 190 aStGB zum Nachteil von B.): Am 21. August 2021 begleitete der nüchterne Beschwerdeführer die bereits stark alkoholisierte D., die zuvor u. a. zwei Mojitos getrunken hatte, Bauchschmerzen aufwies und beim Gehen schwankte, in seine Wohnung, nachdem sie ihre Wohnungsschlüssel im eigenen Auto vergessen hatte und ihre Mutter nicht erreichte — dies obwohl D. während der Autofahrt wiederholt erklärt hatte, nichts Sexuelles zu wollen. In der Wohnung stützte er sie beim Hinaufgehen und flösste ihr gegen ihren Willen zwei weitere Alkohol-Shots ein (darunter den für sich selbst bestimmten). Als er sich rittlings auf sie setzte und sie entkleidete, versuchte D. ihren Slip festzuhalten und erklärte, dies nicht zu wollen; sie versuchte zudem, ihn mit den Händen wegzustossen bzw. mit ihren kurzen Nägeln zu kratzen. Der Beschwerdeführer zog ihr Slip und Sport-BH aus und drang vaginal in sie ein. Nachdem D. auf allen Vieren zur Toilette gegangen war und sich erbrochen hatte, folgten eine digitale Penetration in den Mund, ein weiterer vaginaler Beischlaf sowie — nachdem beide eingeschlafen waren — eine dritte vaginale Penetration beim Aufwachen. Am 29. August 2021 fuhr derselbe Beschwerdeführer mit C., die im Lokal «G.» zuvor Alkohol getrunken hatte und nach einer angeblichen «After» am See überraschend vor seiner Wohnung abgesetzt wurde, zu sich nach Hause. Nachdem C. dort ein Glas reinen Rums getrunken und seine Zudringlichkeiten wiederholt abgewehrt hatte, bestellte sie per Mobiltelefon ein Uber-Taxi zur Heimfahrt und ging auf die Toilette. Beim Herauskommen erlitt sie ein «Black-out» und schlief seitlich liegend ein. Sie erwachte erst teilweise, als ihr der Body aufgeknöpft und die Hose heruntergezogen wurde, und spürte sodann zwei vaginale Eindringbewegungen mit Druck auf ihren Tampon, worauf sie sofort ging und Anzeige erstattete. Die Chambre pénale d'appel et de révision der Cour de justice des Kantons Genf verurteilte den Beschwerdeführer am 3. Juni 2026 (in Abänderung des Urteils des Tribunal correctionnel vom 9. Januar 2025) wegen Vergewaltigung (Art. 190 aStGB) und mehrfacher Schändung (Art. 191 aStGB) zu einer Freiheitsstrafe von fünf Jahren (abzüglich 44 Tage Untersuchungshaft) sowie zu Genugtuung und Schadenersatz (u. a. Fr. 10'000.– Genugtuung nebst 5 % Zins ab 29. August 2021 und Fr. 3'196.80 Schadenersatz an C.). Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat.
+- **Kernaussage**:
+  - Für Taten vor dem 1. Juli 2024 (vorliegend August 2021) ist gemäss Art. 2 Abs. 1 und 2 StGB Art. 191 aStGB in seiner bis zum 30. Juni 2024 geltenden Fassung anwendbar (E. 5.1).
+  - Das richterrechtliche Erfordernis einer «totalen» Widerstandsunfähigkeit erfasst nicht ausschliesslich Zustände vollständiger Bewusstlosigkeit, sondern grenzt Art. 191 aStGB von blosser Enthemmung («Herabsetzung der Hemmschwelle») ab. Widerstandsunfähigkeit kann bejaht werden, wenn sich eine Person unter dem Einfluss von Alkohol und Müdigkeit den vorgenommenen Handlungen gar nicht oder nur noch schwach widersetzen kann (E. 5.1.1). Dass die extrem alkoholisierte und erschöpfte Geschädigte D. beim ersten Akt ihren Slip festzuhalten versuchte, ihre Ablehnung äusserte oder versuchte, den Täter mit den Händen wegzustossen bzw. zu kratzen, stellt lediglich schwache Zeichen der Ablehnung (*marques d'opposition faibles*) dar, welche die Widerstandsunfähigkeit im Sinne von Art. 191 aStGB nicht ausschliessen (E. 2.2.4, 5.2).
+  - Eine tief schlafende bzw. nach einem alkoholbedingten «Black-out» eingeschlafene Person bleibt widerstandsunfähig, wenn sie erst nach Beginn des sexuellen Übergriffs erwacht, sich aber aus physischen Gründen nicht mehr wehren kann oder noch nicht hinreichend bei Bewusstsein ist, um die genaue Natur der Tathandlung zu erfassen und sich ihr zu widersetzen (E. 5.1.1, 5.3 im Fall C.).
+  - Eine rund zehn Stunden nach den Ereignissen durchgeführte toxikologische Untersuchung ohne Ethanolnachweis schliesst eine starke Alkoholisierung nicht aus, da der Spiegel im Zeitablauf absinkt und Widerstandsunfähigkeit bei geringer Alkoholtoleranz oder Mischkonsum auch bei tieferen Werten vorliegen kann; massgeblich sind glaubhafte Opferangaben und Zeugenaussagen zu physischen Ausfallerscheinungen (u. a. glasige Augen; E. 2.2.3). Erinnerungslücken in Nebendetails (z. B. konkrete Alkoholsorten) stehen der Glaubhaftigkeit nicht entgegen, wenn die Schilderung im Kern kohärent ist (E. 2.2.2, 3.2.2). Im Fall C. stützten zudem die vorherige Uber-Bestellung, der während der Tat eingesetzte Tampon, eine rund zwölf Stunden später gemessene Blutalkoholkonzentration von 0,46 ‰ und die sofortige Anzeigeerstattung die Annahme des «Black-outs» (E. 3.1, 3.2.1).
+  - Subjektiv genügt Eventualvorsatz (E. 5.1.2). Was der Täter wusste, erwog, wollte oder in Kauf nahm, ist als innere Tatsache (*faits «internes»*) eine nur auf Willkür prüfbare Tatfrage; wer den fortgeschrittenen Rauschzustand und das Zusammensinken der Geschädigten auf dem Bett erkennt und ihr dennoch gegen ihren Willen zwei weitere Shots einflösst, nimmt deren Widerstandsunfähigkeit zumindest in Kauf (E. 2.3).
+- **Einschlägig für**: Widerstandsunfähigkeit — Alkoholisierung und extreme Erschöpfung, schwache Abwehrzeichen (*marques d'opposition faibles*), Erwachen während der Tat nach «Black-out»; Beweiswürdigung bei zeitlich verzögerter Toxikologie; Eventualvorsatz; Übergangsrecht Art. 191 aStGB
+- **Fundstelle**: [BGer 6B_515/2026 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_515_2026)
+
+---
+
+*Letzte Aktualisierung: 15. Dezember 2026*

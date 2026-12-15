@@ -91,6 +91,30 @@ Aufgrund des täglichen Rechtsprechungs-Monitors (Abgleich von Leitentscheiden v
 - **Leitentscheid**: [BGer 4A_193/2026 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026) (publiziert am 14.12.2026, E. 7.1–7.2)
 - **Relevanz für die Praxis**: Zeigt anhand der Doppelnorm-Struktur von öffentlichem Arbeitsschutzrecht (Art. 82 UVG, Art. 6 VUV, Art. 6 ArG) und privater Fürsorgepflicht (`Art. 328 Abs. 2 OR`), dass die Überwachungspflicht des Arbeitgebers auch bei erfahrenen, fachlich selbstständigen Spezialisten gilt, ein Haftungsanspruch mangels hypothetischer Kausalität jedoch scheitert, wenn periodische Kontrollen den einmaligen Regelverstoss überwiegend wahrscheinlich nicht verhindert hätten. Beide öffentlich-rechtlichen Schlüsselnormen (`Art. 82 UVG` und `Art. 6 ArG`) werden im Thema `oeffentliches-arbeitsschutzrecht` geführt und warten noch auf einen Artikelkommentar.
 
+### 18. Art. 34 Abs. 4 AIG (i.V.m. Art. 62 Abs. 2 VZAE) — Vorzeitige Niederlassungsbewilligung und Altersgrenze von 12 Jahren bei Kindern (Ausländerrecht)
+- **Leitentscheid**: [BGer 2C_595/2025 vom 5. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025) (publiziert am 15.12.2026, Fünferbesetzung, E. 1.2.1 und E. 4.1–4.5)
+- **Relevanz für die Praxis**: Klärt erstmals die Verfassungskonformität der Altersgrenze von zwölf Jahren gemäss Art. 62 Abs. 2 VZAE bei der vorzeitigen Erteilung der Niederlassungsbewilligung (Art. 34 Abs. 4 AIG): Bei Kindern unter zwölf Jahren darf an den Integrationsgrad der Eltern angeknüpft werden; zudem begründet die Kann-Vorschrift von Art. 34 Abs. 4 AIG keinen Anspruch i.S.v. Art. 83 lit. c Ziff. 2 BGG. `Art. 34 AIG` wird im Thema `aufenthaltsberechtigungen` bereits geführt, besitzt aber noch keinen eigenen Artikelkommentar.
+
+### 19. Art. 681a ZGB (i.V.m. Art. 681 ZGB und Art. 47 Abs. 2 BGBB) — Ausübung gesetzlicher Vorkaufsrechte und Fristbeginn beim Pächtervorkaufsrecht (Sachenrecht / Bäuerliches Bodenrecht)
+- **Leitentscheid**: [BGer 5A_509/2026 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_509_2026) (publiziert am 15.12.2026, Fünferbesetzung, E. 4.1–4.3)
+- **Relevanz für die Praxis**: Präzisiert in Fünferbesetzung den Beginn der dreimonatigen Verwirkungsfrist nach Art. 681a Abs. 2 ZGB auch für das Pächtervorkaufsrecht (Art. 47 Abs. 2 BGBB): Bereits die verlässliche Kenntnis von Kaufpreis und Käuferidentität setzt die Frist in Gang; eine Verletzung der Informationspflicht des Verkäufers (Art. 681a Abs. 1 ZGB) hemmt den Fristlauf nicht. Im `ZGB` fehlt die zentrale Verfahrensnorm der gesetzlichen Vorkaufsrechte (`Art. 681a ZGB`) bisher.
+
+### 20. Art. 27 IPRG (insb. Abs. 1 und 3) — Ergebnisbezogene Ordre-public-Prüfung bei der Anerkennung ausländischer Sorgerechtsentscheide (Internationales Privatrecht)
+- **Leitentscheid**: [BGer 5A_566/2026 vom 4. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_566_2026) (publiziert am 15.12.2026, E. 4–6)
+- **Relevanz für die Praxis**: Verdeutlicht am Beispiel eines ausländischen Entscheids über die alleinige elterliche Sorge (Dubai), dass der materielle Ordre public (Art. 27 Abs. 1 IPRG) ergebnisbezogen am konkreten Einzelfall und nicht anhand eines abstrakten Rechtsvergleichs mit Art. 298 ZGB zu prüfen ist — unter Einbezug von Diskriminierungsverbot, Gleichstellung und Kindeswohl. Im `IPRG` sind bislang erst vier Bestimmungen kommentiert; `Art. 27 IPRG` ist eine Schlüsselnorm für die gesamte Anerkennungspraxis.
+
+### 21. Art. 285a ZGB (insb. Abs. 2) — Anrechnung von Sozialversicherungsrenten (IV-Komplementärrente) an den Kindesbedarf (Familienrecht)
+- **Leitentscheid**: [BGer 5A_352/2025 vom 18. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_352_2025) (publiziert am 15.12.2026, teilweise Gutheissung, E. 4.1–4.3)
+- **Relevanz für die Praxis**: Bestätigt gegen abweichende Lehrmeinungen und kantonale Praxis (VD), dass Sozialversicherungs- bzw. IV-Kinderrenten nach Art. 285a Abs. 2 ZGB unabhängig davon vom Barbedarf des Kindes abzuziehen sind, welcher Elternteil die Stammrente bezieht. Schliesst unmittelbar an den bereits kommentierten `Art. 285 ZGB` an.
+
+### 22. Art. 36 BüG (i.V.m. Art. 21 Abs. 1 BüG) — Nichtigerklärung der erleichterten Einbürgerung bei Erschleichung und Indizwirkung einer Vaterschaftsaberkennung (Bürgerrecht)
+- **Leitentscheid**: [BGer 1C_379/2026 vom 6. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_379_2026) (publiziert am 15.12.2026, E. 2–3)
+- **Relevanz für die Praxis**: Klärt die Beweisführung bei der Nichtigerklärung einer erleichterten Einbürgerung nach Art. 36 Abs. 1 BüG: Erfolgt kurz nach der Einbürgerung nicht nur die Trennung, sondern auch die Aberkennung der Vaterschaft für während der Ehe geborene Kinder, darf dies neben vorbestehenden Ehekonflikten als gewichtiges zusätzliches Indiz gegen eine stabile eheliche Gemeinschaft gewertet werden. Im `BüG` ist bisher erst `Art. 42 BüG` kommentiert.
+
+### 23. Art. 12 FIFG (i.V.m. SNF-Reglementen) — Wissenschaftliche Integrität, Beitragsrückforderung und fünfjähriger Gesuchsausschluss bei Plagiaten (Forschungsförderungsrecht)
+- **Leitentscheid**: [BGer 2C_94/2026 vom 22. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_94_2026) (publiziert am 15.12.2026, E. 3–7)
+- **Relevanz für die Praxis**: Erster höchstrichterlicher Entscheid zur Höchstsanktion bei Plagiaten im SNF-Förderverfahren: Bestätigt einen fünfjährigen Ausschluss von der weiteren Gesuchstellung nach Art. 12 Abs. 3 lit. d FIFG samt Rückforderung von Publikationsbeiträgen (die zudem nicht unter Art. 83 lit. k BGG fällt) als gesetzmässig und verhältnismässig. Das `FIFG` ist bei Glossagens bislang noch nicht vertreten.
+
 ## Lücken aus bestehenden Themen
 
 Hier stehen jene Bestimmungen, die bereits von mindestens einem Thema bei Glossagens geführt werden, aber noch keinen eigenen Gesetzeskommentar besitzen:
