@@ -1,7 +1,7 @@
 ---
 title: "Familiennachzug im schweizerischen Ausländerrecht (AIG)"
 date: 2026-10-27
-lastmod: 2026-11-25
+lastmod: 2026-12-16
 description: "Systematische Darstellung des Familiennachzugs nach dem Ausländer- und Integrationsgesetz (AIG): Gesetzliche Ansprüche, Voraussetzungen (Zusammenwohnen, bedarfsgerechte Wohnung, keine Sozialhilfe/EL, Sprachkompetenzen), Nachzugsfristen (Art. 47 AIG), Erlöschensgründe, umgekehrter Familiennachzug und Rechtsschutz."
 tags: ["Ausländerrecht", "Familiennachzug", "AIG", "Aufenthaltsbewilligung", "Niederlassungsbewilligung", "Integrationskriterien", "Kindeswohl", "EMRK", "BV", "BGG"]
 typ: grundlage
@@ -23,6 +23,10 @@ normen:
   - { gesetz: bgg, art: art-083 }
 stichworte: ["Familiennachzug", "AIG", "Rechtsanspruch", "Aufenthaltsbewilligung", "Niederlassungsbewilligung", "Ehegattennachzug", "Kindernachzug", "Zusammenwohnen", "Bedarfsgerechte Wohnung", "Sozialhilfeabhängigkeit", "Ergänzungsleistungen", "Sprachnachweis", "Nachzugsfristen", "Nachträglicher Familiennachzug", "wichtige familiäre Gründe", "Art. 47 AIG", "Rechtsmissbrauch", "Scheinehe", "Art. 51 AIG", "Umgekehrter Familiennachzug", "Inländerdiskriminierung", "Art. 8 EMRK", "Art. 13 BV"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "BGer 2C_454/2026 vom 10. November 2026 (Wiedererwägung nach rechtskräftig abgewiesenem Familiennachzugsgesuch, psychische Vulnerabilität der Kinder und Unbeachtlichkeit des fait accompli unter Art. 47 Abs. 4 AIG / Art. 8 EMRK) direkt anhand des Originaltexts eingearbeitet; Verlinkung über opencaselaw-Rückfall, da noch nicht auf entscheidsuche.ch indexiert."
   - date: 2026-11-25
     by: "Antigravity"
     model: "gemini-4-neon"
@@ -167,6 +171,8 @@ Wichtige familiäre Gründe liegen vor, wenn das Kindeswohl nur noch durch eine 
 
 Bei Ehegatten können veränderte Umstände – namentlich eine schwere Pflegebedürftigkeit und Invalidität des in der Schweiz anwesenden Partners – einen wichtigen familiären Grund für einen nachträglichen Nachzug begründen ([BGE 146 I 185 E. 7.1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-146-I-185_2020.html#consideration_7.1.2)).
 
+Wurde ein Familiennachzugsgesuch bereits rechtskräftig abgewiesen, setzt ein erneutes Gesuch als Wiedererwägung voraus, dass sich die massgeblichen Verhältnisse seit dem früheren Entscheid wesentlich verändert haben und dies glaubhaft belegt wird ([BGer 2C_454/2026 vom 10. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_454_2026) E. 4.2, E. 5.6). Eine psychische Vulnerabilität der Kinder, die schon im ersten Verfahren gewürdigt wurde, begründet bei fortbestehender Behandelbarkeit im Herkunftsland keine relevante Sachverhaltsänderung (E. 5.4). Ebenso wenig vermag eine durch eigenmächtige Einreise und unbewilligten Verbleib in der Schweiz herbeigeführte schulische Integration und Förderung der Kinder einen wichtigen familiären Grund nach Art. 47 Abs. 4 AIG oder einen Anspruch aus [Art. 8 EMRK](/kommentar/emrk/art-008/) zu begründen: Ein solches *fait accompli* bleibt bei der rechtlichen Beurteilung unbeachtlich, da Personen, die sich über rechtskräftige Entscheide hinwegsetzen, nicht gegenüber jenen bevorzugt werden dürfen, die sich daran halten (E. 5.5; ausführlich zur Kasuistik und Wiedererwägung im [Kommentar zu Art. 47 AIG](/kommentar/aig/art-047/)).
+
 ### Verhältnis zum Asylverfahren {#asylverfahren}
 
 Stellt ein anerkannter Flüchtling zunächst ein Gesuch um Familienasyl gemäss Art. 51 AsylG, laufen die ausländerrechtlichen Nachzugsfristen nach Art. 47 AIG nicht ungenutzt ab. Wird das Asylgesuch abgewiesen, leben die AIG-Fristen mit Rechtskraft des negativen Asylentscheids neu auf ([BGE 145 II 105 E. 3.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-145-II-105_2019.html#consideration_3.7), [E. 3.10](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-145-II-105_2019.html#consideration_3.10)).
@@ -270,6 +276,7 @@ Für den Weiterzug an das Bundesgericht via Beschwerde in öffentlich-rechtliche
 - **Finanzielle Selbständigkeit nachweisen**: Die Familie muss ein Budget nach SKOS-Richtlinien vorlegen. Bereits eine geringe, aber dauerhafte Sozialhilfeabhängigkeit führt zur Abweisung. Allfällige Schulden müssen aktiv saniert oder getilgt werden.
 - **Sprachzertifikate vorab erwerben**: Um Verzögerungen zu vermeiden, sollte der nachzuziehende Ehegatte bereits im Herkunftsland ein anerkanntes A1-Sprachzertifikat (z. B. Goethe, telc, fide) erwerben oder sich nachweisbar für einen zertifizierten Kurs in der Schweiz anmelden.
 - **Zivilrechtliche Sorgeverhältnisse klären**: Bei Kindern aus früheren Beziehungen muss die schriftliche Zustimmung des anderen Elternteils oder ein rechtskräftiges Urteil über das alleinige Sorge- und Aufenthaltsbestimmungsrecht vorliegen.
+- **Kein *fait accompli* nach rechtskräftiger Abweisung**: Ein eigenmächtiger Familiennachzug (etwa der unbewilligte Verbleib nach Ablauf eines Visums) begründet kein Aufenthaltsrecht. Eine dadurch herbeigeführte schulische Integration der Kinder bleibt im Wiedererwägungsverfahren unter Art. 47 Abs. 4 AIG unbeachtlich ([BGer 2C_454/2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_454_2026) E. 5.5); erforderlich sind vielmehr wesentlich veränderte, belegte Umstände seit dem rechtskräftigen Erstentscheid (E. 4.2).
 
 ### Für Migrationsbehörden {#hinweise-behoerden}
 
@@ -293,6 +300,7 @@ Für den Weiterzug an das Bundesgericht via Beschwerde in öffentlich-rechtliche
 | **BGE 145 II 105** | [BGE 145 II 105 E. 3.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-145-II-105_2019.html#consideration_3.7) | Nachzugsfristen und Asylverfahren | Ein erfolgloses Familienasylgesuch wahrt die Fristen; nach rechtskräftiger Abweisung leben die AIG-Fristen neu auf. |
 | **BGE 146 I 185** | [BGE 146 I 185 E. 6.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-146-I-185_2020.html#consideration_6.1) | Nachträglicher Nachzug bei Invalidität | Wesentliche Änderung der Umstände (schwere Pflegebedürftigkeit) als wichtiger Grund nach Art. 47 Abs. 4 AIG; keine Prüfung der Ausreisemöglichkeit ins Herkunftsland. |
 | **BGE 149 II 1** | [BGE 149 II 1 E. 4.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-149-II-1_2023.html#consideration_4.5) | Ergänzungsleistungen als Hindernis | Der Gesetzgeber hat den Bezug von Ergänzungsleistungen per 1. Januar 2019 spezifisch als Hinderungsgrund für den Familiennachzug normiert. |
+| **BGer 2C_454/2026** | [BGer 2C_454/2026 vom 10.11.2026 E. 4.2, 5.4–5.5](https://mcp.opencaselaw.ch/entscheid/bger_2C_454_2026) | Wiedererwägung und *fait accompli* (Art. 47 Abs. 4 AIG) | Wiedererwägung verlangt wesentlich veränderte Umstände; bereits gewürdigte psychische Vulnerabilität der Kinder genügt nicht; schulische Integration nach eigenmächtiger Einreise bleibt als *fait accompli* unbeachtlich. |
 
 ---
 

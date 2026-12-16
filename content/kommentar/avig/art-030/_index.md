@@ -2,10 +2,14 @@
 title: "Art. 30 AVIG — Einstellung in der Anspruchsberechtigung"
 weight: 30
 date: 2026-08-01
-lastmod: 2026-10-21
+lastmod: 2026-12-16
 description: "Praxiskommentar zu Art. 30 AVIG: Sanktionierung der selbstverschuldeten Arbeitslosigkeit (Eigenkündigung, Aufhebungsvertrag, Entlassung wegen Pflichtverletzung), Lohnverzicht, ungenügende Arbeitsbemühungen, Weisungsmissachtung/AMM, Meldepflichtverletzungen sowie die sechsmonatige Vollzugsverwirkung — mit Prüfschema, Grenzkasuistik und Vergleichstabellen."
 tags: ["AVIG", "Arbeitslosenversicherung", "Einstellung in der Anspruchsberechtigung", "Selbstverschuldete Arbeitslosigkeit", "Eigenkündigung", "Aufhebungsvertrag", "Arbeitsbemühungen", "Meldepflicht", "Verwirkungsfrist", "IAO-168"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 8C_471/2026 vom 18. November 2026 (Inkaufnahme der Nichtberücksichtigung bei zumutbarer Arbeit durch liederliche Bewerbungsunterlagen und überhöhte Lohnvorstellung auch ohne vorherigen persönlichen Kontakt; zwingendes schweres Verschulden nach Art. 45 Abs. 4 lit. b i.V.m. Abs. 3 lit. c AVIV mangels entschuldbaren Grundes) in Abschnitt F, Abschnitt J und die Praxishinweise. Volltextabgleich anhand des Originalurteils (bger_8C_471_2026.txt); Verlinkung auf Rückfall-URL mcp.opencaselaw.ch, da noch nicht auf entscheidsuche.ch indexiert."
   - date: 2026-10-21
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -66,7 +70,7 @@ Die Prüfung einer Einstellung erfolgt strukturiert nach dem nachfolgenden Raste
 | 1b | **Abs. 1 lit. a — Eigenkündigung / Aufhebungsvertrag (Art. 44 Abs. 1 lit. b AVIV)** | Wurde das Arbeitsverhältnis ohne zugesicherte Neuanstellung selbst aufgelöst? Gegenausnahme: War der Verbleib an der Stelle unzumutbar? | Kasse beweist Eigenkündigung; versicherte Person beweist Unzumutbarkeit des Verbleibens | [C](#c-abs-1-lit-a--selbstverschuldete-arbeitslosigkeit-durch-eigenk%C3%BCndigung-oder-aufhebungsvertrag-art-44-abs-1-lit-b-aviv) |
 | 2 | **Abs. 1 lit. b — Lohn- und Entschädigungsverzicht** | Wurde zu Lasten der Versicherung auf bestehende Lohn- oder Kündigungsansprüche verzichtet? Sachgerechter Prozessvergleich schliesst Sanktion aus | Kasse beweist entschädigungslosen Forderungsverzicht; versicherte Person beweist Prozessrisiko | [D](#d-abs-1-lit-b--verzicht-auf-lohn-und-entsch%C3%A4digungsanspr%C3%BCche-zu-lasten-der-versicherung) |
 | 3 | **Abs. 1 lit. c — Persönliche Arbeitsbemühungen** | Wurden qualitativ und quantitativ (10–12 Bewerbungen/Monat) genügende Bewerbungen getätigt, auch während der Kündigungsfrist? | Versicherte Person trägt die Nachweispflicht (Art. 26 Abs. 2 AVIV) | [E](#e-abs-1-lit-c--ungen%C3%BCgende-pers%C3%B6nliche-arbeitsbem%C3%BChungen-art-17-abs-1-avig) |
-| 4 | **Abs. 1 lit. d — Kontrollvorschriften, AMM, zumutbare Arbeit** | Wurde eine zumutbare Stelle abgelehnt oder eine arbeitsmarktliche Massnahme unentschuldigt nicht angetreten, abgebrochen oder beeinträchtigt? | Amtsstelle / RAV beweist Zuweisung, Zumutbarkeit und Weigerung | [F](#f-abs-1-lit-d--missachtung-von-weisungen-kontrollvorschriften-amm-und-zumutbarer-arbeit) |
+| 4 | **Abs. 1 lit. d — Kontrollvorschriften, AMM, zumutbare Arbeit** | Wurde eine zumutbare Stelle abgelehnt (auch durch Inkaufnahme der Nichtberücksichtigung) oder eine arbeitsmarktliche Massnahme unentschuldigt nicht angetreten, abgebrochen oder beeinträchtigt? | Amtsstelle / RAV beweist Zuweisung, Zumutbarkeit und Weigerung bzw. inkaufgenommenes Scheitern der Bewerbung | [F](#f-abs-1-lit-d--missachtung-von-weisungen-kontrollvorschriften-amm-und-zumutbarer-arbeit) |
 | 5 | **Abs. 1 lit. e und f — Meldepflicht und unrechtmässiger Bezug** | Wurden falsche Angaben gemacht oder Tatsachen verschwiegen (lit. e)? Wurde Leistung vorsätzlich erschlichen (lit. f: Absicht erforderlich)? | Kasse / Amtsstelle beweist Falschangabe; für lit. f voller Nachweis direkten Vorsatzes | [G](#g-abs-1-lit-e-und-f--meldepflichtverletzung-unwahre-angaben-und-unrechtm%C3%A4ssiger-bezug) |
 | 6 | **Abs. 1 lit. g — Scheitern nach Projekt-Planungsphase** | Wurde nach Taggeldbezug für die Planung (Art. 71*a* AVIG) aus eigenem Verschulden keine selbstständige Tätigkeit aufgenommen? | Amtsstelle beweist schuldhaftes Unterlassen; gesetzliche Obergrenze: 25 Tage | [H](#h-abs-1-lit-g--nichtaufnahme-selbstst%C3%A4ndiger-erwerbst%C3%A4tigkeit-nach-planungsphase) |
 | 7 | **Abs. 2 und 4 — Zuständigkeit der Behörde** | Hat die funktionell zuständige Behörde verfügt (KAST vs. Kasse)? Pflicht der KAST bei Kassenuntätigkeit | Verfahrensvoraussetzung von Amtes wegen zu prüfen | [I](#i-abs-2-und-abs-4--beh%C3%B6rdenzust%C3%A4ndigkeit-und-verfahren) |
@@ -242,18 +246,33 @@ Das Bundesgericht hiess die Beschwerde gut und hob die Einstellung auf ([BGer 8C
 
 ### F. Abs. 1 lit. d — Missachtung von Weisungen, Kontrollvorschriften, AMM und zumutbarer Arbeit
 
-lit. d sanktioniert die Weigerung, zumutbare Arbeit anzunehmen, sowie das Nichtbefolgen von Weisungen oder die Beeinträchtigung arbeitsmarktlicher Massnahmen (AMM).
+Art. 30 Abs. 1 lit. d AVIG sanktioniert die Weigerung, zumutbare Arbeit anzunehmen, sowie das Nichtbefolgen von Kontrollvorschriften oder Weisungen und die Beeinträchtigung arbeitsmarktlicher Massnahmen (AMM).
 
-1. **Ablehnung zumutbarer Arbeit**:
-   - Die Kriterien der Zumutbarkeit richten sich nach Art. 16 AVIG (berufs- und ortsüblicher Lohn, zumutbarer Arbeitsweg bis 2 Stunden je Weg).
-   - Die Ablehnung einer zumutbaren Zwischenverdiensttätigkeit erfüllt den Einstellgrund nach lit. d ([BGE 122 V 34 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-122-V-34_1996-01-24.html)).
-   - Liegt kein entschuldbarer Grund vor, greift die gesetzliche Vermutung **schweren Verschuldens** (31–60 Tage, Art. 45 Abs. 4 lit. b AVIV).
-2. **Arbeitsmarktliche Massnahmen (AMM)**:
-   - Der Nichtantritt, Abbruch oder die Verunmöglichtung einer zugewiesenen Bildungsmassnahme (Bewerbungskurs, Sprachkurs, Beschäftigungsprogramm) führt zur Einstellung ([SZ VG II 2025 47 vom 26. September 2025](https://entscheidsuche.ch/docs/SZ_Verwaltungsgericht/SZ_VG_002_II-2025-47_2025-09-26.pdf)).
-3. **Kontrollvorschriften / Weisungen**:
-   - Auch das Nichtbefolgen von Weisungen im Vorfeld von Massnahmen — wie das Versäumen von Terminen zur Pflichtinformation oder das unentschuldigte Nichtabsolvieren verordneter Online-Module — wird sanktioniert, bewegt sich jedoch regelmässig im Bereich leichten Verschuldens ([ZH SVG AL.2021.00162 vom 1. Dezember 2021](https://entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2021-00162_2021-12-01.html)).
+#### 1. Ablehnung zumutbarer Arbeit und Inkaufnahme der Nichtberücksichtigung
 
-> **Leitsatz.** Die unberechtigte Verweigerung einer zumutbaren Arbeit oder Zwischenverdiensttätigkeit zieht die gesetzliche Regelvermutung schweren Verschuldens (31–60 Tage) nach sich; das Versäumen formeller Kontrollvorschriften ist demgegenüber im Bereich leichten Verschuldens zu bemessen.
+Die Kriterien der Zumutbarkeit richten sich nach Art. 16 AVIG (insbesondere berufs- und ortsüblicher Lohn sowie zumutbarer Arbeitsweg bis zwei Stunden je Weg). Auch die Ablehnung einer zumutbaren Zwischenverdiensttätigkeit erfüllt den Einstellgrund nach lit. d ([BGE 122 V 34 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-122-V-34_1996-01-24.html)).
+
+Der Einstellungstatbestand der Nichtannahme einer zumutbaren Arbeit ist nicht auf eine ausdrückliche Absage beschränkt. Er ist auch dann erfüllt, wenn die versicherte Person durch ihr Verhalten **in Kauf nimmt**, dass die Stelle anderweitig besetzt wird ([BGer 8C_471/2026 vom 18. November 2026 E. 4.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026) mit Hinweis auf 8C_24/2021 E. 3.1, 8C_468/2020 E. 5.2 und 8C_750/2019 E. 4.3.1):
+- **Tatbestandsmässiges Verhalten**: Darunter fallen namentlich unkontrollierte, liederliche Bewerbungsunterlagen sowie überhöhte Lohnvorstellungen ([BGer 8C_471/2026 E. 4.2 f.](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)).
+- **Kein vorheriger Kontakt erforderlich**: Anders als in Konstellationen, in denen das sanktionierte Verhalten nach einem Vorstellungsgespräch oder konkreten Kontakt mit der Arbeitgeberin stattfand (wie in 8C_750/2019 und 8C_24/2021), greift der Tatbestand auch dann, wenn die versicherte Person bereits im schriftlichen oder elektronischen Bewerbungsschritt ohne vorangegangenen persönlichen Kontakt durch liederliche Unterlagen oder überzogene Lohnforderungen ihre Nichtberücksichtigung in Kauf nimmt ([BGer 8C_471/2026 E. 4.3](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)).
+- **Kausalität / Risikoerhöhung**: Es ist unerheblich, ob die fehlerhafte oder überhöhte Angabe für die Absage der Arbeitgeberin im Einzelfall kausal war; es genügt, dass die liederlich ausgefüllten Bewerbungsunterlagen die Wahrscheinlichkeit erhöht haben, die Stelle nicht zu erhalten und die Arbeitslosigkeit zu verlängern ([BGer 8C_471/2026 E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)).
+- **Verschuldensfolge**: Liegt kein entschuldbarer Grund vor, greift von Gesetzes wegen **schweres Verschulden** (31 bis 60 Tage gemäss Art. 45 Abs. 4 lit. b i.V.m. Abs. 3 lit. c AVIV).
+
+#### 2. Anwendungsfall: Unkontrollierte Bewerbungsunterlagen und überhöhte Lohnvorstellung (BGer 8C_471/2026)
+
+Eine 1991 geborene Versicherte wurde vom Amt für Wirtschaft und Arbeit (AWA) des Kantons Thurgau am 27. Juni 2025 aufgefordert, sich für eine ihr zumutbare Stelle als HR-Assistentin (Pensum 60 bis 80 %) zu bewerben. In dem am 30. Juni 2025 eingereichten Online-Bewerbungsformular gab sie eine jährliche Lohnvorstellung von Fr. 90'000.– an. Die potenzielle Arbeitgeberin berücksichtigte die Bewerbung nicht und teilte dem AWA am 1. Juli 2025 mit, die Lohnvorstellung sei bei einer vorgesehenen Lohnspanne von Fr. 65'000.– bis Fr. 78'000.– zu hoch gewesen. Das AWA verfügte eine Einstellung von 31 Tagen; das Verwaltungsgericht des Kantons Thurgau bestätigte die Sanktion.
+
+Das Bundesgericht wies die Beschwerde ab ([BGer 8C_471/2026 vom 18. November 2026 E. 3–4](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)):
+- **Sorgfaltspflicht bei Online-Bewerbungen**: Den Einwand der Versicherten, die Bewerbungsapplikation habe die hohe Lohnangabe versehentlich automatisch aus einer früheren Bewerbung übernommen, liess das Gericht nicht als entschuldbaren Grund gelten. Selbst ohne Absicht ist von der versicherten Person zu erwarten, dass sie ihre Bewerbungsunterlagen vor dem Versand sorgfältig durchliest und unrealistische Angaben erkennt sowie korrigiert (E. 4.2).
+- **Liederliches Verhalten als Inkaufnahme**: Fällt der versicherten Person eine derart übersetzte Lohnforderung vor dem Absenden nicht auf, muss sie sich vorwerfen lassen, ihre Bewerbungsunterlagen «liederlich» verfasst zu haben; damit nimmt sie zumindest in Kauf, nicht berücksichtigt zu werden (E. 4.2).
+- **Keine Ermässigung unter 31 Tage**: Da kein entschuldbarer Grund vorlag, war die Einstellung von 31 Tagen am unteren Rand des Rahmens für schweres Verschulden (Art. 45 Abs. 3 lit. c und Abs. 4 lit. b AVIV) zwingend zu schützen (E. 4.4).
+
+#### 3. Arbeitsmarktliche Massnahmen (AMM) und Kontrollvorschriften
+
+- **Arbeitsmarktliche Massnahmen (AMM)**: Der Nichtantritt, Abbruch oder die Verunmöglichung einer zugewiesenen Bildungsmassnahme (Bewerbungskurs, Sprachkurs, Beschäftigungsprogramm) führt zur Einstellung ([SZ VG II 2025 47 vom 26. September 2025](https://entscheidsuche.ch/docs/SZ_Verwaltungsgericht/SZ_VG_002_II-2025-47_2025-09-26.pdf)).
+- **Kontrollvorschriften / Weisungen**: Auch das Nichtbefolgen von Weisungen im Vorfeld von Massnahmen — wie das Versäumen von Terminen zur Pflichtinformation oder das unentschuldigte Nichtabsolvieren verordneter Online-Module — wird sanktioniert, bewegt sich jedoch regelmässig im Bereich leichten Verschuldens ([ZH SVG AL.2021.00162 vom 1. Dezember 2021](https://entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2021-00162_2021-12-01.html)).
+
+> **Leitsatz.** Die unberechtigte Verweigerung einer zumutbaren Arbeit oder Zwischenverdiensttätigkeit — einschliesslich der Inkaufnahme der Nichtberücksichtigung durch unkontrollierte, liederliche Bewerbungsunterlagen oder überhöhte Lohnvorstellungen, selbst ohne vorherigen persönlichen Kontakt — zieht mangels entschuldbaren Grundes zwingend schweres Verschulden (31 bis 60 Tage) nach sich; das Versäumen formeller Kontrollvorschriften ist demgegenüber im Bereich leichten Verschuldens zu bemessen.
 
 ---
 
@@ -302,7 +321,9 @@ Die Dauer der Einstellung bemisst sich nach dem Grad des Verschuldens (Art. 30 A
 |---|---|---|
 | **Leichtes Verschulden** | **1 bis 15 Tage** | Leicht ungenügende Arbeitsbemühungen (8–9 Bewerbungen statt 10–12); Versäumen eines RAV-Beratungstermins aus entschuldbarem Versehen; verspätete Einreichung des Kontrollformulars bei nachgewiesenen Bemühungen. |
 | **Mittelschweres Verschulden** | **16 bis 30 Tage** | Keine Bemühungen vor Ablauf einer einmonatigen Kündigungsfrist; Kündigung nach leichteren, zuvor abgemahnten Pflichtverletzungen; Nichtantritt eines kurzen Bewerbungskurses ohne Entschuldigung. |
-| **Schweres Verschulden** | **31 bis 60 Tage** | Aufgabe einer zumutbaren Stelle ohne Neuanstellung (Art. 45 Abs. 4 lit. a AVIV); Ablehnung einer zumutbaren Arbeit (Art. 45 Abs. 4 lit. b AVIV); beharrliche Missachtung wesentlicher Weisungen trotz Kündigungsandrohung ([BGer 8C_19/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-19-2019_2019-04-01.html)). |
+| **Schweres Verschulden** | **31 bis 60 Tage** | Aufgabe einer zumutbaren Stelle ohne Neuanstellung (Art. 45 Abs. 4 lit. a AVIV); Ablehnung einer zumutbaren Arbeit inkl. Inkaufnahme der Nichtberücksichtigung (Art. 45 Abs. 4 lit. b AVIV; [BGer 8C_471/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)); beharrliche Missachtung wesentlicher Weisungen trotz Kündigungsandrohung ([BGer 8C_19/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-19-2019_2019-04-01.html)). |
+
+Bei Art. 45 Abs. 4 lit. b AVIV handelt es sich nicht um eine blosse Regelvermutung, die eine abweichende Verschuldensqualifikation im Rahmen einer Einzelfallprüfung zuliesse: Ausschlaggebend ist einzig, ob ein **entschuldbarer Grund** vorliegt. Fehlt ein solcher, sieht Art. 45 Abs. 3 lit. c AVIV zwingend eine Einstellung von 31 bis 60 Tagen vor, eine gesonderte Prüfung des Verschuldensgrads entfällt und das Minimum von 31 Tagen darf nicht unterschritten werden ([BGer 8C_471/2026 vom 18. November 2026 E. 4.1 und 4.4](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)).
 
 Bei wiederholter Einstellung innerhalb der letzten zwei Jahre wird die Dauer angemessen verlängert (Art. 45 Abs. 5 AVIV).
 
@@ -333,6 +354,7 @@ Kündigen Arbeitnehmende ihr Arbeitsverhältnis wegen psychischer Belastung oder
 3. Bei unerträglichen Arbeitsbedingungen (Mobbing, Schikanen) vor einer Kündigung zwingend einen Facharzt konsultieren und sich die gesundheitliche Unzumutbarkeit schriftlich attestieren lassen; schriftliche Hilferufe an Vorgesetzte und Personalabteilung sorgfältig dokumentieren.
 4. Stellenbewerbungen sofort ab Erhalt der Kündigung starten (10 bis 12 Nachweise pro Monat) und Nachweise lückenlos sammeln; die Pflicht zur Stellensuche besteht während der gesamten Kündigungsfrist ([BGE 139 V 524](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-524_2013.html)).
 5. Den Nachweis der Arbeitsbemühungen pünktlich bis zum 5. Tag des Folgemonats beim RAV einreichen; bei Verhinderung das RAV vor Fristablauf schriftlich informieren.
+6. Bewerbungsunterlagen und Online-Bewerbungsformulare für zumutbare Stellen vor dem Absenden sorgfältig kontrollieren und unrealistische Lohnvorstellungen — einschliesslich automatisch aus früheren Bewerbungen übernommener Angaben — korrigieren; liederliche Unterlagen oder überhöhte Lohnforderungen führen mangels entschuldbaren Grundes zu mindestens 31 Einstelltagen wegen schweren Verschuldens ([BGer 8C_471/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)).
 
 ### Für die Rechtsberatung und Parteivertretung
 
@@ -340,12 +362,14 @@ Kündigen Arbeitnehmende ihr Arbeitsverhältnis wegen psychischer Belastung oder
 2. In arbeitsrechtlichen Vergleichen bei Aufhebungsvereinbarungen vorsichtig formulieren: Vereinbarungen über verkürzte Fristen stets mit dem Prozessrisiko begründen, um Sanktionen wegen Lohnverzichts (lit. b) zu verhindern ([BGer C 59/05](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_C-59-2005_2005-05-30.html)).
 3. Schematische Einstellungsverfügungen anfechten: Bei unwahren Angaben über Arbeitsbemühungen darf die Amtsstelle nicht automatisch 60 Tage verfügen, sondern muss das Verschulden im Einzelfall begründen ([BGE 123 V 150](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-123-V-150_1997-05-27.html)).
 4. Kündigungen nach Verwarnungen darauf prüfen, ob nach der Verwarnung ein neues Fehlverhalten vorlag; ohne erneute Pflichtverletzung schliesst die Verwarnung eine Sanktion nach lit. a aus ([ZH SVG AL.2024.00131](https://entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2024-00131_2025-11-07.html)).
+5. Bei Einstellungen nach Art. 30 Abs. 1 lit. d i.V.m. Art. 45 Abs. 4 lit. b AVIV greift das gesetzliche Minimum von 31 Tagen zwingend, sofern kein entschuldbarer Grund nachgewiesen wird; eine Berufung auf blosse Unachtsamkeit beim Ausfüllen von Online-Formularen oder fehlenden vorherigen Kontakt zur Arbeitgeberin genügt für eine Herabsetzung auf leichtes oder mittleres Verschulden nicht ([BGer 8C_471/2026 E. 4.1–4.4](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)).
 
 ### Für die Arbeitslosenkassen und Amtsstellen (RAV/KAST)
 
 1. Bei arbeitgeberseitigen Kündigungen den Sachverhalt von Amtes wegen untersuchen; diffuse Vorwürfe des Arbeitgebers («mangelnde Motivation», «Betriebsstörung») reichen für eine Einstellung nicht aus, solange sie nicht belegt sind ([ZH SVG AL.2025.00126](https://entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_AL-2025-00126_2026-06-11.html)).
 2. Keine Sanktionierung allein wegen der zeitlichen Bündelung von Bewerbungen: Wer im Kontrollmonat 12 qualifizierte Bewerbungen nachweist, erfüllt Art. 17 Abs. 1 AVIG auch bei einem mehrwöchigen Unterbruch ([BGer 8C_153/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-153-2024_2025-01-22.html)).
 3. Funktionelle Zuständigkeit nach Abs. 2 strikt wahren: Einstellungsverfügungen wegen ungenügender Arbeitsbemühungen oder Weisungsmissachtung fallen in die ausschliessliche Kompetenz der Amtsstelle; die Kasse hat keine eigene Verfügungskompetenz.
+4. Bei Rückmeldungen auf zugewiesene Stellen den effektiven Absagegrund bei der potenziellen Arbeitgeberin dokumentieren (z.B. Diskrepanz zwischen gefordertem Lohn und betrieblicher Lohnspanne); für eine Einstellung nach lit. d genügt es, wenn liederliche Bewerbungsunterlagen oder überhöhte Lohnvorstellungen die Wahrscheinlichkeit der Nichtberücksichtigung erhöht haben ([BGer 8C_471/2026 E. 3 und 4.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026)).
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 30 AVIG"
 weight: 99
 date: 2026-08-01
-lastmod: 2026-10-21
+lastmod: 2026-12-16
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 30 AVIG (Einstellung in der Anspruchsberechtigung): Leitentscheide des Bundesgerichts sowie wegweisende kantonale Entscheide zu Selbstverschulden, Kündigung auf Druck, Arbeitsbemühungen, Fristen und Vollzugsverwirkung."
 tags: ["Rechtsprechung", "AVIG", "Einstellung in der Anspruchsberechtigung", "Selbstverschuldete Arbeitslosigkeit", "Arbeitsbemühungen", "Meldepflicht", "Verwirkungsfrist", "IAO-168"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 8C_471/2026 vom 18. November 2026 (Inkaufnahme der Nichtberücksichtigung bei zumutbarer Arbeit durch unkontrollierte Bewerbungsunterlagen und überhöhte Lohnvorstellung; zwingendes schweres Verschulden nach Art. 45 Abs. 4 lit. b i.V.m. Abs. 3 lit. c AVIV). Sachverhalt und Kernaussage anhand des Originalurteils (bger_8C_471_2026.txt) verifiziert; Verlinkung auf Rückfall-URL mcp.opencaselaw.ch, da noch nicht auf entscheidsuche.ch indexiert."
   - date: 2026-10-21
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -115,6 +119,16 @@ Zurück zum Kommentar: [Art. 30 AVIG — Einstellung in der Anspruchsberechtigun
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Gerichte)
+
+### Inkaufnahme der Nichtberücksichtigung durch liederliche Bewerbung und überhöhte Lohnvorstellung (Abs. 1 lit. d)
+
+**[BGer 8C_471/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026) vom 18. November 2026**
+
+- **Sachverhalt**: Eine 1991 geborene Versicherte bewarb sich am 30. Juni 2025 auf Aufforderung des Amtes für Wirtschaft und Arbeit (AWA) des Kantons Thurgau hin auf eine ihr zumutbare Stelle als HR-Assistentin (60 bis 80 %-Pensum) und gab im Online-Bewerbungsformular eine Lohnvorstellung von Fr. 90'000.– pro Jahr an (bei einer betrieblichen Lohnspanne von Fr. 65'000.– bis Fr. 78'000.–). Die Arbeitgeberin teilte dem AWA am 1. Juli 2025 mit, die Lohnvorstellung sei zu hoch gewesen, weshalb andere Bewerber berücksichtigt worden seien. Das AWA verfügte ab 1. Juli 2025 eine Einstellung von 31 Tagen; das Verwaltungsgericht des Kantons Thurgau wies die Beschwerde ab.
+- **Kernaussage**: Der Einstellungstatbestand der Nichtannahme einer zumutbaren Arbeit nach Art. 30 Abs. 1 lit. d AVIG ist auch erfüllt, wenn die versicherte Person durch ihr Verhalten in Kauf nimmt, dass die Stelle anderweitig besetzt wird — namentlich durch unkontrollierte, liederliche Bewerbungsunterlagen und überhöhte Lohnvorstellungen (E. 4.2 f.). Dies gilt auch ohne vorherigen persönlichen Kontakt mit der potenziellen Arbeitgeberin (Abgrenzung zu `8C_750/2019` und `8C_24/2021`), und es ist unerheblich, ob die zu hohe Lohnangabe für die Ablehnung kausal war, solange die liederlich ausgefüllten Unterlagen die Wahrscheinlichkeit der Nichtberücksichtigung erhöhten (E. 4.2 f.). Fehlt ein entschuldbarer Grund (auch bei geltend gemachter automatischer Übernahme aus einer früheren Bewerbung), liegt zwingend schweres Verschulden nach Art. 45 Abs. 4 lit. b AVIV vor, ohne dass eine gesonderte Einzelfallprüfung des Verschuldensgrads stattfindet; das gesetzliche Minimum von 31 Einstelltagen (Art. 45 Abs. 3 lit. c AVIV) darf nicht unterschritten werden (E. 4.1, 4.4).
+- **Einschlägig für**: Abs. 1 lit. d (Ablehnung zumutbarer Arbeit); Art. 45 Abs. 3 lit. c und Abs. 4 lit. b AVIV; schweres Verschulden; liederliche Bewerbung.
+
+---
 
 ### Kündigung ohne Neuanstellung wegen Lohnstreit: Schweres Verschulden geschützt
 

@@ -1,7 +1,7 @@
 ---
 title: "Berufliche Vorsorge (BVG): Das System der 2. Säule in der Altersvorsorge"
 date: 2026-10-27
-lastmod: 2026-10-27
+lastmod: 2026-12-16
 description: "Systematische Erörterung der beruflichen Vorsorge (2. Säule, BVG und FZG): Versicherungspflicht (Pensionskassenpflicht), Eintrittsschwelle, koordinierter Lohn, Altersgutschriften, Kapitaldeckungsverfahren, Auszahlungsmodalitäten (Rente, Kapitalbezug, Barauszahlung) und Rechtsschutz nach Art. 73 BVG."
 tags: ["Berufliche Vorsorge", "BVG", "FZG", "2. Säule", "Pensionskasse", "Altersvorsorge", "Eintrittsschwelle", "Koordinierter Lohn", "Kapitalbezug", "Sozialversicherungsrecht"]
 typ: institution
@@ -16,6 +16,7 @@ normen:
   - { gesetz: bvg, art: art-014 }
   - { gesetz: bvg, art: art-015 }
   - { gesetz: bvg, art: art-016 }
+  - { gesetz: bvg, art: art-023 }
   - { gesetz: bvg, art: art-037 }
   - { gesetz: bvg, art: art-037a }
   - { gesetz: bvg, art: art-073 }
@@ -23,6 +24,10 @@ normen:
   - { gesetz: fzg, art: art-005 }
 stichworte: ["Berufliche Vorsorge", "BVG", "FZG", "Pensionskasse", "2. Säule", "Eintrittsschwelle", "Koordinierter Lohn", "Umwandlungssatz", "Kapitalbezug", "Kapitalabfindung", "Barauszahlung", "Altersgutschriften", "Freizügigkeitsleistung", "Art. 73 BVG"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Unterabschnitt zur Zuständigkeit bei Invalidität und Konnexitätsprüfung nach Art. 23 lit. a BVG (#invaliditaet-konnexitaet), Praxishinweis sowie Leitentscheide-Eintrag anhand des Originaltexts von BGer 9C_454/2025 vom 26. November 2026 (E. 3–5, Dispositiv) ergänzt und normen um bvg/art-023 erweitert; Rückfall-URL auf opencaselaw.ch verwendet, da auf entscheidsuche.ch noch nicht indexiert."
   - date: 2026-10-27
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -250,6 +255,14 @@ Die steuerliche Behandlung unterscheidet fundamental zwischen Rentenbezug und Ka
 - **Rentenleistungen**: Laufende Altersrenten aus der 2. Säule sind gemäss Art. 22 des Bundesgesetzes über die direkte Bundessteuer (DBG, SR 642.11) zu **100 Prozent als ordentliches Einkommen** steuerbar. Zusammen mit den AHV-Renten unterliegen sie der vollen Einkommenssteuerprogression.
 - **Kapitalleistungen**: Einmalige Kapitalabfindungen bei Pensionierung, Vorbezüge für Wohneigentum (WEF) sowie Barauszahlungen nach Art. 5 FZG werden gemäss Art. 38 DBG und den entsprechenden kantonalen Steuergesetzen **getrennt vom übrigen Einkommen** besteuert. Sie unterliegen einer stark reduzierten Sondersteuer (bei der direkten Bundessteuer zu einem Fünftel des ordentlichen Steuertarifs; in den Kantonen gelten ähnliche Privilegierungen). Guthaben auf Freizügigkeitskonten sind bis zum Bezug von der Vermögens- und Ertragssteuer befreit.
 
+### Zuständigkeit bei Invalidität und Konnexitätsprüfung (Art. 23 lit. a BVG) {#invaliditaet-konnexitaet}
+
+Neben Altersleistungen deckt die berufliche Vorsorge auch das Risiko der Invalidität. Nach Art. 23 lit. a BVG hat Anspruch auf Invalidenleistungen, wer bei Eintritt der Arbeitsunfähigkeit, deren Ursache zur Invalidität geführt hat, bei der betreffenden Vorsorgeeinrichtung versichert war ([BGer 9C_454/2025 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_454_2025) E. 5.2). Diese Zuständigkeitsregel grenzt bei einem Stellen- und Kassenwechsel die Verantwortlichkeit zwischen aufeinanderfolgenden Vorsorgeeinrichtungen ab:
+
+- **Doppelte Konnexität**: Die Leistungspflicht der früheren Vorsorgeeinrichtung setzt nach ständiger Rechtsprechung sowohl einen *materiellen* (sachlichen) als auch einen *zeitlichen* Zusammenhang zwischen der während des Vorsorgeverhältnisses eingetretenen Arbeitsunfähigkeit und der späteren Invalidität voraus (BGer 9C_454/2025 E. 3.2). Bei schubweise verlaufenden Krankheiten (etwa einer rheumatoiden Polyarthritis) darf die zeitliche Konnexität nicht zu streng beurteilt werden; auch eine zwischenzeitliche Vollzeiterwerbstätigkeit unterbricht den zeitlichen Zusammenhang nicht, wenn sie sich nach objektiven Anhaltspunkten als gescheiterter Eingliederungsversuch erweist (BGer 9C_454/2025 E. 5.3).
+- **Einheit der leistungspflichtigen Kasse pro Versicherungsfall**: Aus Art. 23 lit. a BVG ergibt sich grundsätzlich, dass die Leistungspflicht einer einzigen Vorsorgeeinrichtung obliegt (unter Vorbehalt gleichzeitiger Mehrfachbeschäftigungen) und nicht auf mehrere nacheinander angeschlossene Einrichtungen aufgeteilt werden kann; zwei Kassen schulden für denselben Versicherungsfall nicht gleichzeitig obligatorische Invalidenleistungen (BGer 9C_454/2025 E. 5.2).
+- **Gesonderte Prüfung bei mehreren Gesundheitsschäden**: Tragen jedoch mehrere zu verschiedenen Zeiten und bei unterschiedlichen Vorsorgeeinrichtungen aufgetretene Gesundheitsschäden zur Invalidität bei, müssen die Voraussetzungen der materiellen und zeitlichen Konnexität für jeden einzelnen Gesundheitsschaden gesondert geprüft werden (BGer 9C_454/2025 E. 4, 5.4). Im Fall einer Versicherten, deren spätere Vollinvalidität (ganze IV-Rente ab 1. Januar 2020) auf einer bereits unter der Stiftung Auffangeinrichtung BVG eingetretenen Polyarthritis sowie auf einer erst während der späteren Zugehörigkeit zu Groupe Mutuel (ab September 2015) hinzugetretenen psychischen Erkrankung beruhte, durfte das kantonale Gericht die Klage gegen die zweite Kasse nicht abweisen, ohne zuvor abzuklären, ob hinsichtlich der psychischen Erkrankung ebenfalls eine ununterbrochene Arbeitsunfähigkeit von mindestens 20 % und damit die zeitliche Konnexität bis zur Invalidität bestand (BGer 9C_454/2025 E. 5.4; teilweise Gutheissung und Rückweisung an die Vorinstanz, während die Verurteilung der Auffangeinrichtung zu einer halben Invalidenrente rechtskräftig blieb, E. 3.1, 4 und Dispositiv Ziff. 1).
+
 ---
 
 ## Rechtsweg und Verfahren nach Art. 73 BVG {#rechtsweg-und-verfahren}
@@ -280,6 +293,7 @@ Das Bundesgericht hat wiederholt die Besonderheit dieses Verfahrens herausgearbe
 4. **Ehegattenzustimmung rechtzeitig beibringen**: Bei Verheirateten ist für Kapitalbezüge (Art. 37a BVG), WEF-Vorbezüge (Art. 30c Abs. 5 BVG) und Barauszahlungen (Art. 5 Abs. 2 FZG) zwingend die schriftliche, meist amtlich beglaubigte Zustimmung des Partners erforderlich. Ohne diese Unterschrift darf die Kasse kein Geld überweisen.
 5. **3-Jahres-Sperrfrist bei Einkäufen einhalten (Art. 79b Abs. 3 BVG)**: Wer plant, sich kurz vor der Pensionierung in die Pensionskasse einzukaufen, um Steuern zu sparen, muss zwischen dem letzten Einkauf und dem Kapitalbezug zwingend eine Frist von mindestens drei vollen Jahren einhalten ([BGE 142 II 399 E. 3.3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-399_2016.html#consideration_3.3.4)). Andernfalls wird der Steuerabzug nachträglich widerrufen.
 6. **Lücken bei Stellenwechsel vermeiden**: Beim Verlassen einer Arbeitsstelle ohne unmittelbare Folgeanstellung muss das Freizügigkeitsguthaben auf ein Freizügigkeitskonto transferiert werden. Das Guthaben sollte aktiv nachgeführt werden; über die Zentralstelle 2. Säule kann nach vergessenen Guthaben gesucht werden.
+7. **Krankheitsverlauf bei Kassenwechsel lückenlos dokumentieren**: Bei Invalidität nach Art. 23 lit. a BVG haftet jene Pensionskasse, bei der die versicherte Person bei Eintritt der zur Invalidität führenden Arbeitsunfähigkeit angeschlossen war. Treten unter verschiedenen Vorsorgeeinrichtungen mehrere Gesundheitsschäden hinzu, wird für jede Ursache gesondert eine fortbestehende Arbeitsunfähigkeit von mindestens 20 % geprüft ([BGer 9C_454/2025 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_454_2025) E. 5.4); Arztzeugnisse sind deshalb sorgfältig zu sichern, und im Klageverfahren nach Art. 73 BVG empfiehlt sich bei unklarer Zuständigkeit der Einbezug aller potenziell betroffenen Kassen.
 
 ### Für Arbeitgeber {#hinweise-arbeitgeber}
 
@@ -309,6 +323,7 @@ Die folgende Tabelle fasst die massgeblichen Bundesgerichtsentscheide zur Organi
 | [BGE 151 V 144 E. 6.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-151-V-144_2025.html#consideration_6.1) | Auslegung von Vorsorgereglementen | Reglemente privatrechtlicher Vorsorgeeinrichtungen sind nach dem Vertrauensprinzip sowie der Unklarheits- und Ungewöhnlichkeitsregel wie vorformulierte Allgemeine Versicherungsbedingungen auszulegen. |
 | [BGE 135 I 288 E. 2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-135-I-288_2009.html#consideration_2.4) | Freizügigkeitsleistung und Bedürftigkeit (Art. 5 FZG) | Wer freiwillig auf die Barauszahlung einer fälligen Freizügigkeitsleistung verzichtet, muss sich das Guthaben bei der Beurteilung der Bedürftigkeit für unentgeltliche Rechtspflege als Vermögen anrechnen lassen. |
 | [BGE 148 V 114 E. 7.2.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-148-V-114_2022.html#consideration_7.2.1) | Grundsatz der Erhaltung des Vorsorgeschutzes (Art. 2 ff. FZG) | Nach tatsächlichem Bezug des Freizügigkeitskapitals erlischt der besondere vorsorgerechtliche Schutz und die Unpfändbarkeit nach SchKG. |
+| [BGer 9C_454/2025 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_454_2025) (E. 4, 5.2–5.4) | Zuständigkeit bei Invalidität und mehreren Gesundheitsschäden (Art. 23 lit. a BVG) | Bei mehreren zu verschiedenen Zeiten unter verschiedenen Vorsorgeeinrichtungen aufgetretenen Gesundheitsschäden (Polyarthritis vs. spätere psychische Erkrankung) muss für jeden Gesundheitsschaden gesondert sowohl die materielle als auch die zeitliche Konnexität (fortbestehende Arbeitsunfähigkeit von mindestens 20 %) mit der späteren Invalidität geprüft werden. |
 
 ---
 

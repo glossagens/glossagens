@@ -1,7 +1,7 @@
 ---
 title: "Tierschutz in der Schweiz: Verfassungsordnung, Tierwürde, Zivilstatus, Strafrecht und Vollzugskontrolle"
 date: 2026-11-07
-lastmod: 2026-11-07
+lastmod: 2026-12-16
 description: "Systematische Gesamtdarstellung des schweizerischen Tierschutzrechts: Verfassungsauftrag (Art. 80 BV) und Würde der Kreatur (Art. 120 Abs. 2 BV), zivilrechtlicher Sonderstatus (Art. 641a, 651a ZGB, Art. 42 f. OR, Art. 92 SchKG), gesetzliche Haltungs- und Versuchsvorschriften (TSchG), strafrechtliche Verfolgung von Tierquälerei (Art. 26 TSchG) sowie behördliche Vollzugsinstrumente und Rechtsmittel."
 tags: ["Tierschutz", "TSchG", "Tierwürde", "Tierquälerei", "ZGB", "Tierversuche", "Tierhalteverbot", "Verbandsbeschwerde"]
 typ: institution
@@ -28,6 +28,10 @@ normen:
   - { gesetz: schkg, art: art-092 }
 stichworte: ["Tierschutzrecht", "Würde des Tieres", "Würde der Kreatur", "Tierhalteverbot", "Tierquälerei", "Tierversuche", "Primaten-Initiative", "Tiere sind keine Sachen"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Leitentscheid BVGer B-6721/2026 vom 3. Dezember 2026 (Auslegung von Art. 198a Abs. 3 TSchV zur Zertifizierungspflicht von FBA-Ausbildungsorganisationen und Grenzen der Ausnahmebewilligung) anhand des PDF-Volltexts von entscheidsuche.ch (Sachverhalt, E. 6–12, Dispositiv) eingearbeitet."
   - date: 2026-11-07
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -196,6 +200,7 @@ Beide Strafbestimmungen sind nebeneinander anzuwenden, um das begangene Unrecht 
 Der administrative Vollzug des Tierschutzrechts ist föderal gegliedert:
 - **Bund (BLV)**: Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) im Eidgenössischen Departement des Innern (EDI) erlässt Ausführungs- und Fachverordnungen, beaufsichtigt die Ein- und Ausfuhr an der Grenze und übt die Oberaufsicht über die Kantone aus.
 - **Kantone (Veterinärämter / Kantonstierarzt)**: Den Kantonen obliegt der operative Vollzug. Die kantonalen Veterinärämter führen regelmässige unangemeldete Kontrollen auf Landwirtschaftsbetrieben, in Zuchten und Schlachthöfen durch, erteilen Versuchs- und Haltungsbewilligungen und ordnen Zwangsmassnahmen an.
+- **BLV-Anerkennung von Ausbildungsorganisationen (Art. 198a TSchV)**: Auf Bundesebene anerkennt das BLV zudem Organisationen für fachspezifische berufsunabhängige Ausbildungen (FBA) nach Art. 197 TSchV (Art. 199a TSchV). Mit der TSchV-Revision per 1. Februar 2025 verlangt Art. 198a Abs. 1 TSchV von privaten Anbieterinnen neben qualifizierten Lehrkräften grundsätzlich eine Zertifizierung für Institutionen in der Erwachsenenbildung (etwa ISO 21001:2018 oder eduQua:2021; zweijährige Übergangsfrist nach Art. 225d Abs. 8 TSchV bis 1. Februar 2027). In [BVGer B-6721/2026 vom 3. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_B-6721-2026_2026-12-03.pdf) legte das Bundesverwaltungsgericht Art. 198a Abs. 3 TSchV erstmals aus und qualifizierte die Bestimmung als restriktive Kann-Vorschrift ohne Rechtsanspruch, von der nur im Einzelfall und sehr restriktiv abgewichen werden darf (E. 8.5, 8.11): Eine zeitlich befristete Ausnahme setzt Angebotslücken für bestimmte FBA-Typen (etwa bei einzelnen Wildtierarten) oder in einzelnen Sprachregionen voraus, greift aber nicht wegen individueller Eigenschaften der Kursteilnehmenden — hier Lernbeeinträchtigungen bei einer Tierheim-FBA mit 17 weiteren bewilligten Anbietern (E. 8.9–8.12). Da die Zertifizierungspflicht an die Organisation und nicht an die Teilnehmenden anknüpft und angesichts der Übergangsfrist dem Tierwohl dient, verletzt ihre Durchsetzung weder das BehiG noch das Diskriminierungsverbot (Art. 8 Abs. 2 BV) oder das Verhältnismässigkeitsprinzip (Art. 5 Abs. 2 BV; E. 10.3, 11.3 f.).
 
 ### Verwaltungsmassnahmen und Tierhalteverbote (Art. 23 TSchG) {#verwaltungsmassnahmen-tierhalteverbote}
 
@@ -246,6 +251,7 @@ Das Tierschutzgesetz steht gegenwärtig vor mehreren richtungsweisenden Weiteren
 * **Anklagegrundsatz wahren**: Bei Tierschutzstrafbefehlen und Anklagen weichen Gerichte oft unzulässig vom vorgeworfenen Sachverhalt ab (z.B. Wechsel vom Vorwurf unterlassener Prävention zum Vorwurf verspäteter Behandlung). Rügen Sie Verletzungen des Anklageprinzips (Art. 9, Art. 325 StPO) frühzeitig ([BGer 6B_638/2019 vom 17. Oktober 2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-638-2019_2019-10-17.html)).
 * **Verwaltungsverfahren bei Tierhalteverboten**: Wenden Sie sich gegen unverhältnismässige Totalverbote. Ergibt sich die Vernachlässigung aus einer spezifischen Tierart oder Haltungsform, ist gestützt auf das Verhältnismässigkeitsprinzip (Art. 36 Abs. 3 BV) ein partielles oder auflagengebundenes Tierhalteverbot einzufordern ([BGer 2C_482/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-482-2024_2024-12-05.html)).
 * **Eheschutz und Trennung**: Bei Streitigkeiten um Haustiere gilt Art. 651a ZGB. Vereinbaren Sie einvernehmliche Betreuungslösungen, da die Gerichte nach der bundesgerichtlichen Konzeption das Tier einer Partei zu Alleineigentum zuweisen und keine erzwingbaren Besuchsrechte statuieren.
+* **FBA-Ausbildungsorganisationen (Art. 198a TSchV)**: Private Anbieterinnen ohne gesetzlich privilegierte Trägerschaft müssen bis zum Ablauf der Übergangsfrist am 1. Februar 2027 (Art. 225d Abs. 8 TSchV) eine akkreditierte Erwachsenenbildungs-Zertifizierung (ISO 21001:2018, eduQua:2021 oder gleichwertig) nachweisen. Gesuche um eine Ausnahmebewilligung nach Art. 198a Abs. 3 TSchV scheitern, sobald für den jeweiligen FBA-Typ genügend bewilligte Anbieter bestehen; auf besondere Lernbedürfnisse der Zielgruppe zugeschnittene Angebote begründen keinen Anspruch ([BVGer B-6721/2026 vom 3. Dezember 2026 E. 8.11 f.](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_B-6721-2026_2026-12-03.pdf)).
 
 ### Für Vollzugsbehörden und Veterinärämter {#vollzugsbehoerden}
 * **Verschuldensunabhängigkeit nutzen**: Verwaltungsmassnahmen nach Art. 23 TSchG setzen im Gegensatz zum Strafrecht kein persönliches Verschulden voraus. Sobald ein Halter aus gesundheitlichen oder sonstigen Gründen objektiv unfähig ist, das Wohl der Tiere zu gewährleisten, ist das Tierhalteverbot unabhängig vom Ausgang allfälliger Strafverfahren anzuordnen ([BGer 2C_958/2014](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-958-2014_2015-03-31.html)).
@@ -269,6 +275,7 @@ Das Tierschutzgesetz steht gegenwärtig vor mehreren richtungsweisenden Weiteren
 | [BGer 6B_653/2011 vom 30. Januar 2012](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-653-2011_2012-01-30.html) | Tatmehrheit bei Nutztieren | Bei Vernachlässigung mehrerer Tiere in Mast- oder Zuchteinheiten liegt echte Tatmehrheit (Art. 49 StGB) vor; das TSchG unterscheidet beim Schutz nicht zwischen Einzel- und Nutztiergruppen. |
 | [BGer 2C_958/2014 vom 31. März 2015](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-958-2014_2015-03-31.html) | Tierhalteverbot nach Art. 23 TSchG | Das Tierhalteverbot bezweckt die Gefahrenabwehr und Wiederherstellung des Tierwohls; es knüpft verschuldensunabhängig an die objektive Unfähigkeit des Halters an. |
 | [BGer 2C_482/2024 vom 5. Dezember 2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-482-2024_2024-12-05.html) | Verhältnismässigkeit von Tierhalteverboten | Ein Tierhalteverbot muss dem Verhältnismässigkeitsprinzip genügen; wo mildere Mittel oder partielle Verbote ausreichen, ist ein umfassendes Verbot unzulässig. |
+| [BVGer B-6721/2026 vom 3. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_B-6721-2026_2026-12-03.pdf) | Zertifizierung von FBA-Ausbildungsorganisationen (Art. 198a TSchV) | Die Ausnahmebewilligung nach Art. 198a Abs. 3 TSchV ist eine restriktive Kann-Vorschrift ohne Rechtsanspruch; sie setzt Angebotslücken beim FBA-Typ oder in einer Sprachregion voraus, nicht Eigenschaften der Kursteilnehmenden, und verletzt weder BehiG noch Art. 8 Abs. 2 oder Art. 5 Abs. 2 BV. |
 | [OGer SH 50/2021/1 vom 12. November 2021](https://entscheidsuche.ch/docs/SH_OG/SH_OG_001_50-2021-1_2021-11-12.pdf) | Konkurrenz Art. 144 StGB und Art. 26 TSchG | Wer ein fremdes Tier vorsätzlich verletzt, erfüllt Sachbeschädigung und Tierquälerei in echter Idealkonkurrenz, da Eigentumsschutz und Tierwürdeschutz unterschiedliche Schutzgüter darstellen. |
 | [OGer ZH LE150023 vom 30. September 2015](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LE150023_2015-09-30.pdf) | Zuteilung nach Art. 651a ZGB im Eheschutz | Art. 651a ZGB regelt die Zuteilung des Haustiers zu Alleineigentum nach Massgabe des Tierwohls; ein gerichtliches Besuchsrecht mit Tieren ist im Bundesrecht nicht vorgesehen. |
 

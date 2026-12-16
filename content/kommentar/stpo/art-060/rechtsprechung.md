@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 60 StPO"
 weight: 99
 date: 2026-07-12
-lastmod: 2026-07-12
+lastmod: 2026-12-16
 description: "Übersicht der Entscheide zu Art. 60 StPO – Folgen der Verletzung von Ausstandsvorschriften"
 tags: ["Rechtsprechung", "StPO", "Ausstand", "Befangenheit"]
+revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 7B_595/2026 vom 1. Dezember 2026 (Fünferbesetzung, FR; E. 3.2.1–3.2.3, 3.3.1 f., 6.2.2, 7.3, 10) unter den weiteren Bundesgerichtsentscheiden sowie in der thematischen Gruppierung; Volltextprüfung am lokal vorliegenden Originalurteil (Rückfall-URL opencaselaw, da auf entscheidsuche.ch noch nicht indexiert)."
 ---
 
 ## Leitentscheide (BGE)
@@ -52,6 +57,14 @@ tags: ["Rechtsprechung", "StPO", "Ausstand", "Befangenheit"]
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### BGer 7B_595/2026 vom 1. Dezember 2026 — Aktuelles Interesse am Ausstandsgesuch gegen nicht mehr befasste Staatsanwältin
+- **Datum**: 1. Dezember 2026 (II. strafrechtliche Abteilung, Fünferbesetzung: Abrecht, van de Graaf, Koch, Kölz, Hofmann; Gerichtsschreiberin Schwab Eggs)
+- **URL**: [BGer 7B_595/2026 vom 1. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_595_2026) (E. 3.2.1–3.2.3)
+- **Thema**: Aktuelles praktisches Interesse an einem Ausstandsgesuch gegen eine nicht mehr verfahrensleitende Staatsanwältin; Verhältnis zu Art. 60 Abs. 1 StPO und Substanziierungsobliegenheit; Verzicht auf Stellungnahme nach Art. 58 Abs. 2 StPO
+- **Sachverhalt**: Nach einer Brandkatastrophe in einer Bar in der Gemeinde U.________ in der Nacht auf den 1. Januar 2026 mit 41 Todesopfern und über 100 Verletzten eröffnete die diensthabende Permanenz-Staatsanwältin des regionalen Amts der Staatsanwaltschaft Zentralwallis am 1. und 2. Januar 2026 eine Strafuntersuchung gegen die Barbetreiber wegen fahrlässiger Verursachung einer Feuersbrunst, fahrlässiger Tötung und fahrlässiger schwerer Körperverletzung (E. A.b–A.d). Am 6. Januar 2026 delegierte die Generalstaatsanwältin den Fall an die stellvertretende Generalstaatsanwältin beim zentralen Amt der Staatsanwaltschaft; am 7. Januar 2026 wurde den Parteien mitgeteilt, dass diese fortan die Untersuchung zusammen mit zwei Staatsanwältinnen des zentralen Amts und der Generalstaatsanwältin führe, womit die Permanenz-Staatsanwältin seit dem 7. Januar 2026 nicht mehr mit dem Verfahren befasst war (E. A.e, 3.2.2 f.). Der Vater einer beim Brand verstorbenen 15-Jährigen konstituierte sich am 2. Februar 2026 als Privatkläger und stellte am 6. Februar 2026 ein Ausstandsgesuch gegen die Generalstaatsanwältin, die stellvertretende Generalstaatsanwältin, die beiden Staatsanwältinnen des zentralen Amts sowie gegen die Permanenz-Staatsanwältin (E. A.g, B.a). Die Strafkammer des Kantonsgerichts Wallis trat auf das Gesuch gegen die Permanenz-Staatsanwältin mangels aktuellem praktischem Interesse nicht ein und wies das Gesuch im Übrigen ab (E. B.c, 3.2.2). Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat (E. 11, Dispositiv Ziff. 1).
+- **Kernaussage**: Ist die abgelehnte Magistratsperson im Zeitpunkt der Einreichung des Ausstandsgesuchs nicht mehr mit dem Verfahren befasst, hat das Gesuch für die Zukunft keinen Gegenstand und ist grundsätzlich unzulässig, da der Ausstand nicht für die Vergangenheit, sondern nur für die Zukunft ausgesprochen wird (E. 3.2.1, im Anschluss an BGer 7B_212/2023 vom 27. Juni 2025 E. 2.2.2 und 2.2.4 sowie BGer 1B_135/2023 vom 9. Mai 2023 E. 1). Ein Ausstandsgesuch kann jedoch für die Vergangenheit einen Gegenstand behalten, soweit die gesuchstellende Partei bei Obsiegen die Aufhebung und Wiederholung der Amtshandlungen nach Art. 60 Abs. 1 StPO verlangen könnte, an denen die betroffene Person mitgewirkt hat (E. 3.2.1, mit Verweis auf BGer 7B_212/2023 E. 2.2.2 und BGer 1B_246/2017 vom 6. Oktober 2017 E. 4.1). Ist der gesuchstellenden Partei bei Einreichung bekannt oder erkennbar, dass das Gesuch für die Zukunft gegenstandslos ist, muss sie zwar nicht gleichzeitig formelle Anträge auf Aufhebung oder Wiederholung von Verfahrenshandlungen stellen; sie hat im Ausstandsgesuch aber zumindest zu substanziieren, welche Amtshandlungen sie im Falle des Obsiegens nach Art. 60 Abs. 1 StPO aufheben oder wiederholen lassen möchte (E. 3.2.3). Unterlässt sie dies (und betrafen die einzigen beanstandeten Handlungen — zwei polizeiliche Einvernahmen vom 7. und 8. Januar 2026 unter Ausschluss der Privatklägerschaft gestützt auf die Verfügung vom 3. Januar 2026 — einen Zeitpunkt vor ihrer Konstituierung als Privatklägerin, während im Übrigen Unterlassungen gerügt wurden), ist das Gesuch mangels aktuellen Interesses unzulässig (E. 3.2.2 f.), weshalb die Ausstandsbehörde auch in antizipierter Beweiswürdigung auf die Einholung einer Stellungnahme nach Art. 58 Abs. 2 StPO verzichten darf (E. 3.3.1 f.). Hinsichtlich der amtierenden Staatsanwältinnen bestätigte das Bundesgericht zudem, dass selbst eine Vielzahl behaupteter Ermittlungs- oder Verfahrensfehler keine Befangenheit nach Art. 56 lit. f StPO begründet, solange keine besonders schweren oder wiederholten Amtspflichtverletzungen zum Nachteil derselben Partei vorliegen, und dass das Ausstandsverfahren nicht als Aufsichtsinstrument zur Überprüfung der Untersuchungsführung dient (E. 6.2.2, 7.3, 10).
+- **Einschlägig für**: Art. 60 Abs. 1 StPO; Art. 56 lit. f, Art. 58 Abs. 2, Art. 59 StPO
 
 ### BGer 6B_362/2012 vom 29. Oktober 2012 — Ausstandsbegehren im Betäubungsmittelverfahren
 - **Zitate**: 601
@@ -142,10 +155,12 @@ tags: ["Rechtsprechung", "StPO", "Ausstand", "Befangenheit"]
 ### 1. Anschein der Befangenheit des Staatsanwalts (Art. 56 lit. f StPO, Art. 60 StPO)
 - **BGE 141 IV 178** (Leitentscheid): Wiederholte und krasse Verfahrensfehler begründen den Ausstand. Die Massstäbe der Befangenheit bei Staatsanwälten entsprechen weitgehend denen bei Richtern (Art. 29 Abs. 1 BV bzw. Art. 30 Abs. 1 BV), differenzieren aber nach richterlicher vs. untersuchungsleitender Funktion.
 - **BGer 1B_240/2021**: Ausstand der Staatsanwaltschaft unter Art. 29 Abs. 2 und Art. 30 Abs. 1 BV.
+- **BGer 7B_595/2026**: Abgrenzung von Ausstandsverfahren und Aufsicht über die Untersuchungsführung; selbst eine Vielzahl beanstandeter Ermittlungs- oder Verfahrensentscheide begründet ohne besonders schwere oder wiederholte Amtspflichtverletzungen zum Nachteil derselben Partei keine Befangenheit nach Art. 56 lit. f StPO (E. 6.2.2, 7.3, 10).
 
 ### 2. Aufhebung und Wiederholung von Amtshandlungen (Art. 60 Abs. 1 StPO)
 - **BGE 144 IV 90**: Beschwerdezulässigkeit gegen die Ablehnung der Aufhebung von Amtshandlungen nach Art. 60 Abs. 1 StPO (Art. 92 BGG).
 - **BGer 1B_5/2016**: Aufhebung von Amtshandlungen als Beweisverwertungsfrage (Art. 93 BGG, nicht Art. 92 BGG). Die Staatsanwaltschaft kann aufgehobene Amtshandlungen wiederholen; nicht wiederholbare Beweise dürfen nach Abs. 2 verwertet werden. Ein bloss tatsächlicher Nachteil genügt für die Beschwerdezulässigkeit nicht.
+- **BGer 7B_595/2026**: Aktuelles praktisches Interesse am Ausstandsgesuch gegen eine nicht mehr verfahrensleitende Staatsanwältin im Hinblick auf Art. 60 Abs. 1 StPO; Pflicht zur Substanziierung der bei Obsiegen aufzuhebenden oder zu wiederholenden Amtshandlungen bereits im Ausstandsgesuch, wenn das Gesuch für die Zukunft erkennbar gegenstandslos ist (auch ohne gleichzeitige formelle Aufhebungsbegehren).
 
 ### 3. Spätentdeckung des Ausstandsgrunds und Revision (Art. 60 Abs. 3 StPO)
 - **BGE 144 IV 35**: Analoge Anwendung von Art. 60 Abs. 3 StPO bei Entdeckung des Ausstandsgrunds im bundesgerichtlichen Beschwerdeverfahren; Verweis auf das Revisionsverfahren nach Art. 410 ff. StPO; Verbot der reformatio in peius.
@@ -164,4 +179,4 @@ tags: ["Rechtsprechung", "StPO", "Ausstand", "Befangenheit"]
 
 ---
 
-*Letzte Aktualisierung: 12. Juli 2026*
+*Letzte Aktualisierung: 16. Dezember 2026*

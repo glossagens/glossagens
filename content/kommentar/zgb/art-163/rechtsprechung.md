@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 163 ZGB"
 weight: 99
 date: "2026-06-28"
-lastmod: 2026-12-11
+lastmod: 2026-12-16
 description: "Rechtsprechungsübersicht zu Art. 163 ZGB – Unterhaltspflicht der Ehegatten: BGE-Entscheide thematisch geordnet"
 tags: ["ZGB", "Ehegattenunterhalt", "Rechtsprechung", "BGE", "Unterhaltspflicht"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_1028/2025 vom 10. November 2026 in Abschnitt H (Eheschutz und Unterhaltsbemessung): Einstufig-konkrete Methode bei aussergewöhnlich günstigen und komplexen Verhältnissen mit hoher, kaum bezifferbarer Sparquote, Grenzen der Vervielfachung des Grundbetrags bei bescheidener Lebensführung, fehlende direkte Drittwirkung von Art. 8 BV unter Privatpersonen sowie Abgrenzung zu Art. 164 ZGB. Prüfweg: mcp__entscheidsuche__search_by_case_number ohne Treffer (total: 0), vollständigen deutschen Originaltext (E. 2.3.2, 5.1–5.3, 6.1–6.4, 7.1–7.4, 8.1–8.4, 9) aus bger_5A_1028_2025.txt gelesen und Pinpoints gegen den Originaltext geprüft; Verlinkung auf mcp.opencaselaw.ch/entscheid/bger_5A_1028_2025; kein hugo-Build."
   - date: 2026-12-11
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -95,6 +99,7 @@ revisions:
 | [BGE 134 III 233](https://mcp.opencaselaw.ch/entscheid/bge_BGE_134_III_233) | 2008-01-01 | Keine schematische Unterhaltsbemessung; individuelle Bedürfnisse und Umstände des Einzelfalls massgebend. |
 | [BGE 136 III 281](https://mcp.opencaselaw.ch/entscheid/bge_BGE_136_III_281) | 2010-01-01 | Disparitätengebot: Lebenshaltung beider Ehegatten darf sich nicht in unzumutbarer Weise auseinanderentwickeln. |
 | [BGer 5A_516/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_516_2026) | 2026-11-18 | Art. 163 ZGB bleibt im Eheschutz Grundlage der Unterhaltspflicht; die Lebensprägung der Ehe ist im Eheschutzverfahren nicht relevant, sondern nur beim nachehelichen Unterhalt nach Art. 125 ZGB (E. 3.3); Grundsatz der finanziellen Eigenständigkeit gilt ab Trennung ohne Aussicht auf Wiederaufnahme des Zusammenlebens (E. 3.1); dies a quo richtet sich danach, bis wann der Unterhalt tatsächlich durch den anderen Ehegatten sichergestellt war (E. 6.1–6.2). |
+| [BGer 5A_1028/2025](https://mcp.opencaselaw.ch/entscheid/bger_5A_1028_2025) | 2026-11-10 | Ausnahmsweise Anwendung der einstufig-konkreten Methode im Eheschutz bei aussergewöhnlich günstigen (Durchschnittseinkommen rund Fr. 1.6 Mio./Jahr) und komplexen Verhältnissen mit hoher, kaum bezifferbarer Sparquote mit Art. 9 BV vereinbar, ohne Kontrollrechnung nach zweistufiger Methode (E. 7.1–7.4, 9); keine automatische Beweiserleichterung durch Vervielfachung des betreibungsrechtlichen Grundbetrags bei bescheidener Lebensführung trotz hoher Einkünfte — Gericht darf trotz Art. 296 Abs. 1 ZPO konkrete Bedarfsangaben verlangen (E. 8.2.3–8.2.4, 8.3–8.4); kein zusätzlicher Betrag zur freien Verfügung nach Art. 164 ZGB bei monatlich mindestens Fr. 4'000.– für persönliche Bedürfnisse auf gleichem Niveau und kein Anspruch auf Sparanteil (E. 6.3.2); keine direkte Drittwirkung von Art. 8 BV unter Privatpersonen (E. 2.3.2). |
 
 ### I. Prozesskostenvorschuss
 

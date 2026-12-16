@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 176 ZGB"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-12-11
-description: "Übersicht der Rechtsprechung zu Art. 176 ZGB (Eheschutz/Getrenntleben): Leitentscheide zu Unterhaltsbemessung, hypothetischem Einkommen, Schulstufenmodell, Erwerbsobliegenheit, Konkubinat, Mankotragung, Wohnungs- und Hausratzuteilung (inkl. Begriff der Familienwohnung), Gütertrennung sowie Kinderbelangen und alternierender Obhut, mit kantonalen Entscheiden zu Hausrat, Auszugsfrist und Verfahrensfragen."
-tags: ["Rechtsprechung", "ZGB", "Eheschutz", "Getrenntleben", "Unterhalt", "Schulstufenmodell", "Wohnungszuteilung", "Familienwohnung", "Hausrat", "Gütertrennung", "Obhut", "alternierende Obhut"]
+lastmod: 2026-12-16
+description: "Übersicht der Rechtsprechung zu Art. 176 ZGB (Eheschutz/Getrenntleben): Leitentscheide zu Unterhaltsbemessung, einstufiger Methode bei aussergewöhnlich günstigen und komplexen Verhältnissen, hypothetischem Einkommen, Schulstufenmodell, Erwerbsobliegenheit, Konkubinat, Mankotragung, Wohnungs- und Hausratzuteilung (inkl. Begriff der Familienwohnung), Gütertrennung sowie Kinderbelangen und alternierender Obhut, mit kantonalen Entscheiden zu Hausrat, Auszugsfrist und Verfahrensfragen."
+tags: ["Rechtsprechung", "ZGB", "Eheschutz", "Getrenntleben", "Unterhalt", "Sparquote", "Schulstufenmodell", "Wohnungszuteilung", "Familienwohnung", "Hausrat", "Gütertrennung", "Obhut", "alternierende Obhut"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 5A_1028/2025 vom 10.11.2026 (publiziert am 16.12.2026, unter II. Weitere Bundesgerichtsentscheide): Bestätigung von BGE 147 III 265/293/301 und Ausnahme zugunsten der einstufigen Methode bei aussergewöhnlich günstigen und komplexen Verhältnissen (Einkommen rund Fr. 1.6 Mio./Jahr, hohe kaum bezifferbare Sparquote), keine automatische Vervielfachung des Grundbetrags bei bescheidener Lebensführung, Abgrenzung zu Art. 164 ZGB, Schranken von Art. 5 Abs. 1/2 BV und Art. 8 BV unter Art. 98 BGG (E. 1–9). Prüfweg: deutschen Volltext direkt in bger_5A_1028_2025.txt geprüft; entscheidsuche.ch am 16.12.2026 noch ohne Eintrag, Link auf mcp.opencaselaw.ch/entscheid/bger_5A_1028_2025."
   - date: 2026-12-11
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -160,6 +164,15 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 5A_1028/2025 vom 10. November 2026 — Einstufige Methode bei aussergewöhnlich günstigen und komplexen Verhältnissen; keine automatische Grundbetragsvervielfachung](https://mcp.opencaselaw.ch/entscheid/bger_5A_1028_2025)
+- **Thema**: Eheschutzunterhalt (Art. 176 Abs. 1 Ziff. 1 i.V.m. Art. 163 und Art. 285 ZGB); Methodenwahl (einstufige vs. zweistufige Methode); hohe, kaum bezifferbare Sparquote; Grundbetragsvervielfachung; Betrag zur freien Verfügung (Art. 164 ZGB); Art. 98/106 Abs. 2 BGG sowie Art. 5 Abs. 1/2 und Art. 8 BV
+- **Kernaussage**: Eheschutzentscheide unterstehen auch hinsichtlich der Methodenwahl und eines Anspruchs nach Art. 164 ZGB der Beschränkung auf verfassungsmässige Rechte (Art. 98, Art. 106 Abs. 2 BGG; E. 2.1–2.2). Weder Art. 5 Abs. 1/2 BV noch Art. 14 EMRK begründen eigenständige Individualrechte, und Art. 8 BV entfaltet im Unterhaltsstreit zwischen Privatpersonen keine direkte Drittwirkung (E. 2.3.1–2.3.2). Im Grundsatz gilt für alle Unterhaltskategorien die zweistufige Methode mit Überschussverteilung (BGE 147 III 265, 293, 301), doch bleiben begründete Ausnahmen insbesondere bei aussergewöhnlich günstigen finanziellen Verhältnissen vorbehalten (E. 7.1.2). Bei einem Durchschnittseinkommen von rund Fr. 1,6 Mio. pro Jahr (Fr. 1'616'960.--), komplexen Finanzverhältnissen und einer hohen (geschätzt mindestens Fr. 70'000.-- monatlich), wegen konjunktureller und währungsbedingter Wertschwankungen, Wertschriftenverkäufen und Reinvestitionen aber kaum bezifferbaren Sparquote war die Anwendung der einstufigen Methode nicht willkürlich — auch bei behauptetem tieferem Einkommen nach der Trennung, solange dieses zur Zahlung der Beiträge ausreicht (E. 7.2, 7.4). Der Unterhaltsgläubiger hat den konkret gelebten Standard nachzuweisen; bei insgesamt bescheidener Lebensführung (ohne willkürlich festgestellte finanzielle Deprivation, E. 5) darf eine Vervielfachung des betreibungsrechtlichen Grundbetrags ohne konkreten Mehrbedarfsnachweis abgelehnt werden (Mitwirkungspflicht auch unter Art. 296 Abs. 1 ZPO; E. 8.2.4, 8.4), und es bedarf keiner zweistufigen Kontroll- oder Schattenrechnung (E. 9). Für die Zeit vor dem Auszug vermittelt Art. 164 ZGB keinen Anspruch auf einen Sparanteil bzw. eine Aufteilung der Sparquote (E. 6.3.2.4).
+- **E. 7.4** (wörtlich): «Gemäss den vorinstanzlichen Feststellungen war die finanzielle Situation der Parteien vor der Trennung sowohl sehr komfortabel (Einkommen von durchschnittlich gut 1.6 Mio. Franken pro Jahr in den drei Jahren vor der Trennung) als auch sehr komplex (aufgrund von währungsbedingten Wertschwankungen sowie Verkäufen von Wertschriften und Reinvestitionen kaum bezifferbare Sparquote). Vor dem Hintergrund der oben wiedergegebenen Rechtsprechung und den zitierten Lehrmeinungen (E. 7.1.3) ist es daher mindestens nicht willkürlich, beim Vorliegen solcher Verhältnisse die einstufige Methode anzuwenden.»
+- **Hinweis**: Link über opencaselaw als Rückfallebene, da entscheidsuche.ch den am 16.12.2026 veröffentlichten Entscheid noch nicht führt; vollständiger deutscher Originaltext (Sachverhalt A–C, E. 1–10) geprüft.
+- **Einschlägig für**: Abs. 1 Ziff. 1 (Art. 163, Art. 285 ZGB; Methodenwahl, Sparquote, Grundbedarf); Art. 164 ZGB; Verfahren (Art. 98, Art. 106 Abs. 2 BGG; Art. 296 Abs. 1 ZPO)
+
+---
 
 ### [BGer 5A_997/2025 vom 25. November 2026 — Vermögenssteuer im familienrechtlichen Existenzminimum bei günstigen Verhältnissen](https://mcp.opencaselaw.ch/entscheid/bger_5A_997_2025)
 - **Thema**: Eheschutzunterhalt (Art. 176 Abs. 1 Ziff. 1 i.V.m. Art. 163 ZGB); familienrechtliches Existenzminimum bei günstigen Verhältnissen; Einbezug der Vermögenssteuer in die laufende Steuerlast; Willkürverbot (Art. 9 BV, Art. 98 BGG)
@@ -505,4 +518,4 @@ Die Kommentierung zu Art. 176 ZGB weist drei echte Divergenzen auf, die in der �
 
 ---
 
-*Letzte Aktualisierung: 11. Dezember 2026. Bestand vom 24. September 2026 sowie seither ergänzte Entscheide (inkl. BGer 5A_997/2025 und BGer 5A_516/2026) im Volltext geprüft; Linkziel für BGer 5A_997/2025, BGer 5A_516/2026 und BGer 5A_621/2025 über opencaselaw als Rückfallebene.*
+*Letzte Aktualisierung: 16. Dezember 2026. Bestand vom 24. September 2026 sowie seither ergänzte Entscheide (inkl. BGer 5A_1028/2025, BGer 5A_997/2025 und BGer 5A_516/2026) im Volltext geprüft; Linkziel für BGer 5A_1028/2025, BGer 5A_997/2025, BGer 5A_516/2026 und BGer 5A_621/2025 über opencaselaw als Rückfallebene.*

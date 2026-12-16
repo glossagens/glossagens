@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 255 StPO"
 weight: 99
 date: 2026-08-30
-lastmod: 2026-11-23
+lastmod: 2026-12-16
 description: "Übersicht der Rechtsprechung zu Art. 255 StPO: Leitentscheide des Bundesgerichts sowie Bundesgerichts- und Kantonsgerichtsurteile zu DNA-Probenahme, CODIS-Profilierung, Schwellenwerten, Polizeikompetenzen und Löschungsfristen."
 tags: ["Rechtsprechung", "StPO", "DNA-Profil", "Probenahme", "Wangenabstrich", "CODIS", "Verhältnismässigkeit", "Polizei", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung von BGer 7B_944/2025 vom 27. November 2026 (publiziert am 16.12.2026): Bestätigung der Rechtsprechung aus BGer 7B_139/2026 zur zwingenden Feststellung früherer DNA-Profilierungen und der konkreten Löschfrist nach Art. 16 DNA-Profil-Gesetz (Aufhebung und Rückweisung nach Art. 112 Abs. 3 BGG wegen unvollständigem Sachverhalt trotz behaupteter Speicherung bis 2044) sowie verfahrensrechtliche Präzisierungen (Endentscheidcharakter bei Art. 255 Abs. 1bis StPO; Unzulässigkeit subsidiärer Feststellungsbegehren und neuer Anträge auf Probenvernichtung ausserhalb des Streitgegenstands nach Art. 80 Abs. 1 und Art. 99 Abs. 2 BGG). Volltext direkt am lokal vorliegenden Originaltext (bger_7B_944_2025.txt: Sachverhalt, E. 1.1–1.2, E. 2.1–2.4, E. 3 und Dispositiv) geprüft; Verlinkung auf OpenCaseLaw-Rückfall-URL."
   - date: 2026-11-23
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -111,6 +115,18 @@ revisions:
 
 ---
 
+### [BGer 7B_944/2025 vom 27. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_944_2025) E. 1.1–1.2 und E. 2.2–2.3
+- **Thema**: Verhältnismässigkeit einer erneuten DNA-Profilierung (Art. 255 Abs. 1bis StPO) bei mutmasslich bestehendem CODIS-Profil; Feststellung der Löschfrist nach Art. 16 DNA-Profil-Gesetz und Aufhebung nach Art. 112 Abs. 3 BGG; Endentscheidcharakter sowie Unzulässigkeit subsidiärer Feststellungsbegehren und neuer Anträge auf Probenvernichtung
+- **Sachverhalt**: Am 9. Juni 2025 hielt die Genfer Polizei den im November 2003 geborenen senegalesischen Staatsangehörigen A. an und warf ihm insbesondere einen rechtswidrigen Aufenthalt vor. Sein Strafregister wies keine rechtskräftige Verurteilung auf, jedoch zwei hängige Verfahren (wegen rechtswidrigen Aufenthalts und Hinderung einer Amtshandlung sowie wegen Widerhandlung gegen Art. 19 BetmG). Am 10. Juni 2025 ordnete die Staatsanwaltschaft Genf gestützt auf Art. 255 Abs. 1bis StPO die Erstellung seines DNA-Profils wegen des früheren polizeilichen Verdachts eines Betäubungsmitteldelikts nach Art. 19 BetmG an. Die Genfer Chambre pénale de recours wies die Beschwerde am 31. Juli 2025 ab und bemerkte zur Behauptung des Beschwerdeführers, sein Profil sei bereits früher (namentlich am 23. Mai 2025 sowie zwischen 2019 und 2024) erstellt worden und stehe in CODIS mutmasslich bis 2044 zur Verfügung («potentiellement à disposition des autorités jusqu'en 2044»), lediglich beiläufig, ein bereits bestehendes Profil sei angesichts der gesetzlichen Löschfristen nicht entscheidend.
+- **Kernaussage**:
+  1. Eine gestützt auf Art. 255 Abs. 1bis StPO zur Aufklärung möglicher anderer, bereits begangener Verbrechen oder Vergehen ohne Zusammenhang zum hängigen Verfahren angeordnete DNA-Profilerstellung bildet einen beim Bundesgericht anfechtbaren Endentscheid im Sinne von Art. 90 BGG (E. 1.1.1 mit Hinweis auf BGer 7B_139/2026 E. 2.3).
+  2. Subsidiäre Feststellungsbegehren zu Grundrechtsverletzungen (Art. 10 Abs. 2, Art. 13 BV; Art. 6 Ziff. 1, Art. 8 EMRK) sind unzulässig, soweit diese Rügen im Rahmen von Reformationsbegehren geprüft werden können; eine erstmals vor Bundesgericht erhobene Diskriminierungsrüge (Art. 8 BV, Art. 14 EMRK) scheitert an Art. 80 Abs. 1 BGG (E. 1.2.1). Betraf die angefochtene Verfügung nur die Profilerstellung und nicht die Probenahme, ist ein neuer Antrag auf Vernichtung der entnommenen DNA-Proben mangels Begründung (Art. 42 Abs. 2 BGG) sowie als unzulässiges neues Begehren ausserhalb des Streitgegenstands (Art. 80 Abs. 1 und Art. 99 Abs. 2 BGG) unzulässig (E. 1.2.2).
+  3. Unter Bestätigung von BGer 7B_642/2025 (E. 4.3.2 f.) und BGer 7B_139/2026 (E. 5.5.1 f.) hält das Bundesgericht fest, dass das Löschdatum eines bereits im Informationssystem erfassten DNA-Profils nach Art. 16 DNA-Profil-Gesetz (anwendbar über Art. 259 StPO) für die Verhältnismässigkeitsprüfung einer Neuanordnung entscheidend ist: Reicht die Löschfrist länger als die Verjährungsfrist der nach Art. 255 Abs. 1bis StPO untersuchten Taten, ist eine neue Profilierung unverhältnismässig (E. 2.2.1–2.2.4).
+  4. Gibt das kantonale Gericht eine behauptete frühere Profilierung bloss im Prozesssachverhalt wieder und hält es in seinen Erwägungen lediglich beiläufig fest, der Umstand, dass das Profil bereits erstellt worden sei («aurait d'ores et déjà été établi»), sei nicht massgebend, fehlen verbindliche Sachverhaltsfeststellungen zu früheren Profilierungsanordnungen und zur konkreten Löschfrist nach Art. 16 DNA-Profil-Gesetz. Das Bundesgericht hebt den Entscheid daher teilweise auf und weist die Sache nach Art. 112 Abs. 3 BGG an die Vorinstanz zurück (E. 2.3 und Dispositiv Ziff. 1).
+- **Einschlägig für**: Art. 255 Abs. 1bis und Art. 259 StPO; Art. 16 DNA-Profil-Gesetz; Art. 36 BV; Art. 42 Abs. 2, Art. 80 Abs. 1, Art. 90, Art. 99 Abs. 2 und Art. 112 Abs. 3 BGG
+
+---
+
 ### [BGer 7B_936/2025 vom 14. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_936_2025) E. 2.3
 - **Thema**: Verhältnismässigkeit einer erneuten DNA-Profilierung (Art. 255 Abs. 1bis StPO) bei bestehendem CODIS-Profil; Löschfrist als entscheidender Massstab; Begründungsmangel und Aufhebung nach Art. 112 Abs. 3 BGG
 - **Sachverhalt**: Der portugiesische Staatsangehörige A. wurde im Juli 2025 im Rahmen einer Genfer Polizeiaktion gegen den Strassenbetäubungsmittelhandel beim Verkauf von Kokain festgenommen. Ihm wurden mehrfacher Betäubungsmittelhandel sowie die Missachtung einer gerichtlichen Landesverweisung vorgeworfen; er wies neun Vorstrafen auf. Die Staatsanwaltschaft Genf ordnete die Erstellung eines DNA-Profils nach Art. 255 Abs. 1bis StPO an. A. erhob Beschwerde und machte geltend, sein Profil sei bereits mehrfach erstellt worden und im CODIS gespeichert, möglicherweise bis 2044. Die Genfer Chambre pénale de recours wies die Beschwerde ab mit der Erwägung, «selbst wenn das DNA-Profil bereits erstellt worden wäre und dessen Löschung erst nach vielen Jahren erfolgen würde», bestehe stets ein überwiegendes öffentliches Interesse.
@@ -140,6 +156,18 @@ revisions:
   2. Unter Bestätigung der Grundsatzrechtsprechung gemäss BGer 7B_139/2026 (E. 5.5.1 f.) ist die im CODIS (Art. 16 DNA-Profil-Gesetz) registrierte Löschfrist des bestehenden Profils ein zentrales Kriterium für die Verhältnismässigkeit einer erneuten Profilierung: Ist die Löschfrist länger als die Verfolgungsverjährung der mutmasslich begangenen Taten, steht das Profil für alle Abgleiche zur Verfügung und eine Neuanordnung ist mangels Erforderlichkeit unverhältnismässig (E. 2.3.2).
   3. Stellt das kantonale Gericht im Sachverhalt nicht fest, ob und bis wann bereits ein DNA-Profil der beschuldigten Person im CODIS gespeichert ist, fehlt die tatsächliche Grundlage für die Verhältnismässigkeitsprüfung. Dieser Mangel verletzt Art. 112 Abs. 1 lit. b BGG und führt zur Aufhebung des Entscheids und Rückweisung an die Vorinstanz gestützt auf Art. 112 Abs. 3 BGG (E. 2.2.2, 2.3.2 f.).
 - **Einschlägig für**: Art. 255 Abs. 1bis StPO; Art. 197 Abs. 1 lit. c und d StPO; Art. 16 DNA-Profil-Gesetz; Art. 112 Abs. 1 lit. b und Abs. 3 BGG
+
+---
+
+### [BGer 7B_944/2025 vom 27. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_944_2025) E. 1.1–1.2 und E. 2.2–2.3
+- **Thema**: Verhältnismässigkeit einer erneuten DNA-Profilierung (Art. 255 Abs. 1bis StPO) bei mutmasslich bestehendem CODIS-Profil; Feststellung der Löschfrist nach Art. 16 DNA-Profil-Gesetz und Aufhebung nach Art. 112 Abs. 3 BGG; Endentscheidcharakter sowie Unzulässigkeit subsidiärer Feststellungsbegehren und neuer Anträge auf Probenvernichtung
+- **Sachverhalt**: Am 9. Juni 2025 hielt die Genfer Polizei den im November 2003 geborenen senegalesischen Staatsangehörigen A. an und warf ihm insbesondere einen rechtswidrigen Aufenthalt vor. Sein Strafregister wies keine rechtskräftige Verurteilung auf, jedoch zwei hängige Verfahren (wegen rechtswidrigen Aufenthalts und Hinderung einer Amtshandlung sowie wegen Widerhandlung gegen Art. 19 BetmG). Am 10. Juni 2025 ordnete die Staatsanwaltschaft Genf gestützt auf Art. 255 Abs. 1bis StPO die Erstellung seines DNA-Profils wegen des früheren polizeilichen Verdachts eines Betäubungsmitteldelikts nach Art. 19 BetmG an. Die Genfer Chambre pénale de recours wies die Beschwerde am 31. Juli 2025 ab und bemerkte zur Behauptung des Beschwerdeführers, sein Profil sei bereits früher (namentlich am 23. Mai 2025 sowie zwischen 2019 und 2024) erstellt worden und stehe in CODIS mutmasslich bis 2044 zur Verfügung («potentiellement à disposition des autorités jusqu'en 2044»), lediglich beiläufig, ein bereits bestehendes Profil sei angesichts der gesetzlichen Löschfristen nicht entscheidend.
+- **Kernaussage**:
+  1. Eine gestützt auf Art. 255 Abs. 1bis StPO zur Aufklärung möglicher anderer, bereits begangener Verbrechen oder Vergehen ohne Zusammenhang zum hängigen Verfahren angeordnete DNA-Profilerstellung bildet einen beim Bundesgericht anfechtbaren Endentscheid im Sinne von Art. 90 BGG (E. 1.1.1 mit Hinweis auf BGer 7B_139/2026 E. 2.3).
+  2. Subsidiäre Feststellungsbegehren zu Grundrechtsverletzungen (Art. 10 Abs. 2, Art. 13 BV; Art. 6 Ziff. 1, Art. 8 EMRK) sind unzulässig, soweit diese Rügen im Rahmen von Reformationsbegehren geprüft werden können; eine erstmals vor Bundesgericht erhobene Diskriminierungsrüge (Art. 8 BV, Art. 14 EMRK) scheitert an Art. 80 Abs. 1 BGG (E. 1.2.1). Betraf die angefochtene Verfügung nur die Profilerstellung und nicht die Probenahme, ist ein neuer Antrag auf Vernichtung der entnommenen DNA-Proben mangels Begründung (Art. 42 Abs. 2 BGG) sowie als unzulässiges neues Begehren ausserhalb des Streitgegenstands (Art. 80 Abs. 1 und Art. 99 Abs. 2 BGG) unzulässig (E. 1.2.2).
+  3. Unter Bestätigung von BGer 7B_642/2025 (E. 4.3.2 f.) und BGer 7B_139/2026 (E. 5.5.1 f.) hält das Bundesgericht fest, dass das Löschdatum eines bereits im Informationssystem erfassten DNA-Profils nach Art. 16 DNA-Profil-Gesetz (anwendbar über Art. 259 StPO) für die Verhältnismässigkeitsprüfung einer Neuanordnung entscheidend ist: Reicht die Löschfrist länger als die Verjährungsfrist der nach Art. 255 Abs. 1bis StPO untersuchten Taten, ist eine neue Profilierung unverhältnismässig (E. 2.2.1–2.2.4).
+  4. Gibt das kantonale Gericht eine behauptete frühere Profilierung bloss im Prozesssachverhalt wieder und hält es in seinen Erwägungen lediglich beiläufig fest, der Umstand, dass das Profil bereits erstellt worden sei («aurait d'ores et déjà été établi»), sei nicht massgebend, fehlen verbindliche Sachverhaltsfeststellungen zu früheren Profilierungsanordnungen und zur konkreten Löschfrist nach Art. 16 DNA-Profil-Gesetz. Das Bundesgericht hebt den Entscheid daher teilweise auf und weist die Sache nach Art. 112 Abs. 3 BGG an die Vorinstanz zurück (E. 2.3 und Dispositiv Ziff. 1).
+- **Einschlägig für**: Art. 255 Abs. 1bis und Art. 259 StPO; Art. 16 DNA-Profil-Gesetz; Art. 36 BV; Art. 42 Abs. 2, Art. 80 Abs. 1, Art. 90, Art. 99 Abs. 2 und Art. 112 Abs. 3 BGG
 
 ---
 
@@ -238,4 +266,4 @@ revisions:
 
 ---
 
-*Stand der Rechtsprechung: 23. November 2026*
+*Stand der Rechtsprechung: 16. Dezember 2026*

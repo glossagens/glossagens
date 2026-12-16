@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 47 AIG"
 weight: 99
 date: 2026-11-24
-lastmod: 2026-11-24
+lastmod: 2026-12-16
 description: "Übersicht der Entscheide zu Art. 47 AIG – Frist für den Familiennachzug und nachträglicher Familiennachzug"
 tags: ["Rechtsprechung", "AIG", "Familiennachzug", "Nachzugsfrist", "Wichtige familiäre Gründe"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_454/2026 vom 10. November 2026 (Wiedererwägung, bereits früher berücksichtigte psychische Beeinträchtigungen der Kinder, Zumutbarkeit der Rückkehr nach Tunesien und unbeachtliches fait accompli nach Visumseinreise; Vorinstanz SG VG B 2026/18). Originaltext direkt geprüft; Verlinkung via Rückfall-URL (mcp.opencaselaw.ch)."
   - date: 2026-11-24
     by: "Antigravity Agent"
     model: "gemini-4-neon-medium"
@@ -92,6 +96,11 @@ revisions:
 [BGer 2C_24/2026 vom 17. August 2026 E. 3.2.3–3.2.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-24-2026_2026-08-17.html#consideration_3.2.3)
 * **Sachverhalt:** Philippinische Eltern mit Niederlassungsbewilligung ersuchten 2024 verspätet um Nachzug ihrer 2015 auf den Philippinen geborenen Tochter, die dort bei der Grossmutter und weiteren erwachsenen Verwandten aufwuchs.
 * **Kernaussage:** Auch wenn ein zehnjähriges Kind die Altersgrenze erheblicher Entwurzelung noch nicht vollständig erreicht hat, begründet der blosse Wunsch nach täglicher elterlicher Betreuung bei unverändert stabiler Betreuung im Heimatland keinen wichtigen familiären Grund nach Art. 47 Abs. 4 AIG.
+
+### **Wiedererwägung nach rechtskräftiger Abweisung und *fait accompli* nach Visumseinreise**
+[BGer 2C_454/2026 vom 10. November 2026 E. 4.2 und 5.2–5.5](https://mcp.opencaselaw.ch/entscheid/bger_2C_454_2026) (Vorinstanz: [SG VG B 2026/18 vom 26. Juni 2026](https://www.entscheidsuche.ch/docs/SG_Gerichte/SG_VG_001_B-2026-18_2026-06-26.pdf))
+* **Sachverhalt:** Ein seit 1998 in der Schweiz lebender tunesischer Staatsangehöriger (Aufenthaltsbewilligung) stellte nach rechtskräftiger Abweisung eines ersten Nachzugsgesuchs (2017) und Nichteintreten auf ein zweites Gesuch (2018) im Mai 2025 ein neues Gesuch für seine 2010 geheiratete Ehefrau und die beiden Söhne (geb. 2011 und 2014), nachdem diese im Dezember 2024 mit einem bis 6. Januar 2025 gültigen Visum eingereist und in der Schweiz geblieben waren.
+* **Kernaussage:** Ein erneutes Gesuch unterliegt den Wiedererwägungsvoraussetzungen; bereits 2017 gewürdigte psychische Belastungen der Kinder bilden bei zumutbarer Rückkehr des Gesuchstellers nach Tunesien und Behandelbarkeit im Heimatland keine wesentliche Sachverhaltsänderung. Die schulische Integration und Förderung während des eigenmächtigen Verbleibs in der Schweiz begründen ein rechtsstaatlich unbeachtliches *fait accompli* und keinen wichtigen familiären Grund nach Art. 47 Abs. 4 AIG bzw. Art. 8 EMRK.
 
 ### **Vertrauensschutz und Fristwiederherstellung bei fehlerhafter Behördenauskunft**
 [ZH VG VB.2025.00064 vom 12. März 2025](https://www.entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2025-00064_2025-03-12.html)

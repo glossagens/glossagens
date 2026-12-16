@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 8 AVIG"
 weight: 99
 date: 2026-09-09
-lastmod: 2026-12-05
+lastmod: 2026-12-16
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu den Anspruchsvoraussetzungen nach Art. 8 AVIG"
 tags: ["Rechtsprechung", "AVIG", "Anspruchsvoraussetzungen", "Vermittlungsfähigkeit", "Beitragszeit", "Arbeitgeberähnliche Stellung"]
 revisions:
+  - date: 2026-12-16
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 8C_381/2026 vom 17. November 2026 (Portage salarial, Beitragszeit nach Art. 8 Abs. 1 lit. e i.V.m. Art. 13 Abs. 1 und Art. 2 Abs. 1 lit. a AVIG sowie Eigenprüfung des Beitragsstatuts durch die Arbeitslosenkasse) unter II. ergänzt; Belege gegen den vollständigen französischen Originaltext (Sachverhalt, E. 1–8, Dispositiv) geprüft, Verlinkung mangels Treffer auf entscheidsuche.ch über die Rückfall-URL auf opencaselaw."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -140,6 +144,14 @@ revisions:
 
 ---
 
+### [BGer 8C_381/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_381_2026) (17.11.2026)
+- **Thema**: **Keine Beitragszeit bei Abrechnung über *Portage salarial* und Befugnis der Kasse zur Eigenprüfung trotz AHV-Statut**
+- **Kernaussage**: Die Abgrenzung zwischen unselbstständiger und selbstständiger Erwerbstätigkeit richtet sich in der Arbeitslosenversicherung grundsätzlich nach dem AHV-Beitragsstatut, das unter Vorbehalt eines offensichtlichen Irrtums verbindlich ist (E. 4). Personen, die ihre Tätigkeit über ein *Portage-salarial*-Unternehmen abrechnen, gelten aus sozialversicherungsrechtlicher Sicht jedoch im Allgemeinen als Selbstständigerwerbende (Bestätigung von BGer 8C_312/2022) und erwerben mangels Beitragspflicht als Arbeitnehmer (Art. 2 Abs. 1 lit. a AVIG) keine Beitragszeit nach Art. 8 Abs. 1 lit. e i.V.m. Art. 13 Abs. 1 AVIG; in solchen Konstellationen sind die Arbeitslosenkasse und das kantonale Gericht befugt, das Erwerbsstatut vertieft selbst zu prüfen und nicht bei summarischen Mitteilungen der AHV-Durchführungsorgane stehen zu bleiben (E. 7.2.1). Bei investitionsarmen Beratungsleistungen tritt das Kriterium des wirtschaftlichen Risikos hinter jenes der wirtschaftlichen und organisatorischen Unabhängigkeit zurück, wobei sämtliche Umstände des Verhältnisses sowohl zur Portage-Gesellschaft als auch zu den Endkunden gesamthaft zu würdigen sind (E. 5, E. 7.2.2–7.2.3).
+- **Sachverhalt**: Eine Versicherte verfügte innerhalb der Beitragsrahmenfrist vom 1. Januar 2022 bis 31. Dezember 2023 nur über neun Monate unselbstständiger Beschäftigung bei ihrer früheren Arbeitgeberin. Vom 1. Oktober bis 29. Dezember 2023 rechnete sie Beratungstätigkeiten als Projektleiterin für zwei Endkunden über eine *Portage-salarial*-Gesellschaft ab, welche lediglich 3 % Verwaltungskosten abzog, während die Versicherte Arbeitnehmer- und Arbeitgeberbeiträge selbst trug, ihre Kundschaft selbst akquirierte, Pauschalpreise (EUR 10'000 bzw. Fr. 3'000.–) aushandelte, die Auftragsverträge direkt und ohne Erwähnung der Portage-Gesellschaft abschloss und im Homeoffice zeitlich sowie örtlich frei arbeitete. Die Kantonale Arbeitslosenkasse Waadt verneinte den Leistungsanspruch ab 1. Januar 2024 mangels zwölfmonatiger Beitragszeit. Das Kantonsgericht Waadt und das Bundesgericht wiesen die Beschwerde ab: Weder eine Honorarhaftungsbegrenzung noch eine nachvertragliche Konkurrenzklausel oder eine blosse Pflicht zum Stundenreporting vermochten im Gesamtbild ein Arbeitsverhältnis zu begründen.
+- **Einschlägig für**: Art. 8 Abs. 1 lit. e i.V.m. Art. 13 Abs. 1, Art. 9 Abs. 3 und Art. 2 Abs. 1 lit. a AVIG
+
+---
+
 ### [BGer 8C_545/2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-545-2021_2022-05-04.html) (04.05.2022)
 - **Thema**: **Erlöschen des Anspruchs nach Art. 8 Abs. 1 lit. d AVIG bei AHV-Rentenvorbezug**
 - **Kernaussage**: Der Vorbezug einer AHV-Altersrente nach Art. 40 Abs. 1 AHVG führt zum sofortigen Erlöschen des Anspruchs auf Arbeitslosenentschädigung. Eine angebliche mündliche Falschauskunft eines Kassenmitarbeiters begründet mangels schriftlicher Bestätigung keinen Vertrauensschutz nach Art. 9 BV; die unterlassene Protokollierung führt nicht zur Beweislastumkehr.
@@ -200,4 +212,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-05*
+*Letzte Aktualisierung: 2026-12-16*
