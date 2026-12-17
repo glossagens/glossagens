@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 24 MWSTG"
 weight: 99
 date: 2026-11-20
-lastmod: 2026-11-20
-description: "Übersicht der Leitentscheide und weiteren Gerichtsentscheide zu Art. 24 MWSTG — Bemessungsgrundlage der Mehrwertsteuer, Bruttoprinzip, Entgeltsminderung, Drittvergleich bei eng verbundenen Personen, Tauschverhältnisse und durchlaufende Posten."
-tags: ["Rechtsprechung", "MWSTG", "Bemessungsgrundlage", "Bruttoprinzip", "Entgeltsminderung", "Drittvergleich", "Retrozessionen", "Bestandespflegekommissionen"]
+lastmod: 2026-12-17
+description: "Übersicht der Leitentscheide und weiteren Gerichtsentscheide zu Art. 24 MWSTG — Bemessungsgrundlage der Mehrwertsteuer, Bruttoprinzip, Entgeltsminderung, Drittvergleich und Vollkostenrechnung bei eng verbundenen Personen, Tauschverhältnisse und durchlaufende Posten."
+tags: ["Rechtsprechung", "MWSTG", "Bemessungsgrundlage", "Bruttoprinzip", "Entgeltsminderung", "Drittvergleich", "Vollkostenrechnung", "Retrozessionen", "Bestandespflegekommissionen"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 9C_408/2026 vom 30. November 2026 (publiziert am 17. Dezember 2026) zu Art. 24 Abs. 2 i.V.m. Art. 79 MWSTG (Vollkostenrechnung bei Fahrzeug- und Parkplatzüberlassung an indirekten Alleinaktionär; Safe-Haven-Zinssätze als Höchst- und keine Mindestsätze). Geprüft anhand des amtlichen Volltexts."
   - date: 2026-11-20
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -14,7 +18,7 @@ revisions:
 
 ← [Zurück zu Art. 24 MWSTG](../)
 
-Die Rechtsprechung zu Art. 24 MWSTG wird geprägt von der strikten Durchsetzung des **Bruttoprinzips** (Abs. 1), den engen Schranken für **Entgeltsminderungen** und der konsequenten Anwendung des **Drittvergleichs** («dealing at arm's length») bei Leistungen an eng verbundene Personen (Abs. 2). Nach der bundesgerichtlichen Leitjudikatur (insb. [BGE 149 II 290](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-149-II-290_2023.html) und [BGer 9C_563/2025](https://mcp.opencaselaw.ch/entscheid/bger_9C_563_2025)) ist die mehrwertsteuerliche Bemessungsgrundlage dem Handelsrecht als Leitrecht nachgebildet: Verrechnungen von gegenseitigen Forderungen, Aufwänden und Erträgen oder die vertragliche Weiterleitung von Drittleistungen dürfen den steuerbaren Umsatz nicht saldierend schmälern.
+Die Rechtsprechung zu Art. 24 MWSTG wird geprägt von der strikten Durchsetzung des **Bruttoprinzips** (Abs. 1), den engen Schranken für **Entgeltsminderungen** und der konsequenten Anwendung des **Drittvergleichs** («dealing at arm's length») bei Leistungen an eng verbundene Personen (Abs. 2). Nach der bundesgerichtlichen Leitjudikatur (insb. [BGE 149 II 290](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-149-II-290_2023.html) und [BGer 9C_563/2025](https://mcp.opencaselaw.ch/entscheid/bger_9C_563_2025)) ist die mehrwertsteuerliche Bemessungsgrundlage dem Handelsrecht als Leitrecht nachgebildet: Verrechnungen von gegenseitigen Forderungen, Aufwänden und Erträgen oder die vertragliche Weiterleitung von Drittleistungen dürfen den steuerbaren Umsatz nicht saldierend schmälern. Bei Leistungen an Nahestehende — auch ohne Zahlung eines Entgelts — präzisiert [BGer 9C_408/2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026) die Drittpreisschätzung mittels Vollkostenrechnung nach Art. 79 MWSTG analog samt ihrer Grenze bei den Safe-Haven-Zinssätzen.
 
 ---
 
@@ -81,6 +85,16 @@ Die Rechtsprechung zu Art. 24 MWSTG wird geprägt von der strikten Durchsetzung 
 ---
 
 ## II. Weitere Entscheide (BGer, BVGer, kantonal)
+
+### [BGer 9C_408/2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026) vom 30. November 2026 (publiziert am 17. Dezember 2026) — E. 3–6
+
+- **Thema**: Drittpreisschätzung nach Art. 24 Abs. 2 MWSTG (i.V.m. Art. 79 MWSTG analog) mittels Vollkostenrechnung bei dauernder Zurverfügungstellung von Oldtimer-Fahrzeugen und unentgeltlichen Einstellplätzen an den indirekten Alleinaktionär; kalkulatorische Abschreibungen und Steuern als Kostenbasis; Safe-Haven-Zinssätze des ESTV-Rundschreibens als Höchst- und nicht Mindestsätze.
+- **Sachverhalt**: Eine im Kauf, Verkauf, in der Lagerung, Restaurierung und Vermietung von Fahrzeugen (insb. Oldtimern) tätige Aktiengesellschaft wurde zu 100 % von einer Holdinggesellschaft gehalten, deren Alleinaktionär eine natürliche Person war. Diese nutzte als indirekter Alleinaktionär (eng verbundene Person nach Art. 3 lit. h MWSTG) sämtliche Oldtimer-Fahrzeuge der Gesellschaft dauernd ausschliesslich privat gegen ein verrechnetes Entgelt von lediglich 0,25 % der Anschaffungskosten pro Jahr; für luxuriös ausgestattete Parkplätze im 2019 fertiggestellten Betriebsgebäude verrechnete die Gesellschaft gar kein Entgelt. Die ESTV schätzte das drittpreiskonforme Entgelt für die Steuerperioden 2015–2019 (vor Bundesgericht noch 2016–2019 streitig) anhand einer Vollkostenrechnung (inkl. kalkulatorischer Abschreibungen von 10 % auf Fahrzeugen und 4 % auf dem Betriebsgebäude gemäss Merkblatt A/1995, 1 % Betriebs-/Unterhaltskosten, Versicherungen, Steuern, 10 % Gemeinkosten- und Gewinnzuschlag) und rechnete zusätzlich zum verbuchten Zinsaufwand auf dem Darlehen der Muttergesellschaft (0,26 %; Fr. 31'686.-) fiktive Zinsen von Fr. 40'991.- gestützt auf das ESTV-Rundschreiben «Steuerlich anerkannte Zinssätze 2019» hinzu. Das Bundesverwaltungsgericht wies die Sache teilweise (u.a. wegen Verjährung der Steuerperiode 2015 und wegen eines Berechnungsfehlers) an die ESTV zurück.
+- **Kernaussage**: Art. 24 Abs. 2 MWSTG greift nicht nur bei einem zu niedrig deklarierten Entgelt, sondern auch dann, wenn mangels Zahlung überhaupt kein Entgelt vereinnahmt wird, aber ein Leistungsverhältnis besteht. Ein Entgelt von 0,25 %/Jahr hält dem Drittvergleich nicht stand (weit unter dem Pauschalsatz von 0,8 %/Monat für überwiegend geschäftlich genutzte Fahrzeuge); bei dauernder Verfügbarkeit sämtlicher Fahrzeuge ist unerheblich, dass jeweils nur ein Fahrzeug gefahren werden kann. Die Schätzung des Drittpreises erfolgt nach den Grundsätzen der Ermessenstaxation (Art. 79 MWSTG analog) und zulässigerweise mittels Vollkostenrechnung. Kalkulatorische Abschreibungen (10 % auf Luxus-Oldtimern und 4 % auf dem Neubau gemäss Merkblatt A/1995), 1 % pauschale Betriebs- und Unterhaltskosten sowie die vom Unternehmen zu tragenden Steuern sind sachgerechte Elemente der Kostenbasis; bei Einstellplätzen im Luxussegment ist ein Vergleich mit tieferpreisigen Drittangeboten nicht zwingend. Hingegen stellen die Safe-Haven-Zinssätze des ESTV-Rundschreibens bei Vorschüssen von Beteiligten lediglich **Höchstsätze** («Zinssatz höchstens») zur Vermeidung übersetzter Zinsvergütungen und **keine Mindestsätze** dar; geringere tatsächliche Zinskosten (hier 0,26 %) dürfen in der Vollkostenrechnung deshalb nicht fiktiv aufgestockt werden.
+- **Ausgang**: Teilweise Gutheissung der Beschwerde (Streichung der zusätzlich berücksichtigten Zinskosten von Fr. 40'991.-) und Rückweisung an die ESTV zur Neuberechnung der Steuer und der Verzugszinsen; Auferlegung der Gerichtskosten von Fr. 7'500.- an die Beschwerdeführerin wegen nur marginalen Obsiegens.
+- **Einschlägig für**: Art. 24 Abs. 2 MWSTG, Art. 3 lit. h MWSTG, Art. 79 MWSTG; Konzern- und Beteiligungsstrukturen, Oldtimer- und Luxusgütergesellschaften, Vollkostenrechnung, Safe-Haven-Zinssätze.
+
+---
 
 ### [BVGE 2025 III/4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2025-III-4_2025-08-13.pdf) (A-620/2024 / A-2792/2023 vom 13. August 2025) — E. 2.3, 4.3, 4.5
 

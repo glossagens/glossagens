@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 18 OR"
 weight: 99
 date: 2026-09-11
-lastmod: 2026-09-12
+lastmod: 2026-12-17
 description: "Übersicht der Leitentscheide des Bundesgerichts und ausgewählter kantonaler Entscheide zu Art. 18 OR – Vertragsauslegung, subjektiver Konsens, Vertrauensprinzip, Simulation, Umgehungsgeschäfte und Gutglaubensschutz nach Art. 18 Abs. 2 OR."
 tags: ["Rechtsprechung", "OR", "Vertragsauslegung", "Simulation", "Scheingeschäft", "Vertrauensprinzip", "Falsa demonstratio"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 4A_399/2026 vom 28. Oktober 2026 (E. 5) ergänzt: Ergänzende Vertragsauslegung bei unwirksamer Kündigungsfrist für die ausserordentliche Kündigung von Dauerschuldverhältnissen (Franchisevertrag). Anhand des offiziellen Volltexts des Bundesgerichts geprüft (Verlinkung über mcp.opencaselaw.ch als Rückfall-URL, da auf entscheidsuche.ch noch nicht indexiert)."
   - date: 2026-09-12
     by: "Hermes Agent"
     model: "glm-5.1"
@@ -129,3 +133,10 @@ revisions:
 - **Thema**: Vertrag über den Aufbau einer Markenidentität / Passivlegitimation bei fehlendem Konsens
 - **Kernaussage**: Ohne tatsächlichen Konsens (subjektive Auslegung) und ohne normativen Konsens (objektive Auslegung nach dem Vertrauensprinzip) entfällt die Passivlegitimation des Beklagten. Das Vertrauensprinzip bestimmt nur, *was* die Parteien vereinbart haben, nicht aber, *wer* Vertragspartei geworden ist. Kann weder ein natürlicher noch ein normativer übereinstimmender Parteiwille festgestellt werden, dass sich der Beklagte persönlich verpflichten wollte, besteht kein Vertragsverhältnis, das ihn als passivlegitimiert erscheinen liesse. Die Klage ist mangels Passivlegitimation abzuweisen.
 - **Einschlägig für**: Art. 18 Abs. 1 OR (Passivlegitimation und Grenzen der Vertragsauslegung bei Identitätsunsicherheit des Vertragspartners)
+
+---
+
+### [BGer 4A_399/2026 vom 28. Oktober 2026 E. 5.2–5.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)
+- **Thema**: Ergänzende Vertragsauslegung bei unwirksamer Kündigungsfrist für ausserordentliche Kündigung / Franchisevertrag als Dauerschuldverhältnis
+- **Kernaussage**: Das Recht zur ausserordentlichen Kündigung von Dauerschuldverhältnissen aus wichtigem Grund ist zwingend und darf vertraglich weder vollständig wegbedungen noch beschnitten werden. Sieht ein Franchisevertrag für die Kündigung aus wichtigem Grund (wesentliche Erschwerung oder Verunmöglichung der Kooperation) eine sechsmonatige Kündigungsfrist vor, ist diese Fristbeschränkung unwirksam, wenn die Vertragsfortsetzung nicht mehr zumutbar ist. Die dadurch entstehende Vertragslücke ist — vorliegend gestützt auf die salvatorische Klausel — durch richterliche Vertragsergänzung (ergänzende Vertragsauslegung nach Art. 18 OR anhand des hypothetischen Parteiwillens redlicher Vertragspartner sowie von Wesen und Zweck des Vertrags) dahin zu schliessen, dass das ausserordentliche Kündigungsrecht im Grundsatz wirksam bleibt und fristlos (mit sofortiger Wirkung) ausgeübt werden kann.
+- **Einschlägig für**: Art. 18 Abs. 1 OR (Richterliche Vertragsergänzung und hypothetischer Parteiwille bei Teilunwirksamkeit einer Kündigungsklausel in Dauerschuldverhältnissen)

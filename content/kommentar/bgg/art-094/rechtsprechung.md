@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 94 BGG"
 weight: 99
 date: 2026-07-03
-lastmod: 2026-09-01
+lastmod: 2026-12-17
 description: "Übersicht der Entscheide zu Art. 94 BGG (Rechtsverweigerungs- und Rechtsverzögerungsbeschwerde, Fristlosigkeit, Säumnis und Rechtsschutzinteresse)."
 tags: ["Rechtsprechung", "BGG", "Rechtsverweigerung", "Rechtsverzögerung", "Säumnis", "Fristlosigkeit"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_1000/2026 vom 7. Dezember 2026 (Rechtsverzögerung bei Suspensiveffektentscheiden im Erwachsenenschutz; Anweisung zum Entscheid innert 10 Tagen trotz hängiger örtlicher Zuständigkeitsfrage; Gegenstandslosigkeit und Kostenfolgen). Entscheidsuche-Abfrage ergab 0 Treffer; französischen Originalvolltext direkt geprüft und Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_5A_1000_2026 gesetzt."
   - date: 2026-09-01
     by: "Antigravity"
     model: "gemini-3.7-flash"
@@ -47,6 +51,14 @@ revisions:
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### [BGer 5A_1000/2026 vom 7. Dezember 2026 E. 1.1 und E. 5–7](https://mcp.opencaselaw.ch/entscheid/bger_5A_1000_2026)
+- **Thema**: Rechtsverzögerung bei Suspensiveffektentscheiden im Erwachsenenschutz
+- **Sachverhalt**: Die Präsidentin der Genfer Aufsichtskammer liess ein am 20. April 2026 gestelltes Gesuch um Wiederherstellung der aufschiebenden Wirkung gegen eine sofort vollstreckbare psychiatrische Begutachtungsanordnung trotz Mahnung vom 17. Juli 2026 über sieben Monate unbehandelt und verwies auf ein anderes Verfahren betreffend die örtliche Zuständigkeit; über ein nach bundesgerichtlicher Rückweisung neu zu beurteilendes Suspensiveffektgesuch betreffend vorsorgliche Beistandschaft entschied sie erst nach Beschwerdeerhebung am 6. November 2026.
+- **Kernaussage**: Entscheide über die aufschiebende Wirkung im Erwachsenenschutz können einen nicht wieder gutzumachenden Nachteil bewirken (Art. 93 Abs. 1 lit. a BGG) und unterliegen bei vorgängiger Mahnung der jederzeitigen Rechtsverzögerungsbeschwerde (Art. 94 i.V.m. Art. 100 Abs. 7 BGG). Eine streitige präjudizielle Frage der örtlichen Zuständigkeit rechtfertigt es nicht, den Entscheid über ein dringliches Suspensiveffektgesuch hinauszuzögern; bei über siebenmonatigem Zuwarten weist das Bundesgericht die Vorinstanz an, innert 10 Tagen zu entscheiden, und verpflichtet den Kanton zur Parteientschädigung (Fr. 2'000.–, ohne Gerichtskosten nach Art. 66 Abs. 4 BGG).
+- **Einschlägig für**: Zwischenentscheide (Art. 93 Abs. 1 lit. a BGG), Dringlichkeit des Suspensiveffekts, Erwachsenenschutz
+
+---
 
 ### [BGer 5A_131/2026 vom 11. August 2026 / 1. September 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.08.2026_5A_131/2026)
 - **Thema**: Substanziierung der Rechtsverzögerung bei kantonalen Aufsichtsbehörden

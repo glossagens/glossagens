@@ -1,7 +1,7 @@
 ---
 title: "Grundzüge des Fusionsrechts: Fusion, Spaltung, Umwandlung und Vermögensübertragung"
 date: 2026-11-22
-lastmod: 2026-11-22
+lastmod: 2026-12-17
 description: "Systematische Einführung in das schweizerische Fusionsgesetz (FusG): Numerus clausus der Umstrukturierungen, Fusion, Spaltung, Umwandlung, Vermögensübertragung, Gesellschafter-, Gläubiger- und Arbeitnehmerschutz sowie steuer- und kartellrechtliche Schnittstellen."
 tags: ["Fusionsrecht", "FusG", "Fusion", "Spaltung", "Umwandlung", "Vermögensübertragung", "Umstrukturierung", "Gesellschaftsrecht", "Universalsukzession", "Überprüfungsklage"]
 typ: grundlage
@@ -24,11 +24,16 @@ normen:
   - { gesetz: fusg, art: art-108 }
   - { gesetz: or, art: art-333 }
   - { gesetz: dbg, art: art-019 }
+  - { gesetz: dbg, art: art-020 }
   - { gesetz: dbg, art: art-061 }
   - { gesetz: sthg, art: art-024 }
   - { gesetz: kg, art: art-009 }
 stichworte: ["Fusionsgesetz", "FusG", "Fusion", "Absorptionsfusion", "Kombinationsfusion", "erleichterte Fusion", "Spaltung", "Aufspaltung", "Abspaltung", "Umwandlung", "Vermögensübertragung", "Universalsukzession", "Kontinuitätsprinzip", "Überprüfungsklage", "Gläubigerschutz", "Arbeitnehmerschutz", "Umstrukturierung"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 9C_573/2024 (bis 9C_576/2024) vom 19. November 2026 (Fünferbesetzung) in #steuerrecht, #praxishinweise und #leitentscheide anhand des offiziellen BGer-Volltexts (E. 5–9; verlinkt via mcp.opencaselaw.ch/entscheid/bger_9C_573_2024, da auf entscheidsuche.ch noch nicht indexiert); Verweis auf Art. 20 DBG und normen-Eintrag ergänzt."
   - date: 2026-11-22
     by: "Antigravity"
     model: "gemini-4-neon"
@@ -158,6 +163,8 @@ Zivilrechtliche Zulässigkeit nach dem FusG und steuerliche Neutralität fallen 
 
 In [BGE 142 II 283](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-283_2016.html#consideration_3.2) E. 3.2 hielt das Bundesgericht fest, als Betrieb im Sinne des steuerlichen Umstrukturierungsrechts gelte «jeder organisatorisch-technische Komplex von Vermögenswerten, der im Hinblick auf die unternehmerische Leistungserbringung eine relativ unabhängige, organische Einheit bildet». Blosses Geschäftsvermögen – im konkreten Fall einige Stockwerkeigentumseinheiten und Tiefgaragenplätze einer Kollektivgesellschaft ohne fortgesetzte eigene Leistungserbringung – genügt dem Betriebserfordernis von Art. 19 Abs. 1 lit. b DBG nicht und löst bei der Vermögensübertragung auf eine AG die Besteuerung der stillen Reserven aus (E. 4.2–4.3).
 
+Ebenso schliesst die Steuerneutralität einer Absorptionsfusion auf Gesellschaftsebene nach Art. 61 DBG — samt entsprechendem Steuerruling — eine steuerbare geldwerte Leistung ([Art. 20 Abs. 1 lit. c DBG](/kommentar/dbg/art-020/#4-unter-pari-erwerb-von-darlehensforderungen-schuldnerwechsel-bei-fusionen-und-werthaltigkeitsprüfung); Art. 7 Abs. 1 StHG) auf Ebene der beteiligten Aktionärinnen und Aktionäre nicht aus. In [BGer 9C_573/2024 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_573_2024) (Fünferbesetzung, vereinigt mit 9C_574/2024 bis 9C_576/2024) präzisierte das Bundesgericht die Folgen, wenn Beteiligte eine Darlehensforderung gegen eine überschuldete Gesellschaft unter pari erwerben, zum Nominalwert weiterbilanzieren und die Schuldnerin später durch eine von ihnen beherrschte, gesunde Gesellschaft absorbieren lassen: Während der blosse Forderungskauf unter pari noch keine aktuelle geldwerte Leistung verwirklicht (E. 7.2–7.3), führt der mit der Universalsukzession (Art. 22 Abs. 1 FusG) verbundene Schuldnerwechsel auf die zahlungsfähige Übernehmerin bereits im Fusionszusammenhang — und nicht erst bei Kündigung des Darlehens — zur Realisation einer geldwerten Leistung (E. 8.2.1, E. 8.4.3). Bei buchmässiger Überschuldung der übernommenen Gesellschaft im Fusionszeitpunkt gilt die tatsächliche Vermutung fehlender Werthaltigkeit der Schuld, welche sich nicht durch blossen Verweis auf den Unternehmenswert nach der Praktikermethode widerlegen lässt (E. 8.4.4); anzurechnen sind jedoch zwischenzeitliche Erholungsgewinne, sodass die geldwerte Leistung ohne Liquidationsreife auf die im Fusionszeitpunkt noch bestehende buchmässige Überschuldung begrenzt bleibt (E. 8.5.2–8.5.3). Auf Vertrauensschutz (Art. 5 Abs. 3, Art. 9 BV) aus einem Fusions-Ruling können sich die privaten Aktionäre nicht berufen, wenn dieses nur namens der Gesellschaften beantragt wurde und sich auf körperschaftssteuerliche Normen beschränkt, ohne die in der beigelegten Bilanz aufgeführten Aktionärsdarlehen zu würdigen (E. 5.2).
+
 Für kantonale und kommunale **Handänderungsabgaben** enthält Art. 103 FusG ein direkt anwendbares bundesrechtliches Erhebungsverbot bei Umstrukturierungen im Sinne von Art. 8 Abs. 3 und Art. 24 Abs. 3 und 3quater StHG (unter Vorbehalt kostendeckender Gebühren). Wie das Bundesgericht in [BGE 138 II 557](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-II-557_2012.html#consideration_4.2) E. 4.2 festhielt, bedarf Art. 103 FusG keiner kantonalen Konkretisierung, und das kantonale Recht darf nicht davon abweichen; eine konzerninterne Vermögensübertragung ist selbst dann von der Handänderungssteuer befreit, wenn die übernehmende Einheit eine steuerbefreite Vorsorgestiftung ist (E. 7.5).
 
 ### Kartellrecht und internationales Privatrecht {#kartellrecht-iprg}
@@ -174,6 +181,7 @@ Für **grenzüberschreitende Umstrukturierungen** verweist das FusG auf das IPRG
 - **Bilanzstichtag und KMU-Verzicht frühzeitig planen**: Liegt der letzte Bilanzstichtag bei Vertragsabschluss über sechs Monate zurück, wird ein Zwischenabschluss fällig (Art. 11, 35, 58 FusG). Ein KMU-Verzicht auf Bericht, Prüfung und Einsichtsrecht erfordert die nachweisliche Zustimmung *sämtlicher* Gesellschafterinnen und Gesellschafter.
 - **Arbeitsrechtliche Konsultation vor dem Beschluss**: Unterbleibt die rechtzeitige Information und Konsultation nach Art. 333a OR, droht bei Fusion, Spaltung und Vermögensübertragung eine gerichtliche Registersperre durch die Arbeitnehmervertretung (Art. 28 Abs. 3 FusG).
 - **Steuer- und Kartellprüfung parallel führen**: Ein zivilrechtlich gültiger Vollzug garantiert keine Steuerneutralität. Insbesondere bei Einbringung von Einzelunternehmen oder Personengesellschaften sowie bei Spaltungen ist das Betriebserfordernis (Art. 19 Abs. 1 lit. b, Art. 61 Abs. 1 lit. b DBG) vorab – idealerweise mittels Steuerruling – abzuklären.
+- **Aktionärsdarlehen und Fusions-Rulings ausdrücklich erfassen**: Übernimmt eine gesunde, beherrschte Gesellschaft eine überschuldete Zielgesellschaft durch Absorptionsfusion, nachdem die Aktionäre deren Darlehensforderung unter pari erworben haben, löst der Schuldnerwechsel nach Art. 22 Abs. 1 FusG im Umfang der im Fusionszeitpunkt noch bestehenden buchmässigen Überschuldung eine geldwerte Leistung aus ([BGer 9C_573/2024](https://mcp.opencaselaw.ch/entscheid/bger_9C_573_2024) E. 8.4.3, E. 8.5.3; vertieft zu [Art. 20 Abs. 1 lit. c DBG](/kommentar/dbg/art-020/#4-unter-pari-erwerb-von-darlehensforderungen-schuldnerwechsel-bei-fusionen-und-werthaltigkeitsprüfung)). Ein Fusions-Ruling schützt die privaten Aktionäre nur, wenn es in ihrem Namen beantragt wird und die Darlehensforderungen sowie mögliche geldwerte Leistungen ausdrücklich behandelt (E. 5.2).
 
 ## Leitentscheide {#leitentscheide}
 
@@ -191,3 +199,4 @@ Für **grenzüberschreitende Umstrukturierungen** verweist das FusG auf das IPRG
 | [BGE 132 III 32](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-132-III-32_2006.html) | Arbeitnehmerschutz bei Spaltung | Übergang der Arbeitsverhältnisse nach Art. 333 OR ist zwingend und umfasst in der Solidarhaftung auch Sozialplanansprüche. |
 | [BGE 138 II 557](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-II-557_2012.html) | Handänderungssteuerverbot | Art. 103 FusG ist direkt anwendbares Bundesrecht und verbietet kantonale Handänderungssteuern auch bei konzerninterner Übertragung an eine Vorsorgestiftung. |
 | [BGE 142 II 283](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-283_2016.html) | Steuerliches Betriebserfordernis | Steuerneutrale Umstrukturierung einer Personenunternehmung in eine juristische Person (Art. 19 Abs. 1 lit. b DBG) setzt einen echten Betrieb oder Teilbetrieb voraus. |
+| [BGer 9C_573/2024](https://mcp.opencaselaw.ch/entscheid/bger_9C_573_2024) | Unter-pari-Darlehen und Absorptionsfusion | Steuerneutrale Fusion (Art. 61 DBG) und gesellschaftsbezogenes Ruling schliessen geldwerte Leistung (Art. 20 Abs. 1 lit. c DBG) beim Schuldnerwechsel nicht aus; Begrenzung auf Überschuldung bei Fusion. |

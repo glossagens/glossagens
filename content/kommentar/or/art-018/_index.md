@@ -2,10 +2,14 @@
 title: "Art. 18 OR — Auslegung der Verträge / Simulation"
 weight: 18
 date: 2026-09-11
-lastmod: 2026-10-15
+lastmod: 2026-12-17
 description: "Praxiskommentar zu Art. 18 OR: Vertragsauslegung (subjektive Auslegung, Vertrauensprinzip, falsa demonstratio non nocet, Lückenfüllung, AGB-Kontrolle) und Simulation (Scheingeschäft, dissimulierter Vertrag, Falschbeurkundung, Abgrenzung zu Treuhand und Umgehung, Schutz gutgläubiger Dritter nach Abs. 2) mit ausführlicher Kasuistik der Gerichte."
 tags: ["OR", "Vertragsrecht", "Vertragsauslegung", "Simulation", "Scheingeschäft", "Vertrauensprinzip", "falsa demonstratio", "dissimuliertes Geschäft", "Beweislast", "Grundstückkauf", "AGB"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 4A_399/2026 vom 28. Oktober 2026 (E. 5) zur ergänzenden Vertragsauslegung bei unwirksamer Kündigungsfrist für die ausserordentliche Kündigung von Dauerschuldverhältnissen in Abschnitt D und die Praxishinweise eingearbeitet; anhand des offiziellen Volltexts des Bundesgerichts geprüft (Verlinkung über mcp.opencaselaw.ch als Rückfall-URL, da auf entscheidsuche.ch noch nicht indexiert)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -141,11 +145,11 @@ Für vorformulierte Vertragsbestimmungen (AGB) gelten gemäss [BGE 148 III 57 E.
 
 ### D. Ergänzende Vertragsauslegung: Hypothetischer Parteiwille bei Vertragslücken
 
-Haben die Parteien einen regelungsbedürftigen Punkt weder ausdrücklich noch stillschweigend geregelt, liegt eine **Vertragslücke** vor. Bei unvollständigen Verträgen ist zu prüfen, ob es sich um eine planwidrige Unvollständigkeit handelt oder ob die Parteien den Punkt bewusst ungeregelt lassen wollten.
+Haben die Parteien eine Rechtsfrage, die den Vertragsinhalt betrifft, weder ausdrücklich noch stillschweigend vollständig geregelt, liegt eine **Vertragslücke** vor. Ob ein Vertrag in diesem Sinne einer Ergänzung bedarf, ist zunächst durch empirische und bei deren Ergebnislosigkeit durch normative Auslegung zu ermitteln ([BGE 115 II 484 E. 4a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-115-II-484_1989-11-21.html#consideration_4); [BGer 4A_399/2026 vom 28. Oktober 2026 E. 5.2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)). Eine ergänzungsbedürftige Lücke kann auch dadurch entstehen, dass eine vertragliche Klausel teilweise unwirksam ist — etwa weil sie gegen zwingendes Recht verstösst — und eine salvatorische Klausel den Fortbestand des übrigen Vertrags anordnet ([BGer 4A_399/2026 vom 28. Oktober 2026 E. 5.1.2 und E. 5.3.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)).
 
 Liegt eine planwidrige Lücke vor, hat das Gericht diese zu füllen:
 1. **Vorrang des dispositiven Gesetzesrechts**: Soweit das Gesetz für den betroffenen Vertragstypus dispositive Regeln bereitstellt, gehen diese der richterlichen Lückenfüllung vor.
-2. **Subsidiär: Hypothetischer Parteiwille**: Fehlt dispositives Recht, ist zu ermitteln, was redliche und vernünftige Parteien nach dem Sinn und Zweck des Vertrages vereinbart hätten, wenn sie den nicht bedachten Punkt im Zeitpunkt des Vertragsschlusses bedacht hätten ([BGE 115 II 484 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-115-II-484_1989-11-21.html#consideration_4)).
+2. **Subsidiär: Hypothetischer Parteiwille**: Fehlt dispositives Recht, ist zu ermitteln, was redliche und vernünftige Vertragspartner nach dem Grundsatz von Treu und Glauben sowie nach Wesen und Zweck des Vertrags vereinbart hätten, wenn sie den nicht bedachten Punkt im Zeitpunkt des Vertragsschlusses in Betracht gezogen hätten ([BGE 115 II 484 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-115-II-484_1989-11-21.html#consideration_4); [BGer 4A_399/2026 vom 28. Oktober 2026 E. 5.2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)). Da die Vertragsergänzung regelmässig mit richterlichem Ermessen verbunden ist, überprüft das Bundesgericht deren Ergebnis zwar frei, aber mit einer gewissen Zurückhaltung ([BGer 4A_399/2026 vom 28. Oktober 2026 E. 5.2.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)).
 
 #### Sachverhalt: Kündigungssperrfrist und Vertragslücke (BGE 115 II 484)
 
@@ -153,7 +157,13 @@ Ein Mieter und ein Vermieter vereinbarten einen fünfjährigen Mietvertrag, der 
 
 Das Bundesgericht ergänzte den Vertrag nach dem hypothetischen Parteiwillen: Redliche Parteien hätten für den Fall einer gesetzlichen Kündigungssperre vereinbart, dass der Kündigungstermin um die Dauer der Sperrfrist hinausgeschoben wird, ohne dass damit sogleich eine erneute fünfjährige Festlaufzeit in Kraft tritt ([BGE 115 II 484 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-115-II-484_1989-11-21.html#consideration_4.b)).
 
-> **Leitsatz.** Eine planwidrige Vertragslücke wird primär durch dispositives Gesetzesrecht und subsidiär durch den hypothetischen Parteiwillen geschlossen. Massstab ist, was redliche und vernünftige Parteien in Kenntnis der Lücke vereinbart hätten.
+#### Sachverhalt: Unwirksame Kündigungsfrist bei ausserordentlicher Kündigung eines Franchisevertrags (BGer 4A_399/2026)
+
+In einem im Dreiparteienverhältnis abgeschlossenen Subfranchisevertrag vom 1. Juli 2022 über den Betrieb einer wasserlosen Fahrzeugreinigung sah Ziffer 18.4 vor, dass alle Parteien den Vertrag aus einem wichtigen Grund, der die Kooperation wesentlich erschwert oder verunmöglicht, schriftlich kündigen können — unterstellte dieses Kündigungsrecht jedoch einer Kündigungsfrist von sechs Monaten auf das Ende eines Kalendermonats. Zudem enthielt der Vertrag in Ziffer 18.3 ein (dem Wortlaut nach der Franchisegeberin vorbehaltenes) sofortiges Kündigungsrecht bei Verletzung wichtiger Vertragspflichten sowie in Ziffer 24.1 eine salvatorische Klausel. Nachdem die Franchisenehmerin unter einer an das Franchisesystem angelehnten, konkurrenzierenden Bezeichnung am Geschäftslokal auftrat und die Zusammenarbeit trotz Mahnungen verweigerte, sprach die zweite Beteiligte am 8. August 2023 die fristlose Kündigung mit sofortiger Wirkung aus.
+
+Das Bundesgericht schützte die Auffassung des Handelsgerichts Aargau, dass die ausserordentliche Kündigung sofortige Wirkung entfalte. Das Recht zur ausserordentlichen Kündigung von Dauerschuldverhältnissen aus wichtigem Grund darf vertraglich weder vollständig wegbedungen noch beschnitten werden; ist den Vertragsparteien die Fortsetzung des Franchiseverhältnisses nicht mehr zumutbar, ist die Unterstellung des ausserordentlichen Kündigungsrechts unter eine sechsmonatige Kündigungsfrist unzulässig und unwirksam ([BGer 4A_399/2026 vom 28. Oktober 2026 E. 5.3.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)). Die durch den Wegfall der unzulässigen Fristbestimmung entstehende Vertragslücke schloss das Gericht — im Einklang mit der salvatorischen Klausel — mittels richterlicher Vertragsergänzung nach Art. 18 OR dahin, dass das allseitige ausserordentliche Kündigungsrecht nach dem hypothetischen Parteiwillen im Grundsatz wirksam bleibt und **fristlos (mit sofortiger Wirkung)** ausgeübt werden kann ([BGer 4A_399/2026 vom 28. Oktober 2026 E. 5.2.2 und E. 5.3.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)).
+
+> **Leitsatz.** Eine planwidrige Vertragslücke — auch infolge Teilunwirksamkeit einer unzulässigen Klausel wie einer Kündigungsfrist für die ausserordentliche Kündigung eines Dauerschuldverhältnisses — wird primär durch dispositives Gesetzesrecht und subsidiär durch den hypothetischen Parteiwillen geschlossen. Massstab ist, was redliche und vernünftige Parteien nach Treu und Glauben sowie Wesen und Zweck des Vertrags vereinbart hätten.
 
 ---
 
@@ -308,6 +318,7 @@ Das Obergericht stellte klar:
 2. **Präambeln und Regelungszweck präzise fassen:** Da die normative Auslegung nach dem Vertrauensprinzip stark auf den erkennbaren Vertragszweck abstellt ([BGE 148 III 57 E. 2.2.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-148-III-57_2022.html#consideration_2.2.1)), sollten Zielsetzungen und Beweggründe in der Präambel unmissverständlich niedergelegt werden.
 3. **Schiedsklauseln eindeutig formulieren:** Auf keinen Fall staatliche Gerichtsstände und Verbands- oder Schiedsinstanzen nebeneinander stellen, ohne ein klares Rangverhältnis zu definieren. Im Zweifel legt das Bundesgericht Verzichtserklärungen auf die staatliche Gerichtsbarkeit restriktiv aus ([BGer 4A_432/2017 E. 3.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-432-2017_2018-01-22.html)).
 4. **Schriftform des dissimulierten Geschäfts absichern:** Wird ein Vertragspartner verdeckt begünstigt (z.B. Schenkungsversprechen im Rahmen eines Honorar- oder Beratervertrags), bedarf auch das gewollte Schenkungsversprechen der Schriftform gemäss Art. 243 Abs. 1 OR; die Beurkundung des Scheingeschäfts heilt den Formmangel nicht ([BGE 117 II 382](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-117-II-382_1991-09-24.html)).
+5. **Ausserordentliche Kündigung von Dauerschuldverhältnissen nicht befristen:** Eine Vertragsklausel, die das Recht zur ausserordentlichen Kündigung aus wichtigem Grund an eine Kündigungsfrist (z.B. sechs Monate) knüpft, ist angesichts des zwingenden Charakters dieses Kündigungsrechts unwirksam. Die entstehende Vertragslücke wird durch ergänzende Vertragsauslegung nach Art. 18 OR dahin geschlossen, dass die Kündigung fristlos mit sofortiger Wirkung ausgesprochen werden kann ([BGer 4A_399/2026 vom 28. Oktober 2026 E. 5.3.1–5.3.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)).
 
 **Für die klagende Partei:**
 

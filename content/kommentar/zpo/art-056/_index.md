@@ -2,10 +2,14 @@
 title: "Art. 56 ZPO — Gerichtliche Fragepflicht"
 weight: 56
 date: 2026-08-29
-lastmod: 2026-10-15
+lastmod: 2026-12-17
 description: "Kommentar zu Art. 56 ZPO (Gerichtliche Fragepflicht): Voraussetzungen, Schranken (Verhandlungsmaxime, Gleichbehandlung), anwaltliche Vertretung, Novenrecht und kantonale Praxisfragen."
 tags: ["ZPO", "Fragepflicht", "Verhandlungsmaxime", "Klarstellung", "Ergänzung", "Rechtspflege"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Grenzen der gerichtlichen Fragepflicht um BGer 4A_344/2026 vom 2. September 2026 (E. 7.4.4 f., Verhältnis zu Art. 132 Abs. 2 ZPO) und BGer 4A_399/2026 vom 28. Oktober 2026 (E. 4.1.1–4.1.3, ungenügende Bestreitungen nach Art. 222 Abs. 2 ZPO und Gleichbehandlung) ergänzt; Verlinkung über Rückfall-URLs mcp.opencaselaw.ch (entscheidsuche.ch noch 0 Treffer), Prüfung am offiziellen Volltext."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -55,11 +59,15 @@ Die Fragepflicht gilt nicht nur im erstinstanzlichen Verfahren, sondern kann gru
 
 #### Kein Ausgleich prozessualer Nachlässigkeiten
 
-Die zentrale Schranke der richterlichen Fragepflicht liegt im Verbot, prozessuale Unsorgfalt zu kompensieren: Die Fragepflicht **dient nicht dazu, prozessuale Nachlässigkeiten der Parteien auszugleichen** ([BGE 146 III 413, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_146_III_413#e-4-2); [BGer 4A_375/2015, E. 7.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_375_2015#e-7-1); [BGer 4A_556/2021, E. 4.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_556_2021#e-4-1); [BGer 5A_764/2025, E. 6.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_764_2025#e-6-1)). Mängel, die auf prozessualer Säumnis oder grober Nachlässigkeit beruhen, dürfen durch gerichtliche Hinweise nicht behoben werden ([BGer 5A_219/2025, E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_219_2025#e-3-2); [BGer 4A_33/2025, E. 4.3.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_33_2025#e-4-3-1)).
+Die zentrale Schranke der richterlichen Fragepflicht liegt im Verbot, prozessuale Unsorgfalt zu kompensieren: Die Fragepflicht **dient nicht dazu, prozessuale Nachlässigkeiten der Parteien auszugleichen** ([BGE 146 III 413, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_146_III_413#e-4-2); [BGer 4A_375/2015, E. 7.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_375_2015#e-7-1); [BGer 4A_556/2021, E. 4.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_556_2021#e-4-1); [BGer 5A_764/2025, E. 6.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_764_2025#e-6-1); [BGer 4A_399/2026 vom 28. Oktober 2026, E. 4.1.1 f.](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)). Mängel, die auf prozessualer Säumnis oder grober Nachlässigkeit beruhen, dürfen durch gerichtliche Hinweise nicht behoben werden ([BGer 5A_219/2025, E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_219_2025#e-3-2); [BGer 4A_33/2025, E. 4.3.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_33_2025#e-4-3-1)). Dies gilt insbesondere auch bei ungenügenden Bestreitungen nach Art. 222 Abs. 2 ZPO: Zwar wird von einer nicht anwaltlich vertretenen Partei keine anwaltsmässige, nach Einzelposten gegliederte Detailbestreitung verlangt, doch muss sich aus ihren Ausführungen hinreichend klar ergeben, welche konkreten Tatsachenbehauptungen der Gegenpartei sie bestreitet; pauschale oder inhaltlich unverständliche Einwände muss das Gericht nicht durch Nachfragen nach Art. 56 ZPO heilen ([BGer 4A_399/2026 vom 28. Oktober 2026, E. 4.1.2 f.](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)).
 
 #### Gleichbehandlungsgebot und gerichtliche Neutralität
 
-Die richterliche Fragepflicht darf **keine Partei einseitig bevorteilen** und nicht zu einer Verletzung des Gebots der Waffengleichheit und der richterlichen Unparteilichkeit führen ([BGE 146 III 413, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_146_III_413#e-4-2); [BGer 4A_444/2013, E. 6.3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_444_2013#e-6-3-3)). Eine übermässige richterliche Anleitung führt dazu, dass die Gegenpartei berechtigte prozessuale Positionen verliert ([Obergericht ZH RT130060 vom 22. Mai 2013](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_RT130060_2013-05-22.pdf)).
+Die richterliche Fragepflicht darf **keine Partei einseitig bevorteilen** und nicht zu einer Verletzung des Gebots der Waffengleichheit, des Gleichbehandlungsgrundsatzes und der richterlichen Unparteilichkeit führen ([BGE 146 III 413, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_146_III_413#e-4-2); [BGer 4A_399/2026 vom 28. Oktober 2026, E. 4.1.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026); [BGer 4A_444/2013, E. 6.3.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_444_2013#e-6-3-3)). Eine übermässige richterliche Anleitung führt dazu, dass die Gegenpartei berechtigte prozessuale Positionen verliert ([Obergericht ZH RT130060 vom 22. Mai 2013](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_RT130060_2013-05-22.pdf)). Wendet das Gericht denselben Massstab an die Substanziierung von Bestreitungen gleichmässig auf die unvertretene wie auf die anwaltlich vertretene Partei an, liegt darin keine unzulässige Benachteiligung ([BGer 4A_399/2026 vom 28. Oktober 2026, E. 4.1.2 und 4.1.5](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)).
+
+#### Keine Fragepflicht bei unverbesserten Eingabemängeln (Art. 132 Abs. 2 ZPO)
+
+Bei qualitativen Eingabemängeln im Sinne von Art. 132 Abs. 2 ZPO (unleserliche, ungebührliche, unverständliche oder weitschweifige Eingaben) geht das formelle Verbesserungsverfahren der richterlichen Fragepflicht vor. Hat das Gericht die Partei bereits auf die Mängel ihrer Eingabe hingewiesen und ihr eine Nachfrist zur Verbesserung angesetzt, kann sie aus Art. 56 ZPO nichts für sich ableiten, wenn sie den Verbesserungsbedarf pauschal bestreitet, statt die Eingabe nachzubessern oder präzisierende Hinweise zu verlangen ([BGer 4A_344/2026 vom 2. September 2026, E. 7.4.4 f.](https://mcp.opencaselaw.ch/entscheid/bger_4A_344_2026)). Da Art. 132 ZPO die Eingabe als Ganzes betrifft und diese bei ausbleibender Verbesserung nach gesetzlicher Anordnung unbeachtet bleibt, verbleibt in solchen Konstellationen kein Raum für eine gerichtliche Fragepflicht ([BGer 4A_344/2026 vom 2. September 2026, E. 7.4.5](https://mcp.opencaselaw.ch/entscheid/bger_4A_344_2026)).
 
 #### Prozessrahmen als feste Grenze
 
@@ -110,7 +118,7 @@ Gilt die Untersuchungsmaxime (eingeschränkt nach Art. 247 Abs. 2 ZPO oder unein
 ## Abgrenzungen
 
 - **Art. 52 ZPO** (Treu und Glauben): Die Fragepflicht nach Art. 56 ZPO konkretisiert das Gebot des Handelns nach Treu und Glauben und verhindert Überraschungsentscheide.
-- **Art. 132 ZPO** (Formelle Mängel): Formelle Mängel (fehlende Unterschrift, Vollmacht) unterliegen der Nachfrist nach Art. 132 Abs. 1 ZPO; Art. 56 ZPO betrifft inhaltliche Unklarheiten und Lücken im Parteivortrag.
+- **Art. 132 ZPO** (Mangelhafte Eingaben): Formelle Mängel nach Art. 132 Abs. 1 ZPO und qualitative Mängel der Eingabe als Ganzes (z. B. Unverständlichkeit, Weitschweifigkeit) nach Art. 132 Abs. 2 ZPO unterliegen dem Nachfrist- und Verbesserungsverfahren; bleibt die Eingabe nach angesetzter Nachfrist unverbessert, gilt sie als unbeachtet und für Art. 56 ZPO verbleibt kein Raum ([BGer 4A_344/2026 vom 2. September 2026, E. 7.4.5](https://mcp.opencaselaw.ch/entscheid/bger_4A_344_2026)). Art. 56 ZPO betrifft demgegenüber gezielte inhaltliche Unklarheiten und Lücken im Parteivortrag.
 - **Art. 224 ZPO** (Widerklage): Die Nachfrist nach Art. 56 ZPO verlängert die Frist zur Einreichung einer Widerklage nicht ([BGE 146 III 413, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_146_III_413#e-4-2)).
 - **Art. 247 ZPO** (Vereinfachtes Verfahren): Statuiert eine eigenständige Frage- und Hinweispflicht des Gerichts zur Feststellung des Sachverhalts.
 - **Art. 311 ZPO** (Berufungsbegründung): Die Fragepflicht ersetzt nicht die gesetzliche Begründungspflicht im Rechtsmittelverfahren ([BGer 4A_258/2015, E. 2.4.1](https://mcp.opencaselaw.ch/entscheid/bger_4A_258_2015#e-2-4-1)).
@@ -126,4 +134,3 @@ Gilt die Untersuchungsmaxime (eingeschränkt nach Art. 247 Abs. 2 ZPO oder unein
 - **Honegger-Müntener, Patrick / Rufibach, Matthias / Schumann, Julius**, Die Revision der ZPO, Dike, Zürich/St. Gallen 2024 (ZPO-Revision mit Auswirkungen auf die gerichtliche Frage- und Hinweispflicht).
 
 *Hinweis: Literaturzitate sind nicht mit den Fall-Tools verifizierbar und als solche ausgewiesen.*
-is: Literaturzitate sind nicht mit den Fall-Tools verifizierbar und als solche ausgewiesen.*

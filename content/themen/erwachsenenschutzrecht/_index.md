@@ -1,7 +1,7 @@
 ---
 title: "Das schweizerische Erwachsenenschutzrecht: Systematik, Institute, behördliche Massnahmen und Rechtsschutz"
 date: 2026-10-26
-lastmod: 2026-10-26
+lastmod: 2026-12-17
 description: "Umfassende systematische Darstellung des schweizerischen Erwachsenenschutzrechts (Art. 360–456 ZGB): Prinzipien der Subsidiarität und Verhältnismässigkeit, die drei Pfeiler (eigene Vorsorge, gesetzliche Vertretungsrechte, behördliche Massnahmen), die massgeschneiderten Beistandschaften, die fürsorgerische Unterbringung (FU), Organisation und Verfahren vor der KESB sowie der gerichtliche Rechtsschutz."
 tags: ["Erwachsenenschutzrecht", "KESB", "Subsidiarität", "Verhältnismässigkeit", "Beistandschaft", "Vorsorgeauftrag", "Patientenverfügung", "Fürsorgerische Unterbringung", "FU", "Rechtsschutz", "ZGB"]
 typ: grundlage
@@ -32,6 +32,10 @@ normen:
   - { gesetz: zgb, art: art-450 }
 stichworte: ["Erwachsenenschutzrecht", "Kindes- und Erwachsenenschutzbehörde", "KESB", "Subsidiarität", "Verhältnismässigkeit", "Massanzug", "Vorsorgeauftrag", "Patientenverfügung", "Gesetzliche Vertretungsrechte", "Begleitbeistandschaft", "Vertretungsbeistandschaft", "Mitwirkungsbeistandschaft", "Umfassende Beistandschaft", "Fürsorgerische Unterbringung", "FU", "Zwangsbehandlung", "Untersuchungsgrundsatz", "Superprovisorische Massnahmen"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 5A_1000/2026 vom 7. Dezember 2026 (Rechtsverzögerung bei Suspensiveffektentscheiden im Erwachsenenschutz) in Rechtsschutz, Praxishinweise und Leitentscheide; Verweise auf Art. 94 BGG und Art. 29 BV ergänzt; mit pruefen.py geprüft."
   - date: 2026-10-26
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -364,6 +368,7 @@ Gegen Entscheide der KESB kann beim zuständigen kantonalen Gericht Beschwerde g
 * **Kognition**: Das Gericht prüft Rechtsverletzungen, die unrichtige oder unvollständige Feststellung des Sachverhalts sowie die Unangemessenheit ([Art. 450a Abs. 1 ZGB](#rechtsgrundlagen)).
 * **Gerichtsbegriff**: Als gerichtliche Beschwerdeinstanz muss eine Behörde fungieren, die den Anforderungen an ein Gericht im materiellen Sinn gemäss Art. 6 Ziff. 1 EMRK genügt ([BGE 139 III 98](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-98_2013.html#consideration_3.2.2) E. 3.2.2). Das Bundesgericht hielt unmissverständlich fest: «Eine kantonale Regelung, die zunächst die Überprüfung durch eine Verwaltungsbehörde und erst hernach den Zugang zum Gericht vorsieht, erweist sich nach dem Gesagten als bundesrechtswidrig» ([BGE 142 III 732](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-732_2016.html#consideration_3.2) E. 3.2).
 * **Kosten und Parteientschädigung**: Der Bund hat die Regelung der Parteientschädigung im Beschwerdeverfahren den Kantonen überlassen ([Art. 450f ZGB](#rechtsgrundlagen); [BGE 140 III 385](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-385_2014.html#consideration_5.) E. 5). Gegen das Urteil des kantonalen Obergerichts steht die Beschwerde in Zivilsachen an das Bundesgericht offen (Art. 72 Abs. 2 lit. b Ziff. 6 BGG).
+* **Aufschiebende Wirkung und Rechtsverzögerung**: Entscheide über die Wiederherstellung der aufschiebenden Wirkung gegen sofort vollstreckbare erwachsenenschutzrechtliche Massnahmen (vorsorgliche Vertretungs- und Verwaltungsbeistandschaft, psychiatrische Begutachtungsanordnung) können einen nicht wieder gutzumachenden Nachteil bewirken (Art. 93 Abs. 1 lit. a BGG) und unterliegen bei Untätigkeit der Rechtsverzögerungsbeschwerde nach [Art. 94 BGG](/kommentar/bgg/art-094/#anwendungsfall-rechtsverzögerung-bei-suspensiveffektentscheiden-im-erwachsenenschutz) ([BGer 5A_1000/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_1000_2026) vom 7. Dezember 2026 E. 1.1). Über solche Suspensiveffektgesuche ist rasch und summarisch zu entscheiden; eine siebenmonatige Untätigkeit unter Hinweis auf eine noch abzuklärende örtliche Zuständigkeitsfrage verletzt das Beschleunigungsgebot ([Art. 29 Abs. 1 BV](/kommentar/bv/art-029/#5-beschleunigungsgebot-bei-gesuchen-um-aufschiebende-wirkung-bger-5a_10002026)), da eine streitige Zuständigkeitsvorfrage zwar allenfalls die Sistierung der Hauptsache, nicht aber das Hinauszögern dringlicher vorsorglicher Begehren rechtfertigt ([BGer 5A_1000/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_1000_2026) E. 4–5; Anweisung zum Entscheid innert 10 Tagen gemäss E. 7.1).
 
 ---
 
@@ -387,6 +392,7 @@ Gegen Entscheide der KESB kann beim zuständigen kantonalen Gericht Beschwerde g
 ### Für die Anwaltschaft im Rechtsmittelverfahren {#fuer-die-anwaltschaft}
 * **Fristen wahren**: Bei FU-Entscheiden und vorsorglichen Massnahmen beträgt die Beschwerdefrist lediglich **10 Tage** ([Art. 450b Abs. 2 ZGB](#rechtsgrundlagen)).
 * **Gutachtenerfordernis rügen**: Bei Anordnung einer umfassenden Beistandschaft oder einer FU wegen psychischer Störung muss zwingend ein unabhängiges Sachverständigengutachten vorliegen. Fehlt ein solches oder stammt es von einem Spruchkörpermitglied, ist die Rüge der Bundesrechtswidrigkeit begründet ([BGE 140 III 97](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-97_2014.html#consideration_4.3) E. 4.3; [BGE 148 III 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-148-III-1_2022.html#consideration_2.5) E. 2.5).
+* **Bei verzögertem Suspensiveffektentscheid mahnen und Beschwerde erheben**: Entscheidet die kantonale Beschwerdeinstanz bei sofort vollstreckbaren Massnahmen (vorsorgliche Beistandschaft, psychiatrische Begutachtungsanordnung) nicht innert kurzer Frist über ein Gesuch um Wiederherstellung der aufschiebenden Wirkung, mahnen Sie die Behörde ausdrücklich zur raschen Erledigung und erheben bei weiterer Untätigkeit Rechtsverzögerungsbeschwerde ans Bundesgericht ([Art. 94 BGG](/kommentar/bgg/art-094/#anwendungsfall-rechtsverzögerung-bei-suspensiveffektentscheiden-im-erwachsenenschutz) i.V.m. Art. 93 Abs. 1 lit. a BGG und [Art. 29 Abs. 1 BV](/kommentar/bv/art-029/#5-beschleunigungsgebot-bei-gesuchen-um-aufschiebende-wirkung-bger-5a_10002026); [BGer 5A_1000/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_1000_2026) E. 1.1, E. 5 und E. 7.1).
 
 ---
 
@@ -406,6 +412,7 @@ Gegen Entscheide der KESB kann beim zuständigen kantonalen Gericht Beschwerde g
 | [BGE 142 III 732](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-732_2016.html#consideration_3.2) | Gerichtlicher Rechtsschutz bei FU (Art. 439 ZGB, Art. 5 EMRK) | Verbot einer rein administrativen Vorinstanz vor dem gerichtlichen Rechtsschutz; KESB als Gericht im materiellen Sinn und Ausstandsfragen (E. 3.2). |
 | [BGE 139 III 98](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-98_2013.html#consideration_3.2.2) | Behördenorganisation und Gerichtsbegriff (Art. 440, 450 ZGB) | Autonomie der Kantone bei der Organisation der KESB und der Beschwerdeinstanz; Anforderungen an ein Gericht im materiellen Sinn gemäss Art. 6 EMRK (E. 3.2–3.3). |
 | [BGE 140 III 385](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-385_2014.html#consideration_5.) | Parteientschädigung im Beschwerdeverfahren (Art. 450f ZGB) | Regelung von Parteientschädigungen und Kosten im Erwachsenenschutzrecht unterliegt der Gesetzgebungskompetenz der Kantone; ZPO nur subsidiär (E. 2, 5). |
+| [BGer 5A_1000/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_1000_2026) | Rechtsverzögerung bei Suspensiveffektentscheiden (Art. 29 Abs. 1 BV, Art. 94, 93 Abs. 1 lit. a BGG) | Über Gesuche um Wiederherstellung der aufschiebenden Wirkung gegen sofort vollstreckbare Massnahmen (vorsorgliche Beistandschaft, psychiatrische Begutachtung) ist rasch und summarisch zu entscheiden; siebenmonatiges Zuwarten wegen offener örtlicher Zuständigkeit ist rechtsverzögernd (Anweisung zum Entscheid innert 10 Tagen; E. 1.1, E. 4–7). |
 
 ---
 

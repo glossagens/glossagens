@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 237 StPO"
 weight: 99
 date: "2026-07-04"
-lastmod: 2026-12-15
+lastmod: 2026-12-17
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 237 StPO: Ersatzmassnahmen an Stelle der Untersuchungs- oder Sicherheitshaft, Electronic Monitoring, Antragsbindung und Widerruf."
 tags: ["Rechtsprechung", "Ersatzmassnahmen", "Untersuchungshaft", "Sicherheitshaft", "Verhältnismässigkeit", "Electronic Monitoring"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_1509/2026 vom 4. Dezember 2026 (E. 4.2, 4.4, 5.1–5.3: Untauglichkeit einer Kombination aus Aufenthaltsauflage an der familiären Wohnadresse, täglicher Meldepflicht und elektronischer Überwachung nach Art. 237 Abs. 3 StPO bei ausgeprägter Fluchtgefahr im Schengen-Raum infolge mehrfachen Verweisungsbruchs nach Art. 291 StGB, Auslandsaufenthalte, rund zweieinhalbjährigen Untertauchens trotz RIPOL-Ausschreibung und eigener Ausreiseaussage) unter II. Weitere Entscheide. Volltext direkt aus dem offiziellen Bundesgerichtsurteil (/tmp/bger_texts/7B_1509_2026_bger.txt) gelesen und Kernaussagen gegen den wörtlichen Originaltext geprüft; entscheidsuche.ch ohne Treffer (Rückfall-Link auf opencaselaw)."
   - date: 2026-12-15
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -96,6 +100,15 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und der kantonalen Gerichte
+
+### [BGer 7B_1509/2026 vom 4. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1509_2026) (II. strafrechtliche Abteilung: Abrecht, Koch, Kölz; Gerichtsschreiberin Liniger)
+- **Thema**: Untauglichkeit einer Kombination aus Aufenthaltsauflage an der familiären Wohnadresse, täglicher Meldepflicht und Electronic Monitoring bei ausgeprägter Fluchtgefahr im Schengen-Raum
+- **Sachverhalt**: Die Regionale Staatsanwaltschaft Bern-Mittelland führt gegen den marokkanischen Staatsangehörigen A.________ ein Strafverfahren wegen mehrfachen Verweisungsbruchs (Art. 291 StGB), weil er sich vom 9. September bis 6. Dezember 2023 sowie seit Ende 2024 trotz zweier rechtskräftiger Landesverweisungen (2017 für 5 Jahre, 2023 für 10 Jahre) und fünf früherer Verurteilungen wegen Verweisungsbruchs unrechtmässig in der Schweiz aufgehalten haben soll (E. A, 4.2). A.________ verfügt über keinen legalen Aufenthaltsstatus; seine religiös angetraute Partnerin (somalische Staatsangehörige mit abgelaufenem Aufenthaltstitel B) und sein 2025 geborener Sohn leben in der Schweiz (E. 4.2). Er hielt sich 2022 zeitweise in Deutschland und von Ende 2023 bis Ende 2024 in Spanien auf, unterhält täglichen Telefonkontakt zu seiner Familie in Marokko, gab an der Hafteröffnung vom 1. September 2026 zu Protokoll, bei einer Entlassung mit seiner Familie nach Spanien auszureisen, und konnte trotz Ausschreibung im RIPOL seit dem 8. Februar 2024 erst am 30. August 2026 (nach rund zweieinhalb Jahren) zufällig im Kanton Zürich verhaftet werden (E. 3.3, 4.2, 4.4). Nach Abweisung seines Haftentlassungsgesuchs durch das Zwangsmassnahmengericht und das Obergericht des Kantons Bern (Beschluss vom 23. Oktober 2026; am 28. Oktober 2026 Anklageerhebung und am 2. November 2026 Anordnung von Sicherheitshaft bis 27. Januar 2027) beantragte er vor Bundesgericht eventualiter Ersatzmassnahmen, namentlich die Auflage, sich an der Wohnadresse seiner Familie aufzuhalten (überwacht mittels Electronic Monitoring nach Art. 237 Abs. 3 StPO), sowie eine tägliche Meldepflicht bei der zuständigen Polizeistelle (E. B, C, 1, 5.1). Das Bundesgericht wies die Beschwerde ab (E. 6, Dispositiv Ziff. 1).
+- **Kernaussage**:
+  1. *Ausgeprägte Fluchtgefahr trotz familiärer Beziehungen in der Schweiz*: In Abgrenzung zu BGer 7B_91/2026 vom 9. Februar 2026 (Verbleib im Grossraum Zürich mit regelmässigen Verhaftungen) begründeten die früheren Auslandsaufenthalte in Deutschland und Spanien, die familiären Kontakte in Marokko, die zu Protokoll gegebene Absicht einer Ausreise nach Spanien, die rund zweieinhalbjährige Unerreichbarkeit trotz RIPOL-Ausschreibung sowie das Fehlen eines gesicherten Aufenthaltsstatus eine ausgeprägte Fluchtgefahr sowohl hinsichtlich eines Absetzens ins Ausland als auch eines erneuten Untertauchens im Inland (E. 4.2, 4.4, 5.3).
+  2. *Untauglichkeit kombinierter Ersatzmassnahmen bei ausgeprägter Fluchtgefahr*: Ersatzmassnahmen müssen gemäss Art. 237 Abs. 1 StPO die Anwesenheit der beschuldigten Person im Verfahren sicherstellen können. Einer ausgeprägten Fluchtgefahr ist mit Ersatzmassnahmen (wie Ausweis- und Schriftensperre, Aufenthaltsauflagen, Meldepflicht oder elektronischer Überwachung) in der Regel auch in Kombination nicht wirksam zu begegnen (E. 5.3 unter Verweis auf BGer 7B_1440/2026 E. 3.3).
+  3. *Grenzen des Electronic Monitoring und täglicher Meldepflicht im Schengen-Raum*: Selbst bei elektronischer Echtzeitüberwachung mit der Möglichkeit sofortiger polizeilicher Intervention lässt sich eine Flucht vor dem Zugriff nicht ausschliessen — insbesondere durch Beschädigung oder Ablegen der Fussfessel oder durch Übertritt ins nahegelegene Ausland. Angesichts der stellenweise fehlenden Personenkontrollen an den Landesgrenzen im Schengenraum hätte sich der Beschwerdeführer auch unter einer Kombination aus Aufenthaltsauflage an der Wohnadresse der Familie, täglicher Meldepflicht und elektronischer Überwachung nach Art. 237 Abs. 3 StPO ins Ausland absetzen oder im Inland untertauchen können (E. 5.3).
+- **Einschlägig für**: Abs. 1, Abs. 2 lit. c und d, Abs. 3; Art. 197 Abs. 1 lit. c–d, Art. 212 Abs. 2 lit. c, Art. 221 Abs. 1 lit. a StPO
 
 ### [BGer 7B_1569/2026 vom 3. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1569_2026) (II. strafrechtliche Abteilung: Abrecht, Koch, Hofmann; Gerichtsschreiberin Sauthier)
 - **Thema**: Verlängerung von Kontakt- und Rayonverbot bei Kollusionsgefahr gegenüber noch nicht einvernommenem Kind bei häuslicher Gewalt und Verhältnis zur eheschutzgerichtlichen Besuchsregelung

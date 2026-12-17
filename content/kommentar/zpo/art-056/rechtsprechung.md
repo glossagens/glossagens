@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 56 ZPO"
 weight: 99
 date: 2026-08-29
-lastmod: 2026-08-29
+lastmod: 2026-12-17
 description: "Übersicht der massgebenden Entscheide zu Art. 56 ZPO – Gerichtliche Fragepflicht"
 tags: ["Rechtsprechung", "ZPO", "Fragepflicht", "Verhandlungsmaxime"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 4A_344/2026 vom 2. September 2026 (E. 7.4.4–7.4.5) und BGer 4A_399/2026 vom 28. Oktober 2026 (E. 4.1.1–4.1.3); Verlinkung über Rückfall-URLs mcp.opencaselaw.ch (entscheidsuche.ch noch 0 Treffer), Prüfung am offiziellen Volltext."
   - date: 2026-08-29
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -148,6 +152,22 @@ revisions:
 
 ---
 
+### [BGer 4A_344/2026 vom 2. September 2026, E. 7.4.4–7.4.5](https://mcp.opencaselaw.ch/entscheid/bger_4A_344_2026)
+
+- **Thema**: Abgrenzung der Fragepflicht von qualitativen Eingabemängeln (Art. 132 Abs. 2 ZPO)
+- **Kernaussage**: Art. 132 ZPO betrifft die Eingabe als Ganzes. Hat das Gericht eine Partei bereits auf die Mängel ihrer Rechtsschrift (Unverständlichkeit und Weitschweifigkeit im Sinne von Art. 132 Abs. 2 ZPO) hingewiesen und eine Nachfrist zur Verbesserung angesetzt, kann sie aus der gerichtlichen Fragepflicht nach Art. 56 ZPO nichts für sich ableiten, wenn sie den Verbesserungsbedarf bestreitet, statt die Eingabe nachzubessern oder präzisierende Hinweise zu verlangen. Erfolgt keine Verbesserung, bleibt die Eingabe nach gesetzlicher Anordnung unbeachtet und für die Fragepflicht verbleibt kein Raum.
+- **Einschlägig für**: Abs. 1 – Verhältnis zu Art. 132 Abs. 2 ZPO; Grenzen der Fragepflicht
+
+---
+
+### [BGer 4A_399/2026 vom 28. Oktober 2026, E. 4.1.1–4.1.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_399_2026)
+
+- **Thema**: Fragepflicht bei ungenügenden Bestreitungen (Art. 222 Abs. 2 ZPO) / Gleichbehandlung
+- **Kernaussage**: Die gerichtliche Fragepflicht nach Art. 56 ZPO darf keine Partei einseitig bevorzugen, nicht zu einer Verletzung des Gleichbehandlungsgrundsatzes führen und dient vor allem nicht dazu, prozessuale Nachlässigkeiten der Parteien auszugleichen. Auch von einer nicht anwaltlich vertretenen Partei wird verlangt, dass sich aus ihren Ausführungen hinreichend klar ergibt, welche Tatsachenbehauptungen der Gegenpartei bestritten werden (Art. 222 Abs. 2 ZPO); wendet das Gericht denselben Massstab gleichmässig auf beide Parteien an, verletzt der Verzicht auf richterliches Nachfragen weder Art. 56 ZPO noch das Gleichbehandlungsgebot.
+- **Einschlägig für**: Abs. 1 – Grenzen der Fragepflicht; Bestreitungslast (Art. 222 Abs. 2 ZPO); Gleichbehandlungsgrundsatz
+
+---
+
 ## Kantonale Entscheide
 
 ### [Obergericht ZH RT120112 vom 23. Oktober 2012, E. 2.3.1](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_RT120112_2012-10-23.pdf)
@@ -249,4 +269,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-17*

@@ -2,10 +2,14 @@
 title: "Art. 243 StPO — Zufallsfunde"
 weight: 243
 date: "2026-08-30"
-lastmod: 2026-10-15
+lastmod: 2026-12-17
 description: "Kommentar zu Art. 243 StPO – Zufallsfunde bei Zwangsmassnahmen: Sicherstellung deliktsfremder Beweismittel (Abs. 1), Berichtspflicht an die Verfahrensleitung (Abs. 2) und Verwertbarkeitsvoraussetzungen."
 tags: ["StPO", "Zufallsfunde", "Durchsuchung", "Sicherstellung", "Beweisverwertung", "Ausforschungsverbot", "Beweismittel", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 6B_135/2025 vom 22. Oktober 2026 (Zufallsfunde bei Hausdurchsuchung in Wohnung mit Untermieter; Abgrenzung zu BGer 6B_628/2013). Geprüft anhand des offiziellen BGer-Volltexts (6B_135_2025_bger.txt, E. 1.3–1.5) sowie von BGer 6B_628/2013 via entscheidsuche.ch (E. 1.4.1)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -40,6 +44,8 @@ revisions:
 3. **Zufällige Entdeckung:** Das Beweismittel wurde ohne gezielte, über den ursprünglichen Durchsuchungszweck hinausgehende Suche entdeckt ([TG Obergericht RBOG 2017 Nr. 26](https://entscheidsuche.ch/docs/TG_OG/TG_OG_001_RBOG-2017-Nr--26_2002-06-17.html)). Bestand von vornherein ein Verdacht auf dieses Delikt, liegt kein Zufallsfund vor ([BGE 139 IV 128](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-139-IV-128_2013.html) E. 2.2).
 
 **Rz. 4** **Verwertbarkeit und hypothetische Anordnungskompetenz.** Ein Zufallsfund ist nach der Rechtsprechung verwertbar, wenn die Durchsuchung für das neu entdeckte Delikt hypothetisch ebenfalls rechtmässig hätte angeordnet werden dürfen (Grundsatz der hypothetischen Anordnungskompetenz; [BGE 143 IV 21](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-21_2017.html) E. 3.1; [BGer 7B_177/2023 vom 20. November 2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-177-2023_2023-11-20.html) E. 2.4).
+
+**Rz. 4a** **Durchsuchung von Räumlichkeiten bei Untermietern und Abgrenzung zur Beweisausforschung.** Richtet sich ein Durchsuchungsbefehl gegen eine an der betreffenden Adresse gemeldete und hinreichend tatverdächtige Person (Art. 244 Abs. 2 lit. b StPO), so ist die Durchsuchung der ihr zuzuordnenden Räumlichkeiten auch dann rechtmässig, wenn vor Ort statt der gesuchten Mieterin ein Untermieter angetroffen wird, der zwar anderweitig gemeldet ist, sich aber seit einigen Wochen ebenfalls dort aufhält bzw. Untermieter der Wohnung ist. Durften die Einsatzkräfte aufgrund der im Durchsuchungszeitpunkt bekannten Meldeverhältnisse und der Angaben des Angetroffenen davon ausgehen, dass sich in der Wohnung weiterhin Tatspuren oder zu beschlagnahmende Gegenstände der verdächtigen Person befinden könnten (unabhängig von erst nachträglich in der gerichtlichen Hauptverhandlung erlangten Erkenntnissen), sind zufällig aufgefundene, dem Untermieter zuzuordnende Betäubungs- und Dopingmittel verwertbare Zufallsfunde nach Art. 243 StPO und keine unzulässige Beweisausforschung (*fishing expedition*; [BGer 6B_135/2025 vom 22. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_135_2025) E. 1.3.1, 1.4–1.5). Anders verhält es sich hingegen, wenn die Polizei bei einer Hausdurchsuchung ein ausschliesslich von einer Drittperson genutztes Zimmer durchsucht, das vom Durchsuchungsbefehl nicht erfasst war; eine solche Durchsuchung ohne gesetzliche Grundlage und ohne hinreichenden Tatverdacht ist rechtswidrig und schliesst das Vorliegen eines Zufallsfunds nach Art. 243 Abs. 1 StPO aus ([BGer 6B_628/2013 vom 26. Juni 2014](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-628-2013_2014-06-26.html) E. 1.4.1; zur Abgrenzung vgl. [BGer 6B_135/2025 vom 22. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_135_2025) E. 1.5.1).
 
 ---
 

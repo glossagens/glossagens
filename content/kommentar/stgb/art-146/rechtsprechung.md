@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 146 StGB"
 weight: 99
 date: 2026-06-07
-lastmod: 2026-12-11
-description: "Übersicht der Rechtsprechung zu Art. 146 StGB — Arglist, Lügengebäude, besondere Machenschaften, Opfermitverantwortung, Sozialhilfebetrug (BGer 6B_238/2026), Motivationszusammenhang, umfassende Judikatur zu Covid-19-Krediten und Kurzarbeitsentschädigung (BGE 150 IV 169, BGE 151 IV 113, BGE 151 IV 201, BGer 6B_148/2026, BGer 6B_403/2025, BGer 7B_768/2025), Arglistverneinung bei erfahrenen Rohstoffhändlern (BGer 7B_20/2025), Prozessbetrug und Gewerbsmässigkeit."
-tags: ["Rechtsprechung", "StGB", "Betrug", "Arglist", "Motivationszusammenhang", "Opfermitverantwortung", "Sozialhilfebetrug", "Vermögensdelikte", "Covid-19-Kredit", "Kurzarbeitsentschädigung", "Sanktionsgeschäft", "Besonderer Teil"]
+lastmod: 2026-12-17
+description: "Übersicht der Rechtsprechung zu Art. 146 StGB — Arglist, Lügengebäude, besondere Machenschaften, Opfermitverantwortung, Anlagebetrug im Schneeballsystem (BGer 6B_205/2026), Sozialhilfebetrug (BGer 6B_238/2026), Motivationszusammenhang, umfassende Judikatur zu Covid-19-Krediten und Kurzarbeitsentschädigung (BGE 150 IV 169, BGE 151 IV 113, BGE 151 IV 201, BGer 6B_148/2026, BGer 6B_403/2025, BGer 7B_768/2025), Arglistverneinung bei erfahrenen Rohstoffhändlern (BGer 7B_20/2025), Prozessbetrug und Gewerbsmässigkeit."
+tags: ["Rechtsprechung", "StGB", "Betrug", "Arglist", "Motivationszusammenhang", "Opfermitverantwortung", "Anlagebetrug", "Schneeballsystem", "Sozialhilfebetrug", "Vermögensdelikte", "Covid-19-Kredit", "Kurzarbeitsentschädigung", "Sanktionsgeschäft", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_205/2026 vom 6. November 2026 (E. 1.2–1.4) zum gewerbsmässigen Anlagebetrug im IPO-Schneeballsystem: Täuschung, Irrtum und fehlende Kenntnis der abredewidrigen Mittelverwendung trotz Wissens um temporäre Liquiditätsengpässe; Bestätigung der sechsjährigen Freiheitsstrafe (E. 2). entscheidsuche.ch ergab 0 Treffer; Volltext anhand des offiziellen BGer-Volltexts (E. 1.2–1.4) verifiziert und gemäss Rückfallregel auf https://mcp.opencaselaw.ch/entscheid/bger_6B_205_2026 verlinkt."
   - date: 2026-12-11
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -180,6 +184,14 @@ revisions:
 
 ## III. Weitere Bundesgerichts- und kantonale Entscheide
 
+### [BGer 6B_205/2026 vom 6. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_205_2026) E. 1.2–1.4 — Gewerbsmässiger Anlagebetrug im IPO-Schneeballsystem trotz Kenntnis temporärer Liquiditätsengpässe
+- **Thema**: Täuschung und Irrtum bei abredewidriger Verwendung von Anlegergeldern entgegen schriftlicher Investitionsvereinbarung; Abgrenzung der Kenntnis temporärer Liquiditätsengpässe von der Kenntnis eines Schneeballsystems.
+- **Sachverhalt**: Der Gründer, Geschäftsführer und Verwaltungsrat einer berufsmässig tätigen Finanzintermediärin (Vermögensverwaltungs-AG) nahm zwischen 2011 und 2017 von 70 Anlegern Gelder in Höhe von rund USD 60 Mio., EUR 10,6 Mio., GBP 2,5 Mio., Fr. 2 Mio. und KWD 425'000.– mit der überwiegend schriftlichen Abrede entgegen, mit Wertschriften und insbesondere Initial Public Offerings (IPOs) zu handeln. Tatsächlich tätigte er kein Trading, sondern verbrauchte die Gelder im Rahmen eines Schneeballsystems für die Auszahlung bestehender Anleger, den Unterhalt seiner Gesellschaften und seinen aufwendigen Lebensstil und legte gefälschte Portfolio Valuations (Konto- und Depotauszüge) vor (E. 1.2.1, 1.2.5). Hinsichtlich mehrerer von einer Anlegerin kontrollierter oder beratener Gesellschaften machte er geltend, diese habe wegen bekannter finanzieller Schwierigkeiten ab Herbst 2016 um die Verwendung der Neugelder gewusst (E. 1.2.2, 1.3).
+- **Kernaussage**: Bei einem betrügerischen Schneeballsystem beseitigt die blosse Kenntnis eines Anlegers von Problemen mit einzelnen Kunden oder einem vorübergehenden (gegen Ende 2016 wieder entspannten) Liquiditätsengpass weder die Täuschung noch den Irrtum, solange der Anleger nicht weiss oder wissen muss, dass hinter dem Engpass ein Schneeballsystem steckt und die Neugelder abredewidrig nicht in IPOs investiert werden (E. 1.2.4, 1.3). Gegen eine Kenntnis der abredewidrigen Mittelverwendung sprachen insbesondere die noch am 30. Juni 2017 auf IPO-Investments lautenden schriftlichen Investitionsvereinbarungen, die Vermerke auf Überweisungsbelegen sowie die gefälschten Konto- und Depotauszüge (E. 1.2.5). Das Bundesgericht bestätigte den Schuldspruch wegen gewerbsmässigen Betrugs (E. 1.4) sowie die Freiheitsstrafe von sechs Jahren (E. 2).
+- **Einschlägig für**: Art. 146 Abs. 1 und 2 StGB — Anlagebetrug, Schneeballsystem, Täuschung und Irrtum, Kenntnis temporärer Liquiditätsengpässe, Gewerbsmässigkeit.
+
+---
+
 ### [BGer 6B_238/2026 vom 21. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_238_2026) (vereint mit 6B_265/2026) E. 3.2.1, 3.4.3, 3.5.4 — Gewerbsmässiger Sozialhilfebetrug und Zäsur bei konkretem Behördenverdacht
 - **Thema**: Gewerbsmässiger Betrug beim Sozialhilfebezug durch Verschweigen von Einkünften und Bankkonten; Loyalitätsprinzip und Opfermitverantwortung vor Entstehen konkreten Verdachts; erforderliche Prüfung von Irrtum, Arglist und gesetzlichen Auszahlungspflichten nach Einschaltung der Sozialinspektion; Landesverweisung.
 - **Kernaussage**:
@@ -239,4 +251,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-11*
+*Letzte Aktualisierung: 2026-12-17*

@@ -2,8 +2,8 @@
 title: "Art. 24 MWSTG — Bemessungsgrundlage"
 weight: 24
 date: 2026-11-20
-lastmod: 2026-11-20
-description: "Praxiskommentar zu Art. 24 MWSTG: Bemessungsgrundlage der Mehrwertsteuer, Bruttoprinzip, Ausschluss der Entgeltsminderung bei Retrozessionen und Bestandespflegekommissionen nach BGer 9C_563/2025 und BGE 149 II 290, Drittvergleich bei eng verbundenen Personen, Tauschverhältnisse und durchlaufende Posten."
+lastmod: 2026-12-17
+description: "Praxiskommentar zu Art. 24 MWSTG: Bemessungsgrundlage der Mehrwertsteuer, Bruttoprinzip, Ausschluss der Entgeltsminderung bei Retrozessionen und Bestandespflegekommissionen nach BGer 9C_563/2025 und BGE 149 II 290, Drittvergleich und Vollkostenrechnung bei eng verbundenen Personen (BGer 9C_408/2026), Tauschverhältnisse und durchlaufende Posten."
 aliases:
   - "/kommentar/mwstg/art-24/"
 tags:
@@ -12,12 +12,17 @@ tags:
   - Bruttoprinzip
   - Entgeltsminderung
   - Drittvergleich
+  - Vollkostenrechnung
   - Retrozessionen
   - Bestandespflegekommissionen
   - Durchlaufende Posten
   - Steuerrecht
   - Finanzdienstleistungen
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 9C_408/2026 vom 30. November 2026 (publiziert am 17. Dezember 2026) zu Art. 24 Abs. 2 i.V.m. Art. 79 MWSTG (Drittpreisschätzung mittels Vollkostenrechnung bei dauernder Überlassung von Oldtimer-Fahrzeugen und unentgeltlichen Parkplätzen an den indirekten Alleinaktionär; Bestätigung kalkulatorischer Abschreibungen und Steuern sowie Klarstellung zu Safe-Haven-Zinssätzen als Höchst- und nicht Mindestsätzen). Geprüft anhand des amtlichen Volltexts."
   - date: 2026-11-20
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -49,7 +54,7 @@ Die Bestimmung der Bemessungsgrundlage nach Art. 24 MWSTG erfolgt in einem struk
 |---|---|---|---|
 | **I. Grundtatbestand: Tatsächlich empfangenes Entgelt** | Art. 24 Abs. 1 Satz 1 MWSTG | Subjektiver Wert: Alles, was der Leistungsempfänger oder ein Dritter als Gegenwert für die Leistung aufwendet. | ESTV beweist Bestand und Höhe des Entgeltzuflusses (Regelbeweis). |
 | **II. Bruttoprinzip: Ersatz aller Kosten und Abgaben** | Art. 24 Abs. 1 Satz 2 MWSTG | Einbezug sämtlicher weiterbelasteter Nebenkosten, Spesen, Zölle und Steuern, selbst bei gesonderter Fakturierung. | ESTV weist die Weiterbelastung von Aufwandsposten nach. |
-| **III. Drittvergleich bei Nahestehenden («Arm's Length»)** | Art. 24 Abs. 2 MWSTG | Bei Leistungen an eng verbundene Personen (Art. 3 lit. h) gilt der Drittmarktpreis; Untergrenze bilden die Vollkosten. | ESTV beweist Nahestehendeneigenschaft und Missverhältnis zum Drittpreis. |
+| **III. Drittvergleich bei Nahestehenden («Arm's Length»)** | Art. 24 Abs. 2 MWSTG | Bei Leistungen an eng verbundene Personen (Art. 3 lit. h) — auch bei fehlendem Entgelt — gilt der Drittmarktpreis; Schätzung nach Art. 79 MWSTG analog (u.a. Vollkostenrechnung). | ESTV beweist Nahestehendeneigenschaft und Missverhältnis zum Drittpreis. |
 | **IV. Tausch und Barter-Geschäfte** | Art. 24 Abs. 3 MWSTG | Hingegebene Sachleistung gilt zum Marktwert als Entgelt für die empfangene Leistung (doppelter Leistungsaustausch). | ESTV beweist Tauschcharakter; Marktwertschätzung nach objektiven Kriterien. |
 | **V. Austauschreparaturen** | Art. 24 Abs. 4 MWSTG | Entgelt umfasst lediglich den reinen Werklohn für die ausgeführte Arbeit (Substanzwert bleibt unberücksichtigt). | Steuerpflichtige Person beweist das Vorliegen einer echten Austauschreparatur. |
 | **VI. Leistungen an Zahlungs statt** | Art. 24 Abs. 5 MWSTG | Als Entgelt gilt die Höhe der durch die Sachhingabe getilgten Schuld (Forderungsbetrag). | Steuerpflichtige Person weist Tilgungswirkung und Forderungshöhe nach. |
@@ -121,23 +126,37 @@ Bei Leistungen an eng verbundene Personen ([Art. 3 lit. h MWSTG](https://www.fed
 
 #### 1. Begriff der eng verbundenen Personen
 Eng verbunden sind:
-- Inhaber massgebender Beteiligungen (mindestens 20 % des Stamm- oder Aktienkapitals bzw. der Stimmrechte; [Art. 3 lit. h Ziff. 1 MWSTG](https://www.fedlex.admin.ch/eli/cc/2009/615/de#art_3));
+- Inhaber massgebender Beteiligungen (mindestens 20 % des Stamm- oder Aktienkapitals bzw. der Stimmrechte; [Art. 3 lit. h Ziff. 1 MWSTG](https://www.fedlex.admin.ch/eli/cc/2009/615/de#art_3)), einschliesslich Personen, welche die steuerpflichtige Gesellschaft lediglich **indirekt** über eine zwischengeschaltete Mutter- oder Holdinggesellschaft beherrschen ([BGer 9C_408/2026 vom 30. November 2026 E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026));
 - ihnen nahestehende Personen (Ehegatten, eingetragene Partner, Verwandte bis zum zweiten Grad, Lebenspartner);
 - juristische Personen, an denen eine beherrschende Beteiligung besteht (Konzerngesellschaften, Schwestergesellschaften);
 - Stiftungen und Vorsorgeeinrichtungen, zu denen eine wirtschaftliche Verflechtung besteht.
 
-#### 2. Dogmatische Funktion: Korrektur nicht marktkonformer Preise
-Im Verhältnis zu Dritten gilt das tatsächlich vereinbarte Entgelt, selbst wenn es unter dem Marktwert liegt (Freiheit der Preisgestaltung). Bei eng verbundenen Personen versagt der Marktmechanismus: Gesellschafter könnten versucht sein, Leistungen ihrer Gesellschaft zu Vorzugspreisen oder unentgeltlich zu beziehen, um die Mehrwertsteuer zu minimieren, während die Gesellschaft den vollen Vorsteuerabzug beansprucht.
+#### 2. Dogmatische Funktion: Korrektur nicht marktkonformer Preise und unentgeltlicher Leistungen
+Im Verhältnis zu Dritten gilt das tatsächlich vereinbarte Entgelt, selbst wenn es unter dem Marktwert liegt (Freiheit der Preisgestaltung). Bei eng verbundenen Personen versagt der Marktmechanismus: Gesellschafter könnten versucht sein, Leistungen ihrer Gesellschaft zu Vorzugspreisen oder unentgeltlich zu beziehen, um die Mehrwertsteuer zu minimieren, während die Gesellschaft den vollen Vorsteuerabzug beansprucht. Art. 24 Abs. 2 MWSTG greift dabei nicht nur ein, wenn ein zu niedriges, nicht mit dem Drittpreis übereinstimmendes Entgelt deklariert wird, sondern auch dann, wenn **überhaupt keine Zahlung des Empfängers erfolgt**, jedoch ein Leistungsverhältnis festgestellt werden kann ([BGer 9C_408/2026 vom 30. November 2026 E. 3.1](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)).
 
 In [BGE 138 II 239](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-II-239_2012.html) hielt eine Aktiengesellschaft ein Geschäftsflugzeug, für das sie über Fr. 800'000.- Vorsteuern abgezogen hatte. Der Alleinaktionär nutzte das Flugzeug für private Auslandreisen gegen eine minimale symbolische Entschädigung. Das Bundesgericht hielt fest, dass Vereinbarungen unter Nahestehenden der Steuerverwaltung nicht entgegengehalten werden können: Als Bemessungsgrundlage gilt zwingend der objektive Charterpreis unabhängiger Drittanbieter; wird ein Flugzeug ausschliesslich für den Privatkonsum des Inhabers gehalten, liegt überdies eine Steuerumgehung vor ([E. 4.3–4.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-II-239_2012.html#consideration_4.3)).
 
-#### 3. Ermittlung des Drittpreises und Vollkostenuntergrenze
-Lässt sich kein direkter Marktpreis ermitteln (z.B. bei massgeschneiderten Management-Dienstleistungen oder konzerninternen IP-Rechten), bildet die **Summe der betrieblichen Vollkosten** (Herstellungskosten, Abschreibungen, anteilige Gemeinkosten, Finanzierungskosten) zuzüglich eines marktüblichen Gewinnaufschlags («Cost-Plus-Methode») die absolute Untergrenze der Bemessungsgrundlage ([BVGer A-4304/2021 vom 16. Juni 2023 E. 4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-4304-2021_2023-06-16.pdf)).
+Vergleichbar bestätigte das Bundesgericht im Urteil [BGer 9C_408/2026 vom 30. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026), dass ein Entgelt von **0,25 % der Anschaffungskosten pro Jahr** für die private Zurverfügungstellung von Oldtimer-Automobilen an den indirekten Alleinaktionär einem Drittvergleich nicht standhält: Dieser Ansatz liegt weit unter dem in der Praxis zur Bestimmung des Privatanteils bei überwiegend geschäftlich verwendeten Fahrzeugen herangezogenen Pauschalsatz von **0,8 % des Kaufpreises pro Monat**, zumal die Fahrzeuge vorliegend ausschliesslich zur privaten Nutzung überlassen wurden. Dass der Beteiligte jeweils immer nur ein einzelnes Fahrzeug fahren konnte, ist unerheblich, wenn ihm sämtliche Fahrzeuge dauernd zur Verfügung standen ([E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). Für zusätzlich unentgeltlich überlassene Einstellplätze blieb der ESTV mangels Rechnungsstellung ebenfalls nur die Drittpreisschätzung.
+
+#### 3. Ermittlung des Drittpreises, Vollkostenrechnung und Schranken bei den Zinskosten
+Zur Bestimmung des Drittpreises dürfen die bei den direkten Steuern angewandten Methoden (Kostenaufschlags- / «Cost Plus Method», Preisvergleichs- / «Comparable Uncontrolled Price Method» und Wiederverkaufspreismethode / «Resale Price Method») herangezogen werden. Da sich ein exakter Marktpreis mangels vergleichbarer Transaktionen unter Unabhängigen oft nicht bestimmen lässt, erfolgt eine Schätzung unter analoger Anwendung der Grundsätze zur Ermessenstaxation ([Art. 79 MWSTG](https://www.fedlex.admin.ch/eli/cc/2009/615/de#art_79); [BGer 9C_408/2026 E. 4.1](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). Ob die gewählte Bewertungsmethode sachgerecht ist, prüft das Bundesgericht grundsätzlich mit voller Kognition, billigt den Steuerbehörden bei der Methodenwahl aber einen gewissen Beurteilungsspielraum zu ([E. 5.1.2](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)).
+
+Fehlt ein unmittelbarer Marktpreis (z.B. bei massgeschneiderten Management-Dienstleistungen, konzerninternen IP-Rechten oder luxuriösen Fahrzeug- und Einstellplatzüberlassungen), bildet die **Summe der betrieblichen Vollkosten** zuzüglich eines marktüblichen Gemeinkosten- und Gewinnzuschlags (hier 10 %) die massgebende Schätzungsbasis ([BVGer A-4304/2021 vom 16. Juni 2023 E. 4.1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-4304-2021_2023-06-16.pdf); [BGer 9C_408/2026 E. 5.1.1](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). Im Grundsatzentscheid [BGer 9C_408/2026 vom 30. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026) präzisierte das Bundesgericht die zulässigen Kostenpositionen sowie die Grenzen der Vollkostenrechnung:
+
+| Kostenposition in der Vollkostenrechnung | Zulässigkeit und Massstab nach BGer 9C_408/2026 | Begründung und Vorbehalt |
+|---|---|---|
+| **Kalkulatorische Abschreibungen auf Fahrzeugen (10 %)** | **Zulässig** (auch bei Oldtimern im Luxussegment) | Kein Verstoss gegen das Massgeblichkeitsprinzip, da wegen der Drittpreiswidrigkeit nicht auf die Buchführung abgestellt werden kann; Abschreibungen stellen eine Korrelation zwischen Fahrzeugwert und Mietentgelt her. Hohe Versicherungswerte stehen nicht entgegen ([E. 5.2.2](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). |
+| **Kalkulatorische Gebäudeabschreibungen (4 % gemäss Merkblatt A/1995)** | **Zulässig** (auch bei einem Neubau) | Unabhängig von der Funktion als Obergrenze bei der direkten Bundessteuer kein Methodenfehler, solange die steuerpflichtige Person keine besser geeignete anerkannte Methode nennt ([E. 5.3.2](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). |
+| **Pauschale Betriebs- und Unterhaltskosten (1 % der Gestehungskosten)** | **Zulässig** (auch im Fertigstellungsjahr) | Erfasst nicht nur Unterhalts-, sondern auch laufende Betriebskosten von Einstellplätzen; entspricht Hypotheken-Richtwerten und liegt unter dem mietrechtlichen Satz von 1,5 % gemäss BGE 151 III 201 E. 4.3 ([E. 5.3.2](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). |
+| **Steuern des Unternehmens** | **Zulässig** (zwingend einzubeziehen) | Analog zur Partnerwerk-Praxis (BGE 151 II 11 E. 3.4.4) fliessen sämtliche zu tragenden Kosten — einschliesslich Steuern — vor dem Gemeinkosten- und Gewinnzuschlag in die Vollkostenbasis ein; keine Doppelberücksichtigung ([E. 5.4](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). |
+| **Fiktive Erhöhung tiefer Zinskosten auf Safe-Haven-Sätze** | **Unzulässig (Teilgutheissung)** | Das ESTV-Rundschreiben «Steuerlich anerkannte Zinssätze» legt für Vorschüsse von Beteiligten lediglich **Höchstsätze** («Zinssatz höchstens») fest, um übersetzte Zinsen zu verhindern — **keine Mindestsätze**. Tiefere effektive Darlehenszinsen (hier 0,26 %) dürfen nicht fiktiv aufgestockt werden ([E. 5.5.2](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). |
+
+Hinsichtlich der konkreten Schätzungsannahmen im Luxussegment stellte das Bundesgericht zudem klar, dass eine Preisliste eines Drittanbieters von deutlich einfacheren Einstellplätzen die ermessensweise geschätzten Mieten nicht als willkürlich erscheinen lässt, da die Preisbildung im Luxussegment eigenen Gesetzen folgt. Wenige Drittmietverträge im Erstellungsjahr (hier sieben Verträge) bilden keine repräsentative Vergleichsbasis für die Hauptnutzung des Betriebsgebäudes, und geringfügige Abweichungen bei der Platzzahl (47 statt 48 Einstellplätze) rechtfertigen keine gerichtliche Korrektur ([BGer 9C_408/2026 E. 6.2](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)).
 
 #### 4. Sacheinlagen und Dienstleistungen an Personengesellschaften
 Im Grundsatzurteil [BVGE 2025 III/4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2025-III-4_2025-08-13.pdf) (Urteil A-620/2024 / A-2792/2023 vom 13. August 2025) entschied das Bundesverwaltungsgericht, dass auch Leistungen eines Gesellschafters an eine Personengesellschaft (Baukonsortium / einfache Gesellschaft nach Art. 530 OR) als Leistungen an eine eng verbundene Person gelten. Erbringt ein Gesellschafter Planungs- und Bauleistungen als Sacheinlage, fällt dies nicht unter die Nicht-Entgelte von [Art. 18 Abs. 2 lit. e MWSTG](https://www.fedlex.admin.ch/eli/cc/2009/615/de#art_18) (welcher nur reine Geldflüsse erfasst). Die Leistung ist zum vollen Marktwert unter Dritten nach Art. 24 Abs. 2 MWSTG zu versteuern ([E. 4.3–4.5](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2025-III-4_2025-08-13.pdf)).
 
-> **Leitsatz.** Bei Leistungen an Nahestehende tritt der Drittmarktpreis an die Stelle des vereinbarten Entgelts. Unterschreitet die Verrechnung den Drittpreis oder erfolgt die Leistung unentgeltlich, korrigiert die ESTV die Bemessungsgrundlage von Amtes wegen auf den Marktwert bzw. auf die betrieblichen Vollkosten.
+> **Leitsatz.** Bei Leistungen an Nahestehende tritt der Drittmarktpreis an die Stelle des vereinbarten oder fehlenden Entgelts. Unterschreitet die Verrechnung den Drittpreis oder erfolgt die Leistung unentgeltlich, schätzt die ESTV den Drittpreis nach Art. 79 MWSTG analog (insbesondere mittels Vollkostenrechnung inkl. kalkulatorischer Abschreibungen und Steuern); dabei dürfen jedoch tiefere effektive Darlehenszinsen gegenüber Beteiligten nicht gestützt auf die Safe-Haven-Höchstsätze des ESTV-Rundschreibens fiktiv nach oben korrigiert werden.
 
 ---
 
@@ -331,9 +350,10 @@ Die ESTV und die Steuerjustizbehörden sind an privatrechtliche Preisaufteilunge
 
 ### Für Steuerberater und Rechtsanwälte:
 
-1. **Drittvergleich bei Nahestehendenverträgen exakt dokumentieren**: Schliessen Sie Verträge zwischen Gesellschaften und deren Anteilsinhabern oder Schwestergesellschaften stets mit schriftlicher Marktwertbegründung ab ([BVGE 2025 III/4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2025-III-4_2025-08-13.pdf); [BGE 138 II 239](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-II-239_2012.html)). Bei Liegenschafts- und Fahrzeugüberlassungen bildet die Summe der betrieblichen Vollkosten die unumstössliche Untergrenze.
-2. **Eintausch- und Barter-Verträge als Tauschgeschäfte deklarieren**: Vereinbaren Parteien Trade-In-Geschäfte oder den Eintausch von Maschinen und Fahrzeugen, deklarieren Sie beide Seiten voll zum Verkehrswert brutto ([BVGer A-975/2015](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-975-2015_2015-12-17.pdf)). Eine Verrechnung auf der Kundenrechnung schützt nicht vor einer MWST-Nachforderung auf dem Eintauschwert.
-3. **Parteientschädigungen im Prozess gezielt mit MWST beantragen**: Verlangen Sie vor Zivil- und Verwaltungsgerichten den Mehrwertsteuerzuschlag auf der Parteientschädigung stets dann ausdrücklich, wenn die Mandantschaft nicht oder nur teilweise zum Vorsteuerabzug berechtigt ist ([ZH Kassationsgericht AA040176](https://mcp.opencaselaw.ch/entscheid/zh_kassationsgericht_AA040176)).
+1. **Drittvergleich bei Nahestehendenverträgen exakt dokumentieren**: Schliessen Sie Verträge zwischen Gesellschaften und deren direkten oder indirekten Anteilsinhabern (Art. 3 lit. h MWSTG) oder Schwestergesellschaften stets mit schriftlicher Marktwertbegründung ab ([BVGE 2025 III/4](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2025-III-4_2025-08-13.pdf); [BGE 138 II 239](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-II-239_2012.html)). Bei Liegenschafts-, Einstellplatz- und Fahrzeugüberlassungen (einschliesslich dauernd zur privaten Verfügung gehaltener Oldtimer) führt eine symbolische (z.B. 0,25 %/Jahr) oder fehlende Entschädigung zu einer Vollkostenschätzung nach Art. 24 Abs. 2 i.V.m. Art. 79 MWSTG einschliesslich kalkulatorischer Abschreibungen und Steuern ([BGer 9C_408/2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)).
+2. **Fiktive Zinsaufstockungen in Vollkostenrechnungen anfechten**: Prüfen Sie bei Ermessenseinschätzungen der ESTV, ob bei Darlehen von Beteiligten oder Nahestehenden die Safe-Haven-Ansätze des ESTV-Rundschreibens «Steuerlich anerkannte Zinssätze» fälschlich als Mindestsätze verwendet wurden. Gemäss [BGer 9C_408/2026 E. 5.5](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026) handelt es sich bei Vorschüssen von Beteiligten lediglich um Höchstsätze; tiefere tatsächliche Zinskosten dürfen nicht fiktiv erhöht werden.
+3. **Eintausch- und Barter-Verträge als Tauschgeschäfte deklarieren**: Vereinbaren Parteien Trade-In-Geschäfte oder den Eintausch von Maschinen und Fahrzeugen, deklarieren Sie beide Seiten voll zum Verkehrswert brutto ([BVGer A-975/2015](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-975-2015_2015-12-17.pdf)). Eine Verrechnung auf der Kundenrechnung schützt nicht vor einer MWST-Nachforderung auf dem Eintauschwert.
+4. **Parteientschädigungen im Prozess gezielt mit MWST beantragen**: Verlangen Sie vor Zivil- und Verwaltungsgerichten den Mehrwertsteuerzuschlag auf der Parteientschädigung stets dann ausdrücklich, wenn die Mandantschaft nicht oder nur teilweise zum Vorsteuerabzug berechtigt ist ([ZH Kassationsgericht AA040176](https://mcp.opencaselaw.ch/entscheid/zh_kassationsgericht_AA040176)).
 
 ---
 

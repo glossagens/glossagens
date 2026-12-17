@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 29 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-14
-description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025, BGer 2C_726/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot und Feststellungsanspruch im Dispositiv (BGer 7F_68/2026), Akteneinsicht, Geheimhaltungsinteressen und Strafandrohung nach Art. 292 StGB (BGer 2C_409/2026), unbedingtes Replikrecht, Zustellungsnachweis, Massnahmeverfahren und Entscheidrelevanz (BGer 5A_527/2026, BGer 5A_235/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), schriftliches Berufungsverfahren und Heilungsausschluss (BGer 6B_1021/2025), Überraschungsverbot bei Kündigung (BVGer A-3785/2025) und Rückweisungsentscheid (BGer 2C_726/2025), Wiedererwägungs- und Neubeurteilungsanspruch (BGer 2C_333/2026, 2C_524/2024) sowie unentgeltliche Rechtspflege und Rechtsverbeiständung (BGer 2C_423/2026)."
-tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "überspitzter Formalismus", "Wiedererwägung", "unentgeltliche Rechtspflege", "unentgeltliche Verbeiständung", "vorsorgliche Massnahmen", "Akteneinsicht", "Dass-Entscheid"]
+lastmod: 2026-12-17
+description: "Übersicht der massgeblichen Leitentscheide und weiteren Entscheide zu Art. 29 BV – Allgemeine Verfahrensgarantien, formelle Rechtsverweigerung (BGer 4D_185/2025, BGer 2C_726/2025), überspitzter Formalismus bei Entschädigungsfolgen (BGer 2C_241/2026), Begründungsmangel und Fristwiederherstellung wegen Krankheit (BGer 1C_165/2026), Beschleunigungsgebot, Feststellungsanspruch im Dispositiv und Rechtsverzögerung bei Gesuchen um aufschiebende Wirkung im Erwachsenenschutz (BGer 7F_68/2026, BGer 5A_1000/2026), Akteneinsicht, Geheimhaltungsinteressen und Strafandrohung nach Art. 292 StGB (BGer 2C_409/2026), unbedingtes Replikrecht, Zustellungsnachweis, Massnahmeverfahren und Entscheidrelevanz (BGer 5A_527/2026, BGer 5A_235/2026, BGer 1C_411/2026), antizipierte Beweiswürdigung, Begründungspflicht bei Dass-Entscheiden (BGer 1C_524/2026), Akteneinsicht vs. Replikrecht (BGer 1C_396/2026), schriftliches Berufungsverfahren und Heilungsausschluss (BGer 6B_1021/2025), Überraschungsverbot bei Kündigung (BVGer A-3785/2025) und Rückweisungsentscheid (BGer 2C_726/2025), Wiedererwägungs- und Neubeurteilungsanspruch (BGer 2C_333/2026, 2C_524/2024) sowie unentgeltliche Rechtspflege und Rechtsverbeiständung (BGer 2C_423/2026)."
+tags: ["Rechtsprechung", "BV", "Verfahrensgarantien", "rechtliches Gehör", "Replikrecht", "antizipierte Beweiswürdigung", "Begründungspflicht", "Rechtsverzögerung", "überspitzter Formalismus", "Wiedererwägung", "unentgeltliche Rechtspflege", "unentgeltliche Verbeiständung", "vorsorgliche Massnahmen", "aufschiebende Wirkung", "Akteneinsicht", "Dass-Entscheid"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme des am 17.12.2026 publizierten Entscheids BGer 5A_1000/2026 vom 7. Dezember 2026 in Abschnitt II (Weitere Entscheide): Rechtsverzögerung nach Art. 29 Abs. 1 BV (i.V.m. Art. 94 BGG) durch über siebenmonatige Untätigkeit bei der Behandlung eines Gesuchs um Wiederherstellung der aufschiebenden Wirkung gegen eine sofort vollstreckbare psychiatrische Begutachtungsanordnung im Erwachsenenschutz unter Verweis auf ein Parallelverfahren zur örtlichen Zuständigkeit; Gebot rascher, summarischer Beurteilung ohne umfassende Instruktion. entscheidsuche.ch ohne Treffer (0 Treffer geprüft); Kernaussage, Sachverhalt, Dispositiv und Pinpoints (Sachverhalt A–B, E. 1.1, E. 4–7.3, Dispositiv Ziff. 1–3) gegen den französischen Originalvolltext (/tmp/bger_texts/5A_1000_2026_bger.txt) geprüft und Rückfall-URL (bger_5A_1000_2026) verwendet."
   - date: 2026-12-14
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -346,6 +350,14 @@ revisions:
 
 ---
 
+#### [BGer 5A_1000/2026 vom 7. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_1000_2026)
+- **Thema**: Rechtsverzögerung nach Art. 29 Abs. 1 BV (i.V.m. Art. 94 BGG) bei Gesuch um aufschiebende Wirkung gegen eine sofort vollstreckbare psychiatrische Begutachtungsanordnung im Erwachsenenschutz
+- **Kernaussage**: Auf eine Rechtsverzögerungsbeschwerde nach Art. 94 BGG gegen das Ausbleiben eines kantonalen Entscheids über die aufschiebende Wirkung ist einzutreten, wenn die Partei die Vorinstanz zuvor erfolglos zur raschen Erledigung gemahnt hat und der ausstehende Zwischenentscheid (wie bei einer psychiatrischen Begutachtung oder provisorischen Vermögensverwaltungsbeistandschaft im Erwachsenenschutz) einen nicht wieder gutzumachenden Nachteil nach Art. 93 Abs. 1 lit. a BGG bewirken kann (E. 1.1). Das Verfahren betreffend Gewährung der aufschiebenden Wirkung verlangt seiner Natur nach einen raschen Entscheid ohne langwierige ergänzende Instruktion (E. 5 mit Verweis auf BGE 139 I 189 E. 3.3 und 3.5). Bleibt ein am 20. April 2026 eingereichtes Gesuch um Wiederherstellung der aufschiebenden Wirkung gegen eine sofort vollstreckbare psychiatrische Begutachtungsanordnung während mehr als sieben Monaten unbehandelt, weil die Beschwerdeinstanz zunächst den rechtskräftigen Ausgang eines Parallelverfahrens über die örtliche Zuständigkeit abwarten will, verletzt dies das Beschleunigungsgebot von Art. 29 Abs. 1 BV: Mag auch die Sistierung der Hauptsache bei strittiger Zuständigkeitsvorfrage unter Umständen in Betracht fallen, rechtfertigt nichts ein Zuwarten bei dringlichen vorsorglichen Gesuchen wie der aufschiebenden Wirkung (E. 5). Gutheissung (soweit nicht durch zwischenzeitlichen Entscheid vom 6. November 2026 über die provisorische Beistandschaft gegenstandslos geworden; vgl. dazu E. 6 und E. 7.2 zur *prima facie* übermässigen sechsmonatigen Dauer nach Rückweisungsentscheid) und Anweisung an die Vorinstanz, innert 10 Tagen zu entscheiden (E. 7.1, Dispositiv Ziff. 1).
+- **Einschlägig für**: Art. 29 Abs. 1 BV; Art. 94 BGG; Art. 93 Abs. 1 lit. a BGG; Rechtsverzögerung; Beschleunigungsgebot; aufschiebende Wirkung; Erwachsenenschutz; psychiatrische Begutachtung; örtliche Zuständigkeit
+- **Relevante Erwägungen**: E. 1.1, E. 4, E. 5, E. 6 und E. 7.1–7.3
+
+---
+
 #### [BVGer A-3785/2025 vom 30. September 2026](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-3785-2025_2026-09-30.pdf)
 - **Thema**: Rechtliches Gehör und Überraschungsverbot vor fristloser Kündigung im öffentlich-rechtlichen Dienstverhältnis
 - **Kernaussage**: Der verfassungsrechtliche Anspruch auf rechtliches Gehör nach Art. 29 Abs. 2 BV i.V.m. Art. 30 Abs. 1 VwVG verlangt, dass dem Angestellten vor dem Erlass einer fristlosen Kündigung die konkreten Vorwürfe eröffnet werden und ihm Gelegenheit geboten wird, sich dazu zu äussern. Eine fristlose Auflösung des öffentlich-rechtlichen Arbeitsverhältnisses ohne vorgängige Anhörung stellt eine schwerwiegende Verletzung des Gehörsanspruchs dar.
@@ -365,4 +377,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 14. Dezember 2026*
+*Letzte Aktualisierung: 17. Dezember 2026*

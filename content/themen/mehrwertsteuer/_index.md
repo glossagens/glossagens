@@ -1,7 +1,7 @@
 ---
 title: "Mehrwertsteuer (MWST): System, Steuerpflicht, Vorsteuerabzug und Verfahren"
 date: 2026-10-25
-lastmod: 2026-10-25
+lastmod: 2026-12-17
 description: "Systematische Darstellung der schweizerischen Mehrwertsteuer (MWST): Verfassungsrechtliche Grundlagen (Art. 130 BV), Netto-Allphasensteuer mit Vorsteuerabzug, Inland-, Bezug- und Einfuhrsteuer, Steuerpflicht und Schwellenwerte, Steuersätze, Steuerbefreiung und Option, Abrechnungsmethoden, modifizierte Selbstveranlagung sowie Rechtsprechung des Bundesgerichts."
 tags: ["Mehrwertsteuer", "MWST", "MWSTG", "Steuerrecht", "Allphasensteuer", "Vorsteuerabzug", "Inlandsteuer", "Bezugsteuer", "Einfuhrsteuer", "Selbstveranlagung", "Saldosteuersatz"]
 typ: institution
@@ -16,6 +16,7 @@ normen:
   - { gesetz: mwstg, art: art-021 }
   - { gesetz: mwstg, art: art-022 }
   - { gesetz: mwstg, art: art-023 }
+  - { gesetz: mwstg, art: art-024 }
   - { gesetz: mwstg, art: art-025 }
   - { gesetz: mwstg, art: art-028 }
   - { gesetz: mwstg, art: art-033 }
@@ -26,6 +27,10 @@ normen:
   - { gesetz: mwstg, art: art-069 }
 stichworte: ["Mehrwertsteuer", "MWST", "Netto-Allphasensteuer", "Vorsteuerabzug", "Inlandsteuer", "Bezugsteuer", "Einfuhrsteuer", "Selbstveranlagung", "Subjektive Steuerpflicht", "Steuersätze", "Leistungsverhältnis", "Option", "Nichtentgelt", "Saldosteuersatz", "Taxe occulte", "Wettbewerbsneutralität"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 9C_408/2026 vom 30. November 2026 (publiziert am 17. Dezember 2026) zur Drittpreisschätzung nach Art. 24 Abs. 2 i.V.m. Art. 3 lit. h und Art. 79 MWSTG (Vollkostenrechnung, kalkulatorische Abschreibungen auf Oldtimern im Luxussegment, Safe-Haven-Zinssätze als Höchst- und nicht Mindestsätze) in #bemessungsgrundlage, #praxishinweise und #leitentscheide sowie Verweis auf den Kommentar zu Art. 24 MWSTG. Volltext unter /tmp/bger_texts/9C_408_2026_bger.txt geprüft; Verlinkung via opencaselaw.ch (noch nicht auf entscheidsuche.ch indexiert)."
   - date: 2026-10-25
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -210,6 +215,8 @@ Die Steuer wird auf dem **tatsächlich empfangenen Entgelt** berechnet ([Art. 24
 
 Minderungen des Entgelts (z. B. Skonti, Rabatte, Umsatzrückvergütungen, Uneinbringlichkeit von Forderungen) berechtigen zu einer Herabsetzung der Steuerschuld. Davon zu unterscheiden sind eigenständige Leistungen im Austauschverhältnis, die nicht als Entgeltsminderung verrechnet werden dürfen ([BGE 149 II 290 E. 2.2.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-149-II-290_2023.html#consideration_2.2.1)).
 
+Bei Leistungen an **eng verbundene Personen** ([Art. 3 lit. h MWSTG](https://www.fedlex.admin.ch/eli/cc/2009/615/de#art_3)) tritt an die Stelle des vereinbarten oder fehlenden Entgelts der Wert, der unter unabhängigen Dritten vereinbart würde (*Drittpreis*, [Art. 24 Abs. 2 MWSTG](/kommentar/mwstg/art-024/#c-leistungen-an-eng-verbundene-personen-und-drittvergleich--dealing-at-arms-length-abs-2)). Das gilt auch bei indirekter Beherrschung über eine Muttergesellschaft und bei vollständig unentgeltlichen Leistungen, sofern ein Leistungsverhältnis besteht. Hält das verrechnete Entgelt dem Drittvergleich nicht stand (etwa 0.25 % der Anschaffungskosten pro Jahr für dauernd privat zur Verfügung gestellte Oldtimer-Fahrzeuge), darf die ESTV den Drittpreis mangels vergleichbarer Marktpreise in analoger Anwendung von Art. 79 MWSTG mittels **Vollkostenrechnung** schätzen ([BGer 9C_408/2026 vom 30. November 2026 E. 3.1, 4.1 f. und 5.1.1](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026)). Dabei bestätigt das Bundesgericht kalkulatorische Abschreibungen (10 % auf den Fahrzeugen — auch auf Oldtimern im Luxussegment — sowie 4 % auf dem Betriebsgebäude), pauschale Betriebs- und Unterhaltskosten (1 %) und Unternehmenssteuern als sachgerechte Kostenpositionen (E. 5.2–5.4). Hingegen stellt es in teilweiser Gutheissung der Beschwerde klar, dass die Safe-Haven-Zinssätze des ESTV-Rundschreibens bei Vorschüssen von Beteiligten lediglich **Höchstsätze** und keine Mindestsätze sind und deshalb in der Vollkostenrechnung keine fiktive Aufstockung tieferer tatsächlicher Zinsaufwendungen erlauben (E. 5.5; eingehend im [Kommentar zu Art. 24 Abs. 2 MWSTG](/kommentar/mwstg/art-024/#3-ermittlung-des-drittpreises-vollkostenrechnung-und-schranken-bei-den-zinskosten)).
+
 ## Vorsteuerabzug und Vorsteuerkorrekturen {#vorsteuerabzug}
 
 ### Das Recht auf Vorsteuerabzug (Art. 28 MWSTG) {#vorsteuer-grundsatz}
@@ -313,6 +320,7 @@ Die folgenden Grundsätze schützen Unternehmen und Beratende vor Nachbelastunge
 4. **Vorteile der Saldosteuersatzmethode kalkulieren**: Für KMU mit tiefer Vorsteuerquote (z. B. Dienstleister, Treuhänder, Programmierer) kann die Saldosteuersatzmethode nicht nur administrativen Aufwand sparen, sondern auch finanzielle Vorteile bieten. Vor einem Wechsel ist die effektive Vorsteuerquote über mehrere Quartale mit dem Branchentarif abzugleichen.
 5. **Verbindliche Vorabklärung bei komplexen Projekten nutzen**: Bei Umstrukturierungen, Immobilienübertragungen oder neuartigen Leistungsmodellen sollte vor Umsetzung der Transaktion ein schriftlicher Vorbescheid (Ruling) nach Art. 69 MWSTG bei der ESTV eingeholt werden. Die Auskunft bindet die Steuerverwaltung und schützt vor nachträglichen Praxisverschärfungen ([BGE 151 II 364](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-151-II-364_2025.html#consideration_5.1.2)).
 6. **Vorsteuerkürzungen bei Subventionen und Spenden trennen**: Erhält ein Betrieb öffentliche Gelder oder Drittmittel, ist die Rechtsnatur der Zuwendung präzise abzuklären. Während Subventionen nach Art. 33 MWSTG zu einer schmerzhaften Vorsteuerkürzung zwingen, sind echte Spenden vorsteuerneutral ([BGE 149 II 255](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-149-II-255_2023.html#consideration_2.2.2)).
+7. **Drittpreis und Vollkostenrechnung bei Nahestehenden prüfen**: Überlässt eine Gesellschaft Beteiligten (auch indirekt über eine Muttergesellschaft) oder Nahestehenden Fahrzeuge oder Parkplätze unentgeltlich oder zu Vorzugsansätzen, schätzt die ESTV den Drittpreis nach Art. 24 Abs. 2 i.V.m. Art. 79 MWSTG regelmässig anhand einer Vollkostenrechnung einschliesslich kalkulatorischer Abschreibungen (auch auf wertstabilen Luxus-Oldtimern) und Steuern. Tiefere tatsächliche Darlehenszinsen gegenüber Beteiligten dürfen dabei jedoch nicht unter Berufung auf die als Höchstsätze ausgestalteten Safe-Haven-Zinssätze der ESTV fiktiv nach oben korrigiert werden ([BGer 9C_408/2026 E. 5.5](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026); [Art. 24 Abs. 2 MWSTG](/kommentar/mwstg/art-024/#c-leistungen-an-eng-verbundene-personen-und-drittvergleich--dealing-at-arms-length-abs-2)).
 
 ## Leitentscheide {#leitentscheide}
 
@@ -331,6 +339,7 @@ Die folgenden Grundsätze schützen Unternehmen und Beratende vor Nachbelastunge
 | [BGE 144 I 340](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-144-I-340_2018.html#consideration_2.2.1) | Modifizierte Selbstveranlagung und provisorische Steuerforderung | Bestätigung des Selbstveranlagungsprinzips. Das vorsorgliche Festsetzungsverfahren nach Art. 86 Abs. 2 MWSTG ist ein präliminares Verfahren *sui generis* zur Sicherung des Steueranspruchs und vereinbar mit Art. 6 EMRK. |
 | [BGE 137 II 17](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-137-II-17_2011.html#consideration_2.4) | Entstehung der Steuerforderung und Verjährung | Die Mehrwertsteuerforderung entsteht als Selbstveranlagungssteuer von Gesetzes wegen mit Ablauf der Abrechnungsperiode, ohne dass es eines behördlichen Veranlagungsakts bedarf. |
 | [BGE 137 II 136](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-137-II-136_2011.html#consideration_4.1) | Vorsteuerkorrektur im Nachlass- und Insolvenzverfahren | Bei Bewilligung einer Nachlassstundung ist der Vorsteuerabzug zu kürzen, soweit mehrwertsteuerbelastete Verbindlichkeiten unbezahlt bleiben; Verrechnung mit Vorsteuerguthaben zulässig. |
+| [BGer 9C_408/2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_408_2026) | Drittpreisschätzung bei eng verbundenen Personen (Art. 24 Abs. 2 MWSTG) | Bestätigung der Vollkostenrechnung nach Art. 79 MWSTG analog (inkl. 10 % kalkulatorischer Abschreibungen auf Luxus-Oldtimern und Steuern) bei fehlendem oder nicht drittpreiskonformem Entgelt; Klarstellung, dass die Safe-Haven-Zinssätze des ESTV-Rundschreibens Höchst- und keine Mindestsätze sind. |
 
 ## Literatur {#literatur}
 

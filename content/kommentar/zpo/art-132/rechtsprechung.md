@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 132 ZPO"
 weight: 99
 date: 2026-10-14
-lastmod: 2026-11-17
+lastmod: 2026-12-17
 description: "Übersicht der Rechtsprechung zu Art. 132 ZPO: Nachfristansetzung bei Formmängeln, Ungebührlichkeit und Weitschweifigkeit sowie Schriftenrückgabe bei Rechtsmissbrauch und Querulanz."
 tags: ["Rechtsprechung", "ZPO", "Verfahrensrecht", "Nachfrist", "Rechtsmissbrauch"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Entscheid BGer 4A_344/2026 vom 2. September 2026 ergänzt (Verhältnis zur Bestätigung der Rechtshängigkeit nach Art. 62 Abs. 2 ZPO, Nichteintreten nach Art. 236 ZPO gemäss BGE 144 III 54 E. 4.1.3.5 in Abgrenzung zu Zurückweisung/Abschreibung sowie Ausschluss der Fragepflicht nach Art. 56 ZPO bei blossem Bestreiten der Mängel); Prüfweg: offizieller BGer-Volltext unter /tmp/bger_texts/4A_344_2026_bger.txt sowie BGE 144 III 54 E. 4.1.3.5 über entscheidsuche__fetch_document geprüft, Verlinkung via Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_4A_344_2026 (noch nicht auf entscheidsuche.ch indexiert)."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -47,6 +51,11 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Unverständliche und weitschweifige Klage: Verhältnis zu Art. 62 ZPO, Nichteintretensentscheid und keine Fragepflicht nach Art. 56 ZPO
+[BGer 4A_344/2026 vom 2. September 2026 E. 5–7.4.5](https://mcp.opencaselaw.ch/entscheid/bger_4A_344_2026)
+* **Sachverhalt**: Ein Kläger reichte beim Kantonsgericht Zug eine 170-seitige Klageschrift mit zehn Rechtsbegehren und 317 überwiegend spanischsprachigen Beilagen ohne Übersetzung ein. Das Kantonsgericht setzte ihm am 15. März 2026 eine 30-tägige Nachfrist zur Behebung diverser Mängel an (namentlich wegen offensichtlich unrichtiger Streitwertangabe, fehlender Übersetzungen sowie unverständlicher und weitschweifiger Ausführungen). Mit Eingabe vom 17. März 2026 bestritt der Kläger die Mangelhaftigkeit und wiederholte bloss Teile der Klage, ohne diese zu verbessern. Obwohl das Gericht am 30. März 2026 mit Präsidialverfügung die Rechtshängigkeit bestätigte, trat es am 13. April 2026 ohne Zustellung an die Beklagten wegen fortbestehender Unverständlichkeit und Weitschweifigkeit auf die Klage nicht ein. Das Obergericht des Kantons Zug trat auf die Berufung nicht ein (Beschluss vom 29. Mai 2026, Z1 2026 19).
+* **Kernaussage**: Das Bundesgericht weist die Beschwerde ab, soweit darauf einzutreten ist. Eine prozessleitende Bestätigung der Rechtshängigkeit (Art. 62 Abs. 2 ZPO, Art. 124 ZPO) bindet das Gericht im Endentscheid hinsichtlich der Mangelhaftigkeit der Eingabe nicht: Selbst wenn die Klageschrift bei Bestätigung der Rechtshängigkeit als verbessert angesehen worden sein sollte, darf das Gericht die Klage hernach als unverständlich und weitschweifig nach Art. 132 Abs. 2 ZPO qualifizieren, von einer Klageantwort absehen und darauf nicht eintreten (E. 5–5.3.2). In Bezug auf die Rechtsfolge bei unverbessert gebliebenen Eingaben hält das Bundesgericht unter Hinweis auf [BGE 144 III 54 E. 4.1.3.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-54_2018.html#consideration_4.1.3.5) — in Abgrenzung zu früherer Terminologie («Zurückweisung» bzw. «Abschreibung») — fest, dass bei Nichtbehebung von Mängeln nach Art. 132 Abs. 2 ZPO ein Nichteintretensentscheid nach Art. 236 ZPO ergeht (E. 5.2.1–5.2.2). Schliesslich muss das Gericht im Mangelhinweis nicht jede einzelne unverständliche oder weitschweifige Stelle bezeichnen; bestreitet die Partei auf den gerichtlichen Hinweis hin die Mangelhaftigkeit bloss, statt nachzubessern oder rückzufragen, bleibt für die gerichtliche Fragepflicht nach [Art. 56 ZPO](https://glossagens.ch/kommentar/zpo/art-056/) kein Raum (E. 7.4.4–7.4.5).
 
 ### Schriftenrückgabe nach Art. 132 Abs. 3 ZPO: Kein Hoheitsakt, Anfechtung nur via Art. 94 BGG
 [BGer 4D_74/2023 vom 11. Juni 2024 E. 1.2–1.5](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4D-72-2023_2024-06-11.html) *(vgl. auch [BGer 4A_162/2018 E. 1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-162-2018_2018-08-22.html), [BGer 4A_277/2013 E. 1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-277-2013_2013-07-29.html))*

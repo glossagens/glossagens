@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 243 StPO"
 weight: 99
 date: "2026-08-30"
-lastmod: "2026-08-30"
+lastmod: 2026-12-17
 description: "Übersicht der Rechtsprechung zu Art. 243 StPO – Sicherstellung und Verwertbarkeit von Zufallsfunden bei Durchsuchungen, Verbot der Beweisausforschung."
 tags: ["Rechtsprechung", "StPO", "Zufallsfunde", "Durchsuchung", "Sicherstellung", "Beweisverwertung", "Ausforschungsverbot", "Beweismittel"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 6B_135/2025 vom 22. Oktober 2026 (Zufallsfunde bei Hausdurchsuchung beim Untermieter) sowie BGer 6B_628/2013 vom 26. Juni 2014 (Abgrenzung bei nicht vom Durchsuchungsbefehl erfasstem Zimmer). Geprüft anhand des offiziellen BGer-Volltexts (6B_135_2025_bger.txt, E. 1.3–1.5) und entscheidsuche.ch (6B_628/2013, E. 1.4.1)."
   - date: "2026-08-30"
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -42,6 +46,16 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 6B_135/2025 vom 22.10.2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_135_2025) E. 1.3–1.5
+- **Thema**: Zufallsfunde bei Hausdurchsuchung beim Untermieter; Abgrenzung zur Beweisausforschung (Abs. 1)
+- **Sachverhalt**: Gestützt auf einen Durchsuchungsbefehl gegen eine an der Adresse gemeldete und des betrügerischen Missbrauchs einer Datenverarbeitungsanlage verdächtige Mieterin traf die Polizei bei Beginn der Hausdurchsuchung statt dieser den Beschwerdeführer an, der anderweitig gemeldet war, sich aber seit einigen Wochen auch in der Wohnung aufhielt bzw. Untermieter war; bei der Durchsuchung wurden Bargeld, weisses Pulver sowie Betäubungs- und Dopingmittel entdeckt.
+- **Kernaussage**: Richtet sich ein Durchsuchungsbefehl gegen eine an der Adresse gemeldete und tatverdächtige Person, bleibt die Durchsuchung der ihr zuzuordnenden Räumlichkeiten auch dann rechtmässig, wenn dort ein Untermieter angetroffen wird und die Polizei aufgrund der bekannten Meldeverhältnisse sowie seiner Angaben weiterhin von möglichen Tatspuren oder zu beschlagnahmenden Gegenständen der verdächtigen Person ausgehen durfte; die dem Untermieter zuzuordnenden Betäubungs- und Dopingmittel sind verwertbare Zufallsfunde nach Art. 243 StPO und keine unzulässige Beweisausforschung (Abgrenzung zu [BGer 6B_628/2013](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-628-2013_2014-06-26.html) E. 1.4.1).
+
+### [BGer 6B_628/2013 vom 26.06.2014](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-628-2013_2014-06-26.html) E. 1.4.1
+- **Thema**: Kein Zufallsfund bei Durchsuchung eines nicht vom Befehl erfassten Zimmers (Abs. 1)
+- **Sachverhalt**: Bei einer gegen den Untermieter einer Wohnung angeordneten Hausdurchsuchung durchsuchte die Polizei ohne entsprechenden Tatverdacht und ausserhalb der vom Durchsuchungsbefehl erfassten Räume auch das ausschliesslich vom Hauptmieter genutzte Schlafzimmer und fand dort Marihuana und Waffen.
+- **Kernaussage**: Durchsucht die Polizei ein ausschliesslich von einer Drittperson genutztes Zimmer, das vom Durchsuchungsbefehl nicht erfasst ist, ohne hinreichenden Tatverdacht, erfolgt die Durchsuchung rechtswidrig; die dort aufgefundenen Gegenstände sind keine Zufallsfunde im Sinne von Art. 243 Abs. 1 StPO und unterliegen einem Beweisverwertungsverbot nach Art. 141 Abs. 2 StPO.
 
 ### [BGer 1B_65/2014 vom 22.08.2014](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-65-2014_2014-08-22.html) E. 2.1
 - **Thema**: Berichtspflicht an die Verfahrensleitung (Abs. 2)
@@ -115,4 +129,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-30*
+*Letzte Aktualisierung: 2026-12-17*

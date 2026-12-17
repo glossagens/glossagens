@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 221 StPO"
 weight: 99
 date: 2026-08-30
-lastmod: 2026-12-10
+lastmod: 2026-12-17
 description: "Übersicht der Rechtsprechung zu Art. 221 StPO – Dringender Tatverdacht, Fluchtgefahr, Kollusionsgefahr, einfache und qualifizierte Wiederholungsgefahr (Abs. 1bis n.F.), Ausführungsgefahr und Ersatzmassnahmen."
 tags: ["Rechtsprechung", "StPO", "Haft", "Untersuchungshaft", "Sicherheitshaft", "Tatverdacht", "Fluchtgefahr", "Kollusionsgefahr", "Wiederholungsgefahr", "Ausführungsgefahr", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-17
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_1509/2026 vom 4. Dezember 2026 (EU-Rückführungsrichtlinie bei Untersuchungshaft wegen Verweisungsbruchs nach Art. 291 StGB, summarische Sanktionsprüfung vs. Sachgericht; Fluchtgefahr trotz bestehender Landesverweisung in Abgrenzung zu BGer 7B_91/2026 bei Auslandsbezug, mehrjährigem Untertauchen und eigenen Fluchtaussagen; Untauglichkeit von Ersatzmassnahmen inkl. elektronischer Echtzeitüberwachung; E. 1, 3.1–3.5, 4.1–4.4, 5.2 f.) sowie BGer 7B_91/2026 vom 9. Februar 2026 unter II. Weitere Bundesgerichtsentscheide. Prüfweg: entscheidsuche.ch für 7B_1509/2026 nicht indexiert (0 Treffer); amtlicher Volltext unter /tmp/bger_texts/7B_1509_2026_bger.txt sowie BGer 7B_91/2026 via entscheidsuche.ch (fetch_document) im Volltext geprüft; Verlinkung auf Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_7B_1509_2026."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -182,6 +186,26 @@ revisions:
 - **Ergebnis**: Abweisung der Beschwerde (Bestätigung der Untersuchungshaft); Gutheissung der unentgeltlichen Rechtspflege.
 - **Einschlägig für**: Abs. 1 Ingress, Abs. 1 lit. b, Art. 237 Abs. 2 lit. g und Art. 5 StPO
 
+### [BGer 7B_1509/2026 vom 4. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1509_2026) E. 1, E. 3.1–3.5, E. 4.1–4.4 und E. 5.2 f.
+- **Thema**: EU-Rückführungsrichtlinie bei Untersuchungshaft wegen Verweisungsbruchs (Art. 291 StGB), Fluchtgefahr trotz bestehender Landesverweisung (Abgrenzung zu BGer 7B_91/2026) und Untauglichkeit von Ersatzmassnahmen
+- **Sachverhalt**: Ein marokkanischer Staatsangehöriger, gegen den zwei rechtskräftige Landesverweisungen (5 Jahre aus 2017; 10 Jahre aus 2023) bestanden und der bereits fünfmal wegen Verweisungsbruchs verurteilt worden war, wurde wegen mehrfachen Verweisungsbruchs (unrechtmässiger Aufenthalt vom 9. September bis 6. Dezember 2023 sowie seit Ende 2024) verfolgt. Die Migrationsbehörden hatten in Zusammenarbeit mit dem SEM ein Laissez-passer beschafft und mehrere Flüge nach Marokko gebucht (einen annullierten Flug 2020 sowie zwei unbegleitete Flüge 2022 und 2023, die er nicht antrat); zudem hatte sich der Beschuldigte von Ende 2023 bis Ende 2024 in Spanien aufgehalten und war trotz RIPOL-Ausschreibung vom 8. Februar 2024 erst am 30. August 2026 zufällig im Kanton Zürich festgenommen worden. An der Hafteröffnung vom 1. September 2026 erklärte er, bei Haftentlassung mit seiner (religiös angetrauten, erneut schwangeren somalischen) Partnerin — deren Aufenthaltstitel B am 12. Dezember 2025 ausgelaufen war — nach Spanien auszureisen. Nach Abweisung seines Haftentlassungsgesuchs (ZMG bzw. Obergericht Bern am 23. Oktober 2026) und Anklageerhebung (28. Oktober 2026) wurde Sicherheitshaft angeordnet.
+- **Kernaussage**:
+  1. *Fortbestehendes Rechtsschutzinteresse*: Der Übergang von Untersuchungshaft in Sicherheitshaft infolge Anklageerhebung lässt das aktuelle Rechtsschutzinteresse an der Überprüfung des Haftentlassungsentscheids nicht entfallen (E. 1).
+  2. *Sanktionserwartung und EU-Rückführungsrichtlinie bei Art. 291 StGB*: Die über das SAA anwendbare EU-Rückführungsrichtlinie (RL 2008/115/EG) räumt dem Rückführungsverfahren den Vorrang vor Freiheitsstrafen ein und ist bereits bei der Anordnung von Untersuchungshaft wegen Verweisungsbruchs (Art. 291 StGB) zu beachten (E. 3.2). Im Unterschied zu Konstellationen ohne jede aktenkundige Vollstreckungsvorkehr ([BGer 1B_211/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-211-2023_2023-05-11.html) E. 2.4) genügt es aber im **summarischen Haftprüfungsverfahren**, dass die Behörden konkrete Vollzugsmassnahmen (Laissez-passer, Flugbuchungen) ergriffen haben und diese massgeblich am Verhalten der beschuldigten Person gescheitert sind (E. 3.5). Damit ist eine Freiheitsstrafe nicht von vornherein ausgeschlossen; die eingehende Prüfung der Vollzugsmassnahmen obliegt dem Sachgericht (E. 3.1, 3.5).
+  3. *Fluchtgefahr trotz bestehender Landesverweisung (Abgrenzung zu BGer 7B_91/2026)*: Während eine bereits bestehende Landesverweisung allein kein konkretes Fluchtindiz bildet, wenn die Person im Land geblieben und regelmässig vor Ort greifbar war ([BGer 7B_91/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-91-2026_2026-02-09.html) E. 3.3.1–3.3.3), begründen ein erheblicher Auslandsbezug (Aufenthalte in Deutschland 2022 und Spanien 2023/2024, täglicher Kontakt zur Familie in Marokko), eigene Ausreiseäusserungen an der Hafteröffnung sowie rund zweieinhalbjähriges Untertauchen trotz RIPOL-Ausschreibung bei undurchsichtiger Wohnsituation die konkrete Gefahr des Absetzens ins Ausland wie auch des Untertauchens im Inland (E. 4.2, 4.4).
+  4. *Untauglichkeit von Ersatzmassnahmen*: Bei ausgeprägter Fluchtgefahr vermögen eine Aufenthaltsauflage bei der Familie, eine tägliche Meldepflicht und selbst eine elektronische Echtzeitüberwachung (Art. 237 Abs. 3 StPO) die Flucht über stellenweise unkontrollierte Schengen-Grenzen ins Ausland oder das Untertauchen nicht sicher zu verhindern (E. 5.3).
+- **Ergebnis**: Abweisung der Beschwerde (Bestätigung der Haft); Gutheissung der unentgeltlichen Rechtspflege.
+- **Einschlägig für**: Abs. 1 Ingress, Abs. 1 lit. a und Art. 237 StPO
+
+### [BGer 7B_91/2026 vom 9. Februar 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-91-2026_2026-02-09.html) E. 3.3–3.4
+- **Thema**: Keine Fluchtgefahr allein aufgrund bestehender Landesverweisung und früheren Verweisungsbruchs bei Verbleib an bekannter Adresse
+- **Sachverhalt**: Einem libyschen Staatsangehörigen mit abgewiesenem Asylgesuch und rechtskräftiger 10-jähriger Landesverweisung (deren zwangsweiser Vollzug nach Libyen derzeit nicht möglich war) wurde in einer neuen Strafuntersuchung Raub vorgeworfen. Nach Verbüssung einer 40-monatigen Freiheitsstrafe hatte er sich beim Migrationsamt gemeldet und hielt sich regelmässig an der den Strafbehörden bekannten Wohnadresse seiner Partnerin auf; wegen Verweisungsbruchs war er wiederholt im Grossraum Zürich verhaftet worden.
+- **Kernaussage**:
+  1. *Bestehende Landesverweisung allein kein Fluchtindiz*: Wer trotz bereits ausgesprochener Landesverweisung in der Schweiz geblieben ist, dessen persönliche Lage verändert sich durch das neue Verfahren nicht derart, dass allein die drohende Landesverweisung ein konkretes Fluchtindiz bildete (E. 3.3.1).
+  2. *Verbleib im Inland und Vollzugstreue*: Der frühere Antritt einer mehrjährigen Freiheitsstrafe, eine den Behörden bekannte Wohnadresse bei der Partnerin sowie regelmässige polizeiliche Festnahmen im Grossraum Zürich sprechen gegen gezieltes Untertauchen im Inland (E. 3.3.2–3.3.4).
+- **Ergebnis**: Teilweise Gutheissung der Beschwerde (Verneinung der Fluchtgefahr) und Rückweisung zur unverzüglichen Prüfung der übrigen Haftgründe (Wiederholungs- und Kollusionsgefahr); Abweisung des Antrags auf sofortige Haftentlassung.
+- **Einschlägig für**: Abs. 1 lit. a
+
 ### [BGer 7B_708/2026 vom 17.06.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-708-2026_2026-06-17.html) E. 3–5
 - **Thema**: Qualifizierte Wiederholungsgefahr bei Sexualdelikten (Abs. 1bis) und Voraussetzungen für Ersatzmassnahmen
 - **Kernaussage**: Werden einem Beschuldigten Vergewaltigungen zum Nachteil zweier vormaliger Partnerinnen vorgeworfen und diagnostiziert die Psychiatrie dranghafte Sexualität sowie dissoziale Züge, entfällt die Wiederholungsgefahr nicht mit dem Einwand, die Partnerschaften seien beendet; die Risikofaktoren aktualisieren sich bei jeder neuen Bekanntschaft. Ersatzmassnahmen (wie Sexualitäts- und Deeskalations-Coachings) können Haft erst ersetzen, wenn sie bereits in Haft begonnen wurden und erste verlässliche Berichte über die Kooperationsbereitschaft vorliegen.
@@ -245,4 +269,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-10*
+*Letzte Aktualisierung: 2026-12-17*
