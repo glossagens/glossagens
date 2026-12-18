@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 16c SVG"
 weight: 99
 date: 2026-08-08
-lastmod: 2026-08-08
-description: "Übersicht der Entscheide zu Art. 16c SVG (schwere Widerhandlung, Mindestentzugsdauern, Kaskadensystem, Raser-Tatbestand)"
-tags: ["Rechtsprechung", "SVG", "Führerausweisentzug", "Schwere Widerhandlung"]
+lastmod: 2026-12-18
+description: "Übersicht der Entscheide zu Art. 16c SVG (schwere Widerhandlung, Vereitelung von Massnahmen zur Feststellung der Fahrunfähigkeit, Bindung an den Strafbefehl, Mindestentzugsdauern, Kaskadensystem, Raser-Tatbestand)"
+tags: ["Rechtsprechung", "SVG", "Führerausweisentzug", "Schwere Widerhandlung", "Vereitelung", "Strafbefehl"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 1C_421/2026 vom 23. November 2026 unter «II. Weitere Entscheide» (Art. 16c Abs. 1 lit. d i.V.m. Abs. 2 lit. a SVG; Bindung an den Strafbefehl bei als zurückgezogen geltender Einsprache). Entscheid bei entscheidsuche noch nicht indexiert (total: 0; Rückfall-Link mcp.opencaselaw.ch); Sachverhalt, Erwägungen (E. 2.1–2.5) und Dispositiv anhand des vollständigen französischen Originaltexts geprüft."
   - date: 2026-08-08
     by: "Claude Code"
     model: "claude-sonnet-5"
@@ -42,10 +46,15 @@ revisions:
 
 ## II. Weitere Entscheide
 
+* **Vereitelung von Massnahmen zur Feststellung der Fahrunfähigkeit (lit. d); Bindung an den Strafbefehl bei Rückzugsfiktion der Einsprache**
+  [BGer 1C_421/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_421_2026)
+  **Sachverhalt**: A. wechselte mit seinem Lieferwagen bei der Autobahnausfahrt Morges-Ouest kurzfristig die Einspurstrecke, überfuhr eine Mittelinsel mit Sperrfläche, riss einen gelb-schwarzen Inselpfosten aus und fuhr weiter, ohne Polizei oder Geschädigten zu verständigen. Ein Strafbefehl wegen Art. 90 Abs. 1, Art. 91a Abs. 1 und Art. 92 Abs. 1 SVG wurde rechtskräftig, nachdem A. Einsprache erhoben hatte (unter Einreichung undatierter Fotos der Fahrzeugfront), dann aber der staatsanwaltschaftlichen Verhandlung unentschuldigt fernblieb, sodass die Einsprache als zurückgezogen galt. Das (zuvor sistierte) Genfer Strassenverkehrsamt verfügte gestützt auf Art. 16c Abs. 1 lit. d i.V.m. Abs. 2 lit. a SVG einen dreimonatigen Führerausweisentzug.
+  **Kernaussage**: Die Administrativbehörde ist grundsätzlich an die tatsächlichen Feststellungen eines rechtskräftigen Strafbefehls gebunden, wenn die betroffene Person aufgrund der drohenden Administrativmassnahme nach Treu und Glauben gehalten war, ihre Einwände im Strafverfahren vorzubringen, und ihre Einsprache durch unentschuldigtes Nichterscheinen als zurückgezogen gilt (E. 2.2); bereits im Einspracheverfahren vorgelegte Fotos sind keine neuen Beweismittel (E. 2.3). Beim Überfahren einer Mittelinsel und Ausreissen eines Inselpfostens durfte die Vorinstanz willkürfrei davon ausgehen, dass auch der Lenker eines hohen Lieferwagens den Unfall wahrgenommen hatte und durch die Weiterfahrt zumindest eventualvorsätzlich die Vereitelung der Atemalkoholprobe nach Art. 16c Abs. 1 lit. d SVG in Kauf nahm (E. 2.1, E. 2.5). Abweisung der Beschwerde (E. 3).
+
 * **Aktuelle Bestätigung der Voraussetzungen der Generalklausel**
   [BGer 1C_568/2025 vom 9. Juni 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_568_2025)
   Bestätigt unter Verweis auf BGE 150 II 505 E. 6.1 die kumulativen Voraussetzungen der schweren Widerhandlung; zur Abgrenzung von Art. 16cbis SVG (Widerhandlungen im Ausland) betreffend die Anrechnung ausländischer Fahrverbote (E. 3.1).
 
 ---
 
-*Letzte Aktualisierung: 2026-08-08*
+*Letzte Aktualisierung: 2026-12-18*

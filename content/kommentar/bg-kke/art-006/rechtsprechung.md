@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 BG-KKE"
 weight: 99
 date: 2026-12-10
-lastmod: 2026-12-10
-description: "Übersicht der Entscheide zu Art. 6 BG-KKE (Bundesgericht; Kantonsgericht VD, Obergerichte GR und ZH, Kantonsgericht JU): Regelung des persönlichen Verkehrs und Schutzmassnahmen im HKÜ-Rückführungsverfahren, Kontaktsperre und gestufter Kontakt, Hinterlegung der Ausweise, RIPOL/SIS, Meldepflicht, Dauer bis zum Vollzug, Rechtsmittel."
+lastmod: 2026-12-18
+description: "Übersicht der Entscheide zu Art. 6 BG-KKE (Bundesgericht; Kantonsgericht VD, Obergerichte GR und ZH, Kantonsgericht JU): Regelung des persönlichen Verkehrs und Schutzmassnahmen im HKÜ-Rückführungsverfahren, Kontaktsperre und gestufter Kontakt, Hinterlegung der Ausweise, RIPOL/SIS, Meldepflicht, transitorische Platzierung und Vollzugskoordination, Dauer bis zum Vollzug, Rechtsmittel."
 tags: ["Rechtsprechung", "BG-KKE", "HKÜ", "Kindesentführung", "Schutzmassnahmen", "Persönlicher Verkehr"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Haupturteile BGer 5A_952/2026 (verbunden mit 5A_997/2026) und BGer 5A_954/2026 (verbunden mit 5A_1019/2026) vom 07.12.2026 (publiziert am 18.12.2026) aufgenommen und Verweis bei 5A_1046/2026 aktualisiert. Urteile im Volltext gelesen (/tmp/bger_1812/5A_952_2026.txt, /tmp/bger_1812/5A_954_2026.txt); Suche auf entscheidsuche ohne Treffer für die Haupturteile vom 07.12.2026, Rückfall-URLs auf mcp.opencaselaw.ch verwendet."
   - date: 2026-12-10
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -13,6 +17,26 @@ revisions:
 ---
 
 ## I. Bundesgericht
+
+### [BGer 5A_952/2026 und 5A_997/2026 vom 07.12.2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_952_2026)
+
+**Rückführung nach Spanien; transitorische Schutzplatzierung nach Art. 6 BG-KKE, Vollzugskoordination und Verzicht auf sofortige Vollstreckung (VD; jüngerer Halbbruder)**
+
+**Kernsatz:** Eine vorübergehende Platzierung des Kindes im Herkunftsstaat zur schrittweisen Wiederherstellung der Beziehung zum zurückgelassenen Elternteil nach mehrmonatiger Trennung ist eine Schutzmassnahme nach Art. 6 BG-KKE zur Sicherung des Rückführungsvollzugs; Art. 5 lit. c BG-KKE fällt dafür nicht in Betracht (E. 6.5.2). Bloss im Konjunktiv formulierte kantonale Erwägungen genügen nicht: Das Bundesgericht präzisiert die Vollzugsmodalitäten (Art. 11 BG-KKE) im Dispositiv dahin, dass die Rückführung nicht durch den Vater, sondern durch die DGEJ auf Schweizer Gebiet erfolgt und sich diese vorgängig mit der spanischen Partnerbehörde koordiniert, damit diese die transitorische Platzierung vor Ort übernimmt (E. 6.5.2, E. 8, Disp. 2, 4). Die laufende Fremdplatzierung in der Schweiz belegt zudem, dass die Trennung von der Mutter für das sechsjährige Kind nicht unzumutbar ist (E. 6.1.2.2). Eine direkte Vollstreckung («retour immédiat») vor Ablauf der zehntägigen Beschwerdefrist widerspricht bei stark angefochtener Rückführung, unklaren Vollzugsmodalitäten und längerer Trennung bzw. Fremdplatzierung Art. 13 i.V.m. Art. 8 EMRK sowie dem Kindeswohl und bleibt *ultima ratio* (E. 7). Die vorsorglichen Massnahmen bleiben bis zur effektiven Rückkehr in Kraft, unter Ermächtigung der DGEJ zur Aufhebung der RIPOL/SIS-Einträge und Ausweisherausgabe für den Vollzug (Disp. 5–7).
+
+*Gelesen: gesamter Urteilstext (Rubrum, Sachverhalt A–D, E. 1–8, Dispositiv: Beschwerden abgewiesen, soweit Eintreten; Rückführung mit präzisierten Vollzugsmodalitäten angeordnet; keine Gerichtskosten; UR-Gesuche gegenstandslos; je Fr. 2'500 an die Rechtsvertretungen und die Kindesvertreterin).*
+
+---
+
+### [BGer 5A_954/2026 und 5A_1019/2026 vom 07.12.2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_954_2026)
+
+**Rückführung nach Spanien; transitorische Schutzplatzierung nach Art. 6 BG-KKE nach neunjähriger Trennung, kontrollierter Kontakt im Beschwerdeverfahren (VD; älterer Halbbruder)**
+
+**Kernsatz:** Wie 5A_952/2026 zur Abgrenzung von Art. 6 BG-KKE gegenüber Art. 5 lit. c BG-KKE, zur Pflicht zu unzweideutiger Festlegung der transitorischen Platzierung in Spanien im Rahmen von Art. 11 BG-KKE samt vorgängiger Behördenkoordination durch die DGEJ (E. 7.3.3.1–7.3.3.2, Disp. 4, 6), zur Erledigung von Rügen zu Art. 10 Abs. 2 BG-KKE und Art. 8 EMRK (E. 7.3.3.2, 7.3.4) sowie zur Unzulässigkeit einer sofortigen Vollstreckung vor Ablauf der Beschwerdefrist nach Art. 13 EMRK (E. 9). Keine Vereinigung der Rückführungsverfahren von Halbbrüdern verschiedener Väter (E. 3, 7.3.2). Während des bundesgerichtlichen Verfahrens liess die Instruktionsrichterin am 15.10.2026 vorsorglich einen kontrollierten Kontakt zum Vater (Briefe, Sprachnachrichten und voraufgezeichnete Videos über und unter Kontrolle der DGEJ) zu und wies Anträge zu Halbschwester und Grosseltern ab (Sachverhalt C.a.b).
+
+*Gelesen: gesamter Urteilstext (Rubrum, Sachverhalt A–C, E. 1–10, Dispositiv: 5A_954/2026 und 5A_1019/2026 vereinigt; Vereinigung mit 5A_952/2026 abgewiesen; Beschwerden abgewiesen, soweit Eintreten; Rückführung mit präzisierten Vollzugsmodalitäten angeordnet; keine Gerichtskosten; UR-Gesuch gegenstandslos; je Fr. 2'500 an die Rechtsvertretungen und den Kindesvertreter).*
+
+---
 
 ### [BGer 5A_1045/2026 vom 20.11.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-1045-2026_2026-11-20.html)
 
@@ -28,7 +52,7 @@ revisions:
 
 **Gestufter Kontaktaufbau zur entführenden Mutter (VD; jüngerer Halbbruder)**
 
-**Kernsatz:** Wie 5A_1045/2026 (E. 3.1). Die Würdigung des mütterlichen Verhaltens gehört ins Hauptverfahren 5A_952/2026; der unangefochtene Auftrag, den Kontakt zum Vater zu prüfen, liess einen baldigen Kontakt erwarten; der gestufte Aufbau ist nicht willkürlich (E. 3.4).
+**Kernsatz:** Wie 5A_1045/2026 (E. 3.1). Die Würdigung des mütterlichen Verhaltens verwies das Gericht damals auf das (inzwischen mit Urteil vom 07.12.2026 entschiedene) Hauptverfahren 5A_952/2026; der unangefochtene Auftrag, den Kontakt zum Vater zu prüfen, liess einen baldigen Kontakt erwarten; der gestufte Aufbau ist nicht willkürlich (E. 3.4).
 
 *Gelesen: E. 1–5, Dispositiv (Abweisung, soweit Eintreten; UR-Gesuch gegenstandslos; keine Kosten; Vertretungsbeiständin ohne Entschädigung, da sie sich dem Gericht anheimstellte).*
 

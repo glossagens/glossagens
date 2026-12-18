@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 36 UVG"
 weight: 99
 date: 2026-07-17
-lastmod: 2026-09-04
-description: "Übersicht der massgeblichen Entscheide zu Art. 36 UVG (Zusammentreffen verschiedener Schadensursachen; Kürzung bei Vorzuständen; status quo sine vel ante)"
-tags: ["Rechtsprechung", "UVG", "Unfallversicherung", "Kausalzusammenhang", "Vorzustand", "Status quo sine", "Kürzung"]
+lastmod: 2026-12-18
+description: "Übersicht der massgeblichen Entscheide zu Art. 36 UVG (Zusammentreffen verschiedener Schadensursachen; Kürzung von Renten und Integritätsentschädigungen bei Vorzuständen; status quo sine vel ante)"
+tags: ["Rechtsprechung", "UVG", "Unfallversicherung", "Kausalzusammenhang", "Vorzustand", "Status quo sine", "Integritätsentschädigung", "Kürzung"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Leitentscheid BGer 8C_195/2025 vom 19. November 2026 (Fünferbesetzung, publ. 18.12.2026) als Fokusentscheid zu Art. 36 Abs. 2 UVG (Kürzung der Integritätsentschädigung bei Vorzustand; funktionelle Abgrenzung nach BGE 116 V 156 E. 3c/3d; Dauerhaftigkeit i.S.v. Art. 36 Abs. 1 und 4 UVV) aufgenommen; BGer 8C_17/2026 unter Weitere Bundesgerichtsentscheide eingereiht. Volltextprüfung anhand /tmp/bger_1812/8C_195_2025.txt; entscheidsuche.ch ohne Treffer, Verlinkung auf opencaselaw.ch (Rückfall)."
   - date: 2026-09-04
     by: "Claude Code"
     model: "claude-opus-5"
@@ -16,13 +20,13 @@ revisions:
 
 ## Fokusentscheid der Woche
 
-### [BGer 8C_17/2026 vom 29. Juni 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_17_2026)
-- **Vorinstanz**: Tribunal cantonal du canton de Vaud, Cour des assurances sociales
-- **Verfahrensergebnis**: Gutheissung (Leitentscheid, Zusammenfassung markiert)
-- **Thema**: Assurance-accidents (lien de causalité); status quo sine bei vorbestehender chronischer Sprunggelenksinstabilität; natürlicher und adäquater Kausalzusammenhang
-- **Sachverhalt**: Einem 1993 geborenen Maurer fiel am 13. Mai 2022 auf einer Baustelle eine rund 700 kg schwere Metallplatte auf das rechte Bein (Quetschung des Unterschenkels, Riss der Peronealmuskulatur), bei anamnestisch wiederholten Verstauchungen beider Sprunggelenke. Der Kreisarzt hielt fest, ein traumatischer Muskelriss heile funktionell in höchstens vier Monaten aus und die vorbestehende chronische bilaterale Sprunggelenksinstabilität habe die vollständige Erholung verhindert; der Unfall habe den Vorzustand am Sprunggelenk nicht verschlimmert. Die Suva stellte die Leistungen per 31. März 2024 ein.
-- **Kernaussage**: Das Bundesgericht **hiess die Beschwerde gut** und hob das kantonale Urteil sowie den Einspracheentscheid auf. Der Verweis des Kreisarztes auf die «übliche» Heilungsdauer eines einfachen traumatischen Muskelrisses genügt nicht, um das Dahinfallen des Kausalzusammenhangs zu belegen; da der unfallkausale Muskelriss unbestrittenermassen nicht ausgeheilt war, dauert die Unfallfolge an. Die Beweislast für das Dahinfallen der Kausalität trägt, wer die Aufhebung des Anspruchs geltend macht. Rückweisung an die Suva; diese trug Gerichtskosten und Fr. 3'000.– Parteientschädigung (E. 3.3, 4.4).
-- **Einschlägig für**: Art. 36 Abs. 1 und 2 UVG; status quo sine; Abgrenzung Unfallfolge vs. Vorzustand
+### [BGer 8C_195/2025 vom 19. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_195_2025)
+- **Vorinstanz**: Sozialversicherungsgericht des Kantons Zürich (Urteil vom 6. Februar 2025, UV.2024.00064)
+- **Verfahrensergebnis**: Gutheissung (Fünferbesetzung; Aufhebung des kantonalen Urteils und Bestätigung des Einspracheentscheids der Suva)
+- **Thema**: Kürzung der Integritätsentschädigung wegen Vorzustands (Art. 36 Abs. 2 UVG); einheitlicher vs. verschiedener Integritätsschaden nach BGE 116 V 156 E. 3c/3d; funktionelle Betrachtungsweise bei psychischem Vorzustand und unfallbedingter Hirnfunktionsstörung; Dauerhaftigkeit des Vorzustands (Art. 36 Abs. 1 und 4 UVV)
+- **Sachverhalt**: Die 1993 geborene Versicherte litt seit der Kindheit an einer leichten Intelligenzminderung (IQ 50–69; ICD-10: F70) bzw. differentialdiagnostisch an einer Lernbehinderung (IQ 70–79) mit vielfältiger psychischer Symptomatik; bei voller Arbeitsunfähigkeit im ersten Arbeitsmarkt bezog sie ab 1. April 2017 eine ganze IV-Rente (IV-Grad 100 %) und arbeitete in einem 50 %-Pensum an einem geschützten Arbeitsplatz. Am 15. Juli 2017 wurde sie von einem Zug erfasst und erlitt ein Polytrauma mit struktureller Hirnschädigung, die eine schwere, komplexe organische Störung (ICD-10: F06.9) nach sich zog. Die Suva sprach eine Integritätsentschädigung von 25 % für verschiedene somatische Unfallfolgen (ophthalmologisches Leiden, Anosmie, Narben) zu, lehnte eine zusätzliche Entschädigung für die Hirnfunktionsstörung jedoch ab, da sowohl der psychische Vorzustand (Suva-Tabelle 19) als auch das Gesamtbild nach dem Unfall (Suva-Tabelle 8) einem Integritätsschaden von 80 % entsprachen. Das Sozialversicherungsgericht des Kantons Zürich sprach eine Integritätsentschädigung von insgesamt 100 % zu.
+- **Kernaussage**: Das Bundesgericht **hiess die Beschwerde der Suva gut**. Die Überlegung der Vorinstanz, einen bloss vorübergehenden Vorschaden wegen der nach Art. 36 Abs. 4 UVV grundsätzlich fehlenden Revidierbarkeit bei Art. 36 Abs. 2 UVG nicht anspruchsmindernd zu berücksichtigen, ist zwar grundsätzlich nachvollziehbar (vgl. BGE 121 V 326 E. 3b und 4c), scheiterte hier jedoch daran, dass der vorbestehende psychische Integritätsschaden nach schlüssiger versicherungsmedizinischer Beurteilung dauerhaft i.S.v. Art. 36 Abs. 1 UVV war (E. 5.6.1). Für die Abgrenzung zwischen einem einheitlichen (BGE 116 V 156 E. 3c) und verschiedenen Integritätsschäden (BGE 116 V 156 E. 3d) kommt es bei sich überschneidenden psychischen Vorzuständen und unfallbedingten Hirnfunktionsstörungen nicht auf die unterschiedlichen Ursachen oder Diagnosen (und auch nicht allein auf die Anwendung verschiedener Suva-Tabellen), sondern auf die **funktionellen Auswirkungen** auf Kognition, Persönlichkeit und Verhalten an (E. 5.6.2.1–5.6.2.2). Da sich diese nicht trennen liessen und funktionell bereits vor dem Unfall 80 % betrugen, verblieb nach Kürzung um den Kausalanteil des Vorzustands gemäss Art. 36 Abs. 2 UVG keine zusätzlich zu entschädigende Integritätseinbusse (E. 5.6.2.2).
+- **Einschlägig für**: Art. 36 Abs. 2 UVG; Art. 24 Abs. 1, Art. 25 UVG; Art. 36 Abs. 1 und 4 UVV; Integritätsentschädigung bei Vorzustand
 
 ---
 
@@ -78,6 +82,16 @@ revisions:
 
 ## Weitere Bundesgerichtsentscheide
 
+### [BGer 8C_17/2026 vom 29. Juni 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_17_2026)
+- **Vorinstanz**: Tribunal cantonal du canton de Vaud, Cour des assurances sociales
+- **Verfahrensergebnis**: Gutheissung (Leitentscheid, Zusammenfassung markiert)
+- **Thema**: Assurance-accidents (lien de causalité); status quo sine bei vorbestehender chronischer Sprunggelenksinstabilität; natürlicher und adäquater Kausalzusammenhang
+- **Sachverhalt**: Einem 1993 geborenen Maurer fiel am 13. Mai 2022 auf einer Baustelle eine rund 700 kg schwere Metallplatte auf das rechte Bein (Quetschung des Unterschenkels, Riss der Peronealmuskulatur), bei anamnestisch wiederholten Verstauchungen beider Sprunggelenke. Der Kreisarzt hielt fest, ein traumatischer Muskelriss heile funktionell in höchstens vier Monaten aus und die vorbestehende chronische bilaterale Sprunggelenksinstabilität habe die vollständige Erholung verhindert; der Unfall habe den Vorzustand am Sprunggelenk nicht verschlimmert. Die Suva stellte die Leistungen per 31. März 2024 ein.
+- **Kernaussage**: Das Bundesgericht **hiess die Beschwerde gut** und hob das kantonale Urteil sowie den Einspracheentscheid auf. Der Verweis des Kreisarztes auf die «übliche» Heilungsdauer eines einfachen traumatischen Muskelrisses genügt nicht, um das Dahinfallen des Kausalzusammenhangs zu belegen; da der unfallkausale Muskelriss unbestrittenermassen nicht ausgeheilt war, dauert die Unfallfolge an. Die Beweislast für das Dahinfallen der Kausalität trägt, wer die Aufhebung des Anspruchs geltend macht. Rückweisung an die Suva; diese trug Gerichtskosten und Fr. 3'000.– Parteientschädigung (E. 3.3, 4.4).
+- **Einschlägig für**: Art. 36 Abs. 1 und 2 UVG; status quo sine; Abgrenzung Unfallfolge vs. Vorzustand
+
+---
+
 ### [BGer 8C_637/2013 vom 11. März 2014, E. 2.3.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_637_2013#e-2-3-2)
 - **Thema**: Status quo sine vel ante; Leistungseinstellung; Heilbehandlungskosten
 - **Kernaussage**: Mit dem Erreichen des status quo sine vel ante entfällt eine Teilursächlichkeit für die noch bestehenden Beschwerden. Solange jedoch der status quo sine vel ante noch nicht wieder erreicht ist, hat der Unfallversicherer gestützt auf Art. 36 Abs. 1 UVG in aller Regel neben den Taggeldern auch Pflegeleistungen und Kostenvergütungen zu übernehmen, worunter auch die Heilbehandlungskosten nach Art. 10 UVG fallen.
@@ -119,4 +133,4 @@ revisions:
 - **Einschlägig für**: Art. 36 Abs. 1 UVG; status quo sine
 
 
-*Letzte Aktualisierung: 15.8.2026*
+*Letzte Aktualisierung: 18.12.2026*

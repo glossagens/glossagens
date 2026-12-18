@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 24 RPG"
 weight: 99
 date: 2026-05-17
-lastmod: 2026-12-11
+lastmod: 2026-12-18
 description: "Übersicht der Rechtsprechung zu Art. 24 RPG: Leitentscheide und kantonale Praxis zu Standortgebundenheit, Alternativenprüfung, negativer Standortgebundenheit und Planungspflicht."
 tags: ["Rechtsprechung", "RPG", "Standortgebundenheit", "Ausnahmebewilligung", "Bauen ausserhalb der Bauzonen", "Praxiskommentar"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 1C_597/2026 vom 20. November 2026 (publiziert am 18.12.2026, E. 2.3, 3.1–3.4) zu gewerblicher Hundepension ausserhalb der Bauzone, negativer Standortgebundenheit, Präzisierung der Anforderungen an die regionale Alternativenprüfung und Waldschutzinteressen. Geprüft anhand des offiziellen BGer-Volltextes (1C_597_2026.txt); entscheidsuche.ch-Abfrage ohne Treffer, Verlinkung gemäss Rückfallregel auf opencaselaw."
   - date: 2026-12-11
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -63,6 +67,11 @@ revisions:
 
 ## II. Weitere Entscheide (Kasuistik, Detailfragen und kantonale Praxis)
 
+### Hundepension ausserhalb der Bauzone: regionale Alternativenprüfung bei negativer Standortgebundenheit
+**[BGer 1C_597/2026 vom 20. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_597_2026)**  
+*Sachverhalt*: Die Eigentümerin einer 2'575 m² grossen, teils in der Landwirtschafts- und teils in der Waldzone gelegenen Parzelle in Monteceneri (TI) mit einem 57 m² grossen Bestandesgebäude (1985 renoviert; 1994 im kantonalen Inventar IEFZE erfasst) richtete ab rund 2020 ohne Baubewilligung eine gewerbliche Hundepension («paradiso dei cani» für 19 Hunde) samt eingezäunten Ausläufen, Boxen und Überdachungen ein. Gegen die Verweigerung der nachträglichen Baubewilligung machte sie u.a. geltend, aufgrund des behördlichen Nutzungsverbots keine Lärmmessungen habe vornehmen können, und verwies auf elf Gemeinden bzw. Ortschaften, in denen sie nach einem Bauzonenstandort gesucht habe.  
+*Kernaussage*: Eine Lärmbeurteilung kann auch bei einem Nutzungsverbot auf theoretischer Basis erstellt werden (E. 2.3). Zwar kann eine Hundepension für 19 Hunde wegen der Lärmimmissionen grundsätzlich negativ standortgebunden sein, doch verschafft dies keinen allgemeinen Anspruch auf Ansiedlung ausserhalb der Bauzone (E. 3.3.2). Vor Anerkennung einer negativen Standortgebundenheit ist vielmehr die Eignung von Bauzonen in einem weiteren regionalen Kontext zu prüfen; die blosse Aufzählung von Gemeinden und Ortschaften ohne konkrete Rechercheergebnisse und nachvollziehbare Gründe für deren Nichteignung genügt der Substanziierungsobliegenheit der Gesuchstellerin nicht, und die Behörde muss diesen Mangel nicht von Amtes wegen beheben (E. 3.3.1). Weder das Tierwohl noch getätigte Investitionen rechtfertigen eine Ausnahme (E. 3.1), und Betriebsauflagen (wie eine Begrenzung der Hundezahl oder zeitliche Vorgaben) unter dem Titel der Verhältnismässigkeit ersetzen den fehlenden Nachweis der Standortgebundenheit nicht (E. 3.4). Zudem standen dem einheitlichen Bauvorhaben wegen der Verletzung des kantonalen Waldabstands durch zwei über 10 m² grosse Bauten überwiegende Waldschutzinteressen nach Art. 24 Abs. 1 lit. b RPG entgegen (E. 3.3.3).
+
 ### Betoniertes Wasserreservoir und Ressourcenkreislauf auf Fruchtfolgeflächen
 **[BGer 1C_58/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_58_2026)**  
 *Sachverhalt*: Der Betreiber eines landwirtschaftlichen Nebenbetriebs mit einer Walnussplantage (1,5 ha) und offener Ackerfläche (3,1 ha) auf einer als Fruchtfolgefläche erfassten Parzelle in Pieterlen (BE) ersuchte um eine Teilbaubewilligung für ein 300 m² grosses betoniertes Untergeschoss (765 m³ Wasserreservoir mit Schmutz- und Sauberwasserzellen sowie knapp 19 m² Gefahrenstofflager/Technikraum) mit einem darüberliegenden 54 m² grossen Tank-, Füll- und Waschplatz für Pflanzenschutzspritzen, Motorfahrzeuge und Walnüsse sowie einem 310 m² grossen bekiesten Vorplatz (E. 2). Er machte geltend, die massive Bauweise sei für die Wasserqualität und einen geschlossenen Ressourcenkreislauf (Wiederverwendung des Abwassers zur Bewässerung) objektiv notwendig bzw. standortgebunden.  
@@ -115,4 +124,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-11*
+*Letzte Aktualisierung: 2026-12-18*

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 194 IPRG"
 weight: 99
 date: 2026-12-07
-lastmod: 2026-12-07
+lastmod: 2026-12-18
 description: "Übersicht der Entscheide zu Art. 194 IPRG und zum New Yorker Übereinkommen: Verbindlichkeit des Schiedsspruchs, Hemmung im Ursprungsstaat, Formerfordernisse, rechtliches Gehör, Ordre public, Schiedsfähigkeit, Verwirkung, Rechtsöffnung und Arrest."
 tags: ["Rechtsprechung", "IPRG", "Schiedsgerichtsbarkeit", "New Yorker Übereinkommen", "Exequatur", "Ordre public", "Definitive Rechtsöffnung"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um GE Cour de justice, Chambre civile, ACJC/2260/2026 vom 26. November 2026 (fehlende Verbindlichkeit eines erstinstanzlichen GAFTA-Schiedsspruchs während hängiger verbandsinterner Berufung; Aufhebung des Arrestbefehls). Volltext via entscheidsuche (ID GE_CJ_002_C-6753-2026_2026-11-26) geprüft; document_url (PDF ohne Anker) verbatim übernommen."
   - date: 2026-12-07
     by: "Claude Code (Commentary Editor)"
     model: "claude-opus-5-5"
@@ -14,7 +18,7 @@ revisions:
 
 # Rechtsprechung zu Art. 194 IPRG
 
-Jeder Eintrag nennt die Erwägung, die die wiedergegebene Aussage trägt. Die Urteile des Bundesgerichts auf entscheidsuche.ch haben keine Erwägungsanker; die Erwägung steht deshalb nur im Zitat.
+Jeder Eintrag nennt die Erwägung, die die wiedergegebene Aussage trägt. Die Urteile des Bundesgerichts sowie kantonale PDF-Entscheide auf entscheidsuche.ch haben keine Erwägungsanker; die Erwägung steht deshalb nur im Zitat.
 
 ## I. Verbindlichkeit, Aufhebung und Hemmung (Art. V Ziff. 1 lit. e NYÜ)
 
@@ -47,6 +51,16 @@ Jeder Eintrag nennt die Erwägung, die die wiedergegebene Aussage trägt. Die Ur
 - Konkurrieren das NYÜ und ein bilateraler Vertrag (hier der französisch-schweizerische Vertrag von 1869), kann sich die vollstreckende Partei auf die günstigere Bestimmung berufen (Art. VII Ziff. 1 NYÜ).
 - Anders als viele Verträge über die Anerkennung von Urteilen legt das NYÜ dem Vollstreckungsgegner den Beweis auf, dass der Schiedsspruch nicht verbindlich, aufgehoben oder gehemmt ist.
 - Die Aussage zur aufschiebenden Wirkung des französischen Kassationsrekurses ist durch BGE 135 III 136 E. 3 überholt.
+
+### [GE Cour de justice, Chambre civile, ACJC/2260/2026 vom 26. November 2026](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_002_C-6753-2026_2026-11-26.pdf) — Gutheissung (Aufhebung des Arrestbefehls)
+
+**Sachverhalt:** Erstinstanzlicher GAFTA-Schiedsspruch aus London vom 22. Dezember 2025 über rund 21,9 Mio. USD gegen eine Genfer Rohstoffhändlerin. Diese focht den Schiedsspruch fristgerecht bei der GAFTA-Berufungskommission (Art. 10 ff. GAFTA-Reglement Nr. 125) an; das Berufungsverfahren war hängig, und die Berufungskommission lehnte ein Vollstreckungsverbot mangels Zuständigkeit ab. Die Gläubigerin erwirkte in Genf einen Arrest nach Art. 271 Abs. 1 Ziff. 6 SchKG; das Tribunal de première instance wies die Arresteinsprache ab. Die Cour de justice hiess die Beschwerde gut und hob den Arrestbefehl auf.
+
+**Kernaussagen:**
+- Beim Arrest gestützt auf einen ausländischen Schiedsspruch (Art. 271 Abs. 1 Ziff. 6 SchKG) prüft das Arrest- und Einsprachegericht summarisch auf der Grundlage einfacher Glaubhaftmachung, ob prima facie kein Anerkennungshindernis nach dem NYÜ besteht (E. 4.1.1, 4.1.3).
+- Ein ausländischer Schiedsspruch ist im Sinne von Art. V Ziff. 1 lit. e NYÜ erst verbindlich («binding», «obligatoire»), wenn gegen ihn kein ordentliches Rechtsmittel mehr offensteht. Die Verbindlichkeit richtet sich primär nach der vereinbarten Schiedsordnung, subsidiär nach der lex arbitri (E. 4.1.1).
+- Sieht die gewählte Schiedsordnung ein zweistufiges Verfahren mit einem ordentlichen verbandsinternen Rechtsmittel mit voller Überprüfungs- und Abänderungsbefugnis vor (hier Art. 9.4, 10 ff. und 12.5 GAFTA-Reglement Nr. 125), steht dies einem ordentlichen Rechtsmittel vor einem staatlichen Gericht gleich: Während laufender Frist oder hängigem Berufungsverfahren ist der erstinstanzliche Schiedsspruch nicht verbindlich (E. 4.1.1, 4.1.2, 4.2).
+- Dass der GAFTA-Berufung keine aufschiebende Wirkung von Gesetzes bzw. Reglements wegen zukommt und die Berufungskommission einen Vollstreckungsstopp abgelehnt hat, ist unerheblich; für den Charakter als ordentliches Rechtsmittel kommt es nicht auf den Suspensiveffekt an (E. 4.2, unter Hinweis auf BGE 135 III 136 E. 3.2).
 
 ## II. Formerfordernisse (Art. IV NYÜ)
 

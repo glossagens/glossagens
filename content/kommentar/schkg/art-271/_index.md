@@ -2,10 +2,14 @@
 title: "Art. 271 SchKG — Arrestgründe"
 weight: 271
 date: 2026-10-22
-lastmod: 2026-10-22
+lastmod: 2026-12-18
 description: "Kommentar zu Art. 271 SchKG: Die gesetzlichen Arrestgründe — Gläubigerberechtigung, Ausländerarrest, Binnenbeziehung, definitiver Rechtsöffnungstitel, Lugano-Exequatur und Fälligkeit."
 tags: ["SchKG", "Arrest", "Arrestgründe", "Ausländerarrest", "Binnenbeziehung", "Rechtsöffnungstitel", "Lugano-Übereinkommen"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von Cour de justice GE ACJC/2260/2026 vom 26.11.2026 zu Art. 271 Abs. 1 Ziff. 6 SchKG (fehlende Verbindlichkeit eines erstinstanzlichen GAFTA-Schiedsspruchs mit Sitz in London während hängiger interner GAFTA-Berufung i.S.v. Art. V Ziff. 1 lit. e NYÜ); Entscheid im Volltext via entscheidsuche (fetch_document) geprüft."
   - date: 2026-10-22
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -82,7 +86,8 @@ revisions:
 
 **Rz. 14** **Tatbestand und Bedeutung**: Ziff. 6 ist seit der Revision 2011 der am häufigsten angerufene Arrestgrund. Der Gläubiger muss lediglich glaubhaft machen, dass er über einen vollstreckbaren definitiven Rechtsöffnungstitel im Sinne von Art. 80 SchKG verfügt.
 * **Keine Gefährdung erforderlich**: Ein Vollstreckungs- oder Sicherungsbedürfnis (Gefahr des Beiseiteschaffens) muss bei Ziff. 6 nicht nachgewiesen oder glaubhaft gemacht werden ([BBl 2009 1777, S. 1816](https://fedlex.data.admin.ch/eli/fga/2009/402)).
-* **Erfasste Titel**: Schweizerische Gerichtsurteile, gerichtliche Vergleiche, vollstreckbare öffentliche Urkunden nach Art. 347 ff. ZPO, vollstreckbare Verfügungen schweizerischer Verwaltungsbehörden sowie ausländische Urteile.
+* **Erfasste Titel**: Schweizerische Gerichtsurteile, gerichtliche Vergleiche, vollstreckbare öffentliche Urkunden nach Art. 347 ff. ZPO, vollstreckbare Verfügungen schweizerischer Verwaltungsbehörden sowie ausländische Urteile und Schiedssprüche.
+* **Ausländische Schiedssprüche (NYÜ)**: Ein ausländischer Schiedsspruch auf Geldzahlung oder Sicherheitsleistung bildet einen definitiven Rechtsöffnungstitel nach Ziff. 6, sofern *prima facie* kein Anerkennungs- und Vollstreckungsverweigerungsgrund gemäss Art. V des New Yorker Übereinkommens (NYÜ; i.V.m. Art. 194 IPRG) entgegensteht. Sieht die von den Parteien vereinbarte Schiedsordnung ein zweistufiges Verfahren mit einem ordentlichen internen Rechtsmittel mit voller Kognition in der Sache vor — wie die Berufung an die GAFTA-Berufungskommission (*Commission d'appel*, Art. 10 und 12.5 des GAFTA-Schiedsreglements Nr. 125) bei einem Schiedsverfahren mit Sitz in London —, wird der erstinstanzliche Schiedsspruch vor Ablauf der Berufungsfrist bzw. während einer hängigen internen Berufung nicht im Sinne von Art. V Ziff. 1 lit. e NYÜ verbindlich (*obligatoire* / *binding*). Dass das interne Rechtsmittel von Gesetzes wegen oder gemäss dem anwendbaren Schiedsrecht keine aufschiebende Wirkung entfaltet oder ein entsprechender Aufschubsantrag abgewiesen wurde, ist für die fehlende Verbindlichkeit unerheblich; der erstinstanzliche Schiedsspruch trägt daher keinen Arrest nach Art. 271 Abs. 1 Ziff. 6 SchKG ([Cour de justice GE ACJC/2260/2026 vom 26.11.2026 E. 4.1–4.2](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_002_C-6753-2026_2026-11-26.pdf)).
 
 ---
 
@@ -90,7 +95,7 @@ revisions:
 
 **Rz. 15** **Vollstreckbarerklärung im Arrestentscheid**: Stützt sich das Arrestbegehren auf einen Entscheid aus einem LugÜ-Vertragsstaat, entscheidet das Arrestrichteramt zwingend auch über dessen Vollstreckbarkeit nach Art. 38 ff. LugÜ. Eine blosse vorfrageweise Beurteilung ist unzulässig ([BGE 147 III 491 E. 6.2.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-491_2021.html)).
 
-**Rz. 16** **Nicht-Lugano-Entscheide**: Bei ausländischen Entscheiden ausserhalb des LugÜ-Anwendungsbereichs (IPRG-Entscheide oder Schiedssprüche nach dem New Yorker Übereinkommen) kann der Arrestrichter das Exequatur vorfrageweise summarisch im Rahmen von Art. 271 Abs. 1 Ziff. 6 SchKG prüfen ([BGE 139 III 135 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-135_2013.html); [OGer AR ERZ 23 14 vom 15.05.2023](https://entscheidsuche.ch/docs/AR_Gerichte/AR_OG_008_ERZ-23-14-ARGVP-2023_nodate.pdf)).
+**Rz. 16** **Nicht-Lugano-Entscheide**: Bei ausländischen Entscheiden ausserhalb des LugÜ-Anwendungsbereichs (IPRG-Entscheide oder Schiedssprüche nach dem New Yorker Übereinkommen, Art. 194 IPRG) prüft das Arrestrichteramt das Exequatur vorfrageweise summarisch im Rahmen von Art. 271 Abs. 1 Ziff. 6 SchKG ([BGE 139 III 135 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-135_2013.html); [OGer AR ERZ 23 14 vom 15.05.2023](https://entscheidsuche.ch/docs/AR_Gerichte/AR_OG_008_ERZ-23-14-ARGVP-2023_nodate.pdf)). Bei einem ausländischen Schiedsspruch muss der Arrestgläubiger *prima facie* dartun, dass der Anerkennung und Vollstreckung kein Verweigerungsgrund nach Art. V NYÜ entgegensteht — macht der Schuldner glaubhaft, dass der Schiedsspruch wegen eines hängigen ordentlichen internen Schiedsrechtsmittels noch nicht verbindlich geworden ist (Art. V Ziff. 1 lit. e NYÜ), ist der Arrest aufzuheben ([Cour de justice GE ACJC/2260/2026 vom 26.11.2026 E. 4.1.1, 4.2](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_002_C-6753-2026_2026-11-26.pdf)).
 
 ---
 

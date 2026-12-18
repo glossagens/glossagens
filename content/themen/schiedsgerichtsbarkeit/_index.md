@@ -1,7 +1,7 @@
 ---
 title: "Schiedsgerichtsbarkeit in der Schweiz"
 date: 2026-11-03
-lastmod: 2026-12-11
+lastmod: 2026-12-18
 description: "Das duale System der Schiedsgerichtsbarkeit in der Schweiz: Abgrenzung zwischen IPRG (12. Kapitel) und ZPO (3. Teil), Schiedsfähigkeit, Schiedsvereinbarung, Kompetenz-Kompetenz und das Rechtsmittelverfahren vor Bundesgericht."
 tags: ["Schiedsgerichtsbarkeit", "IPRG", "ZPO", "Schiedsvereinbarung", "Kompetenz-Kompetenz", "Ordre public", "Bundesgericht"]
 typ: institution
@@ -14,6 +14,7 @@ normen:
   - { gesetz: iprg, art: art-186 }
   - { gesetz: iprg, art: art-190 }
   - { gesetz: iprg, art: art-192 }
+  - { gesetz: iprg, art: art-194 }
   - { gesetz: zpo, art: art-061 }
   - { gesetz: zpo, art: art-353 }
   - { gesetz: zpo, art: art-354 }
@@ -23,6 +24,10 @@ normen:
   - { gesetz: bgg, art: art-077 }
 stichworte: ["Duales System", "Internationale Schiedsgerichtsbarkeit", "Binnenschiedsgerichtsbarkeit", "Schiedsklausel", "Schiedsvereinbarung", "Arbitrabilität", "Kompetenz-Kompetenz", "Juge d'appui", "Ordre public", "Rechtsmittelverzicht"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von GE Cour de justice, Chambre civile ACJC/2260/2026 vom 26. November 2026 unter {#vollstreckung}, {#praxishinweise} und {#leitentscheide} (fehlende Verbindlichkeit i.S.v. Art. V Ziff. 1 lit. e NYÜ eines erstinstanzlichen GAFTA-Schiedsspruchs mit Sitz in London während hängiger interner GAFTA-Berufung; kein definitiver Rechtsöffnungs- bzw. Arresttitel nach Art. 271 Abs. 1 Ziff. 6 SchKG); Verweis auf /kommentar/iprg/art-194/#die-einzelnen-verweigerungsgründe und Normen um iprg/art-194 ergänzt. Volltext via entscheidsuche (search_by_case_number + fetch_document, ID GE_CJ_002_C-6753-2026_2026-11-26) im Original geprüft; document_url (PDF ohne Anker) verbatim übernommen; Kommentar-Anker gegen public/ und Text mit pruefen.py geprüft."
   - date: 2026-12-11
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -256,7 +261,8 @@ In der Binnenschiedsgerichtsbarkeit ist ein vollständiger Rechtsmittelverzicht 
 ## Anerkennung und Vollstreckung {#vollstreckung}
 
 - **Binnenschiedssprüche**: Sobald der Schiedsspruch eröffnet ist, entfaltet er die Wirkungen eines rechtskräftigen und vollstreckbaren staatlichen Gerichtsurteils (Art. 387 ZPO). Er berechtigt direkt zur definitiven Rechtsöffnung nach Art. 80 SchKG.
-- **Internationale Schiedssprüche**: Ausländische Schiedssprüche sowie Schiedssprüche, bei denen die Parteien auf Rechtsmittel verzichtet haben und Vollstreckung verlangt wird, werden in der Schweiz nach dem **New Yorker Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche (NYÜ)** vollstreckt (Art. 194 IPRG). Die Schweiz hat den Gegenseitigkeitsvorbehalt bereits 1993 aufgehoben; das NYÜ gilt universell.
+- **Internationale Schiedssprüche**: Ausländische Schiedssprüche sowie Schiedssprüche, bei denen die Parteien auf Rechtsmittel verzichtet haben und Vollstreckung verlangt wird, werden in der Schweiz nach dem **New Yorker Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche (NYÜ)** vollstreckt ([Art. 194 IPRG](/kommentar/iprg/art-194/#die-einzelnen-verweigerungsgründe)). Die Schweiz hat den Gegenseitigkeitsvorbehalt bereits 1993 aufgehoben; das NYÜ gilt universell.
+- **Verbindlichkeit bei zweistufigen Verbandsschiedsverfahren (Art. V Ziff. 1 lit. e NYÜ)**: Die Anerkennung und Vollstreckung eines ausländischen Schiedsspruchs setzt voraus, dass dieser für die Parteien verbindlich (*binding*, *obligatoire*) geworden ist. Massgebend sind primär die von den Parteien vereinbarten Schiedsregeln und erst subsidiär die *lex arbitri* am Schiedsort. Während eine blosse staatliche Aufhebungsklage der Verbindlichkeit regelmässig nicht entgegensteht, verhindert ein in der Schiedsordnung selbst vorgesehenes ordentliches verbandsinternes Rechtsmittel mit voller Überprüfungsbefugnis in der Sache den Eintritt der Verbindlichkeit. In Anwendung dieser Grundsätze auf das zweistufige GAFTA-Schiedsverfahren mit Sitz in London entschied die Genfer Cour de justice ([ACJC/2260/2026 vom 26. November 2026](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_002_C-6753-2026_2026-11-26.pdf) E. 4.1–4.2), dass ein erstinstanzlicher GAFTA-Schiedsspruch während einer hängigen Berufung an die GAFTA-Berufungskommission (Art. 9.4, 10 ff. und 12.5 des GAFTA-Reglements Nr. 125; *accord contraire* im Sinne von Art. 58 Abs. 1 und 2 des englischen Arbitration Act 1996) nicht verbindlich im Sinne von Art. V Ziff. 1 lit. e NYÜ ist – unabhängig davon, ob dem verbandsinternen Rechtsmittel aufschiebende Wirkung zukommt oder ein Vollstreckungsaufschub verweigert wurde. Ein solcher erstinstanzlicher Schiedsspruch bildet daher keinen definitiven Rechtsöffnungstitel und trägt keinen Arrest nach Art. 271 Abs. 1 Ziff. 6 SchKG (vgl. im Einzelnen [Art. 194 IPRG](/kommentar/iprg/art-194/#die-einzelnen-verweigerungsgründe)).
 
 ---
 
@@ -278,6 +284,7 @@ Die schweizerische Schiedsgerichtsbarkeit verdankt ihre weltweite Attraktivität
 3. **Sorgfalt bei Rechtsmittelverzichten (Waiver)**: Ein Rechtsmittelverzicht nach Art. 192 IPRG muss ausdrücklich und unmittelbar in der Schiedsvereinbarung (oder einer späteren Übereinkunft in Textform) selbst formuliert sein (*jede Anfechtung vor dem Schweizer Bundesgericht wird ausgeschlossen*); ein blosser Verweis auf institutionelle Schiedsregeln mit Waiver-Klausel genügt auch nach der Neufassung von Art. 192 Abs. 1 IPRG nicht ([BGer 4A_134/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026) E. 2.2). Es ist sorgfältig abzuwägen, ob auf die minimalen Kontrollrechte (wie Unabhängigkeit des Schiedsrichters oder rechtliches Gehör) tatsächlich im Voraus verzichtet werden soll.
 4. **Schiedseinrede unverzüglich erheben**: Wer vor einem staatlichen Gericht verklagt wird, obwohl eine Schiedsabrede besteht, muss die Schiedseinrede zwingend vor jeglicher Einlassung zur Hauptsache vorbringen (Art. 61 lit. a ZPO, Art. 7 lit. a IPRG). Jede sachliche Vernehmlassung begründet die Zuständigkeit des staatlichen Gerichts durch Einlassung.
 5. **Bindungswirkung nach Rückweisung in der Binnenschiedsgerichtsbarkeit**: Wird ein Binnenschiedsspruch aufgehoben, bleibt das Schiedsgericht nach [Art. 395 Abs. 2 ZPO](/kommentar/zpo/art-395/#1-bindungswirkung-der-erwägungen-des-rückweisungsentscheids-satz-1) an die Erwägungen des Rückweisungsentscheids gebunden. Setzt es sich darüber hinweg, lässt sich dies über die Willkürrüge nach Art. 393 lit. e ZPO angreifen, wobei die Aufhebung voraussetzt, dass der Entscheid nicht unabhängig davon im Ergebnis haltbar bleibt ([BGer 4A_304/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025) E. 5.1.2, 5.6.1).
+6. **Vollstreckung und Arrest bei zweistufigen Verbandsschiedsverfahren**: Soll ein ausländischer Schiedsspruch aus einer zweistufigen Verbandsschiedsgerichtsbarkeit (z. B. GAFTA) in der Schweiz vollstreckt oder als Arresttitel nach Art. 271 Abs. 1 Ziff. 6 SchKG herangezogen werden, ist zunächst der Ablauf der internen Rechtsmittelfrist bzw. der Entscheid der schiedsgerichtlichen Berufungsinstanz abzuwarten. Solange eine ordentliche verbandsinterne Berufung offensteht oder hängig ist, fehlt dem erstinstanzlichen Schiedsspruch die Verbindlichkeit nach Art. V Ziff. 1 lit. e NYÜ – selbst wenn das Rechtsmittel nach dem Schiedsreglement oder der *lex arbitri* keine aufschiebende Wirkung hat ([ACJC/2260/2026](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_002_C-6753-2026_2026-11-26.pdf) E. 4.2; [Art. 194 IPRG](/kommentar/iprg/art-194/#die-einzelnen-verweigerungsgründe)).
 
 ---
 
@@ -298,6 +305,7 @@ Die schweizerische Schiedsgerichtsbarkeit verdankt ihre weltweite Attraktivität
 | [BGE 142 III 220](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-220_2016.html#consideration_3.1) E. 3.1 | Schiedsfähigkeit (Art. 354 ZPO) und Zuständigkeitsrüge (Art. 393 lit. b ZPO) | Vermögende Ansprüche aus Miteigentum sind schiedsfähig; bundesgerichtliche Kognition bei Zuständigkeitsrügen in der Binnenschiedsgerichtsbarkeit. |
 | [BGer 4A_134/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_134_2026) vom 18.11.2026 E. 2.2 | Rechtsmittelverzicht nach revidiertem Art. 192 Abs. 1 IPRG | Die Änderung von *ausdrückliche Erklärung* zu *Erklärung* per 1.1.2021 ist rein redaktionell; ein indirekter Verzicht durch Verweis auf Schiedsordnungen (hier WIPO Rules) bleibt ungenügend. |
 | [BGer 4A_304/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025) vom 28.10.2026 E. 5.1.2, 5.6.1 | Bindungswirkung des Rückweisungsentscheids (Art. 395 Abs. 2 ZPO) und Willkürrüge (Art. 393 lit. e ZPO) | Das Binnenschiedsgericht ist an die Erwägungen des bundesgerichtlichen Rückweisungsentscheids gebunden; deren Missachtung begründet Willkür nach Art. 393 lit. e ZPO, führt aber nur zur Aufhebung, wenn der Entscheid auch im Ergebnis unhaltbar ist. |
+| [GE Cour de justice ACJC/2260/2026](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_002_C-6753-2026_2026-11-26.pdf) vom 26.11.2026 E. 4.1–4.2 | Verbindlichkeit eines erstinstanzlichen GAFTA-Schiedsspruchs nach Art. V Ziff. 1 lit. e NYÜ | Ein erstinstanzlicher Schiedsspruch aus einem zweistufigen Verbandsschiedsverfahren (GAFTA-Reglement Nr. 125, Sitz in London) wird während hängiger interner Berufung nicht verbindlich (*binding*) und taugt nicht als definitiver Rechtsöffnungs- bzw. Arresttitel nach Art. 271 Abs. 1 Ziff. 6 SchKG, unabhängig von fehlender aufschiebender Wirkung. |
 
 ---
 

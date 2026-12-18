@@ -1,7 +1,7 @@
 ---
 title: "Replikrecht und Akteneinsicht im Verfahren"
 date: 2026-10-24
-lastmod: 2026-12-14
+lastmod: 2026-12-18
 description: "Verfassungs- und konventionsrechtliche Verfahrensgarantien über alle Rechtsgebiete hinweg: unbedingtes Replikrecht, 10-Tage-Regel, Aktenführungspflicht, Amtsgeheimnisschranken, EGMR-Praxis und die Grenzen der Heilung (BGer 1C_367/2026)."
 tags: ["Rechtliches Gehör", "Replikrecht", "Akteneinsicht", "Aktenführungspflicht", "Waffengleichheit", "Fair trial", "Verwaltungsverfahren", "Zivilprozess", "Strafprozess", "Bundesgericht"]
 typ: grundlage
@@ -21,6 +21,10 @@ normen:
   - { gesetz: bgg, art: art-108 }
 stichworte: ["Replikrecht", "unbedingtes Replikrecht", "Akteneinsicht", "Aktenführungspflicht", "Waffengleichheit", "Rechtliches Gehör", "10-Tage-Regel", "Amtsberichte", "Star-Praxis", "Heilung"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Einarbeitung von BGer 7B_454/2026, 7B_455/2026 vom 27.11.2026 (Abgrenzung interne Notiz vs. entscheiderheblicher Bericht eines Hilfsdienstes bei Verweigerung der unentgeltlichen Rechtspflege: zwingende vorgängige Zustellung zur Stellungnahme und Unzulässigkeit des blossen Beilegens ohne eigene Begründung, Aufhebung auch des nachfolgenden Nichteintretensentscheids; Abschnitte interne-akten, strafprozess, praxishinweise, leitentscheide sowie Verweise auf /kommentar/bv/art-029/). entscheidsuche.ch via search_by_case_number für 7B_454/2026 und 7B_455/2026 geprüft (beide total: 0); französischer Originalvolltext (/tmp/bger_1812/7B_454_2026.txt, Sachverhalt A–C, E. 1–5 und Dispositiv) geprüft, Rückfall-URL auf mcp.opencaselaw.ch verwendet; hugo und pruefen.py fehlerfrei."
   - date: 2026-12-14
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -170,6 +174,7 @@ Vom Akteneinsichtsrecht ausgenommen sind verwaltungs- und gerichtsinterne Vorber
 Die Grenze ist jedoch strikt zu ziehen:
 - Reine Meinungsbildungs- und Diskussionshilfen sind intern.
 - Sobald eine Notiz oder ein interner Bericht jedoch *neue Tatsachen*, *Beweisergebnisse* oder *sachverständige Feststellungen* enthält, auf die sich die Behörde beim Entscheid stützt, verliert sie ihren rein verwaltungsinternen Charakter und muss zwingend offengelegt werden ([BGE 115 V 297](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-115-V-297_1989-05-30.html#consideration_2.) E. 2g/cc).
+- Dasselbe gilt für entscheiderhebliche Abklärungsberichte eines gerichtsinternen Hilfsdienstes (wie etwa eines Büros für unentgeltliche Rechtspflege). Holt die Behörde nach nachgereichten Finanzbelegen einen ergänzenden Bericht des *Greffe de l'assistance juridique* ein und stützt darauf die Ablehnung des Gesuchs, darf sie den Bericht nicht wie eine blosse interne Notiz zurückhalten und erst zusammen mit der Verfügung zustellen. Der Bericht muss der betroffenen Partei vielmehr *vor* der Entscheidfällung zur Stellungnahme eröffnet werden (Recht auf Teilnahme an der Beweisabnahme); zudem ersetzt das blosse Beilegen des Berichts ohne jede eigene Erwägung in der Verfügung die verfassungsrechtliche Begründungspflicht nicht ([BGer 7B_454/2026, 7B_455/2026 vom 27. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026) E. 3.2.1, E. 3.3; vgl. [Art. 29 Abs. 2 BV](/kommentar/bv/art-029/#1-dogmatik-der-antizipierten-beweiswürdigung) sowie zur Begründungspflicht [Abschnitt H.1](/kommentar/bv/art-029/#1-mindestanforderungen-an-die-begründungsdichte)).
 
 ---
 
@@ -201,6 +206,7 @@ Besondere Bedeutung hat das Akteneinsichtsrecht der **Privatklägerschaft** und 
 - **Kein nicht wieder gutzumachender Nachteil (Art. 93 Abs. 1 lit. a BGG)**: Die beschuldigte Person erleidet durch die Gewährung von Akteneinsicht an die Privatklägerschaft in der Regel keinen rechtlichen Nachteil, der sich später durch einen günstigen Endentscheid nicht mehr beheben liesse ([BGer 7B_742/2026 vom 24. September 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_742_2026) E. 1.2; [BGer 7B_1111/2026 vom 13. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1111_2026) E. 3.2). Eine Beschwerde an das Bundesgericht gegen kantonale Zwischenentscheide über die Akteneinsicht ist daher regelmässig unzulässig.
 - **Schutzregime gegen Verwertung in Fremdverfahren**: Die Befürchtung der beschuldigten Person, die Gegenpartei könnte die erlangten Strafakten in zivil- oder verwaltungsrechtlichen Parallelprozessen verwerten oder Geschäftsgeheimnisse preisgeben, begründet ebenfalls keinen Nachteil nach Art. 93 Abs. 1 lit. a BGG. Der Gesetzgeber schützt schutzwürdige Geheimhaltungsinteressen spezifisch über das Verwendungs- und Offenbarungsverbot von Art. 73 Abs. 2 StPO, über behördliche Auflagen gemäss Art. 102 Abs. 1 StPO (z. B. Schwärzungen, Verbot der Weitergabe) sowie über Akteneinsichtsbeschränkungen gemäss Art. 108 StPO ([BGer 7B_742/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_742_2026) E. 1.2).
 - **Öffentlich-rechtliche Körperschaften als Partei sui generis**: Behörden, die gemäss Art. 104 Abs. 2 StPO zur Wahrung öffentlicher Interessen ermächtigt sind, Parteirechte auszuüben, haben Anspruch auf Einsicht in jene Aktenbestandteile, die zur Erfüllung ihrer gesetzlichen Aufgaben unerlässlich sind. Dies gilt auch dann, wenn gleichzeitig zivilrechtliche Rückforderungs- oder Haftungsansprüche im Raum stehen ([BGer 7B_1111/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_1111_2026) E. 3.2).
+- **Berichte eines Hilfsdienstes im Gesuchsverfahren der Privatklägerschaft (Art. 3 Abs. 2, Art. 80 Abs. 2, Art. 107 Abs. 1 StPO)**: Verweigert die strafprozessuale Beschwerdeinstanz einer Privatklägerin die unentgeltliche Rechtspflege und auferlegt ihr eine Sicherheitsleistung, indem sie sich ohne eigene Erwägungen auf einen erst mit der Verfügung beigelegten ergänzenden Bericht des *Greffe de l'assistance juridique* stützt, verletzt sie Art. 29 Abs. 2 BV (sowie Art. 80 Abs. 2 StPO und Art. 112 Abs. 1 lit. b BGG); wegen der formellen Natur des Gehörsanspruchs zieht die Aufhebung der Rechtspflegeverweigerung auch die Aufhebung des nachfolgenden Nichteintretensentscheids wegen Nichtleistung der Sicherheit nach sich ([BGer 7B_454/2026, 7B_455/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026) E. 3.2.1–3.4, E. 4; vertiefend [Art. 29 Abs. 2 BV](/kommentar/bv/art-029/#4-kasuistiktabelle-beweisrecht-und-antizipierte-beweiswürdigung)).
 
 ### Verwaltungsverfahren des Bundes und der Kantone (Art. 26–30 VwVG) {#verwaltungsverfahren}
 
@@ -263,6 +269,7 @@ Ebenso führt das gänzliche Übergehen eines formellen Akteneinsichtsgesuchs zw
 3. **Aktenführungspflicht einhalten**: Mündliche Auskünfte oder Besprechungen müssen zeitnah und vollständig in den Akten dokumentiert werden ([BGE 138 V 218](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-138-V-218_2012.html#consideration_8.1.2) E. 8.1.2).
 4. **Verwertungsverbot bei Geheimhaltung**: Sollen Aktenstücke aus Geheimhaltungsgründen zurückbehalten werden, darf auf ihren Inhalt nur abgestellt werden, wenn der wesentliche Gehalt eröffnet und Gelegenheit zur Gegenäusserung gegeben wurde (Art. 28 VwVG).
 5. **Weitergabeverbot nach Art. 292 StGB bei Teilschwärzung prüfen**: Macht der Geheimnisherr substanziiert eine Auswertungs- und Weitergabegefahr an Dritte oder von der Akteneinsicht ausgeschlossene Mitparteien geltend, ist diese Gefahr im Rahmen von Art. 27 Abs. 1 lit. b VwVG vertieft zu prüfen und gegebenenfalls durch ein nach Art. 292 StGB strafbewehrtes Weitergabe- und Verwendungsverbot abzusichern ([BGer 2C_409/2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026) E. 4.6–4.8).
+6. **Berichte von Hilfsdiensten vorab zustellen und selbst begründen**: Zieht die Behörde einen Bericht eines gerichtsinternen Hilfsdienstes (z. B. zur Prüfung der Mittellosigkeit bei unentgeltlicher Rechtspflege) bei, ist dieser den Parteien **vor** dem Entscheid zur Stellungnahme zuzustellen; das blosse Beilegen zur Verfügung wahrt das rechtliche Gehör nicht und ersetzt bei pauschaler Abweisung ohne eigene Würdigung der Belege auch die Entscheidbegründung nicht ([BGer 7B_454/2026, 7B_455/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026) E. 3.3).
 
 ---
 
@@ -270,6 +277,7 @@ Ebenso führt das gänzliche Übergehen eines formellen Akteneinsichtsgesuchs zw
 
 | Entscheid | Fundstelle | Gegenstand | Kernaussage |
 |---|---|---|---|
+| **BGer 7B_454/2026, 7B_455/2026** | [BGer 7B_454/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026) | Art. 29 Abs. 2 BV, Art. 107 Abs. 1, Art. 80 Abs. 2 StPO; Bericht eines Hilfsdienstes bei unentgeltlicher Rechtspflege | Beilage eines ohne vorgängige Zustellung zur Stellungnahme eingeholten Berichts des *Greffe de l'assistance juridique* ohne eigene Begründung verletzt das rechtliche Gehör; Aufhebung auch des nachfolgenden Nichteintretensentscheids (E. 3.2.1–3.4, E. 4). |
 | **BGer 2C_409/2026** | [BGer 2C_409/2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_409_2026) | Art. 29 Abs. 2 BV, Art. 27 Abs. 1 lit. b VwVG, Art. 292 StGB; Weitergabeverbot bei Teilschwärzung | Strafandrohung nach Art. 292 StGB als Begleitmassnahme zur Teilschwärzung bedarf keiner ausdrücklichen gesetzlichen Grundlage (Bestätigung BGE 147 I 103 E. 10.5); Pflicht zur vertieften Prüfung substanziierter Weitergabegefahr an Mitbeschwerdeführer (E. 4.3–4.8). |
 | **BGer 6B_1021/2025** | [BGer 6B_1021/2025](https://mcp.opencaselaw.ch/entscheid/bger_6B_1021_2025) | Art. 29 Abs. 2 BV, Art. 406 Abs. 3–4 i.V.m. Art. 390 Abs. 2 StPO; Unheilbarkeit bei streitigem Sachverhalt | Entscheid ohne materiellen Schriftenwechsel nach Fristabnahme und Sistierung verletzt das rechtliche Gehör; vor Bundesgericht grundsätzlich unheilbar, weil nicht nur frei überprüfbare Rechtsfragen, sondern streitige Tatfragen im Raum stehen (Fünferbesetzung, E. 3.3.2, E. 3.4.2). |
 | **EGMR B.K. c. Suisse** | [EGMR 22.10.2026, 24268/21](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_012_20261022-24268-21_2026-10-22.html) | Art. 6 Ziff. 1 EMRK; Amtswegige Auskünfte im vereinfachten Verfahren (Art. 108 BGG) | Verletzung von Art. 6 EMRK: Auch im vereinfachten Verfahren darf sich das Bundesgericht nicht auf von Amtes wegen beigezogene Akten oder Auskünfte stützen, ohne sie dem Beschwerdeführer zur Replik zuzustellen. |

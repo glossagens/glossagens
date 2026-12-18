@@ -2,17 +2,27 @@
 title: "Rechtsprechung zu Art. 24 UVG"
 weight: 99
 date: 2026-09-10
-lastmod: 2026-09-10
+lastmod: 2026-12-18
 description: "Übersicht der Rechtsprechung zu Art. 24 UVG — Anspruch auf Integritätsentschädigung"
 tags: ["Rechtsprechung", "UVG", "Integritätsentschädigung", "Integritätsschaden", "Sozialversicherung"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Leitentscheid BGer 8C_195/2025 vom 19. November 2026 (Fünferbesetzung; Abgrenzung zwischen einheitlichem und verschiedenem Integritätsschaden nach funktionellen Auswirkungen, Art. 36 Abs. 2 UVG, Suva-Tabellen 8 und 19, Dauerhaftigkeit des Vorzustands) aufgenommen. Vollständiger Urteilstext geprüft; entscheidsuche.ch ohne Treffer (Rückfall-Link auf opencaselaw)."
   - date: 2026-09-10
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
     note: "Rechtsprechungsübersicht zu Art. 24 UVG mit Leitentscheiden des Bundesgerichts, weiteren BGer-Urteilen und kantonalen Entscheiden erstellt; alle Entscheide auf entscheidsuche.ch verifiziert"
 ---
 
-## I. Leitentscheide (BGE)
+## I. Leitentscheide
+
+### [BGer 8C_195/2025](https://mcp.opencaselaw.ch/entscheid/bger_8C_195_2025) (Urteil vom 19. November 2026, publ. 18. Dezember 2026, Fünferbesetzung)
+- **Thema**: **Abgrenzung zwischen einheitlichem und verschiedenem Integritätsschaden bei psychischem Vorzustand und unfallbedingter Hirnfunktionsstörung; funktionelle Betrachtungsweise**
+- **Sachverhalt**: Eine 1993 geborene Versicherte mit seit der Kindheit bestehender leichter Intelligenzminderung (IQ 50–69; ICD-10: F70) bzw. Lernbehinderung, vielfältigen psychischen Symptomen, ganzer IV-Rente (IV-Grad 100 %) und einem 50 %-Pensum an einem geschützten Arbeitsplatz erlitt bei einem Zugunfall ein Polytrauma mit struktureller Hirnschädigung und schwerer organischer Hirnfunktionsstörung (ICD-10: F06.9). Der Suva-Versicherungsmediziner bemass sowohl den psychischen Vorzustand (Suva-Tabelle 19) als auch das posttraumatische Störungsbild (Suva-Tabelle 8) als schwere Störung mit je 80 % Integritätsschaden bei im Wesentlichen gleich gebliebenen funktionellen Einschränkungen. Die Suva sprach 25 % Integritätsentschädigung für weitere somatische Unfallfolgen zu und lehnte eine zusätzliche Entschädigung für die Hirnfunktionsstörung ab; das Sozialversicherungsgericht des Kantons Zürich erhöhte auf 100 %.
+- **Kernaussage**: In Gutheissung der Beschwerde der Suva klärt das Bundesgericht die seit BGE 116 V 156 E. 3c/3d offene Abgrenzung zwischen einheitlichem und verschiedenem Integritätsschaden: Massgebend sind die **funktionellen Auswirkungen** der Gesundheitsschädigungen und nicht deren Ursache (Krankheit vs. Unfall), medizinische Diagnose oder Zuordnung zu verschiedenen Suva-Tabellen (hier Tabelle 19 vs. Tabelle 8, die beide an Kognition, Persönlichkeit und Verhalten anknüpfen). Überschneiden sich die funktionellen Auswirkungen eines dauerhaften psychischen Vorzustands (Art. 36 Abs. 1 UVV) und einer unfallbedingten Hirnfunktionsstörung, liegt ein einheitlicher Integritätsschaden vor, der nach Art. 36 Abs. 2 UVG um den Kausalanteil des Vorzustands zu kürzen ist; hat sich die funktionelle Einbusse (hier je 80 %) nicht erhöht, verbleibt insoweit keine zusätzlich zu entschädigende unfallbedingte Integritätseinbusse. Die Überlegung der Vorinstanz, einen bloss vorübergehenden Vorzustand wegen der Revisionssperre nach Art. 36 Abs. 4 UVV nicht anspruchsmindernd zu berücksichtigen, ist grundsätzlich nachvollziehbar, scheitert vorliegend aber an der fachärztlich schlüssig erstellten Dauerhaftigkeit des Vorzustands (E. 4–5.6).
+- **Einschlägig für**: Art. 24 Abs. 1 UVG, Art. 25 UVG, Art. 36 Abs. 2 UVG, Art. 36 Abs. 1 und 4 UVV, Suva-Tabellen 8 und 19
 
 ### [BGE 150 V 469](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-150-V-469_2024.html) (Urteil 8C_415/2023 vom 3. Oktober 2024)
 - **Thema**: Zusammenfallen mehrerer Integritätsschäden; Addition bei eindeutigen Befunden; unkorrigierter Zustand
@@ -100,4 +110,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 10. September 2026*
+*Letzte Aktualisierung: 18. Dezember 2026*

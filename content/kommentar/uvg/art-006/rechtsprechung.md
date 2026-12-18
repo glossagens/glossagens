@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 UVG"
 weight: 99
 date: 2026-07-03
-lastmod: 2026-12-09
+lastmod: 2026-12-18
 description: "Übersicht der Entscheide zu Art. 6 UVG: Unfallbegriff und ungewöhnlicher äusserer Faktor, Schreckereignis, ärztlicher Eingriff, Listenverletzung nach Abs. 2 und Entlastungsbeweis, Behandlungsschäden nach Abs. 3, Status quo sine sowie Beweiswert versicherungsinterner Berichte."
 tags: ["Rechtsprechung", "UVG", "Unfallversicherung", "Unfallbegriff", "Ungewöhnlichkeit", "Listenverletzung", "Entlastungsbeweis", "Status quo sine", "Schreckereignis", "Behandlungsschaden", "Beweiswert"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von GE Cour de justice, Chambre des assurances sociales ATAS/967/2026 vom 3. November 2026 (A/1144/2026) sowie BGer 8C_548/2023 vom 21. Februar 2024 unter «Abs. 1 — Schreckereignisse und Adäquanz psychischer Folgen» (Vergewaltigung als Schreckereignis; Verneinung von Plötzlichkeit/Unmittelbarkeit bei Verdrängung und verzögerter PTBS-Manifestation in Erweiterung von BGer 8C_548/2023; kritische Einordnung); Volltexte beider Entscheide über entscheidsuche.ch (search_by_case_number + fetch_document) verifiziert und verbatim verlinkt."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -95,6 +99,29 @@ revisions:
 - **Thema**: Adäquanz bei Schleudertrauma der HWS und äquivalenten Mechanismen
 - **Kernaussage**: Präzisierung der Schleudertrauma-Praxis; bei Beschwerdebildern ohne organisch objektiv ausgewiesene Unfallfolgen gelten modifizierte Adäquanzkriterien, ohne Unterscheidung physischer und psychischer Komponenten. Die Diagnose eines Schleudertraumas allein genügt nicht ([E. 10.2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-134-V-109_2008.html#consideration_10.2.2)).
 - **Einschlägig für**: Merkmal 13 (Adäquanz)
+
+---
+
+### [BGer 8C_548/2023 vom 21. Februar 2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-548-2023_2024-02-21.html)
+- **Thema**: Schreckereignis bei Sexualdelikt (mutmassliche Schändung unter KO-Tropfen); Erfordernis der unmittelbaren bewussten Wahrnehmung
+- **Sachverhalt**: Eine Versicherte erwachte am Mittag nach dem Ausgang unbekleidet neben einem unbekannten Mann im Bett, entdeckte beim Duschen Kondomreste in der Vagina und erstattete Strafanzeige wegen mutmasslicher Schändung unter KO-Tropfen. Sowohl bei der Polizei als auch gegenüber den Ärzten und der Psychologin gab sie zunächst wiederholt an, keinerlei Erinnerung an das Geschehen zu haben; erst neun Monate später machte sie bruchstückhafte Erinnerungen geltend. Das Sozialversicherungsgericht des Kantons Zürich bejahte ein Schreckereignis.
+- **Kernaussagen**:
+  - Nach der Beweismaxime der «Aussagen der ersten Stunde» blieb erstellt, dass die Versicherte die Tathandlung nicht mit eigenen Sinnen wahrgenommen hatte (E. 5.1–5.3).
+  - Allein die nachträgliche Vorstellung, was geschehen sein könnte, vermag die für ein Schreckereignis notwendige Voraussetzung der **unmittelbaren Gegenwart im Sinne der bewussten Wahrnehmung eines gewaltsamen Vorfalls** nicht zu erfüllen; ein Verzicht darauf würde den Unfallbegriff unzulässig ausweiten (E. 6.1).
+- **Vorinstanz**: [ZH SVG UV.2022.00235 vom 25. Juli 2023](https://www.entscheidsuche.ch/docs/ZH_Sozialversicherungsgericht/ZH_SVG_001_UV-2022-00235_2023-07-25.html) — aufgehoben
+- **Einschlägig für**: Merkmale 1, 2 und 5 (Schreckereignis, Unmittelbarkeit)
+
+---
+
+### [GE Cour de justice ATAS/967/2026 vom 3. November 2026](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_014_A-1144-2026_2026-11-03.pdf) (A/1144/2026)
+- **Thema**: Sexueller Übergriff (Vergewaltigung) als UVG-Schreckereignis; Verneinung der Plötzlichkeit bei psychischer Verdrängung («déni») und verzögerter PTBS-Manifestation
+- **Sachverhalt**: Eine 2001 geborene Vollzeitsekretärin lud am 31. Juli 2024 einen ihr seit Langem bekannten Mann nach einem Filmabend bei sich zu Hause zum Übernachten ein, nachdem sie ihm zuvor erklärt hatte, aus religiösen Gründen vor der Ehe keinen Geschlechtsverkehr zu wünschen. Im Bett küsste er sie, berührte ihre Brust, leckte trotz dreimaligen «Nein»-Sagens und Wegstossens mit dem Fuss ihre Intimteile und führte sukzessive die Finger bis zur ganzen Hand in ihre Vagina ein; aus Panik und Angst vor einer penilen Penetration masturbierte sie ihn. Sie erstattete keine Strafanzeige und suchte zunächst keinen Arzt auf. Laut psychiatrischem Bericht traten erste Symptome einer posttraumatischen Belastungsstörung (F43) und einer mittelgradigen depressiven Episode (F32.1) nach einer Verdrängungs- bzw. Verleugnungsphase («période de déni») ab Dezember 2024 auf; sie selbst gab an, erst im November 2024 teilweise realisiert zu haben, Opfer eines sexuellen Übergriffs geworden zu sein, und im April/Mai 2025 vollständige Erinnerungen erlangt zu haben. Nach einer Wiederbegegnung mit dem Täter am 12. Juli 2025 wurde sie ab 1. Juli 2025 zu 100 % arbeitsunfähig; im August 2025 erfolgte die Unfallmeldung. Die AXA lehnte Leistungen ab; die Krankenversicherin Helsana erhob Beschwerde.
+- **Kernaussagen**:
+  - Die Krankenversicherin ist gemäss Art. 49 Abs. 4 und Art. 59 ATSG wegen der materiellen Leistungskoordination zwischen UVG und KVG gegen den Leistungsablehnungsentscheid des Unfallversicherers beschwerdelegitimiert (E. 1.3–1.5).
+  - Der sexuelle Übergriff erfüllt in Anlehnung an BGer 8C_412/2015 E. 6.1 die Voraussetzungen eines **gewaltsamen, aussergewöhnlichen Schreckereignisses**; weder die Bekanntschaft mit dem Täter noch die zur Verhinderung einer penilen Penetration vorgenommene Masturbation ändern daran etwas, und die Meldung erst nach einem Jahr beeinträchtigt die Glaubwürdigkeit der Schilderung gemäss BGE 147 IV 409 E. 5.4.1 f. nicht (E. 4.1).
+  - Gleichwohl verneint das Gericht das Vorliegen eines Unfalls mangels **Plötzlichkeit** bzw. Unmittelbarkeitszusammenhangs («lien d'immédiateté»): Der Schock habe nicht innert relativ kurzer Zeit die erforderliche Intensität erreicht, weil die Versicherte erst vier Monate nach der Tat (November 2024) teilweise begriffen habe, was geschehen sei, und die PTBS erst ab Dezember 2024 einsetzte — analog zu BGer 8C_548/2023 (E. 4.1 f.).
+- **Einschlägig für**: Merkmale 1, 2 und 5 (Schreckereignis, Plötzlichkeit, Unmittelbarkeit)
+- **Hinweis**: Kantonaler Entscheid der Chambre des assurances sociales (Chambre 15). Dogmatisch kritisch wegen der Überdehnung von BGer 8C_548/2023 (dort fehlende Tatwahrnehmung unter KO-Tropfen, hier während der Tat voll bewusste Versicherte) und der Vermengung der Plötzlichkeit des äusseren Faktors mit der Latenzzeit der gesundheitlichen Folgen (entgegen dem in E. 3.1 selbst zitierten BGer 8C_337/2024 E. 7.1); vgl. N. 33a–33b im Kommentar.
 
 ---
 

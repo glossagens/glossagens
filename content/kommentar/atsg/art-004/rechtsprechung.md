@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 4 ATSG — Unfall"
 weight: 99
 date: 2026-09-25
-lastmod: 2026-09-25
+lastmod: 2026-12-18
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 4 ATSG: Unfallbegriff, Plötzlichkeit, Unabsichtlichkeit, äusserer Faktor, Ungewöhnlichkeit, Kauschäden, Sportverletzungen, Schreckereignisse und Kausalität."
 tags: ["Rechtsprechung", "ATSG", "Unfallbegriff", "Ungewöhnlicher äusserer Faktor", "Plötzlichkeit", "Kauschaden", "Programmwidrigkeit"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung unter «II. Weitere Entscheide» um GE Cour de justice ATAS/967/2026 vom 3. November 2026 sowie BGer 8C_548/2023 vom 21. Februar 2024 (Plötzlichkeit und Unmittelbarkeitszusammenhang bei Sexualdelikten mit fehlender bewusster Wahrnehmung bzw. psychischer Verdrängung). Volltextprüfung über entscheidsuche.ch."
   - date: 2026-09-25
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -91,3 +95,11 @@ Zurück zum Kommentar: [Art. 4 ATSG — Unfall](./)
 ### [BGE 142 V 219](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-142-V-219_2016.html) — Bruch einer Prothese im Körperinnern
 - **Sachverhalt**: Bei einem Versicherten brach eine implantierte Hüftprothese (Endoprothese) infolge eines Materialfehlers ohne äussere Gewalteinwirkung.
 - **Kernaussage**: Der Bruch einer im Körperinnern befindlichen Prothese stellt keinen Unfall im Sinne von Art. 4 ATSG dar, da sich das Geschehen rein im Körperinnern abspielte und es an einer Einwirkung von aussen fehlt (E. 4.3.2).
+
+### [BGer 8C_548/2023 vom 21.02.2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-548-2023_2024-02-21.html) — Fehlende bewusste Wahrnehmung bei Schändung unter K.-o.-Tropfen
+- **Sachverhalt**: Eine Versicherte erstattete nach einem Clubbesuch Strafanzeige wegen Schändung, nachdem sie Stunden später neben einem Unbekannten erwacht war und beim Duschen Kondomreste in ihrer Vagina bemerkt hatte (Verdacht auf Verabreichung von K.-o.-Tropfen). Gemäss den Aussagen der ersten Stunde bei Polizei, Ärztin und Psychologin fehlte ihr jede Erinnerung an die Tat; erst rund neun Monate später machte sie bruchstückhafte Erinnerungsbilder geltend.
+- **Kernaussage**: Die Annahme eines den Unfallbegriff erfüllenden Schreckereignisses setzt voraus, dass die versicherte Person den gewaltsamen Vorfall unmittelbar mit eigenen Sinnen bewusst wahrgenommen hat. Allein die nachträgliche Vorstellung dessen, was geschehen sein könnte, genügt dem Erfordernis der unmittelbaren Gegenwart nicht; der unfallversicherungsrechtliche Begriff des Schreckereignisses bleibt daher ausgeschlossen (E. 4–6).
+
+### [GE Cour de justice ATAS/967/2026 vom 03.11.2026](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_014_A-1144-2026_2026-11-03.pdf) — Plötzlichkeit und Verdrängung bei Sexualdelikt als Schreckereignis
+- **Sachverhalt**: Eine 2001 geborene Versicherte wurde am 31. Juli 2024 in ihrer Wohnung von einem ihr bekannten Mann gegen ihren ausdrücklichen Widerspruch («non») und körperliche Abwehr massiv sexuell angegangen (Berühren der Brust, Cunnilingus, schrittweises Einführen der Finger bis zur ganzen Hand in die Vagina), worauf sie den Täter aus Panik zur Vermeidung einer penilen Penetration masturbierte. Sie verdrängte das Erlebte zunächst («période de déni»), realisierte frühestens im November 2024 teilweise, Opfer eines Sexualdelikts geworden zu sein, entwickelte ab Dezember 2024 erste PTBS-Symptome und suchte im Juni/Juli 2025 erstmals psychiatrische Behandlung mit nachfolgender Arbeitsunfähigkeit. Der Krankenversicherer focht die leistungsablehnende Verfügung des Unfallversicherers an.
+- **Kernaussage**: Zwar stellt ein solches Sexualdelikt objektiv ein gewaltsames, aussergewöhnliches Schreckereignis dar, und eine psychische Verdrängung («déni») schmälert die Glaubwürdigkeit der Betroffenen nicht. Für das unfallversicherungsrechtliche Merkmal der Plötzlichkeit bei einem Schreckereignis ist jedoch erforderlich, dass der psychische Schock nach einem relativ kurzen Zeitraum die erforderliche Intensität erreicht. Da die Bewusstwerdung erst frühestens vier Monate nach der Tat einsetzte, fehlt es in Analogie zu [BGer 8C_548/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-548-2023_2024-02-21.html) am Unmittelbarkeitszusammenhang und damit an einem Unfall im Sinne von Art. 4 ATSG (E. 4.1).

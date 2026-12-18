@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 28 IVG"
 weight: 99
 date: 2026-06-07
-lastmod: 2026-12-05
+lastmod: 2026-12-18
 description: "Übersicht der Entscheide zu Art. 28 IVG — Rentenanspruch bei Invalidität"
 tags: ["Rechtsprechung", "IVG", "Rentenanspruch", "Invalidität"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_87/2026 vom 1. Dezember 2026 E. 3.2.2, 4 und 5.2.1–5.2.4 zur Neuanmeldung, zum Beweiswert einer RAD-Aktenbeurteilung, zur Verwertbarkeit der Restarbeitsfähigkeit bei vorgerücktem Alter (62 Jahre) sowie zur Nichtberücksichtigung einer Nebenbeschäftigung im Valideneinkommen; Belege am Urteilsvolltext (/tmp/bger_1812/8C_87_2026.txt) geprüft; entscheidsuche.ch noch 0 Treffer, Link auf opencaselaw."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -85,6 +89,13 @@ revisions:
 
 ## Neuere Entscheide
 
+### BGer 8C_87/2026 vom 1.12.2026, E. 3.2.2, 4 und 5.2.1–5.2.4
+- **Thema**: Neuanmeldung, RAD-Aktenbeurteilung, Verwertbarkeit der Restarbeitsfähigkeit bei vorgerücktem Alter (62 Jahre) und Nebenbeschäftigung im Valideneinkommen
+- **Sachverhalt**: Ein 1961 geborener Produktionsmitarbeiter meldete sich nach einem Velosturz vom 7. Juni 2022 (Handgelenks- und Fussverletzung; zudem Rotatorenmanschettenläsion linke Schulter und leichte bis höchstens mittelgradige Depression) im April 2023 erneut bei der IV an, nachdem ein früheres Leistungsbegehren nach einer Handgelenksfraktur von 2011 im Juni 2012 abgewiesen worden war. Gestützt auf Aktenbeurteilungen des RAD-Anästhesisten vom 19. Februar und 5. März 2024 verneinte die IV-Stelle Solothurn mit Verfügung vom 24. Juni 2024 den Anspruch auf berufliche Massnahmen und eine Rente; das Versicherungsgericht des Kantons Solothurn wies die Beschwerde ab (IV-Grad von 27 % ab 1. November 2023 bzw. 34 % ab 1. Januar 2024 bei ganztägiger angepasster Tätigkeit mit 20 % Leistungseinschränkung). Das Bundesgericht wies die Beschwerde ab.
+- **Kernaussage**: Bei einer Neuanmeldung gelten die Revisionsgrundsätze analog; nach Bejahung einer anspruchsrelevanten Veränderung ist der Anspruch umfassend zu prüfen (E. 4). An versicherungsinterne RAD-Aktenbeurteilungen gelten strenge Anforderungen (bereits geringe Zweifel erfordern ergänzende Abklärungen; E. 3.2.2), doch ist eine Aktenbeurteilung durch einen RAD-Anästhesisten nicht von vornherein untauglich, wenn Berichte behandelnder Fachärzte und ein ausführlicher Suva-Kreisarztbericht vorliegen und keine geringen Zweifel dargetan sind (E. 5.2.2). Die Zumutbarkeit der Arbeitsleistung ist in erster Linie ärztlich zu beantworten, ohne dass vorgängige berufliche Massnahmen nach Art. 8 Abs. 1 lit. a IVG zur Abklärung durchgeführt werden müssten (E. 5.2.1). Die Verwertbarkeit der Restarbeitsfähigkeit bei vorgerücktem Alter (massgebend hier Zeitpunkt der RAD-Beurteilung: 62 Jahre und fünf Monate) ist eine frei überprüfbare Rechtsfrage; bei körperlich leichter bis mittelschwerer Tätigkeit, geringem Einarbeitungsaufwand für einfache Hilfsarbeiten im Kompetenzniveau 1, altersunabhängiger Nachfrage nach Hilfsarbeiten und Einbezug von Nischenarbeitsplätzen auf dem ausgeglichenen Arbeitsmarkt wird sie nicht leichthin verneint (E. 5.2.3). Einkünfte aus einer Nebenbeschäftigung (hier Hauswarttätigkeit mit Treppenhausreinigung und Umgebungsarbeiten) fallen beim Valideneinkommen nur ins Gewicht, wenn sie auch im Gesundheitsfall weiterhin erzielt worden wären; hier blieb die per Ende 2023 gekündigte und zuletzt bis 30. Juni 2023 ausgeübte Anstellung unberücksichtigt, weil sie dem Zumutbarkeitsprofil entsprach und mit überwiegender Wahrscheinlichkeit ohnehin an die Ehefrau abgegeben worden wäre (E. 5.2.4.1). Die Auslegung der Angabe «80 % Pensum» und ein allfälliger 10-prozentiger Tabellenlohnabzug konnten offenbleiben, da auch bei einem Abzug von 10 % (Invalideneinkommen Fr. 48'334.50 gegenüber Valideneinkommen Fr. 73'589.–) ein rentenausschliessender Invaliditätsgrad von gerundet 34 % resultierte (E. 5.2.4.2).
+- **Einschlägig für**: Abs. 1 lit. a und c (Eingliederung, Einkommensvergleich, Verwertbarkeit im Alter, Nebenbeschäftigung), Beweiswert RAD-Aktenbeurteilung bei Neuanmeldung
+- **Link**: [BGer 8C_87/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_87_2026)
+
 ### BGer 9C_150/2026 vom 16.11.2026, E. 2.3 und 4.1–4.3
 - **Thema**: Grundsatz «Eingliederung vor Rente» und prospektive Beurteilung der Eingliederungsfähigkeit
 - **Sachverhalt**: Eine 1971 geborene schulergänzende Betreuerin meldete sich im Juni 2021 wegen einer Depression und Lumbalgien bei der IV an. Nach von Hospice général und kantonalem Arbeitsamt (OCE) eingerichteten Massnahmen, einem Evaluationspraktikum bei den EPI und einem anschliessenden Betriebspraktikum (Bericht der EPI vom 3. Juli 2023: Wiedereingliederung in den Wirtschaftskreislauf nicht denkbar, realistisch einzig eine 50-%-Stelle in angepasster Tätigkeit und wohlwollendem Umfeld) übernahm die IV-Stelle Genf vom 16. Oktober 2023 bis 21. Januar 2024 eine berufliche Orientierungsmassnahme bei den EPI. Nach dem negativen Abschlussbericht (MOP vom 27. Mai 2024) sprach sie mit Verfügung vom 3. Februar 2025 eine Invalidenrente (IV-Grad 53 %) ab dem 1. Januar 2024 zu. Die Cour de justice des Kantons Genf sprach der Versicherten demgegenüber rückwirkend eine halbe Rente ab dem 1. Dezember 2021 und eine ganze Rente ab dem 1. Oktober 2023 zu, da die 50-%-Restarbeitsfähigkeit seit dem EPI-Bericht vom 3. Juli 2023 auf dem ersten Arbeitsmarkt nicht mehr verwertbar gewesen sei. Das Bundesgericht hiess die Beschwerde der IV-Stelle gut und setzte den Beginn der ganzen Rente auf den 1. Januar 2024 fest.
@@ -116,4 +127,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 5. Dezember 2026*
+*Letzte Aktualisierung: 18. Dezember 2026*

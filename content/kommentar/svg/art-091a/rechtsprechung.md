@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 91a SVG"
 weight: 99
 date: 2026-08-08
-lastmod: 2026-12-01
+lastmod: 2026-12-18
 description: "Übersicht der Rechtsprechung zu Art. 91a SVG (Vereitelung von Massnahmen zur Feststellung der Fahrunfähigkeit, Vortests, Unfallbeteiligte, Nachtrunk)."
 tags: ["Rechtsprechung", "SVG", "Vereitelung Blutprobe", "Vortest", "Nachtrunk"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 1C_421/2026 vom 23.11.2026 (Unfallflucht nach Kollision mit Verkehrstrenner «Borne abeille» mit Kastenwagen; Schluss vom Ausreissen des Pollers auf Unfallbewusstsein und Eventualvorsatz sowie Bindung im Administrativverfahren an rechtskräftigen Strafbefehl) unter II. Weitere Entscheide ergänzt; Volltext aus /tmp/bger_1812/1C_421_2026.txt geprüft, entscheidsuche__search_by_case_number ohne Treffer (Rückfall-URL opencaselaw)."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -49,6 +53,10 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+* **Unfallbewusstsein und Eventualvorsatz bei Kollision eines Kastenwagens mit Verkehrstrenner («Borne abeille») sowie Bindung an Strafbefehl**
+  [BGer 1C_421/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_421_2026) (E. 2.1–2.5)
+  Am 6. November 2023 gegen 18.00 Uhr überfuhr der Lenker eines Kastenwagens (Mercedes-Benz 313) bei einem verspäteten Spurwechsel an der Autobahnausfahrt Morges-Ouest die Mittelinsel, riss einen gelb-schwarzen Verkehrstrenner («Borne abeille») aus und fuhr weiter, ohne die Polizei oder den Geschädigten zu verständigen. Nachdem seine Einsprache gegen den Strafbefehl wegen Art. 90 Abs. 1, Art. 91a Abs. 1 und Art. 92 Abs. 1 SVG infolge Nichterscheinens zur Einvernahme als zurückgezogen galt, entzog ihm das Genfer Strassenverkehrsamt den Führerausweis für drei Monate gestützt auf Art. 16c Abs. 1 lit. d und Abs. 2 lit. a SVG. Das Bundesgericht wies die Beschwerde ab: Im Administrativverfahren gilt die Bindungswirkung an den Sachverhalt eines Strafurteils nach Treu und Glauben auch für einen Strafbefehl, sofern die betroffene Person — wie hier nach Sistierung des Administrativverfahrens — mit einem Führerausweisentzug rechnen musste (E. 2.2 f.). Zudem setzt das Ausreissen des Pollers mehr als nur einen leichten Anstoss voraus, weshalb der Lenker trotz Führens eines Kastenwagens und trotz liegen gebliebenen Pollers bewusst einen Unfall verursacht und durch die Weiterfahrt zumindest eventualvorsätzlich eine Alkoholkontrolle vereitelt hat (E. 2.4 f.).
 
 * **Unfallwahrnehmung anhand objektiver Schadensspuren und Eventualvorsatz bei nächtlicher Weiterfahrt nach Weinkonsum**
   [BGer 6B_507/2026 vom 11. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_507_2026) (E. 1.3, 3.1, 3.3)

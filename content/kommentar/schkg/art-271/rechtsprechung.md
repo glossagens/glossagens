@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 271 SchKG"
 weight: 99
 date: 2026-10-22
-lastmod: 2026-10-22
+lastmod: 2026-12-18
 description: "Übersicht der Rechtsprechung zu Art. 271 SchKG: Leitentscheide des Bundesgerichts und kantonale Praxis zu den Arrestgründen."
 tags: ["Rechtsprechung", "SchKG", "Arrest", "Arrestgründe"]
+revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um Cour de justice GE ACJC/2260/2026 vom 26.11.2026 unter II. Weitere Entscheide (kein Arrest nach Art. 271 Abs. 1 Ziff. 6 SchKG gestützt auf erstinstanzlichen GAFTA-Schiedsspruch während hängiger interner Berufung); Sachverhalt, Kernaussage und Erwägungen im Volltext via entscheidsuche (fetch_document) geprüft."
 ---
 
 ## I. Leitentscheide
@@ -52,3 +57,8 @@ Das Berner Obergericht prüft die Voraussetzungen des Arrestgrundes gemäss Art.
 ### Nicht-Lugano-Entscheide als Rechtsöffnungstitel im Arrest (Kanton Appenzell Ausserrhoden)
 [OGer AR ERZ 23 14 vom 15.05.2023](https://entscheidsuche.ch/docs/AR_Gerichte/AR_OG_008_ERZ-23-14-ARGVP-2023_nodate.pdf)
 Das Obergericht Appenzell Ausserrhoden bestätigt, dass ausländische Urteile aus Staaten ausserhalb des LugÜ nach den Grundsätzen des IPRG als definitive Rechtsöffnungstitel nach Art. 271 Abs. 1 Ziff. 6 SchKG dienen können. Für die vollstreckungsrechtliche Anerkennung ist im Arrestverfahren eine summarische Prüfung ausreichend.
+
+### Fehlende Verbindlichkeit eines erstinstanzlichen GAFTA-Schiedsspruchs während hängiger interner Berufung (Kanton Genf)
+[Cour de justice GE ACJC/2260/2026 vom 26.11.2026 E. 4.1–4.2](https://www.entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_002_C-6753-2026_2026-11-26.pdf)  
+**Sachverhalt**: Ein Warenkaufvertrag über Sojaschrot enthielt eine Schiedsklausel mit Sitz in London nach dem GAFTA-Schiedsreglement Nr. 125. Nachdem ein erstinstanzliches Schiedsgericht die Genfer Käuferin zur Zahlung von rund USD 21,94 Mio. zuzüglich Zinsen verurteilt hatte, legte diese fristgerecht Berufung (*appel*) bei der GAFTA-Berufungskommission ein. Während dieses interne Rechtsmittel hängig war, erwirkte die Gläubigerin in Genf gestützt auf den erstinstanzlichen Schiedsspruch einen Arrest nach Art. 271 Abs. 1 Ziff. 6 SchKG; das Tribunal de première instance wies die Arresteinsprache ab.  
+**Kernaussage**: Die Cour de justice hob den Arrest auf, weil die Schuldnerin einen Verweigerungsgrund nach Art. V Ziff. 1 lit. e NYÜ (i.V.m. Art. 194 IPRG) glaubhaft gemacht hatte. Ob ein ausländischer Schiedsspruch verbindlich (*obligatoire* / *binding*) ist, richtet sich primär nach der vereinbarten Schiedsordnung und subsidiär nach der *lex arbitri* (hier dem englischen Arbitration Act 1996, dessen Art. 58 Abs. 1–2 abweichende Parteivereinbarungen vorbehält). Sieht eine zweistufige Schiedsordnung wie das GAFTA-Reglement ein ordentliches internes Berufungsverfahren mit voller Überprüfungsbefugnis in der Sache vor (Art. 9.4, 10 und 12.5 GAFTA-Reglement), wird der erstinstanzliche Schiedsspruch vor dem Entscheid der Berufungskommission nicht verbindlich und bildet daher keinen definitiven Rechtsöffnungstitel nach Art. 271 Abs. 1 Ziff. 6 SchKG — unabhängig davon, ob der GAFTA-Berufung aufschiebende Wirkung zukommt oder ein Vollstreckungsaufschub verweigert wurde.

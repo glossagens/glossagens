@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 310 StPO"
 weight: 99
 date: 2026-03-30
-lastmod: 2026-12-05
+lastmod: 2026-12-18
 description: "Systematische Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 310 StPO (Nichtanhandnahme der Untersuchung): In dubio pro duriore, Vorabklärungen, Parteirechte, Kosten und Wiederaufnahme, Nichteintretensverfügung (Art. 310 Abs. 1 lit. a StPO)."
 tags: ["Rechtsprechung", "StPO", "Nichtanhandnahme", "In dubio pro duriore", "Ne bis in idem", "Wiederaufnahme", "Beschwerde", "Nichteintretensverfügung"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung des in Fünferbesetzung ergangenen Leitentscheids BGer 7B_647/2024 vom 24. November 2026 (E. 3–4) unter I. Leitentscheide des Bundesgerichts (Anwendbarkeit von Art. 426 Abs. 2 StPO auf Nichtanhandnahmeverfügungen via Art. 310 Abs. 2 StPO, ausdrückliche Aufgabe von BGer 6B_492/2017); Sachverhalt und Kernaussage gegen den Volltext in /tmp/bger_1812/7B_647_2024.txt geprüft (D.1); entscheidsuche noch ohne Treffer (0 Treffer), daher opencaselaw-Rückfall-URL verwendet (BGer 6B_492/2017, BGer 6B_446/2015 und BGE 144 IV 202 via entscheidsuche verifiziert)."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -58,6 +62,13 @@ revisions:
 * **Fundstelle:** [BGE 139 IV 241 E. 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-139-IV-241_2013.html#consideration_1)
 * **Sachverhalt:** Gegen einen Angeschuldigten wurde in Lausanne Strafanzeige wegen Sachbeschädigung eingereicht. Nach summarischen Abklärungen erliess die Staatsanwaltschaft eine Nichtanhandnahmeverfügung, verweigerte dem Angeschuldigten jedoch eine Parteientschädigung für seine anwaltlichen Verteidigungskosten.
 * **Kernaussage:** Durch den Generalverweis in Art. 310 Abs. 2 StPO auf die Bestimmungen über die Einstellung (Art. 320–323 StPO) findet Art. 429 Abs. 1 lit. a StPO Anwendung. Musste die beanzeigte Person bereits im Vorabklärungsverfahren notwendige anwaltliche Aufwendungen tätigen, hat sie bei Nichtanhandnahme Anspruch auf Entschädigung durch den Staat.
+
+---
+
+### Kostenauflage an die beanzeigte Person bei Nichtanhandnahme (Rechtsprechungsänderung; Aufgabe von BGer 6B_492/2017)
+* **Fundstelle:** [BGer 7B_647/2024 vom 24. November 2026 E. 3–4](https://mcp.opencaselaw.ch/entscheid/bger_7B_647_2024) (Fünferbesetzung)
+* **Sachverhalt:** Ein Walliser Rechtsanwalt und Notar, der nach dem 1999 eröffneten Konkurs einer AG aus aktienrechtlicher Verantwortlichkeit zur Zahlung von Fr. 503'303.-- verurteilt worden war, überzog ein Mitglied der ausserordentlichen Konkursverwaltung (ebenfalls Rechtsanwalt und Notar) seit 1996 mit 18 erfolglosen Strafanzeigen und Strafklagen sowie weiteren zivil-, betreibungs- und disziplinarrechtlichen Schritten. Nachdem eine erneute Anzeige vom 9. Mai 2017 unter Kostenauflage (Art. 420 lit. a StPO) nicht an Hand genommen worden war, zeigte die Gegenseite den Rechtsanwalt wegen falscher Anschuldigung an. Nach polizeilichen Vorabklärungen verfügte die Staatsanwaltschaft des Kantons Wallis am 6. Oktober 2023 auch in diesem Verfahren mangels direkten Vorsatzes die Nichtanhandnahme, auferlegte dem Beanzeigten aber Fr. 800.-- Verfahrenskosten und Fr. 1'200.-- Entschädigung. Das Kantonsgericht Wallis bestätigte dies gestützt auf Art. 310 Abs. 2 i.V.m. Art. 426 Abs. 2 StPO.
+* **Kernaussage:** Die II. Strafrechtliche Abteilung des Bundesgerichts in Fünferbesetzung wies die Beschwerde ab, soweit darauf einzutreten war, und gab das nicht amtlich publizierte Urteil [BGer 6B_492/2017 vom 31. Januar 2019](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-492-2017_2019-01-31.html) ausdrücklich auf (E. 3.4). Soweit das Gesetz bei Kosten und Entschädigungen auf die Einstellung verweist, greift der Verweis von Art. 310 Abs. 2 StPO uneingeschränkt — parallel zu Art. 429 Abs. 1 lit. a StPO ([BGE 139 IV 241](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-139-IV-241_2013.html#consideration_1)), Art. 427 Abs. 2 lit. a StPO ([BGer 6B_446/2015 vom 10. Juni 2015](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-446-2015_2015-06-10.html)) und Art. 53 StGB ([BGE 144 IV 202](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-202_2018.html)). Art. 426 Abs. 2 StPO ist daher auch auf Nichtanhandnahmeverfügungen anwendbar, sofern unter Wahrung der Unschuldsvermutung eine klare, schuldhafte Verletzung einer Verhaltensnorm der schweizerischen Rechtsordnung (analog Art. 41 OR) auf unbestrittener oder klar feststehender Tatsachengrundlage nachgewiesen ist (E. 4.2). Vorliegend begründeten die jahrelangen querulatorischen Mehrfachanzeigen trotz früherer rechtskräftiger Nichtanhandnahmen sowie die Kopie der Anzeige an die Justizkommission des Walliser Grossen Rates einen klaren Verstoss gegen das Rechtsmissbrauchsverbot (Art. 2 ZGB) und eine widerrechtliche Persönlichkeitsverletzung (Art. 28 ZGB) (E. 4.3).
 
 ---
 

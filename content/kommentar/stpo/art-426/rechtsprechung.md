@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 426 StPO"
 weight: 99
 date: 2026-07-11
-lastmod: 2026-12-11
+lastmod: 2026-12-18
 description: "Übersicht der Leitentscheide und weiteren Rechtsprechung zu Art. 426 StPO – Kostentragungspflicht der beschuldigten Person und der Partei im selbstständigen Massnahmeverfahren."
-tags: ["Rechtsprechung", "StPO", "Kosten", "Verfahrenskosten", "Kostentragung", "Freispruch", "Einstellung", "Teilfreispruch", "Beschleunigungsgebot", "BGer 7B_155/2025", "BGer 7B_1239/2025", "BStGer BB.2025.4", "Fürsorgepflicht"]
+tags: ["Rechtsprechung", "StPO", "Kosten", "Verfahrenskosten", "Kostentragung", "Freispruch", "Einstellung", "Nichtanhandnahme", "Teilfreispruch", "Beschleunigungsgebot", "Rechtsmissbrauch", "BGer 7B_155/2025", "BGer 7B_1239/2025", "BGer 7B_647/2024", "BStGer BB.2025.4", "Fürsorgepflicht"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Leitentscheid BGer 7B_647/2024 vom 24. November 2026 (Fünferbesetzung) unter «I. Leitentscheide (BGE)» ergänzt (Rechtsprechungsänderung: Art. 426 Abs. 2 StPO gilt über Art. 310 Abs. 2 StPO auch bei Nichtanhandnahmeverfügungen; Aufgabe von BGer 6B_492/2017; querulatorische Strafanzeigen als Rechtsmissbrauch nach Art. 2 ZGB und Persönlichkeitsverletzung nach Art. 28 ZGB) sowie Hinweis bei ZH OG UH150086 nachgeführt. Volltextprüfung anhand der amtlichen Urteilsausgabe; entscheidsuche__search_by_case_number für 7B_647/2024 ergab 0 Treffer (Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_7B_647_2024)."
   - date: 2026-12-11
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -37,6 +41,16 @@ revisions:
 ---
 
 ## I. Leitentscheide (BGE)
+
+### BGer 7B_647/2024 vom 24. November 2026, E. 3.1–3.4 und 4.2–4.4 (Fünferbesetzung)
+
+- **Thema**: Anwendbarkeit von Art. 426 Abs. 2 StPO auf Nichtanhandnahmeverfügungen über Art. 310 Abs. 2 StPO (Rechtsprechungsänderung; ausdrückliche Aufgabe von BGer 6B_492/2017); querulatorische Strafanzeigen als Rechtsmissbrauch (Art. 2 ZGB) und Persönlichkeitsverletzung (Art. 28 ZGB)
+- **Sachverhalt**: Nach seiner rechtskräftigen Verurteilung zu einer aktienrechtlichen Verantwortlichkeitszahlung von Fr. 503'303.– zuzüglich Zinsen im Konkurs der D.________ SA (1999) überzog ein Walliser Rechtsanwalt und Notar ein Mitglied der ausseramtlichen Konkursverwaltung (ebenfalls Rechtsanwalt) sowie einen früheren Konkursbeamten seit 1996 mit insgesamt 18 Strafanzeigen, die ausnahmslos durch Nichtanhandnahmen oder Einstellungen erledigt wurden — begleitet von sechs abgewiesenen Disziplinaranzeigen, sechs Zahlungsbefehlen, zwei Schlichtungsgesuchen, einer verjährten Schadenersatzklage, erfolglosen Anzeigen bei politischen und Verwaltungsbehörden sowie einem Buch ohne Anonymisierung der Beteiligten. Auf eine erneute aussichtslose Strafanzeige vom 9. Mai 2017 wegen Betrugs und Urkundenfälschung (ohne neue Elemente und in Kopie an die Justizkommission des Walliser Grossen Rates gesandt) zeigten die Betroffenen ihn ihrerseits wegen falscher Anschuldigung an. Nach polizeilichen Vorabklärungen vor Eröffnung einer Untersuchung trat die Walliser Staatsanwaltschaft am 6. Oktober 2023 mangels nachweisbaren direkten Vorsatzes auf diese Anzeige nicht ein, auferlegte dem Angezeigten jedoch Fr. 800.– Verfahrenskosten und eine Parteientschädigung von Fr. 1'200.–. Das Kantonsgericht Wallis bestätigte dies am 8. Mai 2024.
+- **Kernaussage**: In Fünferbesetzung klärt das Bundesgericht die bisher uneinheitliche Praxis und entscheidet, dass Art. 426 Abs. 2 StPO über die Verweisung in Art. 310 Abs. 2 StPO uneingeschränkt auch auf Nichtanhandnahmeverfügungen anwendbar ist (E. 3.4). Das nicht publizierte Urteil [BGer 6B_492/2017 vom 31. Januar 2019, E. 2.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-492-2017_2019-01-31.html), das eine Kostenauflage bei Nichtanhandnahme pauschal ausschloss, stellte einen nicht weiter zu befolgenden Einzelfall dar und wird ausdrücklich aufgegeben (E. 3.4; im Einklang mit [BGE 139 IV 241 E. 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-139-IV-241_2013.html) zu Art. 429 StPO, BGer 6B_446/2015 E. 2.5.1 zu Art. 427 Abs. 2 lit. a StPO und [BGE 144 IV 202 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-202_2018.html)). Auch polizeiliche Ermittlungen vor Eröffnung einer Untersuchung verursachen Kosten, die der angezeigten Person auferlegt werden können müssen, sofern eine klare Verletzung einer Verhaltensnorm nachgewiesen ist (E. 3.4 i.V.m. E. 4.2). Wer trotz 18 früherer Nichtanhandnahmen und Einstellungen ohne neue Anhaltspunkte erneut Strafanzeigen zur Austragung zivil- und betreibungsrechtlicher Konflikte einreicht (und die Anzeige zudem an eine parlamentarische Kommission weiterleitet), missbraucht sein Anzeigerecht gegen Art. 2 ZGB und verletzt rechtswidrig und schuldhaft die Ehre bzw. Persönlichkeit des Betroffenen nach Art. 28 ZGB (E. 4.3).
+- **Einschlägig für**: Abs. 2 i.V.m. Art. 310 Abs. 2 StPO (Anwendbarkeit bei Nichtanhandnahmeverfügungen; Aufgabe von BGer 6B_492/2017); Rechtsmissbrauch (Art. 2 ZGB) und Persönlichkeitsverletzung (Art. 28 ZGB) als zivilrechtliche Verhaltensnormen
+- **URL**: [BGer 7B_647/2024 E. 3.4 und 4.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_647_2024)
+
+---
 
 ### BGE 147 IV 47, E. 4.1 und 4.2
 
@@ -226,7 +240,7 @@ revisions:
 
 - **Thema**: Kostenauflage bei verdeckter Einstellungsverfügung; Bejahung auch leichter Fahrlässigkeit nach Abs. 2
 - **Kernaussage**: Hat die Staatsanwaltschaft vor Erlass einer Nichtanhandnahmeverfügung bereits Beweise erhoben (Aktenbeizug), liegt materiell eine Einstellungsverfügung vor, auf welche Art. 426 Abs. 2 StPO Anwendung findet. Das Obergericht Zürich hält im Widerspruch zur St. Galler Praxis fest, dass zum Schutz der Staatsfinanzen bereits jede zivilrechtliche Fahrlässigkeit — mithin auch leichte Fahrlässigkeit — für eine Kostenauflage nach Art. 426 Abs. 2 StPO ausreicht.
-- **Einschlägig für**: Abs. 2 (Kantonale Praxis; Judikaturdivergenz zum Verschuldensgrad; Nichtanhandnahme)
+- **Einschlägig für**: Abs. 2 (Kantonale Praxis; Judikaturdivergenz zum Verschuldensgrad; Nichtanhandnahme — vgl. zur nunmehr allgemein bejahten Anwendbarkeit von Abs. 2 über Art. 310 Abs. 2 StPO den Leitentscheid [BGer 7B_647/2024 E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_647_2024))
 - **URL**: [ZH OG UH150086](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_UH150086_2015-07-09.pdf)
 
 ---
@@ -242,4 +256,4 @@ revisions:
 
 ## Prüfvermerk
 
-Die auf dieser Seite zitierten Urteile wurden am 23.10.2026 und 11.12.2026 (BStGer BB.2025.4) im Volltext über die Urteilsdatenbank `entscheidsuche.ch` bzw. am 23.11.2026 via `bger.ch` (BGer 7B_1239/2025) abgeglichen. Die Erwägungsanker `#consideration_X.Y` sind nur bei HTML-Dokumenten (BGE) gesetzt, bei denen sie im Quelltext nachgewiesen sind; PDF-Dokumente (z.B. kantonale Entscheide und BStGer BB.2025.4) werden ohne Anker verlinkt.
+Die auf dieser Seite zitierten Urteile wurden am 23.10.2026 und 11.12.2026 (BStGer BB.2025.4) sowie am 18.12.2026 (BGer 6B_492/2017 und BGE 139 IV 241) im Volltext über die Urteilsdatenbank `entscheidsuche.ch`, am 23.11.2026 via `bger.ch` (BGer 7B_1239/2025) bzw. am 18.12.2026 anhand der amtlichen Urteilsausgabe von `bger.ch` (BGer 7B_647/2024) abgeglichen. Die Erwägungsanker `#consideration_X.Y` sind nur bei HTML-Dokumenten (BGE) gesetzt, bei denen sie im Quelltext nachgewiesen sind; PDF-Dokumente (z.B. kantonale Entscheide und BStGer BB.2025.4) werden ohne Anker verlinkt.

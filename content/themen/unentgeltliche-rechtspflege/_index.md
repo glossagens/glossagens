@@ -1,7 +1,7 @@
 ---
 title: "Unentgeltliche Rechtspflege im Rechtsgebietsvergleich"
 date: 2026-11-07
-lastmod: 2026-11-07
+lastmod: 2026-12-18
 description: "Systematische, rechtsgebieteübergreifende Darstellung der unentgeltlichen Rechtspflege in der Schweiz: Verfassungsgarantie (Art. 29 Abs. 3 BV, Art. 6 EMRK), materielle Voraussetzungen (Mittellosigkeit, Nichtaussichtslosigkeit, Notwendigkeit) und die spezifischen Ausgestaltungen in ZPO, StPO, VwVG und BGG samt Kostenfolgen und Nachzahlungspflicht."
 tags: ["Unentgeltliche Rechtspflege", "unentgeltliche Rechtsverbeiständung", "amtliche Verteidigung", "Art. 29 Abs. 3 BV", "ZPO", "StPO", "VwVG", "BGG", "EMRK", "Existenzminimum", "Aussichtslosigkeit", "Nachzahlungspflicht"]
 typ: grundlage
@@ -21,6 +21,10 @@ normen:
   - { gesetz: emrk, art: art-006 }
 stichworte: ["Unentgeltliche Rechtspflege", "unentgeltliche Rechtsverbeiständung", "amtliche Verteidigung", "Mittellosigkeit", "Bedürftigkeit", "Aussichtslosigkeit", "sachliche Gebotenheit", "Nachzahlungspflicht", "Prozesskostenvorschuss", "notwendige Verteidigung", "Privatklägerschaft"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Einarbeitung des am 18.12.2026 publizierten Urteils BGer 7B_454/2026, 7B_455/2026 vom 27. November 2026 (Verletzung von Art. 29 Abs. 2 BV, Art. 80 Abs. 2 StPO und Art. 112 Abs. 1 Bst. b BGG bei Verweigerung der unentgeltlichen Rechtspflege zugunsten der Privatklägerschaft unter blossem Beifügen eines nicht vorab zugestellten Berichts des Greffe ohne eigene Begründung, samt Aufhebung des nachfolgenden Nichteintretens mangels Sicherheitsleistung; Abschnitte Verfahrensgarantien, Strafprozessrecht, Praxishinweise und Leitentscheide; Verweis auf /kommentar/bv/art-029/). entscheidsuche.ch via search_by_case_number für 7B_454/2026 und 7B_455/2026 geprüft (beide total: 0); französischer Originalvolltext (/tmp/bger_1812/7B_454_2026.txt, Sachverhalt A–C, E. 1–5 und Dispositiv) sowie Link- und Ankerprüfung gegen public/ mit pruefen.py verifiziert; Rückfall-URL (bger_7B_454_2026) verwendet."
   - date: 2026-11-07
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -59,6 +63,10 @@ Die unentgeltliche Rechtspflege ist konzeptionell zweistufig aufgebaut:
 - **Unentgeltliche Rechtsverbeiständung (Art. 29 Abs. 3 Satz 2 BV)**: Beiordnung einer patentierten Rechtsanwältin oder eines Rechtsanwalts auf Staatskosten (*amtlicher Rechtsbeistand* bzw. *amtliche Verteidigung*), sofern die Vertretung zur Wahrung der Parteirechte geboten ist.
 
 Die beiden Komponenten können unabhängig voneinander gewährt oder verweigert werden. Ist ein Verfahren einfach und die Partei rechtskundig, kann das Gericht die Befreiung von den Gerichtskosten bewilligen, die Beiordnung eines Rechtsanwalts jedoch abweisen ([BGE 141 III 369 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-369_2015.html#consideration_4.1)).
+
+### Verfahrensgarantien bei der Verweigerung {#verfahrensgarantien}
+
+Auch im Gesuchsverfahren um unentgeltliche Rechtspflege gelten die allgemeinen Verfahrensgarantien nach [Art. 29 Abs. 2 BV](/kommentar/bv/art-029/#i-abs-3-satz-1-unentgeltliche-rechtspflege--bedürftigkeit-und-nicht-aussichtslosigkeit) (vertieft zur Begründungspflicht im Kommentar zu [Art. 29 Abs. 2 BV](/kommentar/bv/art-029/#1-mindestanforderungen-an-die-begründungsdichte)). Das Gericht muss eine Ablehnung im Entscheid selbst mindestens kurz mit den wesentlichen Erwägungen begründen (vgl. Art. 80 Abs. 2 StPO, Art. 112 Abs. 1 Bst. b BGG), damit die gesuchstellende Partei die Tragweite erkennen und das Rechtsmittel sachgerecht ergreifen kann. Zwar darf die Behörde bei der Prüfung der Bedürftigkeit auf einen Bericht eines internen Diensts (wie eines *Greffe de l'assistance juridique*) abstellen; das blosse Beifügen oder ein pauschaler Verweis ohne jede eigene Erwägung in der Verfügung ersetzt die Entscheidbegründung jedoch nicht. Ebenso verletzt die Behörde das rechtliche Gehör unter dem Teilaspekt der Teilnahme an der Beweisabnahme, wenn sie nach Einreichung ergänzender Finanzbelege einen zusätzlichen Bericht des internen Diensts einholt und diesen erst zusammen mit dem ablehnenden Entscheid statt vorab zur Stellungnahme zustellt ([BGer 7B_454/2026, 7B_455/2026 vom 27. November 2026, E. 3.2.1 und 3.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026)). Aufgrund der formellen Natur des rechtlichen Gehörs zieht eine solche Verletzung ungeachtet der Erfolgsaussichten in der Sache die Aufhebung des Entscheids nach sich ([BGer 7B_454/2026, 7B_455/2026 E. 3.2.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026)).
 
 ---
 
@@ -130,7 +138,7 @@ Die StPO unterscheidet streng zwischen zwei Instituten:
 - **Amtliche Verteidigung zur Wahrung der Parteiinteressen (Art. 132 Abs. 1 Bst. b StPO)**: Liegt kein Fall notwendiger Verteidigung vor, wird einer bedürftigen Person ein Verteidiger beigeordnet, wenn kein Bagatellfall vorliegt und der Fall tatsächliche oder rechtliche Schwierigkeiten aufweist ([BGE 143 I 164 E. 3.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-143-I-164_2017.html#consideration_3.5)). Ein Bagatellfall liegt gemäss Art. 132 Abs. 3 StPO jedenfalls dann nicht vor, wenn eine Freiheitsstrafe von mehr als 4 Monaten oder eine Geldstrafe von mehr als 120 Tagessätzen droht.
 
 #### 3. Unentgeltliche Rechtspflege der Privatklägerschaft (Art. 136 StPO)
-Für die geschädigte Person bzw. Privatklägerschaft kehrt die StPO zum klassischen zivilprozessualen Modell zurück: Nach Art. 136 Abs. 1 StPO erhält die Privatklägerschaft die unentgeltliche Rechtspflege nur, wenn sie bedürftig ist und die Zivilklage nicht aussichtslos erscheint ([BGE 144 IV 299 E. 2.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-299_2018.html#consideration_2.1)).
+Für die geschädigte Person bzw. Privatklägerschaft kehrt die StPO zum klassischen zivilprozessualen Modell zurück: Nach Art. 136 Abs. 1 StPO erhält die Privatklägerschaft die unentgeltliche Rechtspflege nur, wenn sie bedürftig ist und die Zivilklage nicht aussichtslos erscheint ([BGE 144 IV 299 E. 2.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-299_2018.html#consideration_2.1)). Wird einer Privatklägerin im kantonalen Beschwerdeverfahren eine Sicherheitsleistung auferlegt und ihr Gesuch um unentgeltliche Rechtspflege unter Verletzung des rechtlichen Gehörs (Art. 29 Abs. 2 BV, Art. 80 Abs. 2 StPO) abgewiesen — etwa unter pauschaler Verneinung der Mittellosigkeit und blossem Beifügen eines nicht vorab zugestellten Berichts des *Greffe* ohne eigene Begründung in der Verfügung —, hebt das Bundesgericht nicht nur die Verweigerungsverfügung auf (`7B_454/2026`), sondern zugleich auch den darauf gestützten Nichteintretensentscheid wegen Nichtleistung der Sicherheit (`7B_455/2026`; [BGer 7B_454/2026, 7B_455/2026 vom 27. November 2026, E. 3.3 f. und E. 4](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026)).
 
 ### Verwaltungsverfahren des Bundes und der Kantone (Art. 65 VwVG / VRG) {#verwaltungsverfahren}
 
@@ -213,6 +221,7 @@ Die sorgfältige Instruktion und Gesuchsführung im Bereich der unentgeltlichen 
 3. **Aufklärung über das Parteientschädigungsrisiko**: Rechtsbeistände müssen rechtssuchende Mandanten zwingend darüber belehren, dass die unentgeltliche Rechtspflege kein Freipass für risikolose Prozesse ist: Bei einem vollständigen Unterliegen droht die Verurteilung zur Zahlung der Parteientschädigung an die Gegenpartei, welche nicht vom Staat übernommen wird.
 4. **Aufklärung über die Nachzahlungspflicht**: Mandanten ist offenzulegen, dass die unentgeltliche Rechtspflege ein bedingtes Darlehen darstellt. Erben, Lotteriegewinne, Erbschaften oder beruflicher Wiederaufstieg lösen während zehn Jahren eine behördliche Überprüfung und Rückforderung der Gerichtskosten und amtlichen Honorare aus.
 5. **Eherechtlichen Prozesskostenvorschuss prüfen**: Vor Einreichung eines Gesuchs um staatliche Rechtspflege im Zivilprozess muss stets geprüft werden, ob der andere Ehegatte über freie Mittel zur Leistung einer *provisio ad litem* verfügt. Das Gesuch um staatliche Rechtspflege wird abgewiesen, wenn ein zumutbarer Prozesskostenvorschuss nicht vorrangig geltend gemacht wurde.
+6. **Begründung und Zustellung interner Berichte prüfen**: Wird ein Gesuch pauschal mangels nachgewiesener Mittellosigkeit abgewiesen und legt die Behörde lediglich einen nicht vorab zugestellten internen Bericht (etwa eines *Greffe de l'assistance juridique*) ohne eigene Erwägungen bei, empfiehlt sich die Anfechtung wegen Verletzung von Art. 29 Abs. 2 BV — dies gilt auch für einen nachfolgenden Nichteintretensentscheid wegen Nichtleistung der auferlegten Sicherheit, da dessen Aufhebung mit der Aufhebung der Rechtspflegeverweigerung einhergeht ([BGer 7B_454/2026, 7B_455/2026 E. 3.3 f., E. 4](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026)).
 
 ---
 
@@ -231,6 +240,7 @@ Die sorgfältige Instruktion und Gesuchsführung im Bereich der unentgeltlichen 
 | [BGE 141 III 560](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-560_2015.html#consideration_3.2.2) | Öffentlich-rechtliche Dreiecksbeziehung und Mehrwertsteuerpflicht des Staates (Art. 122 ZPO) | Das amtliche Mandat ist eine öffentlich-rechtliche Dreiecksbeziehung. Der Staat ist Dienstleistungsempfänger und muss die Mehrwertsteuer auf das amtliche Honorar entrichten, auch wenn die Partei im Ausland wohnt. |
 | [BGE 139 III 396](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-396_2013.html#consideration_1.2) | Bundesgerichtliches Verfahren und Teilgewährung bei selbstständigen Begehren (Art. 64 BGG) | Bei mehreren selbstständigen Anträgen vor Bundesgericht kann URP auf die nicht aussichtslosen Rechtsbegehren beschränkt werden. |
 | [BGE 145 IV 90](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-145-IV-90_2019.html#consideration_5.2) | Rückzahlungspflicht der amtlichen Verteidigung (Art. 135 Abs. 4 StPO) | Die Rückzahlungspflicht nach Art. 135 Abs. 4 StPO trifft nur die verurteilte Person; freigesprochene Beschuldigte schulden keine Rückzahlung, und die Kosten können nicht der Privatklägerschaft auferlegt werden. |
+| [BGer 7B_454/2026, 7B_455/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_454_2026) | Gehörs- und Begründungspflicht bei Verweigerung der URP (Art. 29 Abs. 2 BV, Art. 80 Abs. 2 StPO, Art. 112 Abs. 1 Bst. b BGG) | Pauschale Verweigerung der URP für Privatkläger unter blossem Beifügen eines nicht vorab zugestellten internen Berichts des *Greffe* ohne eigene Erwägungen verletzt Art. 29 Abs. 2 BV und führt auch zur Aufhebung des nachfolgenden Nichteintretens mangels Sicherheitsleistung (E. 3.3 f., E. 4). |
 
 ---
 

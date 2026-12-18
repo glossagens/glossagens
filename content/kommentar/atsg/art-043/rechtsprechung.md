@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 43 ATSG — Abklärung"
 weight: 99
 date: 2026-07-31
-lastmod: 2026-12-08
+lastmod: 2026-12-18
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 43 ATSG: Amtsermittlungsprinzip, Beweiswürdigung, Mitwirkungspflichten und Mahnverfahren."
 tags: ["Rechtsprechung", "ATSG", "Abklärung", "Amtsermittlungsprinzip", "Mitwirkungspflicht", "Sozialversicherungsrecht"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_87/2026 vom 1. Dezember 2026 zuoberst in Abschnitt II (Beweiswert einer RAD-Aktenbeurteilung durch einen Facharzt für Anästhesiologie zu orthopädischen und psychiatrischen Fragen bei schlüssiger medizinischer Aktenlage ohne geringe Zweifel). Entscheidsuche lieferte 0 Treffer, Rückfall-URL https://mcp.opencaselaw.ch/entscheid/bger_8C_87_2026 verwendet; Sachverhalt und Kernaussage direkt gegen den wörtlichen Originalvolltext (/tmp/bger_1812/8C_87_2026.txt, E. 3.2.2, 5.2.1, 5.2.2, 6) geprüft."
   - date: 2026-12-08
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -46,6 +50,11 @@ Zurück zum Kommentar: [Art. 43 ATSG — Abklärung](./)
 ---
 
 ## II. Weitere Entscheide
+
+### Beweiswert einer RAD-Aktenbeurteilung durch einen Facharzt für Anästhesiologie bei schlüssiger Aktenlage
+* **Entscheid**: [BGer 8C_87/2026 vom 1. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_87_2026) (Urteil der IV. öffentlich-rechtlichen Abteilung)
+* **Sachverhalt**: Der 1961 geborene Versicherte hatte sich nach einer 2011 erlittenen Radiusfraktur links im März 2012 erstmals bei der Invalidenversicherung zum Leistungsbezug angemeldet, was die IV-Stelle Solothurn mit Verfügung vom 28. Juni 2012 wegen vollständiger Wiederaufnahme der bisherigen Tätigkeit abwies. Nach einem Velosturz am 7. Juni 2022 (u. a. Ruptur des radialen Kollateralbandes MP I rechts und Distorsion Dig II Fuss rechts), für dessen Folgen und jene des Unfalls von 2011 die Suva ab 1. November 2022 eine Invalidenrente auf Basis eines Invaliditätsgrads von 10 % ausrichtete, meldete er sich am 13. April 2023 unter Hinweis auf Beeinträchtigungen an beiden Handgelenken und eine psychische Belastung erneut bei der IV-Stelle an. Diese zog die Suva-Akten bei, holte Stellungnahmen des RAD-Arztes Dr. med. C. (Facharzt Anästhesiologie FMH) vom 19. Februar und 5. März 2024 ein und verneinte mit Verfügung vom 24. Juni 2024 einen Anspruch auf berufliche Massnahmen und eine Invalidenrente (Invaliditätsgrad von 27 % ab 1. November 2023 bzw. 34 % ab 1. Januar 2024 bei ganztägig zumutbarer angepasster Tätigkeit mit einer Leistungseinschränkung von 20 % bzw. einem als zumutbar erachteten Pensum von 80 %). Das Versicherungsgericht des Kantons Solothurn wies die dagegen erhobene Beschwerde mit Urteil vom 23. Dezember 2025 ab; das Bundesgericht bestätigte diesen Entscheid.
+* **Kernaussage**: Soll ein Versicherungsfall ohne Einholung eines externen Gutachtens gestützt auf versicherungsinterne ärztliche Abklärungen – wozu auch die Berichte des RAD gehören – entschieden werden, gelten für die Beweiswürdigung strenge Anforderungen: Bestehen auch nur geringe Zweifel an der Zuverlässigkeit und Schlüssigkeit der versicherungsinternen ärztlichen Feststellungen, sind ergänzende Abklärungen vorzunehmen (E. 3.2.2). Die Frage, ob und in welchem Umfang der versicherten Person eine Arbeitsleistung zumutbar ist, ist in erster Linie von ärztlicher Seite nach einem weitgehend objektivierten Massstab zu beantworten; allein aus der Verwendung des Wortes «erscheinen» in der RAD-Stellungnahme zur Leistungsfähigkeit kann nicht auf eine Unsicherheit der Beurteilung geschlossen werden (E. 5.2.1). Eine RAD-Aktenbeurteilung durch einen Facharzt für Anästhesiologie zu orthopädischen und psychiatrischen Fragen ist nicht schon aufgrund der Fachdisziplin von vornherein untauglich, wenn angesichts der Stellungnahmen der behandelnden Fachärzte und eines ausführlichen Untersuchungsberichts des Suva-Kreisarztes vom 3. Mai 2023 zu den im Vordergrund stehenden Unfallfolgen eine schlüssige medizinische Aktenlage vorliegt und keine unberücksichtigt gebliebenen medizinischen Aspekte oder auch nur geringe Zweifel an der Zuverlässigkeit der RAD-Aktenbeurteilung namhaft gemacht werden (E. 5.2.2). Auch der Umstand, dass eine seit wenigen Monaten behandelnde Psychologin (nach vier Konsultationen in ungefähr monatlichen Abständen) noch keine verlässlichen Angaben machen konnte, begründet ohne Anhaltspunkte für geringe Zweifel an der Einschätzung des RAD-Arztes keine Abklärungslücke, sodass der Verzicht auf weitere medizinische Abklärungen in antizipierter Beweiswürdigung weder das Willkürverbot noch den Untersuchungsgrundsatz (Art. 43 Abs. 1, Art. 61 lit. c ATSG) verletzt (E. 5.2.2, 6).
 
 ### Verstärkte Mitwirkungspflicht bei verschwiegenem Auslandsvermögen und Grenzen bei der Wechselkursumrechnung
 * **Entscheid**: [BGer 8C_254/2026 vom 24. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_254_2026) (Urteil der IV. öffentlich-rechtlichen Abteilung)

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 267 StPO"
 weight: 99
 date: 2026-11-04
-lastmod: 2026-11-04
+lastmod: 2026-12-18
 description: "Übersicht der Rechtsprechung zu Art. 267 StPO: Leitentscheide des Bundesgerichts sowie kantonale Gerichtsentscheide zu Aufhebung, vorzeitiger Restitution, Prätendentenstreit, Zivilklagefrist und Verfall."
 tags: ["Rechtsprechung", "StPO", "Beschlagnahme", "Aufhebung", "Rückgabe", "Restitution", "Prätendentenstreit", "Verfall"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_341/2026 vom 3. Dezember 2026 unter II. Weitere Entscheide. Urteilstext anhand der Volltext-Vorlage (italienisches Original) verifiziert; entscheidsuche.ch geprüft (nur Vorinstanz GR KG SR2 25 63 indexiert), Rückfall-URL mcp.opencaselaw.ch verwendet."
   - date: 2026-11-04
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -52,6 +56,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und Kantone)
+
+### [BGer 7B_341/2026 vom 3. Dezember 2026 E. 1.2 und 2.2–2.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_341_2026)
+- **Thema**: Bedingte Herausgabe erst nach unbenutztem Ablauf der Zivilklagefrist bzw. Aussetzung bei fristgerechter Zivilklage; generische Bedeutung von «rivendicare» (Art. 267 Abs. 4 und 5 StPO)
+- **Kernaussage**: Die vorläufige Zuweisung nach Art. 267 Abs. 5 StPO berechtigt die Strafbehörde erst nach unbenutztem Ablauf der angesetzten Zivilklagefrist zur Aushändigung des beschlagnahmten Gegenstands. Wird fristgerecht Zivilklage erhoben, bleibt die Herausgabe bis zum rechtskräftigen Abschluss des Zivilverfahrens ausgesetzt; danach ist das Gut entweder der obsiegenden klagenden Partei oder (bei Klageabweisung) der vorläufig zugewiesenen Person auszuhändigen. Dies begründet weder eine unzulässige Beschlagnahme ausserhalb von Art. 263 Abs. 1 StPO noch verstösst es gegen Art. 26 oder Art. 5 Abs. 2 BV (allfälliger Rechtsschutz über vorsorgliche Massnahmen im Zivilverfahren). Zudem schreibt die Wendung «rivendicare» im Zuweisungsdispositiv keine bestimmte Zivilklageart (etwa nach Art. 641 Abs. 2 ZGB) vor, sondern bedeutet generisch «Anspruch erheben». Für nicht beschuldigte und nicht privatklagende Dritte i.S.v. Art. 105 Abs. 1 lit. f StPO bildet ein solcher Entscheid einen Endentscheid nach Art. 90 BGG.
+- **Sachverhalt**: Im Rahmen eines Strafverfahrens der Staatsanwaltschaft Graubünden gegen E.________ wegen Betrugs und Urkundenfälschung auf Anzeige von F.________ wurden zwölf Luxusuhren (Patek Philippe und Rolex) in Schliessfächern einer Gesellschaft beschlagnahmt. Die Staatsanwaltschaft ordnete die Herausgabe an A.________ unter der Bedingung an, dass das Regionalgericht Maloja die Uhren nicht innert 30 Tagen im Rahmen eines hängigen Exequaturverfahrens betreffend ein englisches Zivilurteil herausverlange. Das Obergericht Graubünden hob diese gesetzlich nicht vorgesehene Bedingung auf und wies elf umstrittene Uhren nach Art. 267 Abs. 5 StPO provisorisch A.________ zu, unter Ansetzung einer 30-tägigen Zivilklagefrist an die Gegenparteien und unter der Bedingung, dass die Herausgabe nur erfolge, sofern keine Zivilklage erhoben werde. Die Beschwerde der drittbetroffenen Gesellschaften, welche die unbedingte Aushändigung nach Ablauf der 30 Tage unabhängig von einer Zivilklage verlangten, wies das Bundesgericht ab (auf die Beschwerde von A.________ trat es mangels hinreichender Begründung gegen das kantonale Nichteintreten nicht ein).
+- **Einschlägig für**: Art. 267 Abs. 4 und 5 StPO
+
+---
 
 ### [BGer 1B_270/2012 vom 7. August 2012 E. 4.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-270-2012_2012-08-07.html)
 - **Thema**: Wesen der Zuweisung und Fristansetzung zur Zivilklage nach Art. 267 Abs. 5 StPO (Audi RS6)
@@ -125,4 +137,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-11-04*
+*Letzte Aktualisierung: 2026-12-18*

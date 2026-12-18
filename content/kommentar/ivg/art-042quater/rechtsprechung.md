@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 42quater IVG"
 weight: 99
 date: 2026-11-04
-lastmod: 2026-11-06
-description: "Übersicht der Rechtsprechung zu Art. 42quater IVG (Anspruch auf einen Assistenzbeitrag): Hilflosenentschädigung der IV, Wohnen zu Hause vs. Heimaufenthalt, Personen mit eingeschränkter Handlungsfähigkeit (Leitentscheid BGer 9C_438/2025 zur Haushaltsführung) und Minderjährige."
+lastmod: 2026-12-18
+description: "Übersicht der Rechtsprechung zu Art. 42quater IVG (Anspruch auf einen Assistenzbeitrag): Hilflosenentschädigung der IV, Wohnen zu Hause vs. Heimaufenthalt, Personen mit eingeschränkter Handlungsfähigkeit (Leitentscheid BGer 9C_438/2025 zur Haushaltsführung) und Minderjährige (u.a. BGer 8C_496/2025 zum regelmässigen Schulbesuch)."
 tags: ["Rechtsprechung", "IVG", "Assistenzbeitrag", "Hilflosenentschädigung", "Wohnen zu Hause", "Minderjährige", "Handlungsfähigkeit"]
 revisions:
+  - date: 2026-12-18
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme des Entscheids BGer 8C_496/2025 vom 17. November 2026 (Fünferbesetzung, publiziert am 18.12.2026) zu Art. 42quater Abs. 3 IVG i.V.m. Art. 39a lit. a IVV und Ziff. 2012 KSAB (regelmässiger Schulbesuch in einer Regelklasse bei teilzeitiger Integration; 16 von 31 Lektionen ungenügend); Volltextprüfung anhand /tmp/bger_1812/8C_496_2025.txt; entscheidsuche__search_by_case_number ergab 0 Treffer, Rückfall-Link auf opencaselaw."
   - date: 2026-11-06
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -63,6 +67,13 @@ revisions:
 
 ## II. Weitere Entscheide (Bundesgericht und Kantone)
 
+### [BGer 8C_496/2025 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_496_2025) *(Fünferbesetzung)*
+- **Gericht**: Bundesgericht, IV. öffentlich-rechtliche Abteilung
+- **Thema**: Voraussetzung des «regelmässigen Schulbesuchs» in einer Regelklasse bei Minderjährigen (Art. 42quater Abs. 3 IVG, Art. 39a lit. a IVV und Ziff. 2012 KSAB); Verordnungs- und Weisungskontrolle.
+- **Sachverhalt**: Ein 2014 geborener Knabe bezog wegen einer Autismus-Spektrum-Störung (Geburtsgebrechen Ziff. 405) medizinische Massnahmen, eine Hilflosenentschädigung mittleren Grades und Hilfsmittel. Im Juli 2024 ersuchten die Eltern um einen Assistenzbeitrag. Ab August 2024 besuchte der Knabe die fünfte Klasse einer öffentlichen Regelklasse, allerdings nur im Umfang von 16 statt 31 Lektionen (zuvor 14 statt 28 Lektionen), verteilt auf vier Tage (je 3 Lektionen am Montag und Dienstag sowie je 5 Lektionen am Donnerstag und Freitag). Die IV-Stelle Bern und das Verwaltungsgericht des Kantons Bern wiesen das Gesuch gestützt auf Ziff. 2012 KSAB ab.
+- **Kernaussage**: Das Bundesgericht weist die Beschwerde ab. Gestützt auf Art. 42quater Abs. 3 IVG verfügt der Bundesrat beim gesetzesvertretenden Verordnungsrecht über einen sehr grossen Gestaltungsspielraum, der für das Bundesgericht nach Art. 190 BV verbindlich ist (E. 4.1–4.2 mit Verweis auf BGE 145 V 278 und BGE 147 V 251). Weil der Assistenzbeitrag die Wahrscheinlichkeit der sozialen und beruflichen Integration erhöhen soll, dürfen an die Regelmässigkeit des Schulbesuchs nach Art. 39a lit. a IVV nicht nur zeitliche, sondern auch quantitative Mindestanforderungen gestellt werden (E. 4.5). Soweit Ziff. 2012 KSAB mit dem Kriterium des regulären Schulbesuchs an mindestens drei Tagen pro Woche eine Teilnahme an insgesamt deutlich mehr als 50 % der Schulstunden verlangt, lässt sich zumindest in diesem quantitativen Erfordernis keine Verletzung von Art. 42quater IVG und Art. 39a lit. a IVV erkennen; rund die Hälfte der Schulstunden (16 statt 31 bzw. 14 statt 28 Lektionen) genügt für eine hinreichende Integration auch bei teilzeitiger Anwesenheit nicht (E. 4.5). Ausdrücklich offengelassen wird, ob die in Ziff. 2012 KSAB im Einzelnen verlangte Unterrichtspräsenz (normales Tagespensum an mindestens drei Tagen pro Woche) gesetzes- und verordnungskonform ist oder eine Einzelbetrachtung Platz greifen müsste (E. 4.5).
+- **Einschlägig für**: Art. 42quater Abs. 3 IVG i.V.m. Art. 39a lit. a IVV und Ziff. 2012 KSAB (regelmässiger Schulbesuch in einer Regelklasse bei teilzeitiger Integration).
+
 ### [BGer 9C_464/2022 vom 28. August 2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-464-2022_2023-08-28.html)
 - **Gericht**: Bundesgericht, IV. öffentlich-rechtliche Abteilung
 - **Thema**: Lebenspraktische Begleitung als Eingangstor zum Assistenzbeitrag bei psychischen Beeinträchtigungen.
@@ -110,4 +121,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-11-04*
+*Letzte Aktualisierung: 2026-12-18*
