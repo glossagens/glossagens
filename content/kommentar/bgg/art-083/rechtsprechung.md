@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 83 BGG — Ausnahmen von der Beschwerde"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-15
+lastmod: 2026-12-22
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 83 BGG: Leitentscheide des Bundesgerichts und weitere Urteile zu den Ausnahmebereichen — Grundsatz der Einheit des Verfahrens, Star-Praxis, Beschaffungen, öffentlich-rechtliche Arbeitsverhältnisse, Prüfungsentscheide, Asyl- (inkl. BGer 2C_395/2026) und Ausländerrecht."
 tags: ["Rechtsprechung", "BGG", "Beschwerdeunzulässigkeit", "Ausnahmekatalog", "Einheit des Verfahrens", "Star-Praxis", "Status S"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Neuaufnahme von BGer 2C_117/2025 vom 1. Oktober 2026 zu Art. 83 lit. t BGG (Abgrenzung zwischen unzulässiger Anfechtung der materiellen Prüfungsbewertung und zulässiger Anfechtung des definitiven Prüfungsausschlusses in der Humanmedizin). Offizieller Volltext direkt über relevancy.bger.ch geladen und Erwägungen (E. 1.3.1–1.3.4, E. 4.5–4.8) wörtlich geprüft; entscheidsuche ohne Treffer, mcp.opencaselaw.ch lieferte 404, Verlinkung direkt auf relevancy.bger.ch."
   - date: 2026-12-15
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -78,6 +82,11 @@ Zurück zum Kommentar: [Art. 83 BGG — Ausnahmen von der Beschwerde](./)
 [BGer 2C_595/2025 vom 5. Oktober 2026, E. 1.2.1–1.2.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_595_2025)
 * **Sachverhalt**: Ein 2017 in der Schweiz geborener kosovarischer Staatsangehöriger mit abgeleiteter Aufenthaltsbewilligung beantragte im Primarschulalter die vorzeitige Erteilung der Niederlassungsbewilligung nach Art. 34 Abs. 4 AIG. Das Migrationsamt, die Sicherheitsdirektion und das Verwaltungsgericht des Kantons Zürich wiesen das Gesuch ab; gestützt auf kantonale und SEM-Weisungen (vgl. Art. 62 Abs. 2 VZAE) prüften sie bei dem unter 12-jährigen Kind nicht dessen eigene, sondern die Integration der Eltern. Vor Bundesgericht rügte der Beschwerdeführer eine Altersdiskriminierung nach Art. 8 Abs. 2 BV.
 * **Kernaussage**: Fünferbesetzung: Art. 34 Abs. 4 AIG ist eine Kann-Bestimmung und begründet keinen Rechtsanspruch auf vorzeitige Erteilung der Niederlassungsbewilligung (E. 1.2.1). Auch die Berufung auf das Diskriminierungsverbot nach Art. 8 Abs. 2 BV verschafft keinen potenziellen Bewilligungsanspruch im Sinne von Art. 83 lit. c Ziff. 2 BGG, zumal die Behörde die Bewilligung in Ausübung ihres weiten Ermessens auch anhand anderer Kriterien verweigern könnte; auf die Beschwerde in öffentlich-rechtlichen Angelegenheiten ist daher nicht einzutreten (E. 1.2.2–1.2.3). Hingegen steht bei substanziierter Darlegung, die Vorinstanz habe sich entscheidend auf gesetzlich nicht vorgesehene und möglicherweise diskriminierende Kriterien gestützt, die subsidiäre Verfassungsbeschwerde zur Prüfung von Art. 8 Abs. 2 BV offen (Art. 115 lit. b BGG; E. 1.3.3–1.3.4; in der Sache abgewiesen, E. 4.6–4.8).
+
+### Prüfungsentscheide: Endgültiger Prüfungsausschluss vs. materielle Leistungsbewertung in der Humanmedizin (lit. t)
+[BGer 2C_117/2025 vom 1. Oktober 2026, E. 1.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)
+* **Sachverhalt**: Ein Inhaber eines Bachelors und Masters in Humanmedizin bestand den praktischen Teil der eidgenössischen Prüfung in Humanmedizin, scheiterte jedoch 2021, 2022 und 2023 dreimal am theoretischen Teil. Mit Verfügung vom 27. September 2023 stellte die Prüfungskommission Humanmedizin (BAG) das Nichtbestehen fest und vermerkte seinen endgültigen Ausschluss von jeder weiteren eidgenössischen Prüfung in Humanmedizin. Das Bundesverwaltungsgericht wies die Beschwerde am 14. Januar 2025 ab. Vor Bundesgericht verlangte der Betroffene sowohl die Aufhebung des definitiven Ausschlusses als auch — unter Rüge von Gehörs- und Willkürverletzungen hinsichtlich der Prüfungsskripte — die Rückweisung bzw. Bestehenserklärung der Prüfung 2023.
+* **Kernaussage**: Fünferbesetzung: Art. 83 lit. t BGG führt zu einer gespaltenen Zulässigkeit. Die Anfechtung des endgültigen Ausschlusses von weiteren Prüfungsversuchen betrifft nicht die Bewertung der nicht bestandenen Prüfung, sondern eine organisatorische Frage der (Nicht-)Zulassung zu einem weiteren Prüfungsversuch, sodass Art. 83 lit. t BGG nicht greift und die Beschwerde in öffentlich-rechtlichen Angelegenheiten zulässig ist (E. 1.3.3; materiell abgewiesen, da Art. 19 Prüfungsverordnung MedBG auf Art. 13 lit. b MedBG beruht und vor Art. 27/36 BV standhält, E. 4.5–4.8). Demgegenüber bleibt das Begehren auf Neubewertung bzw. Bestehenserklärung der Prüfung 2023 nach Art. 83 lit. t BGG ausgeschlossen: Auch Gehörs- und Willkürrügen (Art. 29 Abs. 2 BV, Art. 9 BV, Art. 12 VwVG) eröffnen die Beschwerde nicht, wenn sie nicht den Prüfungsablauf oder die Rahmenbedingungen betreffen, sondern sich ausschliesslich auf die Leistungsbewertung beziehen; gegen Entscheide des Bundesverwaltungsgerichts steht zudem auch die subsidiäre Verfassungsbeschwerde nicht offen (Art. 113 BGG *e contrario*; E. 1.3.2, E. 1.3.4).
 
 ### Asylbereich: Schutzstatus S, Erstreckung auf Revisionsentscheide des BVGer und Ausschluss von Art. 94 BGG (lit. d Ziff. 1)
 [BGer 2C_395/2026 vom 10.09.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.09.2026_2C_395/2026)

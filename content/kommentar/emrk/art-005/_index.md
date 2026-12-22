@@ -2,10 +2,14 @@
 title: "Art. 5 EMRK — Recht auf Freiheit und Sicherheit"
 weight: 5
 date: 2026-06-06
-lastmod: 2026-10-26
+lastmod: 2026-12-22
 description: "Praxiskommentar zu Art. 5 EMRK: Recht auf Freiheit und Sicherheit, enumerative Haftgründe (Untersuchungs-, Straf-, Fürsorge- und Ausschaffungshaft), richterliche Vorführung, Haftprüfung und Entschädigungsanspruch."
 tags: ["EMRK", "Freiheitsentzug", "Haft", "Untersuchungshaft", "Ausschaffungshaft", "Fürsorgerische Unterbringung", "Haftprüfung", "Habeas corpus", "Ersatzmassnahmen", "Fluchtgefahr", "Kollusionsgefahr", "Wiederholungsgefahr"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026 zu Art. 5 Ziff. 4 EMRK (Beschleunigungsgebot bei Massnahmenüberprüfung und strukturelle Problematik des zweistufigen bernischen verwaltungsinternen Vorverfahrens). Prüfweg: search_by_case_number auf entscheidsuche.ch (0 Treffer) und mcp.opencaselaw.ch (HTTP 404); alle Sachverhaltsdaten, Fristen und Erwägungen am Volltext von bger.ch verifiziert."
   - date: 2026-10-26
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -268,13 +272,22 @@ Abs. 4 verbürgt das klassische **Habeas-Corpus-Recht**: Jede Person, der die Fr
 
 #### Verfahrensgarantien im Haftprüfungsverfahren
 1. **Gerichtliche Behörde:** Die Instanz muss richterlichen Charakter aufweisen und volle Kognition in tatsächlicher und rechtlicher Hinsicht besitzen.
-2. **Entscheid «innerhalb kurzer Frist»:** Bei strafprozessualen Haftentlassungsgesuchen muss das Gericht in der Regel innert weniger Tage entscheiden (Art. 228 StPO: Weiterleitung innert 3 Tagen, Entscheid ZMG innert 5 Tagen). Im Ausländerrecht muss die erstmalige Überprüfung so rasch wie möglich erfolgen ([BGE 142 I 135](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-142-I-135_2016.html) E. 3).
+2. **Entscheid «innerhalb kurzer Frist»:** Bei strafprozessualen Haftentlassungsgesuchen muss das Gericht in der Regel innert weniger Tage entscheiden (Art. 228 StPO: Weiterleitung innert 3 Tagen, Entscheid ZMG innert 5 Tagen). Im Ausländerrecht muss die erstmalige Überprüfung so rasch wie möglich erfolgen ([BGE 142 I 135](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-142-I-135_2016.html) E. 3). Bei der Überprüfung fortdauernder freiheitsentziehender Massnahmen (Art. 62d StGB) stellt die Rechtsprechung ebenfalls strenge Anforderungen an die Gesamtdauer bis zum ersten gerichtlichen Entscheid ([BGE 147 I 259](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-259_2021.html) E. 1.3.3; [BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.10.2026_7B_971/2025) E. 4.3).
 3. **Waffengleichheit und Gehör:** Der inhaftierten Person und ihrem Rechtsbeistand ist zwingend Einsicht in die haftbegründenden Akten zu gewähren ([BGE 126 I 172](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-126-I-172_2000-06-29.html) E. 3c).
+
+#### Beschleunigungsgebot bei Massnahmenüberprüfung und verwaltungsinterne Vorverfahren ([BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.10.2026_7B_971/2025))
+
+Art. 5 Ziff. 4 EMRK schliesst nicht aus, dass einer gerichtlichen Kontrolle zunächst ein Verwaltungsverfahren vorangestellt wird; vorausgesetzt bleibt jedoch, dass die Gesamtdauer bis zum ersten gerichtlichen Entscheid die von Art. 5 Ziff. 4 EMRK verlangte «kurze Frist» (*à bref délai*) einhält (EGMR, *Derungs gegen die Schweiz*, Urteil vom 10. Mai 2016, Nr. 52089/09, § 52 ff.; [BGE 147 I 259](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-259_2021.html) E. 1.3.3).
+
+* **Sachverhalt und Verfahrensdauer:** Ein zu einer stationären therapeutischen Massnahme (Art. 59 StGB) Verurteilter beantragte am 17. Dezember 2024 die Aufhebung der Massnahme und seine Entlassung. Die Bewährungs- und Vollzugsdienste des Amts für Justizvollzug des Kantons Bern (BVD) verweigerten die bedingte Entlassung am 31. Dezember 2024. Auf Beschwerde vom 4. Februar 2025 hin wies die Sicherheitsdirektion das Rechtsmittel am 3. April 2025 ab (Verfahrensdauer rund zwei Monate). Am 7. Mai 2025 gelangte der Betroffene an das bernische Obergericht, welches am 22. September 2025 entschied (Verfahrensdauer rund viereinhalb Monate; drei Tage zuvor, am 19. September 2025, hatten die BVD die Massnahme nach Art. 62c Abs. 1 lit. a StGB wegen Aussichtslosigkeit aufgehoben). Bis zum ersten gerichtlichen Entscheid vergingen damit **gut neun Monate**.
+* **Gesamtdauer ohne lange Einzeluntätigkeit:** Das Bundesgericht stellte eine Verletzung von Art. 5 Ziff. 4 EMRK fest (E. 4.6.1, 4.6.3). Eine Verletzung des Beschleunigungsgebots setzt keine lange Untätigkeit in einem einzelnen Verfahrensabschnitt voraus. Zwar hatte der Beschwerdeführer Rechtsmittel- und Replikfristen weitgehend ausgeschöpft und seine Beschwerde einmal nachbessern müssen; gleichzeitig musste er den Instanzenzug durchlaufen, um überhaupt zu einer gerichtlichen Beurteilung zu gelangen, und waren weder ein neues psychiatrisches Gutachten noch umfangreiche Sachverhaltsabklärungen nötig.
+* **Strukturelle Gefährdung durch zweistufige Vorverfahren:** Das Bundesgericht betonte, dass die überlange Verfahrensdauer wesentlich im **zweistufigen verwaltungsinternen Vorverfahren** des Kantons Bern (BVD → Sicherheitsdirektion → Obergericht) begründet lag (E. 4.6.2). Ein verwaltungsinternes Rechtsmittelverfahren kann nach EGMR-Rechtsprechung eine übermässige Gesamtdauer nicht rechtfertigen. Unter Verweis auf seine Rechtsprechung zur Zürcher Konzeption ([BGer 7B_676/2024 vom 27. August 2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-676-2024_2024-08-27.html) E. 3.2, wonach das streitige kantonale Verfahren «aufgrund der gesetzlichen Konzeption» mit der kurzen Frist nach Art. 5 Ziff. 4 EMRK nicht vereinbar war) liess das Bundesgericht offen, ob die bernische Ordnung generell konventionswidrig ist, weil jedenfalls das konkrete Verfahren zu lange gedauert hatte.
+* **Wiedergutmachung:** Da sich der Freiheitsentzug durch die Verfahrensdauer nicht verlängert hatte und die Verzögerung nicht ausserordentlich lang war, stufte das Bundesgericht die Belastung als noch leicht ein und erkannte die ausdrückliche Feststellung der Konventionsverletzung im Urteilsdispositiv sowie den Verzicht auf Gerichtskosten nebst Parteientschädigung (Fr. 5'000.--) als hinreichende Wiedergutmachung (E. 4.6.3, 5.2).
 
 #### Zulässigkeit von Sperrfristen ([BGE 123 I 31](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-123-I-31_1997-02-14.html))
 Reicht eine inhaftierte Person wiederholt Haftentlassungsgesuche ein, darf das Gericht eine angemessene Sperrfrist anordnen, um Rechtsmissbrauch zu verhindern. Das Bundesgericht entschied: Eine Sperrfrist von **einem Monat** verstösst grundsätzlich nicht gegen Art. 5 Abs. 4 EMRK; eine Sperrfrist von **zwei Monaten** ist demgegenüber konventionswidrig, wenn sie lediglich mit der Häufigkeit früherer Gesuche begründet wird ([BGE 123 I 31 E. 4c](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-123-I-31_1997-02-14.html#consideration_4)).
 
-> **Leitsatz.** Das Recht auf gerichtliche Haftprüfung nach Art. 5 Abs. 4 EMRK verlangt eine rasche materielle Neubeurteilung der Haftgründe unter voller Gewährung der Waffengleichheit und Akteneinsicht. Gesetzliche oder richterliche Sperrfristen dürfen die Dauer von einem Monat nicht übersteigen.
+> **Leitsatz.** Das Recht auf gerichtliche Haftprüfung nach Art. 5 Abs. 4 EMRK verlangt eine rasche materielle Neubeurteilung der Haftgründe unter voller Gewährung der Waffengleichheit und Akteneinsicht. Ein vorgeschaltetes Verwaltungsverfahren entbindet nicht vom Gebot der kurzen Frist bis zum ersten gerichtlichen Entscheid; eine Gesamtdauer von gut neun Monaten bei einer Massnahmenüberprüfung verletzt Art. 5 Ziff. 4 EMRK selbst ohne lange Untätigkeit in einem Einzelabschnitt. Gesetzliche oder richterliche Sperrfristen dürfen die Dauer von einem Monat nicht übersteigen.
 
 ---
 
@@ -314,6 +327,7 @@ Während bei der Erstanordnung von Untersuchungshaft vor dem ZMG zwingend eine m
 3. **Rechtsmittel nach beendeter polizeilicher Festhaltung:** Wenden Sie sich nach Entlassung aus einem Polizeikessel oder Gewahrsam nicht direkt an das ZMG, sondern verlangen Sie bei der zuständigen Polizeidirektion eine anfechtbare Feststellungsverfügung über die Rechtswidrigkeit ([BGer 1C_103/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-103-2024_2025-03-20.html)).
 4. **Kein Fristenstillstand:** Beachten Sie, dass in Haftsachen vor Bundesgericht die gesetzlichen Gerichtsferien nach Art. 46 Abs. 1 BGG nicht gelten; die Beschwerdefrist von 30 Tagen läuft unerbittlich weiter ([BGE 133 I 270](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-133-I-270_2007.html)).
 5. **Schadenersatzansprüche direkt geltend machen:** Für unrechtmässige Haft kann Genugtuung nach Art. 5 Abs. 5 EMRK direkt im Strafverfahren (Art. 429 StPO) oder im kantonalen Staatshaftungsverfahren gefordert werden, ohne den EGMR abzuwarten ([BGE 129 I 139](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-129-I-139_2003.html)).
+6. **Überlänge im Massnahmenvollzug rügen:** Dauert die Überprüfung einer stationären Massnahme bis zum ersten gerichtlichen Entscheid wegen vorgeschalteter Verwaltungsinstanzen übermässig lange (z.B. gut neun Monate), rügen Sie eine Verletzung von Art. 5 Ziff. 4 EMRK und verlangen Sie zumindest deren Feststellung im Dispositiv ([BGer 7B_971/2025, 7B_1151/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.10.2026_7B_971/2025)).
 
 ### Für die Strafverfolgungs- und Migrationsbehörden:
 

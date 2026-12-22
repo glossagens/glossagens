@@ -1,7 +1,7 @@
 ---
 title: "Gesamtarbeitsvertrag (GAV) im Überblick"
 date: 2026-10-31
-lastmod: 2026-10-31
+lastmod: 2026-12-22
 description: "Systematische Darstellung des Gesamtarbeitsvertrags (GAV, Art. 356 ff. OR): Rechtsnatur, Stufenordnung, normative und schuldrechtliche Wirkungen, Günstigkeitsprinzip, Friedenspflicht, Durchsetzung durch paritätische Kommissionen und Allgemeinverbindlicherklärung (AVEG)."
 tags: ["Arbeitsrecht", "Gesamtarbeitsvertrag", "GAV", "Kollektivarbeitsrecht", "Sozialpartnerschaft", "Günstigkeitsprinzip", "Friedenspflicht", "Streikrecht", "Allgemeinverbindlicherklärung", "AVEG"]
 typ: grundlage
@@ -18,6 +18,10 @@ normen:
   - { gesetz: bv, art: art-028 }
 stichworte: ["Gesamtarbeitsvertrag", "GAV", "Sozialpartnerschaft", "Normative Bestimmungen", "Schuldrechtliche Bestimmungen", "Günstigkeitsprinzip", "Friedenspflicht", "Allgemeinverbindlicherklärung", "AVEG", "Koalitionsfreiheit", "Streikrecht", "Solidaritätsbeitrag", "Paritätische Kommission"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "BGer 2C_33/2026 vom 17. November 2026 (kommunaler Mindestdienst im Streikfall als schwerer Grundrechtseingriff, Erfordernis eines formellen Gesetzes nach Art. 28 Abs. 4 i.V.m. Art. 36 Abs. 1 BV, Schranken der Gemeindeautonomie nach Art. 50 Abs. 1 BV) in Fortführung von BGE 144 I 306 eingearbeitet sowie interne Verweise auf die Kommentare zu Art. 28, Art. 36 und Art. 50 BV ergänzt. Volltext von BGer 2C_33/2026 ab relevancy.bger.ch (entscheidsuche.ch ohne Treffer, opencaselaw HTTP 404) und BGE 144 I 306 ab entscheidsuche.ch geprüft; mechanische Prüfung via pruefen.py."
   - date: 2026-10-31
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -175,6 +179,8 @@ Das Streikrecht ist als Grundrecht in Art. 28 Abs. 3 BV anerkannt und entfaltet 
 > «Die Teilnahme an einem rechtmässigen Streik verletzt den Arbeitsvertrag nicht; dieser ist in seinen Hauptpflichten suspendiert.»
 > ([BGE 125 III 277](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-277_1999-06-28.html), Regeste). Die Arbeitspflicht entfällt, der Lohnanspruch ruht. Eine Kündigung, die wegen der Teilnahme an einem rechtmässigen Streik ausgesprochen wird, ist **missbräuchlich** nach [Art. 336 Abs. 1 lit. a OR](/kommentar/or/art-336/) ([BGE 125 III 277 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-277_1999-06-28.html#consideration_3.)).
 
+**Schranken im öffentlichen Dienst (Art. 28 Abs. 4 BV):** Im öffentlich-rechtlichen Dienstverhältnis kann das Gesetz bestimmten Kategorien von Personen den Streik verbieten ([Art. 28 Abs. 4 BV](/kommentar/bv/art-028/#vi-streikverbote-für-bestimmte-personenkategorien-art-28-abs-4-bv)). Solche Einschränkungen unterliegen den allgemeinen Grundrechtsschranken von Art. 36 BV: Ein pauschales Streikverbot für das gesamte Spital- und Pflegepersonal ist unverhältnismässig (Art. 36 Abs. 3 BV), wenn sich lebenswichtige Leistungen durch Notfalldienste (*service minimal*) sichern lassen ([BGE 144 I 306 E. 4.4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-144-I-306_2018.html#consideration_4.4.1), [E. 4.4.3.2 f.](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-144-I-306_2018.html#consideration_4.4.3.3)). In Erweiterung dieser Rechtsprechung hat das Bundesgericht für die Stadt Genf entschieden, dass bereits die einseitige behördliche Anordnung eines Mindestdienstes (*service minimal*) im öffentlichen Dienst einen schweren Grundrechtseingriff darstellt, der nach Art. 28 Abs. 4 i.V.m. [Art. 36 Abs. 1 BV](/kommentar/bv/art-036/#d-kommunaler-mindestdienst-im-streikfall-per-direktive-bger-2c_332026) zwingend eines formellen Gesetzes bedarf: Eine blosse Direktive des kommunalen Verwaltungsrats und eine offene Vollzugsklausel im Personalstatut genügen nicht, und auch die kommunale Personalautonomie ([Art. 50 Abs. 1 BV](/kommentar/bv/art-050/#i-begriff-und-gehalt-der-gemeindeautonomie-abs-1)) ersetzt den qualifizierten Gesetzesvorbehalt nicht ([BGer 2C_33/2026 vom 17. November 2026 E. 4.2, 7.2–7.4](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026); ausführlich [Art. 28 Abs. 4 BV](/kommentar/bv/art-028/#c-erfordernis-der-formellen-gesetzlichen-grundlage-und-kommunale-mindestdienste-bger-2c_332026)).
+
 ---
 
 ## Durchführung, Paritätische Kommissionen und Allgemeinverbindlicherklärung {#durchfuehrung-und-aveg}
@@ -219,12 +225,14 @@ Gleichzeitig steht die Sozialpartnerschaft vor strukturellen Herausforderungen:
 * **Geltungsbereich und AVE-Status prüfen:** Vor Vertragsschluss ist zu prüfen, ob der Betrieb in den betrieblichen und räumlichen Geltungsbereich eines allgemeinverbindlichen Gesamtarbeitsvertrags (AVE) fällt. Die Unterstellung erfolgt von Gesetzes wegen und gilt unabhängig von Verbandsmitgliedschaften.
 * **Gruppenvergleich beim Lohnsystem einhalten:** Wer vom GAV abweichende Sonderleistungen vereinbart, muss sicherstellen, dass jede Leistungsgruppe für sich dem GAV-Standard genügt. Ein hoher Monatslohn kompensiert weder gekürzte Ferienentschädigungen noch unzulässige Überstundenabzüge ([BGE 134 III 399 E. 3.2.4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-399_2008.html#consideration_3.2.4.3)).
 * **Dokumentations- und Meldepflichten wahren:** Bei allgemeinverbindlichen GAV sind Arbeitszeit- und Lohnabrechnungen so zu führen, dass sie den Prüfungen paritätischer Kommissionen standhalten. Verstösse können hohe Konventionalstrafen und Kontrollkosten nach sich ziehen ([BGE 137 III 556 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-137-III-556_2011.html#consideration_3.)).
+* **Mindestdienst im öffentlichen Dienst gesetzlich verankern:** Öffentlich-rechtliche Arbeitgeber und Gemeinden können einen verbindlichen Mindestdienst (*service minimal*) bei Streiks nicht einseitig per Exekutivdirektive oder gestützt auf eine allgemeine Vollzugsklausel anordnen; erforderlich ist ein hinreichend bestimmtes formelles Gesetz ([BGer 2C_33/2026 vom 17. November 2026 E. 7.3–7.4](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026); [Art. 36 Abs. 1 BV](/kommentar/bv/art-036/#d-kommunaler-mindestdienst-im-streikfall-per-direktive-bger-2c_332026)).
 
 ### Für Arbeitnehmer und Gewerkschaften {#fuer-arbeitnehmer}
 
 * **GAV-Normen wirken direkt:** Steht ein Arbeitsverhältnis unter einem GAV, verdrängen dessen Mindestlöhne, Überstundenregeln und Kündigungsfristen ungünstigere Klauseln im Einzelvertrag automatisch. Lohnnachforderungen verjähren nach Art. 128 Ziff. 3 OR nach fünf Jahren.
 * **Gleichbehandlungsklauseln nutzen:** Auch nicht organisierte Arbeitnehmer in tarifgebundenen Unternehmen können sich auf GAV-Bestimmungen berufen, wenn der GAV eine Gleichbehandlungsklausel als Vertrag zugunsten Dritter enthält ([BGE 139 III 60 E. 5.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-60_2013.html#consideration_5.1)).
 * **Streik nur unter Führung tariffähiger Verbände:** Ein Streik ohne Gewerkschaftsträgerschaft (*wilder Streik*) oder unter Missachtung bestehender Friedenspflichten ist rechtswidrig und rechtfertigt fristlose Kündigungen oder Schadenersatzansprüche ([BGE 125 III 277 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-277_1999-06-28.html#consideration_3.)).
+* **Behördliche Streikbeschränkungen im öffentlichen Dienst anfechten:** Gewerkschaften können einseitig per Direktive oder Allgemeinverfügung angeordnete Mindestdienste ohne formell-gesetzliche Grundlage im kollektiven Arbeitsrecht bis vor Bundesgericht anfechten; Art. 83 lit. g BGG greift hier nicht ([BGer 2C_33/2026 vom 17. November 2026 E. 1.2, 6.6–6.7, 7.2–7.4](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026); [Art. 28 Abs. 4 BV](/kommentar/bv/art-028/#c-erfordernis-der-formellen-gesetzlichen-grundlage-und-kommunale-mindestdienste-bger-2c_332026)).
 
 ---
 
@@ -245,6 +253,8 @@ Gleichzeitig steht die Sozialpartnerschaft vor strukturellen Herausforderungen:
 | [BGE 137 III 556](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-137-III-556_2011.html#consideration_3.) E. 3 | Durchsetzung durch Paritätische Kommissionen | Streitigkeiten über die Auslegung und Anwendung von allgemeinverbindlichen Gesamtarbeitsverträgen und Konventionalstrafen sind Zivilsachen. |
 | [BGE 146 II 335](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-146-II-335_2020.html#consideration_6.) E. 6 | Allgemeinverbindlicherklärung und AVEG | Das Prinzip der «offenen Türe» (Art. 2 Ziff. 6 AVEG) ist zwingende Voraussetzung für die Allgemeinverbindlicherklärung eines GAV. |
 | [BGE 143 I 403](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-143-I-403_2017.html#consideration_5.1) E. 5.1 | Kantonale Mindestlöhne vs. GAV | Sozialpolitisch motivierte kantonale Mindestlöhne verletzen weder die Koalitionsfreiheit noch den Bundestarifvorrang und gehen tieferen GAV-Löhnen vor. |
+| [BGE 144 I 306](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-144-I-306_2018.html#consideration_4.4.1) E. 4.4 | Streikverbot im öffentlichen Gesundheitswesen | Ein undifferenziertes Streikverbot für das gesamte Spital- und Pflegepersonal ist unverhältnismässig (Art. 28 Abs. 4 i.V.m. Art. 36 Abs. 3 BV), wenn Notfalldienste (*service minimal*) ausreichen. |
+| [BGer 2C_33/2026 vom 17.11.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026) E. 4.2, 7.2–7.4 | Mindestdienst im kommunalen öffentlichen Dienst | Erweiterung von BGE 144 I 306: Die einseitige Anordnung eines Mindestdienstes (*service minimal*) stellt einen schweren Grundrechtseingriff dar und erfordert nach Art. 28 Abs. 4 i.V.m. Art. 36 Abs. 1 BV zwingend ein formelles Gesetz; Direktive des Verwaltungsrats und Gemeindeautonomie (Art. 50 Abs. 1 BV) genügen nicht. |
 
 ---
 

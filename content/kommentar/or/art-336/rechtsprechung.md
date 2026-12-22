@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 336 OR"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-11-18
+lastmod: 2026-12-22
 description: "Übersicht der Entscheide zu Art. 336 OR — missbräuchliche Kündigung des Arbeitsvertrags: Leitentscheide des Bundesgerichts zu den benannten und ungeschriebenen Missbrauchstatbeständen, zu Motivkausalität, Beweismass und Einspracheobliegenheit sowie ausgewählte kantonale Entscheide."
 tags: ["OR", "Arbeitsvertrag", "Kündigung", "missbräuchliche Kündigung", "Arbeitsrecht", "Rechtsprechung"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 1C_168/2026 vom 24. November 2026 (Volltext über relevancy.bger.ch geprüft, da auf entscheidsuche.ch und opencaselaw noch nicht verfügbar): Probezeitkündigung im öffentlichen Personalrecht (Art. 12 Abs. 2 BPG) sowie Entflechtungsmassnahmen und Fürsorgepflicht bei Teamkonflikten."
   - date: 2026-11-18
     by: "Antigravity"
     model: "inherit"
@@ -269,6 +273,20 @@ Ausführliche Auswertung mit den Sachverhalten: → [Kommentar zu Art. 336 OR](.
 **KERNAUSSAGE:** Auch eine Kündigung während der Probezeit kann missbräuchlich sein; zu prüfen ist aber, ob sie mit Blick auf den Zweck der Probezeit zulässig erscheint. Orientiert sich die Kündigung an diesem Zweck, ist ein «willkürliches» Element kein Rechtsmissbrauch. Missbräuchlich ist die Kündigung dagegen, wenn sie im Widerspruch zu erwecktem Vertrauen steht und nicht auf Erkenntnissen aus der Probezeit beruht.
 
 **EINSCHLÄGIG FÜR:** Art. 335b und Art. 336 OR
+
+---
+
+### [BGer 1C_168/2026 vom 24. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026) — Probezeitkündigung im öffentlichen Personalrecht und Entflechtung bei Teamkonflikten
+
+**THEMA:** Probezeit / öffentliches Personalrecht / Fürsorgepflicht / Teamkonflikt / Persönlichkeitsverletzung
+
+**SACHVERHALT:** Eine per 1. Juni 2024 mit sechsmonatiger Probezeit als Gerichtsschreiberin (80 %) am Bundesverwaltungsgericht angestellte Juristin arbeitete je zu 40 % für ihren direkten Vorgesetzten Richter B. und für Richterin C. Nach zunächst guter Zwischenbeurteilung (29. August 2024) verweigerte C. eine Zusicherung für Homeoffice nach der Probezeit, und es kam im September 2024 zu Spannungen; am 10. September 2024 erhob die Gerichtsschreiberin bei der Abteilungsvizepräsidentin Schikane- bzw. Mobbingvorwürfe gegen C. Bereits ab dem 11. September 2024 wurde sie vorläufig von der Arbeit für C. entbunden; es folgten eine von der Vertrauensstelle moderierte Aussprache (26. September 2024) und am 17. Oktober 2024 ein formelles Konfliktmanagement-Gespräch mit definitiver alleiniger Zuteilung zu B. Nachdem sich die Spannungen auf B. und den Abteilungspräsidenten ausweiteten und B. das Vertrauen verlor, wurde die Gerichtsschreiberin ab dem 4. November 2024 freigestellt und am 27. November 2024 während der Probezeit mit siebentägiger Frist entlassen. Das Bundesstrafgericht (RV.2025.1 vom 16. Februar 2026) und das Bundesgericht wiesen ihre Beschwerde (Entschädigungsbegehren Fr. 120'714.74) ab.
+
+**KERNAUSSAGE:** Über Art. 6 Abs. 2 BPG strahlt Art. 336 OR sinngemäss auf die Probezeitkündigung nach Art. 12 Abs. 2 BPG i.V.m. Art. 30a BPV aus, gelangt jedoch mit Blick auf den Zweck der Probezeit einschränkend zur Anwendung (E. 4.1, 6.2). Für den erforderlichen sachlichen Grund gilt in der Probezeit ein herabgesetzter Massstab: Neben objektiv messbaren genügen auch objektivierte persönliche Gründe — eine auf konkreten sachverhaltlichen Feststellungen beruhende Prognose, dass sich kein konstruktives Arbeitsverhältnis entwickeln werde, reicht aus (E. 4.1 f., 5.4). Bei Teamkonflikten während der Probezeit muss sich der Arbeitgeber zwar um Schlichtung bemühen, doch ist ihm bei erkannten Schwierigkeiten in der Zusammenarbeit keine langfristige Bindung zuzumuten (E. 6.2). Werden auf Mobbingvorwürfe hin zeitnahe Entflechtungs- und Gesprächsmassnahmen ergriffen (sofortige Freistellung von der Zusammenarbeit mit der betreffenden Richterin ab dem Folgetag, moderierte Aussprache, formelles Konfliktmanagement), ist die Fürsorgepflicht erfüllt (E. 6.3–6.7). Weder die Erstellung eines nachträglichen Gedächtnisprotokolls noch eine im Kündigungsbeschluss nicht verankerte Aussage zum Arbeitszeugnis noch die Empfehlung einer Krankschreibung nach vorheriger eigener Krankmeldung begründen eine schwere Persönlichkeitsverletzung im Umfeld der Kündigung (E. 7.1–7.8).
+
+**EINSCHLÄGIG FÜR:** Art. 336 und Art. 328 OR, Art. 6 Abs. 2 und Art. 12 Abs. 2 BPG
+
+*Hinweis: Der Entscheid ist auf entscheidsuche.ch und opencaselaw noch nicht abrufbar; verlinkt ist daher das Original auf relevancy.bger.ch.*
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Art. 92 — Vor- und Zwischenentscheide über die Zuständigkeit und den Ausstand"
 weight: 92
 date: "2026-07-09"
-lastmod: 2026-10-15
+lastmod: 2026-12-22
 description: "Kommentar zu Art. 92 BGG – Anfechtbarkeit von Vor- und Zwischenentscheiden über Zuständigkeit und Ausstand"
 tags: ["BGG", "Vorentscheid", "Zwischenentscheid", "Zuständigkeit", "Ausstand", "Beschwerde"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 8C_426/2026 vom 2. Dezember 2026 (selbständig anfechtbarer [Teil-]Zwischenentscheid nach Art. 92 Abs. 1 BGG bei Rückweisung einer Nothilfesache an eine Gemeinde unter definitiver Bejahung ihrer Zuständigkeit, E. 1.2). entscheidsuche__search_by_case_number ergab für CH_BGer 0 Treffer (nur Vorinstanz GR_KG_999_SV1-2026-20_2026-05-22) und https://mcp.opencaselaw.ch/entscheid/bger_8C_426_2026 lieferte HTTP 404; Volltext direkt über relevancy.bger.ch (JumpCGI) abgerufen und Aussagen sowie Pinpoints gegen den Originaltext verifiziert."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -51,7 +55,7 @@ Voraussetzung ist, dass der Vor- oder Zwischenentscheid **selbständig eröffnet
 
 #### Rz. 5 Zuständigkeitsentscheide
 
-Der Begriff der Zuständigkeit umfasst sowohl die **sachliche** als auch die **örtliche** Zuständigkeit. Ein Entscheid, der die Frage der örtlichen Zuständigkeit **nicht endgültig** regelt, fällt hingegen nicht unter Art. 92 BGG. So hat das Bundesgericht entschieden, dass ein Entscheid während der Strafuntersuchung, der die Frage der örtlichen Zuständigkeit nicht endgültig klärt, nicht unter Art. 92 BGG fällt — in einem solchen Fall richtet sich die Anfechtbarkeit nach Art. 93 BGG ([BGE 133 IV 288](https://mcp.opencaselaw.ch/entscheid/bge_BGE_133_IV_288), E. 2.1–2.2).
+Der Begriff der Zuständigkeit umfasst sowohl die **sachliche** als auch die **örtliche** Zuständigkeit. Ein Entscheid, der die Frage der örtlichen Zuständigkeit **nicht endgültig** regelt, fällt hingegen nicht unter Art. 92 BGG. So hat das Bundesgericht entschieden, dass ein Entscheid während der Strafuntersuchung, der die Frage der örtlichen Zuständigkeit nicht endgültig klärt, nicht unter Art. 92 BGG fällt — in einem solchen Fall richtet sich die Anfechtbarkeit nach Art. 93 BGG ([BGE 133 IV 288](https://mcp.opencaselaw.ch/entscheid/bge_BGE_133_IV_288), E. 2.1–2.2). Bejaht hingegen ein kantonaler Rückweisungsentscheid die Zuständigkeit einer unteren Instanz oder Gemeinde definitiv, ist die Beschwerde nach Art. 92 Abs. 1 BGG zulässig (vgl. Rz. 12).
 
 #### Rz. 6 Ausstandsbegehren
 
@@ -86,6 +90,8 @@ Selbständig eröffnete Zwischenentscheide über die Zuständigkeit sind anfecht
 #### Rz. 12 Qualifikation von Rückweisungsentscheiden
 
 Rückweisungsentscheide des Berufungsgerichts sind als Vor- und Zwischenentscheide im Sinne von Art. 92 und 93 BGG zu qualifizieren, auch wenn dem erstinstanzlichen Gericht bloss ein vergleichsweise kleiner Entscheidungsspielraum verbleibt. Enthält der Rückweisungsentscheid eine Zuständigkeitsfrage, kann er unter Art. 92 BGG fallen ([BGE 144 III 253](https://mcp.opencaselaw.ch/entscheid/bge_BGE_144_III_253), E. 1.3–1.4). Die allgemeinen Grundsätze zur Erschöpfung des kantonalen Instanzenzugs (Art. 75 BGG) bleiben vorbehalten, ausnahmsweise kann ein obergerichtlicher Rückweisungsentscheid durch direkte Beschwerde gegen den nachfolgenden erstinstanzlichen Endentscheid angefochten werden, wenn ein erneutes kantonales Rechtsmittel von vornherein nutzlos wäre ([BGE 143 III 290](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_III_290), E. 1.1–1.7).
+
+Auch im öffentlichen Recht ist ein kantonaler Rückweisungsentscheid nach Art. 92 Abs. 1 BGG selbständig anfechtbar, wenn darin die Zuständigkeit einer Gemeinde definitiv bejaht wird: Weist das kantonale Gericht eine Nothilfesache zur Prüfung des Anspruchs an eine Gemeinde zurück und bejaht es dabei deren Zuständigkeit zur Ausrichtung von Nothilfe definitiv, schliesst der Entscheid das Verfahren nicht ab und ist als (Teil-)Zwischenentscheid im Sinne des BGG zu qualifizieren; die Beschwerde an das Bundesgericht ist gestützt auf Art. 92 Abs. 1 BGG zulässig ([BGer 8C_426/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_8C_426/2026) vom 2. Dezember 2026, E. 1.2; im konkreten Fall hiess das Bundesgericht die Beschwerde der Gemeinde wegen willkürlicher Nichtbeachtung von Art. 14 Abs. 1 lit. c UG/GR gut, wonach die Unterstützungspflicht für Personen ohne Aufenthaltsrecht dem Kanton obliegt, E. 4.2 f.).
 
 ### VI. Absatz 2: Ausschluss der späteren Anfechtung
 

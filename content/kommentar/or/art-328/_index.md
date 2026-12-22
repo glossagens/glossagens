@@ -2,10 +2,14 @@
 title: "Art. 328 OR — Fürsorgepflicht, Persönlichkeitsschutz und Gesundheitsschutz"
 weight: 328
 date: 2026-06-13
-lastmod: 2026-12-14
+lastmod: 2026-12-22
 description: "Praxiskommentar zu Art. 328 OR: Fürsorgepflicht des Arbeitgebers, Schutz der psychischen Integrität (Mobbing, Bossing, Schikane), sexuelle Belästigung und Retorsionsverbot, Konfliktdeeskalationspflicht, physischer und psychischer Gesundheitsschutz (Burnout, Passivrauchen, Arbeitsplatzanpassung), Überwachung am Arbeitsplatz, Beschäftigungsanspruch und schonende Freistellung sowie Genugtuung und Beweislast — mit der Kasuistik der Gerichte zu jeder Fallgruppe."
 tags: ["OR", "Arbeitsvertrag", "Fürsorgepflicht", "Persönlichkeitsschutz", "Gesundheitsschutz", "Mobbing", "Bossing", "sexuelle Belästigung", "Burnout", "Überwachung", "Freistellung", "Genugtuung", "Konfliktdeeskalation"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Entscheid BGer 1C_168/2026 vom 24. November 2026 (Fürsorgepflicht und Konfliktentschärfung während der Probezeit, Ausstrahlung ins BPG, zeitnahe Entflechtung der Konfliktbeteiligten) unter C.1 und C.3 eingearbeitet. Prüfablauf: entscheidsuche.ch via search_by_case_number abgefragt (total: 0) und mcp.opencaselaw.ch/entscheid/bger_1C_168_2026 geprüft (HTTP 404); vollständigen amtlichen Urteilstext von relevancy.bger.ch abgerufen, darauf verlinkt und alle Aussagen sowie Erwägungs-Pinpoints wörtlich gegen den Urteilstext geprüft."
   - date: 2026-12-14
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -160,6 +164,8 @@ In der Praxis greifen Arbeitgeber bei Konflikten zwischen Mitarbeitern oft zum s
 
 ([SG KG BZ.2007.67 vom 19. März 2008 E. 4a](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BZ-2007-67_2008-03-19.pdf); [BGer 4C.253/2001 E. 3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4C-253-2001_2001-12-18.html)). Von der Schlichtungspflicht ist der Arbeitgeber nur befreit, wenn ein krasses, einseitiges Verschulden einer Partei vorliegt.
 
+Während der Probezeit gelten bezüglich der zumutbaren Entschärfungsmassnahmen indessen andere Massstäbe als danach — was über Art. 6 Abs. 2 BPG sinngemäss auch für öffentlich-rechtliche Arbeitsverhältnisse des Bundes gilt: Der Arbeitgeber muss sich zwar auch während der Probezeit um die Schlichtung allfälliger Streitigkeiten bemühen, doch kann von ihm nicht erwartet werden, das Arbeitsverhältnis fortzusetzen und sich langfristig zu binden, wenn bereits während der Probezeit Schwierigkeiten bei der Zusammenarbeit mit dem übrigen Personal erkennbar werden ([BGer 1C_168/2026 vom 24. November 2026 E. 4.1, 6.2 und 6.7](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)).
+
 #### 2. Kasuistik-Gegenüberstellung: Deeskalation vs. Provokation
 
 | Kriterium | [SG KG BZ.2007.67](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BZ-2007-67_2008-03-19.pdf) — **Fürsorgepflicht verletzt** | [SG KG BZ.2008.13](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BZ-2008-13_2008-06-19.pdf) — **Fürsorgepflicht erfüllt** |
@@ -170,8 +176,15 @@ In der Praxis greifen Arbeitgeber bei Konflikten zwischen Mitarbeitern oft zum s
 | **Kündigung** | GF vertröstet Stv. auf späteres Gespräch und kündigt zwei Tage später ordentlich. | Nach erneuter Schlägerei entlässt Arbeitgeber beide Konfliktparteien ordentlich. |
 | **Ergebnis** | **Missbräuchliche Kündigung (Art. 336 OR):** Fürsorgepflicht verletzt, Fr. 12'000.- Entschädigung zugesprochen. | **Klage abgewiesen:** Arbeitgeber hat sofort verwarnt; Kläger provozierte Eskalation selbst. |
 
+#### 3. Konflikte in der Probezeit: Entflechtung im Fall der BVGer-Gerichtsschreiberin
+Eine auf Probe (sechs Monate) mit einem Pensum von 80 % am Bundesverwaltungsgericht angestellte Gerichtsschreiberin arbeitete zu je 40 % für ihren direkten Vorgesetzten (Richter B.) und für Richterin C. Nach dem Probezeitzwischengespräch vom 29. August 2024, an dem Richterin C. eine Zusicherung für künftig zwei Tage Homeoffice pro Woche nach der Probezeit ablehnte, eskalierte die Zusammenarbeit mit Richterin C.; die Gerichtsschreiberin meldete sich am 5. September 2024 krank und beklagte am 10. September 2024 im Gespräch mit der Abteilungsvizepräsidentin, von Richterin C. schikaniert bzw. gemobbt zu werden. Bereits ab dem 11. September 2024 wurde sie auf ihr Ersuchen bis zu ihrer provisorischen Freistellung (ab 4. November 2024) von der Arbeit für Richterin C. entbunden und bearbeitete zunächst im Homeoffice ausschliesslich Verfahren von Richter B.; zusätzlich fanden eine von der Vertrauensstelle moderierte Aussprache (26. September 2024) sowie auf ihr Ersuchen ein formelles Konfliktmanagement-Gespräch unter Leitung des Abteilungspräsidenten (17. Oktober 2024) statt, an dem die Entflechtung bestätigt wurde. Nachdem der Konflikt aufgrund des als unangemessen empfundenen verbalen Umgangs auch das Vertrauensverhältnis zu Richter B. zerstört hatte, löste die Verwaltungskommission das Arbeitsverhältnis am 27. November 2024 während der Probezeit ordentlich mit siebentägiger Frist auf.
+
+Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat ([BGer 1C_168/2026 vom 24. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)):
+- **Erfüllung der Fürsorgepflicht durch rasche Entflechtung:** Indem Richter B. bereits im Juli 2024 ein Gespräch mit Richterin C. angeboten hatte (was die Arbeitnehmerin ablehnte), die Abteilungsleitung die Vorwürfe ernst nahm, Gespräche unter Beizug der Vertrauensstelle und im formellen Konfliktmanagement durchführte und die Gerichtsschreiberin bereits am Folgetag nach ihrem erstmaligen Begehren (11. September 2024) dauerhaft von der Arbeit für Richterin C. entband, kam das Bundesverwaltungsgericht seiner Fürsorgepflicht bundesrechtskonform nach ([E. 6.3, 6.5 und 6.7](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)).
+- **Schranken während der Probezeit und Nebenrügen:** Solange während der Probezeit noch offensteht, ob das Arbeitsverhältnis weitergeführt wird, verletzt der Vorgesetzte seine Fürsorgepflicht nicht, wenn er ein künftiges Homeoffice-Pensum nach der Probezeit nicht unterstützt; ebenso wenig ist zu beanstanden, dass die betroffene Richterin im von der Arbeitnehmerin akzeptierten Gespräch bei der Vertrauensstelle ihre Sicht der Dinge darlegte und Kommunikationskritik äusserte ([E. 6.6](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)). Auch eine allfällige Empfehlung der Abteilungsvizepräsidentin zur (erneuten) Krankschreibung erschien angesichts der vorangegangenen Krankmeldung zum eigenen Schutz eher als Schutzmassnahme denn als schwere Persönlichkeitsverletzung ([E. 7.7](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)). Da das Vertrauensverhältnis schliesslich auch zum direkten Vorgesetzten zerbrach, durfte der Arbeitgeber gestützt auf die konkrete Prognose fehlender künftiger Zusammenarbeit während der Probezeit kündigen ([E. 4.2, 5.3 und 6.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)).
+
 #### Die Merksätze für die Praxis
-- **Für Arbeitgeber:** Kündigen Sie bei Teamkonflikten nie vorschnell der «schwierigeren» Partei. Dokumentieren Sie schriftlich: 1. Mitarbeitergespräche zur Konfliktbereinigung, 2. Verwarnungen beider Parteien, 3. Prüfen von Versetzungsmöglichkeiten. Erst wenn Schlichtung nachweislich fehlschlägt, ist die Trennung zulässig.
+- **Für Arbeitgeber:** Kündigen Sie bei Teamkonflikten nie vorschnell der «schwierigeren» Partei. Dokumentieren Sie schriftlich: 1. Mitarbeitergespräche zur Konfliktbereinigung, 2. Verwarnungen beider Parteien, 3. Prüfen von Versetzungsmöglichkeiten oder — etwa bei Vorgesetztenkonflikten — zeitnahe Entflechtung der Beteiligten ([BGer 1C_168/2026 E. 6.3–6.5](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)). Erst wenn Schlichtung nachweislich fehlschlägt, ist die Trennung zulässig; in der Probezeit gelten dabei herabgesetzte Massstäbe an eine langfristige Weiterführung ([E. 6.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)).
 - **Für Arbeitnehmer:** Wer die Vermittlung des Arbeitgebers sabotiert, tätlich provoziert oder Maximalforderungen stellt («Entweder er fliegt oder ich klage»), verliert den Fürsorgeschutz und riskiert die schadlose Entlassung.
 
 ---

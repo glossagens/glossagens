@@ -2,10 +2,14 @@
 title: "Art. 433 — Privatklägerschaft"
 weight: 433
 date: 2026-07-11
-lastmod: 2026-10-15
+lastmod: 2026-12-22
 description: "Kommentar zu Art. 433 StPO – Entschädigungsanspruch der Privatklägerschaft gegenüber der beschuldigten Person bei Obsiegen (lit. a) oder Kostenpflicht nach Art. 426 Abs. 2 StPO (lit. b)."
 tags: ["StPO", "Privatklägerschaft", "Entschädigung", "Parteientschädigung", "Verfahrenskosten", "Strafbefehl", "Zivilpunkt"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_930/2026 vom 24. November 2026 (E. 3.2 f.) zur sinngemässen Anwendung der Antrags-, Bezifferungs- und Belegpflicht nach Art. 433 Abs. 2 StPO über Art. 434 Abs. 1 Satz 2 StPO auf Entschädigungsbegehren nicht beschuldigter Drittpersonen im erstinstanzlichen Entsiegelungsverfahren in Rz. 10 eingearbeitet. entscheidsuche (search_by_case_number) ohne Treffer und opencaselaw 404; Volltext sowie Pinpoints E. 3.2–3.3 direkt gegen relevancy.bger.ch geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -50,13 +54,15 @@ revisions:
 
 **Rz. 9** Die Privatklägerschaft hat ihre Entschädigungsforderung bei der Strafbehörde zu beantragen, zu beziffern und zu belegen; kommt sie dieser Pflicht nicht nach, tritt die Strafbehörde auf den Antrag nicht ein (Abs. 2). Ein pauschales oder unbegründetes Entschädigungsbegehren ohne Nachweis des konkreten anwaltlichen Aufwands ist unzulässig ([BGer 6B_848/2025 vom 12. August 2026, E. 3](https://bger-update.ch/zusammenfassung/33596/)).
 
+**Rz. 10** Über die Verweisung in Art. 434 Abs. 1 Satz 2 StPO ist Art. 433 Abs. 2 StPO auf Entschädigungsbegehren nicht beschuldigter Drittpersonen sinngemäss anwendbar: Der Anspruch nach Art. 434 StPO (auch für Verfahrens- und Anwaltskosten zur Wahrung ihrer Rechte) wird nicht von Amtes wegen geprüft, sondern muss von der Drittperson bei der Strafbehörde beantragt, beziffert und belegt werden ([BGer 7B_930/2026 vom 24. November 2026 E. 3.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026)). Dies gilt auch im erstinstanzlichen Entsiegelungsverfahren vor dem Zwangsmassnahmengericht; hat die von Zwangsmassnahmen betroffene Drittperson in ihrer Stellungnahme zum Entsiegelungsgesuch ausdrücklich eine Entschädigung verlangt, darf das Zwangsmassnahmengericht diesen Anspruch nicht ohne nähere Prüfung der Voraussetzungen von Art. 434 StPO abschliessend verneinen, wobei es nach Art. 421 Abs. 2 und Art. 434 StPO zwar berechtigt, nicht aber verpflichtet ist, darüber einen abschliessenden Entscheid zu fällen ([BGer 7B_930/2026 vom 24. November 2026 E. 3.2 f.](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026)).
+
 ### IV. Praxisfragen
 
 #### 1. Abgrenzung zwischen Straf- und Zivilpunktaufwand
-**Rz. 10** Lässt sich der anwaltliche Aufwand der Privatklägerschaft nicht trennscharf zwischen Straf- und Zivilpunkt aufteilen, kann die Strafbehörde in pflichtgemässer Ausübung ihres Ermessens eine pauschale Entschädigung festsetzen ([BGer 6B_1046/2013 E. 2.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_1046_2013#e-2-4)).
+**Rz. 11** Lässt sich der anwaltliche Aufwand der Privatklägerschaft nicht trennscharf zwischen Straf- und Zivilpunkt aufteilen, kann die Strafbehörde in pflichtgemässer Ausübung ihres Ermessens eine pauschale Entschädigung festsetzen ([BGer 6B_1046/2013 E. 2.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_1046_2013#e-2-4)).
 
 #### 2. Geltendmachung im nachfolgenden Zivilprozess
-**Rz. 11** Soweit Zivilforderungen auf den Zivilweg verwiesen wurden, sind die darauf entfallenden Vorbereitungskosten und Anwaltshonorare im nachfolgenden Zivilprozess als Prozesskosten geltend zu machen ([BGer 6B_75/2014 E. 2.5.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_75_2014#e-2-5-4)).
+**Rz. 12** Soweit Zivilforderungen auf den Zivilweg verwiesen wurden, sind die darauf entfallenden Vorbereitungskosten und Anwaltshonorare im nachfolgenden Zivilprozess als Prozesskosten geltend zu machen ([BGer 6B_75/2014 E. 2.5.4](https://mcp.opencaselaw.ch/entscheid/bger_6B_75_2014#e-2-5-4)).
 
 ## Querverweise
 

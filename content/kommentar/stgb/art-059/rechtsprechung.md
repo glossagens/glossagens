@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 59 StGB"
 weight: 99
 date: 2026-09-05
-lastmod: 2026-11-26
-description: "Übersicht der Rechtsprechung zu Art. 59 StGB — Anordnungsvoraussetzungen, Erfolgsprognose, Vollzugsregime, Dauer und Verlängerung, Aufhebung wegen Aussichtslosigkeit, Umwandlung in Verwahrung (BGer 7B_1244/2025) sowie Sicherungshaft und Überhaft (BGer 7B_1432/2026)."
-tags: ["Rechtsprechung", "StGB", "Stationäre Massnahme", "Therapeutische Massnahme", "Massnahmenvollzug", "Verwahrung", "Allgemeiner Teil", "Sicherheitshaft"]
+lastmod: 2026-12-22
+description: "Übersicht der Rechtsprechung zu Art. 59 StGB — Anordnungsvoraussetzungen, Erfolgsprognose, Vollzugsregime, Dauer und Verlängerung, Aufhebung wegen Aussichtslosigkeit, Umwandlung in Verwahrung (BGer 7B_1244/2025), Sicherungshaft und Überhaft (BGer 7B_1432/2026) sowie Überprüfungsverfahren nach Art. 62d StGB, Kausalzusammenhang beim Massnahmenwechsel und Verletzung von Art. 5 Ziff. 4 EMRK (BGer 7B_971/2025, 7B_1151/2025)."
+tags: ["Rechtsprechung", "StGB", "Stationäre Massnahme", "Therapeutische Massnahme", "Massnahmenvollzug", "Verwahrung", "Allgemeiner Teil", "Sicherheitshaft", "EMRK"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_971/2025, 7B_1151/2025 vom 20.10.2026 (publiziert 22.12.2026): Überprüfung der Fortführung bzw. Aufhebung einer stationären Massnahme (Art. 59 / Art. 62d StGB), Kausalzusammenhang beim Massnahmenwechsel von Verwahrung zu Art. 59 StGB (Art. 5 Ziff. 1 lit. a EMRK), Übergangsunterbringung im Regionalgefängnis (Art. 5 Ziff. 1 lit. e EMRK) sowie Verletzung von Art. 5 Ziff. 4 EMRK bei gut neunmonatiger Verfahrensdauer und Kritik am zweistufigen verwaltungsinternen Verfahren im Kanton Bern. Volltext geprüft auf relevancy.bger.ch (entscheidsuche und opencaselaw noch ohne Indexierung)."
   - date: 2026-11-26
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -128,6 +132,19 @@ revisions:
 - **Thema**: Tragweite der einzelrichterlichen Zuständigkeit für Massnahmeverfahren.
 - **Kernaussage**: Die Zuständigkeit des Einzelrichters erfasst nicht die Überprüfung der Aufhebung einer stationären therapeutischen Massnahme wegen Aussichtslosigkeit; diese ist von der dreigliedrigen Strafkammer zu beurteilen.
 - **Einschlägig für**: Art. 59 Abs. 3, Art. 62c Abs. 1 lit. a StGB, Art. 19 Abs. 2 lit. b StPO.
+
+---
+
+### [BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.10.2026_7B_971/2025) E. 2.4, 3.3, 4.6 — Überprüfung der Fortführung bzw. Aufhebung einer stationären Massnahme; Kausalzusammenhang nach Massnahmenwechsel; Verletzung von Art. 5 Ziff. 4 EMRK bei überlanger Verfahrensdauer im zweistufigen bernischen Verwaltungsverfahren
+
+- **Thema**: Fortführung und Aufhebung einer nach vorgängiger Verwahrung angeordneten stationären therapeutischen Massnahme nach Art. 59 StGB (Überprüfungsverfahren nach Art. 62d StGB); Kausalzusammenhang (Art. 5 Ziff. 1 lit. a EMRK); Aktualität des Gutachtens und vorübergehende Unterbringung im Regionalgefängnis (Art. 5 Ziff. 1 lit. e EMRK); gerichtliche Überprüfung innert kurzer Frist (Art. 5 Ziff. 4 EMRK) beim zweistufigen verwaltungsinternen Verfahren im Kanton Bern.
+- **Sachverhalt**: A., im Jahr 2000 zu 24 Monaten Gefängnis unter Aufschub zugunsten einer stationären Massnahme verurteilt und ab 2002 verwahrt, wurde am 23. Juni 2023 durch das Regionalgericht Bern-Mittelland unter Aufhebung der Verwahrung in eine stationäre therapeutische Massnahme nach Art. 59 StGB versetzt. Nach einem Emotionsausbruch mit Sachbeschädigung während einer Psychotherapiesitzung am 5. November 2024 sowie einem abgebrochenen Explorationsgespräch wurde er ab November 2024 für etwas mehr als zehn Monate in das Regionalgefängnis Burgdorf verlegt. Am 17. Dezember 2024 beantragte er die Aufhebung der Massnahme und Entlassung. Die Bewährungs- und Vollzugsdienste (BVD) verweigerten am 31. Dezember 2024 im Rahmen der jährlichen Prüfung nach Art. 62d StGB die bedingte Entlassung; die Sicherheitsdirektion des Kantons Bern wies die Beschwerde am 3. April 2025 ab. Während das Beschwerdeverfahren vor dem Obergericht des Kantons Bern lief, hoben die BVD die Massnahme am 19. September 2025 wegen Aussichtslosigkeit (Art. 62c Abs. 1 lit. a StGB) auf (rechtskräftig geworden am 22. Oktober 2025). Am 22. September 2025 wies das Obergericht die Beschwerde im Wesentlichen ab. Das Bundesgericht vereinigte die Rechtsverzögerungsbeschwerde (7B_971/2025) und die Beschwerde gegen den obergerichtlichen Beschluss (7B_1151/2025), trat auf letztere wegen geltend gemachter EMRK-Verletzungen (*grief défendable*) ein, wies die Rügen zu Art. 3, Art. 5 Ziff. 1 lit. a und e, Art. 6 Ziff. 1 sowie Art. 7 EMRK ab und stellte im Dispositiv eine Verletzung von Art. 5 Ziff. 4 EMRK fest.
+- **Kernaussage**:
+  1. *Kausalzusammenhang beim Massnahmenwechsel (E. 2.4.1, 2.4.4)*: Wird eine bestehende Verwahrung durch eine mildere stationäre Massnahme nach Art. 59 StGB ersetzt, bleibt der für Art. 5 Ziff. 1 lit. a EMRK erforderliche Kausalzusammenhang zur ursprünglichen Verurteilung gewahrt, da beide Massnahmen der Gefahrenabwehr dienen. Weder ein erheblicher Zeitablauf noch später auftretende Zweifel an der Therapierbarkeit mit anschliessender Aufhebung nach Art. 62c Abs. 1 lit. a StGB beseitigen diesen Kausalzusammenhang rückwirkend; auch Art. 7 EMRK ist nicht verletzt.
+  2. *Gutachtenaktualität und Übergangsunterbringung im Regionalgefängnis (E. 2.4.2 f.)*: Ein knapp vier Jahre altes Gutachten reicht zusammen mit aktuellen Therapie- und Vollzugsberichten aus, wenn die fehlende Neubegutachtung teilweise auf fehlende Kooperationsbereitschaft des Betroffenen zurückgeht. Eine etwas mehr als zehnmonatige Unterbringung in einem Regionalgefängnis verletzt Art. 5 Ziff. 1 lit. e EMRK (und Art. 3 EMRK) nicht, wenn sie nicht auf Kapazitätsengpässen beruht, sondern durch im Verhalten des Betroffenen liegende Platzierungsschwierigkeiten und seinen eigenen Wunsch veranlasst war (Abgrenzung zu BGE 148 I 116).
+  3. *Kognition und Anhörung (E. 3.3.1 f.)*: Art. 5 Ziff. 4 EMRK ist *lex specialis* zu Art. 6 Ziff. 1 EMRK; die volle Kognition des Obergerichts als letzte kantonale Gerichtsinstanz genügt Art. 6 Ziff. 1 EMRK. Wurde der Betroffene im Verfahren nach Art. 62d StGB durch die Vollzugsbehörde persönlich angehört, besteht ohne Antrag kein Anspruch auf eine nochmalige gerichtliche Verhandlung.
+  4. *Verletzung von Art. 5 Ziff. 4 EMRK und Kritik am zweistufigen verwaltungsinternen Verfahren (E. 4.6.1–4.6.3)*: Eine Verfahrensdauer von **gut neun Monaten** vom Entlassungsgesuch (17. Dezember 2024) bis zum ersten gerichtlichen Entscheid (22. September 2025) ist nicht mehr «innert kurzer Frist» (*à bref délai*), auch wenn kein einzelner Abschnitt krasse Untätigkeit aufwies und kein neues Gutachten einzuholen war. Die überlange Gesamtdauer liegt wesentlich im **zweistufigen verwaltungsinternen Verfahren im Kanton Bern** (BVD → Sicherheitsdirektion → Obergericht) begründet, welches eine übermässige Verzögerung bis zur richterlichen Kontrolle nicht zu rechtfertigen vermag (E. 4.6.2).
+- **Einschlägig für**: Art. 59 Abs. 1–3, Art. 62c Abs. 1 lit. a, Art. 62d Abs. 1 StGB, Art. 5 Ziff. 1 lit. a und e, Art. 5 Ziff. 4, Art. 6 Ziff. 1 EMRK.
 
 ---
 

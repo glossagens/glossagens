@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 27 BV"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-02
+lastmod: 2026-12-22
 description: "Übersicht der Leitentscheide und weiteren Entscheide zu Art. 27 BV — Wirtschaftsfreiheit, staatliche Wirtschaftstätigkeit, Gleichbehandlung der Gewerbegenossen, Monopole und Konzessionen."
 tags: ["Rechtsprechung", "BV", "Wirtschaftsfreiheit", "Wettbewerbsneutralität", "Konzession", "Gewerbegenossen"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_117/2025 vom 1. Oktober 2026 (Fünferbesetzung; definitiver Prüfungsausschluss nach dreimaligem Nichtbestehen der eidgenössischen Prüfung in Humanmedizin). entscheidsuche.ch ohne Treffer, opencaselaw HTTP 404; Volltext direkt von relevancy.bger.ch abgerufen, verlinkt und Sachverhalt sowie Kernaussagen gegen den wörtlichen Entscheidtext geprüft (BGE 116 Ib 410 via entscheidsuche.ch geprüft)."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -177,3 +181,15 @@ Die nachfolgende Übersicht dokumentiert die massgebende Rechtsprechung des Schw
   2. Es ist zweifelhaft, ob die Anstellungspflicht bei einer anerkannten Vereinigung überhaupt einen Eingriff in Art. 27 BV bildet, da sie primär der Aufsicht und Begleitung dient, durch eine anerkannte Ausbildung vermieden werden kann und nach dem kantonalen Sachverhalt weder besondere Kosten noch Ausschlussrisiken ersichtlich sind ([E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026#e-3-5)).
   3. Selbst bei Annahme eines Eingriffs ist die Regelung durch das überwiegende öffentliche Interesse des Kindesschutzes und der Sicherstellung eines bedarfsgerechten, zugänglichen Betreuungsnetzes gerechtfertigt sowie verhältnismässig (Art. 36 BV); mangels Rüge durfte eine mögliche Verletzung der negativen Vereinigungsfreiheit (Art. 23 BV) nicht von Amtes wegen geprüft werden, und als Abwehrrecht verleiht Art. 27 BV ausserhalb des gesteigerten Gemeingebrauchs keinen Anspruch auf positive staatliche Leistungen ([E. 3.2.3](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026#e-3-2-3), [E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_6B_478_2026#e-3-5)).
 - **Bedeutung**: Klärt die Schranken kantonaler Aufsichts- und Organisationspflichten in der Kinderbetreuung unter Art. 27 BV und grenzt diese gegen die (eigenständig zu rügende) negative Vereinigungsfreiheit nach Art. 23 BV ab.
+
+---
+
+#### [BGer 2C_117/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025) (1. Oktober 2026) — Definitiver Ausschluss von der eidgenössischen Prüfung in Humanmedizin nach drei Fehlversuchen
+
+- **Sachverhalt**: A.________ verfügte über einen Bachelor und Master in Humanmedizin und hatte den praktischen Teil der eidgenössischen Prüfung bestanden, scheiterte jedoch in den Jahren 2021, 2022 und 2023 dreimal am theoretischen Teil. Die Prüfungskommission Humanmedizin (BAG) teilte ihm am 27. September 2023 das Nichtbestehen sowie den endgültigen Ausschluss von jeder weiteren eidgenössischen Prüfung in Humanmedizin mit. Das Bundesverwaltungsgericht wies seine Beschwerde am 14. Januar 2025 ab; das Bundesgericht wies die Beschwerde in öffentlich-rechtlichen Angelegenheiten in Fünferbesetzung ab, soweit es darauf eintrat.
+- **Kernaussage (E. 1.3.3, 4.2, 4.3, 4.5–4.7, 5)**:
+  1. Während Beschwerden gegen die Prüfungsbewertung unter Art. 83 lit. t BGG fallen, betrifft der endgültige Ausschluss von weiteren Prüfungsversuchen eine organisatorische Zulassungsfrage und ist mit Beschwerde in öffentlich-rechtlichen Angelegenheiten anfechtbar ([E. 1.3.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)).
+  2. Gegenüber Art. 27 BV tritt Art. 10 Abs. 2 BV zurück ([E. 4.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)). Die Wirtschaftsfreiheit verleiht keinen Anspruch darauf, eine bewilligungspflichtige Erwerbstätigkeit unabhängig von individuellen Fähigkeiten auszuüben, ebenso wenig auf freien Hochschulzugang oder unbeschränkte Prüfungswiederholungen; ob der definitive Prüfungsausschluss Art. 27 BV tangiert, liess das Bundesgericht offen ([E. 4.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)).
+  3. Art. 19 Prüfungsverordnung MedBG (Ausschluss nach dreimaligem Nichtbestehen) stützt sich rechtsgenüglich auf die weite Delegationsnorm von Art. 13 lit. b MedBG, konkretisiert als Vollzugsbestimmung das gesetzliche Prüfungsobligatorium (Art. 14 Abs. 2 lit. a MedBG) und bildet eine genügende gesetzliche Grundlage nach Art. 36 Abs. 1 BV (Bestätigung der Praxis seit [BGE 116 Ib 410](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-116-IB-410_1990-12-14.html); [E. 4.5.4–4.5.8](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)).
+  4. Der Ausschluss dient dem vorrangigen öffentlichen Interesse des Gesundheits- und Patientenschutzes, das weder durch bestandene Universitätsprüfungen noch durch hohe Ausbildungskosten oder einen Ärztemangel aufgewogen wird ([E. 4.6](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)); angesichts von drei Versuchen im Jahresrhythmus und der Möglichkeit, mit dem Medizinstudium andere Berufe im Gesundheitsbereich auszuüben, ist er verhältnismässig und zumutbar ([E. 4.7.2–4.7.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)), sodass mangels eidgenössischem Diplom auch kein Anspruch auf eine Berufsausübungsbewilligung nach Art. 36 Abs. 1 lit. a MedBG besteht ([E. 5](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)).
+- **Bedeutung**: Bestätigt die Rechtsprechung seit [BGE 116 Ib 410](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-116-IB-410_1990-12-14.html) auch unter dem MedBG und der Prüfungsverordnung MedBG und präzisiert die Anforderungen an gesetzliche Grundlage, öffentliches Interesse und Verhältnismässigkeit bei endgültigen Berufsprüfungsausschlüssen.

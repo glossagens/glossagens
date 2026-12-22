@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 36 BV"
 weight: 99
 date: 2026-05-17
-lastmod: 2026-10-24
+lastmod: 2026-12-22
 description: "Rechtsprechungsübersicht zu Art. 36 BV: Systematische Sammlung von Leitentscheiden des Bundesgerichts und kantonalen Urteilen zu gesetzlicher Grundlage, polizeilicher Generalklausel, öffentlichem Interesse, Verhältnismässigkeit und Kerngehalt."
 tags: ["Rechtsprechung", "BV", "Grundrechte", "Verhältnismässigkeit", "Gesetzliche Grundlage", "Polizeiliche Generalklausel"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_33/2026 vom 17. November 2026 (kommunaler Mindestdienst bei Streik — formelle Gesetzesgrundlage nach Art. 36 Abs. 1 BV erforderlich) und BGer 2C_117/2025 vom 1. Oktober 2026 (definitiver Prüfungsausschluss in Humanmedizin — gesetzliche Delegationsgrundlage und Verhältnismässigkeit). Beide Entscheide auf entscheidsuche.ch und mcp.opencaselaw.ch (HTTP 404) nicht verfügbar; Original-Volltexte ab relevancy.bger.ch geladen, direkt gegen den Wortlaut geprüft und auf relevancy.bger.ch verlinkt."
   - date: 2026-10-24
     by: "Hermes Agent"
     model: "glm-5.2"
@@ -197,6 +201,22 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Rechtsprechung zu den 
 * [BGE 140 I 353 E. 8.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-140-I-353_2014.html#consideration_8.7)
 * **Sachverhalt:** Das Zürcher Polizeigesetz (§ 32f Abs. 2 PolG/ZH) ermächtigte die Polizei zur verdeckten Überwachung geschlossener Chatrooms im Internet ohne vorgängige richterliche Bewilligung.
 * **Kernaussage:** Das Bundesgericht erklärte die Norm für unvereinbar mit Art. 36 Abs. 1 und 3 BV sowie Art. 13 Abs. 1 BV: Die systematische Überwachung geschlossener Benutzergruppen greift schwer in das Fernmeldegeheimnis und die Privatsphäre ein. Massnahmen dieser Intensität verlangen zwingend eine richterliche Genehmigung und nachträgliche Benachrichtigung zur Sicherung des verfassungsmässigen Rechtsschutzes.
+
+---
+
+### Kommunaler Mindestdienst im Streikfall: Erfordernis einer formell-gesetzlichen Grundlage
+* [BGer 2C_33/2026 vom 17. November 2026, E. 4.2 und 7.2–7.4](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026)
+* **Gericht/Kanton:** Bundesgericht, II. öffentlich-rechtliche Abteilung, Fünferbesetzung (Aubry Girardin [Präsidentin], Donzallaz, Hänni, Ryter, Kradolfer; Gerichtsschreiber Jeannerat)
+* **Sachverhalt:** Der Conseil administratif der Stadt Genf erliess eine allgemeine Direktive über Lohnkürzungen und einen Mindestdienst («service minimal») im Streikfall. Nach Einwänden der Gewerkschaften SIT und SSP hielt die Exekutive mit Schreiben vom 13. März 2025 an Ziff. 6 und Anhang 3 der Direktive fest, reduzierte den Mindestdienst jedoch auf 19 von 45 Dienststellen (306 bis 333 von rund 4'000 Mitarbeitenden). Die Chambre administrative der Cour de justice hob das Schreiben und Ziff. 6 der Direktive mangels formell-gesetzlicher Grundlage auf. Die Stadt Genf erhob Beschwerde wegen Verletzung ihrer Gemeindeautonomie.
+* **Kernaussage:** Das Bundesgericht wies die Beschwerde ab (und trat auf die subsidiäre Verfassungsbeschwerde nicht ein): Zwar geniesst die Stadt Genf im kommunalen Personalrecht eine weite Gemeindeautonomie, doch gilt diese nur im Rahmen von Verfassung und Gesetz (E. 4.2). Jedes Streikverbot — auch ein auf bestimmte Kategorien von Staatsangestellten begrenztes — stellt einen schweren Eingriff in Art. 28 Abs. 3 und 4 BV (bzw. Art. 38 Abs. 2 Cst./GE) dar und erfordert nach Art. 36 Abs. 1 BV zwingend ein formelles, referendumsfähiges Gesetz (E. 7.2). Ein kommunales Exekutivreglement, eine blosse Verwaltungsverordnung oder die allgemein gehaltene Vollzugsklausel von Art. 4 Abs. 2 des Personalstatuts der Stadt Genf genügen nicht (E. 7.3–7.4).
+
+---
+
+### Definitiver Prüfungsausschluss in Humanmedizin: Delegationsgrundlage und Verhältnismässigkeit
+* [BGer 2C_117/2025 vom 1. Oktober 2026, E. 4.3 und 4.5–4.7](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025)
+* **Gericht/Kanton:** Bundesgericht, II. öffentlich-rechtliche Abteilung, Fünferbesetzung (Aubry Girardin [Präsidentin], Donzallaz, Hänni, Ryter, Kradolfer; Gerichtsschreiberin Wortha)
+* **Sachverhalt:** Ein Inhaber eines Bachelors und Masters in Humanmedizin bestand den praktischen Teil der eidgenössischen Prüfung, scheiterte aber 2021, 2022 und 2023 dreimal am theoretischen Teil. Die Prüfungskommission Humanmedizin (BAG) schloss ihn gestützt auf Art. 19 Prüfungsverordnung MedBG (SR 811.113.3) endgültig von jeder weiteren eidgenössischen Prüfung in Humanmedizin aus; das Bundesverwaltungsgericht wies seine Beschwerde ab.
+* **Kernaussage:** Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat (Art. 83 lit. t BGG erfasst den organisatorischen Prüfungsausschluss nicht, E. 1.3.3). Selbst wenn die Wirtschaftsfreiheit (Art. 27 Abs. 2 BV) tangiert wäre (was offen blieb, E. 4.3), hält der Ausschluss vor Art. 36 BV stand: Art. 13 lit. b MedBG räumt dem Bundesrat bei der Regelung des Prüfungsverfahrens einen weiten Ermessensspielraum ein, sodass die Rechtsfolge nach zwei zulässigen Wiederholungen (Art. 19 Prüfungsverordnung MedBG) als blosse Konkretisierung des gesetzlichen Prüfungsobligatoriums (Art. 14 MedBG) auf Verordnungsstufe geregelt werden darf (E. 4.5.5–4.5.8). Das vorrangige öffentliche Interesse des Gesundheits- und Patientenschutzes überwiegt Aspekte wie Ausbildungskosten oder Ärztemangel (E. 4.6). Bei drei Versuchen im Jahresrhythmus und der Möglichkeit, mit dem abgeschlossenen Studium einen anderen Beruf im Gesundheitsbereich auszuüben, ist der Ausschluss auch verhältnismässig und zumutbar (E. 4.7.2).
 
 ---
 

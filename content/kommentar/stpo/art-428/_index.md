@@ -2,10 +2,14 @@
 title: "Art. 428 StPO — Kostentragung im Rechtsmittelverfahren"
 weight: 428
 date: 2026-06-20
-lastmod: 2026-10-23
+lastmod: 2026-12-22
 description: "Praxiskommentar zu Art. 428 StPO: Kostentragung nach Obsiegen und Unterliegen (Abs. 1), Ausnahmen bei nachträglicher Tatbestandsverwirklichung (Abs. 2 lit. a) und unwesentlicher Abänderung (Abs. 2 lit. b), Neuregelung der erstinstanzlichen Kosten (Abs. 3), Kostenfolge bei Rückweisung (Abs. 4) und Revision (Abs. 5) — mit Kasuistik, Schwellenwerten und Praxishinweisen."
 tags: ["StPO", "Kosten", "Rechtsmittelverfahren", "Obsiegen", "Unterliegen", "Berufung", "Beschwerde", "Rückweisung", "Revision", "Reformatio in peius", "Parteientschädigung", "Kausalität", "Noven"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Abgrenzung von Art. 428 StPO zum erstinstanzlichen Entsiegelungsverfahren vor dem Zwangsmassnahmengericht ergänzt anhand BGer 7B_930/2026 vom 24. November 2026 (E. 3.1–3.3), BGE 152 IV 281 (E. 6) und BGE 138 IV 225 (E. 8.2), inkl. Abgrenzung zur Entschädigung nicht beschuldigter Dritter nach Art. 434 StPO sowie Praxishinweis. BGE 138 IV 225 und BGE 152 IV 281 via entscheidsuche-Volltext, BGer 7B_930/2026 via JumpCGI-Volltext (bger.ch) verifiziert."
   - date: 2026-10-23
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -37,7 +41,7 @@ revisions:
 
 ## Überblick und Bedeutung
 
-Art. 428 StPO bildet die verfahrensrechtliche Grundnorm für die Kostenverlegung in sämtlichen Rechtsmittelverfahren der Schweizerischen Strafprozessordnung (Berufung nach Art. 398 ff. StPO, Beschwerde nach Art. 393 ff. StPO sowie Revision nach Art. 410 ff. StPO). Die Vorschrift ergänzt die erstinstanzliche Kostenregelung der Art. 426 f. StPO, knüpft die Kostenpflicht im Rechtsmittelstadium jedoch an eine grundlegend andere Dogmatik: Während im erstinstanzlichen Erkenntnisverfahren das materielle Sanktions- bzw. Verursacherprinzip dominiert (Art. 426 Abs. 1 und 2 StPO), gilt für das Rechtsmittelverfahren das strikte prozessuale **Erfolgs- und Unterliegerprinzip** ([BGE 138 IV 248 E. 5.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-138-IV-248_2012.html#consideration_5.1)).
+Art. 428 StPO bildet die verfahrensrechtliche Grundnorm für die Kostenverlegung in sämtlichen Rechtsmittelverfahren der Schweizerischen Strafprozessordnung (Berufung nach Art. 398 ff. StPO, Beschwerde nach Art. 393 ff. StPO sowie Revision nach Art. 410 ff. StPO); auf erstinstanzliche Zwischen- und Zwangsmassnahmenverfahren — namentlich das selbstständige Entsiegelungsverfahren vor dem Zwangsmassnahmengericht — findet sie keine Anwendung ([BGE 138 IV 225 E. 8.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-138-IV-225_2012.html#consideration_8.2); [BGE 152 IV 281 E. 6.5](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-281_2026.html#consideration_6.5); [BGer 7B_930/2026 E. 3.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026)). Die Vorschrift ergänzt die erstinstanzliche Kostenregelung der Art. 426 f. StPO, knüpft die Kostenpflicht im Rechtsmittelstadium jedoch an eine grundlegend andere Dogmatik: Während im erstinstanzlichen Erkenntnisverfahren das materielle Sanktions- bzw. Verursacherprinzip dominiert (Art. 426 Abs. 1 und 2 StPO), gilt für das Rechtsmittelverfahren das strikte prozessuale **Erfolgs- und Unterliegerprinzip** ([BGE 138 IV 248 E. 5.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-138-IV-248_2012.html#consideration_5.1)).
 
 Die Bestimmung verfolgt den Zweck, das Kostenrisiko an den tatsächlichen Prozesserfolg der Parteien vor der oberen Instanz zu binden und mutwillige oder aussichtslose Rechtsmitteleingaben mit Kostenfolgen zu belegen. Zugleich korrigiert Abs. 2 das Unterliegerprinzip nach dem Verursacherprinzip, indem einer formell ganz oder teilweise obsiegenden Partei die Kosten gleichwohl auferlegt werden können, wenn ihr Obsiegen erst durch ein nachträgliches prozessuales Verhalten ermöglicht wurde (lit. a) oder die erstinstanzliche Entscheidung im Ergebnis nur marginal modifiziert wird (lit. b). Über den reformatorischen Sachentscheid nach Abs. 3 und den kassatorischen Rückweisungsentscheid nach Abs. 4 koordiniert die Norm zudem das Kostenverhältnis zwischen Vorinstanz und Rechtsmittelinstanz.
 
@@ -56,6 +60,7 @@ Die Kostenverlegung nach Art. 428 StPO gliedert sich in ein stufiges Prüfungssc
 | **VII. Abs. 4** | Kassation und Rückweisung | Kosten des Rechtsmittelverfahrens zu Lasten der Staatskasse; Kostenspaltung bei Teilkassation | [BGer 6B_1496/2020 E. 5.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1496-2020_2021-12-16.html); [LU KG 2N 13 80 E. 9](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_001_2N-13-80_2014-01-14.html) |
 | **VIII. Abs. 5** | Revisionsfolge | Kostenregelung des Erstverfahrens durch die nachfolgend zuständige Strafbehörde nach Ermessen | [BGer 6B_482/2018 E. 5.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-482-2018_2019-01-24.html); [BE OGer SK 22171 Ziff. 11–13](https://entscheidsuche.ch/docs/XX_Upload/BE_UPL_001_SK-22171_2022-06-20.pdf) |
 | **IX. Akzessorietät** | Verhältnis zu Entschädigungs- und Genugtuungsfolgen | Präjudizwirkung des Kostenentscheids (Art. 436 Abs. 1 i.V.m. Art. 429 ff. StPO); Haftung der Privatklägerschaft bei Offizial- vs. Antragsdelikten | [BGE 147 IV 47 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-147-IV-47_2021.html#consideration_4.1); [BGE 137 IV 352 E. 2.4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-137-IV-352_2011.html#consideration_2.4.2) |
+| **X. Abgrenzung** | Anwendungsbereich: Kein Rechtsmittelverfahren (Entsiegelungsverfahren) | Selbstständiges erstinstanzliches Zwangsmassnahmenverfahren; allgemeine Regeln (Art. 416–436 StPO), Entschädigung Dritter nach Art. 434 StPO | [BGE 138 IV 225 E. 8.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-138-IV-225_2012.html#consideration_8.2); [BGE 152 IV 281 E. 6.4–6.6](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-281_2026.html#consideration_6.4); [BGer 7B_930/2026 E. 3.1–3.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026) |
 
 ---
 
@@ -212,6 +217,19 @@ Die Entschädigungsfrage im Rechtsmittelverfahren folgt nach Art. 436 Abs. 1 StP
 
 ---
 
+### J. Abgrenzung: Keine Anwendung im erstinstanzlichen Entsiegelungsverfahren
+
+Art. 428 StPO erfasst ausschliesslich Rechtsmittelverfahren nach dem 9. Titel der StPO (Beschwerde, Berufung und Revision). Auf erstinstanzliche Zwischen- und Zwangsmassnahmenverfahren — insbesondere auf das **Entsiegelungsverfahren vor dem Zwangsmassnahmengericht** nach Art. 248 f. StPO — gelangt Art. 428 StPO nicht zur Anwendung ([BGE 138 IV 225 E. 8.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-138-IV-225_2012.html#consideration_8.2)). Eine in der Lehre teilweise vertretene analoge Anwendung von Art. 428 StPO auf das Siegelungs- und Entsiegelungsverfahren (so etwa Domeisen, BSK StPO, 3. Aufl. 2023, Art. 428 N 30) hat das Bundesgericht ausdrücklich verworfen: Das Entsiegelungsverfahren bildet ein selbstständiges erstinstanzliches Zwangsmassnahmenverfahren, für das mangels spezifischer Kosten- und Entschädigungsregeln (auch nach der per 1. Januar 2024 in Kraft getretenen StPO-Revision) die allgemeinen Bestimmungen von Art. 416–436 StPO massgebend sind ([BGE 152 IV 281 E. 6.4–6.5](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-281_2026.html#consideration_6.4); [BGer 7B_930/2026 vom 24. November 2026 E. 3.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026)).
+
+Aus dieser Abgrenzung ergeben sich je nach betroffener Person unterschiedliche Kosten- und Entschädigungsfolgen:
+1. **Beschuldigte Person**: Ihr können im erstinstanzlichen Entsiegelungsverfahren keine Verfahrenskosten gestützt auf Art. 428 StPO auferlegt werden; eine Kostenauflage kommt erst nach Abschluss der Strafuntersuchung nach Massgabe von Art. 426 StPO in Betracht. Bis dahin trägt der Kanton die Kosten vorläufig nach Art. 423 Abs. 1 StPO ([BGE 138 IV 225 E. 8.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-138-IV-225_2012.html#consideration_8.2)).
+2. **Nicht beschuldigte Drittperson (Kosten)**: Vorbehaltlich fehlerhafter Verfahrenshandlungen oder eines Rückgriffs (Art. 417 und Art. 420 StPO) fehlt es in den Art. 416–436 StPO an einer gesetzlichen Grundlage, um einer von Zwangsmassnahmen betroffenen, nicht beschuldigten Drittperson im Entsiegelungsverfahren selbstständig Verfahrenskosten aufzuerlegen ([BGE 152 IV 281 E. 6.4–6.6](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-281_2026.html#consideration_6.4)).
+3. **Nicht beschuldigte Drittperson (Entschädigung)**: Im Urteil [BGer 7B_930/2026 vom 24. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026) (Fünferbesetzung) stellte das Bundesgericht klar, dass sich BGE 152 IV 281 nur zur Kostenauflage, nicht aber zur Entschädigung äusserte ([E. 3.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026)). Der Entschädigungsanspruch nicht beschuldigter Dritter im erstinstanzlichen Entsiegelungsverfahren richtet sich nach **Art. 434 StPO** (staatliche Kausalhaftung für durch Verfahrenshandlungen unmittelbar verursachten, nicht anderweitig gedeckten Schaden), wobei auch zur Rechtswahrung entstandene Verfahrens- und Anwaltskosten einen solchen Schaden darstellen können ([E. 3.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026)). Die Drittperson muss ihre Forderung indessen beantragen, beziffern und belegen (Art. 434 Abs. 1 Satz 2 i.V.m. Art. 433 Abs. 2 StPO). Lehnt das Zwangsmassnahmengericht eine ausdrücklich beantragte Entschädigung allein unter Berufung auf BGE 152 IV 281 ohne Prüfung von Art. 434 StPO abschliessend ab, verletzt dies Bundesrecht; allerdings ist die Vorinstanz nach Art. 421 Abs. 2 und Art. 434 StPO zum Entscheid darüber zwar berechtigt, nicht aber verpflichtet ([E. 3.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026)).
+
+> **Leitsatz.** Art. 428 StPO findet auf das selbstständige erstinstanzliche Entsiegelungsverfahren vor dem Zwangsmassnahmengericht keine Anwendung. Massgebend sind Art. 416–436 StPO: Nicht beschuldigten Drittpersonen dürfen dort (vorbehaltlich Art. 417 und Art. 420 StPO) keine Kosten auferlegt werden, während sich ihr Anspruch auf Ersatz entstandener Anwaltskosten bei entsprechendem Antrag nach Art. 434 StPO richtet.
+
+---
+
 ## Praxisfragen
 
 ### 1. Kostenverlegung bei Gegenstandslosigkeit durch Vergleich oder Strafantragsrückzug
@@ -258,6 +276,10 @@ Im Rechtsmittelverfahren gehört die Entschädigung der amtlichen Verteidigung z
 
 1. **Vorinstanzliche Kosten und Entschädigungen von Amtes wegen neu regeln:** Bei jedem neuen Sachentscheid nach Art. 428 Abs. 3 StPO muss das Gericht die erstinstanzlichen Kosten und Entschädigungen von Amtes wegen anpassen ([BGE 152 IV 14 E. 8.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-14_2026.html#consideration_8.4)).
 2. **Kostenauflage nach Abs. 2 begründen:** Die Anwendung von Art. 428 Abs. 2 StPO ist eine Ausnahme vom Erfolgsprinzip und erfordert eine explizite Darlegung im Urteil, weshalb die Voraussetzungen erst nachträglich geschaffen wurden oder die Abänderung unwesentlich war.
+
+### Für nicht beschuldigte Drittpersonen im Entsiegelungsverfahren:
+
+1. **Entschädigungsforderung nach Art. 434 StPO ausdrücklich beantragen, beziffern und belegen:** Da auf das erstinstanzliche Entsiegelungsverfahren weder Art. 428 noch Art. 436 StPO Anwendung findet, wird eine Entschädigung nicht von Amtes wegen geprüft. Nicht beschuldigte Dritte müssen ihre Anwalts- und Verfahrenskosten bereits vor dem Zwangsmassnahmengericht gestützt auf Art. 434 Abs. 1 Satz 2 i.V.m. Art. 433 Abs. 2 StPO ausdrücklich beantragen, beziffern und belegen ([BGer 7B_930/2026 E. 3.2–3.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026)).
 
 ---
 

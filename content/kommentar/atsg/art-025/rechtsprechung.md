@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 25 ATSG — Rückerstattung"
 weight: 99
 date: 2026-06-12
-lastmod: 2026-12-08
+lastmod: 2026-12-22
 description: "Übersicht der Rechtsprechung zu Art. 25 ATSG: Leitentscheide des Bundesgerichts (BGE) und kantonale Urteile zu Rückerstattungspflicht, Wiedererwägungsvorbehalt, Erlassvoraussetzungen (guter Glaube und Härte), Verwirkungsfristen, strafrechtlicher Verjährung und Beitragsrückerstattung."
 tags: ["Rechtsprechung", "ATSG", "Rückerstattung", "Verwirkung", "Erlass", "Guter Glaube", "Grosse Härte", "Praxisänderung", "Zweiter Anlass"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_322/2026 vom 30. November 2026 (französisch, publiziert am 22.12.2026): Ausschluss des guten Glaubens beim Erlass (Art. 25 Abs. 1 ATSG i.V.m. Art. 95 Abs. 1 AVIG) mangels täglicher, gleichzeitiger und fortlaufender Arbeitszeitkontrolle bei Kurzarbeitsentschädigung; Unbeachtlichkeit von Covid-19-Pandemie, geringer Betriebsgrösse, fehlenden Rechtskenntnissen und strafrechtlichem Freispruch (Art. 146, 148a StGB); Ausschluss auch eines Teilerlasses. Volltext und Erwägungen am französischen Originalvolltext des Bundesgerichts geprüft und verlinkt (entscheidsuche.ch ohne Treffer, https://mcp.opencaselaw.ch/entscheid/bger_8C_322_2026 lieferte HTTP 404)."
   - date: 2026-12-08
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -226,4 +230,14 @@ Zurück zum Kommentar: [Art. 25 ATSG — Rückerstattung](./)
 
 ---
 
-*Letzte Aktualisierung: 8. Dezember 2026*
+### [BGer 8C_322/2026 vom 30. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.11.2026_8C_322/2026) — Guter Glaube bei fehlender Arbeitszeitkontrolle (KAE), Unbeachtlichkeit von Pandemie, Betriebsgrösse und Straf-Freispruch sowie Ausschluss des Teilerlasses
+
+- **Gericht / Instanz**: Bundesgericht, IV. öffentlich-rechtliche Abteilung (Vorinstanz: Kantonsgericht Wallis, Sozialversicherungsrechtliche Abteilung, Urteil S1 24 81 vom 30. März 2026)
+- **Thema**: Ausschluss des guten Glaubens beim Erlass (Art. 25 Abs. 1 ATSG i.V.m. Art. 95 Abs. 1 AVIG) mangels täglicher, gleichzeitiger und fortlaufender Arbeitszeitkontrolle bei Kurzarbeitsentschädigung (Art. 31 Abs. 3 lit. a AVIG, Art. 46b AVIV); Unbeachtlichkeit von Covid-19-Pandemie, geringer Betriebsgrösse, fehlenden juristischen Kenntnissen, fehlenden vorgängigen Beanstandungen und strafrechtlichem Freispruch (Art. 146, Art. 148a StGB); kein Anspruch auf Teilerlass
+- **Sachverhalt**: Eine Aktiengesellschaft im Wallis bezog auf vier Voranmeldungen hin im Kontext der Covid-19-Pandemie Kurzarbeitsentschädigung (KAE) für Zeiträume zwischen dem 17. März 2020 und dem 30. September 2021. Nach einer Kontrolle forderte das SECO mit Verfügung vom 25. Mai 2022 (bestätigt mit rechtskräftig gewordenem Einspracheentscheid vom 10. August 2022) CHF 217'474.15 zurück, da kein zuverlässiges Arbeitszeitkontrollsystem vorlag und zahlreiche Dokumente während gemeldeter vollständiger Betriebsunterbrechung erstellt worden waren. Der kantonale Service de l'industrie, du commerce et du travail (SICT) verweigerte am 5. Dezember 2022 (Einspracheentscheid vom 20. März 2024) den Erlass mangels guten Glaubens; das Kantonsgericht Wallis wies die Beschwerde am 30. März 2026 ab. Vor Bundesgericht machte die Gesellschaft u.a. leichte Fahrlässigkeit (Verweis auf fixe Arbeitszeiten, geteilte elektronische Agenden und Absenzpläne, fehlende Hinweise bei früheren Kontrollen, geringe Betriebsgrösse, Pandemiesituation sowie den Freispruch ihres Verwaltungsratspräsidenten von Betrug und unrechtmässigem Sozialversicherungsbezug) sowie eventualiter einen Teilerlass geltend (Fehler beträfen nur CHF 57'411.20).
+- **Kernaussage**: Bei Unternehmen, die KAE bezogen haben, schliesst das Fehlen eines Systems zur Kontrolle der Arbeitszeiten den guten Glauben grundsätzlich aus (E. 3.2). Da die Gesellschaft durch die vier unterzeichneten KAE-Voranmeldungen und die nachfolgenden Bewilligungsentscheide wiederholt auf die Pflicht zu einer täglichen, gleichzeitigen und fortlaufenden Arbeitszeitkontrolle hingewiesen worden war und sich der Mängel ihres Systems bewusst war, handelte sie grob fahrlässig, indem sie sich bei Zweifeln nicht bei der Arbeitslosenkasse oder der kantonalen Behörde erkundigte (E. 5.2.2, 6.2 und 6.3). Weder die geringe Unternehmensgrösse noch fehlende juristische Kompetenzen oder der Kontext der Covid-19-Pandemie entlasten sie; vielmehr hätten diese Umstände Anlass zu entsprechenden Rückfragen geben müssen (E. 6.3). Der strafrechtliche Freispruch des Verwaltungsratspräsidenten von den Vorsatzdelikten nach Art. 146 StGB und Art. 148a StGB ist für die Beurteilung der groben Fahrlässigkeit im Erlassverfahren ohne Belang (E. 6.2 und 6.3). Schliesslich setzt auch ein teilweiser Erlass voraus, dass die Voraussetzungen von Art. 25 Abs. 1 ATSG erfüllt sind; wegen der durchgehenden Verwendung eines nicht konformen Zeiterfassungssystems während der gesamten Bezugsperiode scheidet auch ein Teilerlass aus (E. 7.2). Die Prüfung der grossen Härte erübrigte sich (E. 8).
+- **Einschlägig für**: Abs. 1 Satz 2 (Guter Glaube beim Erlass, Teilerlass)
+
+---
+
+*Letzte Aktualisierung: 22. Dezember 2026*

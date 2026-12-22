@@ -1,7 +1,7 @@
 ---
 title: "Folgen einer ungerechtfertigten Kündigung"
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-22
 description: "Was gilt, wenn ein Arbeitsverhältnis zu Unrecht gekündigt wird: missbräuchliche Kündigung, Kündigung zur Unzeit, ungerechtfertigte fristlose Entlassung, Rachekündigung nach GlG und öffentliches Personalrecht — Wirkung der Kündigung, Entschädigung, Fristen, Folgen für Arbeitslosenversicherung, AHV und Steuern."
 tags: ["Arbeitsrecht", "Kündigung", "missbräuchliche Kündigung", "fristlose Entlassung", "Kündigung zur Unzeit", "Arbeitslosenversicherung", "Entschädigung"]
 typ: rechtsfolgen
@@ -23,6 +23,10 @@ normen:
   - { gesetz: zpo, art: art-243 }
 stichworte: ["missbräuchliche Kündigung", "fristlose Entlassung", "Kündigung zur Unzeit", "Sperrfrist", "Entschädigung", "Einsprache", "Rachekündigung", "Arbeitslosenentschädigung", "Kündigungsschutz"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "BGer 1C_168/2026 vom 24. November 2026 im Abschnitt Öffentliches Personalrecht, in den Praxishinweisen und in den Leitentscheiden eingearbeitet (Probezeitkündigung nach Art. 12 Abs. 2 BPG i.V.m. Art. 336 OR, Fürsorgepflicht nach Art. 328 OR durch rasche Entflechtung); Verweise auf or/art-336 und or/art-328 ergänzt. Prüfablauf: entscheidsuche via search_by_case_number abgefragt (total: 0) und mcp.opencaselaw.ch/entscheid/bger_1C_168_2026 geprüft (HTTP 404); Volltext von relevancy.bger.ch geladen, darauf verlinkt und Aussagen sowie Erwägungen gegen den Urteilstext geprüft; Zitate, Links und Überschriften mit pruefen.py geprüft."
   - date: 2026-10-24
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -147,6 +151,8 @@ Für das Bundespersonal gilt nicht das OR, sondern das Bundespersonalgesetz (SR 
 
 Die Entschädigung nach Art. 34b Abs. 1 lit. a BPG ist nach dem Bundesgericht «dem Art. 337c Abs. 3 OR nachgebildet» (BGE 152 II 19 [E. 6.3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-19_2026.html#consideration_6.3.1)). Für Kantons- und Gemeindepersonal gelten die jeweiligen kantonalen Personalgesetze, die eigene Regeln über Kündigungsgründe, Entschädigung und Weiterbeschäftigung enthalten.
 
+Während der **Probezeit** nach Art. 12 Abs. 2 BPG i.V.m. Art. 30a BPV (siebentägige Kündigungsfrist) greift über Art. 6 Abs. 2 BPG ebenfalls der sinngemässe Missbrauchsschutz von [Art. 336 OR](/kommentar/or/art-336/#2-öffentliches-personalrecht-herabgesetzter-massstab-und-teamkonflikte-in-der-probezeit), allerdings mit Blick auf den Probezeitzweck eingeschränkt und mit einem herabgesetzten Massstab an den sachlichen Grund ([BGer 1C_168/2026 vom 24. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026), E. 4.1 und 6.2). Es genügen auch objektivierte persönliche Gründe — insbesondere eine auf konkreten Tatsachen beruhende Prognose fehlender künftiger Zusammenarbeit (E. 4.1–4.2, 5.4). Auch die aus der Fürsorgepflicht ([Art. 328 OR](/kommentar/or/art-328/#3-konflikte-in-der-probezeit-entflechtung-im-fall-der-bvger-gerichtsschreiberin)) abgeleitete Pflicht zur Konfliktentschärfung gilt in der Probezeit nur nach Massgabe dieses Zwecks: Der Arbeitgeber muss Konflikte zwar ernst nehmen und zumutbare Massnahmen ergreifen, braucht das Arbeitsverhältnis aber nicht langfristig fortzusetzen, wenn bereits in der Probezeit unüberwindbare Störungen der Zusammenarbeit auftreten (E. 6.2). Im Fall einer auf Probe angestellten Gerichtsschreiberin des Bundesverwaltungsgerichts genügte der Fürsorgepflicht, dass die Leitung das Problem rasch aufnahm, die Betroffene am Tag nach ihrer Beschwerde von der Arbeit für die kritisierte Richterin entband und Schlichtungs- sowie Konfliktmanagement-Gespräche führte; als das Vertrauen dennoch auch zum direkten Vorgesetzten zerbrach, war die Probezeitkündigung rechtmässig (E. 5.3, 6.3, 6.5–6.7; auch die gerügten Begleitumstände erreichten nach E. 7 keine schwere Persönlichkeitsverletzung).
+
 ## Praxishinweise {#praxishinweise}
 
 - **Zuerst die Konstellation bestimmen.** Ordentliche oder fristlose Kündigung, Sperrfrist ja oder nein, privat- oder öffentlich-rechtliches Arbeitsverhältnis – davon hängen Wirkung, Ansprüche und Fristen ab.
@@ -156,6 +162,7 @@ Die Entschädigung nach Art. 34b Abs. 1 lit. a BPG ist nach dem Bundesgericht «
 - **Sich sofort bei der Arbeitslosenversicherung melden** und auf den Streit mit dem Arbeitgeber hinweisen: Bei begründeten Zweifeln leistet die Kasse vor und übernimmt die Forderung (Art. 29 AVIG; BGE 137 V 362).
 - **Keine doppelte Entschädigung einklagen.** Bei fristloser Entlassung aus verpöntem Motiv gibt es nur die Entschädigung nach Art. 337c Abs. 3 OR (BGE 121 III 64).
 - **Vergleiche steuerlich und beitragsrechtlich gestalten:** Lohnersatz ist AHV-pflichtig, die Entschädigungen nach Art. 336a und 337c Abs. 3 OR sind es nicht (BGE 123 V 5); die Entschädigung wegen missbräuchlicher Kündigung ist steuerfrei (BGE 148 II 551), jene wegen fristloser Entlassung nicht ohne Weiteres (BGE 152 II 19). Die Bezeichnung im Vergleich sollte der tatsächlichen Natur der Zahlung entsprechen.
+- **Bei Teamkonflikten in der Probezeit rasch entflechten und dokumentieren:** Auch im öffentlichen Personalrecht (Art. 12 Abs. 2 BPG) genügt für die Probezeitkündigung eine konkret belegte negative Zusammenarbeitsprognose; der Arbeitgeber erfüllt seine Fürsorgepflicht ([Art. 328 OR](/kommentar/or/art-328/#3-konflikte-in-der-probezeit-entflechtung-im-fall-der-bvger-gerichtsschreiberin)) durch rasche Entflechtung der Konfliktparteien und vermittelnde Gespräche, ohne das Arbeitsverhältnis langfristig fortsetzen zu müssen (BGer 1C_168/2026).
 
 ## Leitentscheide {#leitentscheide}
 
@@ -175,3 +182,4 @@ Die Entschädigung nach Art. 34b Abs. 1 lit. a BPG ist nach dem Bundesgericht «
 | [BGE 148 II 551](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-148-II-551_2022.html) E. 5–6 | Steuern | Entschädigung wegen missbräuchlicher Kündigung steuerfrei |
 | [BGE 149 III 304](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-304_2023.html) E. 4 | Art. 336b OR | Behauptungs- und Beweislast für die Einsprache |
 | [BGE 152 II 19](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-19_2026.html#consideration_6.3) E. 6.3 | Steuern, Art. 34b BPG | Entschädigung für fristlose Entlassung nicht in jedem Fall steuerfrei |
+| [BGer 1C_168/2026 vom 24.11.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026) E. 4–7 | Art. 12 Abs. 2 BPG, Art. 336 OR | Herabgesetzter Massstab an sachlichen Grund in der Probezeit; Fürsorgepflicht durch rasche Entflechtung erfüllt |

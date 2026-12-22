@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 5 EMRK — Recht auf Freiheit und Sicherheit"
 weight: 99
 date: 2026-06-06
-lastmod: 2026-10-26
+lastmod: 2026-12-22
 description: "Übersicht der massgeblichen Leitentscheide und Urteile zu Art. 5 EMRK: Freiheitsentzug, Untersuchungs- und Sicherheitshaft, Wiederholungsgefahr, Administrativhaft, Haftprüfung und Entschädigung."
 tags: ["Rechtsprechung", "EMRK", "Freiheitsentzug", "Haft", "Untersuchungshaft", "Ausschaffungshaft", "Habeas corpus", "Wiederholungsgefahr"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026 zu Art. 5 Ziff. 4 EMRK (Beschleunigungsgebot bei Massnahmenüberprüfung). Prüfweg: search_by_case_number auf entscheidsuche.ch (0 Treffer) und mcp.opencaselaw.ch (HTTP 404); Sachverhalt, Fristen und Kernaussage am Volltext von bger.ch verifiziert."
   - date: 2026-10-26
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -70,6 +74,11 @@ Zurück zum Hauptkommentar: [Art. 5 EMRK — Recht auf Freiheit und Sicherheit](
 [BGer 1C_103/2024 vom 20. März 2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-103-2024_2025-03-20.html) (bestätigend [BS Appellationsgericht VD.2023.80 vom 21. Dezember 2023](https://entscheidsuche.ch/docs/BS_Omni/BS_APG_001_VD-2023-80_2023-12-21.html))
 * **Sachverhalt:** Nach einer neunstündigen polizeilichen Einkesselung und Festhaltung an der Basler 1.-Mai-Kundgebung 2023 verlangte ein Demonstrant nach seiner Freilassung beim ZMG Basel-Stadt die Feststellung der Rechtswidrigkeit und CHF 800.- Genugtuung.
 * **Kernaussage:** Die unmittelbare Habeas-Corpus-Garantie von Art. 5 Abs. 4 EMRK und Art. 31 Abs. 4 BV greift nur, solange die Person tatsächlich inhaftiert ist. Ist die betroffene Person wieder auf freiem Fuss, entfällt die zeitliche Dringlichkeit; der Kanton darf vorschreiben, dass zunächst eine anfechtbare Verfügung der Polizeibehörde erwirkt werden muss, bevor das Gericht angerufen werden kann.
+
+### Beschleunigungsgebot bei Überprüfung einer stationären therapeutischen Massnahme (Art. 5 Ziff. 4 EMRK)
+[BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026 E. 4.6](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.10.2026_7B_971/2025)
+* **Sachverhalt:** Eine Person im Vollzug einer stationären therapeutischen Massnahme (Art. 59 StGB) beantragte am 17. Dezember 2024 deren Aufhebung und ihre Entlassung. Nach Ablehnung durch die bernischen Bewährungs- und Vollzugsdienste (31. Dezember 2024) und die Sicherheitsdirektion (3. April 2025, Verfahrensdauer rund zwei Monate) entschied erstmals das Obergericht des Kantons Bern am 22. September 2025 (rund viereinhalb Monate nach Beschwerdeerhebung; drei Tage zuvor hoben die Vollzugsbehörden die Massnahme wegen Aussichtslosigkeit auf).
+* **Kernaussage:** Eine Verfahrensdauer von gut neun Monaten bis zum ersten gerichtlichen Entscheid über die Aufhebung einer stationären therapeutischen Massnahme verletzt Art. 5 Ziff. 4 EMRK auch dann, wenn kein einzelner Verfahrensabschnitt durch lange Untätigkeit auffällt und der Betroffene Rechtsmittel- und Replikfristen weitgehend ausgeschöpft hat. Das zweistufige bernische verwaltungsinterne Vorverfahren begründet eine strukturelle Gefährdung des Gebots einer gerichtlichen Entscheidung «innerhalb kurzer Frist».
 
 ### Begründete Untertauchensgefahr im Dublin-Verfahren
 [BGE 142 I 135 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-142-I-135_2016.html#consideration_4.1)

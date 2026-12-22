@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 31 AVIG"
 weight: 99
 date: 2026-11-26
-lastmod: 2026-12-02
+lastmod: 2026-12-22
 description: "Übersicht der Leitentscheide und praxisrelevanten Urteile zu Art. 31 AVIG – Anspruchsvoraussetzungen und Ausschlussgründe bei der Kurzarbeitsentschädigung"
 tags: ["Rechtsprechung", "AVIG", "Kurzarbeitsentschädigung", "Arbeitgeberähnliche Stellung", "Arbeitszeiterfassung"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_322/2026 vom 30. November 2026 unter II. Weitere Entscheide; search_by_case_number auf entscheidsuche ohne Treffer, opencaselaw-URL lieferte HTTP 404, französischen Original-Volltext direkt ab relevancy.bger.ch geladen und Sachverhalt, Kernaussage sowie Pinpoints (E. 3.2, E. 6.1–6.3, E. 7.2) gegen die Erwägungen geprüft."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -111,6 +115,11 @@ revisions:
 [BGer 8C_305/2026 vom 5. November 2026 E. 4.2.3, E. 5 und E. 7.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_305_2026)
 * **Sachverhalt:** Eine Freiburger Aktiengesellschaft bezog ab März 2020 erstmals Kurzarbeitsentschädigung und legte bei der späteren SECO-Kontrolle statt überprüfbarer Auszüge aus ihrem Planungssystem lediglich pauschalierte Excel-Tabellen mit täglichen Gesamttotalen bzw. 50-%-Ausfallschätzungen ohne Beginn- und Endzeiten und ohne klare Ausscheidung von Überstunden sowie sonstigen Absenzen vor. Das SECO forderte Fr. 215'712.55 rechtskräftig zurück; das Erlassgesuch (vor Bundesgericht noch maximal Fr. 204'512.55) wurde abgewiesen.
 * **Kernaussage:** Art. 31 Abs. 3 lit. a AVIG i.V.m. Art. 46b Abs. 1 AVIV verlangt keine zwingend mechanische oder elektronische Erfassung, wohl aber eine hinreichend detaillierte, tägliche echtzeitliche Aufzeichnung, die nicht durch nachträglich erstellte Dokumente oder pauschalierte Stundentotale ersetzt werden kann (E. 4.2.3, E. 5, E. 7.2; Bestätigung von BGE 150 V 249 E. 5.1.2). Bei klaren Hinweisen in den KAE-Formularen schliesst das Fehlen eines solchen Kontrollsystems wegen grober Fahrlässigkeit den guten Glauben im Erlassverfahren (Art. 25 Abs. 1 ATSG) aus — auch beim Covid-19-Erstbezug und ohne Vorabprüfungspflicht der Arbeitslosenkasse oder kantonalen Amtsstelle (E. 4.2.3, E. 6.1, E. 7.2).
+
+### **Fehlende Arbeitszeitkontrolle, KMU-Grösse, strafrechtlicher Freispruch und Ausschluss des Teilerlasses (Abs. 3 lit. a)**
+[BGer 8C_322/2026 vom 30. November 2026 E. 3.2, E. 6.1–6.3 und E. 7.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.11.2026_8C_322/2026)
+* **Sachverhalt:** Eine Walliser Aktiengesellschaft bezog für vier Zeiträume zwischen März 2020 und September 2021 Kurzarbeitsentschädigung. Nach einer Kontrolle forderte das SECO Fr. 217'474.15 rechtskräftig zurück, weil ein verlässliches Arbeitszeitkontrollsystem fehlte und zahlreiche Dokumente in einer als vollständig eingestellt gemeldeten Betriebsphase erstellt worden waren. Das Erlassgesuch der Arbeitgeberin wurde kantonal abgewiesen.
+* **Kernaussage:** Bei Unternehmen, die Kurzarbeitsentschädigung bezogen haben, schliesst das Fehlen eines Systems zur gleichzeitigen und fortlaufenden Arbeitszeitkontrolle (Art. 31 Abs. 3 lit. a AVIG i.V.m. Art. 46b AVIV) grundsätzlich den guten Glauben nach Art. 25 Abs. 1 ATSG i.V.m. Art. 95 Abs. 1 AVIG aus (E. 3.2, E. 6.3). Wurde der Betrieb in den KAE-Voranmeldungen und Entscheiden wiederholt auf die Kontrollpflicht hingewiesen und wusste er um die Unvollkommenheiten seines Systems (blosse geteilte elektronische Agenden und Absenzenpläne), entlasten weder eine geringe Unternehmensgrösse noch fehlende juristische Fachkompetenz oder der Pandemiekontext — diese Umstände verpflichten vielmehr zu Erkundigungen bei den zuständigen Behörden (E. 6.2–6.3). Ein strafrechtlicher Freispruch des Verwaltungsratspräsidenten von den Vorwürfen des Betrugs (Art. 146 StGB) und des unrechtmässigen Bezugs von Leistungen einer Sozialversicherung (Art. 148a StGB) betrifft Vorsatzdelikte und schliesst grobe Fahrlässigkeit im Erlassverfahren nicht aus; bei durchgehend nicht konformem Kontrollsystem scheidet auch ein bloss teilweiser Erlass aus (E. 6.1, E. 6.3, E. 7.2).
 
 ### **Gesetzeswidrigkeit der SECO-Weisung Rz. B32 bei Auslandstätigkeit (Abs. 3 lit. a)**
 [AG OG VBE.2023.90 vom 6. Juli 2023 E. 3.3 und E. 4](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_007_VBE-2023-90_2023-07-06.pdf)

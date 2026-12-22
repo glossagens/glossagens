@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 BV"
 weight: 99
 date: 2026-08-10
-lastmod: 2026-08-12
+lastmod: 2026-12-22
 description: "Übersicht der Entscheide zu Art. 50 BV — Begriff der Gemeindeautonomie, geschützter Autonomiebereich, Beschwerdebefugnis der Gemeinde"
 tags: ["Rechtsprechung", "BV", "Gemeindeautonomie", "Föderalismus", "Gemeinden"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 2C_33/2026 vom 17. November 2026 und BGer 1C_694/2025 vom 5. November 2026 unter «Anwendungsfälle» ergänzt; beide Urteile auf entscheidsuche noch nicht indexiert (mcp.opencaselaw.ch HTTP 404), Sachverhalt, Kernaussagen und Pinpoints direkt gegen die Original-Volltexte von relevancy.bger.ch (Teil D.1) geprüft und darauf verlinkt."
   - date: 2026-08-12
     by: "Claude Code"
     model: "claude-opus-5"
@@ -61,6 +65,30 @@ Jeder Block nennt die Kernaussage in der Fassung, in der sie gegen den Entscheid
 **Bedeutung**: Zeigt die Autonomie im Bildungsbereich und ihre Grenzen durch kantonale Rahmenvorgaben.
 
 - **OCL**: [BGE 141 I 36](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_I_36)
+
+---
+
+#### BGer 2C_33/2026 (17. November 2026) — Streikrecht und Mindestdienst (Stadt Genf)
+
+**Sachverhalt**: Der Conseil administratif der Stadt Genf erliess eine allgemeine Direktive zum Streik (Ziff. 6 i.V.m. Anhang 3 und Erläuterungsdokument) und bestätigte mit Schreiben vom 13. März 2025 gegenüber den Gewerkschaften SIT und SSP die Anordnung eines Mindestdienstes für 19 von 45 Dienststellen (betreffend 306 bis 333 von rund 4'000 Mitarbeitenden). Die Cour de justice hob die Verfügung vom 13. März 2025 und Ziff. 6 der Direktive mangels formeller gesetzlicher Grundlage auf.
+
+**Kernaussage**: Obwohl die Stadt Genf gestützt auf kantonales Verfassungs- und Gesetzesrecht (Art. 132 Abs. 2 Cst-GE; Art. 30 Abs. 1 lit. w und Art. 48 lit. r LAC/GE) über eine weitreichende Personalautonomie verfügt, die mangels entgegenstehender kantonaler Norm grundsätzlich auch die Organisation eines allfälligen Mindestdienstes im Streikfall umfasst (E. 4.2), darf sie das Streikrecht (Art. 28 Abs. 3 und 4 BV) ihres Personals nicht mittels blosser Exekutivdirektive oder gestützt auf eine zu unbestimmte Vollzugsdelegation im Personalstatut einschränken. Jede solche Einschränkung erfordert als schwerer Grundrechtseingriff gemäss Art. 28 Abs. 4 i.V.m. Art. 36 Abs. 1 BV eine formelle gesetzliche Grundlage (E. 7.2–7.4).
+
+**Bedeutung**: Klärt in Fünferbesetzung das Verhältnis zwischen kommunaler Personalautonomie (Art. 50 Abs. 1 BV) und grundrechtlichem Gesetzesvorbehalt (Art. 36 Abs. 1 i.V.m. Art. 28 Abs. 4 BV): Gemeindeautonomie ersetzt keine formelle gesetzliche Grundlage. Bestätigt zudem die Beschwerdelegitimation der Gemeinde nach Art. 89 Abs. 2 lit. c BGG bei Berufung auf die Personalautonomie (E. 1.3) sowie die Qualifikation einer verbindlichen Streikdirektive als anfechtbare Allgemeinverfügung (E. 6.6–6.9).
+
+- **BGer**: [BGer 2C_33/2026 vom 17. November 2026, E. 1.3, 4.2, 7.2–7.4 und 8](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026)
+
+---
+
+#### BGer 1C_694/2025 (5. November 2026) — Zweistufige Autonomieprüfung im Baubewilligungsrecht (Stadt Zürich)
+
+**Sachverhalt**: Nachdem die Bauherrschaft baubewilligungspflichtige Umbauarbeiten bereits vor rechtskräftiger Bewilligung der Änderungspläne ausgeführt hatte, hob das Verwaltungsgericht des Kantons Zürich die nachträglich im ordentlichen Verfahren erteilte Änderungsbewilligung der Stadt Zürich auf und wies die Sache zur Durchführung eines nachträglichen Baubewilligungsverfahrens an die Bausektion zurück. Das Amt für Baubewilligungen erhob Beschwerde wegen Verletzung der Gemeindeautonomie.
+
+**Kernaussage**: Gemeinden sind nach Art. 50 Abs. 1 BV nur autonom, soweit das kantonale oder eidgenössische Recht einen Sachbereich nicht abschliessend ordnet und ihnen eine relativ erhebliche Entscheidungsfreiheit einräumt, wobei Autonomie nicht in einem ganzen Aufgabengebiet, sondern lediglich im streitigen Bereich vorausgesetzt ist (E. 5.1). Aus § 327 Abs. 2 PBG/ZH ergibt sich für die Gemeinde kein Spielraum, Anfang und Ende des kantonal geregelten ordentlichen Baubewilligungsverfahrens selbständig zu bestimmen; Autonomie bei der zeitlichen Festlegung von Baukontrollen besteht nur innerhalb des ordentlichen Verfahrens. Da die Vorinstanz das ordentliche Verfahren wegen abgeschlossener unbewilligter Bauausführung willkürfrei als beendet erachtete, verbleibt der Gemeinde kein autonomiegeschützter Spielraum (E. 5.3–5.4). Soweit die Gemeinde bei der internen Zuständigkeitsordnung keine kantonale Autonomienorm nennt, ist auf die Rüge mangels Begründung nicht einzutreten (E. 6.1).
+
+**Bedeutung**: Präzisiert die zweistufige Autonomieprüfung und die Kognition des Bundesgerichts im Baubewilligungsverfahren (freie Prüfung der Respektierung des Autonomiebereichs, Willkürprüfung bei der übrigen Auslegung des PBG/ZH, E. 5.1). Bestätigt zudem die Beschwerdebefugnis nach Art. 89 Abs. 2 lit. c BGG (E. 1.3) und den nicht wieder gutzumachenden Nachteil nach Art. 93 Abs. 1 lit. a BGG bei einem Rückweisungsentscheid mit Verfahrensvorgaben an die Gemeinde (E. 1.4).
+
+- **BGer**: [BGer 1C_694/2025 vom 5. November 2026, E. 1.3–1.4, 5.1–5.4 und 6.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=05.11.2026_1C_694/2025)
 
 ---
 

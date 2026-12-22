@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 132 StPO — Amtliche Verteidigung"
 weight: 99
 date: 2026-06-12
-lastmod: 2026-09-23
+lastmod: 2026-12-22
 description: "Praxisrelevante Leitentscheide des Bundesgerichts und kantonale Rechtsprechung zu Art. 132 StPO: Notwendige und gebotene amtliche Verteidigung, Bagatellgrenze, Aussage gegen Aussage und Subsidiarität."
 tags: ["Rechtsprechung", "StPO", "Amtliche Verteidigung", "Offizialverteidiger", "Notwendige Verteidigung", "Bedürftigkeit", "Strafprozessrecht"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_1096/2026 vom 23. November 2026 in Abschnitt II und in die Übersichtstabelle aufgenommen. Prüfweg: entscheidsuche (search_by_case_number: kein Treffer), mcp.opencaselaw.ch (HTTP 404), Abruf und D.1-Belegprüfung direkt am französischen Original-Volltext über relevancy.bger.ch (JumpCGI?id=23.11.2026_7B_1096/2026)."
   - date: 2026-09-23
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -77,6 +81,15 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und kantonale Rechtsprechung
+
+### BGer 7B_1096/2026 vom 23. November 2026 — Bagatellfall, Strafregistereintrag und Fremdsprachigkeit
+
+* **Thema**: Keine Durchbrechung der Bagatellgrenze durch Strafregistereintrag oder bloss mögliche ausländerrechtliche bzw. berufliche Folgen; Beizug eines Dolmetschers (Art. 132 Abs. 1 lit. b, Abs. 2 und 3 StPO)
+* **Fundstelle**: [BGer 7B_1096/2026 vom 23.11.2026 E. 3.2–3.5](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=23.11.2026_7B_1096/2026)
+* **Sachverhalt**: Eine in der Schweiz niedergelassene, spanischsprachige kubanische Staatsangehörige wurde per Strafbefehl und nach Einsprache auch vom Polizeigericht Genf wegen Hausfriedensbruchs (Art. 186 StGB) zu einer bedingten Geldstrafe von 30 Tagessätzen à Fr. 30.-- verurteilt, weil sie ein Schulgelände trotz Hausverbots betreten hatte. Nach Berufungsanmeldung beantragte sie die Bestellung eines amtlichen Verteidigers und berief sich auf einen drohenden Strafregistereintrag mit möglichen Folgen für ihr Berufsleben sowie den Aufenthaltsstatus von ihr und ihrem Kind, auf fehlende Französisch- und Rechtskenntnisse sowie auf geplante Zeugenbeweisanträge.
+* **Kernaussage**: Bei einer bedingten Geldstrafe von 30 Tagessätzen liegt die Strafe deutlich unter der Schwelle von 120 Tagessätzen gemäss Art. 132 Abs. 3 StPO, wobei die im Strafbefehl bzw. erstinstanzlichen Urteil ausgesprochene Sanktion ein wichtiges Indiz für die zu erwartende Strafe bildet. Die blosse Möglichkeit eines Strafregistereintrags ist jedem mit einer Geld- oder Freiheitsstrafe endenden Verfahren inhärent und durchbricht die Bagatellgrenze für sich allein nicht; dasselbe gilt für bloss mögliche Auswirkungen auf den Aufenthaltsstatus oder die künftige Stellensuche sowie für eine empfundene Ehrverletzung. Bei einem klar umrissenen Einzelsachverhalt begründen weder das blosse Bestreiten, noch eine Abweichung zwischen Beschuldigten- und Zeugenaussage, noch geplante Beweisanträge im Berufungsverfahren besondere Schwierigkeiten nach Art. 132 Abs. 2 StPO; sprachliche Hürden werden durch den Beizug eines Dolmetschers oder Übersetzers hinreichend ausgeglichen.
+
+---
 
 ### BGer 7B_935/2023 vom 28. August 2024 — Keine automatische Beiordnung über der 120-Tagessätze-Grenze
 
@@ -170,6 +183,7 @@ revisions:
 | [BGer 7B_633/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-633-2023_2024-08-12.html) | BGer (12.08.2024) | Ablehnung der Umwandlung von Wahl- in amtliche Verteidigung ohne Bedürftigkeitsnachweis | Art. 132 Abs. 1 lit. b, Art. 130 StPO |
 | [BGer 1B_205/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-205-2019_2019-06-14.html) | BGer (14.06.2019) | Aussage gegen Aussage als tatsächliche Schwierigkeit; Ex-nunc-Wirkung der Beiordnung | Art. 132 Abs. 1 lit. b und Abs. 2 StPO |
 | [BGer 7B_935/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-935-2023_2024-08-28.html) | BGer (28.08.2024) | Keine automatische Beiordnung über 120 Tagessätzen bei einfachem Sachverhalt | Art. 132 Abs. 2 und 3 StPO |
+| [BGer 7B_1096/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=23.11.2026_7B_1096/2026) | BGer (23.11.2026) | Bagatellfall bei 30 TS; Strafregistereintrag und Dolmetscher | Art. 132 Abs. 1 lit. b, Abs. 2 und 3 StPO |
 | [BGer 1B_332/2015](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-332-2015_2015-11-24.html) | BGer (24.11.2015) | Waffengleichheit bei anwaltlich vertretener Privatklägerschaft bei häuslicher Gewalt | Art. 132 Abs. 2 StPO, Art. 3 Abs. 2 lit. c StPO |
 | [BGer 1B_170/2013](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-170-2013_2013-05-30.html) | BGer (30.05.2013) | Widerlegung der Bagatellvermutung bei drohendem Sorgerechtsentzug / KESB-Massnahmen | Art. 132 Abs. 2 und 3 StPO |
 | [BGer 1B_263/2013](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-263-2013_2013-11-20.html) | BGer (20.11.2013) | Widerlegung der Bagatellvermutung bei drohendem Widerruf der Aufenthaltsbewilligung | Art. 132 Abs. 2 und 3 StPO |

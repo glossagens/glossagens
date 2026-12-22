@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 328 OR"
 weight: 99
 date: 2026-06-13
-lastmod: 2026-12-14
+lastmod: 2026-12-22
 description: "Übersicht der Leitentscheide und kantonalen Praxis zu Art. 328 OR — Fürsorgepflicht, Persönlichkeitsschutz, Mobbing, sexuelle Belästigung, Gesundheitsschutz, Burnout und Überwachung."
 tags: ["Rechtsprechung", "OR", "Persönlichkeitsschutz", "Fürsorgepflicht", "Arbeitsrecht", "Mobbing", "sexuelle Belästigung", "Gesundheitsschutz"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 1C_168/2026 vom 24. November 2026 unter II. Weitere Entscheide ergänzt (Fürsorgepflicht und Konfliktmanagement während der Probezeit, Ausstrahlung ins BPG, Entflechtung der Konfliktbeteiligten). Prüfablauf: entscheidsuche.ch via search_by_case_number abgefragt (total: 0) und mcp.opencaselaw.ch/entscheid/bger_1C_168_2026 geprüft (HTTP 404); Volltext von relevancy.bger.ch abgerufen, darauf verlinkt und Sachverhalt, Kernaussage sowie Pinpoints gegen den Urteilstext geprüft."
   - date: 2026-12-14
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -79,6 +83,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Praxis)
+
+### Konfliktmanagement während der Probezeit / Ausstrahlung ins BPG / Entflechtung der Konfliktbeteiligten
+**[BGer 1C_168/2026 vom 24. November 2026 E. 4.1, 6.2–6.3 und 6.5–6.7](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026)**
+- **Sachverhalt**: Eine mit einem Pensum von 80 % (je 40 % für Richter B. und Richterin C.) auf Probe als Gerichtsschreiberin am Bundesverwaltungsgericht angestellte Juristin geriet nach dem Probezeitzwischengespräch vom 29. August 2024 (Uneinigkeit über künftiges Homeoffice) in einen Konflikt mit Richterin C., meldete sich am 5. September 2024 krank und erhob am 10. September 2024 gegenüber der Abteilungsvizepräsidentin den Vorwurf, von Richterin C. schikaniert bzw. gemobbt zu werden. Bereits im Juli 2024 hatte Richter B. ein gemeinsames oder vermittelndes Gespräch angeboten, was sie ablehnte; am 11. September 2024 (einen Tag nach ihrem entsprechenden Ersuchen) entband die Abteilungsleitung sie bis zu ihrer späteren provisorischen Freistellung von der Arbeit für Richterin C. und liess sie vorübergehend im Homeoffice ausschliesslich Fälle von Richter B. bearbeiten. Es folgten eine von der Vertrauensstelle moderierte Aussprache (26. September 2024) sowie auf ihr Ersuchen ein formelles Konfliktmanagement-Gespräch unter Leitung des Abteilungspräsidenten (17. Oktober 2024), an dem die Entflechtung bestätigt wurde. Nachdem der Konflikt auch das Vertrauensverhältnis zu Richter B. zerstört hatte, wurde die Gerichtsschreiberin ab dem 4. November 2024 freigestellt und ihr Arbeitsvertrag am 27. November 2024 während der Probezeit ordentlich aufgelöst.
+- **Kernaussage**: Gemäss Art. 6 Abs. 2 BPG sind im öffentlich-rechtlichen Arbeitsverhältnis des Bundes die Bestimmungen des OR zur Probezeitkündigung und zur Fürsorgepflicht sinngemäss anwendbar. Auch während der Probezeit kann eine Kündigung missbräuchlich sein, wenn der Arbeitgeber zuvor nicht alle zumutbaren Massnahmen zur Konfliktentschärfung trifft; allerdings gelten während der Probezeit andere Massstäbe als danach, indem sich der Arbeitgeber zwar um Schlichtung bemühen muss, von ihm aber keine Fortsetzung des Arbeitsverhältnisses und keine langfristige Bindung erwartet werden kann, wenn bereits in der Probezeit Schwierigkeiten bei der Zusammenarbeit erkennbar werden. Indem die Vorgesetzten und die Abteilungsleitung die Vorwürfe ernst nahmen, vermittelnde und formelle Aussprachen durchführten und die Gerichtsschreiberin bereits am Folgetag nach ihrem Begehren von der Zusammenarbeit mit der betroffenen Richterin entbanden, erfüllte der Arbeitgeber seine Fürsorgepflicht. Auch die fehlende Unterstützung eines erst nach der Probezeit relevanten Homeoffice-Wunschs am Zwischengespräch und eine auf eine vorangegangene Krankmeldung Bezug nehmende Empfehlung zur Krankschreibung begründeten keine Fürsorgepflicht- oder schwere Persönlichkeitsverletzung.
+- **Einschlägig für**: Art. 328 Abs. 1 OR, Art. 336 OR, Art. 6 Abs. 2 und Art. 12 Abs. 2 BPG, Konfliktdeeskalation in der Probezeit.
+
+---
 
 ### Unfallverhütung / Überwachungspflicht bei erfahrenen Arbeitnehmern / Hypothetischer Kausalzusammenhang bei Unterlassung
 **[BGer 4A_193/2026 vom 12. Oktober 2026 E. 4.1–4.3 und 11.1–11.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_193_2026)**

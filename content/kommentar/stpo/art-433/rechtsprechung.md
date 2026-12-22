@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 433 StPO"
 weight: 99
 date: 2026-07-11
-lastmod: 2026-08-22
+lastmod: 2026-12-22
 description: "Übersicht der Entscheide zu Art. 433 StPO – Entschädigungsanspruch der Privatklägerschaft: Leitentscheide zu Strafbefehlsverfahren, Zivilpunkt-Aufwendungen, Rechtsnatur und kantonaler Praxis."
 tags: ["Rechtsprechung", "StPO", "Privatklägerschaft", "Entschädigung", "Parteientschädigung", "Verfahrenskosten", "Zivilpunkt"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_930/2026 vom 24. November 2026 (E. 3.2 f.) unter II. Weitere Entscheide ergänzt. entscheidsuche (search_by_case_number) ohne Treffer und opencaselaw 404; Volltext, Sachverhalt, Kernaussage und Pinpoints direkt gegen relevancy.bger.ch geprüft."
   - date: 2026-08-22
     by: "Antigravity Agent"
     model: "gemini-2.5-flash"
@@ -42,6 +46,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (BGer und Kantone)
+
+### [BGer 7B_930/2026 vom 24. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026) E. 3.2 f.
+- **Thema**: Antrags-, Bezifferungs- und Belegpflicht bei Entschädigungsbegehren nicht beschuldigter Dritter im Entsiegelungsverfahren
+- **Sachverhalt**: Im Rahmen einer gegen ihren Sohn geführten Strafuntersuchung liess die Staatsanwaltschaft bei einer Hausdurchsuchung an dessen Wohnadresse auch elektronische Geräte der nicht beschuldigten Drittperson sicherstellen; diese verlangte die Siegelung und in ihrer Stellungnahme zum Entsiegelungsgesuch ausdrücklich eine Entschädigung. Das Zwangsmassnahmengericht wies das Entsiegelungsgesuch ab, erhob keine Kosten und sprach keine Entschädigung zu; das Bundesgericht (Fünferbesetzung) hiess die Beschwerde teilweise gut und wies die Sache zur Neuregelung der Entschädigungsfolgen zurück.
+- **Kernaussage**: Der Entschädigungsanspruch einer nicht beschuldigten Drittperson im erstinstanzlichen Entsiegelungsverfahren richtet sich nach Art. 434 StPO und umfasst grundsätzlich auch Verfahrens- und Anwaltskosten zur Wahrung ihrer Rechte, wird jedoch nicht von Amtes wegen geprüft: Über die Verweisung in Art. 434 Abs. 1 Satz 2 StPO auf Art. 433 Abs. 2 StPO hat die Drittperson ihre Entschädigungsforderung bei der Strafbehörde zu beantragen, zu beziffern und zu belegen (E. 3.2). Hat sie ausdrücklich eine Entschädigung verlangt, verletzt das Zwangsmassnahmengericht Bundesrecht, wenn es ohne nähere Prüfung der Anspruchsvoraussetzungen von Art. 434 StPO abschliessend das Vorliegen eines Entschädigungsanspruchs verneint, wobei es nach Art. 421 Abs. 2 und Art. 434 StPO zwar berechtigt, nicht aber verpflichtet ist, darüber einen abschliessenden Entscheid zu fällen (E. 3.3).
+- **Einschlägig für**: Abs. 2 (i.V.m. Art. 434 Abs. 1 Satz 2 StPO); Entschädigungsbegehren Dritter, Entsiegelungsverfahren
+
+---
 
 ### [BGer 6B_848/2025 vom 12. August 2026](https://bger-update.ch/zusammenfassung/33596/) E. 3
 - **Thema**: Begründungspflicht bei Entschädigungsbegehren der Privatklägerschaft
@@ -83,4 +95,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 22. August 2026*
+*Letzte Aktualisierung: 22. Dezember 2026*

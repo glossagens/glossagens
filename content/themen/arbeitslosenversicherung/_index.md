@@ -1,7 +1,7 @@
 ---
 title: "Arbeitslosenversicherung: System, Anspruchsvoraussetzungen und Verfahren"
 date: 2026-10-26
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 description: "Umfassender Überblick über die schweizerische Arbeitslosenversicherung (ALV): Gesetzliche Grundlagen und Leistungszweige, das duale Vollzugssystem aus RAV und Arbeitslosenkassen, die sieben kumulativen Anspruchsvoraussetzungen nach Art. 8 AVIG, Taggeldbemessung und Rahmenfristen, Sanktionen durch Einstellung in der Anspruchsberechtigung (Art. 30 AVIG) sowie das Verwaltungsverfahren und der Rechtsmittelweg."
 tags: ["Arbeitslosenversicherung", "AVIG", "Taggeld", "Anspruchsvoraussetzungen", "Vermittlungsfähigkeit", "Beitragszeit", "Arbeitsbemühungen", "RAV", "Arbeitslosenkasse", "Einstellung in der Anspruchsberechtigung", "Kurzarbeit", "Insolvenzentschädigung", "Sozialversicherungsrecht"]
 typ: institution
@@ -31,15 +31,21 @@ normen:
   - { gesetz: avig, art: art-076 }
   - { gesetz: avig, art: art-081 }
   - { gesetz: avig, art: art-085 }
+  - { gesetz: avig, art: art-095 }
   - { gesetz: avig, art: art-100 }
   - { gesetz: atsg, art: art-010 }
   - { gesetz: atsg, art: art-016 }
+  - { gesetz: atsg, art: art-025 }
   - { gesetz: atsg, art: art-049 }
   - { gesetz: atsg, art: art-051 }
   - { gesetz: atsg, art: art-052 }
   - { gesetz: atsg, art: art-056 }
 stichworte: ["Arbeitslosenversicherung", "ALV", "AVIG", "Taggeld", "Rahmenfrist", "Beitragszeit", "Vermittlungsfähigkeit", "Zumutbare Arbeit", "Arbeitsbemühungen", "arbeitgeberähnliche Stellung", "Einstellung in der Anspruchsberechtigung", "Kurzarbeitsentschädigung", "Schlechtwetterentschädigung", "Insolvenzentschädigung", "Arbeitsmarktliche Massnahmen", "AMM", "RAV", "Arbeitslosenkasse", "Einsprache", "Versicherungsgericht"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Einarbeitung von BGer 8C_322/2026 vom 30. November 2026 zu KAE-Arbeitszeitkontrolle (Art. 31 Abs. 3 lit. a AVIG, Art. 46b AVIV) und Erlass der Rückerstattungspflicht (Art. 95 Abs. 1 AVIG, Art. 25 Abs. 1 ATSG) inkl. Verweisen auf die Kommentare zu Art. 31 AVIG und Art. 25 ATSG. search_by_case_number auf entscheidsuche.ch ergab 0 Treffer, mcp.opencaselaw.ch lieferte HTTP 404; französischen Originalvolltext ab relevancy.bger.ch geladen und die Erwägungen (E. 3.2, E. 6.1–6.3, E. 7.2) geprüft."
   - date: 2026-12-21
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -218,7 +224,7 @@ Erzielt eine versicherte Person während der Arbeitslosigkeit ein Einkommen aus 
 
 ### Kurzarbeits-, Schlechtwetter- und Insolvenzentschädigung {#kae-swe-ie}
 
-- **Kurzarbeitsentschädigung (KAE, Art. 31 ff. AVIG)**: Ermöglicht Arbeitgebern bei vorübergehenden wirtschaftlichen Auftragsrückgängen oder behördlichen Massnahmen eine Reduktion der Arbeitszeit. Die ALV vergütet dem Arbeitgeber 80 Prozent des anrechenbaren Verdienstausfalls der betroffenen Arbeitnehmer.
+- **Kurzarbeitsentschädigung (KAE, Art. 31 ff. AVIG)**: Ermöglicht Arbeitgebern bei vorübergehenden wirtschaftlichen Auftragsrückgängen oder behördlichen Massnahmen eine Reduktion der Arbeitszeit. Die ALV vergütet dem Arbeitgeber 80 Prozent des anrechenbaren Verdienstausfalls der betroffenen Arbeitnehmer. Vorausgesetzt ist eine ausreichende Kontrollierbarkeit der Arbeitszeit durch eine gleichzeitige, täglich fortlaufende betriebliche Arbeitszeitkontrolle ([Art. 31 Abs. 3 lit. a AVIG](/kommentar/avig/art-031/#h-ausschluss-mangels-bestimmbarkeit-oder-kontrollierbarkeit-abs-3-lit-a) i.V.m. Art. 46b AVIV). Fehlt ein taugliches Kontrollsystem, entfällt der Anspruch materiell und zu Unrecht bezogene Leistungen sind nach Art. 95 Abs. 1 AVIG i.V.m. Art. 25 Abs. 1 ATSG zurückzuerstatten; zudem schliesst das Fehlen eines solchen Systems im Erlassverfahren grundsätzlich den guten Glauben aus ([Kommentar zu Art. 25 ATSG](/kommentar/atsg/art-025/#c-erlassvoraussetzung-i-guter-glaube-abs-1-satz-2)). Wie das Bundesgericht in [BGer 8C_322/2026 vom 30. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.11.2026_8C_322/2026) bekräftigte, begründet das blosse Abstellen auf vermeintlich fixe Arbeitszeiten, geteilte elektronische Agenden und Absenzpläne trotz wiederholter Hinweise in Voranmeldungen und Entscheiden sowie unterlassener Erkundigung grobe Fahrlässigkeit (E. 3.2, E. 6.2 f.). Weder die Covid-19-Pandemie noch eine geringe Betriebsgrösse, fehlende juristische Fachkenntnis, ausbleibende frühere Beanstandungen der Vollzugsorgane oder ein strafrechtlicher Freispruch von Vorsatzdelikten (Art. 146 und Art. 148a StGB) entlasten; bei durchgehend nicht konformer Arbeitszeitkontrolle kommt auch kein teilweiser Erlass in Betracht (E. 6.3, E. 7.2).
 - **Schlechtwetterentschädigung (SWE, Art. 42 ff. AVIG)**: Fängt Arbeitsausfälle auf, die ausschliesslich auf Witterungsgründe zurückzuführen sind, sofern die Fortführung der Arbeiten technisch unmöglich oder für die Gesundheit der Arbeitnehmer unzumutbar ist.
 - **Insolvenzentschädigung (IE, Art. 51 ff. AVIG)**: Deckt Lohnforderungen von Arbeitnehmern für tatsächlich geleistete Arbeit während maximal der letzten vier Monate des Arbeitsverhältnisses vor der Konkurseröffnung über das Vermögen des Arbeitgebers ([BGE 142 V 488 E. 5.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-142-V-488_2016.html#consideration_5.1); [Kommentar zu Art. 51 AVIG](/kommentar/avig/art-051/#kommentierung)). Der Anspruch muss innert einer Verwirkungsfrist von 60 Tagen nach Veröffentlichung des Konkurses bei der zuständigen öffentlichen Kasse geltend gemacht werden (Art. 53 Abs. 1 AVIG).
 
@@ -314,6 +320,7 @@ Gegen Verfügungen des RAV oder der Kasse kann innert **30 Tagen** schriftlich *
 ### Für Arbeitgeber {#hinweise-arbeitgeber}
 - **Arbeitgeberbescheinigung rasch ausstellen**: Verzögerungen bei der Ausstellung der Arbeitgeberbescheinigung blockieren die Leistungsprüfung der Kasse und können Schadenersatzpflichten nach sich ziehen.
 - **Voraussetzungen bei Kurzarbeit strikt einhalten**: Kurzarbeit muss vor Beginn der kantonalen Amtsstelle vorangemeldet werden (Voranmeldefrist nach Art. 36 AVIG). Eine rückwirkende Bewilligung ist gesetzlich ausgeschlossen.
+- **Tägliche Arbeitszeitkontrolle bei Kurzarbeit lückenlos führen**: Führen Sie während des KAE-Bezugs eine gleichzeitige, täglich fortlaufende betriebliche Arbeitszeitkontrolle nach Art. 46b AVIV ([Kommentar zu Art. 31 AVIG](/kommentar/avig/art-031/#1-anforderungen-an-die-betriebliche-arbeitszeitkontrolle-art-46b-aviv-und-beweislast)). Blosse geteilte elektronische Agenden und Ferien- bzw. Absenzpläne genügen nicht und schliessen im Rückforderungsfall wegen grober Fahrlässigkeit auch einen vollständigen oder teilweisen Erlass mangels guten Glaubens aus – unabhängig von Betriebsgrösse, Pandemiesituation, fehlender Rechtskenntnis oder einem strafrechtlichen Freispruch von Vorsatzdelikten ([BGer 8C_322/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.11.2026_8C_322/2026) E. 6.3, E. 7.2; [Kommentar zu Art. 25 ATSG](/kommentar/atsg/art-025/#für-arbeitgeber-und-beitragspflichtige-unternehmen)).
 
 ## Leitentscheide {#leitentscheide}
 
@@ -338,6 +345,7 @@ Gegen Verfügungen des RAV oder der Kasse kann innert **30 Tagen** schriftlich *
 | [BGer 8C_381/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_381_2026) vom 17. November 2026 E. 4, E. 7.2 | *Portage salarial* und Beitragszeit (Art. 8 Abs. 1 lit. e, Art. 13 Abs. 1 AVIG) | Abrechnung über *Portage salarial* begründet regelmässig selbstständige Erwerbstätigkeit ohne Beitragszeit; Arbeitslosenkasse darf trotz AHV-Status vertieft prüfen. |
 | [BGer 8C_471/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026) vom 18. November 2026 E. 4.1–4.4 | Liederliche Bewerbung und überhöhte Lohnforderung (Art. 30 Abs. 1 lit. d AVIG) | Unkontrollierte, überhöhte Lohnangaben nehmen die Nichtberücksichtigung in Kauf und erfüllen auch ohne Vorkontakt Art. 45 Abs. 4 lit. b AVIV (mind. 31 Einstelltage). |
 | [BGer 8C_509/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-509-2025_2026-10-27.html) vom 27. Oktober 2026 E. 4.2, E. 5, E. 7 | Allgemeine Wartezeit (Art. 18 Abs. 1 AVIG) bei vorübergehender Arbeitsunfähigkeit | Ohne durch die IV oder eine andere Sozialversicherung abgeklärte Erwerbsunfähigkeit (Art. 40b AVIV; [BGE 144 V 202 E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-144-V-202_2018.html#consideration_4.3)) bleibt für die Wartezeit der ungekürzte versicherte Verdienst (Art. 23 Abs. 1 AVIG) massgebend – selbst bei Halbierung des Verdienstes für das Taggeld (Art. 22 AVIG). |
+| [BGer 8C_322/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.11.2026_8C_322/2026) vom 30. November 2026 E. 3.2, E. 6.3, E. 7.2 | KAE-Arbeitszeitkontrolle und Rückerstattungserlass (Art. 31 Abs. 3 lit. a, Art. 95 Abs. 1 AVIG; Art. 25 Abs. 1 ATSG) | Blosse geteilte elektronische Agenden und Absenzpläne genügen Art. 46b AVIV nicht und schliessen den guten Glauben wegen grober Fahrlässigkeit aus (kein Erlass oder Teilerlass); Pandemie, KMU-Grösse, fehlende Rechtskenntnis und ein strafrechtlicher Freispruch von Vorsatzdelikten entlasten nicht. |
 
 ## Literatur {#literatur}
 

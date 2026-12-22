@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 73 BVG"
 weight: 99
 date: 2026-12-09
-lastmod: 2026-12-09
+lastmod: 2026-12-22
 description: "Übersicht der Entscheide zu Art. 73 BVG: Klageverfahren ohne Verfügungsbefugnis, sachliche und persönliche Zuständigkeit des Berufsvorsorgegerichts, Abgrenzung zu Aufsicht und Zivilrichter, Freizügigkeit und Säule 3a, Verantwortlichkeit und Sicherheitsfonds, Vorsorgeausgleich, Verfahrensgrundsätze, Kosten, Gerichtsstand, Verzugszins."
 tags: ["Rechtsprechung", "BVG", "Berufliche Vorsorge", "Klageverfahren", "Zuständigkeit", "Berufsvorsorgegericht"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 9C_484/2026 vom 03.12.2026 (Abschnitt I) und BGer 9C_274/2021 vom 22.02.2022 (Abschnitt III). Prüfweg: entscheidsuche search_by_case_number für 9C_484/2026 ohne Treffer (total: 0), https://mcp.opencaselaw.ch/entscheid/bger_9C_484_2026 lieferte HTTP 404; französischer Original-Volltext von http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.12.2026_9C_484/2026 geladen und vollständig gelesen (Sachverhalt, E. 1–6, Dispositiv), Link direkt darauf gesetzt. BGer 9C_274/2021 über entscheidsuche (search_by_case_number + fetch, CH_BGer_009_9C-274-2021_2022-02-22) im Volltext gelesen (Sachverhalt, E. 1–6, Dispositiv) und auf document_url verlinkt."
   - date: 2026-12-09
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -13,6 +17,16 @@ revisions:
 ---
 
 ## I. Bundesgericht: Urteile 2026
+
+### [BGer 9C_484/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.12.2026_9C_484/2026)
+
+**Urteil der III. öffentlich-rechtlichen Abteilung vom 3. Dezember 2026**
+
+**Kernsatz:** Zwar verpflichtet das Bundesrecht nicht generell zur Ansetzung einer Nachfrist für die Verbesserung einer mangelhaften Klage (BGE 129 V 27), doch handelt ein kantonales Gericht willkürlich (Art. 9 BV), wenn es eine ungenügend begründete Klage ohne Ergänzungsfrist nach kantonalem Prozessrecht (hier Art. 27 Abs. 4–5 LPA-VD) für unzulässig erklärt, nachdem es den Schriftenwechsel zuvor ausdrücklich auf die Aktenedition beschränkt und damit berechtigtes Vertrauen geweckt hat, die Klage nach Erhalt der Unterlagen ergänzen zu können (Abgrenzung zu BGer 9C_274/2021). Beschwerde gutgeheissen, Rückweisung.
+
+*Gelesen: Sachverhalt, E. 1–6, Dispositiv.*
+
+---
 
 ### [BGer 9C_542/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-542-2025_2026-09-14.html)
 
@@ -270,6 +284,16 @@ revisions:
 ---
 
 ## III. Bundesgericht: weitere Urteile
+
+### [BGer 9C_274/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-274-2021_2022-02-22.html)
+
+**Urteil der II. sozialrechtlichen Abteilung vom 22. Februar 2022**
+
+**Kernsatz:** Das Berufsvorsorgegericht handelt nicht willkürlich, wenn es auf eine unsubstanziiert gebliebene Klage einer anwaltlich vertretenen Partei ohne Nachfristansetzung nach kantonalem Prozessrecht (hier Art. 89B Abs. 3 LPA/GE) nicht eintritt, sofern weder Zeitdruck noch ein sonstiger Grund die lückenhafte Eingabe erklärt; das blosse Interesse am Beginn des Verzugszinslaufs rechtfertigt keine unvollständige Klage, da die Klage nach Art. 73 BVG an keine Frist gebunden ist. Beschwerde abgewiesen.
+
+*Gelesen: Sachverhalt, E. 1–6, Dispositiv.*
+
+---
 
 ### [BGer 9C_546/2011](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-546-2011_2011-10-31.html)
 

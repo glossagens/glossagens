@@ -1,7 +1,7 @@
 ---
 title: "Zulässigkeit der Gesetzesdelegation"
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-22
 description: "Voraussetzungen für die Übertragung von Rechtsetzungsbefugnissen an Exekutive und Verwaltung: Kein verfassungsrechtlicher Ausschluss (Art. 164 BV), Delegationsnorm im formellen Gesetz, Beschränkung auf eine bestimmte Materie und Festlegung der Grundzüge im Gesetz selbst."
 tags: ["Gesetzesdelegation", "Gewaltenteilung", "Legalitätsprinzip", "Verordnungsrecht", "Normstufe", "Normdichte", "Subdelegation"]
 typ: grundlage
@@ -14,6 +14,10 @@ normen:
   - { gesetz: bv, art: art-127 }
 stichworte: ["Gesetzesdelegation", "Gewaltenteilung", "Legalitätsprinzip", "Delegationsnorm", "Gesetz im formellen Sinn", "Verordnungsrecht", "gesetzesvertretende Verordnung", "Vollziehungsverordnung", "Subdelegation", "Blankodelegation", "Normstufe", "Normdichte"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 2C_33/2026 vom 17. November 2026 (kommunaler Mindestdienst bei Streik, Art. 28 Abs. 3–4 und Art. 36 Abs. 1 BV), BGer 2C_117/2025 vom 1. Oktober 2026 (Delegationsgrundlage Art. 13 lit. b MedBG für definitiven Prüfungsausschluss, Art. 27 und Art. 190 BV) und BGer 2C_368/2025 vom 25. November 2026 (interkommunaler Finanzausgleich im Tessin, Abgrenzung zu Art. 127 Abs. 1 BV und Gewaltenteilung). Alle drei Entscheide auf entscheidsuche.ch (0 Treffer) und mcp.opencaselaw.ch (HTTP 404) nicht verfügbar; Original-Volltexte direkt ab relevancy.bger.ch geladen, verlinkt und am Urteilstext verifiziert. Querverweise auf Art. 27, 28, 36 und 127 BV ergänzt."
   - date: 2026-10-24
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -121,14 +125,15 @@ Die Anforderungen an Normstufe und Normdichte variieren je nach Rechtsbereich un
 ### Grundrechtseingriffe (Art. 36 Abs. 1 BV) {#grundrechtseingriffe}
 
 Nach [Art. 36 Abs. 1 Satz 2 BV](/kommentar/bv/art-036/#b-gesetzliche-grundlage-und-qualifizierter-gesetzesvorbehalt-abs-1-satz-1-und-2) müssen schwerwiegende Einschränkungen von Grundrechten im Gesetz selbst vorgesehen sein:
-- **Schwere Grundrechtseingriffe**: Eine Delegation an die Exekutive ist ausgeschlossen. Tatbestand, Eingriffsmodalitäten und Schranken müssen direkt im formellen Gesetz stehen ([BGE 147 I 478](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-478_2021.html#consideration_3.1.1) E. 3.1.2).
-- **Leichte Eingriffe**: Eine Regelung auf Verordnungsstufe genügt, sofern die Delegationsnorm die vier allgemeinen Kriterien erfüllt und den Verordnungsgeber hinreichend leitet.
+- **Schwere Grundrechtseingriffe**: Eine Delegation an die Exekutive ist ausgeschlossen. Tatbestand, Eingriffsmodalitäten und Schranken müssen direkt im formellen Gesetz stehen ([BGE 147 I 478](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-478_2021.html#consideration_3.1.1) E. 3.1.2). Dies gilt auch für einseitige behördliche Anordnungen eines Mindestdienstes (*service minimum*) im Streikfall: Selbst wenn eine Gemeinde über eine weite Personalautonomie verfügt (Art. 50 Abs. 1 BV), bildet die Beschränkung des Streikrechts ([Art. 28 Abs. 3 und 4 BV](/kommentar/bv/art-028/#c-erfordernis-der-formellen-gesetzlichen-grundlage-und-kommunale-mindestdienste-bger-2c_332026)) einen schweren Grundrechtseingriff, der eines formellen Gesetzes bedarf; weder eine Direktive der kommunalen Exekutive noch eine allgemeine Vollzugsklausel im Personalstatut genügt ([BGer 2C_33/2026 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026) E. 4.2, E. 7.2–7.4; vgl. [Art. 36 Abs. 1 BV](/kommentar/bv/art-036/#3-verwerfungsfälle-verletzung-von-art-36-abs-1-bv-ungenügende-grundlage)).
+- **Leichte Eingriffe und Vollzugsbestimmungen**: Eine Regelung auf Verordnungsstufe genügt, sofern die Delegationsnorm die vier allgemeinen Kriterien erfüllt und den Verordnungsgeber hinreichend leitet. Auf Bundesebene hielt das Bundesgericht etwa fest, dass der in Art. 19 Prüfungsverordnung MedBG geregelte endgültige Prüfungsausschluss nach dreimaligem Nichtbestehen in Humanmedizin durch die weite gesetzliche Delegationsnorm für das Prüfungsverfahren (Art. 13 lit. b MedBG) gedeckt ist: Als logische Folge zweier Wiederholungsmöglichkeiten konkretisiert er lediglich das gesetzliche Prüfungsobligatorium (Art. 14 MedBG), begründet keine neuen Pflichten und darf somit als Vollzugsbestimmung auf Verordnungsstufe stehen ([BGer 2C_117/2025 vom 1. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025) E. 4.5.5–4.5.8; vgl. [Art. 27 BV](/kommentar/bv/art-027/#ii-eingriffsvoraussetzungen-und-prüfungsschema-art-36-bv) sowie [Art. 36 BV](/kommentar/bv/art-036/#2-anwendungsfälle-rechtmässige-gesetzliche-grundlagen)).
 
 ### Öffentliche Abgaben (Art. 127 Abs. 1 BV) {#oeffentliche-abgaben}
 
 Im Abgaberecht gilt ein qualifizierter Gesetzesvorbehalt:
-- **Steuern und Kausalabgaben**: Nach Art. 127 Abs. 1 BV müssen der Kreis der Steuerpflichtigen, der Steuergegenstand und die Bemessungsgrundlage in den Grundzügen im formellen Gesetz festgelegt sein.
+- **Steuern und Kausalabgaben**: Nach [Art. 127 Abs. 1 BV](/kommentar/bv/art-127/#b-legalitätsprinzip-im-abgaberecht-abs-1) müssen der Kreis der Steuerpflichtigen, der Steuergegenstand und die Bemessungsgrundlage in den Grundzügen im formellen Gesetz festgelegt sein.
 - **Lockerung bei Kausalabgaben**: Für Gebühren und Vorzugslasten können die gesetzlichen Anforderungen gelockert werden, wenn das Mass der Abgabe durch überprüfbare verfassungsrechtliche Schutzprinzipien – namentlich das **Kostendeckungs-** und das **Äquivalenzprinzip** – begrenzt wird ([BGE 126 I 180](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-126-I-180_2000-06-29.html#consideration_2.) E. 2b). Fehlen solche begrenzenden Prinzipien (etwa bei Gemengsteuern oder konzessionsähnlichen Abgaben), greift der strenge Gesetzesvorbehalt ungeschmälert.
+- **Abgrenzung ausserhalb des Abgabenbegriffs**: Nicht unter [Art. 127 Abs. 1 BV](/kommentar/bv/art-127/#a-geltungsbereich-und-abgabenbegriff) fallen Ausgleichszahlungen zwischen öffentlichen Gemeinwesen wie **interkommunale Finanzausgleichsbeiträge**, selbst wenn sie von einer Gemeinde wirtschaftlich als steuerähnlich empfunden werden ([BGer 2C_368/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_2C_368/2025) E. 4.3). Legt das kantonale Gesetz den Ausgleichsbeitrag sowie die begünstigten und beitragspflichtigen Gemeinden fest (Art. 4–6 LPI/TI), darf es die technischen Berechnungsmodalitäten der Pro-Kopf-Steuerkraft mittels Delegationsnorm (Art. 7 LPI/TI) an den Regierungsrat (Art. 8 RPI/TI) übertragen (E. 4.5–4.7).
 
 ### Kriterienkatalog für die Wichtigkeit einer Regelung {#kriterien-fuer-die-wichtigkeit}
 
@@ -142,7 +147,7 @@ Welche Fragen so bedeutend sind, dass sie im formellen Gesetz geregelt sein müs
 | **Umstrittenheit & Akzeptanz** | Politisch stark umstrittene Grundsatzfragen mit erheblichem Widerstand | Weitgehend unbestrittene, fachlich-technische Ausführungsbestimmungen |
 | **Rechtsentwicklung** | Grundlegende Neuerungen im Rechtssystem | Anpassung bestehender Normen an den Stand der Technik |
 
-In BGE 133 II 331 E. 7.2.1 qualifizierte das Bundesgericht den Warnungsentzug des Führerausweises wegen Auslandtaten als wichtige Bestimmung im Sinne von Art. 164 Abs. 1 BV: Wegen der Eingriffsintensität, des grossen Adressatenkreises und der mangelnden Akzeptanz in der Bevölkerung verlangte die Massnahme eine ausdrückliche Grundlage im formellen Strassenverkehrsgesetz; die blosse Verordnungsregelung in Art. 34 VZV erwies sich als verfassungswidrig.
+In BGE 133 II 331 E. 7.2.1 qualifizierte das Bundesgericht den Warnungsentzug des Führerausweises wegen Auslandtaten als wichtige Bestimmung im Sinne von Art. 164 Abs. 1 BV: Wegen der Eingriffsintensität, des grossen Adressatenkreises und der mangelnden Akzeptanz in der Bevölkerung verlangte die Massnahme eine ausdrückliche Grundlage im formellen Strassenverkehrsgesetz; die blosse Verordnungsregelung in Art. 34 VZV erwies sich als verfassungswidrig. Umgekehrt bestätigte das Bundesgericht, dass die Anforderungen an Normstufe und Normdichte in der Leistungsverwaltung und Staatsorganisation weniger streng sind als in der Eingriffsverwaltung – namentlich dort, wo keine Rechtsstellung Privater betroffen ist, sondern Verpflichtungen zwischen Gemeinwesen im Rahmen des interkommunalen Finanzausgleichs geregelt werden ([BGer 2C_368/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_2C_368/2025) E. 4.1 und E. 4.6).
 
 In [BGE 131 II 13](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-131-II-13_2005.html#consideration_6.3) hielt das Gericht bezüglich der Entbündelung des Teilnehmeranschlusses im Fernmelderecht fest:
 
@@ -199,7 +204,7 @@ Dabei geht das Gericht in zwei Schritten vor ([BGE 141 II 169](https://entscheid
 
 ### Die Schranke von Art. 190 BV {#die-schranke-von-art-190-bv}
 
-Nach Art. 190 BV sind Bundesgesetze für das Bundesgericht massgebend. Hat die Bundesversammlung dem Bundesrat im Gesetz eine sehr weite Delegationsnorm erteilt, die nach den Kriterien von Art. 164 Abs. 1 BV an sich verfassungswidrig ist, bleibt das Bundesgericht an dieses Bundesgesetz gebunden ([BGE 131 II 13](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-131-II-13_2005.html#consideration_6.3) E. 6.3). Es prüft in diesem Fall einzig, ob sich der Bundesrat an den weiten gesetzlichen Rahmen gehalten und sein Ermessen pflichtgemäss ausgeübt hat.
+Nach Art. 190 BV sind Bundesgesetze für das Bundesgericht massgebend. Hat die Bundesversammlung dem Bundesrat im Gesetz eine sehr weite Delegationsnorm erteilt, die nach den Kriterien von Art. 164 Abs. 1 BV an sich verfassungswidrig ist, bleibt das Bundesgericht an dieses Bundesgesetz gebunden ([BGE 131 II 13](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-131-II-13_2005.html#consideration_6.3) E. 6.3). Es prüft in diesem Fall einzig, ob sich der Bundesrat an den weiten gesetzlichen Rahmen gehalten und sein Ermessen pflichtgemäss ausgeübt hat (so auch bestätigt für die weite Prüfungsverfahrens-Delegation in Art. 13 lit. b MedBG in [BGer 2C_117/2025 vom 1. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025) E. 4.5.2 und E. 4.5.6).
 
 ### Kantonales Verordnungsrecht {#kantonales-verordnungsrecht}
 
@@ -214,13 +219,13 @@ Bei kantonalen Erlassen greift Art. 190 BV nicht:
 Für die gerichtliche Durchsetzung und die anwaltliche Praxis bei der Anfechtung von Verfügungen, die auf Verordnungsrecht beruhen:
 
 1. **Angriffspunkt Normstufe vs. Normdichte**:
-   - Prüfen Sie als Erstes, ob die angewandte Norm überhaupt im Verordnungsrecht stehen darf (Normstufe). Berührt die Bestimmung schwere Grundrechtseingriffe oder zentrale Abgabenbestandteile, fehlt der Exekutive von Verfassungs wegen die Regelungskompetenz (Art. 36 Abs. 1 Satz 2 BV, Art. 127 Abs. 1 BV).
-   - Prüfen Sie anschliessend die Normdichte der gesetzlichen Delegationsklausel: Erschöpft sich das formelle Gesetz in einer Leerformel (*der Bundesrat regelt das Nähere*), liegt eine unzulässige Blankodelegation vor.
+   - Prüfen Sie als Erstes, ob die angewandte Norm überhaupt im Verordnungsrecht stehen darf (Normstufe). Berührt die Bestimmung schwere Grundrechtseingriffe oder zentrale Abgabenbestandteile, fehlt der Exekutive von Verfassungs wegen die Regelungskompetenz (Art. 36 Abs. 1 Satz 2 BV, Art. 127 Abs. 1 BV). Auch eine weit gefasste Gemeindeautonomie ersetzt bei schweren Grundrechtseingriffen – etwa bei der einseitigen Einführung eines Streikmindestdienstes – kein formelles Gesetz ([BGer 2C_33/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026) E. 4.2, E. 7.3).
+   - Prüfen Sie anschliessend die Normdichte der gesetzlichen Delegationsklausel: Erschöpft sich das formelle Gesetz in einer Leerformel (*der Bundesrat regelt das Nähere* oder *die Exekutive erlässt die notwendigen Ausführungsbestimmungen*), liegt eine unzulässige Blankodelegation vor.
 2. **Präzise Rügeführung vor Bundesgericht (Art. 106 Abs. 2 BGG)**:
-   - Die Verletzung der Gewaltenteilung und des Legalitätsprinzips unterliegt dem strengen Rügeprinzip. Es genügt nicht zu behaupten, die Verordnung sei *unangemessen* oder *ungesetzlich*. Der Beschwerdeführer muss präzise aufzeigen, welche Gesetzesbestimmung als Delegationsnorm dient, inwiefern die vier Kriterien verletzt wurden und weshalb die Verordnungsbehörde ihren Ermessensspielraum überschritten hat.
+   - Die Verletzung der Gewaltenteilung und des Legalitätsprinzips unterliegt dem strengen Rügeprinzip. Es genügt nicht zu behaupten, die Verordnung sei *unangemessen* oder *ungesetzlich*. Der Beschwerdeführer muss präzise aufzeigen, welche Gesetzesbestimmung als Delegationsnorm dient, inwiefern die vier Kriterien verletzt wurden und weshalb die Verordnungsbehörde ihren Ermessensspielraum überschritten hat. Neue Verfassungsrügen (wie Art. 127 Abs. 1 BV) müssen zwingend bereits in der Beschwerdeschrift erhoben werden; ein Nachschieben in der Replik ist verspätet ([BGer 2C_368/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_2C_368/2025) E. 2.1, E. 4.3).
 3. **Strategische Kognitionsnutzung: Bund vs. Kanton**:
-   - Richtet sich die Beschwerde gegen eine **kantonale Verordnung**, ist die Rüge der Verletzung der Gewaltenteilung besonders erfolgversprechend: Das Bundesgericht prüft die Delegationsvoraussetzungen frei.
-   - Richtet sich die Rüge gegen eine **Bundesratsverordnung**, verbietet Art. 190 BV die direkte Aufhebung des Bundesgesetzes. Die Argumentation muss daher primär darauf zielen nachzuweisen, dass der Bundesrat die Grenzen des Gesetzes überschritten hat (*ultra vires*), weil der Gesetzgeber eine derart einschneidende Verordnungsregelung weder gewollt noch autorisiert hat.
+   - Richtet sich die Beschwerde gegen eine **kantonale Verordnung**, ist die Rüge der Verletzung der Gewaltenteilung besonders erfolgversprechend: Das Bundesgericht prüft die Delegationsvoraussetzungen bei Verfassungsnormen frei (bei interkommunalen Pflichten oder reiner Staatsorganisation allerdings mit geringerer Normdichteanforderung; [BGer 2C_368/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_2C_368/2025) E. 4.1, E. 4.6).
+   - Richtet sich die Rüge gegen eine **Bundesratsverordnung**, verbietet Art. 190 BV die direkte Aufhebung des Bundesgesetzes. Die Argumentation muss daher primär darauf zielen nachzuweisen, dass der Bundesrat die Grenzen des Gesetzes offensichtlich überschritten hat (*ultra vires*) oder neue, vom Gesetz nicht getragene Pflichten schafft, statt blosse Vollzugsbestimmungen zu erlassen ([BGer 2C_117/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025) E. 4.5.2, E. 4.5.7).
 
 ---
 
@@ -240,6 +245,9 @@ Für die gerichtliche Durchsetzung und die anwaltliche Praxis bei der Anfechtung
 | [BGE 141 II 169](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-141-II-169_2015.html#consideration_3.4) | Zwangsmassnahmen im Ausländerrecht | Massstab der richterlichen Kontrolle unselbständiger Bundesratsverordnungen (Geltungskontrolle und Verfassungsmässigkeit). |
 | [BGE 144 II 454](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-144-II-454_2018.html#consideration_3.2) | Jodtabletten-Kostenüberwälzung | Gesetzwidrigkeit einer Kostenüberwälzungsverordnung mangels hinreichend bestimmter formellgesetzlicher Delegationsnorm. |
 | [BGE 147 I 478](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-147-I-478_2021.html#consideration_3.1.1) | Covid-19-Verordnung Schwyz | Gewaltenteilung, Gesetzesdelegation und Legalitätsprinzip bei epidemierechtlichen Eingriffen. |
+| [BGer 2C_117/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025) vom 1. Oktober 2026 | Eidgenössische Prüfung in Humanmedizin (MedBG) | Art. 13 lit. b MedBG als hinreichend weite Delegationsnorm (Art. 190 BV) für den definitiven Prüfungsausschluss nach drei Fehlversuchen (Art. 19 Prüfungsverordnung MedBG) als zulässige Vollzugsregelung. |
+| [BGer 2C_33/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026) vom 17. November 2026 | Kommunaler Mindestdienst bei Streiks (Stadt Genf) | Einseitig angeordneter Mindestdienst als schwere Einschränkung des Streikrechts (Art. 28 Abs. 3–4 BV); Gemeindeautonomie und offene Vollzugsklausel ersetzen kein formelles Gesetz (Art. 36 Abs. 1 BV). |
+| [BGer 2C_368/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_2C_368/2025) vom 25. November 2026 | Interkommunaler Finanzausgleich Tessin (LPI/TI, RPI/TI) | Keine Anwendung von Art. 127 Abs. 1 BV auf Finanzausgleichsbeiträge zwischen Gemeinwesen; Delegation der Berechnungsmodalitäten (Art. 7 LPI/TI) wahrt Gewaltenteilung und Legalitätsprinzip. |
 
 ---
 

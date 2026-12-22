@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 248a StPO"
 weight: 99
 date: "2024-01-01"
-lastmod: "2026-12-09"
-description: "Übersicht der massgeblichen Rechtsprechung des Bundesgerichts zu Art. 248a StPO (Zuständigkeit, Verfahren, Substanziierung, Fristen, Sachverständigenbeizug, Kostenverlegung, Triage-Pflichten)."
-tags: ["Rechtsprechung", "StPO", "Entsiegelung", "Zwangsmassnahmengericht", "Geheimnisschutz", "Art. 248a StPO", "BGer 7B_1409/2025", "BGer 7B_815/2026", "BGer 7B_978/2025", "BGer 7B_1029/2026"]
+lastmod: "2026-12-22"
+description: "Übersicht der massgeblichen Rechtsprechung des Bundesgerichts zu Art. 248a StPO (Zuständigkeit, Verfahren, Substanziierung, Fristen, Sachverständigenbeizug, Kosten- und Entschädigungsfolgen, Triage-Pflichten)."
+tags: ["Rechtsprechung", "StPO", "Entsiegelung", "Zwangsmassnahmengericht", "Geheimnisschutz", "Art. 248a StPO", "BGer 7B_1409/2025", "BGer 7B_815/2026", "BGer 7B_978/2025", "BGer 7B_1029/2026", "BGer 7B_930/2026"]
 revisions:
+  - date: "2026-12-22"
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_930/2026 vom 24.11.2026 (Fünferbesetzung, publiziert 22.12.2026): Entschädigungsanspruch nicht beschuldigter Drittpersonen im erstinstanzlichen Entsiegelungsverfahren nach Art. 434 Abs. 1 i.V.m. Art. 433 Abs. 2 StPO (Abgrenzung zu BGE 152 IV 281 und Art. 428 StPO; Antrags-, Bezifferungs- und Belegpflicht; Befugnis statt Pflicht zum abschliessenden Entscheid nach Art. 421 Abs. 2 StPO). Volltext direkt ab bger.ch geladen und alle Erwägungen geprüft (entscheidsuche.ch total: 0, mcp.opencaselaw.ch HTTP 404)."
   - date: "2026-12-09"
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -337,6 +341,23 @@ revisions:
 - **E. 3.4.1–3.4.2:** Ausreichen von Namen, Praxen/Arbeitsorten und Zeitraum bei unbestrittenem Behandlungsverhältnis für die Suche in der E-Mail-Applikation auch ohne Nennung konkreter E-Mail-Adressen.
 - **E. 3.4.3:** Durchsuchungspflicht erstreckt sich auf den Download-Ordner für heruntergeladene E-Mail-Anhänge; ohne Benennung weiterer Apps oder Cloud-Dienste keine Suchpflicht in sämtlichen theoretisch in Betracht kommenden Anwendungen.
 - **E. 3.4.4–3.4.5:** Unzulässigkeit des Abstellens auf mutmassliche Gepflogenheiten (Papierversand von Rezepten, Nichtversand von Krankenakten) und keine Pflicht zur inhaltlichen Offenlegung der Geheimnisse; Verletzung von Art. 6 StPO durch Überspannen der Substanziierungsanforderungen.
+
+---
+
+### 21. [BGer 7B_930/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026) vom 24.11.2026 — Entschädigungsanspruch nicht beschuldigter Drittpersonen im Entsiegelungsverfahren (Art. 434 Abs. 1 StPO)
+
+**Datum:** 24. November 2026 | **Signatur:** [BGer 7B_930/2026 vom 24. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026) | **Besetzung:** II. strafrechtliche Abteilung (Abrecht, van de Graaf, Koch, Kölz, Hofmann; Gerichtsschreiber Schurtenberger)
+
+**Kernsatz:** Für die Kosten- und Entschädigungsfolgen des selbstständigen erstinstanzlichen Entsiegelungsverfahrens vor dem Zwangsmassnahmengericht gelten mangels spezifischer Regeln der StPO (auch seit 1. Januar 2024) die allgemeinen Bestimmungen von Art. 416–436 StPO, nicht jedoch Art. 428 StPO. Während [BGE 152 IV 281](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-281_2026.html) E. 6 einzig die gesetzliche Grundlage für eine selbstständige Kostenauferlegung an nicht beschuldigte Drittpersonen verneinte (unter Vorbehalt von Art. 417 und Art. 420 StPO), richtet sich der Entschädigungsanspruch der nicht beschuldigten Drittperson im Entsiegelungsverfahren nach Art. 434 Abs. 1 StPO (Kausalhaftung des Staates). Verfahrens- und Anwaltskosten zur Wahrung ihrer Rechte können einen ersatzfähigen Schaden darstellen; der Anspruch wird nicht von Amtes wegen geprüft, sondern ist von der Drittperson zu beantragen, zu beziffern und zu belegen (Art. 434 Abs. 1 Satz 2 i.V.m. Art. 433 Abs. 2 StPO). Das ZMG verletzt Bundesrecht, wenn es einen beantragten Entschädigungsanspruch unter Berufung auf BGE 152 IV 281 ohne Prüfung von Art. 434 StPO verneint; allerdings ist es nach Art. 421 Abs. 2 i.V.m. Art. 434 StPO zwar berechtigt, nicht aber verpflichtet, darüber abschliessend zu entscheiden.
+
+**Sachverhalt:** Bei einer Hausdurchsuchung vom 18. März 2026 an der Wohnadresse des Beschuldigten B.________ stellte die Staatsanwaltschaft III des Kantons Zürich auch elektronische Geräte (insb. Mobiltelefone) seiner anwesenden, nicht beschuldigten Mutter A.________ sicher. Diese verlangte am 2. April 2026 anwaltlich vertreten die Siegelung und beantragte in ihrer Stellungnahme vom 23. April 2026 zum Entsiegelungsgesuch ausdrücklich eine Entschädigung. Mit Verfügung vom 15. Juni 2026 wies das Zwangsmassnahmengericht des Bezirksgerichts Zürich das Entsiegelungsgesuch vollumfänglich ab, erhob unter Verweis auf BGE 152 IV 281 keine Kosten und sprach auch keine Entschädigung zu. Auf Beschwerde von A.________ (Antrag auf Fr. 3'315.35 Entschädigung, eventualiter Rückweisung) hob das Bundesgericht die Entschädigungsverweigerung auf und wies die Sache zur Neuregelung an das ZMG zurück; im Übrigen wies es die Beschwerde ab.
+
+**Erwägungen:**
+- **E. 1.1–1.3:** Zuständigkeit des Bundesgerichts bei alleinigem Weiterzug der Entschädigungsverweigerung; Zulässigkeit der Beschwerde als Endentscheid nach Art. 90 BGG und Legitimation nach Art. 81 Abs. 1 BGG für die nicht beschuldigte Drittperson.
+- **E. 3.1:** Geltung der allgemeinen Bestimmungen von Art. 416–436 StPO und Unanwendbarkeit von Art. 428 StPO im selbstständigen erstinstanzlichen Entsiegelungsverfahren; Abgrenzung zu BGE 152 IV 281 E. 6 (der nur die Kostenauflage an Dritte, nicht deren Entschädigung betraf).
+- **E. 3.2:** Anspruch der nicht beschuldigten Drittperson auf Schadenersatz und Genugtuung nach Art. 434 Abs. 1 StPO (Kausalhaftung des Staates); Verfahrens- und Anwaltskosten als möglicher Schaden; keine Prüfung von Amtes wegen, sondern Antrags-, Bezifferungs- und Belegpflicht (Art. 434 Abs. 1 Satz 2 und Art. 433 Abs. 2 StPO).
+- **E. 3.3:** Bundesrechtsverletzung durch Verneinung eines Entschädigungsanspruchs unter Verweis auf BGE 152 IV 281 ohne Prüfung von Art. 434 StPO; Abweisung des reformatorischen Begehrens, da die Vorinstanz nach Art. 421 Abs. 2 und Art. 434 StPO berechtigt, nicht aber verpflichtet ist, darüber abschliessend zu entscheiden.
+- **E. 4:** Teilweise Gutheissung, Aufhebung von Dispositiv-Ziffer 3 und Rückweisung an das ZMG Zürich; Abweisung im Übrigen; Parteientschädigung von Fr. 4'000.-- zulasten des Kantons Zürich.
 
 
 

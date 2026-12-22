@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 12 BV"
 weight: 99
 date: 2026-11-09
-lastmod: 2026-11-09
+lastmod: 2026-12-22
 description: "Übersicht der massgebenden Leit- und Praxisentscheide zu Art. 12 BV — Recht auf Hilfe in Notlagen, Existenzsicherung, Subsidiaritätsprinzip, Beschäftigungsprogramme und Unterbringungsstandards."
 tags: ["Rechtsprechung", "BV", "Notlage", "Nothilfe", "Existenzsicherung", "Subsidiarität", "Bunkerunterbringung", "Kasuistik"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_426/2026 vom 2. Dezember 2026 (publiziert am 22.12.2026) in Abschnitt II (Nothilfezuständigkeit nach rechtskräftiger Landesverweisung, Abgrenzung von Art. 14 Abs. 1 lit. c UG/GR und Art. 40 Abs. 1 RVzEGzAAG/GR sowie Beschwerdelegitimation von Gemeinden). Entscheidsuche und opencaselaw (HTTP 404) ohne Treffer; Sachverhalt, Kernaussage und Pinpoints (Sachverhalt A, E. 1.2 f., E. 3.1 f., E. 4.1–4.3) direkt gegen den Originalvolltext auf relevancy.bger.ch geprüft."
   - date: 2026-11-09
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -90,6 +94,13 @@ revisions:
 - **Thema**: Bewegungsfreiheit / Eingrenzung nach Art. 74 AIG / Verhältnismässigkeit
 - **Kernaussage**: Eine Eingrenzung auf das Gebiet der Zuweisungsgemeinde gegenüber abgewiesenen, Nothilfe beziehenden Asylsuchenden ist nur verhältnismässig, wenn sie den Zugang zu unverzichtbaren Leistungen (Rechtsberatung, spezialisierte medizinische Notfallversorgung) nicht verunmöglicht. Rayonverbote dürfen nicht als verkappte Inhaftierung eingesetzt werden.
 - **Einschlägig für**: Begleitende Zwangsmassnahmen beim Nothilfebezug
+
+---
+
+### [BGer 8C_426/2026 vom 2. Dezember 2026 E. 3 f.](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_8C_426/2026) — Kantonale Nothilfezuständigkeit nach Landesverweisung
+- **Thema**: Personen ohne Aufenthaltsrecht / Kantonale Unterstützungspflicht vs. kommunale Unterbringungszuweisung (GR)
+- **Kernaussage**: Erlischt nach Rechtskraft einer obligatorischen strafrechtlichen Landesverweisung die vorläufige Aufnahme, verfügt die betroffene Person über kein Aufenthaltsrecht mehr, hat keinen Anspruch auf ordentliche Sozialhilfe und ist auf Nothilfe nach Art. 2 Abs. 7 UG/GR bzw. Art. 12 BV verwiesen (Sachverhalt A; E. 3.1, 4.1). Gegen einen kantonalen Rückweisungsentscheid, der die Zuständigkeit der Gemeinde zur Prüfung und Ausrichtung von Nothilfe definitiv bejaht, steht der Gemeinde die Beschwerde nach Art. 92 Abs. 1 BGG offen; ihr schutzwürdiges Interesse ist im Sozialhilferecht zu bejahen (E. 1.2, 1.3.2 f.). Im Kanton Graubünden obliegt die Unterstützungspflicht für Personen ohne Aufenthaltsrecht nach Art. 14 Abs. 1 lit. c UG/GR dem Kanton — auch dann, wenn eine Unterbringung in einem kantonalen Ausreise- oder Kollektivzentrum (Art. 35 Abs. 4 RVzEGzAAG/GR) wegen begangener Delikte nicht angezeigt ist. Aus der blossen Zuweisungs- und Aufnahmepflicht der Gemeinden zur «Unterbringung und Betreuung» nach Art. 40 Abs. 1 RVzEGzAAG/GR lässt sich willkürfrei keine kommunale Pflicht zur finanziellen Unterstützung ableiten (systematischer Vergleich mit Art. 39 Abs. 1 RVzEGzAAG/GR, der die finanzielle Unterstützung ausdrücklich erwähnt); das Übersehen von Art. 14 Abs. 1 lit. c UG/GR durch das Obergericht Graubünden verletzt das Willkürverbot (E. 4.1–4.3).
+- **Einschlägig für**: Persönlicher Schutzbereich nach Landesverweisung, Abgrenzung von kantonaler Finanzierungs- und kommunaler Unterbringungszuständigkeit sowie Beschwerdelegitimation von Gemeinden
 
 ---
 

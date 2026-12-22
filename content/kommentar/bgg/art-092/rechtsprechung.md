@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 92 BGG"
 weight: 99
 date: "2026-07-09"
-lastmod: "2026-07-09"
+lastmod: 2026-12-22
 description: "Übersicht der Entscheide zu Art. 92 BGG – Vor- und Zwischenentscheide über Zuständigkeit und Ausstand"
 tags: ["Rechtsprechung", "BGG", "Zuständigkeit", "Ausstand", "Zwischenentscheid"]
+revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 8C_426/2026 vom 2. Dezember 2026 (Qualifikation eines kantonalen Rückweisungsentscheids in einer Nothilfesache als selbständig anfechtbarer [Teil-]Zwischenentscheid nach Art. 92 Abs. 1 BGG bei definitiver Bejahung der gemeindlichen Zuständigkeit, E. 1.2). entscheidsuche__search_by_case_number ergab für CH_BGer 0 Treffer und https://mcp.opencaselaw.ch/entscheid/bger_8C_426_2026 lieferte HTTP 404; Volltext direkt über relevancy.bger.ch (JumpCGI) abgerufen und Kernaussage sowie Sachverhalt gegen Originaltext verifiziert."
 ---
 
 ## Leitentscheide (BGE)
@@ -79,6 +84,12 @@ tags: ["Rechtsprechung", "BGG", "Zuständigkeit", "Ausstand", "Zwischenentscheid
 - **Kernaussage**: Bestätigt im Kontext der Beschwerde omisso medio, dass selbständige Anfechtbarkeit besteht, «wenn der Vor- oder Zwischenentscheid die Zuständigkeit oder den Ausstand betrifft (Art. 92 BGG)» — aktuelle (2024) Referenzstelle zur Gesamtsystematik.
 - **Einschlägig für**: Abgrenzung Art. 92 zu Art. 90/91/93 BGG (Systematik, 2024)
 
+### [BGer 8C_426/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_8C_426/2026) vom 2. Dezember 2026, E. 1.2
+- **Thema**: Rückweisungsentscheid mit definitiver Bejahung der Zuständigkeit (Nothilfe)
+- **Sachverhalt**: Die Gemeinde Davos trat auf ein Unterstützungsgesuch eines abgewiesenen Asylsuchenden nach Erlöschen seiner vorläufigen Aufnahme infolge strafrechtlicher Landesverweisung nicht ein und verwies auf die Zuständigkeit des Kantons. Das Obergericht des Kantons Graubünden wies die Sache zur Beurteilung des Anspruchs auf Nothilfe an die Gemeinde zurück. Dagegen führte die Gemeinde Beschwerde in öffentlich-rechtlichen Angelegenheiten.
+- **Kernaussage**: Weist das kantonale Gericht eine Sache zur Prüfung des Anspruchs auf Nothilfe an eine Gemeinde zurück, schliesst der Entscheid das Verfahren nicht ab und ist als (Teil-)Zwischenentscheid im Sinne des BGG zu qualifizieren. Da die Zuständigkeit der Gemeinde zur Ausrichtung von Nothilfe definitiv bejaht wird, ist die Beschwerde an das Bundesgericht nach Art. 92 Abs. 1 BGG zulässig. (In der Sache hiess das Bundesgericht die Beschwerde wegen willkürlicher Nichtbeachtung von Art. 14 Abs. 1 lit. c UG/GR gut.)
+- **Einschlägig für**: Abs. 1 (Rückweisungsentscheide mit definitiver Zuständigkeitsregelung)
+
 ---
 
 ## Weitere Bemerkungen zum Rechtsmittelverhältnis
@@ -95,4 +106,4 @@ tags: ["Rechtsprechung", "BGG", "Zuständigkeit", "Ausstand", "Zwischenentscheid
 
 ---
 
-*Letzte Aktualisierung: 9. Juli 2026*
+*Letzte Aktualisierung: 22. Dezember 2026*

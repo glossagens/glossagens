@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 428 StPO"
 weight: 99
 date: 2026-06-20
-lastmod: 2026-10-23
+lastmod: 2026-12-22
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu Art. 428 StPO – Kostentragung im Rechtsmittelverfahren: Obsiegen und Unterliegen, Ausnahmen bei nachträglicher Tatbestandsverwirklichung und unwesentlicher Abänderung, Devolutiveffekt und Vorinstanzkosten, Rückweisung und Gegenstandslosigkeit."
 tags: ["Rechtsprechung", "StPO", "Kosten", "Rechtsmittelverfahren", "Obsiegen", "Unterliegen", "Rückweisung", "Revision", "Reformatio in peius"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzt um BGer 7B_930/2026 vom 24. November 2026 (E. 3.1–3.3) und BGE 152 IV 281 (E. 6.4–6.6) zur Abgrenzung von Art. 428 StPO zum erstinstanzlichen Entsiegelungsverfahren sowie zur Entschädigung nicht beschuldigter Dritter nach Art. 434 StPO. BGE 152 IV 281 via entscheidsuche-Volltext, BGer 7B_930/2026 via JumpCGI-Volltext (bger.ch) nach Prüfung auf entscheidsuche/opencaselaw verifiziert."
   - date: 2026-10-23
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -70,9 +74,21 @@ revisions:
 - **Kernaussage**: Art. 428 StPO gilt ausschliesslich im Rechtsmittelverfahren. Auf erstinstanzliche Zwischenverfahren (wie das Entsiegelungsverfahren vor dem ZMG) gelangt die Norm nicht zur Anwendung; die Kosten trägt vorläufig der Kanton nach Art. 423 Abs. 1 StPO bis zum Endentscheid nach Art. 426 StPO.
 - **Einschlägig für**: Systematischer Anwendungsbereich von Art. 428 StPO
 
+### [BGE 152 IV 281 E. 6.4–6.6](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-281_2026.html#consideration_6.4)
+- **Thema**: Unanwendbarkeit von Art. 428 StPO im Entsiegelungsverfahren; fehlende Grundlage für Kostenauflage an nicht beschuldigte Dritte
+- **Sachverhalt**: Im Rahmen einer Strafuntersuchung gegen B. ersuchte eine nicht beschuldigte Drittgesellschaft (A. S.A.) als Kontoinhaberin um Siegelung editierter Bankunterlagen. Das Zwangsmassnahmengericht des Kantons Schwyz trat mangels rechtzeitigen Siegelungsgesuchs auf das Entsiegelungsgesuch der Staatsanwaltschaft nicht ein und auferlegte der Drittgesellschaft eine Gerichtsgebühr von Fr. 700.–.
+- **Kernaussage**: Auch in der seit dem 1. Januar 2024 geltenden revidierten StPO fehlen spezifische Kostenregeln für das Entsiegelungsverfahren; es gelten die allgemeinen Bestimmungen gemäss Art. 416–436 StPO (E. 6.4). Entgegen der in der Lehre vertretenen analogen Anwendung von Art. 428 StPO fällt das Entsiegelungsverfahren vor dem Zwangsmassnahmengericht als selbstständiges erstinstanzliches Zwangsmassnahmenverfahren nicht in den Anwendungsbereich von Art. 428 StPO (E. 6.5). Unter Vorbehalt von Art. 417 und Art. 420 StPO besteht keine gesetzliche Grundlage für eine selbstständige Kostenauferlegung zulasten einer nicht beschuldigten Drittperson (E. 6.4–6.6).
+- **Einschlägig für**: Systematischer Anwendungsbereich und Abgrenzung von Art. 428 StPO
+
 ---
 
 ## II. Weitere Entscheide (BGer und Kantone)
+
+### [BGer 7B_930/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026) (24. November 2026, Fünferbesetzung)
+- **Thema**: Abgrenzung von Art. 428 StPO zum erstinstanzlichen Entsiegelungsverfahren; Entschädigung nicht beschuldigter Dritter nach Art. 434 StPO
+- **Sachverhalt**: Bei einer Hausdurchsuchung gegen ihren Sohn stellte die Staatsanwaltschaft III des Kantons Zürich auch elektronische Geräte (insb. Mobiltelefone) der nicht beschuldigten Mutter A. sicher, die anwaltlich vertreten die Siegelung verlangte. Das Bezirksgericht Zürich (Zwangsmassnahmengericht) wies das Entsiegelungsgesuch ab, erhob keine Kosten, verweigerte A. unter Bezugnahme auf BGE 152 IV 281 jedoch trotz ausdrücklichen Antrags jede Entschädigung; das Bundesgericht hiess die Beschwerde teilweise gut und wies die Sache zurück.
+- **Kernaussage**: Das Entsiegelungsverfahren vor dem Zwangsmassnahmengericht ist ein selbstständiges erstinstanzliches Zwangsmassnahmenverfahren, auf das Art. 428 StPO keine Anwendung findet; es gelten Art. 416–436 StPO (E. 3.1, im Anschluss an BGE 152 IV 281 E. 6.4 und BGE 138 IV 225 E. 8.2). Während BGE 152 IV 281 die selbstständige Kostenauflage an nicht beschuldigte Dritte (vorbehaltlich Art. 417 und Art. 420 StPO) mangels gesetzlicher Grundlage verneinte, befasste sich jener Entscheid nicht mit der Entschädigung (E. 3.1). Der Entschädigungsanspruch nicht beschuldigter Dritter im Entsiegelungsverfahren richtet sich nach Art. 434 StPO (Kausalhaftung des Staates, einschliesslich zur Rechtswahrung entstandener Verfahrens- und Anwaltskosten), setzt aber Antrag, Bezifferung und Beleg voraus (Art. 434 Abs. 1 Satz 2 i.V.m. Art. 433 Abs. 2 StPO; E. 3.2); ein abschliessender Ausschluss unter Berufung auf BGE 152 IV 281 ohne Prüfung von Art. 434 StPO verletzt Bundesrecht (E. 3.3).
+- **Einschlägig für**: Systematischer Anwendungsbereich und Abgrenzung von Art. 428 StPO (E. 3.1–3.3)
 
 ### [BGer 6B_290/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-290-2024_2024-08-13.html) (13. August 2024)
 - **Thema**: Unwesentliche Abänderung bei geringer Tagessatzsenkung und nachträglich eingetretene Umstände

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 28 BV"
 weight: 99
 date: 2026-11-25
-lastmod: 2026-11-25
-description: "Übersicht der massgebenden Leitentscheide und weiteren Entscheide zu Art. 28 BV — Koalitionsfreiheit, Sozialpartnerschaft, Loyalitätskriterium (BGer 4A_333/2025, BGE 140 I 257), Rechtmässigkeit von Streik und Aussperrung, Streikverbote für Beamte und Betriebszugang."
-tags: ["Rechtsprechung", "BV", "Koalitionsfreiheit", "Streikrecht", "Gewerkschaften", "Sozialpartner", "Loyalitätsgebot", "Friedenspflicht", "Beamtenstreik"]
+lastmod: 2026-12-22
+description: "Übersicht der massgebenden Leitentscheide und weiteren Entscheide zu Art. 28 BV — Koalitionsfreiheit, Sozialpartnerschaft, Loyalitätskriterium (BGer 4A_333/2025, BGE 140 I 257), Rechtmässigkeit von Streik und Aussperrung, Streikverbote für Beamte, kommunaler Mindestdienst (BGer 2C_33/2026) und Betriebszugang."
+tags: ["Rechtsprechung", "BV", "Koalitionsfreiheit", "Streikrecht", "Gewerkschaften", "Sozialpartner", "Loyalitätsgebot", "Friedenspflicht", "Beamtenstreik", "Mindestdienst"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_33/2026 vom 17. November 2026 (Fünferbesetzung, publiziert am 22.12.2026) zum Erfordernis der formellen gesetzlichen Grundlage für kommunale Mindestdienste («service minimum») nach Art. 28 Abs. 3 und 4 BV i.V.m. Art. 36 Abs. 1 BV sowie Abgrenzung zur Gemeindeautonomie (Art. 50 Abs. 1 BV). Prüfung: search_by_case_number auf entscheidsuche.ch ohne Treffer (total: 0), https://mcp.opencaselaw.ch/entscheid/bger_2C_33_2026 lieferte HTTP 404; französischer Original-Volltext von relevancy.bger.ch geladen und sämtliche Angaben gegen E. 1.2, 4.1–4.2, 6.6–6.7, 7.1–7.4 und 8 verifiziert."
   - date: 2026-11-25
     by: "Antigravity Subagent"
     model: "claude-opus-5-5"
@@ -117,6 +121,19 @@ Die nachfolgende Übersicht dokumentiert die massgebende Rechtsprechung des Schw
 ---
 
 ### II. Weitere Entscheide
+
+#### [BGer 2C_33/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026) (17. November 2026, publiziert am 22.12.2026) — Stadt Genf: Formelle gesetzliche Grundlage für kommunalen Mindestdienst («Service minimum»)
+
+- **Sachverhalt**: Der Verwaltungsrat (Conseil administratif) der Stadt Genf erliess am 3. November 2021 (in Kraft ab 1. Januar 2022) eine allgemeine Streikrichtlinie, deren Ziffer 6 i.V.m. Anhang 3 für 25 (ab 1. November 2024: 26) von 45 Dienststellen einen Mindestdienst («service minimum») vorsah. Auf Protest der Gewerkschaften SIT und SSP hin hielt der Verwaltungsrat mit Schreiben vom 13. März 2025 am Mindestdienst fest, reduzierte ihn aber auf 19 Dienststellen mit geschätzt 306 bis 333 von rund 4'000 Beschäftigten. Die Chambre administrative der Genfer Cour de justice hiess die Beschwerde der Gewerkschaften teilweise gut und hob das Schreiben vom 13. März 2025 sowie Ziffer 6 der Richtlinie mangels formeller gesetzlicher Grundlage auf (ATA/1301/2025 vom 25. November 2025). Die Stadt Genf erhob Beschwerde beim Bundesgericht und rügte unter anderem eine Verletzung ihrer Gemeindeautonomie (Art. 50 BV).
+- **Kernaussage (E. 1.2, 4.1–4.2, 6.6–6.7, 7.2–7.4, 8)**:
+  1. **Rechtsweg im kollektiven Arbeitsrecht:** Die Ausschlussklausel nach Art. 83 lit. g BGG für nichtvermögensrechtliche Streitigkeiten aus öffentlich-rechtlichen Arbeitsverhältnissen ist auf kollektiv-arbeitsrechtliche Streitigkeiten über gewerkschaftliche Rechte und das Streikrecht (Art. 28 Abs. 3 BV) nicht anwendbar (E. 1.2).
+  2. **Gemeindeautonomie in den Schranken des Verfassungsrechts:** Die Genfer Gemeinden geniessen im Personalwesen – mangels abweichender kantonaler Vorschrift auch bezüglich der Organisation eines Mindestdienstes – eine weite Autonomie, doch gilt diese nach Art. 50 Abs. 1 BV und Art. 132 Abs. 2 Cst-GE nur in den Schranken der Verfassung und des Gesetzes (E. 4.1–4.2).
+  3. **Anfechtbare Allgemeinverfügung:** Die Richtlinie mit Konkretisierung der betroffenen Dienststellen und Personalzahlen durfte in Verbindung mit dem Schreiben vom 13. März 2025 willkürfrei als anfechtbare Allgemeinverfügung («décision générale» i.S.v. Art. 4 LPA/GE) qualifiziert werden (E. 6.6–6.7).
+  4. **Schwere Einschränkung und formelle gesetzliche Grundlage:** In Fortführung von [BGE 144 I 306 E. 4.4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-144-I-306_2018.html#consideration_4.4) stellt jedes Streikverbot – und ebenso die einseitige Anordnung eines Mindestdienstes («service minimum») – eine schwere Grundrechtseinschränkung dar, die gemäss Art. 28 Abs. 4 i.V.m. Art. 36 Abs. 1 BV zwingend einer formellen gesetzlichen Grundlage bedarf. Eine Exekutivrichtlinie oder eine blosse offene Vollzugsklausel im kommunalen Personalstatut (Art. 4 Abs. 2 des Personalstatuts der Stadt Genf) genügt nicht (E. 7.2–7.4). Die Rückweisung verpflichtet die Stadt nicht zur Gesetzgebung, sondern stellt klar, dass sie hierfür das Gemeindeparlament (Conseil municipal) einbinden müsste, falls sie am Mindestdienst festhält (E. 8).
+- **Ausgang**: Abweisung der Beschwerde in öffentlich-rechtlichen Angelegenheiten; Nichteintreten auf die subsidiäre Verfassungsbeschwerde (Fünferbesetzung).
+- **Einschlägig für**: Streikrecht im öffentlichen Dienst auf kommunaler Ebene, Mindestdienst («Service minimum»), Erfordernis des formellen Gesetzes (Art. 28 Abs. 4, Art. 36 Abs. 1 BV), Gemeindeautonomie (Art. 50 Abs. 1 BV).
+
+---
 
 #### [BGer 4A_333/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-333-2025_2026-07-24.html) (24. Juli 2026, publiziert am 25.11.2026) — Rehabilitation und zeitliche Schranken des Loyalitätskriteriums
 

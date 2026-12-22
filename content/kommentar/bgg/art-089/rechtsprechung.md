@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 89 BGG"
 weight: 99
 date: 2026-05-31
-lastmod: "2026-09-25"
+lastmod: 2026-12-22
 description: "Übersicht der massgebenden Rechtsprechung des Bundesgerichts zu Art. 89 BGG (Beschwerderecht in öffentlich-rechtlichen Angelegenheiten, Individuallegitimation, Gemeinwesenlegitimation und ideelle Verbandsbeschwerde)."
 tags: ["Rechtsprechung", "BGG", "Beschwerderecht", "Beschwerdelegitimation", "Verbandsbeschwerde"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer-Update: 8C_426/2026, 1C_694/2025, 2C_33/2026 und 1C_477/2025 unter «Weitere Bundesgerichtsentscheide» aufgenommen. Prüfergebnis: entscheidsuche.ch ohne Treffer für die BGer-Urteile, mcp.opencaselaw.ch HTTP 404; alle Kernaussagen und Pinpoints direkt gegen die Original-Volltexte auf relevancy.bger.ch geprüft."
   - date: 2026-09-25
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -77,6 +81,32 @@ revisions:
 
 ---
 
+### [BGer 1C_477/2025 vom 7. Dezember 2026 E. 1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=07.12.2026_1C_477/2025) (5er-Besetzung, Gutheissung)
+- **Thema**: Nachbarbeschwerde im Bau- und Umweltrecht; besondere Betroffenheit durch Geruchsimmissionen eines Legehennenstalls
+- **Sachverhalt**: Eigentümer und Eigentümerin benachbarter Parzellen fochten die Baubewilligung für den Neubau eines Ökonomiegebäudes (Legehennenstall mit Weide und Futtersilos) wegen Verletzung luftreinhalterechtlicher Abstandsvorschriften an; das Verwaltungsgericht des Kantons Bern wies ihre Beschwerde ab, das Bundesgericht hiess die Beschwerde gut und wies die Sache zurück.
+- **Kernaussage**: Eigentümer und Eigentümerin benachbarter Parzellen, die am vorinstanzlichen Verfahren teilgenommen haben, sind aufgrund der zu erwartenden Geruchsimmissionen eines geplanten Legehennenstalls vom Bewilligungsentscheid in schutzwürdigen Interessen besonders betroffen und zur Beschwerde nach Art. 89 Abs. 1 BGG legitimiert.
+- **Einschlägig für**: Art. 89 Abs. 1 BGG
+
+### [BGer 8C_426/2026 vom 2. Dezember 2026 E. 1.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_8C_426/2026) (Gutheissung)
+- **Thema**: Gemeindelegitimation nach der allgemeinen Legitimationsklausel im Sozialhilfebereich (Nothilfe nach Art. 12 BV)
+- **Sachverhalt**: Nach Erlöschen der vorläufigen Aufnahme eines strafrechtlich des Landes verwiesenen Asylsuchenden trat die Gemeinde Davos auf dessen Unterstützungsgesuch nicht ein; das Obergericht des Kantons Graubünden wies die Sache zur Prüfung und Beurteilung des Anspruchs auf Nothilfe an die Gemeinde zurück. Das Bundesgericht trat auf die Beschwerde der Gemeinde ein und hiess sie wegen willkürlicher Nichtanwendung von Art. 14 Abs. 1 lit. c UG/GR (kantonale Unterstützungspflicht) gut.
+- **Kernaussage**: Die Legitimation einer Gemeinde im Rahmen der Sozialhilfe ist nach der allgemeinen Legitimationsklausel (Art. 89 Abs. 1 BGG i.V.m. BGE 140 V 328 E. 6.6) in der Regel gegeben, sofern nicht eine präjudizielle Wirkung fehlt oder ganz unerhebliche Rechtsfolgen im Raum stehen. Bejaht das angefochtene kantonale Urteil die Zuständigkeit der beschwerdeführenden Gemeinde für die Prüfung und Ausrichtung von Nothilfe im Sinne von Art. 12 BV, liegt ein schutzwürdiges Interesse der Gemeinde an dessen Änderung vor.
+- **Einschlägig für**: Art. 89 Abs. 1 und Abs. 2 lit. c BGG
+
+### [BGer 2C_33/2026 vom 17. November 2026 E. 1.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_2C_33/2026) (5er-Besetzung, französisch)
+- **Thema**: Gemeindelegitimation nach Art. 89 Abs. 2 lit. c BGG bei Berufung auf die Gemeindeautonomie in der Personalverwaltung
+- **Sachverhalt**: Die Stadt Genf focht ein Urteil der Cour de justice des Kantons Genf an, welches die Einführung eines Mindestbetriebs im Streikfall per Verwaltungsrichtlinie mangels formell-gesetzlicher Grundlage aufgehoben hatte; das Bundesgericht trat auf die Beschwerde ein, wies sie in der Sache jedoch ab.
+- **Kernaussage**: Beruft sich eine Gemeinde auf die ihr im Bereich der Personalverwaltung zustehende Gemeindeautonomie, ist ihr die Beschwerdebefugnis nach Art. 89 Abs. 2 lit. c BGG zuzuerkennen. Ob die Gemeinde im betreffenden Bereich tatsächlich autonom ist, bildet keine Eintretensfrage, sondern eine Frage der materiellen Beurteilung.
+- **Einschlägig für**: Art. 89 Abs. 2 lit. c BGG
+
+### [BGer 1C_694/2025 vom 5. November 2026 E. 1.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=05.11.2026_1C_694/2025)
+- **Thema**: Gemeindelegitimation nach Art. 89 Abs. 2 lit. c BGG bei vertretbarer Berufung auf die Gemeindeautonomie im Baubewilligungsverfahren
+- **Sachverhalt**: Das Amt für Baubewilligungen der Stadt Zürich focht im Namen der Stadt einen Rückweisungsentscheid des Zürcher Verwaltungsgerichts zur Durchführung eines nachträglichen Baubewilligungsverfahrens an; das Bundesgericht bejahte die Legitimation unter Art. 89 Abs. 2 lit. c BGG, wies die Beschwerde jedoch ab, soweit darauf einzutreten war.
+- **Kernaussage**: Beruft sich eine Gemeinde in vertretbarer Weise auf die Garantie der Gemeindeautonomie — vorliegend hinsichtlich einer behaupteten unzulässigen Einmischung in die Auslegung des städtischen Rechts zum Baubewilligungsverfahren —, ist sie nach Art. 89 Abs. 2 lit. c BGG zur Beschwerde legitimiert. Ob die beanspruchte Autonomie tatsächlich besteht und im konkreten Fall verletzt wurde, ist Sache der materiellen Beurteilung.
+- **Einschlägig für**: Art. 89 Abs. 2 lit. c BGG
+
+---
+
 ### BGer 1C_93/2025 — ISOS-Schutzziel B begründet keinen absoluten Erhaltungsanspruch; Verbandslegitimation
 
 - **Thema**: Verbandslegitimation bei Baubewilligung in der Bauzone; ISOS-Schutzziel B
@@ -85,4 +115,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 17.06.2026*
+*Letzte Aktualisierung: 22.12.2026*

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 9 StPO — Anklagegrundsatz"
 weight: 99
 date: 2026-05-24
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 description: "Umfassende Rechtsprechungsübersicht zu Art. 9 StPO (Anklagegrundsatz): Leitentscheide und Bundesgerichtsurteile zu Umgrenzungs- und Informationsfunktion, Bestimmtheitsgebot, Mittäterschaft, subjektivem Tatbestand, Sachverhaltsbindung, Strafbefehlsverfahren und kantonaler Praxis."
 tags: ["Rechtsprechung", "StPO", "Anklagegrundsatz", "Bestimmtheitsgebot", "Akkusationsprinzip", "Strafbefehl", "Mittäterschaft", "Immutabilität"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_391/2025 vom 12.11.2026 (Fünferbesetzung, Abweisung; Verurteilung wegen gewerbsmässigen Betrugs nach Art. 146 Abs. 2 StGB trotz Anklage des blossen Grundtatbestands nach Art. 146 Abs. 1 StGB bei Vorhalt nach Art. 344 StPO und Umschreibung von Zeitraum, Einzelakten, Deliktssumme und Verwendung für den Lebensunterhalt; zulässige Konkretisierung untergeordneter Randelemente; E. 3.3.3, E. 3.4.2). Volltext via relevancy.bger.ch geprüft (entscheidsuche ohne Treffer, opencaselaw HTTP 404)."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -79,6 +83,12 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (BGer und Kantone)
+
+### [BGer 6B_391/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=12.11.2026_6B_391/2025) (12. November 2026; Fünferbesetzung)
+- **Thema**: Anklagegrundsatz und Immutabilitätsprinzip bei Verurteilung wegen eines Qualifikationstatbestands (gewerbsmässiger Betrug, Art. 146 Abs. 2 StGB) trotz Anklage nur des Grundtatbestands (Art. 146 Abs. 1 StGB) sowie zulässige Konkretisierung untergeordneter Randelemente
+- **Sachverhalt**: Die Staatsanwaltschaft See/Oberland warf der Beschwerdeführerin vor, zwischen Oktober 2019 und November 2020 (ca. 13 Monate) in sechs Fällen (davon zweimal im Versuchsstadium) zwei Opfer getäuscht (Auftreten als Heilerin bzw. Vorspiegelung eines Nierentumors der Tochter), dabei Fr. 51'000.– erlangt (weitere Fr. 17'000.– angestrebt) und das Bargeld für die Deckung ihres Lebensunterhalts verwendet zu haben. Rechtlich nannte die Anklageschrift nur den Grundtatbestand (Art. 146 Abs. 1 StGB). Sowohl das Bezirksgericht als auch das Obergericht des Kantons Zürich verurteilten die Beschuldigte indessen — mit Vorhalt nach Art. 344 StPO — wegen gewerbsmässigen Betrugs (aArt. 146 Abs. 2 StGB). Vor Bundesgericht rügte die Beschuldigte, die Anklage enthalte keine Behauptung zur Gewerbsmässigkeit oder zu einem Entschluss zur mehrfachen Deliktsbegehung, und beanstandete zudem tatsächliche Ergänzungen der Vorinstanz (Berechnung des monatlichen Durchschnittseinkommens, Aufgleisen der Treffen, Begleitung durch ein fremdes Kind).
+- **Kernaussage**: Das Gericht ist gemäss Art. 350 Abs. 1 StPO an den in der Anklage umschriebenen Sachverhalt gebunden, nicht aber an deren rechtliche Würdigung (E. 3.3.3.2). Dass die Anklageschrift rechtlich nur Art. 146 Abs. 1 StGB aufführt, steht einer Verurteilung wegen gewerbsmässigen Betrugs nicht entgegen, sofern ein Würdigungsvorbehalt nach Art. 344 StPO erfolgt und der Anklagesachverhalt den Hergang der einzelnen Taten innerhalb des Zeitraums, den jeweiligen Deliktsbetrag und dessen Verwendung zur Deckung des Lebensunterhalts beschreibt; Ausführungen dazu, ob und wann sich die beschuldigte Person zur mehrfachen Deliktsbegehung entschloss oder ob eine rechtliche Handlungseinheit vorliegt, sind nicht erforderlich (E. 3.4.2). Bei den gerügten tatsächlichen Ergänzungen handelt es sich um untergeordnete Konkretisierungen bzw. tatsächliche Randelemente, die gegenüber dem angeklagten Kernverhalten in den Hintergrund treten und die Verteidigung weder verunmöglicht noch neue Anschuldigungen eingeführt haben (E. 3.4.2). Abweisung der Beschwerde, soweit darauf einzutreten war.
+- **Einschlägig für**: Abs. 1 StPO (i.V.m. Art. 325, Art. 344 und Art. 350 Abs. 1 StPO)
 
 ### [BGer 6B_429/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html) (4. November 2026)
 - **Thema**: Bestimmtheitsgebot bei gehäuften und regelmässigen Sexualdelikten über mehrere Jahre gegenüber einem volljährigen Opfer in einer von struktureller Gewalt geprägten Abhängigkeitsbeziehung
@@ -156,4 +166,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 21. Dezember 2026*
+*Letzte Aktualisierung: 22. Dezember 2026*

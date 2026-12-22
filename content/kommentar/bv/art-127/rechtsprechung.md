@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 127 BV"
 weight: 99
 date: 2026-11-22
-lastmod: 2026-12-01
+lastmod: 2026-12-22
 description: "Übersicht der Leitentscheide und weiteren Rechtsprechung zu Art. 127 BV – Grundsätze der Besteuerung."
 tags: ["Rechtsprechung", "BV", "Steuerrecht", "Legalitätsprinzip", "Leistungsfähigkeitsprinzip", "Doppelbesteuerung"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_368/2025 vom 25. November 2026 zur fehlenden Anwendbarkeit von Art. 127 Abs. 1 BV auf interkommunale Finanzausgleichsbeiträge (RPI/TI), zur Zulässigkeit der Verordnungsdelegation von Berechnungsmodalitäten sowie zur Verspätung erst in der Replik erhobener Verfassungsrügen. Prüfung auf entscheidsuche.ch (0 Treffer) und https://mcp.opencaselaw.ch/entscheid/bger_2C_368_2025 (HTTP 404); italienischen Original-Volltext direkt über http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_2C_368/2025 geladen, darauf verlinkt und Sachverhalt, Kernaussage sowie Pinpoints am Volltext verifiziert (D.1); kein Hugo-Build und kein Audit-Lauf."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -86,6 +90,11 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Keine Anwendbarkeit von Art. 127 Abs. 1 BV auf interkommunale Finanzausgleichsbeiträge
+[BGer 2C_368/2025 vom 25. November 2026 E. 2.1 und 4.1–4.7](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_2C_368/2025)
+* **Sachverhalt:** Die Tessiner Gemeinde Cadempino focht eine am 4. Juni 2025 vom Regierungsrat beschlossene und rückwirkend per 1. Juni 2025 in Kraft gesetzte Änderung von Art. 8 Abs. 2 und 3 der Vollzugsverordnung zum interkommunalen Finanzausgleichsgesetz (RPI/TI) über die Berechnung der Pro-Kopf-Steuerkraft (Fünfjahresdurchschnitte der Jahre vier bis acht vor dem Berechnungsjahr) an, die ihr für 2026 eine geschätzte Mehrbelastung von Fr. 900'000.– verursachte. Nach Erlass einer Übergangsregelung für 2025 (Art. 36a RPI/TI) rügte sie in der Replik unter anderem eine Verletzung von Art. 127 Abs. 1 BV und des Gewaltenteilungsprinzips (Art. 51 Cost./TI), weil Berechnungsparameter einer «einer Steuer gleichstellbaren» Abgabe nicht per Verordnung geregelt werden dürften.
+* **Kernaussage:** Die Berufung auf Art. 127 Abs. 1 BV erst in der Replik ist verspätet (Art. 42 Abs. 2 i.V.m. Art. 106 Abs. 2 BGG). Zudem wäre die Rüge auch materiell abzuweisen: Art. 127 Abs. 1 BV gilt für Steuern und Kausalabgaben, nicht aber für interkommunale Finanzausgleichsbeiträge, selbst wenn diese für die Gemeinden wirtschaftlich mit einer Steuer vergleichbar erscheinen. Da Art. 4–6 LPI/TI die Grundzüge des Ausgleichsbeitrags sowie die begünstigten und beitragspflichtigen Gemeinden im formellen Gesetz regeln und nicht Rechtsstellungen einzelner Steuerpflichtiger betroffen sind, bleibt die Delegation der Berechnungsmodalitäten an die kantonale Exekutive gemäss Art. 7 LPI/TI auch vor dem allgemeinen Legalitätsprinzip (Art. 5 Abs. 1 BV) und der kantonalen Gewaltenteilung zulässig.
 
 ### Tatsächliche Verwaltung bei Briefkastendomizil, Mitwirkungspflicht und Veranlagungszuständigkeit nach Art. 22 Abs. 1 StHG
 [BGer 9C_392/2026 vom 17. November 2026 E. 3.3, 4.2–4.3 und 5.1–5.4](https://mcp.opencaselaw.ch/entscheid/bger_9C_392_2026)

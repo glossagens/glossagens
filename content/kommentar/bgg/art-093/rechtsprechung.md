@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 93 BGG"
 weight: 99
 date: 2026-07-09
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 93 BGG – Vor- und Zwischenentscheide, nicht wieder gutzumachender Nachteil (lit. a), Verfahrensökonomie (lit. b)"
 tags: ["Rechtsprechung", "BGG", "Zwischenentscheid", "nicht wieder gutzumachender Nachteil", "Verfahrensökonomie"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 1C_694/2025 vom 5. November 2026 (Rückweisungsentscheid an die Bausektion des Stadtrats von Zürich zur Durchführung eines nachträglichen Baubewilligungsverfahrens als Zwischenentscheid nach Art. 93 BGG; Bejahung des nicht wieder gutzumachenden Nachteils nach Art. 93 Abs. 1 lit. a BGG bei Vorgaben für das Baubewilligungsverfahren gegenüber einer sich auf Art. 50 BV berufenden Gemeinde, E. 1.4). Entscheidsuche-Abfrage (search_by_case_number) ergab total: 0 und https://mcp.opencaselaw.ch/entscheid/bger_1C_694_2025 lieferte HTTP 404; Volltext direkt von http://relevancy.bger.ch/cgi-bin/JumpCGI?id=05.11.2026_1C_694/2025 abgerufen, Sachverhalt und Kernaussage gegen Originaltext verifiziert und direkt auf relevancy.bger.ch verlinkt."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -212,6 +216,12 @@ revisions:
 - **Kernaussage**: Ein kantonaler Beschwerdeentscheid über eine Beweismittelbeschlagnahme nach Art. 263 Abs. 1 lit. a StPO schliesst das laufende Strafverfahren nicht ab und stellt einen selbständig eröffneten Zwischenentscheid im Sinne von Art. 93 BGG dar, bei dem Art. 93 Abs. 1 lit. b BGG ausser Betracht fällt (E. 1.1–1.2). Zwar verursacht eine Beweismittelbeschlagnahme nach der Rechtsprechung grundsätzlich keinen nicht wieder gutzumachenden Nachteil rechtlicher Natur; eine Ausnahme von diesem Grundsatz liegt jedoch insbesondere dann vor, wenn das Gesetz ausdrücklich die sofortige Rückgabe aus den Akten respektive Vernichtung rechtswidrig erhobener Beweise vorsieht, wie dies namentlich in Art. 248 Abs. 3 StPO der Fall ist (E. 1.3, mit Verweis auf BGE 136 IV 92 E. 4.1 und BGE 144 IV 127 E. 1.3.1). Verlangt die beschwerdeführende Partei gestützt auf Art. 248 Abs. 3 StPO die sofortige Rückgabe der sichergestellten Aufzeichnungen und Gegenstände, legt sie damit einen nicht wieder gutzumachenden Nachteil im Sinne von Art. 93 Abs. 1 lit. a BGG hinreichend dar (E. 1.3). In der Sache hiess das Bundesgericht die Beschwerde teilweise gut, bejahte in analoger Anwendung von Art. 248 Abs. 3 StPO einen Anspruch auf sofortige Rückgabe des Computers sowie auf Vernichtung allfälliger Datensicherungen und wies die Sache betreffend Siegelungsfähigkeit der Medikamentenverpackungen zurück (E. 3.2–3.5 und 4).
 - **Einschlägig für**: Abs. 1 (Zwischenentscheid bei Beweismittelbeschlagnahme), Abs. 1 lit. a (Ausnahme bei gesetzlichem Rückgabeanspruch nach Art. 248 Abs. 3 StPO), Abs. 1 lit. b
 
+### [BGer 1C_694/2025 vom 5. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=05.11.2026_1C_694/2025)
+- **Thema**: Rückweisungsentscheid an kommunale Baubewilligungsbehörde zur Durchführung eines nachträglichen Baubewilligungsverfahrens; nicht wieder gutzumachender Nachteil bei Vorgaben für das Baubewilligungsverfahren und Gemeindeautonomie (Art. 50 BV)
+- **Sachverhalt**: Das Amt für Baubewilligungen der Stadt Zürich erteilte am 15. Februar 2023 unter Nebenbestimmungen eine Änderungsbewilligung zum Umbau eines Appartementhauses in Zürich-Hottingen. Nachdem das Baurekursgericht den Rekurs der Bauherrschaft grösstenteils abgewiesen hatte, hob das Verwaltungsgericht des Kantons Zürich am 2. Oktober 2025 die Änderungsbewilligung auf und wies die Sache an die Bausektion des Stadtrats von Zürich zurück, damit diese ein nachträgliches Baubewilligungsverfahren nach § 341 PBG/ZH durchführe, da die baubewilligungspflichtigen Änderungen bereits ohne rechtskräftige Bewilligung ausgeführt worden waren. Dagegen erhob das Amt für Baubewilligungen im Namen der Stadt Zürich Beschwerde in öffentlich-rechtlichen Angelegenheiten wegen Verletzung der Gemeindeautonomie.
+- **Kernaussage**: Da der Stadt Zürich bei der Durchführung des angeordneten nachträglichen Baubewilligungsverfahrens ein gewisser Spielraum verbleibt, liegt kein Endentscheid nach Art. 90 BGG, sondern ein Zwischenentscheid im Sinne von Art. 93 BGG vor (E. 1.4). Macht ein Rückweisungsentscheid der Gemeinde Vorgaben für die Durchführung des Baubewilligungsverfahrens, bewirkt er für diese einen nicht wieder gutzumachenden Nachteil nach Art. 93 Abs. 1 lit. a BGG: Der Gemeinde, die sich nach Art. 50 BV auf die Gemeindeautonomie berufen kann (und gestützt auf Art. 89 Abs. 2 lit. c BGG zur Beschwerde legitimiert ist, E. 1.3), ist nicht zuzumuten, einer von ihr als falsch erachteten Weisung Folge zu leisten, um später ihren eigenen Entscheid anzufechten (E. 1.4, mit Verweis auf BGE 133 II 409 E. 1.2). Materiell wies das Bundesgericht die Beschwerde ab, soweit darauf einzutreten war, da weder das rechtliche Gehör noch die Gemeindeautonomie verletzt waren (E. 3–7).
+- **Einschlägig für**: Abs. 1 (Rückweisungsentscheid im Baurecht als Zwischenentscheid), Abs. 1 lit. a (nicht wieder gutzumachender Nachteil für Gemeinden bei Verfahrensvorgaben / Art. 50 BV)
+
 ### [BGer 1C_548/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_548_2026)
 - **Thema**: Verweigerter Entzug der aufschiebenden Wirkung bei einer Verbandsbeschwerde gegen einen Naturschutzbeschluss («Aaredelta am Bielersee»); nicht wieder gutzumachender Nachteil bei Verzögerung nationalen Biotopschutzes
 - **Sachverhalt**: Mit Schutzbeschluss vom 18. Mai 2026 stellte die Wirtschafts-, Energie- und Umweltdirektion des Kantons Bern das «Aaredelta am Bielersee» unter kantonalen Schutz, sah dabei aber in den Zonen A (Gebiet im Bielersee) und B1 (Badebereich Hagneck) jeweils vom 1. Juni bis 30. September Ausnahmen von den Schutzbestimmungen vor. Der Schweizer Vogelschutz SVS/BirdLife Schweiz erhob am 26. Juni 2026 Beschwerde beim Verwaltungsgericht des Kantons Bern mit dem Ziel, die Zonen A und B1 streichen und die Schutzbestimmungen anpassen zu lassen, und beantragte insbesondere den Entzug der aufschiebenden Wirkung, damit der Schutzbeschluss bereits während des hängigen Verfahrens umgesetzt werden könne. Mit Verfügung vom 27. August 2026 wies die Instruktionsrichterin das Gesuch um Entzug der aufschiebenden Wirkung ab.
@@ -242,4 +252,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 21. Dezember 2026*
+*Letzte Aktualisierung: 22. Dezember 2026*

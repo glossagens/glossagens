@@ -143,6 +143,30 @@ Aufgrund des täglichen Rechtsprechungs-Monitors (Abgleich von Leitentscheiden v
 - **Leitentscheid**: [BVGer F-5785/2026 vom 2. November 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_F-5785-2026_2026-11-02.pdf) (erfasst am 20.12.2026 im Annex auf bger-update.ch, E. 1.3.3–1.3.7)
 - **Relevanz für die Praxis**: Klärt den Vollzugscharakter der siebenmonatigen, nicht verlängerbaren Ausreisefrist nach Art. 18 Abs. 1 und 2 AsylV 2: Auch aus Kulanz gewährte Fristerstreckungen durch das SEM begründen keinen neuen Anspruch; die Mitteilung des endgültigen Einzugs sichergestellter Vermögenswerte ist ein blosser Realakt ohne Verfügungscharakter (`Art. 5`, `Art. 25 VwVG`). Ergänzt das Thema `asylverfahren` und die `AsylG`-Kommentare um das Finanzierungs- und Sonderabgaberecht.
 
+### 31. Art. 434 StPO — Entschädigung nicht beschuldigter Drittpersonen im erstinstanzlichen Entsiegelungsverfahren (Strafprozessrecht)
+- **Leitentscheid**: [BGer 7B_930/2026 vom 24. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026) (publiziert am 22.12.2026, Fünferbesetzung, teilweise Gutheissung, E. 3.1–3.3)
+- **Relevanz für die Praxis**: Schliesst die im Anschluss an `BGE 152 IV 281` (keine Kostenauferlegung an nicht beschuldigte Dritte) offene Lücke zur Entschädigung: Im erstinstanzlichen Entsiegelungsverfahren vor dem Zwangsmassnahmengericht richtet sich der Ersatz von Anwalts- und Verfahrenskosten Dritter nach Art. 434 Abs. 1 StPO (i.V.m. Art. 433 Abs. 2 StPO Antrags-, Bezifferungs- und Belegpflicht). Während `Art. 248`, `Art. 248a`, `Art. 428` und `Art. 433 StPO` kommentiert sind, fehlt `Art. 434 StPO` trotz Führung in den Themen `kosten-und-entschaedigungen-im-strafprozess` und `beschlagnahme-einziehung-und-ersatzforderung`.
+
+### 32. Art. 11 Abs. 2 USG (i.V.m. Art. 3 LRV) — Vorsorgeprinzip bei Tierhaltungsanlagen, Cercl'Air-Empfehlung Nr. 36 und Immissionsprognosen (Umweltrecht)
+- **Leitentscheid**: [BGer 1C_477/2025 vom 7. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=07.12.2026_1C_477/2025) (publiziert am 22.12.2026, Fünferbesetzung, Gutheissung, E. 2–5)
+- **Relevanz für die Praxis**: Klärt in Fünferbesetzung für Baubewilligungen von Tierhaltungsanlagen (hier Legehennenstall), dass das Vorsorgeprinzip nach Art. 11 Abs. 2 USG i.V.m. Art. 3 LRV gesondert von der Prüfung übermässiger Immissionen nachzuweisen ist und nicht durch eine blosse Immissionsprognose ersetzt wird; zudem anerkennt das Bundesgericht die Cercl'Air-Empfehlung Nr. 36 als neue massgebliche technische Grundlage neben Agroscope 2018. Im `USG` fehlt `Art. 11 USG` bislang trotz Nennung im Thema `baubewilligung-mobilfunkantennen`.
+
+### 33. Art. 13 lit. b MedBG (SR 811.11) — Gesetzesdelegation und definitiver Prüfungsausschluss nach drei Fehlversuchen (Hochschul- und Berufszulassungsrecht)
+- **Leitentscheid**: [BGer 2C_117/2025 vom 1. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.10.2026_2C_117/2025) (publiziert am 22.12.2026, Fünferbesetzung, E. 1.3 und E. 4.1–4.5)
+- **Relevanz für die Praxis**: Bestätigt in Fünferbesetzung die Rechtsprechung seit `BGE 116 Ib 410`, wonach Art. 13 lit. b MedBG dem Bundesrat eine hinreichende formellgesetzliche Delegationsgrundlage für den definitiven Ausschluss nach dreimaligem Nichtbestehen einer eidgenössischen Medizinalprüfung (Art. 19 Prüfungsverordnung MedBG) bietet, und grenzt die Zulässigkeit unter `Art. 83 lit. t BGG` für organisatorische Fragen ab. Das `MedBG` besitzt bei Glossagens noch keinen Artikelkommentar.
+
+### 34. Art. 12 Abs. 2 BPG (SR 172.220.1) — Probezeitkündigung und Fürsorgepflicht im öffentlichen Personalrecht des Bundes
+- **Leitentscheid**: [BGer 1C_168/2026 vom 24. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_1C_168/2026) (publiziert am 22.12.2026, E. 3–6)
+- **Relevanz für die Praxis**: Präzisiert für Bundesangestellte (hier Gerichtsschreiberin am BVGer) den gegenüber ordentlichen Kündigungen herabgesetzten Massstab an die sachliche Begründung einer Probezeitkündigung nach Art. 12 Abs. 2 BPG i.V.m. `Art. 336 OR` sowie die Erfüllung der Fürsorgepflicht durch zeitnahe Entflechtung bei Teamkonflikten. Das `BPG` ist in Glossagens bisher nicht kommentiert und verbindet `ungerechtfertigte-kuendigung` mit dem Bundespersonalrecht.
+
+### 35. Art. 62d StGB — Jährliche Massnahmeüberprüfung und Beschleunigungsgebot bei stationären therapeutischen Massnahmen (Strafrecht / Massnahmenvollzug)
+- **Leitentscheid**: [BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.10.2026_7B_971/2025) (publiziert am 22.12.2026, teilweise Gutheissung im Verfahren 7B_1151/2025, E. 4.1–4.5)
+- **Relevanz für die Praxis**: Stellt bei der Prüfung der bedingten Entlassung bzw. Aufhebung nach Art. 62d StGB fest, dass eine Verfahrensdauer von gut neun Monaten bis zum ersten gerichtlichen Entscheid `Art. 5 Ziff. 4 EMRK` verletzt, und kritisiert das zweistufige bernische verwaltungsinterne Vorverfahren als strukturelles Verzögerungsrisiko. Neben dem kommentierten `Art. 59 StGB` fehlt `Art. 62d StGB` als zentrale Vollzugsnorm bislang.
+
+### 36. Art. 95 Abs. 1 AVIG — Rückforderung und Erlass von Kurzarbeitsentschädigung bei fehlender Arbeitszeitkontrolle (Arbeitslosenversicherung)
+- **Leitentscheid**: [BGer 8C_322/2026 vom 30. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.11.2026_8C_322/2026) (publiziert am 22.12.2026, E. 4–7)
+- **Relevanz für die Praxis**: Bestätigt für die Rückforderung zu Unrecht bezogener Kurzarbeitsentschädigung (Art. 95 Abs. 1 AVIG i.V.m. `Art. 25 Abs. 1 ATSG` und `Art. 31 Abs. 3 lit. a AVIG`), dass das Fehlen eines geeigneten Arbeitszeitkontrollsystems grobe Fahrlässigkeit begründet und den guten Glauben im Erlassverfahren ausschliesst — auch unter Pandemiebedingungen und trotz eines strafrechtlichen Freispruchs. Schliesst die Lücke zu den bereits kommentierten `Art. 31` und `Art. 32 AVIG`.
+
 ## Lücken aus bestehenden Themen
 
 Hier stehen jene Bestimmungen, die bereits von mindestens einem Thema bei Glossagens geführt werden, aber noch keinen eigenen Gesetzeskommentar besitzen:

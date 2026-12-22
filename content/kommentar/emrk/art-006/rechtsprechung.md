@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 EMRK"
 weight: 99
 date: 2026-05-10
-lastmod: 2026-12-21
-description: "Übersicht der massgeblichen Entscheide zu Art. 6 EMRK — faires Verfahren, Unschuldsvermutung, Verteidigungsrechte, Beschleunigungsgebot, Zugang zum Gericht, Konfrontationsrecht, Unmittelbarkeitsprinzip (BGer 6B_152/2024), Verfahrensverzicht im abgekürzten Verfahren (BGer 6B_831/2025), nemo tenetur, Unabhängigkeit, Unparteiischkeit, Öffentlichkeit und mündliche Verhandlung (BGer 2C_477/2025, BGer 5A_640/2026), Beweisverwertungsverbote, Waffengleichheit, Replikrecht, Strafbefehlsverfahren und kantonale Praxisfragen"
-tags: ["Rechtsprechung", "EMRK", "faires Verfahren", "Unschuldsvermutung", "Verteidigungsrechte", "Beschleunigungsgebot", "Waffengleichheit", "Zugang zum Gericht", "Konfrontationsrecht", "Unmittelbarkeitsprinzip", "nemo tenetur", "Beweisverwertungsverbote", "Replikrecht", "abgekürztes Verfahren"]
+lastmod: 2026-12-22
+description: "Übersicht der massgeblichen Entscheide zu Art. 6 EMRK — faires Verfahren, Unschuldsvermutung, Verteidigungsrechte, amtliche Verteidigung im Bagatellfall (BGer 7B_1096/2026), Beschleunigungsgebot, Zugang zum Gericht, Konfrontationsrecht, Unmittelbarkeitsprinzip (BGer 6B_152/2024), Verfahrensverzicht im abgekürzten Verfahren (BGer 6B_831/2025), nemo tenetur, Unabhängigkeit, Unparteiischkeit, Öffentlichkeit und mündliche Verhandlung (BGer 2C_477/2025, BGer 5A_640/2026), Beweisverwertungsverbote, Waffengleichheit, Replikrecht, Strafbefehlsverfahren und kantonale Praxisfragen"
+tags: ["Rechtsprechung", "EMRK", "faires Verfahren", "Unschuldsvermutung", "Verteidigungsrechte", "amtliche Verteidigung", "Beschleunigungsgebot", "Waffengleichheit", "Zugang zum Gericht", "Konfrontationsrecht", "Unmittelbarkeitsprinzip", "nemo tenetur", "Beweisverwertungsverbote", "Replikrecht", "abgekürztes Verfahren"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_1096/2026 vom 23. November 2026 (E. 3.2.1, 3.2.2, 3.3–3.5): Anspruch auf amtliche Verteidigung nach Art. 6 Ziff. 3 lit. c EMRK i.V.m. Art. 132 StPO im Bagatellfall (30 Tagessätze Geldstrafe bedingt wegen Hausfriedensbruchs); weder Strafregistereintrag noch mittelbare ausländerrechtliche Folgen oder durch Dolmetscher kompensierte Fremdsprachigkeit begründen zwingend einen Anspruch. Kernaussage gegen den französischen Originalvolltext auf relevancy.bger.ch geprüft (entscheidsuche.ch total 0; opencaselaw 404); Link auf relevancy.bger.ch gesetzt."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -169,6 +173,15 @@ revisions:
 - **[BGE 138 I 484](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-138-I-484_2012.html)** — Replikrecht im schriftlichen Verfahren: Bei Zustellung von Vernehmlassungen zur Kenntnisnahme muss das Gericht den Parteien ein effektives Replikrecht gewährleisten; vor Ablauf einer angemessenen Bedenkzeit (Faustregel mindestens 10 Tage) darf kein Entscheid gefällt werden (E. 2.1 ff.).
 
 ### Verteidigungsrechte
+
+### [BGer 7B_1096/2026 vom 23. November 2026](https://relevancy.bger.ch/cgi-bin/JumpCGI?id=23.11.2026_7B_1096/2026)
+
+- **Thema**: Anspruch auf amtliche Verteidigung im Bagatellfall nach Art. 6 Ziff. 3 lit. c EMRK i.V.m. Art. 132 StPO; Bedeutung von Strafregistereintrag, mittelbaren ausländerrechtlichen Folgen und Fremdsprachigkeit
+- **Sachverhalt**: Eine kubanische Staatsangehörige mit Niederlassungsbewilligung wurde durch die Staatsanwaltschaft Genf per Strafbefehl und nach Einsprache durch das Polizeigericht Genf wegen Hausfriedensbruchs (Art. 186 StGB) zu einer bedingten Geldstrafe von 30 Tagessätzen zu Fr. 30.-- (Probezeit drei Jahre) verurteilt, weil sie ein Schulareal trotz eines behördlich bestätigten Betretungsverbots betreten hatte. Das Polizeigericht lehnte ihren Antrag auf Bestellung eines amtlichen Verteidigers ab; die *Chambre pénale de recours* der *Cour de justice* Genf bestätigte die Abweisung.
+- **Kernaussage**: Das Bundesgericht weist die Beschwerde in Strafsachen ab (E. 4). Die Kriterien von Art. 132 Abs. 1 lit. b, Abs. 2 und 3 StPO konkretisieren die bundesgerichtliche Praxis zu Art. 29 Abs. 3 BV und Art. 6 Ziff. 3 lit. c EMRK (E. 3.2.1). Zwar liegt unterhalb der Grenze von Art. 132 Abs. 3 StPO (120 Tagessätze Geldstrafe bzw. vier Monate Freiheitsstrafe) nicht automatisch ein Bagatellfall vor (E. 3.2.1). Bei einer erstinstanzlich ausgesprochenen bedingten Geldstrafe von 30 Tagessätzen wegen eines klar umgrenzten Vorwurfs (einzelner Hausfriedensbruch) besteht jedoch mangels besonderer Tragweite sowie mangels tatsächlicher oder rechtlicher Schwierigkeiten kein Anspruch auf amtliche Verteidigung (E. 3.4 f.). Weder die Möglichkeit eines Strafregistereintrags (die jedem Strafverfahren mit Geld- oder Freiheitsstrafe inhärent ist) noch allfällige mittelbare Folgen für den ausländerrechtlichen Aufenthaltsstatus oder die künftige Stellensuche noch eine empfundene Ehrverletzung begründen für sich eine besondere Schwere des Falles (E. 3.4). Auch das Bestreiten des Sachverhalts, Widersprüche zu Zeugenaussagen oder beabsichtigte Beweisanträge im Berufungsverfahren erfordern bei einfacher Sachlage keine anwaltliche Verbeiständung, und einer mangelnden Beherrschung der Verfahrenssprache wird durch die Bestellung eines Dolmetschers oder Übersetzers ausreichend Rechnung getragen (E. 3.3, 3.4).
+- **Einschlägig für**: Art. 6 Ziff. 3 lit. c EMRK (unentgeltlicher Beistand im Bagatellfall), Art. 6 Ziff. 3 lit. e EMRK (Dolmetscherbeistand), Art. 29 Abs. 3 BV, Art. 132 Abs. 1 lit. b, Abs. 2 und 3 StPO.
+
+---
 
 - **[BGE 148 I 295](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-148-I-295_2022.html)** — Konfrontationsanspruch und Zeugnis vom Hörensagen: Verstirbt das Opfer vor Wahrung des Konfrontationsrechts, setzt die Verwertung von Zeugenaussagen von Drittpersonen (Hörensagen) ausreichende kompensatorische Massnahmen nach den Schatschaschwili-Kriterien voraus (E. 2).
 
@@ -747,4 +760,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 21.12.2026*
+*Letzte Aktualisierung: 22.12.2026*

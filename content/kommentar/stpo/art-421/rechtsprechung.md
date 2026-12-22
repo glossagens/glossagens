@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 421 StPO"
 weight: 99
 date: 2026-10-04
-lastmod: 2026-10-23
+lastmod: 2026-12-22
 description: "Übersicht der Leitentscheide und kantonalen Rechtsprechung zu Art. 421 StPO: Grundsatz des Endentscheids, Rügeobliegenheit, Kostenvorbehalt, Verbot vorzeitiger Kostenauflagen, Teileinstellung und Akontozahlungen."
-tags: ["Rechtsprechung", "StPO", "Kostenentscheid", "Endentscheid", "Zwischenentscheid", "Teileinstellung", "Akontozahlung", "Entschädigung"]
+tags: ["Rechtsprechung", "StPO", "Kostenentscheid", "Endentscheid", "Zwischenentscheid", "Teileinstellung", "Akontozahlung", "Entschädigung", "Entsiegelung"]
 revisions:
+  - date: 2026-12-22
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_930/2026 vom 24. November 2026 (E. 1.2, 3.1–3.3, 4) neu aufgenommen: Berechtigung ohne Entscheidungspflicht des Zwangsmassnahmengerichts nach Art. 421 Abs. 2 i.V.m. Art. 434 StPO betreffend die Entschädigungsforderung einer nicht beschuldigten Drittperson im Entsiegelungsverfahren. Prüfweg: `search_by_case_number` auf entscheidsuche.ch ohne Treffer, `https://mcp.opencaselaw.ch/entscheid/bger_7B_930_2026` lieferte HTTP 404; Volltext über `http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026` abgerufen und verifiziert."
   - date: 2026-10-23
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -54,6 +58,13 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Entschädigung nicht beschuldigter Dritter im Entsiegelungsverfahren: Berechtigung ohne Pflicht zum abschliessenden Entscheid
+[BGer 7B_930/2026 E. 3.1–3.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=24.11.2026_7B_930/2026) (Urteil vom 24. November 2026, Fünferbesetzung)
+* **Sachverhalt**: Bei einer Hausdurchsuchung am Wohnort des Beschuldigten stellte die Staatsanwaltschaft III des Kantons Zürich auch elektronische Geräte (insb. Mobiltelefone) der nicht beschuldigten Mutter sicher. Diese verlangte die Siegelung und beantragte in ihrer Stellungnahme zum Entsiegelungsgesuch ausdrücklich eine Entschädigung. Das Zwangsmassnahmengericht des Bezirksgerichts Zürich wies das Entsiegelungsgesuch ab, erhob keine Kosten, sprach ihr aber unter Verweis auf BGE 152 IV 281 auch keine Entschädigung zu. Vor Bundesgericht beantragte sie reformatorisch Fr. 3'315.35 Entschädigung, eventualiter Rückweisung.
+* **Kernaussage**: Auch nach der StPO-Revision vom 1. Januar 2024 gelten im Entsiegelungsverfahren die allgemeinen Kosten- und Entschädigungsregeln von Art. 416–436 StPO (E. 3.1). Der Entschädigungsanspruch einer nicht beschuldigten Drittperson richtet sich nach Art. 434 StPO (Ersatz von Verfahrens- und Anwaltskosten als Schaden) und ist auf Antrag — nicht von Amtes wegen — zu prüfen (Art. 434 Abs. 1 Satz 2 i.V.m. Art. 433 Abs. 2 StPO, E. 3.2). Das Zwangsmassnahmengericht verletzt Bundesrecht, wenn es den ausdrücklichen Entschädigungsantrag ohne nähere Prüfung unter Berufung auf BGE 152 IV 281 verneint. Ein reformatorischer Entscheid des Bundesgerichts fällt jedoch ausser Betracht, weil die Vorinstanz nach Art. 421 Abs. 2 i.V.m. Art. 434 StPO zwar berechtigt, nicht aber verpflichtet ist, darüber abschliessend zu befinden (E. 3.3). Teilweise Gutheissung und Rückweisung an das Zwangsmassnahmengericht.
+
+---
 
 ### Akontozahlungen an amtliche Verteidiger bei unzumutbarer Vorfinanzierung (Solothurn)
 [OGer SO BKBES.2017.130 E. II.3.2–3.6](https://entscheidsuche.ch/docs/SO_Omni/SO_OG_002_BKBES-2017-130_2017-09-28.html) (Urteil vom 28. September 2017)
