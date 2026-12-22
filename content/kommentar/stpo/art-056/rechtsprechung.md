@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 56 StPO"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-12-17
+lastmod: 2026-12-21
 description: "Übersicht der massgebenden Rechtsprechung des Bundesgerichts und kantonaler Gerichte zu Art. 56 StPO: Leitentscheide zu persönlichem Interesse, Vorbefassung, Verwandtschaft und Befangenheitsanschein."
 tags: ["Rechtsprechung", "StPO", "Strafprozess", "Ausstand", "Befangenheit", "Vorbefassung", "Unparteilichkeit", "Gerichtsschreiber"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_1093/2026 vom 23. November 2026 (Abweisung; rund vierwöchige Bearbeitungs- und Übermittlungsdauer eines Ausstandsgesuchs durch einen ausserordentlichen Staatsanwalt nach vorangegangener Aktenbereinigung begründet für sich allein weder eine besonders schwere Amtspflichtverletzung noch einen objektiven Befangenheitsanschein nach Art. 56 lit. f StPO). Link via entscheidsuche.ch (CH_BGer_007_7B-1093-2026_2026-11-23); Belege gegen den offiziellen französischen Volltext (E. 3.1–3.4.2) geprüft."
   - date: 2026-12-17
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -250,6 +254,17 @@ revisions:
   4. Soweit das Ausstandsgesuch auf der am 31. Juli 2025 zugestellten Einstellungsankündigung beruhte, verletzte die Vorinstanz kein Bundesrecht, als sie es nach elf Tagen als verspätet (Art. 58 Abs. 1 StPO) und nicht von Amtes wegen beachtlich qualifizierte ([E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_126_2026)). Hingegen bildet die bereits zuvor (und erneut in der Beschwerde) erhobene Rüge institutioneller Befangenheit der bernischen Staatsanwaltschaft — gleichbedeutend mit dem Vorbringen, die Staatsanwältin vermittle auch aufgrund ihrer Zugehörigkeit zur kantonalen Staatsanwaltschaft objektiv den Anschein der Befangenheit — einen **eigenständigen Ausstandsgrund nach Art. 56 lit. f StPO** ([E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_126_2026)).
   5. Die Beschwerdeinstanz hätte gesondert prüfen müssen, ob dieser eigenständige Ausstandsgrund rechtzeitig vorgebracht wurde und — falls nicht — ob sich eine Überprüfung von Amtes wegen aufdrängt. Das Unterlassen dieser Prüfung verletzt die Begründungspflicht nach Art. 112 Abs. 1 lit. b BGG und Art. 29 Abs. 2 BV und führt zur Rückweisung nach Art. 112 Abs. 3 BGG ([E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_126_2026)); bejaht sie einen Ausstandsgrund, hat die Generalstaatsanwaltschaft über das weitere Vorgehen zu befinden ([E. 3.5](https://mcp.opencaselaw.ch/entscheid/bger_7B_126_2026)).
 - **Einschlägig für**: Art. 56 lit. f StPO, Art. 58 Abs. 1 und 2 StPO, Art. 59 Abs. 1 lit. b StPO i.V.m. Art. 38 ff. StPO, Art. 29 Abs. 2 BV und Art. 112 Abs. 1 lit. b, Abs. 3 BGG (Abgrenzung Gerichtsstandsrecht vs. Ausstandsrecht, ausserkantonaler Staatsanwalt, institutionelle Befangenheit, Rechtzeitigkeit, Begründungspflicht)
+
+---
+
+### [BGer 7B_1093/2026 vom 23. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1093-2026_2026-11-23.html)
+- **Thema**: Rund vierwöchige Bearbeitungs- und Übermittlungsdauer eines Ausstandsgesuchs durch einen ausserordentlichen Staatsanwalt; isolierter Verfahrensfehler kein Ausstandsgrund (lit. f)
+- **Sachverhalt**: Nachdem das Bundesgericht mit Urteil 7B_261/2026 vom 29. Mai 2026 die gesamte Genfer Staatsanwaltschaft in einem Strafverfahren wegen gewerbsmässigen Betrugs bzw. Wuchers in den Ausstand versetzt hatte, ernannte der Präsident des Genfer *Conseil supérieur de la magistrature* am 17. Juni 2026 einen Lausanner Staatsanwalt zum ausserordentlichen Staatsanwalt. Am 19. Juni 2026 reichte der Beschuldigte bei diesem ein Ausstandsgesuch ein. Mit Verfügung vom 23. Juni 2026 hob der ausserordentliche Staatsanwalt 7 von 40 aufgelisteten Untersuchungshandlungen auf und entfernte sie aus den Akten. Nachdem der Beschuldigte sein Ausstandsgesuch am 6./7. Juli 2026 spontan direkt der Genfer *Chambre pénale de recours* zugestellt und ergänzt hatte, übermittelte der ausserordentliche Staatsanwalt das Gesuch vom 19. Juni 2026 am 17. Juli 2026 samt seiner Stellungnahme an die kantonale Beschwerdeinstanz und beantragte die Abweisung. Die Beschwerdekammer wies das Ausstandsgesuch am 18. August 2026 ab. Vor Bundesgericht machte der Beschuldigte geltend, die mehr als dreiwöchige Übermittlungsdauer stelle einen besonders schweren Verfahrensfehler und damit einen Ausstandsgrund dar.
+- **Kernaussage**:
+  1. Nachträglich als fehlerhaft erkannte Entscheide oder Verfahrenshandlungen begründen für sich allein keinen objektiven Anschein der Befangenheit; erst besonders schwere oder wiederholte Fehler, die einer gravierenden Verletzung der Amtspflichten gleichkommen, rechtfertigen den Verdacht der Parteilichkeit ([E. 3.2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1093-2026_2026-11-23.html), unter Verweis auf [BGE 143 IV 69 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-69_2017.html#consideration_3.2)).
+  2. Auch wenn der abgelehnte ausserordentliche Staatsanwalt das Ausstandsgesuch grundsätzlich unverzüglich an die kantonale Beschwerdeinstanz hätte übermitteln müssen, begründet eine rund vierwöchige Weiterleitungsdauer (19. Juni bis 17. Juli 2026) für sich allein keinen Zweifel an seiner Unparteilichkeit. Der Staatsanwalt legte in seiner Stellungnahme sachlich und plausibel dar, dass das Dossier zuvor um die mit Entscheid vom 23. Juni 2026 annullierten Untersuchungshandlungen bereinigt werden musste ([E. 3.3 und 3.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1093-2026_2026-11-23.html)).
+  3. Selbst wenn in der nicht sofortigen Übermittlung ein Verfahrensfehler zu erblicken wäre, bliebe dieser isoliert und erreichte mangels weiterer schwerer oder wiederholter Verfehlungen nicht die Schwelle einer schweren Amtspflichtverletzung nach Art. 56 lit. f StPO. Rein subjektive Zweifel der betroffenen Partei am Zeitbedarf für die physische Aktenaussonderung sind für die Prüfung des Befangenheitsanscheins unbeachtlich ([E. 3.2.2 und 3.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1093-2026_2026-11-23.html)).
+- **Einschlägig für**: Art. 56 lit. f StPO, Art. 58 Abs. 2 und Art. 59 Abs. 1 lit. b StPO (ausserordentlicher Staatsanwalt, Bearbeitungs- und Übermittlungsdauer eines Ausstandsgesuchs, isolierter Verfahrensfehler, objektiver Massstab)
 
 ---
 

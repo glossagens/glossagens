@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 139 StGB"
 weight: 99
 date: 2026-09-05
-lastmod: "2026-09-05"
+lastmod: 2026-12-21
 description: "Übersicht der Rechtsprechung zu Art. 139 StGB — Diebstahl: Gewahrsamsbegriff, Mitgewahrsam, Diebstahl vs. Veruntreuung, Gewerbsmässigkeit, Bandenbegriff, gefährliche Waffen, Antragsdelikt."
 tags: ["Rechtsprechung", "StGB", "Diebstahl", "Vermögensdelikt", "Gewahrsamsbruch", "Mitgewahrsam", "Gewerbsmässigkeit", "Bande", "Waffe", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_655/2026 vom 11. November 2026 ergänzt (Zusammentreffen von Gewerbs- und Bandenmässigkeit, Doppelverwertungsverbot, untergeordnete Stellung in der Bande, Konkurrenz zu Sachbeschädigung und Hausfriedensbruch); Sachverhalt und Kernaussage gegen den Volltext geprüft und via entscheidsuche.ch verlinkt."
   - date: 2026-09-05
     by: "Claude Code"
     model: "glm-5.1"
@@ -95,6 +99,14 @@ revisions:
 - **Sachverhalt**: Der Beschuldigte war wegen gewerbsmässigen Betäubungsmittelhandels verurteilt worden. Das Bundesgericht befasste sich mit der Frage, ob die Absicht der Gewerbsmässigkeit bereits bei einer einzigen Tat gegeben sein kann.
 - **Kernaussage**: Gewerbsmässigkeit erfordert die Absicht, aus der wiederholten Tatbegehung eine regelmässige Einnahmequelle von einigem Umfang zu erzielen. Eine einzige Tat kann genügen, wenn die Absicht auf künftige Wiederholung gerichtet ist. Massgebend ist die Absicht der Regelmässigkeit — nicht die tatsächliche Wiederholung (E. 2.4.2).
 - **Einschlägig für**: Art. 139 Ziff. 3 lit. a StGB (Gewerbsmässigkeit, Absicht der Regelmässigkeit, Übertragbarkeit des Begriffs).
+
+---
+
+### [BGer 6B_655/2026 vom 11. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html) E. 2.2.2, 2.3.2, 2.4.2, 2.5.2, 2.7.2 — Zusammentreffen von Gewerbs- und Bandenmässigkeit; Doppelverwertungsverbot; untergeordnete Stellung in der Bande
+
+- **Sachverhalt**: Die Beschwerdeführerin beging zwischen Februar 2016 und Juli 2025 in mehreren Kantonen als Teil einer ausländischen Bande 15 Einbruchdiebstähle in Privatwohnungen (davon drei Versuche) mit einer Deliktssumme von über Fr. 640'000.-- sowie rund Fr. 21'000.-- Sachschaden. Sie wurde wegen gewerbs- und bandenmässigen Diebstahls (Art. 139 Ziff. 3 lit. a und b StGB), mehrfacher Sachbeschädigung und mehrfachen Hausfriedensbruchs zu einer Freiheitsstrafe von fünf Jahren und fünf Monaten verurteilt und focht vor Bundesgericht die Strafzumessung an; das Bundesgericht wies die Beschwerde ab, soweit darauf einzutreten war.
+- **Kernaussage**: Erfüllt der Täter mit Gewerbs- und Bandenmässigkeit mehrere Qualifikationsmerkmale nach Art. 139 Ziff. 3 lit. a und b StGB, darf die zusätzliche Qualifikation innerhalb des massgebenden Strafrahmens verschuldenserhöhend berücksichtigt werden, ohne dass dies gegen das Doppelverwertungsverbot verstösst (E. 2.2.2, 2.4.2). Eine behauptete untergeordnete Hierarchiestufe innerhalb der Bande begrenzt das Verschulden nicht generell auf ein mittleres Mass, sondern bildet einen Gesichtspunkt der Gesamtwürdigung (E. 2.7.2). Während rein monetäre Beweggründe beim gewerbsmässigen Diebstahl neutral zu würdigen sind, betrifft die Frage, wie leicht es angesichts legaler Alternativen gewesen wäre, von den Taten abzusehen, das Mass an Entscheidungsfreiheit (E. 2.5.2). Zudem steht der banden- und gewerbsmässige Diebstahl in echter Gesetzeskonkurrenz zur Sachbeschädigung und zum Hausfriedensbruch; die Verletzung der Privatsphäre wird nicht durch den Diebstahl abgegolten (E. 2.2.2, 2.3.2).
+- **Einschlägig für**: Art. 139 Ziff. 3 lit. a und b StGB (Zusammentreffen mehrerer Qualifikationen, Doppelverwertungsverbot, Hierarchiestufe in der Bande, Konkurrenz zu Sachbeschädigung und Hausfriedensbruch).
 
 ---
 

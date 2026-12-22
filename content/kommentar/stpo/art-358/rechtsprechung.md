@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 358 StPO"
 weight: 99
 date: "2026-06-27"
-lastmod: 2026-08-21
-description: "Übersicht der via opencaselaw-MCP verifizierten Entscheide zu Art. 358 StPO — Abgekürztes Verfahren (Grundsätze)"
-tags: ["Rechtsprechung", "StPO", "abgekürztes Verfahren", "Geständnis", "Revision", "Verfahrenstrennung"]
+lastmod: 2026-12-21
+description: "Übersicht der verifizierten Entscheide zu Art. 358 StPO — Abgekürztes Verfahren (Grundsätze)"
+tags: ["Rechtsprechung", "StPO", "abgekürztes Verfahren", "Geständnis", "Revision", "Verfahrenstrennung", "Verfahrenskosten"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Leitentscheid BGer 6B_831/2025 vom 26. November 2026 (Fünferbesetzung, zur Publikation vorgesehen) zur Bindungswirkung der in der Anklageschrift bezifferten Verfahrenskosten des Vorverfahrens ergänzt; Volltextabgleich anhand des Originalurteils und URL-Abruf über entscheidsuche.ch."
   - date: 2026-08-21
     by: "Claude Code"
     model: "claude-opus-5"
@@ -18,7 +22,7 @@ revisions:
 
 ← [Zurück zu Art. 358 StPO](../)
 
-Alle nachstehenden Entscheide sind über die opencaselaw-MCP verifiziert; die Kernaussagen sind den amtlichen Regesten bzw. den zitierten Erwägungen entnommen.
+Die nachstehenden Entscheide sind anhand der amtlichen Regesten bzw. Erwägungen im Volltext geprüft.
 
 ## I. Geständnis und Bestätigung in der Hauptverhandlung
 
@@ -56,8 +60,18 @@ Alle nachstehenden Entscheide sind über die opencaselaw-MCP verifiziert; die Ke
 - **Einschlägig für**: Art. 358 ff. i.V.m. Art. 410 ff. StPO
 - **Hinweis**: Die Vorgängerfassung nannte «strafbare Einwirkung auf das Geständnis (lit. b)». Beides trifft nicht zu: Der Revisionsgrund steht in **lit. c** und erfasst die Einwirkung auf das **Ergebnis des Verfahrens**; lit. b betrifft den unverträglichen Widerspruch zu einem späteren Strafentscheid. Ebenfalls fehlte der zweite anerkannte Revisionsgrund, die **schwerwiegenden Willensmängel**.
 
+## V. Bindungswirkung der Anklageschrift bei den Verfahrenskosten
+
+### [BGer 6B_831/2025 vom 26. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-831-2025_2026-11-26.html) — E. 1, E. 3.2–3.5 (Fünferbesetzung, zur Publikation vorgesehen)
+
+- **Thema**: Bindungswirkung der in der Anklageschrift genannten Verfahrenskosten des Vorverfahrens; unzulässige Erhöhung ohne Information und Zustimmung der beschuldigten Person
+- **Sachverhalt**: Die Staatsanwaltschaft bezifferte die Untersuchungskosten in der Anklageschrift vom 14. April 2025 im abgekürzten Verfahren auf Fr. 18'733.25. Das Tribunal de police genehmigte die Anklageschrift, auferlegte dem Beschuldigten jedoch zusätzlich Fr. 35'214.50 für die Aufbewahrung beschlagnahmter Fahrzeuge (Rechnungen bis zum 13. April 2025, dem Vortag der Anklageerhebung), ohne ihn darüber zu informieren oder seine Zustimmung einzuholen.
+- **Kernaussage**: Die Aufzählung in Art. 362 Abs. 2 StPO («Sachverhalte, Sanktionen und Zivilansprüche») ist nicht abschliessend (E. 3.4.4). Aus der systematischen Auslegung (namentlich Art. 362 Abs. 5 und Art. 361 Abs. 4 StPO), der teleologischen Auslegung im Lichte von Art. 6 EMRK — wonach ein Verzicht auf ein ordentliches Verfahren in voller Kenntnis der rechtlichen Folgen erfolgen muss — sowie aus Gründen der Prozessökonomie folgt, dass der zum Urteil erhobene Inhalt der Anklageschrift auch die genau zu beziffernde Regelung der Kosten und Entschädigungen des Vorverfahrens nach Art. 360 Abs. 1 lit. g StPO umfasst (E. 3.2.4, E. 3.4.4–3.4.6). Das erstinstanzliche Gericht ist an diesen Betrag gebunden und darf ihn ohne Zustimmung der Parteien an der Verhandlung nicht erhöhen (E. 3.5). Die Rüge einer Verletzung der Begründungspflicht (Art. 29 Abs. 2 BV, Art. 6 Ziff. 1 EMRK) wies das Bundesgericht demgegenüber ab, da die Erwägungen der Vorinstanz deren Gründe erkennen liessen (E. 1.3).
+- **Einschlägig für**: Art. 358, Art. 360 Abs. 1 lit. g, Art. 361 Abs. 4, Art. 362 Abs. 2 und 5 StPO; Art. 6 EMRK; Art. 29 Abs. 2 BV
+- **Ergebnis**: Beschwerde gutgeheissen; Untersuchungskosten auf die in der Anklageschrift genannten Fr. 18'733.25 begrenzt, Mehrbetrag zulasten des Kantons Waadt (E. 4).
+
 ## Prüfvermerk
 
-Alle vier Entscheide wurden am 21.08.2026 über die opencaselaw-MCP verifiziert und existieren. Korrigiert wurden zwei inhaltlich verkehrte Kernaussagen (BGE 143 IV 122, BGE 142 IV 307); BGer 1B_187/2015 trug bisher keine Kernaussage und ist neu mit E. 2.8 belegt.
+Die ersten vier Entscheide wurden am 21.08.2026 über die opencaselaw-MCP verifiziert und existieren. Korrigiert wurden zwei inhaltlich verkehrte Kernaussagen (BGE 143 IV 122, BGE 142 IV 307); BGer 1B_187/2015 trug bisher keine Kernaussage und ist neu mit E. 2.8 belegt. BGer 6B_831/2025 vom 26. November 2026 wurde am 21.12.2026 anhand des vollständigen Originaltexts geprüft und über entscheidsuche.ch verlinkt.
 
-*Letzte Aktualisierung: 2026-08-21*
+*Letzte Aktualisierung: 2026-12-21*

@@ -2,10 +2,14 @@
 title: "Art. 22 — Höhe des Taggeldes"
 weight: 22
 date: 2026-08-29
-lastmod: 2026-10-15
+lastmod: 2026-12-21
 description: "Kommentar zu Art. 22 AVIG – Höhe des Taggeldes"
 tags: ["AVIG", "Taggeld", "versicherter Verdienst", "Kinderzuschlag", "Arbeitslosenentschädigung"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um den Fünfer-Entscheid BGer 8C_509/2025 vom 27. Oktober 2026 (publiziert am 21.12.2026; Abgrenzung zu BGE 144 V 202 / Art. 40b AVIV bei blosser Arbeitsunfähigkeit ohne IV-Abklärung: volle Bemessungsgrundlage nach Art. 23 Abs. 1 AVIG für die Wartezeit gemäss Art. 18 Abs. 1 AVIG trotz für das Taggeld nach Art. 22 AVIG halbiertem Verdienst); Belegprüfung gegen den französischen Originalvolltext (E. 4–7) und Verlinkung auf entscheidsuche.ch (document_url). Bestehende Altbelege unverändert."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -36,7 +40,7 @@ Anspruch auf das volle Taggeld von 80 % des versicherten Verdienstes haben grund
 - Versicherte, die eine Invalidenrente beziehen, die einem Invaliditätsgrad von mindestens 40 % entspricht (Art. 22 Abs. 2 lit. c e contrario);
 - Versicherte, deren volles Taggeld 140 Franken oder weniger beträgt (Art. 22 Abs. 2 lit. b e contrario).
 
-Die Höhe des versicherten Verdienstes bestimmt sich nach Art. 23 AVIG und den entsprechenden Bestimmungen der AVIV (insb. Art. 37 ff. AVIV). Bei gesundheitsbedingter Beeinträchtigung der Erwerbsfähigkeit ist der versicherte Verdienst nach Art. 40b AVIV an die verbleibende Erwerbsfähigkeit anzupassen.
+Die Höhe des versicherten Verdienstes bestimmt sich nach Art. 23 AVIG und den entsprechenden Bestimmungen der AVIV (insb. Art. 37 ff. AVIV). Bei gesundheitsbedingter Beeinträchtigung der Erwerbsfähigkeit ist der versicherte Verdienst nach Art. 40b AVIV an die verbleibende Erwerbsfähigkeit anzupassen. Dies setzt allerdings eine Erwerbsunfähigkeit bzw. Invalidität (Art. 8 ATSG) voraus, die Gegenstand einer Abklärung durch die IV oder eine andere Sozialversicherung war; blosse Arztzeugnisse über eine vorübergehende Arbeitsunfähigkeit genügen hierfür nicht ([BGer 8C_509/2025 vom 27. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-509-2025_2026-10-27.html), E. 7).
 
 #### Reduziertes Taggeld (70 %)
 
@@ -62,6 +66,12 @@ Bei Teilarbeitslosigkeit ist der versicherte Verdienst im Verhältnis des anrech
 
 Bei der rückwirkenden Anpassung des versicherten Verdienstes nach Art. 40b AVIV sind die allgemeinen Wartezeiten (Art. 18 AVIG) und die Höhe des Taggeldes (Art. 22 AVIG) ebenfalls von der rückwirkenden Neubeurteilung betroffen und entsprechend anzupassen ([BGE 144 V 202, E. 4.3](https://mcp.opencaselaw.ch/entscheid/bge_BGE_144_V_202#e-4-3)). Dies bestätigte das Bundesgericht erstmals im Urteil [BGer 8C_746/2014](https://mcp.opencaselaw.ch/entscheid/bger_8C_746_2014) vom 23. März 2015. Die Weisung des SECO in AVIG-Praxis ALE C108d ist insoweit nicht bundesrechtskonform, als sich damit eine nachträgliche Anpassung des versicherten Verdienstes nicht auf die allgemeine Wartezeit (Art. 18 Abs. 1 AVIG) auswirken soll.
 
+#### Abgrenzung bei vorübergehender Arbeitsunfähigkeit ohne IV-Abklärung (Wartezeit vs. Taggeld)
+
+Im Fünfer-Entscheid [BGer 8C_509/2025 vom 27. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-509-2025_2026-10-27.html) (E. 4–7; Abweisung) grenzte das Bundesgericht die Rechtsprechung gemäss [BGE 144 V 202, E. 4.3](https://mcp.opencaselaw.ch/entscheid/bge_BGE_144_V_202#e-4-3) und Art. 40b AVIV von Konstellationen einer bloss vorübergehenden Arbeitsunfähigkeit ab. Der Versicherte hatte zu Beginn der Arbeitslosigkeit ein psychiatrisches Arztzeugnis über eine 50%ige Arbeitsunfähigkeit eingereicht, worauf das RAV seine Vermittlungsbereitschaft auf 50 % reduzierte und die Arbeitslosenkasse für die Berechnung des Taggeldes nach Art. 22 AVIG den versicherten Verdienst halbierte (von Fr. 8'232.– auf Fr. 4'116.– monatlich), die allgemeine Wartezeit nach Art. 18 Abs. 1 AVIG aber weiterhin auf Basis des vollen versicherten Verdienstes (Fr. 8'232.– monatlich bzw. Fr. 98'780.40 jährlich) auf 15 Tage festsetzte.
+
+Das Bundesgericht schützte dieses Vorgehen. Grundsätzlich bildet der versicherte Verdienst nach Art. 23 Abs. 1 AVIG die gemeinsame Bemessungsgrundlage sowohl für das Taggeld nach Art. 22 AVIG als auch für die Wartezeit nach Art. 18 Abs. 1 AVIG (E. 4.2). Eine Anpassung nach Art. 40b AVIV – und damit eine parallele Herabsetzung des für die Wartezeit massgebenden Verdienstes im Sinne von BGE 144 V 202 – setzt jedoch eine Erwerbsunfähigkeit bzw. Invalidität (Art. 8 ATSG) voraus, die Gegenstand einer Abklärung durch die Invalidenversicherung oder eine andere Sozialversicherung war; blosse Arztzeugnisse über eine Arbeitsunfähigkeit genügen dafür nicht (E. 5 und E. 7). Da der Beschwerdeführer keine IV-Leistungen beantragt hatte, schied Art. 40b AVIV aus. Selbst wenn die von der Kasse beim Taggeld vorgenommene Reduktion des versicherten Verdienstes um 50 % nicht rechtmässig gewesen wäre (was nicht Streitgegenstand war), hätte dies keinen Einfluss auf die Bemessung der Wartezeit anhand des vollen versicherten Verdienstes nach Art. 23 Abs. 1 AVIG (E. 7). Darin liegt auch kein Systemwiderspruch, weil die Arbeitslosenversicherung grundsätzlich nur den arbeitsplatzverlustbedingten und nicht einen gesundheitsbedingten Erwerbsausfall deckt – abgesehen von den gesetzlichen Ausnahmen der vorläufigen Leistungsübernahme bei länger dauernder Krankheit mit Anmeldung bei einem anderen Sozialversicherer (Art. 15 Abs. 2 AVIG, Art. 15 Abs. 3 AVIV) und der vorübergehenden Arbeitsunfähigkeit nach Art. 28 AVIG (E. 7).
+
 #### Taggeldkoordination mit der Unfallversicherung
 
 Erbringt die Unfallversicherung ganze Taggelder auf Grund einer über 50 %igen Arbeitsunfähigkeit gemäss Art. 25 Abs. 3 UVV, so besteht angesichts der ausdrücklichen und spezifischen Koordinationsbestimmung in Art. 28 Abs. 4 AVIG unabhängig davon, ob die versicherte Person dauernd (Art. 15 Abs. 2 AVIG) oder bloss vorübergehend (Art. 28 Abs. 1 AVIG) nicht oder vermindert arbeitsfähig ist, kein Anspruch auf Taggelder der Arbeitslosenversicherung ([BGE 135 V 185, E. 6.2](https://mcp.opencaselaw.ch/entscheid/bge_BGE_135_V_185#e-6-2)). Bei einer Arbeitsfähigkeit von 50–75 % erbringt die Arbeitslosenversicherung ein halbes, bei einer Arbeitsfähigkeit von 75 % und mehr ein volles Taggeld.
@@ -79,7 +89,7 @@ Der Kinderzuschlag nach Art. 22 Abs. 1 AVIG (in der bis 31.12.2025 gültigen Fas
 - **Art. 23 AVIG** regelt den versicherten Verdienst als Bemessungsgrundlage, auf den Art. 22 abstellt.
 - **Art. 27 AVIG** bestimmt die Höchstzahl der Taggelder innerhalb der Rahmenfrist.
 - **Art. 28 AVIG** regelt die Koordination mit anderen Versicherungen (Krankheit, Unfall) und enthält die Vorleistungsregelung bei vorübergehender Arbeitsunfähigkeit.
-- **Art. 18 AVIG** ordnet die Wartezeiten, deren Dauer sich nach der Höhe des versicherten Verdienstes richtet.
+- **Art. 18 AVIG** ordnet die Wartezeiten, deren Dauer sich nach der Höhe des versicherten Verdienstes nach Art. 23 Abs. 1 AVIG richtet (zur Unmassgeblichkeit einer blossen Taggeld-Reduktion ohne IV-Abklärung siehe [BGer 8C_509/2025 vom 27. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-509-2025_2026-10-27.html), E. 4.2 und 7).
 - **Art. 40b AVIV** regelt die Anpassung des versicherten Verdienstes bei gesundheitsbedingter Beeinträchtigung der Erwerbsfähigkeit.
 
 ## Literatur

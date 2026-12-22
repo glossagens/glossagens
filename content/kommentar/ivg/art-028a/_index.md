@@ -2,10 +2,14 @@
 title: "Art. 28a IVG — Bemessung des Invaliditätsgrades"
 weight: 28
 date: 2026-08-31
-lastmod: 2026-10-15
+lastmod: 2026-12-21
 description: "Praxiskommentar zu Art. 28a IVG — Bemessung des Invaliditätsgrades bei Erwerbstätigen (Einkommensvergleich), Nichterwerbstätigen (spezifische Methode) und Teilerwerbstätigen (gemischte Methode) inkl. Tabellenlohnabzüge und EMRK-Konformität."
 tags: ["IVG", "Invaliditätsbemessung", "Einkommensvergleich", "Gemischte Methode", "Tabellenlohn", "Invalidenversicherung"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 9C_503/2026 vom 4. Dezember 2026 (E. 5) zur Statusfrage (Einkommensvergleich vs. gemischte Methode bei Alleinerziehenden) und zu den Schranken nach Art. 99 Abs. 1 BGG; Belegprüfung gegen den Volltext von E. 5 durchgeführt, Entscheid auf entscheidsuche.ch verlinkt; übriger Text und ältere Belege nicht erneut geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -102,6 +106,14 @@ In der beruflichen Vorsorge (BVG) ist die IV-spezifische Gewichtung der gemischt
 - Der vorsorgerechtliche Invaliditätsgrad bemisst sich durch Herunterrechnung des Valideneinkommens auf das versicherte Teilzeitpensum ([BGE 144 V 63 E. 6.3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-144-V-63_2018.html)).
 - Eine **zusätzliche Multiplikation mit dem Teilzeitfaktor** (wie in der IV-Praxis vor der EGMR-Wende) ist im BVG-Bereich unzulässig und verfassungswidrig: Sie verletzt Art. 8 Abs. 1 BV (Rechtsgleichheit) und Art. 9 BV (Willkürverbot), weil sie Teilzeitbeschäftigte überproportional benachteiligt und den Anspruch auf eine Invalidenrente bei Pensen unter 70 % faktisch ausschliessen würde ([BGer 9C_462/2025 E. 4.6](https://bger-update.ch/zusammenfassung/33617/)).
 
+#### 5. Abgrenzung zum Einkommensvergleich: Statusfrage und prozessuale Schranken (BGer 9C_503/2026)
+
+Ob der Invaliditätsgrad nach der allgemeinen Methode des Einkommensvergleichs (Abs. 1), dem Betätigungsvergleich (Abs. 2) oder der gemischten Methode (Abs. 3) zu bemessen ist, entscheidet sich nach der **Statusfrage**. In **[BGer 9C_503/2026 vom 04.12.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-503-2026_2026-12-04.html)** (E. 5) präzisierte das Bundesgericht die materiellen und prozessualen Anforderungen an die Abgrenzung zwischen Vollerwerbstätigkeit und gemischter Methode:
+
+- **Hypothetisches Erwerbspensum im Gesundheitsfall (E. 5.2):** Massgebend ist nicht, welches Ausmass der Erwerbstätigkeit der versicherten Person im Gesundheitsfall zugemutet werden könnte, sondern in welchem Pensum sie bei im Übrigen unveränderten Umständen hypothetisch erwerbstätig wäre, wenn keine gesundheitliche Beeinträchtigung bestünde. Zu berücksichtigen sind insbesondere die persönlichen, familiären, sozialen und erwerblichen Verhältnisse, allfällige Erziehungs- und Betreuungsaufgaben gegenüber Kindern, Alter, berufliche Fähigkeiten, Ausbildung sowie persönliche Neigungen und Begabungen bis zum Erlass der Verwaltungsverfügung. Der bei Eintritt des Gesundheitsschadens tatsächlich – und unter Umständen seit längerer Zeit – ausgeübten Tätigkeit kommt ein starker Indizwert zu, ohne dass einem einzelnen Gesichtspunkt alleinentscheidende Bedeutung zukäme.
+- **Kein Automatismus bei Alleinerziehenden (E. 5.4):** Allein der Umstand, dass eine versicherte Person alleinerziehender Elternteil eines Kindes ist, trägt nicht den Schluss, sie wäre ohne Gesundheitsschaden lediglich zu 80 % erwerbstätig und zu 20 % im Haushalt tätig gewesen. Sind im Auszug aus dem Individuellen Konto neben einer Teilzeitanstellung (hier 80 % ab Juni 2016) über mehrere Jahre erhebliche (Neben-)Erwerbseinkommen bei einem weiteren Arbeitgeber ausgewiesen, spricht dies vielmehr insgesamt für eine vollzeitige Erwerbstätigkeit und damit für den Einkommensvergleich.
+- **Prozessuale Schranken einer neuen Statusrüge vor Bundesgericht (E. 5.3, E. 5.5):** Wurde der Erwerbsstatus weder in der Verwaltungsverfügung (oder im Vorbescheid) noch im angefochtenen kantonalen Urteil thematisiert – sondern von der IV-Stelle bloss in einem verwaltungsinternen Feststellungsblatt vermerkt –, stellt das erstmalige Vorbringen vor Bundesgericht, es hätte die gemischte Methode angewandt werden müssen, eine neue rechtliche Argumentation dar. Sie hält sich zwar im Rahmen des Streitgegenstandes, ist mit Blick auf [Art. 99 Abs. 1 BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_99) aber nur insoweit zulässig, als sie sich auf den vorinstanzlich festgestellten Sachverhalt stützt oder die Aktenlage dem Bundesgericht eine ergänzende Sachverhaltsfeststellung erlaubt; fehlen entsprechende tatsächliche Grundlagen, zielt die Rüge ins Leere.
+
 ---
 
 ## Praxisfragen
@@ -113,6 +125,7 @@ In der beruflichen Vorsorge (BVG) ist die IV-spezifische Gewichtung der gemischt
 **Kantonale Rechtsprechungspraxis:**
 - Die Statusbestimmung erfordert den Beweisgrad der **überwiegenden Wahrscheinlichkeit**. Blosse hypothetische Absichtsbekundungen nach Eintritt des Gesundheitsschadens genügen nicht ([SG_VSG IV 2008/86 vom 23.04.2009](https://entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_IV-2008-86_2009-04-23.pdf); [SH_OG 63/2021/52 vom 31.03.2023](https://entscheidsuche.ch/docs/SH_OG/SH_OG_001_63-2021-52_2023-03-31.pdf)).
 - Massgebend sind die tatsächlichen Gegebenheiten vor Eintritt der Beeinträchtigung, die finanzielle Notwendigkeit einer Erwerbstätigkeit, Ausbildungspläne und die familiäre Aufgabenteilung.
+- Allein der Status als alleinerziehende Mutter begründet keine 80/20-Aufteilung; erhebliche (Neben-)Erwerbseinkommen im Individuellen Konto neben einer Teilzeitanstellung sprechen insgesamt für Vollerwerbstätigkeit, und eine erstmals vor Bundesgericht erhobene Statusrüge der IV-Stelle scheitert an [Art. 99 Abs. 1 BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_99), wenn weder der angefochtene Entscheid noch die Akten hierfür eine tatsächliche Grundlage liefern ([BGer 9C_503/2026 vom 04.12.2026 E. 5.3–5.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-503-2026_2026-12-04.html)).
 
 ### 2. Temporäre Pensumsreduktion (z.B. Angehörigenpflege)
 

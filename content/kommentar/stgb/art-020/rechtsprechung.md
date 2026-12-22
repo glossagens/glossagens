@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 20 StGB"
 weight: 99
 date: 2026-06-13
-lastmod: "2026-08-31"
-description: "Übersicht der Rechtsprechung zu Art. 20 StGB — Zweifelhafte Schuldfähigkeit: Begutachtungspflicht, ernsthafter Anlass, Posttraumatische Belastungsstörung, Spielsucht, Delegationsverbot und Bindungswirkung."
+lastmod: 2026-12-21
+description: "Übersicht der Rechtsprechung zu Art. 20 StGB — Zweifelhafte Schuldfähigkeit: Begutachtungspflicht, ernsthafter Anlass, Posttraumatische Belastungsstörung, Anpassungsstörung, Spielsucht, Delegationsverbot und Bindungswirkung."
 tags: ["Rechtsprechung", "StGB", "Schuldfähigkeit", "Begutachtung", "Gutachten", "psychiatrisches Gutachten", "verminderte Schuldfähigkeit", "Allgemeiner Teil"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_660/2026 vom 8. Dezember 2026 (Negativabgrenzung: Anpassungsstörung, Schlafmangel, heftiger Affekt und erhaltener Realitätsbezug) ergänzt; Kernaussage gegen Volltext (6B_660_2026.txt) geprüft, Entscheidsuche-Link verifiziert"
   - date: 2026-08-31
     by: "Claude Code"
     model: "glm-5.1"
@@ -42,6 +46,14 @@ revisions:
 ---
 
 ## II. Weitere BGer-Entscheide
+
+### [BGer 6B_660/2026 vom 8. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-660-2026_2026-12-08.html) E. 1.3.2, 1.4.2–1.4.3 — Anpassungsstörung, Schlafmangel und heftiger Affekt begründen bei erhaltenem Realitätsbezug keine Begutachtungspflicht
+
+- **Sachverhalt**: A. verletzte am 12. Februar 2024 zwei Mitarbeiterinnen eines Landheims mit einem Messer im Gesicht (unter Schonung des Halses) und bedrohte einen Mitarbeiter mit dem Messer. Das Obergericht des Kantons Zürich verurteilte ihn wegen mehrfacher schwerer Körperverletzung und Drohung zu einer Freiheitsstrafe von sechs Jahren (nebst zehnjähriger Landesverweisung) und wies seinen Antrag auf Einholung eines forensisch-psychiatrischen Gutachtens ab. A. berief sich auf frühere fachpsychiatrische Befunde (diagnostizierte Anpassungsstörung ICD-10: F43.2, offengelassener Verdacht auf posttraumatische Belastungsstörung ICD-10: F43.1, unterdurchschnittliche Intelligenz), Verhaltensänderungen im Vorfeld (Schlaf-Wach-Umkehr, Schlafentzug, exzessiver Mediengebrauch) sowie Auffälligkeiten bei der Tat.
+- **Kernaussage**: Das Bundesgericht bestätigte die Abweisung des Begutachtungsantrags und die Negativabgrenzung gemäss [BGE 133 IV 145](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html): Weder eine diagnostizierte Anpassungsstörung noch ein bloss nicht erhärteter Verdacht auf eine posttraumatische Belastungsstörung, unterdurchschnittliche Intelligenz, normalpsychologische Übermüdung bzw. Schlafmangel, problematische Lebensführung oder ein bei aus Wut verübten Gewalttaten typischer heftiger Affekt begründen einen ernsthaften Anlass zu Zweifeln an der Schuldfähigkeit, wenn das kontrollierte, dosierte und situativ angepasste Tatverhalten einen erhaltenen Realitätsbezug sowie erhaltene Einsichts- und Steuerungsfähigkeit belegt. Auch eine schwer verständliche Tat aus nichtigem Anlass, eine motivationale Erklärungslücke oder eine nachträgliche Erinnerungslücke lösen ohne konkrete objektive Anhaltspunkte einer geistigen Abnormität keine Begutachtungspflicht aus. Verneint das Gericht Anhaltspunkte für eine schuldfähigkeitsrelevante Beeinträchtigung, vermengt es die Begutachtungsschwelle nach Art. 20 StGB nicht unzulässig mit dem Begutachtungsergebnis (E. 1.3.2, 1.4.2–1.4.3).
+- **Einschlägig für**: Art. 20 StGB — Negativabgrenzung; Anpassungsstörung; Schlafmangel; heftiger Affekt; erhaltener Realitätsbezug; Begutachtungsschwelle.
+
+---
 
 ### [BGer 6B_1029/2019 vom 10. Februar 2020](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1029-2019_2020-02-10.html) E. 1.3–1.4 — Pathologische Spielsucht begründet keine Begutachtungspflicht
 

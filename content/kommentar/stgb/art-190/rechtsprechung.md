@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 190 StGB"
 weight: 99
 date: 2026-07-04
-lastmod: 2026-11-02
+lastmod: 2026-12-21
 description: "Übersicht der Rechtsprechung zu Art. 190 StGB — Vergewaltigung: Widerspruchsprinzip («Nein heisst Nein»), Schockzustand (Freezing), Nötigungsqualifikation, psychischer Druck, Beweiswürdigung und Konkurrenzen."
 tags: ["Rechtsprechung", "StGB", "Vergewaltigung", "Sexualstrafrecht", "Widerspruchsprinzip", "Nötigung", "Freezing", "Beweiswürdigung", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_429/2026 vom 4. November 2026 (Abweisung nach Art. 109 BGG; psychischer Druck bzw. Instrumentalisierung struktureller Gewalt durch systematische Isolation in einer Abhängigkeitsbeziehung unter aArt. 189 f. StGB, Bestätigung von BGE 131 IV 167); Volltext über entscheidsuche.ch (CH_BGer_006_6B-429-2026_2026-11-04) und lokalen Urteilstext geprüft, Belege gegen den Erwägungswortlaut beurteilt."
   - date: 2026-11-02
     by: "Antigravity"
     model: "Gemini 3.8 Flash"
@@ -133,6 +137,14 @@ revisions:
 - **Sachverhalt**: Der Beschuldigte A. zwang die Geschädigte unter Vorhalt einer Faustfeuerwaffe (Walther PPK, 7.65 mm), getätigter Ladebewegung und Verweis auf angebliche Mafiazugehörigkeit zu sexuellen Handlungen und vaginalem Beischlaf. Während der Penetration lag die Waffe in Griffnähe auf dem Bett mit auf ihren Kopf gerichtetem Lauf. Die Waffe konnte nachträglich nicht sichergestellt werden. A. rügte die Qualifikation als grausam (Art. 190 Abs. 3 aStGB / nF) und machte geltend, das Vorliegen einer echten, geladenen Schusswaffe sei unbewiesen und Grausamkeit hänge nicht vom subjektiven Empfinden des Opfers ab.
 - **Kernaussage**: Das Verwenden einer Waffe erfordert ihren tatsächlichen Einsatz zur Gewalt oder Drohung (blosses Mitführen genügt nicht). Die Situation muss objektiv gefährlich sein, doch kann auch die fortdauernde Bedrohung mit einer ungeladenen Schusswaffe oder Schusswaffenimitation das Qualifikationsmerkmal der Grausamkeit erfüllen, wenn der Täter sein Opfer damit terrorisiert (E. 2.4.1). Die fortdauernde Waffenbedrohung in Verbindung mit der vom Opfer erlittenen Todesangst geht weit über das für den Grundtatbestand notwendige Leid hinaus (E. 2.4.2). Eine durch das Opfer erlittene Todesangst ist für die Grausamkeit unmittelbar rechtserheblich; der Einwand, Grausamkeit beurteile sich losgelöst vom subjektiven Empfinden des Opfers, ist unzutreffend (E. 2.4.3).
 - **Einschlägig für**: Art. 190 Abs. 3 StGB — Schwere Qualifikation, Grausamkeit, Waffeneinsatz, ungeladene Waffe, Todesangst.
+
+---
+
+### [BGer 6B_429/2026 vom 4. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html) E. 3.2.3, E. 5.2–5.4.3 — Psychischer Druck durch systematische Isolation und Instrumentalisierung struktureller Gewalt in einer Abhängigkeitsbeziehung
+
+- **Sachverhalt**: Der Beschuldigte führte von ca. Oktober 2013 bis ca. April 2018 eine Beziehung mit der 34 Jahre jüngeren, anfangs 16-jährigen und später volljährigen, berufstätigen Beschwerdegegnerin 3. Er isolierte sie vollständig von ihrem sozialen Umfeld (u.a. Mutter und Bruder), baute ein extremes emotionales Abhängigkeitsverhältnis auf und nutzte ihr geringes Selbstwertgefühl sowie ihre Verlustängste gezielt aus, indem er wiederholt mit Gesprächsverweigerung, Liebesentzug, Trennung und (sexueller) Bestrafung drohte. In diesem Zustand beging er über Jahre hinweg wiederholt Vergewaltigungen und sexuelle Nötigungen (u.a. Analverkehr gegen ihren Willen). Das Obergericht des Kantons Bern verurteilte ihn u.a. wegen mehrfacher Vergewaltigung und mehrfacher sexueller Nötigung nach aArt. 189 f. StGB zu 11 Jahren Freiheitsstrafe. Vor Bundesgericht rügte er namentlich, es fehle an einem tauglichen Nötigungsmittel, da der erwachsenen, berufstätigen Frau ein Kontaktabbruch als zumutbare Selbstschutzmöglichkeit offengestanden habe.
+- **Kernaussage**: Das Bundesgericht wies die Beschwerde im Verfahren nach Art. 109 BGG ab, soweit darauf einzutreten war (E. 8). In Bestätigung von [BGE 131 IV 167](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-167_2005.html) E. 3.1 und BGE 128 IV 106 E. 3a/bb und 3b hält es fest, dass eine Situation auch ohne Furcht vor körperlicher Gewalt aufgrund der sozialen Dominanz des Täters aussichtslos sein kann und sich die Auslegung der Nötigungstatbestände insbesondere an den zumutbaren Selbstschutzmöglichkeiten des Opfers orientiert (E. 5.4.2). Indem der Täter vor dem Hintergrund des geschaffenen emotionalen Abhängigkeitsverhältnisses durch Androhung von Trennung und Liebesentzug strukturelle Gewalt instrumentalisierte und die Geschädigte in praktisch vollständige Selbstaufgabe, Willenlosigkeit und Unterwerfung trieb, beraubte er sie aller zumutbaren Selbstschutzmassnahmen — einschliesslich eines Kontaktabbruchs (E. 5.4.3). Zudem verletzt eine approximative zeitliche und quantitative Umschreibung gehäufter Übergriffe in der Anklageschrift auch bei erwachsenen Opfern das Anklageprinzip nicht, wenn eine Individualisierung einzelner Vorfälle infolge struktureller Gewalt nicht erwartet werden kann (E. 3.2.3).
+- **Einschlägig für**: Art. 190 Abs. 2 StGB (aArt. 190 Abs. 1 StGB), Art. 189 StGB, Art. 325 Abs. 1 lit. f StPO — Psychischer Druck, strukturelle Gewalt, Isolation, zumutbare Selbstschutzmöglichkeiten, Anklagegrundsatz.
 
 ---
 

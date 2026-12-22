@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 263 StPO"
 weight: 99
 date: 2026-07-04
-lastmod: 2026-12-09
+lastmod: 2026-12-21
 description: "Übersicht der Leitentscheide und kantonalen Rechtsprechung zu Art. 263 StPO (Beweis-, Rückgabe-, Einziehungs-, Kostendeckungs- und Ersatzforderungsbeschlagnahme sowie Ausschluss von DNS-Blocking)."
-tags: ["Rechtsprechung", "StPO", "Beschlagnahme", "Zwangsmassnahmen", "Einziehung", "Ersatzforderung", "DNS-Blocking"]
+tags: ["Rechtsprechung", "StPO", "Beschlagnahme", "Zwangsmassnahmen", "Einziehung", "Ersatzforderung", "DNS-Blocking", "Siegelung"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_251/2026 vom 24. November 2026 (5er-Besetzung) unter II. Weitere Entscheide (Unzulässigkeit der Beweismittelbeschlagnahme nach Art. 263 Abs. 1 lit. a StPO bei rechtswidriger Vereitelung des Siegelungsantrags bzw. ohne Entsiegelungsverfahren; sofortiger Rückgabeanspruch und Vernichtung erstellter Datensicherungen analog Art. 248 Abs. 3 StPO; Rückweisung zur Prüfung der Siegelungsfähigkeit von Medikamentenverpackungen). Volltext über entscheidsuche.ch (search_by_case_number + fetch_document) sowie lokalen Originaltext verifiziert, Sachverhalt und Kernaussage gegen E. 1.3 und E. 3.1–3.5 geprüft; Verlinkung via entscheidsuche.ch-document_url."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -86,6 +90,13 @@ revisions:
 ---
 
 ## II. Weitere Entscheide und kantonale Praxis
+
+### Unzulässige Beweismittelbeschlagnahme bei vereiteltem Siegelungsrecht und Rückgabeanspruch analog Art. 248 Abs. 3 StPO (Art. 263 Abs. 1 lit. a StPO)
+* **[BGer 7B_251/2026 vom 24. November 2026, E. 1.3 und 3.1–3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-251-2026_2026-11-24.html)** (5er-Besetzung)
+* **Sachverhalt**: Gegen einen Arzt ermittelte die Staatsanwaltschaft Limmattal/Albis wegen Vergewaltigung und weiterer Delikte. Nach einer ersten Hausdurchsuchung in der Arztpraxis am 26. Oktober 2022 verlangte der Beschuldigte gleichentags die vollumfängliche Siegelung und bekräftigte am 27. Oktober 2022 in der Hafteinvernahme unter Berufung auf das Arztgeheimnis die Siegelung sämtlicher Patientenakten sowie von «Laptop und Computer». Bei einer zweiten, in Abwesenheit des Beschuldigten und seines Verteidigers durchgeführten Hausdurchsuchung am 28. Oktober 2022 stellte die Behörde einen Computer («PC Dell») sowie Medikamentenverpackungen sicher; laut Polizeirapport wurde der Computer heruntergefahren und physisch versiegelt (Siegel Nr. 3526), ohne dass eine Belehrung über ein erneutes Siegelungsrecht aktenkundig war. Am 8. August 2025 beschlagnahmte die Staatsanwaltschaft ohne Entsiegelungsgesuch unter anderem Daten ab dem «PC Dell» sowie die Medikamentenverpackungen gemäss Art. 263 Abs. 1 lit. a StPO und erhob gleichentags Anklage. Das Obergericht Zürich hob die Beschlagnahme für den 26. Oktober 2022 auf, schützte sie jedoch für den 28. Oktober 2022 mangels Siegelungsantrags.
+* **Kernaussage**: Auf eine Beschwerde gegen eine Beweismittelbeschlagnahme nach Art. 263 Abs. 1 lit. a StPO ist ausnahmsweise einzutreten (Art. 93 Abs. 1 lit. a BGG), wenn gestützt auf Art. 248 Abs. 3 StPO die sofortige Rückgabe bzw. Vernichtung rechtswidrig erhobener Beweise verlangt wird (E. 1.3). Die Strafbehörden müssen Betroffene spätestens nach Abschluss der Hausdurchsuchung protokolliert über ihre Siegelungsrechte belehren (E. 3.3). Zwar ersetzt die physische Versiegelung durch die Polizei keinen Siegelungsantrag, doch hätte die Staatsanwaltschaft den Beschuldigten nach Treu und Glauben (Art. 3 Abs. 2 lit. a StPO) angesichts seines am Vortag gestellten Antrags ausdrücklich auf das Erfordernis eines erneuten Gesuchs hinweisen müssen; im Zweifel liegt der Entscheid über Geheimnisschutz und gültiges Siegelungsbegehren beim Zwangsmassnahmengericht (E. 3.4). Vereitelt die Untersuchungsbehörde in rechtswidriger Weise bereits die wirksame Stellung eines Siegelungsantrags und ist nach Anklageerhebung ein nachträgliches Entsiegelungsverfahren ausgeschlossen, ist die Beweismittelbeschlagnahme unzulässig und der Betroffene hat analog Art. 248 Abs. 3 StPO Anspruch auf sofortige Rückgabe des Computers und auf Vernichtung allfälliger Datensicherungen (E. 3.2 und 3.5). Bezüglich der Medikamentenverpackungen erfolgte eine Rückweisung zur Prüfung, ob sie überhaupt einer Durchsuchung zugänglich und damit siegelungsfähig sind (E. 3.5).
+
+---
 
 ### Keine Teilfreigabe mutmasslichen Deliktserlöses für Steuerschulden bis zum Sachurteil (Art. 263 Abs. 1 lit. c und d StPO)
 * **[BGer 7B_755/2024 vom 18. November 2026, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_755_2024)**

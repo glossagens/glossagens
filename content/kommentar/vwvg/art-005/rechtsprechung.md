@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 5 VwVG"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-09
+lastmod: 2026-12-21
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 5 VwVG – Begriff der Verfügung, Allgemeinverfügung, Abgrenzung zu Realakten und Auskünften sowie materieller Verfügungsbegriff."
 tags: ["Rechtsprechung", "VwVG", "Verfügung", "Verwaltungsverfahren", "Realakt", "Allgemeinverfügung", "Materieller Verfügungsbegriff"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Neuer Entscheid BVGer F-5785/2026 vom 2. November 2026 unter Abschnitt II eingearbeitet: Abgrenzung Verfügung nach Art. 5 VwVG vs. Realakt bzw. Vollzugsmitteilung im Asylvollzug (E. 1.3.2–1.3.7, 1.4). Prüfung: Vollständigen Originaltext anhand der lokalen Datei BVGer_F-5785_2026.txt (verifizierte PDF-URL auf entscheidsuche.ch) gelesen und Sachverhalt sowie Kernaussage gegen den Wortlaut geprüft."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -129,6 +133,12 @@ revisions:
 * **Thema**: Auf kantonalem Verfahrensrecht beruhende Entscheide; bundesrechtlicher Verfügungsbegriff bei Bundesrechtsmaterien.
 * **Sachverhalt**: Ein kantonales Versicherungsgericht fällte in einer Streitigkeit der beruflichen Vorsorge einen prozessualen Entscheid gestützt auf kantonales Verfahrensrecht.
 * **Kernaussage**: Die bundesrechtliche Verfügungsgrundlage bestimmt sich danach, ob der materiellrechtliche Streitgegenstand dem Bundesrecht angehört. Ist dies der Fall, unterstehen auch verfahrensrechtliche Zwischenentscheide dem bundesrechtlichen Rechtsmittelweg (E. 2a).
+
+### BVGer F-5785/2026 vom 02.11.2026 — Vollzugsmitteilung per E-Mail und Kulanzfristerstreckungen als Realakte im Asylvollzug
+* **Fundstelle**: [BVGer F-5785/2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_F-5785-2026_2026-11-02.pdf) (Urteil vom 2. November 2026 E. 1.3.2–1.3.7 und 1.4)
+* **Thema**: Abgrenzung zwischen Verfügung (Art. 5 VwVG), Vollstreckungsverfügung (Art. 39 ff. VwVG), Feststellungsverfügung (Art. 5 Abs. 1 lit. b i.V.m. Art. 25 VwVG) und Realakt bei der Mitteilung über den unwiderruflichen Einzug sichergestellter Vermögenswerte nach Ablauf der Ausreisefrist von Art. 18 AsylV 2.
+* **Sachverhalt**: Bei einer asylsuchenden US-Staatsangehörigen wurden im Bundesasylzentrum Zürich USD 4'600.– (umgerechnet Fr. 3'578.90) sichergestellt. Nach Abweisung des Asylgesuchs verfügte das SEM am 7. November 2025 rechtskräftig, der Betrag werde bei pflichtgemässer und kontrollierter Ausreise bis zum 16. April 2026 und fristgerechter Antragstellung zurückerstattet, andernfalls abgenommen und an die Sonderabgabe angerechnet (Art. 18 AsylV 2). In der Folge gewährte das SEM per E-Mail mehrfach aus Kulanz Fristerstreckungen für die Auszahlung bzw. Ausreiseorganisation, während die kantonale Rückkehrberatung mitteilte, eine Ausreiseorganisation für Haustiere (Papagei) sei nicht möglich. Am 11. August 2026 teilte das SEM per E-Mail mit, die Frist sei abgelaufen und die Vermögenswerte seien unwiderruflich beschlagnahmt, und lehnte gleichentags den Erlass einer neuen Verfügung ab. Die Beschwerdeführerin erhob Rechtsverweigerungsbeschwerde nach Art. 46a VwVG.
+* **Kernaussage**: Eine E-Mail-Mitteilung über den unwiderruflichen Einzug sichergestellter Vermögenswerte nach Ablauf der siebenmonatigen, nicht verlängerbaren Ausreisefrist von Art. 18 AsylV 2 stellt keine anfechtbare Verfügung nach Art. 5 VwVG dar, sondern tatsächliches und informelles Verwaltungshandeln (Realakt) ohne eigene Rechtswirkungen (E. 1.3.2, 1.3.4 und 1.3.7). Waren die Rechtsfolgen der Nichtausreise bereits in der rechtskräftigen Ausgangsverfügung abschliessend geregelt, begründen weder Auskünfte der Rückkehrberatung noch aus Kulanz gewährte Fristerstreckungen neue Bedingungen; die Mitteilung wendet einzig die vorgesehene Rechtsfolge an und stellt einen *ex lege* eingetretenen Rechtszustand deklaratorisch fest, weshalb weder eine Vollstreckungsverfügung (Art. 39 ff. VwVG) noch mangels schutzwürdigen Interesses eine Feststellungsverfügung (Art. 5 Abs. 1 lit. b i.V.m. Art. 25 Abs. 2 VwVG) zu erlassen ist (E. 1.3.3–1.3.6). Auf die Rechtsverweigerungsbeschwerde ist nicht einzutreten (E. 1.4).
 
 ### ZH VG VB.1998.00391 vom 11.03.1999 — Strassenumbenennung Adliswil: Keine Verfügung
 * **Fundstelle**: [ZH VG VB.1998.00391](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-1998-00391_1999-03-11.html) (Entscheid vom 11. März 1999)

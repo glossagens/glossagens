@@ -1,7 +1,7 @@
 ---
 title: "Arbeitslosenversicherung: System, Anspruchsvoraussetzungen und Verfahren"
 date: 2026-10-26
-lastmod: 2026-12-16
+lastmod: 2026-12-21
 description: "Umfassender Überblick über die schweizerische Arbeitslosenversicherung (ALV): Gesetzliche Grundlagen und Leistungszweige, das duale Vollzugssystem aus RAV und Arbeitslosenkassen, die sieben kumulativen Anspruchsvoraussetzungen nach Art. 8 AVIG, Taggeldbemessung und Rahmenfristen, Sanktionen durch Einstellung in der Anspruchsberechtigung (Art. 30 AVIG) sowie das Verwaltungsverfahren und der Rechtsmittelweg."
 tags: ["Arbeitslosenversicherung", "AVIG", "Taggeld", "Anspruchsvoraussetzungen", "Vermittlungsfähigkeit", "Beitragszeit", "Arbeitsbemühungen", "RAV", "Arbeitslosenkasse", "Einstellung in der Anspruchsberechtigung", "Kurzarbeit", "Insolvenzentschädigung", "Sozialversicherungsrecht"]
 typ: institution
@@ -19,7 +19,9 @@ normen:
   - { gesetz: avig, art: art-015 }
   - { gesetz: avig, art: art-016 }
   - { gesetz: avig, art: art-017 }
+  - { gesetz: avig, art: art-018 }
   - { gesetz: avig, art: art-022 }
+  - { gesetz: avig, art: art-023 }
   - { gesetz: avig, art: art-027 }
   - { gesetz: avig, art: art-030 }
   - { gesetz: avig, art: art-031 }
@@ -38,6 +40,10 @@ normen:
   - { gesetz: atsg, art: art-056 }
 stichworte: ["Arbeitslosenversicherung", "ALV", "AVIG", "Taggeld", "Rahmenfrist", "Beitragszeit", "Vermittlungsfähigkeit", "Zumutbare Arbeit", "Arbeitsbemühungen", "arbeitgeberähnliche Stellung", "Einstellung in der Anspruchsberechtigung", "Kurzarbeitsentschädigung", "Schlechtwetterentschädigung", "Insolvenzentschädigung", "Arbeitsmarktliche Massnahmen", "AMM", "RAV", "Arbeitslosenkasse", "Einsprache", "Versicherungsgericht"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Einarbeitung des Fünfer-Entscheids BGer 8C_509/2025 vom 27. Oktober 2026 (Wartefrist nach Art. 18 Abs. 1 AVIG bei vorübergehender teilweiser Arbeitsunfähigkeit ohne IV-Abklärung anhand des ungekürzten versicherten Verdienstes nach Art. 23 Abs. 1 AVIG; Abgrenzung zu Art. 40b AVIV / BGE 144 V 202) sowie Verweise auf den aktualisierten Kommentar zu Art. 22 AVIG. Prüfung anhand des französischen Originalvolltexts von BGer 8C_509/2025 und von BGE 144 V 202 E. 4.3; document_url auf entscheidsuche.ch verifiziert (ohne Erwägungsanker, da im HTML von 8C_509/2025 keine vorhanden)."
   - date: 2026-12-16
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -204,6 +210,9 @@ Das Taggeld wird für fünf Wochentage pro Woche ausgerichtet (monatlich durchsc
 | mind. 22 Monate | ab 55 Jahren oder Bezug einer IV-Rente | **520 Taggelder** |
 | Beitragsbefreite | je nach Befreiungsgrund (Art. 14 AVIG) | **90 bzw. 200 Taggelder** |
 
+3. **Allgemeine Wartezeit bei vorübergehender Arbeitsunfähigkeit (Art. 18 Abs. 1 AVIG)**:
+   Nach Art. 18 Abs. 1 AVIG beginnt der Taggeldanspruch erst nach einer allgemeinen Wartezeit von fünf Tagen kontrollierter Arbeitslosigkeit; bei Versicherten ohne Unterhaltspflichten gegenüber Kindern unter 25 Jahren steigt sie gestaffelt auf zehn, 15 oder 20 Tage je nach Höhe des versicherten Verdienstes (Art. 23 Abs. 1 AVIG). Diese Staffelung stellt selbst dann auf den **ungekürzten** versicherten Verdienst ab, wenn bei einer zu Beginn der Arbeitslosigkeit ärztlich attestierten vorübergehenden teilweisen Arbeitsunfähigkeit die Vermittlungsbereitschaft entsprechend reduziert und der versicherte Verdienst für die Taggeldberechnung nach Art. 22 AVIG halbiert wird (unabhängig von der Rechtmässigkeit dieser Taggeldkürzung): Im Fünfer-Entscheid [BGer 8C_509/2025 vom 27. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-509-2025_2026-10-27.html) (E. 4.2, E. 5, E. 7) grenzte das Bundesgericht diese Konstellation von [BGE 144 V 202 E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-144-V-202_2018.html#consideration_4.3) ab. Eine Anpassung der Wartezeit nach Art. 40b AVIV setzt eine durch die IV oder eine andere Sozialversicherung abgeklärte Erwerbsunfähigkeit bzw. Invalidität (Art. 8 ATSG) voraus; blosse Arztzeugnisse über eine Arbeitsunfähigkeit ohne IV-Anmeldung genügen nicht, da die ALV grundsätzlich nur arbeitsplatzverlust- und nicht gesundheitsbedingten Erwerbsausfall deckt – vorbehältlich der gesetzlichen Ausnahmen nach Art. 15 Abs. 2 AVIG i.V.m. Art. 15 Abs. 3 AVIV und Art. 28 AVIG (ausführlich [Kommentar zu Art. 22 AVIG](/kommentar/avig/art-022/#abgrenzung-bei-vorübergehender-arbeitsunfähigkeit-ohne-iv-abklärung-wartezeit-vs-taggeld)).
+
 ### Zwischenverdienst (Art. 24 AVIG) {#zwischenverdienst}
 Erzielt eine versicherte Person während der Arbeitslosigkeit ein Einkommen aus unselbstständiger oder selbstständiger Arbeit, liegt ein **Zwischenverdienst** vor. Die Versicherung bezahlt als **Kompensationszahlung** 70 bzw. 80 Prozent der Differenz zwischen dem versicherten Verdienst und dem erzielten Zwischenverdienst. Dieses System setzt einen starken finanziellen Anreiz zur Annahme auch gering entlöhnter Tätigkeiten, da das Gesamteinkommen stets höher ist als das reine Taggeld.
 
@@ -296,6 +305,7 @@ Gegen Verfügungen des RAV oder der Kasse kann innert **30 Tagen** schriftlich *
 - **Keinen AHV-Rentenvorbezug ohne genaue Prüfung auslösen**: Wer eine AHV-Altersrente vorzeitig bezieht, scheidet unwiderruflich aus der Arbeitslosenversicherung aus (Art. 8 Abs. 1 lit. d AVIG).
 - **Bewerbungsunterlagen und Lohnangaben vor Versand prüfen**: Kontrollieren Sie Online-Bewerbungen und vorausgefüllte Formularfelder konsequent vor dem Absenden. Unkontrollierte, liederliche Unterlagen oder überhöhte Lohnforderungen gelten als Inkaufnahme einer Absage nach Art. 30 Abs. 1 lit. d AVIG und führen mangels entschuldbarem Grund zwingend zu mindestens 31 Einstelltagen wegen schweren Verschuldens ([BGer 8C_471/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026) E. 4.1–4.4).
 - ***Portage salarial* bei der Beitragszeit nicht als gesichert einrechnen**: Tätigkeiten über ein *Portage salarial*-Unternehmen gelten sozialversicherungsrechtlich regelmässig als selbstständige Erwerbstätigkeit und zählen oft selbst bei AHV-Abrechnung nicht als Beitragszeit ([BGer 8C_381/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_381_2026) E. 4, E. 7.2.1). Prüfen Sie frühzeitig, ob genügend unselbstständige Beitragsmonate vorliegen.
+- **Wartezeit bei vorübergehender teilweiser Arbeitsunfähigkeit beachten**: Ein Arztzeugnis über eine vorübergehende teilweise Arbeitsunfähigkeit ohne IV-Anmeldung verkürzt die nach dem ungekürzten versicherten Verdienst (Art. 23 Abs. 1 AVIG) bemessene allgemeine Wartezeit gemäss Art. 18 Abs. 1 AVIG nicht – selbst wenn der versicherte Verdienst für die Taggeldberechnung nach Art. 22 AVIG herabgesetzt wird ([BGer 8C_509/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-509-2025_2026-10-27.html) E. 7; vgl. [Kommentar zu Art. 22 AVIG](/kommentar/avig/art-022/#abgrenzung-bei-vorübergehender-arbeitsunfähigkeit-ohne-iv-abklärung-wartezeit-vs-taggeld)).
 
 ### Für Inhaber, Organe und GmbH-Gesellschafter {#hinweise-organe}
 - **GmbH-Beteiligungen rechtzeitig regeln**: Wer Stammanteile an einer GmbH hält (selbst minimale Minderheitsanteile ohne Geschäftsführung), ist vom Bezug von Arbeitslosentaggeld absolut ausgeschlossen ([BGE 145 V 200 E. 4.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-145-V-200_2019.html#consideration_4.1)). Vor einer Anmeldung zur Arbeitslosigkeit müssen die Anteile nachweisbar abgetreten oder die Liquidation der Gesellschaft im Handelsregister publiziert sein.
@@ -327,6 +337,7 @@ Gegen Verfügungen des RAV oder der Kasse kann innert **30 Tagen** schriftlich *
 | [BGE 132 V 357](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-132-V-357_2006.html#consideration_3.1) E. 3.1 | Rückforderung unrechtmässiger Leistungen (Art. 95 AVIG) | Rückforderungspflicht bei fehlender Anspruchsberechtigung und Voraussetzungen für den Erlass bei Gutgläubigkeit und grosser Härte. |
 | [BGer 8C_381/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_381_2026) vom 17. November 2026 E. 4, E. 7.2 | *Portage salarial* und Beitragszeit (Art. 8 Abs. 1 lit. e, Art. 13 Abs. 1 AVIG) | Abrechnung über *Portage salarial* begründet regelmässig selbstständige Erwerbstätigkeit ohne Beitragszeit; Arbeitslosenkasse darf trotz AHV-Status vertieft prüfen. |
 | [BGer 8C_471/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_471_2026) vom 18. November 2026 E. 4.1–4.4 | Liederliche Bewerbung und überhöhte Lohnforderung (Art. 30 Abs. 1 lit. d AVIG) | Unkontrollierte, überhöhte Lohnangaben nehmen die Nichtberücksichtigung in Kauf und erfüllen auch ohne Vorkontakt Art. 45 Abs. 4 lit. b AVIV (mind. 31 Einstelltage). |
+| [BGer 8C_509/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-509-2025_2026-10-27.html) vom 27. Oktober 2026 E. 4.2, E. 5, E. 7 | Allgemeine Wartezeit (Art. 18 Abs. 1 AVIG) bei vorübergehender Arbeitsunfähigkeit | Ohne durch die IV oder eine andere Sozialversicherung abgeklärte Erwerbsunfähigkeit (Art. 40b AVIV; [BGE 144 V 202 E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-144-V-202_2018.html#consideration_4.3)) bleibt für die Wartezeit der ungekürzte versicherte Verdienst (Art. 23 Abs. 1 AVIG) massgebend – selbst bei Halbierung des Verdienstes für das Taggeld (Art. 22 AVIG). |
 
 ## Literatur {#literatur}
 

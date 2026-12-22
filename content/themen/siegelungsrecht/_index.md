@@ -1,9 +1,9 @@
 ---
 title: "Siegelungsrecht: Schutzgründe, Beschlagnahmeverbote und Verfahren"
 date: 2026-10-24
-lastmod: 2026-10-29
-description: "Strafprozessuale Siegelung und Entsiegelung nach Art. 248 und 248a StPO: Beschlagnahme- und Verwertungsverbote nach Art. 264 StPO, Wegfall von Geschäftsgeheimnissen seit der Revision 2024, Ausschluss von Inhouse Counsel (BGer 7B_544/2026), Verfahrensablauf, gerichtliche Triage und Rechtsmittelweg."
-tags: ["Strafprozess", "Siegelung", "Entsiegelung", "Zwangsmassnahmen", "Beschlagnahmeverbot", "Verwertungsverbot", "Anwaltsgeheimnis", "Berufsgeheimnis", "Inhouse Privilege", "Privatsphäre", "Zwangsmassnahmengericht", "BGer 7B_544/2026", "BGer 7B_978/2025"]
+lastmod: 2026-12-21
+description: "Strafprozessuale Siegelung und Entsiegelung nach Art. 248 und 248a StPO: Beschlagnahme- und Verwertungsverbote nach Art. 264 StPO, Wegfall von Geschäftsgeheimnissen seit der Revision 2024, Ausschluss von Inhouse Counsel (BGer 7B_544/2026), behördliche Belehrungspflicht und analoge Rückgabepflicht nach Art. 248 Abs. 3 StPO (BGer 7B_251/2026), Verfahrensablauf, gerichtliche Triage und Rechtsmittelweg."
+tags: ["Strafprozess", "Siegelung", "Entsiegelung", "Zwangsmassnahmen", "Beschlagnahmeverbot", "Verwertungsverbot", "Anwaltsgeheimnis", "Berufsgeheimnis", "Inhouse Privilege", "Privatsphäre", "Zwangsmassnahmengericht", "BGer 7B_544/2026", "BGer 7B_978/2025", "BGer 7B_251/2026"]
 typ: verfahren
 kurz: "Macht eine betroffene Person bei einer Sicherstellung geltend, Aufzeichnungen oder Gegenstände unterlägen einem gesetzlichen Beschlagnahmeverbot nach Art. 264 StPO, sind diese unverzüglich zu siegeln und dürfen von den Strafbehörden weder eingesehen noch verwertet werden. Das Siegelungsbegehren muss innert drei Tagen gestellt werden. Hält die Staatsanwaltschaft am Zugriff fest, hat sie innert 20 Tagen beim Zwangsmassnahmengericht ein Entsiegelungsgesuch einzureichen, das im summarischen Verfahren über die Schutzgründe (Berufsgeheimnisse, Anwaltskorrespondenz, überwiegende Privatgeheimnisse) entscheidet."
 sachgebiete: [strafprozess.zwangsmassnahmen]
@@ -14,8 +14,13 @@ normen:
   - { gesetz: stpo, art: art-141 }
   - { gesetz: stpo, art: art-171 }
   - { gesetz: stpo, art: art-197 }
+  - { gesetz: bgg, art: art-093 }
 stichworte: ["Siegelung", "Entsiegelung", "Siegelungsverfahren", "Entsiegelungsverfahren", "Zwangsmassnahmengericht", "Beschlagnahmeverbot", "Beweisverwertungsverbot", "Anwaltsgeheimnis", "Berufsgeheimnis", "Privatgeheimnis", "Datenspiegelung", "Substanziierungsobliegenheit", "Triage"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Nachführung um den Fünfer-Entscheid BGer 7B_251/2026 vom 24. November 2026 (unterlassene protokollierte Belehrung über das Siegelungsrecht bei zweiter Hausdurchsuchung einer Arztpraxis trotz vorgängigen Antrags für sämtliche Patientenakten und Computer; analoge Anwendung von Art. 248 Abs. 3 StPO auf sofortige Rückgabe und Datenvernichtung bei Zwecklosigkeit nachträglicher Entsiegelung; Anfechtbarkeit nach Art. 93 Abs. 1 lit. a BGG; Abgrenzung zu Medikamentenverpackungen) sowie Verweise auf die aktualisierten Kommentare zu Art. 248 StPO und Art. 93 BGG. Prüfweg: Volltextabgleich gegen 7B_251_2026.txt, document_url via entscheidsuche__search_by_case_number verifiziert, HTTP-200- und Ankerprüfung per curl."
   - date: 2026-10-26
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -115,7 +120,7 @@ Das Verfahren nach [Art. 248](/kommentar/stpo/art-248/) und [Art. 248a StPO](/ko
 | **1. Sicherstellung & Siegelung** | Polizei / Staatsanwaltschaft | Sofort oder innert 3 Tagen | Vorbringen des Siegelungsbegehrens durch die Inhaberin/den Inhaber ([Art. 248 Abs. 1 StPO](/kommentar/stpo/art-248/)); Information berechtigter Dritter (3 Tage, Abs. 2) | Keine Beschwerde an kantonale Instanz; ZMG-Verfahren abwarten |
 | **2. Entsiegelungsgesuch** | Staatsanwaltschaft | 20 Tage seit Siegelung ([Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/)) | Gesuch an das Zwangsmassnahmengericht (ZMG); Begründung von Tatverdacht und Untersuchungsrelevanz | Bei Fristversäumnis: Rückgabe der Aufzeichnungen |
 | **3. Gerichtsverfahren & Triage** | Zwangsmassnahmengericht (ZMG) | 10 Tage Frist für Stellungnahme ([Art. 248a Abs. 3 StPO](/kommentar/stpo/art-248a/)); Entscheid innert 10 Tagen (Abs. 4) bzw. Verhandlung innert 30 Tagen (Abs. 5) | Substanziierung der Schutzgründe durch Berechtigte; Stillschweigen = Rückzug; Sichtung, Ausscheidung und Triage | Gehörsgewährung; Vorbereitung des Endentscheids |
-| **4. Entscheid & Vollzug** | Zwangsmassnahmengericht / Sachrichter | Unverzüglich nach Spruchreife ([Art. 248a Abs. 4/5 StPO](/kommentar/stpo/art-248a/)) | Endgültiger Entscheid des ZMG über Entsiegelung, Teildurchsuchung oder Rückgabe | Beschwerde an das BGer ([Art. 78 ff. BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_78)) nur bei nicht wieder gutzumachendem Nachteil ([Art. 93 Abs. 1 lit. a BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_93)) |
+| **4. Entscheid & Vollzug** | Zwangsmassnahmengericht / Sachrichter | Unverzüglich nach Spruchreife ([Art. 248a Abs. 4/5 StPO](/kommentar/stpo/art-248a/)) | Endgültiger Entscheid des ZMG über Entsiegelung, Teildurchsuchung oder Rückgabe | Beschwerde an das BGer ([Art. 78 ff. BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_78)) nur bei nicht wieder gutzumachendem Nachteil ([Art. 93 Abs. 1 lit. a BGG](/kommentar/bgg/art-093/)) |
 
 ---
 
@@ -133,11 +138,14 @@ Ist die Inhaberin oder der Inhaber nicht identisch mit der am Geheimnis berechti
 
 Das Siegelungsbegehren ist nach [Art. 248 Abs. 1 StPO](/kommentar/stpo/art-248/) **innert drei Tagen seit der Sicherstellung** vorzubringen. Es kann unmittelbar mündlich bei der Durchsuchung zu Protokoll gegeben oder innert der dreitägigen Bedenkfrist schriftlich bei der Verfahrensleitung eingereicht werden. Nach Ablauf der Frist ist das Siegelungsrecht verwirkt; die Behörde darf die Aufzeichnungen ohne Weiteres durchsuchen.
 
+Damit die betroffene Person wirksam um Siegelung ersuchen kann, muss die Strafbehörde sie spätestens nach Abschluss der Hausdurchsuchung rechtzeitig, ausreichend und protokolliert über ihre Siegelungsrechte belehren ([BGer 7B_251/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-251-2026_2026-11-24.html) E. 3.3). Zwar ersetzt eine blosse physische Versiegelung durch die Polizei kein gültiges Siegelungsbegehren. Hat die betroffene Person jedoch noch am Vortag der Durchsuchung ausdrücklich die Siegelung sämtlicher Patientenakten sowie von Laptop und Computer unter Hinweis auf das Arztgeheimnis verlangt und versiegelt die Polizei bei einer zweiten Hausdurchsuchung in Abwesenheit des Betroffenen und seiner Verteidigung den Praxiscomputer physisch, darf ihr nach Treu und Glauben ([Art. 3 Abs. 2 lit. a StPO](/kommentar/stpo/art-003/)) mangels ausdrücklicher Belehrung nicht entgegengehalten werden, sie habe kein zweites Siegelungsgesuch gestellt (E. 3.4). Im Zweifel hat die Staatsanwaltschaft antragsgemäss zu siegeln und das ZMG über das Vorliegen eines gültigen Begehrens sowie geschützter Geheimnisse entscheiden zu lassen; nur offensichtlich unbegründete oder missbräuchliche Gesuche darf sie ablehnen (E. 3.4; ausführlich [Art. 248 StPO](/kommentar/stpo/art-248/)).
+
 ### Gegenstand der Siegelung: Ausschluss reiner Sachbeweise {#gegenstand-der-siegelung}
 
 Der Siegelung unterliegen ausschliesslich Schriftstücke, Aufzeichnungen und elektronische Datenträger ([Art. 246 StPO](/kommentar/stpo/art-246/)), die dem Geheimnisschutz zugänglich sind.
 - Reines Sachgut wie mutmassliche Betäubungsmittel, Falschgeld, Tatwerkzeuge, Waffen oder Bargeld unterliegt nicht der Siegelung.
 - Diese Gegenstände sind keine Aufzeichnungen, sondern direkt nach [Art. 263 StPO](/kommentar/stpo/art-263/) zu beschlagnahmen und spurentechnisch zu untersuchen ([BGE 144 IV 74](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-74_2018.html#consideration_2.6) E. 2.6). Ein auf solche Gegenstände bezogenes Siegelungsbegehren ist unzulässig.
+- Bei Gegenständen wie sichergestellten Medikamentenverpackungen aus einer Arztpraxis hängt die Siegelungsfähigkeit davon ab, ob sie einer Durchsuchung im Sinne von [Art. 246 ff. StPO](/kommentar/stpo/art-246/) zugänglich sind und schützenswerte Geheimnisse enthalten könnten; hierfür bedarf es entsprechender tatsächlicher Feststellungen der Vorinstanz ([BGer 7B_251/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-251-2026_2026-11-24.html) E. 3.5).
 
 ### Das behördliche Inzisionsverbot und die Datenspiegelung {#inzisionsverbot-datenspiegelung}
 
@@ -233,9 +241,10 @@ Entscheide des Zwangsmassnahmengerichts im Entsiegelungsverfahren sind nach Bund
 
 Gegen den Entsiegelungsentscheid des ZMG steht die Beschwerde in Strafsachen an das Bundesgericht offen ([Art. 78 ff. BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_78); Art. 80 Abs. 2 Satz 3 BGG).
 
-Da der Entsiegelungsentscheid das Strafverfahren nicht abschliesst, handelt es sich um einen Zwischenentscheid gemäss [Art. 93 BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_93). Die Beschwerde ist nur zulässig, wenn der Entscheid einen **nicht wieder gutzumachenden Nachteil rechtlicher Natur** bewirken kann ([Art. 93 Abs. 1 lit. a BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_93); [BGE 141 IV 284](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-284_2015.html#consideration_2.2) E. 2.2):
+Da der Entsiegelungsentscheid das Strafverfahren nicht abschliesst, handelt es sich um einen Zwischenentscheid gemäss [Art. 93 BGG](/kommentar/bgg/art-093/). Die Beschwerde ist nur zulässig, wenn der Entscheid einen **nicht wieder gutzumachenden Nachteil rechtlicher Natur** bewirken kann ([Art. 93 Abs. 1 lit. a BGG](/kommentar/bgg/art-093/); [BGE 141 IV 284](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-284_2015.html#consideration_2.2) E. 2.2):
 - **Berufsgeheimnisse**: Bei Verletzung von Anwalts-, Arzt- oder Quellenschutzgeheimnissen wird ein nicht wieder gutzumachender Nachteil regelmässig bejaht, da ein einmal offenbartes Berufsgeheimnis unwiederbringlich preisgegeben ist.
 - **Privat- und Persönlichkeitsgeheimnisse**: Bei Smartphones oder persönlichen Unterlagen droht nicht automatisch ein rechtlicher Nachteil. Die beschwerdeführende Partei muss vor Bundesgericht substanziieren, inwiefern das Persönlichkeitsinteresse das Strafverfolgungsinteresse überwiegt ([BGE 151 IV 344](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-344_2025.html#consideration_2.7) E. 2.7).
+- **Beweismittelbeschlagnahme mit Rückgabeanspruch nach Art. 248 Abs. 3 StPO**: Eine Beweismittelbeschlagnahme nach [Art. 263 Abs. 1 lit. a StPO](/kommentar/stpo/art-263/) verursacht grundsätzlich keinen nicht wieder gutzumachenden Nachteil rechtlicher Natur. Verlangt die betroffene Person jedoch gestützt auf [Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/) die sofortige Rückgabe der sichergestellten Aufzeichnungen und Gegenstände, legt sie einen solchen Nachteil nach [Art. 93 Abs. 1 lit. a BGG](/kommentar/bgg/art-093/) ausnahmsweise hinreichend dar ([BGer 7B_251/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-251-2026_2026-11-24.html) E. 1.3; vgl. [Art. 93 BGG](/kommentar/bgg/art-093/)).
 
 ### Kostenregelung {#kostenregelung}
 
@@ -268,6 +277,10 @@ Grundsätzlich ist über Beweisverwertungsverbote erst durch den Sachrichter bei
 
 Da [Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/) ausdrücklich die Rückgabe bei nicht rechtzeitiger Entsiegelung anordnet und [Art. 264 StPO](/kommentar/stpo/art-264/) absolute Beschlagnahmeverbote statuiert, sind offensichtlich unzulässige oder unter Missachtung des Siegelungsrechts erhobene Daten bereits durch das Entsiegelungsgericht auszuscheiden.
 
+### Vereitelung des Siegelungsrechts {#vereitelung-siegelungsrecht}
+
+Vereitelt die Untersuchungsbehörde bereits die Möglichkeit der betroffenen Person, überhaupt wirksam um Siegelung der sichergestellten Aufzeichnungen und Gegenstände zu ersuchen (etwa durch unterlassene Belehrung nach einer zweiten Hausdurchsuchung), ist die Fortsetzung eines späteren Entsiegelungsverfahrens in der Regel ausgeschlossen ([BGer 7B_251/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-251-2026_2026-11-24.html) E. 3.2). Erweist sich die nachträgliche Durchführung eines Entsiegelungsverfahrens von vornherein als zwecklos — etwa weil die Staatsanwaltschaft die Asservate bereits formell beschlagnahmt und gleichzeitig Anklage erhoben hat —, besteht **in analoger Anwendung von [Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/)** ein grundsätzlicher Anspruch auf sofortige Rückgabe des siegelungsfähigen Datenträgers (im konkreten Fall des Praxiscomputers der Arztpraxis) sowie auf Vernichtung allfälliger Datensicherungen (E. 3.2 und 3.5; vgl. [Art. 248 StPO](/kommentar/stpo/art-248/)).
+
 ---
 
 ## Praxishinweise {#praxishinweise}
@@ -278,7 +291,8 @@ Da [Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/) ausdrücklich die Rückgabe 
 2. **Keine Berufung auf reine Geschäftsgeheimnisse**: Seit dem 1. Januar 2024 führen Geschäfts-, Fabrikations- und Bankkundengeheimnisse nicht mehr zur Siegelung ([BGE 151 IV 30](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-30_2025.html#consideration_2.4)). Die Begründung muss zwingend auf [Art. 264 StPO](/kommentar/stpo/art-264/) gestützt werden (Verteidigerunterlagen, Berufsgeheimnisse, überwiegende Privatgeheimnisse).
 3. **Stillschweigensfiktion abwenden**: Sobald das ZMG Frist zur Stellungnahme nach [Art. 248a Abs. 3 StPO](/kommentar/stpo/art-248a/) ansetzt (10 Tage, nicht erstreckbar), **muss** gehandelt werden. Stillschweigen gilt von Gesetzes wegen als Rückzug des Siegelungsbegehrens!
 4. **Substanziierte Triageanträge stellen**: Pauschales Verweigern schadet. Dem Gericht sind konkrete Suchfilter (Namen der Anwälte, Zeiträume, Ordnernamen) zu unterbreiten, damit geschützte Daten gezielt ausgesondert werden können ([BGE 138 IV 225](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-138-IV-225_2012.html#consideration_7.1)).
-5. **Bundesgerichtsbeschwerde wohlüberlegt erheben**: Bei privaten Mobiltelefonen muss der nicht wieder gutzumachende Nachteil nach [Art. 93 Abs. 1 lit. a BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_93) eigens begründet werden ([BGE 151 IV 344](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-344_2025.html#consideration_2.7)).
+5. **Bundesgerichtsbeschwerde wohlüberlegt erheben**: Bei privaten Mobiltelefonen muss der nicht wieder gutzumachende Nachteil nach [Art. 93 Abs. 1 lit. a BGG](/kommentar/bgg/art-093/) eigens begründet werden ([BGE 151 IV 344](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-344_2025.html#consideration_2.7)).
+6. **Belehrungsmängel bei Folgedurchsuchungen rügen**: Unterbleibt bei einer weiteren Hausdurchsuchung in Abwesenheit die Belehrung über ein erneutes Siegelungsgesuch trotz vorgängigen Antrags für Patientenakten bzw. Computer und faktischer Polizeiversiegelung, lässt sich analog zu [Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/) mit Beschwerde gegen eine spätere Beschlagnahme sofortige Rückgabe und Datenvernichtung verlangen ([BGer 7B_251/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-251-2026_2026-11-24.html) E. 1.3, 3.2–3.5; [Art. 93 BGG](/kommentar/bgg/art-093/)).
 
 ### Für Strafverfolgungsbehörden und Polizei {#fuer-strafverfolgungsbehoerden}
 
@@ -286,6 +300,7 @@ Da [Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/) ausdrücklich die Rückgabe 
 2. **Datenspiegelung nur durch unabhängige Forensiker**: Eine vorsorgliche Datenspiegelung zur Abwendung flüchtigen Datenverlusts ist zulässig ([BGE 152 IV 107](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-107_2026.html#consideration_5.7.8)). Die beigezogenen Forensiker dürfen danach aber unter keinen Umständen für die eigentlichen materiellen Ermittlungen eingesetzt werden.
 3. **20-tägige Entsiegelungsfrist überwachen**: Stellt die Staatsanwaltschaft das Gesuch nicht innert 20 Tagen seit der Siegelung ([Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/)), sind alle Unterlagen unbesehen zurückzugeben.
 4. **Sachbeweise nicht siegeln**: Drogen, Waffen und Bargeld fallen von vornherein nicht unter [Art. 248 StPO](/kommentar/stpo/art-248/) und sind direkt nach [Art. 263 StPO](/kommentar/stpo/art-263/) zu beschlagnahmen ([BGE 144 IV 74](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-74_2018.html#consideration_2.6)).
+5. **Belehrung bei jeder Durchsuchung protokollieren und im Zweifel siegeln**: Die betroffene Person ist spätestens nach Abschluss jeder Hausdurchsuchung — auch bei einer Folgedurchsuchung in Abwesenheit — rechtzeitig, ausreichend und protokolliert über ihr Siegelungsrecht zu belehren; im Zweifel ist antragsgemäss zu siegeln und das ZMG anzurufen ([BGer 7B_251/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-251-2026_2026-11-24.html) E. 3.3 f.).
 
 ---
 
@@ -293,6 +308,7 @@ Da [Art. 248 Abs. 3 StPO](/kommentar/stpo/art-248/) ausdrücklich die Rückgabe 
 
 | Entscheid | Gegenstand | Kernaussage / Bedeutung |
 |---|---|---|
+| [BGer 7B_251/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-251-2026_2026-11-24.html) (2026) | Belehrungspflicht, Vereitelung des Siegelungsrechts und Rückgabeanspruch | Fünferbesetzung: Unterlassene Belehrung nach Treu und Glauben bei zweiter Hausdurchsuchung einer Arztpraxis trotz vorgängigen Antrags für sämtliche Patientenakten und Computer; analog Art. 248 Abs. 3 StPO sofortiger Rückgabe- und Datenvernichtungsanspruch bei Zwecklosigkeit nachträglicher Entsiegelung (anfechtbar nach Art. 93 Abs. 1 lit. a BGG); Abgrenzung bei Medikamentenverpackungen. |
 | [BGer 7B_544/2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_544_2026) (2026) | Inhouse Counsel und Art. 167a ZPO im Strafprozess | Fünferbesetzung (zur Publ. vorgesehen): Das zivilprozessuale Mitwirkungsverweigerungsrecht für Unternehmensjuristen nach Art. 167a ZPO ist im Straf- und Verwaltungsstrafverfahren nicht analog anwendbar (qualifiziertes Schweigen). Geschäftsgeheimnisse berechtigen auch im VStrR nicht zur Siegelung. |
 | [BGE 152 IV 107](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-152-IV-107_2026.html#consideration_5.7.8) (2026) | Datenspiegelung bei Siegelungsbegehren | Praxisänderung zu BGE 148 IV 221: Bei unmittelbar drohendem Datenverlust (Smartphones) dürfen Strafbehörden vor der Siegelung eine Datenspiegelung durch unabhängige Sachverständige anordnen. |
 | [BGE 151 IV 30](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-30_2025.html#consideration_2.4) (2025) | Siegelungsgründe nach neuem Recht 2024 | Die Siegelungsgründe sind in Art. 248 Abs. 1 StPO abschliessend auf Art. 264 StPO beschränkt. Allgemeine Geschäftsgeheimnisse und Bankgeheimnisse berechtigen nicht mehr zur Siegelung. |

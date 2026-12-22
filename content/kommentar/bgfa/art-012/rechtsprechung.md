@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 12 BGFA"
 weight: 99
 date: 2026-08-29
-lastmod: 2026-11-09
+lastmod: 2026-12-21
 description: "Übersicht der Entscheide zu Art. 12 BGFA — Berufsregeln für Anwältinnen und Anwälte"
 tags: ["Rechtsprechung", "BGFA", "Berufsregeln", "Anwaltsrecht"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_9/2026 vom 17. November 2026 (Mässigungsgebot bei strafrechtlichen Vorwürfen gegen die Gegenpartei ohne rechtskräftige Verurteilung, E. 6.3, 7.1–7.4); Abgleich gegen italienischen Volltext und entscheidsuche.ch-Indexierung."
   - date: 2026-11-09
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -96,6 +100,14 @@ revisions:
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### [BGer 2C_9/2026 vom 17. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-9-2026_2026-11-17.html), E. 6.3, 7.1–7.4
+
+- **Thema**: Strafrechtliche Vorwürfe gegen Gegenpartei ohne rechtskräftige Verurteilung / Mässigungsgebot
+- **Kernaussage**: Glaubt ein Anwalt in gutem Glauben, das Verhalten der Gegenpartei stelle eine Straftat dar, schliesst das Fehlen einer rechtskräftigen strafrechtlichen Verurteilung die Zulässigkeit eines entsprechenden Hinweises nicht aus, verlangt nach Art. 12 lit. a BGFA aber besondere Mässigung — namentlich bei schriftlichen Äusserungen — und eine Kennzeichnung als blosse Vermutung statt einer Darstellung der Schuld als feststehend (E. 6.3, 7.2). Ein Anwalt, der ohne rechtskräftige Verurteilung der Gegenpartei peremptorisch Betrug vorwirft (Schreiben an den Gegenanwalt sowie in offenem Umschlag zugestellter Zahlungsbefehl mit Forderungsgrund «Restituzione soldi truffati»), verletzt Art. 12 lit. a BGFA (Busse von CHF 1'000.-- bestätigt; E. 7.1, 7.4, 8). Eine erst rund sechs Monate später eingereichte Strafanzeige heilt die zuvor ungemässigten Vorwürfe nicht nachträglich, weil die Zulässigkeit vorwurfsvoller Äusserungen kontextabhängig zu beurteilen ist (E. 7.3).
+- **Einschlägig für**: lit. a
+
+---
 
 ### [BGer 2C_1000/2020 vom 2. Juni 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-1000-2020_2021-06-02.html)
 
@@ -394,4 +406,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-21*

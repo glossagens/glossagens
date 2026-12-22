@@ -2,10 +2,14 @@
 title: "Art. 85a SchKG — Negative Feststellungsklage"
 weight: 85
 date: 2026-05-15
-lastmod: 2026-10-15
+lastmod: 2026-12-21
 description: "Praxiskommentar zu Art. 85a SchKG: Negative Feststellungsklage des Betriebenen — Feststellung des Nichtbestehens der Schuld, vorläufige Einstellung, Beweismass, Drittpfandsteller-Ausschluss, Konkurs des Klägers, Betreibungsregister, Verhältnis zu Art. 85 und Art. 8a, Grenzkasuistik."
 tags: ["SchKG", "Feststellungsklage", "negative Feststellungsklage", "Betreibung", "Rechtsvorschlag", "Einstellung", "Beweismass", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_349/2026 vom 2. Dezember 2026 (E. 3.3–3.4) in Rz. 16 und Praxisfrage 9 eingearbeitet (Kognitionsgrenze des Zivilrichters bei öffentlich-rechtlichen Forderungen / rechtskräftigen Steuerveranlagungen); Belege gegen Volltext und entscheidsuche.ch geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -113,7 +117,7 @@ revisions:
 
 **Rz. 15 — Betreibungsrückzug während des Prozesses (BGE 127 III 41)**: In [BGE 127 III 41 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-127-III-41_2000-11-24.html#consideration_2) zog der Gläubiger die Betreibung nach Rechtshängigkeit der Feststellungsklage zurück. Das Bundesgericht hielt fest, dass die Betreibung im Zeitpunkt des Urteils noch hängig sein muss. Wird sie im Verlaufe des Verfahrens zurückgezogen, wird das Feststellungsbegehren gegenstandslos und das Gericht tritt auf die Klage nicht ein. Praxisfolge: Der Gläubiger kann sich der Feststellungsklage durch Rückzug der Betreibung entziehen — dies beendet aber die Pflicht zum Ersatz der Prozesskosten.
 
-**Rz. 16 — Öffentlich-rechtliche Forderungen und Art. 85a SchKG**: Die negative Feststellungsklage nach Art. 85a SchKG ist auch gegen öffentlich-rechtliche Forderungen (Steuern, Sozialversicherungsbeiträge) zulässig, soweit die Betreibung nach SchKG durchgeführt wird. Mit dieser Klage können jedoch keine Einwendungen nachgeholt werden, die im Veranlagungs- oder Beschwerdeverfahren versäumt worden sind ([BGE 125 III 149 E. 2d](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-149_1999-02-16.html)). Die Feststellungsklage ist kein Ersatz für das versäumte Verwaltungsrechtsmittel.
+**Rz. 16 — Öffentlich-rechtliche Forderungen und Art. 85a SchKG**: Die negative Feststellungsklage nach Art. 85a SchKG ist auch bei öffentlich-rechtlichen Forderungen (Steuern, Sozialversicherungsbeiträge) zulässig, die auf Verwaltungsverfügungen wie Steuerveranlagungen beruhen, soweit die Betreibung nach SchKG durchgeführt wird ([BGE 125 III 149 E. 2d](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-149_1999-02-16.html); [BGer 5A_349/2026 vom 2. Dezember 2026 E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html)). Die Kognition des Zivilrichters ist dabei jedoch streng begrenzt: Er ist ausschliesslich für die betreibungsrechtlichen Folgen nach Art. 85a Abs. 3 SchKG (Aufhebung oder Einstellung der Betreibung) sowie gegebenenfalls für deren vorläufige Einstellung nach Art. 85a Abs. 2 SchKG zuständig; über die materiell-rechtlichen Fragen im Zuständigkeitsbereich der Verwaltung — namentlich den Bestand oder Nichtbestand der öffentlich-rechtlichen Forderung sowie eine allfällige nachträgliche Verjährung — entscheidet allein die zuständige Verwaltungsbehörde ([BGer 5A_349/2026 vom 2. Dezember 2026 E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html)). Mit der Klage nach Art. 85a SchKG können keine Einwendungen nachgeholt werden, die im Veranlagungs- oder Beschwerdeverfahren versäumt worden sind; die Feststellungsklage ist kein Ersatz für das versäumte Verwaltungsrechtsmittel ([BGE 125 III 149 E. 2d](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-149_1999-02-16.html)). Eine durch rechtskräftige Verwaltungsverfügung festgestellte Forderung kann nur mit den gesetzlich vorgesehenen ordentlichen oder ausserordentlichen Rechtsmitteln angefochten werden; unter Vorbehalt von Ausnahmen oder Bedingungen aus dem Titel selbst darf das Zivilgericht nur echte neue Tatsachen (*echte Noven*) wie die nachträgliche Tilgung der Schuld oder einen neuen Entscheid aus einem solchen Rechtsmittelverfahren berücksichtigen ([BGer 5A_349/2026 vom 2. Dezember 2026 E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html)). Auf eine Beschwerde gegen ein abweisendes Urteil, die im Wesentlichen bloss die materielle Richtigkeit der rechtskräftigen Steuerveranlagung bestreitet, ohne die fehlende Überprüfungsbefugnis des Zivilrichters substanziiert anzufechten, tritt das Bundesgericht nicht ein ([BGer 5A_349/2026 vom 2. Dezember 2026 E. 3.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html)).
 
 ---
 
@@ -142,6 +146,9 @@ Nein. Der Rückzug einer negativen Feststellungsklage stellt keinen definitiven 
 
 ### 8. Kann der Schuldner Nichtbekanntgabe der Betreibung an Dritte verlangen, nachdem die Jahresfrist abgelaufen ist?
 Nein. Nach Ablauf der Jahresfrist von Art. 88 Abs. 2 SchKG kann der Schuldner kein Gesuch um Nichtbekanntgabe nach Art. 8a Abs. 3 lit. d SchKG mehr stellen ([BGE 147 III 544 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-544_2021.html#consideration_3)). Die negative Feststellungsklage nach Art. 85a SchKG bleibt ihm jedoch als Rechtsschutzinstrument zur Verfügung, unabhängig von der Jahresfrist.
+
+### 9. Kann mit der Klage nach Art. 85a SchKG eine rechtskräftige Steuerveranlagung überprüft werden?
+Nein. Bei öffentlich-rechtlichen Forderungen entscheidet das Zivilgericht im Verfahren nach Art. 85a SchKG nur über die betreibungsrechtlichen Folgen (Aufhebung, Einstellung oder vorläufige Einstellung der Betreibung); die Prüfung des materiellen Bestands der Forderung oder einer nachträglichen Verjährung obliegt der zuständigen Verwaltungsbehörde ([BGer 5A_349/2026 vom 2. Dezember 2026 E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html)). Rechtskräftige Steuerveranlagungen können nicht über Art. 85a SchKG angefochten werden; berücksichtigungsfähig sind nur echte neue Tatsachen wie eine nachträgliche Tilgung oder ein neuer Rechtsmittelentscheid ([BGer 5A_349/2026 vom 2. Dezember 2026 E. 3.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html); [BGE 125 III 149 E. 2d](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-149_1999-02-16.html)).
 
 ---
 

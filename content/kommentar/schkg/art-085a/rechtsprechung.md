@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 85a SchKG"
 weight: 99
 date: 2026-09-12
-lastmod: 2026-09-13
+lastmod: 2026-12-21
 description: "Übersicht der Rechtsprechung zu Art. 85a SchKG — Negative Feststellungsklage, vorläufige Einstellung, Beweismass, Drittpfandsteller, Konkurs des Klägers, Betreibungsregister, Verhältnis zu Art. 85 und Art. 8a, Rückzug als Rechtsöffnungstitel."
 tags: ["Rechtsprechung", "SchKG", "Feststellungsklage", "negative Feststellungsklage", "Beweismass", "Betreibungsregister", "Konkurs", "Aufhebungsklage", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_349/2026 vom 2. Dezember 2026 (E. 3.3–3.4, Nichteintreten; Kognitionsgrenze des Zivilrichters bei rechtskräftiger Steuerveranlagung) ergänzt; Link und Kernaussagen gegen entscheidsuche.ch und Volltext geprüft."
   - date: 2026-09-13
     by: "Claude Code"
     model: "glm-5.1"
@@ -160,6 +164,17 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
+### [BGer 5A_349/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html) (2. Dezember 2026)
+- **Thema**: Negative Feststellungsklage bei rechtskräftiger Steuerveranlagung; Kognitionsgrenze des Zivilrichters; Nichteintreten
+- **Kernaussage**:
+  1. Bei öffentlich-rechtlichen Forderungen, die auf Verwaltungsverfügungen wie Steuerveranlagungen beruhen, steht die Klage nach Art. 85a SchKG zwar offen, doch ist der Zivilrichter auf die betreibungsrechtlichen Fragen nach Art. 85a Abs. 3 SchKG (Aufhebung oder Einstellung der Betreibung) und gegebenenfalls die vorläufige Einstellung nach Art. 85a Abs. 2 SchKG beschränkt; materielle Fragen in der Zuständigkeit der Verwaltung — namentlich Bestand oder Nichtbestand der Forderung sowie eine allfällige nachträgliche Verjährung — sind von der Verwaltungsbehörde zu beurteilen (E. 3.3).
+  2. Der Betriebene kann eine durch rechtskräftige Verwaltungsverfügung festgestellte Forderung nur mit den ordentlichen oder ausserordentlichen Verwaltungsrechtsmitteln anfechten; das Zivilgericht nach Art. 85a SchKG darf unter Vorbehalt der sich aus dem Titel selbst ergebenden Ausnahmen nur echte neue Tatsachen (nachträgliche Tilgung, neuer Rechtsmittelentscheid) berücksichtigen (E. 3.3).
+  3. Auf eine Beschwerde, die lediglich die materielle Richtigkeit der rechtskräftigen Steuerveranlagung bestreitet, ohne sich rechtsgenüglich mit der fehlenden Überprüfungsbefugnis des Zivilrichters auseinanderzusetzen, tritt das Bundesgericht nicht ein (E. 3.4).
+- **Konkreter Sachverhalt**: Ein selbstständiger Arzt focht eine rechtskräftig gewordene Walliser Steuerveranlagungsverfügung (direkte Bundessteuer 2013 auf Liquidationsgewinn) verspätet und ohne Erfolg mit Einsprache und Revisionsgesuch (bis vor Bundesgericht, 9C_44/2023) an und erhob nach Zustellung des Zahlungsbefehls negative Feststellungsklage nach Art. 85a SchKG; das Bundesgericht trat auf seine Beschwerde gegen die kantonale Klageabweisung nicht ein.
+- **Einschlägig für**: Art. 85a Abs. 1–3 SchKG; Art. 42 Abs. 2 BGG
+
+---
+
 ## III. Kantonale Rechtsprechung
 
 ### [SZ Kantonsgericht, ZK2 2019/8](https://entscheidsuche.ch/docs/SZ_Gerichte/SZ_KG_002_ZK2-2019-8_2020-09-14.html) (2020)
@@ -183,4 +198,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-09-13*
+*Letzte Aktualisierung: 2026-12-21*

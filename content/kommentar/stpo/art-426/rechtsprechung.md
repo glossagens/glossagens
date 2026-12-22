@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 426 StPO"
 weight: 99
 date: 2026-07-11
-lastmod: 2026-12-18
+lastmod: 2026-12-21
 description: "Übersicht der Leitentscheide und weiteren Rechtsprechung zu Art. 426 StPO – Kostentragungspflicht der beschuldigten Person und der Partei im selbstständigen Massnahmeverfahren."
-tags: ["Rechtsprechung", "StPO", "Kosten", "Verfahrenskosten", "Kostentragung", "Freispruch", "Einstellung", "Nichtanhandnahme", "Teilfreispruch", "Beschleunigungsgebot", "Rechtsmissbrauch", "BGer 7B_155/2025", "BGer 7B_1239/2025", "BGer 7B_647/2024", "BStGer BB.2025.4", "Fürsorgepflicht"]
+tags: ["Rechtsprechung", "StPO", "Kosten", "Verfahrenskosten", "Kostentragung", "Abgekürztes Verfahren", "Freispruch", "Einstellung", "Nichtanhandnahme", "Teilfreispruch", "Beschleunigungsgebot", "Rechtsmissbrauch", "BGer 6B_831/2025", "BGer 7B_155/2025", "BGer 7B_1239/2025", "BGer 7B_647/2024", "BStGer BB.2025.4", "Fürsorgepflicht"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Leitentscheid BGer 6B_831/2025 vom 26. November 2026 (Fünferbesetzung) unter «I. Leitentscheide (BGE)» ergänzt: Schnittstelle zwischen Art. 426 Abs. 1 StPO (i.V.m. Art. 416 ff. StPO) und dem abgekürzten Verfahren (Art. 360 Abs. 1 lit. g, Art. 362 Abs. 2 StPO); Bindung des Sachgerichts an die in der Anklageschrift bezifferten Vorverfahrenskosten. Volltextprüfung anhand der amtlichen Urteilsausgabe; entscheidsuche__search_by_case_number für 6B_831/2025 ergab 1 Treffer (https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-831-2025_2026-11-26.html)."
   - date: 2026-12-18
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -41,6 +45,16 @@ revisions:
 ---
 
 ## I. Leitentscheide (BGE)
+
+### BGer 6B_831/2025 vom 26. November 2026, E. 3.1–3.5 (Fünferbesetzung)
+
+- **Thema**: Schnittstelle zwischen der Kostentragungspflicht nach Art. 426 Abs. 1 (i.V.m. Art. 416 ff.) StPO und dem abgekürzten Verfahren; Bindung des Sachgerichts an die in der Anklageschrift bezifferten Vorverfahrenskosten (Art. 360 Abs. 1 lit. g, Art. 362 Abs. 2 StPO)
+- **Sachverhalt**: In einer Anklageschrift im abgekürzten Verfahren vom 14. April 2025 wegen fahrlässiger Tötung (Art. 117 StGB) und Strassenverkehrsdelikten (Art. 91 Abs. 2 lit. a und b, Art. 93 Abs. 2 lit. a SVG) beantragte die Staatsanwaltschaft Lausanne, dem Beschuldigten die Untersuchungskosten von Fr. 18'733.25 («au jour de l'acte d'accusation») aufzuerlegen. Der Beschuldigte akzeptierte die Anklageschrift. An der Hauptverhandlung vom 26. Mai 2025 wurden die Verfahrenskosten nicht erörtert. Im Urteil vom selben Tag genehmigte das Waadtländer *Tribunal de police* zwar unter Ziff. I des Dispositivs die Anklageschrift samt dem darin angegebenen Kostenbetrag von Fr. 18'733.25 und setzte unter Ziff. II die Entschädigung der amtlichen Verteidigung auf Fr. 9'000.– fest, auferlegte dem Verurteilten unter Ziff. III jedoch Verfahrenskosten von insgesamt Fr. 63'347.75. Die Differenz beinhaltete (neben der vor Bundesgericht unangefochtenen Verhandlungsgebühr von Fr. 400.– und den Fr. 9'000.– für die amtliche Verteidigung) zusätzliche Kosten von Fr. 35'214.50 für die Verwahrung zweier beschlagnahmter Fahrzeuge gemäss Rechnungen vom 22. April 2025 (Abrechnungszeitraum bis 13. April 2025). Ein Berichtigungsgesuch blieb erfolglos, und das Kantonsgericht Waadt wies die Berufung am 20. August 2025 ab.
+- **Kernaussage**: In Fünferbesetzung klärt das Bundesgericht die bislang offene Frage, ob die in der Anklageschrift im abgekürzten Verfahren enthaltene Kosten- und Entschädigungsregelung nach Art. 360 Abs. 1 lit. g StPO durch die gerichtliche Genehmigung gemäss Art. 362 Abs. 2 StPO zum Urteil erhoben wird (E. 3.3.1, 3.4.6). Obwohl Art. 362 Abs. 2 StPO seinem Wortlaut nach nur Sachverhalt, Sanktionen und Zivilforderungen nennt, ergibt die systematische und teleologische Auslegung (Art. 362 Abs. 5, Art. 361 Abs. 4 StPO; gültiger Verzicht auf die Garantien von Art. 6 EMRK bei Kenntnis der finanziellen Folgen; Gestaltungsspielraum der Staatsanwaltschaft gegenüber einer strikten gerichtlichen Kostenfestsetzung nach Art. 416 ff. StPO; Verfahrensökonomie), dass der zum Urteil erhobene Inhalt der Anklageschrift auch die präzise zu beziffernde Regelung der Kosten und Entschädigungen des Vorverfahrens umfasst (E. 3.4.4–3.4.6). Sofern die Voraussetzungen des abgekürzten Verfahrens erfüllt sind, ist das erstinstanzliche Gericht daher an den in der Anklageschrift bezifferten Kostenbetrag des Vorverfahrens gebunden und darf ohne Zustimmung der Parteien an der Verhandlung keine zusätzlichen, nicht in der Anklageschrift enthaltenen Untersuchungskosten bis zur Anklageerhebung auferlegen (E. 3.5). Das Bundesgericht hiess die Beschwerde gut, auferlegte dem Beschwerdeführer für das Vorverfahren lediglich Fr. 18'733.25 (zuzüglich der unangefochtenen Fr. 400.– Verhandlungsgebühr und Fr. 9'000.– amtliche Verteidigung) und beliess den Restbetrag beim Kanton Waadt (E. 4, Dispositiv 1).
+- **Einschlägig für**: Abs. 1 i.V.m. Art. 416 ff. StPO (Verhältnis zur Bindungswirkung im abgekürzten Verfahren nach Art. 360 Abs. 1 lit. g und Art. 362 Abs. 2 StPO); Kosten des Vorverfahrens
+- **URL**: [BGer 6B_831/2025 E. 3.4.6 und 3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-831-2025_2026-11-26.html)
+
+---
 
 ### BGer 7B_647/2024 vom 24. November 2026, E. 3.1–3.4 und 4.2–4.4 (Fünferbesetzung)
 
@@ -256,4 +270,4 @@ revisions:
 
 ## Prüfvermerk
 
-Die auf dieser Seite zitierten Urteile wurden am 23.10.2026 und 11.12.2026 (BStGer BB.2025.4) sowie am 18.12.2026 (BGer 6B_492/2017 und BGE 139 IV 241) im Volltext über die Urteilsdatenbank `entscheidsuche.ch`, am 23.11.2026 via `bger.ch` (BGer 7B_1239/2025) bzw. am 18.12.2026 anhand der amtlichen Urteilsausgabe von `bger.ch` (BGer 7B_647/2024) abgeglichen. Die Erwägungsanker `#consideration_X.Y` sind nur bei HTML-Dokumenten (BGE) gesetzt, bei denen sie im Quelltext nachgewiesen sind; PDF-Dokumente (z.B. kantonale Entscheide und BStGer BB.2025.4) werden ohne Anker verlinkt.
+Die auf dieser Seite zitierten Urteile wurden am 23.10.2026, 11.12.2026 (BStGer BB.2025.4), 18.12.2026 (BGer 6B_492/2017 und BGE 139 IV 241) sowie am 21.12.2026 (BGer 6B_831/2025) im Volltext über die Urteilsdatenbank `entscheidsuche.ch`, am 23.11.2026 via `bger.ch` (BGer 7B_1239/2025) bzw. am 18.12.2026 anhand der amtlichen Urteilsausgabe von `bger.ch` (BGer 7B_647/2024) abgeglichen. Die Erwägungsanker `#consideration_X.Y` sind nur bei HTML-Dokumenten (BGE) gesetzt, bei denen sie im Quelltext nachgewiesen sind; PDF-Dokumente (z.B. kantonale Entscheide und BStGer BB.2025.4) werden ohne Anker verlinkt.

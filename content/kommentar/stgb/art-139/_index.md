@@ -2,10 +2,14 @@
 title: "Art. 139 StGB — Diebstahl"
 weight: 139
 date: 2026-09-05
-lastmod: 2026-10-15
+lastmod: 2026-12-21
 description: "Praxiskommentar zu Art. 139 StGB: Diebstahl — Gewahrsamsbruch und Aneignung (Ziff. 1), Gewerbsmässigkeit, Bande, Waffen und besondere Gefährlichkeit (Ziff. 3 lit. a–d), Strafantragsregelung (Ziff. 4) — mit zweiseitiger Grenzkasuistik zu Gewahrsamsbegriff, Mitgewahrsam und Diebstahl vs. Veruntreuung."
 tags: ["StGB", "Diebstahl", "Vermögensdelikt", "Gewahrsamsbruch", "Aneignung", "Gewerbsmässigkeit", "Bande", "Waffe", "Mitgewahrsam", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_655/2026 vom 11. November 2026 eingearbeitet (Zusammentreffen von Gewerbs- und Bandenmässigkeit, Doppelverwertungsverbot, untergeordnete Stellung in der Bande, Konkurrenz zu Sachbeschädigung und Hausfriedensbruch); alle Aussagen gegen den Volltext geprüft und via entscheidsuche.ch verlinkt."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -118,7 +122,7 @@ Gewerbsmässig stiehlt, wer die Absicht hat, aus der wiederholten Tatbegehung ei
 
 Eine Bande im Sinne von Art. 139 Ziff. 3 lit. b StGB liegt bereits vor, wenn sich **mindestens zwei Personen** mit dem Willen zusammenschliessen, in Zukunft fortgesetzt Raub- oder Diebstahlstaten zu begehen ([BGE 135 IV 158 E. 2, 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-158_2009.html)). Massgebend ist der auf fortgesetzte Begehung gerichtete gemeinsame Wille — nicht die Gruppengrösse. Der Gruppendruck und die gegenseitige psychische Stärkung sind auch bei nur zwei Tätern gegeben (E. 3.3).
 
-Die Bandenqualifikation setzt voraus, dass der Täter den Diebstahl **als Mitglied der Bande** begeht. Wer nur gelegentlich mit einem Bandenmitglied zusammenwirkt, ohne selbst der Bande anzugehören, erfüllt die Qualifikation nicht ([BGer 6B_207/2013 vom 10. September 2013](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-207-2013_2013-09-10.html); [BGer 6B_702/2021 vom 27. Januar 2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-702-2021_2023-01-27.html)).
+Die Bandenqualifikation setzt voraus, dass der Täter den Diebstahl **als Mitglied der Bande** begeht. Wer nur gelegentlich mit einem Bandenmitglied zusammenwirkt, ohne selbst der Bande anzugehören, erfüllt die Qualifikation nicht ([BGer 6B_207/2013 vom 10. September 2013](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-207-2013_2013-09-10.html); [BGer 6B_702/2021 vom 27. Januar 2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-702-2021_2023-01-27.html)). Eine behauptete untergeordnete Stellung innerhalb einer grösseren Bande begrenzt das Verschulden bei der Strafzumessung nicht generell auf ein mittleres Mass; vielmehr bildet die Hierarchiestufe lediglich einen Gesichtspunkt der Gesamtwürdigung im Rahmen des sachrichterlichen Ermessens ([BGer 6B_655/2026 vom 11. November 2026 E. 2.7.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html)).
 
 #### D.3 Schusswaffen, gefährliche Waffen und Explosionen (lit. c)
 
@@ -127,6 +131,12 @@ Das Mitführen einer Schusswaffe oder einer anderen gefährlichen Waffe zum Zwec
 #### D.4 Besondere Gefährlichkeit (lit. d)
 
 Die Auffangqualifikation der lit. d erfasst alle Fälle, in denen der Täter durch die Art der Tatausführung seine besondere Gefährlichkeit offenbart — namentlich durch rücksichtsloses Vorgehen, Einbruch in bewohnte Räume oder vergleichbare Skrupellosigkeit.
+
+#### D.5 Zusammentreffen mehrerer Qualifikationen, Strafzumessung und Konkurrenzen
+
+Erfüllt der Täter mehrere Qualifikationsmerkmale nach Art. 139 Ziff. 3 StGB, die je für sich den erhöhten Strafrahmen eröffnen — namentlich beim Zusammentreffen von Gewerbs- und Bandenmässigkeit (lit. a und b) —, darf die zusätzliche Qualifikation innerhalb des massgebenden Strafrahmens verschuldenserhöhend berücksichtigt werden; das Doppelverwertungsverbot steht dem nicht entgegen ([BGer 6B_655/2026 vom 11. November 2026 E. 2.2.2, 2.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html)). Während rein monetäre Beweggründe beim gewerbsmässigen Diebstahl aufgrund des Merkmals der unrechtmässigen Bereicherung neutral zu werten sind, darf verschuldenserhöhend gewichtet werden, wie leicht es dem Täter angesichts legaler Handlungsalternativen gewesen wäre, von den Diebstählen abzusehen; dies betrifft das konkrete Mass an Entscheidungsfreiheit und begründet keine unzulässige Doppelverwertung ([BGer 6B_655/2026 vom 11. November 2026 E. 2.1.1, 2.5.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html)).
+
+Der banden- und gewerbsmässige Diebstahl steht in echter Gesetzeskonkurrenz zur Sachbeschädigung und zum Hausfriedensbruch. Die mit dem Eindringen in Privatwohnungen einhergehende Verletzung der Privatsphäre wird nicht durch die Strafe für den Diebstahl abgegolten, da Art. 139 StGB lediglich die Wegnahme fremden Gutes unter Strafe stellt; bei der Bemessung der Einsatzstrafe für den Diebstahl ist das geschützte Vermögen massgebend, während der Eingriff in die Privatsphäre bei der Asperation für den Hausfriedensbruch zu berücksichtigen ist ([BGer 6B_655/2026 vom 11. November 2026 E. 2.2.2, 2.3.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html)).
 
 ### E. Ziff. 4: Antragsdelikt
 
@@ -160,7 +170,7 @@ Die kantonale Praxis zu Art. 139 StGB konzentriert sich auf die Abgrenzung zwisc
 
 3. Die Gewerbsmässigkeit bestreiten, wenn keine Absicht auf künftige Wiederholung nachweisbar ist — eine einmalige Tat genügt nur bei entsprechender Absicht, nicht bei blosser Begehung ([BGE 123 IV 113 E. 2c](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-123-IV-113_1997-06-20.html)).
 
-4. Die Bandenqualifikation (lit. b) erfordert den auf fortgesetzte Begehung gerichteten gemeinsamen Willen — ein einmaliges Zusammenwirken genügt nicht. Die Verteidigung hat darzulegen, dass der Täter nicht Mitglied einer Bande war, sondern nur gelegentlich mitwirkte ([BGE 135 IV 158 E. 2, 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-158_2009.html)).
+4. Die Bandenqualifikation (lit. b) erfordert den auf fortgesetzte Begehung gerichteten gemeinsamen Willen — ein einmaliges Zusammenwirken genügt nicht. Die Verteidigung hat darzulegen, dass der Täter nicht Mitglied einer Bande war, sondern nur gelegentlich mitwirkte ([BGE 135 IV 158 E. 2, 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-158_2009.html)). Bei mehrfacher Qualifikation (Gewerbs- und Bandenmässigkeit) ist zu beachten, dass die zweite Qualifikation innerhalb des Strafrahmens straferhöhend berücksichtigt werden darf und eine untergeordnete Stellung in der Bande das Verschulden nicht zwingend auf ein mittleres Mass begrenzt ([BGer 6B_655/2026 vom 11. November 2026 E. 2.4.2, 2.7.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html)).
 
 **Für die Strafverfolgungsbehörden:**
 

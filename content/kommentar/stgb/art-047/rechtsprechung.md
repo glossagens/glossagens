@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 47 StGB — Strafzumessung"
 weight: 99
 date: 2026-08-11
-lastmod: 2026-10-16
+lastmod: 2026-12-21
 description: "Umfassende Übersicht der bundesgerichtlichen Leitentscheide und kantonalen Urteile zu Art. 47 StGB: Drei-Stufen-Modell, Einsatzstrafenbildung, Doppelverwertungsverbot, Verbindungsbusse, Geständnisrabatt, Strafempfindlichkeit, überlange Verfahrensdauer und richterliche Begründungspflicht."
 tags: ["Rechtsprechung", "StGB", "Strafzumessung", "Verschulden", "Tatkomponenten", "Täterkomponenten", "Doppelverwertungsverbot", "Verbindungsbusse", "Geständnisrabatt", "Strafempfindlichkeit", "Beschleunigungsgebot"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 6B_655/2026 vom 11. November 2026 (Doppelverwertungsverbot bei Zusammentreffen von Gewerbs- und Bandenmässigkeit; Entscheidungsfreiheit vs. monetäre Beweggründe; untergeordnete Hierarchiestufe in einer Bande begründet keine automatische Strafminderung; Verzicht auf Einzelbezifferung der Asperation unter Art. 391 Abs. 2 StPO). Volltext lokal und Existenz/URL via entscheidsuche.ch verifiziert."
   - date: 2026-10-16
     by: "Hermes Agent"
     model: "glm-5.2"
@@ -141,6 +145,19 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und der kantonalen Gerichte
+
+### [BGer 6B_655/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html) vom 11. November 2026 — Doppelverwertungsverbot bei mehreren Qualifikationsmerkmalen; Hierarchiestufe in einer Bande; Verschlechterungsverbot
+
+- **Gericht**: Bundesgericht, I. strafrechtliche Abteilung
+- **Gegenstand**: Art. 47, Art. 49 Abs. 1, Art. 50, Art. 139 Ziff. 3 StGB; Art. 391 Abs. 2, Art. 408 StPO; Strafzumessung bei gewerbs- und bandenmässigem Diebstahl.
+- **Sachverhalt**: Die Beschwerdeführerin beging zwischen 2016 und 2025 in mehreren Kantonen als Teil einer ausländischen Bande eine Serie von 15 Einbruchdiebstählen in Privatwohnungen (davon drei Versuche; Deliktssumme über Fr. 640'000.--, Sachschaden rund Fr. 21'000.--). Das Obergericht des Kantons Aargau bestätigte die erstinstanzliche Freiheitsstrafe von fünf Jahren und fünf Monaten unter Hinweis auf das Verschlechterungsverbot, nachdem es für den gewerbs- und bandenmässigen Diebstahl eine Einsatzstrafe von sechs Jahren veranschlagt hatte.
+- **Kernaussage (E. 2.2.2, 2.4.2)**: Erfüllt der Täter mehrere Qualifikationsmerkmale, die je für sich einen höheren Strafrahmen begründen (wie Gewerbs- und Bandenmässigkeit beim Diebstahl nach Art. 139 Ziff. 3 StGB), dürfen die zusätzlichen Qualifikationen innerhalb des massgebenden Strafrahmens verschuldenserhöhend berücksichtigt werden; das Doppelverwertungsverbot steht dem nicht entgegen. Dieses gilt als allgemeiner strafzumessungsrechtlicher Grundsatz bei sämtlichen Tatbeständen.
+- **Kernaussage (E. 2.5.2)**: Werden rein monetäre Beweggründe ausdrücklich neutral gewertet, verstösst die verschuldenserhöhende Gewichtung des Umstands, dass die Täterin den aus ihrer Sicht einfachsten und schnellsten Weg gewählt habe, um an Geld zu kommen, nicht gegen das Doppelverwertungsverbot; sie betrifft das konkrete Mass an Entscheidungsfreiheit angesichts offener legaler Handlungsalternativen.
+- **Kernaussage (E. 2.7.2)**: Eine untergeordnete Hierarchiestufe innerhalb einer Bande begründet keine automatische Strafminderung und begrenzt das Verschulden entgegen einem Fehlverständnis von BGE 135 IV 191 E. 3.4 nicht generell auf ein mittleres Mass; die Hierarchiestufe bildet bloss einen Gesichtspunkt der Gesamtwürdigung.
+- **Kernaussage (E. 2.2.5–2.2.6, 2.8.2)**: Die Berufungsinstanz fällt nach Art. 408 StPO ein eigenes Urteil und muss eine höhere Einsatzstrafe bei unverändertem Sachverhalt nicht gesondert rechtfertigen. Ist sie an das Verschlechterungsverbot (Art. 391 Abs. 2 StPO) gebunden, darf sie auf die Bezifferung weiterer Asperationen und einer höheren Gesamtstrafe verzichten, wenn bereits die nachvollziehbar begründete Einsatzstrafe auch nach allfälligen Reduktionen die erstinstanzliche Gesamtstrafe übersteigt.
+- **Einschlägig für**: Art. 47 Abs. 2 StGB (Doppelverwertungsverbot bei mehreren Qualifikationen, Entscheidungsfreiheit, Banden-Hierarchiestufe), Art. 50 StGB / Art. 391 Abs. 2 StPO (Begründungspflicht unter dem Verschlechterungsverbot).
+
+---
 
 ### [BGer 7B_497/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-497-2025_2026-09-09.html) vom 9. September 2026 — Verbindungsbusse: Abzug nicht Addition; Einklang Verschulden/Strafmass; Strafempfindlichkeit Berufschauffeur
 
@@ -312,13 +329,13 @@ revisions:
 | **Drei-Stufen-Modell & Einsatzstrafe** | [BGE 136 IV 55](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-55_2010.html), [BGE 144 IV 313](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-313_2018.html) | [BGer 6B_988/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-988-2025_2026-05-26.html), [BGer 7B_497/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-497-2025_2026-09-09.html), [SO OG STBER.2025.11](https://entscheidsuche.ch/docs/SO_Omni/SO_OG_006_STBER-2025-11_2026-01-13.html) |
 | **Vorstrafen und Vorstrafenlosigkeit** | [BGE 136 IV 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-1_2010.html) | [BL KG 460 25 136](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_004_460-25-136_2025-09-22.pdf) |
 | **Geständnis und Reue (Geständnisrabatt)** | [BGE 121 IV 202](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-121-IV-202_1995-09-25.html) | [BGer 6B_689/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-689-2025_2026-04-30.html), [BE OG SK 2025 148](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_005_SK-2025-148_2026-05-05.pdf), [BE OG SK 2025 146](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_005_SK-2025-146_2026-01-29.pdf), [BE OG SK 2024 328](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_005_SK-2024-328_2025-09-05.pdf), [BL KG 460 25 189](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_004_460-25-189_2025-11-07.pdf) |
-| **Doppelverwertungsverbot** | [BGE 141 IV 61](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-61_2015.html) | [BGer 6B_988/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-988-2025_2026-05-26.html), [BGer 6B_237/2018](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-237-2018_2018-08-24.html) |
+| **Doppelverwertungsverbot** | [BGE 141 IV 61](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-61_2015.html) | [BGer 6B_655/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html), [BGer 6B_988/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-988-2025_2026-05-26.html), [BGer 6B_237/2018](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-237-2018_2018-08-24.html) |
 | **Verbindungsbusse (Art. 42 Abs. 4 StGB)** | [BGE 149 IV 321](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-149-IV-321_2023.html), [BGE 146 IV 145](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-146-IV-145_2020.html) | [BGer 7B_497/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-497-2025_2026-09-09.html) |
 | **Strafempfindlichkeit & Nebenfolgen** | [BGE 151 IV 249](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-151-IV-249_2025.html) | [BGer 6B_689/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-689-2025_2026-04-30.html), [BGer 6B_636/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-636-2025_2026-07-06.html), [BGer 6B_631/2010](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-631-2010_2011-01-24.html), [BGer 7B_497/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-497-2025_2026-09-09.html), [AG OG SST.2025.180](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_008_SST-2025-180_2026-06-25.pdf) |
 | **Verletzung des Beschleunigungsgebots** | [BGE 143 IV 373](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-373_2017.html) | [BGer 6B_128/2020](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-128-2020_2020-06-16.html), [BGer 6B_689/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-689-2025_2026-04-30.html) |
-| **Relative Strafgerechtigkeit (Mittäterschaft)** | [BGE 135 IV 191](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-191_2009.html) | [LU OG 21 08 159.1](https://entscheidsuche.ch/docs/LU_Gerichte/LU_OG_001_21-08-159-1_2009-05-05.html) |
-| **Begründungspflicht (Art. 50 StGB) & Ermessen** | [BGE 127 IV 101](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-127-IV-101_2001-04-03.html), [BGE 136 IV 55](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-55_2010.html) | [BGer 6B_788/2013](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-788-2013_2013-11-15.html), [LU KG 7W 20 57](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_004_7W-20-57_2021-07-27.html), [BGer 6B_710/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=05.10.2026_6B_710/2025) |
+| **Relative Strafgerechtigkeit (Mittäterschaft)** | [BGE 135 IV 191](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-191_2009.html) | [BGer 6B_655/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html), [LU OG 21 08 159.1](https://entscheidsuche.ch/docs/LU_Gerichte/LU_OG_001_21-08-159-1_2009-05-05.html) |
+| **Begründungspflicht (Art. 50 StGB) & Ermessen** | [BGE 127 IV 101](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-127-IV-101_2001-04-03.html), [BGE 136 IV 55](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-55_2010.html) | [BGer 6B_655/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html), [BGer 6B_788/2013](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-788-2013_2013-11-15.html), [LU KG 7W 20 57](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_004_7W-20-57_2021-07-27.html), [BGer 6B_710/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=05.10.2026_6B_710/2025) |
 
 ---
 
-*Zuletzt aktualisiert: 16. Oktober 2026 | [Bearbeiten](https://github.com/jonasachermann/glossagens/edit/main/content/kommentar/stgb/art-047/rechtsprechung.md) | [Anregung einreichen](https://github.com/jonasachermann/glossagens/issues/new?template=anregung.yml&title=Art.+47+StGB+Rechtsprechung)*
+*Zuletzt aktualisiert: 21. Dezember 2026 | [Bearbeiten](https://github.com/jonasachermann/glossagens/edit/main/content/kommentar/stgb/art-047/rechtsprechung.md) | [Anregung einreichen](https://github.com/jonasachermann/glossagens/issues/new?template=anregung.yml&title=Art.+47+StGB+Rechtsprechung)*

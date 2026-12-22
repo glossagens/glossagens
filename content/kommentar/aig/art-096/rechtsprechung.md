@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 96 AIG"
 weight: 99
 date: 2026-10-27
-lastmod: 2026-10-27
+lastmod: 2026-12-21
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und kantonalen Entscheide zu Art. 96 AIG (Ermessensausübung, Verhältnismässigkeitsprüfung und Verwarnung)."
 tags: ["Rechtsprechung", "AIG", "Migrationsrecht", "Ermessen", "Verhältnismässigkeit", "Verwarnung"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_663/2026 vom 25. November 2026 (E. 5.3: Abgrenzung von Art. 96 AIG zum gesetzlichen Erlöschen nach Art. 61 Abs. 2 AIG). Kernaussage gegen den italienischen Volltext und URL gegen entscheidsuche.ch geprüft."
   - date: 2026-10-27
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -79,6 +83,13 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide und kantonale Entscheide
+
+### Keine Ermessens- und Verhältnismässigkeitsprüfung bei gesetzlichem Erlöschen der Niederlassungsbewilligung
+- **Entscheid**: [BGer 2C_663/2026 vom 25. November 2026, E. 5.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)
+- **Thema**: Anwendungsbereich von Art. 96 AIG (Abgrenzung zu Art. 61 Abs. 2 AIG)
+- **Kernaussage**: Beim gesetzlichen Erlöschen der Niederlassungsbewilligung infolge eines über sechsmonatigen Auslandaufenthalts ohne rechtzeitiges Aufrechterhaltungsgesuch (Art. 61 Abs. 2 AIG) tritt der Bewilligungsverlust *ex lege* ein; die Gründe des Auslandaufenthalts sind – abgesehen von der Erfüllung von Militärdienstpflichten nach dem FZA – unerheblich (im konkreten Fall Untersuchungshaft, Hausarrest und ein Ausreiseverbot in Italien). Anders als bei den als Kann-Vorschriften ausgestalteten Widerrufstatbeständen nach Art. 62 und Art. 63 AIG verbleibt den Behörden bei Art. 61 Abs. 2 AIG grundsätzlich kein Ermessensspielraum, weshalb keine Verhältnismässigkeitsprüfung nach Art. 96 AIG und Art. 8 Ziff. 2 EMRK durchzuführen ist.
+
+---
 
 ### Widerruf der Niederlassungsbewilligung bei langjähriger Sozialhilfeabhängigkeit
 - **Entscheid**: [BGer 2C_458/2019 vom 27. September 2019, E. 4.2, 5.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-458-2019_2019-09-27.html)

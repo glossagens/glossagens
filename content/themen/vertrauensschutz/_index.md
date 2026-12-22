@@ -1,7 +1,7 @@
 ---
 title: "Vertrauensschutz und Schutz des guten Glaubens"
 date: 2026-10-24
-lastmod: 2026-12-11
+lastmod: 2026-12-21
 description: "Die Dogmatik des Vertrauensschutzes im schweizerischen Recht: Voraussetzungen bei behördlichen Auskünften und Zusicherungen nach Art. 9 BV, mangelhafte Rechtsmittelbelehrung, Praxisänderungen, Rückwirkungsverbot sowie die Abgrenzung zum zivilrechtlichen Gutglaubensschutz nach Art. 3 ZGB und dem Rechtsmissbrauchsverbot nach Art. 2 ZGB."
 tags: ["Vertrauensschutz", "Treu und Glauben", "Guter Glaube", "Gutglaubensschutz", "Vertrauensgrundlage", "behördliche Auskunft", "Rechtsmittelbelehrung", "Praxisänderung", "Rückwirkungsverbot", "Rechtsmissbrauch"]
 typ: grundlage
@@ -20,6 +20,10 @@ normen:
   - { gesetz: or, art: art-216 }
 stichworte: ["Vertrauensschutz", "Treu und Glauben", "Guter Glaube", "Gutglaubensschutz", "Vertrauensgrundlage", "behördliche Auskunft", "Zusicherung", "Vertrauensdisposition", "Rechtsmittelbelehrung", "Praxisänderung", "Rückwirkungsverbot", "Rechtsmissbrauch", "Rechtsscheintheorie"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Ergänzung um BGer 9C_347/2025 vom 30. November 2026 (E. 7–7.3, 9) zum Vertrauensschutz im Steuerrecht bei unbewusst akzeptierter Selbstdeklaration (neuer Abschnitt #steuerveranlagungen mit Verweis auf /kommentar/bv/art-009/#a-vertrauensschutz-in-behördliche-auskünfte-und-zusicherungen, Praxishinweise, Leitentscheide). Prüfung: document_url via mcp__entscheidsuche__search_by_case_number verifiziert (https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html; ohne Erwägungsanker im HTML); Erwägungen am Volltext geprüft; kein hugo/git ausgeführt."
   - date: 2026-12-11
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -156,6 +160,12 @@ Auch die Rechtsetzung ist an Treu und Glauben gebunden. Der Vertrauensschutz kon
   5. Vollständige Respektierung wohlerworbener Rechte.
 - **Unechte Rückwirkung (grundsätzlich zulässig):** Liegt vor, wenn das neue Gesetz auf Dauersachverhalte angewendet wird, die zwar unter altem Recht begonnen haben, beim Inkrafttreten des neuen Rechts aber noch andauern. Das neue Recht gilt ab Inkrafttreten für die Zukunft (*ex nunc et pro futuro*). Dies ist zulässig, sofern nicht wohlerworbene Rechte verletzt werden oder der Grundsatz des Vertrauensschutzes im Einzelfall eine Übergangsfrist gebietet ([BGE 146 V 364](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-146-V-364_2020.html#consideration_7.1) E. 7.1).
 
+### Wiederholte Steuerveranlagungen und Selbstdeklaration {#steuerveranlagungen}
+
+Im Steuerrecht entfalten frühere Taxationen als befristete Verwaltungsakte grundsätzlich keine Rechtskraft für spätere Steuerperioden; die Steuerbehörde darf die tatsächliche und rechtliche Ausgangslage bei jeder Neuveranlagung vollumfänglich überprüfen und abweichend würdigen ([BGer 9C_347/2025 vom 30. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html) E. 7.1.1). Bei der Zuordnung sogenannter *Alternativgüter* (wie Kapitalgesellschaftsbeteiligungen) zum Privat- oder Geschäftsvermögen setzen Rechtssicherheit und Treu und Glauben ([Art. 9](/kommentar/bv/art-009/#a-vertrauensschutz-in-behördliche-auskünfte-und-zusicherungen), [Art. 5 Abs. 3 BV](/kommentar/bv/art-005/)) einer Neubeurteilung nur dann Schranken, wenn die Behörde eine Qualifizierung über längere Zeit ohne rechtserhebliche Änderung der Verhältnisse akzeptiert hat — nicht aber, wenn frühere Veranlagungen ausschliesslich auf unüberprüften Angaben der steuerpflichtigen Person beruhten, auf die nicht hätte abgestellt werden dürfen (E. 7.1.2).
+
+Entsprechend verneinte das Bundesgericht in [BGer 9C_347/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html) E. 7.2–7.3 und 9 (ausführlich im [Kommentar zu Art. 9 BV](/kommentar/bv/art-009/#a-vertrauensschutz-in-behördliche-auskünfte-und-zusicherungen) N 19a) den Vertrauensschutz bei vertraglich für eine Belegarzttätigkeit vorausgesetzten Aktien, deren Verkaufserlös in der Steuerperiode 2017 als Einkommen aus selbständiger Erwerbstätigkeit besteuert wurde: Dass die Steuerbehörde die Selbstdeklaration als Privatvermögen in den Steuerperioden 2015 und 2016 unbewusst akzeptiert hatte, begründete keine verbindliche Vertrauensgrundlage. Selbstdeklarationen entfalten nur eine beschränkte Bindungswirkung, zwei Jahre genügen nicht als über längere Zeit akzeptierte Qualifizierung, und wegen einer bereits im Steuerjahr 2014 vorgenommenen Zuweisung zum Geschäftsvermögen fehlte es den Steuerpflichtigen für 2015 und 2016 zudem am guten Glauben (E. 7.3).
+
 ---
 
 ## Schutz des guten Glaubens und Vertrauensprinzip im Zivilrecht {#zivilrecht}
@@ -249,6 +259,7 @@ Gleichzeitig wahrt die Rechtsprechung die notwendigen Grenzen: Die Anforderungen
 - **Widersprüchliches Prozessverhalten festhalten:** Setzt sich eine Gegenpartei im Zivil- oder Betreibungsverfahren zu vorgängigen Zusicherungen oder Verhandlungspositionen in Widerspruch, ist dies gestützt auf [Art. 2 Abs. 2 ZGB](/kommentar/zgb/art-002/) unverzüglich als rechtsmissbräuchliches *venire contra factum proprium* zu beanstanden ([BGE 140 III 481](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-481_2014.html#consideration_2.3.2) E. 2.3.2).
 - **Gerichtsferien im summarischen Verfahren (Art. 145 Abs. 3 ZPO):** Fehlt in einer gerichtlichen Fristansetzung im summarischen Verfahren der ausdrückliche Hinweis auf den Ausschluss der Gerichtsferien, bleibt der Fristenstillstand zugunsten der betroffenen Partei wirksam ([BGer 5A_235/2026 vom 26. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_235_2026) E. 3.4); vorsorglich sollte dennoch nach Möglichkeit die kürzere Frist eingehalten werden.
 - **Taktische Rückabwicklungsdrohung bei Formmängeln abwehren:** Wurde ein formnichtiger Grundstückkaufvertrag bereits weitgehend vollzogen und hat die Käuferschaft im Vertrauen darauf Umbauten vorgenommen, kann einer auf Rückabwicklung abzielenden Druckausübung des Verkäufers unter Berufung auf [Art. 2 Abs. 2 ZGB](/kommentar/zgb/art-002/) entgegengetreten werden ([BGer 4A_82/2026 vom 2. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_82_2026) E. 6.2–6.5).
+- **Keine Bindung an unüberprüfte Selbstdeklarationen im Steuerrecht:** Übernimmt die Steuerbehörde eine Qualifizierung von Alternativgütern (z. B. Beteiligungen im Privatvermögen) während ein oder zwei Steuerperioden stillschweigend aus der Selbstdeklaration, begründet dies grundsätzlich keinen Vertrauensschutz für spätere Veranlagungen ([BGer 9C_347/2025 vom 30. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html) E. 7.1–7.3); Rechtssicherheit lässt sich nur über eine ausdrückliche behördliche Beurteilung oder ein Steuerruling erzielen.
 
 ---
 
@@ -273,6 +284,7 @@ Gleichzeitig wahrt die Rechtsprechung die notwendigen Grenzen: Die Anforderungen
 | [BGE 152 II 337](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-337_2026.html#consideration_3.5) E. 3.5 | Gesetzliches Steuerpfandrecht | Schutz des gutgläubigen Erwerbers im Vertrauen auf das Grundbuch bei verspäteter Pfandrechtseintragung der Steuerbehörde. |
 | [BGer 4A_82/2026](https://mcp.opencaselaw.ch/entscheid/bger_4A_82_2026) vom 2. Oktober 2026 E. 6.1–6.5 | Formmangel bei Grundstückkaufvertrag (Steuerüberwälzung) | Durchbrechung der starren negativen Formel von BGE 68 II 229 bei weitgehendem Vollzug, Umbauarbeiten der Käufer und rechtsmissbräuchlicher Rückabwicklungsdrohung des Verkäufers (5er-Besetzung, zur Publikation vorgesehen). |
 | [BGer 5A_235/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_235_2026) vom 26. November 2026 E. 3.2–3.4 | Gerichtsferien im summarischen Verfahren, Art. 145 Abs. 3 ZPO | Fehlt der gerichtliche Warnhinweis auf den Ausschluss der Gerichtsferien, gilt die Hinweispflicht als Gültigkeitsvorschrift: Der Fristenstillstand bleibt zugunsten der Partei wirksam. |
+| [BGer 9C_347/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html) vom 30. November 2026 E. 7–7.3, 9 | Vertrauensschutz bei wiederholten Steuerveranlagungen | Unüberprüft akzeptierte Selbstdeklarationen von Belegarzt-Aktien als Privatvermögen während zweier Steuerperioden (2015/2016) binden die Steuerbehörde nicht – zumal nach vorangegangener Korrektur für 2014. |
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 9 StPO — Anklagegrundsatz"
 weight: 99
 date: 2026-05-24
-lastmod: 2026-12-05
+lastmod: 2026-12-21
 description: "Umfassende Rechtsprechungsübersicht zu Art. 9 StPO (Anklagegrundsatz): Leitentscheide und Bundesgerichtsurteile zu Umgrenzungs- und Informationsfunktion, Bestimmtheitsgebot, Mittäterschaft, subjektivem Tatbestand, Sachverhaltsbindung, Strafbefehlsverfahren und kantonaler Praxis."
 tags: ["Rechtsprechung", "StPO", "Anklagegrundsatz", "Bestimmtheitsgebot", "Akkusationsprinzip", "Strafbefehl", "Mittäterschaft", "Immutabilität"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_429/2026 vom 04.11.2026 (Abweisung nach Art. 109 BGG; approximative Tatzeitraum- und Häufigkeitsangaben bei wiederholten Sexualdelikten in von struktureller Gewalt geprägter Beziehung gegenüber volljährigem Opfer, E. 3.2.2–3.2.3). Volltext lokal sowie URL via entscheidsuche geprüft."
   - date: 2026-12-05
     by: "Claude Code (Commentary Editor)"
     model: "claude-opus-5-5"
@@ -75,6 +79,12 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (BGer und Kantone)
+
+### [BGer 6B_429/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html) (4. November 2026)
+- **Thema**: Bestimmtheitsgebot bei gehäuften und regelmässigen Sexualdelikten über mehrere Jahre gegenüber einem volljährigen Opfer in einer von struktureller Gewalt geprägten Abhängigkeitsbeziehung
+- **Sachverhalt**: Die Anklageschrift warf dem Beschwerdeführer unter anderem vor, während einer mehrjährigen Beziehung mit seiner 34 Jahre jüngeren, im Tatzeitraum volljährigen und berufstätigen Partnerin (Beschwerdegegnerin 3) im Zeitraum «ca. Oktober 2013 bis ca. April 2018» «mehrfach, ca. einmal pro Woche, begangen in U.________ und anderswo» sexuelle Nötigungen begangen zu haben (Vollzug von Analverkehr gegen ihren Willen durch physisches Zerren ins Schlafzimmer und Aufs-Bett-Drücken sowie durch psychischen Druck mit Drohung von Trennung, Liebesentzug und Bestrafung). Das Obergericht des Kantons Bern verurteilte ihn u.a. wegen mehrfacher Vergewaltigung und mehrfacher sexueller Nötigung. Vor Bundesgericht rügte er eine Verletzung des Anklagegrundsatzes, da die Lockerung der zeitlichen Bestimmtheitsanforderungen nur bei minderjährigen Kindern gelte.
+- **Kernaussage**: Bei gehäuften und regelmässigen Delikten genügt eine zeitlich und örtlich approximative Umschreibung, wenn der Zeitraum auf eine bestimmte Dauer eingegrenzt ist und für die beschuldigte Person kein Zweifel besteht, welches konkrete Verhalten ihr vorgeworfen wird (E. 3.2.2–3.2.3). Die Lockerung ist nicht auf Fälle finanzieller oder sozialer Abhängigkeit bzw. unvollständiger kognitiver Entwicklung minderjähriger Kinder beschränkt; massgebend ist vielmehr, ob in der konkreten Konstellation vernünftigerweise nicht erwartet werden kann, dass die betroffene Person einzelne Vorfälle individualisieren kann bzw. eine minutiöse Aufarbeitung schwierig für sie ist (E. 3.2.3). Dies trifft auch auf ein volljähriges Opfer in einer mehrjährigen, von struktureller Gewalt geprägten Abhängigkeitsbeziehung zu. Das Bundesgericht wies die Beschwerde nach Art. 109 BGG ab, soweit darauf einzutreten war (E. 8).
+- **Einschlägig für**: Abs. 1 StPO (i.V.m. Art. 325 Abs. 1 lit. f StPO)
 
 ### [BGer 7B_760/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-760-2023_2026-02-04.html) (4. Februar 2026)
 - **Thema**: Bindung des Gerichts an den in der Anklageschrift genannten Reinheitsgrad von Betäubungsmitteln (Immutabilitätsprinzip)
@@ -146,4 +156,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 9. September 2026*
+*Letzte Aktualisierung: 21. Dezember 2026*

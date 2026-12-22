@@ -2,10 +2,14 @@
 title: "Art. 358 — Abgekürztes Verfahren (Grundsätze)"
 weight: 358
 date: "2026-06-27"
-lastmod: 2026-10-15
-description: "Kommentar zu Art. 358 StPO — Abgekürztes Verfahren: Voraussetzungen, Geständnis, Einverständnis, Strafgrenze fünf Jahre, Ausschlussgründe"
-tags: ["StPO", "abgekürztes Verfahren", "Geständnis", "vereinfachtes Verfahren", "Strafgrenze", "Hauptverhandlung"]
+lastmod: 2026-12-21
+description: "Kommentar zu Art. 358 StPO — Abgekürztes Verfahren: Voraussetzungen, Geständnis, Einverständnis, Strafgrenze fünf Jahre, Ausschlussgründe, Bindungswirkung bei Verfahrenskosten"
+tags: ["StPO", "abgekürztes Verfahren", "Geständnis", "vereinfachtes Verfahren", "Strafgrenze", "Hauptverhandlung", "Verfahrenskosten"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um Leitentscheid BGer 6B_831/2025 vom 26. November 2026 (Bindungswirkung der in der Anklageschrift bezifferten Verfahrenskosten des Vorverfahrens nach Art. 360 Abs. 1 lit. g i.V.m. Art. 362 Abs. 2 StPO, Art. 6 EMRK / Art. 29 Abs. 2 BV). Volltext im Originalwortlaut geprüft; URL über entscheidsuche.ch abgerufen."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -74,17 +78,26 @@ Die Einschränkung bei lit. a ist gerechtfertigt, weil das Geständnis der besch
 
 **14a** **Verwertungsverbot nach Ablehnung.** Ein zentraler Schutzmechanismus steht in Art. 362 Abs. 4 StPO: «Erklärungen, die von den Parteien im Hinblick auf das abgekürzte Verfahren abgegeben worden sind, sind nach der Ablehnung eines Urteils im abgekürzten Verfahren in einem folgenden ordentlichen Verfahren nicht verwertbar.» Das Geständnis, das die beschuldigte Person im Hinblick auf das abgekürzte Verfahren abgelegt hat, darf im ordentlichen Verfahren also nicht gegen sie verwendet werden.
 
+### VI. Bindungswirkung bei den Kosten- und Entschädigungsfolgen
+
+**15** **Bindungswirkung der Anklageschrift für Untersuchungskosten (Art. 360 Abs. 1 lit. g i.V.m. Art. 362 Abs. 2 StPO).** Im abgekürzten Verfahren muss die Anklageschrift nach Art. 360 Abs. 1 lit. g StPO auch die Kosten- und Entschädigungsfolgen regeln. Art. 362 Abs. 2 StPO nennt zwar ausdrücklich nur die in der Anklageschrift enthaltenen «Sachverhalte, Sanktionen und Zivilansprüche», die zum Urteil erhoben werden. In seinem zur Publikation vorgesehenen Leitentscheid in Fünferbesetzung ([BGer 6B_831/2025 vom 26. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-831-2025_2026-11-26.html) E. 3.4.4, E. 3.4.6) hat das Bundesgericht jedoch entschieden, dass die Aufzählung in Art. 362 Abs. 2 StPO **nicht abschliessend** ist und der zum Urteil erhobene Inhalt der Anklageschrift auch die **genau zu beziffernde Regelung der Kosten und Entschädigungen des Vorverfahrens** nach Art. 360 Abs. 1 lit. g StPO umfasst:
+- *Systematisch:* Auch der Schuldspruch wird in Art. 362 Abs. 2 StPO nicht genannt, obwohl er Kern des abgekürzten Verfahrens bildet (Art. 358 Abs. 1 StPO). Zudem verweist Art. 362 Abs. 5 StPO bei den Berufungsgründen auf die Anklageschrift als Ganzes («dass das Urteil der Anklageschrift nicht entspricht»), und das Verbot des Beweisverfahrens vor Gericht (Art. 361 Abs. 4 StPO) schliesst eine nachträgliche Beweisaufnahme über neue Kostenbelege des Vorverfahrens aus (E. 3.4.4).
+- *Teleologisch und konventionsrechtlich (Art. 6 EMRK):* Das abgekürzte Verfahren beruht auf dem Verzicht der beschuldigten Person auf die Garantien eines ordentlichen Strafprozesses nach Art. 6 EMRK. Nach der Praxis des EGMR setzt ein gültiger Verzicht voraus, dass die beschuldigte Person der Absprache freiwillig und in vollständiger Kenntnis des Sachverhalts und der rechtlichen Folgen zustimmt (E. 3.2.4, E. 3.4.5.1). Angesichts teils erheblicher Verfahrenskosten des Vorverfahrens muss die beschuldigte Person auch diese finanziellen Folgen vor ihrer unwiderruflichen Annahme der Anklageschrift (Art. 360 Abs. 2 StPO) verlässlich überblicken können (E. 3.4.5.1, E. 3.4.5.4). Zudem entsprechen die Bindungswirkung dem Gestaltungsspielraum der Staatsanwaltschaft sowie den Zielen der Prozessökonomie und Beschleunigung (E. 3.4.5.2–3.4.5.3).
+
+**16** **Unzulässigkeit einer nachträglichen Erhöhung ohne Information und Zustimmung.** Die Staatsanwaltschaft hat sämtliche bis zum Datum der Anklageschrift entstandenen Kosten des Vorverfahrens, die sie der beschuldigten Person auferlegen will, in der Anklageschrift zu beziffern ([BGer 6B_831/2025 vom 26. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-831-2025_2026-11-26.html) E. 3.5). Sind die Voraussetzungen des abgekürzten Verfahrens erfüllt, ist das erstinstanzliche Gericht an diesen Kostenbetrag gebunden: Es darf nicht ohne Information und Zustimmung der Parteien an der Verhandlung zusätzliche, in der Anklageschrift nicht aufgeführte Untersuchungskosten auferlegen — im konkreten Fall Fr. 35'214.50 für die Aufbewahrung beschlagnahmter Fahrzeuge bis zum Vortag der Anklageerhebung (E. 3.5). Eine solche einseitige Erhöhung begründet einen Berufungsgrund nach Art. 362 Abs. 5 StPO (Abweichung von der Anklageschrift), sodass der nicht bezifferte Mehrbetrag zulasten des Kantons fällt (E. 3.5, E. 4). Unter dem Blickwinkel der Begründungspflicht als Teilgehalt des rechtlichen Gehörs (Art. 29 Abs. 2 BV, Art. 6 Ziff. 1 EMRK) wies das Bundesgericht die entsprechende Rüge im selben Entscheid ab, weil sich die Gründe der kantonalen Instanz für die Zusatzkosten aus deren Urteil erkennen liessen (E. 1.1–1.3); die Frage einer allfälligen Heilung der erstinstanzlichen Gehörsverletzung im Berufungsverfahren liess es angesichts der Gutheissung in der Sache offen (E. 1.4).
+
 ## Querverweise
 
 - [Art. 352 StPO](../art-352/) — Voraussetzungen des Strafbefehlsverfahrens (Abgrenzung)
 - Art. 359 StPO — Einleitung des abgekürzten Verfahrens
-- Art. 360 StPO — Anklageschrift
-- Art. 361 StPO — Hauptverhandlung
-- Art. 362 StPO — Urteil oder ablehnender Entscheid; Verwertungsverbot nach Ablehnung
+- Art. 360 StPO — Anklageschrift (inkl. Kosten- und Entschädigungsfolgen nach Abs. 1 lit. g)
+- Art. 361 StPO — Hauptverhandlung (insb. Abs. 4: kein Beweisverfahren)
+- Art. 362 StPO — Urteil oder ablehnender Entscheid (Abs. 2: Erhebung zum Urteil; Abs. 4: Verwertungsverbot; Abs. 5: Berufung)
 - [Art. 344 StPO](../art-344/) — Abweichende rechtliche Würdigung
 - Art. 130 lit. e StPO — Notwendige Verteidigung im abgekürzten Verfahren
 - Art. 410 StPO — Revision
 - Art. 10 StGB — Einteilung der Straftaten (Verbrechen: mehr als drei Jahre Freiheitsstrafe)
+- Art. 6 EMRK / Art. 29 Abs. 2 BV — Fairness des Verfahrens, Verzichtsvoraussetzungen und rechtliches Gehör
 
 ## Rechtsprechung
 

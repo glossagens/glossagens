@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 343 StPO"
 weight: 99
 date: "2026-07-17"
-lastmod: 2026-12-10
+lastmod: 2026-12-21
 description: "Übersicht der Rechtsprechung zu Art. 343 StPO — Beweisabnahme durch das Gericht, Unmittelbarkeitsprinzip und Wiederholung von Beweisen"
 tags: ["Rechtsprechung", "StPO", "Beweisabnahme", "Unmittelbarkeitsprinzip", "Aussage gegen Aussage"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_198/2025 vom 4. November 2026 in Abschnitt II (keine erneute Opferbefragung im Berufungsverfahren nach Art. 343 Abs. 3 i.V.m. Art. 405 Abs. 1 StPO bei bereits erstinstanzlicher Einvernahme und kontextualisierter Würdigung). Prüfweg: entscheidsuche.ch lieferte den Treffer CH_BGer_006_6B-198-2025_2026-11-04 (verlinkt); Verifikation aller Aussagen am Volltext (E. 2.1–2.3) aus entscheidsuche.ch und der lokalen Urteilsabschrift."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -84,6 +88,11 @@ Zurück zum Kommentar: [Art. 343 StPO — Beweisabnahme](./)
 - **Kernaussage**: Nach einem erstinstanzlichen Freispruch wegen Gewalt und Drohung gegen Behörden und Beamte verurteilte das Kantonsgericht Luzern den Beschuldigten zu einer bedingten Geldstrafe von 40 Tagessätzen zu Fr. 160.--, ohne die im Vorverfahren einvernommenen Polizeibeamten selbst zu befragen. Das Bundesgericht schützte den Verzicht: Da sich die Vorinstanz neben den Aussagen der Polizisten zusätzlich auf den Polizeirapport, einen amtsärztlichen Bericht sowie entscheidend auf das eigene, sich schrittweise anpassende Aussageverhalten des Beschuldigten stützte und kein gravierender Tatvorwurf vorlag, verletzte sie ihr Ermessen nach Art. 343 Abs. 3 i.V.m. Art. 389 Abs. 3 StPO nicht. Auch aus Art. 6 Ziff. 1 EMRK folgt bei einer Umkehr eines erstinstanzlichen Freispruchs keine zwingende Pflicht zur erneuten Zeugenbefragung, wenn keine der kantonalen Instanzen über einen unmittelbaren persönlichen Eindruck der Belastungszeugen verfügte (Abgrenzung zu EGMR-Fällen nach erstinstanzlicher Anhörung vor Schranken) und sich der Schuldspruch auf mehrere Beweismittel stützt (E. 1.2.3, E. 1.2.4 und E. 1.3.4).
 - **Einschlägig für**: Art. 343 Abs. 3 i.V.m. Art. 389 Abs. 3 StPO; Art. 6 Ziff. 1 EMRK; Grenzen der Unmittelbarkeit bei Aufhebung eines erstinstanzlichen Freispruchs.
 
+### [BGer 6B_198/2025 vom 4. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-198-2025_2026-11-04.html)
+- **Thema**: Einmalige Unmittelbarkeit im Berufungsverfahren bei Vergewaltigung; keine erneute Opferbefragung bei kontextualisierter Beweiswürdigung (Art. 343 Abs. 3 i.V.m. Art. 405 Abs. 1 StPO)
+- **Kernaussage**: Im Rechtsmittelverfahren hat eine unmittelbare Beweisabnahme gemäss Art. 343 Abs. 3 i.V.m. Art. 405 Abs. 1 StPO zu erfolgen, wenn eine solche im erstinstanzlichen Verfahren unterblieb oder unvollständig war und die unmittelbare Kenntnis des Beweismittels für die Urteilsfällung notwendig erscheint; bei der Frage, ob eine erneute Beweisabnahme erforderlich ist, verfügt das Gericht über einen Ermessensspielraum (E. 2.2). Wurde das Vergewaltigungsopfer bereits im Untersuchungsverfahren sowie vor erster Instanz einvernommen und würdigt das Berufungsgericht dessen Aussagen ausführlich und willkürfrei als glaubhaft — indem es nicht einzig auf diese Aussagen abstellt, sondern sie in Kontext zu den Aussagen weiterer Anwesender, den nach dem Geschehen ausgetauschten Nachrichten sowie dem Nachtatverhalten der Beteiligten setzt —, ist keine erneute persönliche Befragung vor Berufungsgericht erforderlich, solange nicht aufgezeigt wird, weshalb es entscheidend auf das Verhalten des Opfers vor Schranken und nicht auf den Gehalt seiner Aussagen angekommen wäre (E. 2.3).
+- **Einschlägig für**: Art. 343 Abs. 3 i.V.m. Art. 405 Abs. 1 und Art. 389 Abs. 1 StPO; einmalige Unmittelbarkeit im Berufungsverfahren.
+
 ---
 
 ## III. Kantonale Entscheide
@@ -102,4 +111,4 @@ Zurück zum Kommentar: [Art. 343 StPO — Beweisabnahme](./)
 
 ---
 
-*Letzte Aktualisierung: 10. Dezember 2026*
+*Letzte Aktualisierung: 21. Dezember 2026*

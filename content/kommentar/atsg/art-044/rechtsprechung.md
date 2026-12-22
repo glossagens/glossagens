@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 44 ATSG — Gutachten"
 weight: 99
 date: 2026-07-31
-lastmod: 2026-11-06
-description: "Systematische Rechtsprechungsübersicht zu Art. 44 ATSG: Leitentscheide und kantonale Urteile zu Anwendungsbereich (MEDAS vs. RAD, Kreisärzte, Rehakliniken), Zwischenverfügungspflicht nach WEIV 2022, Unzulässigkeit der Vorabbeschränkung des Gutachtens (BGer 8C_109/2025), Ausstandsgründen und Gerichtsgutachterkosten."
+lastmod: 2026-12-21
+description: "Systematische Rechtsprechungsübersicht zu Art. 44 ATSG: Leitentscheide und kantonale Urteile zu Anwendungsbereich (MEDAS vs. RAD, Kreisärzte, Rehakliniken), Zwischenverfügungspflicht nach WEIV 2022, Unzulässigkeit der Vorabbeschränkung des Gutachtens (BGer 8C_109/2025), Beweiskraft trotz nicht valider Zusatztestung (BGer 9C_503/2026), Ausstandsgründen und Gerichtsgutachterkosten."
 tags: ["Rechtsprechung", "ATSG", "Begutachtung", "Gutachten", "MEDAS", "Zwischenverfügung", "Mitwirkungsrechte", "Beweiswert", "Gerichtsgutachterkosten"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 9C_503/2026 vom 4. Dezember 2026 (E. 4): Beweiskraft eines polydisziplinären ZMB-Gutachtens trotz «nicht valider» neuropsychologischer Zusatztestung und Verdeutlichungstendenz sowie Abgrenzung direkter vs. indirekter psychosozialer Belastungsfaktoren nach BGE 141 V 281; Belege anhand des Volltexts (entscheidsuche.ch) geprüft."
   - date: 2026-11-06
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -123,3 +127,7 @@ Zurück zum Praxiskommentar: [Art. 44 ATSG — Gutachten](./)
 ### [BGer 8C_296/2026 vom 02.11.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.11.2026_8C_296/2026) — Beweiswert versicherungsmedizinischer Gutachten vs. Berichte von Behandlern/Fachzentren
 - **Sachverhalt:** In einem Streit um Invaliditätsbemessung und Rentenanspruch wich die kantonale Vorinstanz von einem fundierten neurologischen Gutachten ab, weil die versicherte Person nach der Begutachtung einen Bericht eines Fachzentrums (Schlafzentrum) bzw. behandelnder Ärzte nachreichte.
 - **Kernaussage:** Gutheissung der Beschwerde des Versicherungsträgers. Das Bundesgericht rügt das willkürliche Abweichen von einem fundierten versicherungsmedizinischen Gutachten: Ein nachgereichter Bericht behandelnder Ärzte bzw. eines Fachzentrums, dessen Aspekte bereits in die Begutachtung eingeflossen sind und der keine neuen objektiven Befunde liefert, rechtfertigt kein Abrücken von den Feststellungen des Gutachters.
+
+### [BGer 9C_503/2026 vom 04.12.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-503-2026_2026-12-04.html) — Beweiskraft polydisziplinärer Gutachten trotz «nicht valider» Zusatztestung und Verdeutlichungstendenz
+- **Sachverhalt:** Die IV-Stelle holte ein polydisziplinäres ZMB-Gutachten ein, verneinte aber dennoch eine Rente unter Hinweis auf überwiegende soziale Belastungsfaktoren. Nachdem das kantonale Gericht dem Gutachten Beweiskraft beigemessen und eine Rente zugesprochen hatte, focht die IV-Stelle das Gutachten vor Bundesgericht wegen «nicht valider» neuropsychologischer Testbefunde, einer Verdeutlichungstendenz sowie angeblicher Widersprüche bei den psychosozialen Faktoren an.
+- **Kernaussage:** Abweisung der Beschwerde der IV-Stelle. Ein polydisziplinäres Administrativgutachten verliert seine Beweiskraft nicht dadurch, dass eine neuropsychologische Zusatztestung «nicht valide» Ergebnisse und Hinweise auf eine Verdeutlichungstendenz zeigt, wenn die Sachverständigen in der interdisziplinären Konsensbeurteilung nachvollziehbar darlegen, dass sie diesen Testresultaten keine Aussagekraft beimessen, die Inkonsistenzen im Rahmen der psychiatrischen Grunderkrankung deuten und eine bewusste Aggravation mit Täuschungsabsicht ausschliessen (E. 4.2 f.). Zudem ist es nicht widersprüchlich, psychosoziale Belastungsfaktoren bei der medizinisch-theoretischen Arbeitsfähigkeit auszuklammern und gleichwohl ein diesbezügliches Verbesserungspotenzial zu benennen; nach [BGE 141 V 281](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-281_2015.html) E. 3.4.2.1 und 4.3.3 sind psychosoziale Faktoren nur insoweit auszuklammern, als sie direkt negative funktionelle Folgen zeitigen, und sonst in die Einschätzung der funktionellen Folgen psychischer Gesundheitsschädigungen einzubeziehen (E. 4.2).

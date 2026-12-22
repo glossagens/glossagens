@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 9 BV"
 weight: 99
 date: 2026-05-24
-lastmod: 2026-11-17
+lastmod: 2026-12-21
 description: "Übersicht der Leitentscheide und weiteren Judikate zu Art. 9 BV — Willkürverbot, Grundsatz von Treu und Glauben, Vertrauensschutz und Rügeprinzip"
 tags: ["Rechtsprechung", "BV", "Willkürverbot", "Treu und Glauben", "Vertrauensschutz", "Beweiswürdigung", "Unschuldsvermutung", "Rügeprinzip"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 9C_347/2025 vom 30. November 2026 in II. Weitere Entscheide (Verwaltungs-, Steuer- und Schuldbetreibungsrecht) ergänzt. Prüfweg: Volltext und E. 7–7.4, 9 gegen das Originalurteil und entscheidsuche.ch (CH_BGer_009_9C-347-2025_2026-11-30) wörtlich geprüft."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -164,3 +168,8 @@ Die nachfolgende Rechtsprechungsübersicht dokumentiert die massgebliche Praxis 
 - **Fundstelle / Link:** [BGer 8C_524/2026 E. 3.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_524_2026)
 - **Sachverhalt:** Die Sozialen Dienste der Stadt St. Gallen kürzten die Sozialhilfeleistungen einer Unterstützungsbezügerin um Fr. 67.60. Nach einem Nichteintretensentscheid des Departements des Innern trat die Abteilungspräsidentin des Verwaltungsgerichts des Kantons St. Gallen als Einzelrichterin gestützt auf Art. 39bis Abs. 1 lit. a Ziff. 2 VRP/SG auf die Beschwerde nicht ein, obwohl sich das Gericht inhaltlich mit den Vorbringen auseinandersetzte und die Beschwerde materiell als unbegründet verwarf.
 - **Kernaussage:** Das Bundesgericht hiess die Beschwerde im vereinfachten Verfahren wegen offensichtlicher Begründetheit gut (Art. 109 Abs. 2 lit. b BGG). Zwar begründet Art. 30 Abs. 1 BV keinen Anspruch auf Beurteilung durch ein Kollegialgericht, sodass die Anwendung des kantonalen Zuständigkeitsrechts unter dem Blickwinkel der Willkür geprüft wird (E. 3.1). Art. 39bis Abs. 1 lit. a Ziff. 2 VRP/SG erfasst indessen einzig Eingaben mit offensichtlichem Begründungsmangel, nicht aber hinreichend begründete Beschwerden ohne materielle Erfolgsaussicht. Das einzelrichterliche Nichteintreten verstiess gegen Art. 9 BV; die Sache wurde an die Vorinstanz zur Beurteilung in ordentlicher Dreierbesetzung zurückgewiesen.
+
+#### BGer 9C_347/2025 (30. November 2026) — Kein Vertrauensschutz bei unüberprüft akzeptierter Selbstdeklaration in zwei Steuerperioden
+- **Fundstelle / Link:** [BGer 9C_347/2025 E. 7.1–7.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html)
+- **Sachverhalt:** Ein selbständig erwerbender orthopädischer Chirurg erwarb 2014 Aktien, deren Besitz vertragliche Voraussetzung für seine Belegarzttätigkeit an einer Klinik war. Die Steuerverwaltung des Kantons Bern korrigierte die Steuerdeklaration 2014 (mit Veranlagungsverfügungen vom 20. Mai 2016) und wies die Aktien dem Geschäftsvermögen zu. In den Steuererklärungen 2015 und 2016 deklarierten die Eheleute die Aktien weiterhin als Privatvermögen, was die Steuerbehörde ohne Überprüfung akzeptierte. Als der Arzt die Aktien 2017 mit Gewinn verkaufte, besteuerte die Steuerverwaltung den Veräusserungsgewinn als Einkommen aus selbständiger Erwerbstätigkeit, wogegen die Steuerpflichtigen unter anderem Vertrauensschutz nach Art. 9 BV geltend machten.
+- **Kernaussage:** Das Bundesgericht wies die Beschwerde betreffend die direkte Bundessteuer sowie die Kantons- und Gemeindesteuern 2017 ab (E. 9, 10). Frühere Steuerveranlagungen entfalten als befristete Verwaltungsakte grundsätzlich keine Rechtskraft für spätere Perioden (E. 7.1.1). Bei sogenannten Alternativgütern (wie Beteiligungen) bindet eine über längere Zeit akzeptierte Zuordnung die Behörde nach Treu und Glauben (Art. 9 BV) zwar bei unveränderten Verhältnissen, nicht aber, wenn frühere Veranlagungen ausschliesslich auf unüberprüften Angaben der Steuerpflichtigen beruhten (E. 7.1.2). Im konkreten Fall vermochte die unüberprüfte Akzeptanz der Selbstdeklarationen 2015 und 2016 die Steuerbehörde nicht zu binden; eine zweimalige Zuweisung zum Privatvermögen stellt kaum eine über längere Zeit akzeptierte Qualifizierung dar, und angesichts der behördlichen Korrektur für 2014 konnten sich die Beschwerdeführenden nicht gutgläubig auf die Veranlagungen 2015 und 2016 verlassen (E. 7.2–7.3).

@@ -2,10 +2,14 @@
 title: "Art. 25 — Feststellungsverfügung"
 weight: 25
 date: 2026-08-02
-lastmod: 2026-10-15
+lastmod: 2026-12-21
 description: "Kommentar zu Art. 25 VwVG (SR 172.021): Feststellungsverfügung — Voraussetzungen, schutzwürdiges Feststellungsinteresse, Subsidiarität gegenüber Leistungs- und Gestaltungsentscheiden."
 tags: ["VwVG", "Feststellungsverfügung", "Feststellungsinteresse", "Subsidiarität", "Verwaltungsverfahren"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BVGer F-5785/2026 vom 2. November 2026 (E. 1.3.5–1.3.6): kein schutzwürdiges Feststellungsinteresse bei abschliessender Regelung des Rechtszustands durch rechtskräftige Ausgangsverfügung und blossen Vollzugswirkungen; gegen den Volltext (entscheidsuche.ch PDF) geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -41,6 +45,8 @@ Ein Anspruch auf Erlass einer Feststellungsverfügung besteht nur, wenn die gesu
 - Es muss ein aktuelles und praktisches Interesse an der sofortigen Feststellung der Rechtslage bestehen.
 - Das Interesse muss besonders, unmittelbar und aktuell sein ([BGE 114 V 201](https://mcp.opencaselaw.ch/entscheid/bge_BGE_114_V_201#e-2)).
 
+Ist der Rechtszustand bereits durch eine rechtskräftige Ausgangsverfügung abschliessend geregelt, besteht keine Unklarheit über den Bestand oder Nichtbestand eines Rechtsverhältnisses bzw. von Rechten oder Pflichten, die eine sofortige Feststellung erfordern würden. In [BVGer F-5785/2026 vom 2. November 2026 E. 1.3.5 f.](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_F-5785-2026_2026-11-02.pdf) verneinte das Bundesverwaltungsgericht ein schutzwürdiges Interesse am Erlass einer Feststellungsverfügung über den endgültigen Verlust des Rückerstattungsanspruchs auf abgenommene Vermögenswerte nach Art. 18 AsylV 2: Da die rechtskräftige Ausgangsverfügung die Rückerstattungsbedingungen und bei deren Nichterfüllung den definitiven Einzug zur Anrechnung an die Sonderabgabe bereits abschliessend festgelegt hatte, betraf das geltend gemachte Interesse an der Finanzierung der freiwilligen Ausreise lediglich die Vollzugswirkungen der rechtskräftigen Verfügung und nicht den Bestand oder Nichtbestand des Rückerstattungsanspruchs als solchen (zur Einordnung der bloss deklaratorischen Mitteilung über den Fristablauf als tatsächliches, informelles Verwaltungshandeln vgl. E. 1.3.4 und E. 1.3.7).
+
 ### 3. Subsidiarität der Feststellungsverfügung
 Die Feststellungsverfügung ist gegenüber der Leistungs- oder Gestaltungsverfügung **subsidiär**. Kann das Rechtsschutzinteresse durch eine Leistungs- oder Gestaltungsverfügung (oder ein entsprechendes Rechtsmittel) ebenso gut oder besser gewahrt werden, fehlt das schutzwürdige Feststellungsinteresse ([BGE 129 V 289](https://mcp.opencaselaw.ch/entscheid/bge_BGE_129_V_289)).
 
@@ -65,6 +71,9 @@ Richtet sich das Begehren nicht auf die Feststellung von Rechtsverhältnissen, s
 
 ### Praxisfrage 2: Besteht ein Anspruch auf Erlass einer Feststellungsverfügung im Kartellrecht bezüglich der Sanktionsfreiheit?
 **Antwort:** Das Melde- und Widerspruchsverfahren nach Art. 49a Abs. 3 KG schliesst den parallelen Erlass einer allgemeinen Feststellungsverfügung nach Art. 25 VwVG zur Sanktionsfreiheit aus ([BGE 135 II 60](https://mcp.opencaselaw.ch/entscheid/bge_BGE_135_II_60), Regeste).
+
+### Praxisfrage 3: Besteht ein Anspruch auf Erlass einer Feststellungsverfügung, wenn die Behörde nach Fristablauf lediglich die in einer rechtskräftigen Ausgangsverfügung bereits festgelegte Rechtsfolge mitteilt?
+**Antwort:** Nein. Ist der Rechtszustand durch eine rechtskräftige Ausgangsverfügung bereits abschliessend geregelt (etwa Rückerstattung sichergestellter Vermögenswerte nach Art. 18 AsylV 2 bei fristgerechter Ausreise oder definitive Abnahme zur Anrechnung an die Sonderabgabe bei Nichterfüllung), entsteht durch das Verstreichen der Ausreisefrist keine Unklarheit über den Bestand oder Nichtbestand des Anspruchs. Ein geltend gemachtes Interesse an den Auswirkungen des Vollzugs der rechtskräftigen Verfügung (wie etwa die Finanzierung der freiwilligen Ausreise) begründet kein schutzwürdiges Feststellungsinteresse nach Art. 25 Abs. 2 VwVG ([BVGer F-5785/2026 vom 2. November 2026 E. 1.3.5 f.](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_F-5785-2026_2026-11-02.pdf)).
 
 ## VI. Querverweise
 

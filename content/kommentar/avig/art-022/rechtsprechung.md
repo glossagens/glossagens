@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 22 AVIG"
 weight: 99
 date: 2026-08-29
-lastmod: 2026-08-29
+lastmod: 2026-12-21
 description: "Übersicht der Entscheide zu Art. 22 AVIG – Höhe des Taggeldes"
 tags: ["Rechtsprechung", "AVIG", "Taggeld", "versicherter Verdienst"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_509/2025 vom 27. Oktober 2026 (publiziert am 21.12.2026) unter «Weitere Bundesgerichtsentscheide»; Sachverhalt, Erwägungen (E. 4–7) und Dispositiv anhand des französischen Originalvolltexts geprüft und auf entscheidsuche.ch (document_url) verlinkt. Bestehende Altbelege unverändert."
   - date: 2026-08-29
     by: "Glossagens Agent"
     model: "glm-5.1"
@@ -50,6 +54,17 @@ revisions:
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### BGer 8C_509/2025 vom 27. Oktober 2026
+
+[BGer 8C_509/2025 vom 27. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-509-2025_2026-10-27.html) (Fünferbesetzung; Abweisung)
+
+- **Thema**: Massgebender versicherter Verdienst für die Wartezeit (Art. 18 Abs. 1 AVIG) vs. Taggeldberechnung (Art. 22 AVIG) bei blosser Arbeitsunfähigkeit ohne IV-Abklärung (Abgrenzung zu BGE 144 V 202 und Art. 40b AVIV)
+- **Sachverhalt**: Ein Versicherter meldete sich per 1. März 2023 zur 100%-Stellensuche an und reichte kurz darauf ein psychiatrisches Arztzeugnis über eine 50%ige Arbeitsunfähigkeit für März 2023 ein, worauf das RAV seine Vermittlungsbereitschaft auf 50 % reduzierte. Die Arbeitslosenkasse ermittelte einen vollen versicherten Verdienst von Fr. 8'232.– monatlich (Fr. 98'780.40 jährlich), halbierte diesen für die Taggeldberechnung auf Fr. 4'116.–, legte der allgemeinen Wartezeit (15 Tage statt 5 Tage) aber den ungekürzten versicherten Verdienst zugrunde.
+- **Kernaussage**: Der versicherte Verdienst nach Art. 23 Abs. 1 AVIG bildet grundsätzlich die Bemessungsgrundlage sowohl für die Wartezeit (Art. 18 Abs. 1 AVIG) als auch für das Taggeld (Art. 22 AVIG) (E. 4.2). Eine Anpassung des versicherten Verdienstes nach Art. 40b AVIV – und damit eine entsprechende Reduktion des für die Wartezeit massgebenden Verdienstes im Sinne von BGE 144 V 202 – setzt eine Erwerbsunfähigkeit bzw. Invalidität nach Art. 8 ATSG voraus, die Gegenstand einer Abklärung durch die Invalidenversicherung oder eine andere Sozialversicherung war; blosse Arztzeugnisse über eine Arbeitsunfähigkeit genügen dafür nicht (E. 5 und E. 7). Hat die versicherte Person keine IV-Leistungen beantragt, bleibt für die Wartezeit der volle versicherte Verdienst massgebend – selbst dann, wenn die für das Taggeld nach Art. 22 AVIG vorgenommene Halbierung des versicherten Verdienstes nicht rechtmässig gewesen sein sollte (E. 7).
+- **Einschlägig für**: Abs. 1 und Abs. 2 (Verhältnis versicherter Verdienst, Taggeldhöhe, Art. 18 Abs. 1 AVIG und Art. 40b AVIV)
+
+---
 
 ### BGer 8C_746/2014 vom 23. März 2015
 
@@ -168,4 +183,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-21*

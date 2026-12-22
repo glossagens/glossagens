@@ -2,10 +2,14 @@
 title: "Art. 9 BV — Schutz vor Willkür und Wahrung von Treu und Glauben"
 weight: 9
 date: 2026-05-24
-lastmod: 2026-11-17
+lastmod: 2026-12-21
 description: "Praxiskommentar zu Art. 9 BV: Willkürverbot in Rechtsanwendung, Beweiswürdigung und Rechtsetzung, Vertrauensschutz bei behördlichen Auskünften und Zusicherungen, Verbot des Rechtsmissbrauchs und qualifizierte Rügepflicht nach Art. 106 Abs. 2 BGG."
 tags: ["BV", "Willkürverbot", "Treu und Glauben", "Vertrauensschutz", "Rechtsmissbrauch", "Grundrechte", "Beweiswürdigung", "Unschuldsvermutung", "Rügeprinzip"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 9C_347/2025 vom 30. November 2026 zum Vertrauensschutz im Steuerrecht bei unüberprüft akzeptierter Selbstdeklaration von Alternativgütern (Belegarzt-Aktien) integriert (N 19a und Kasuistik-Tabelle zum Vertrauensschutz). Prüfweg: Volltext und E. 7–7.4 sowie E. 9 gegen das Originalurteil und entscheidsuche.ch (CH_BGer_009_9C-347-2025_2026-11-30) wörtlich geprüft."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -132,6 +136,8 @@ revisions:
 
 **N 19** **Plastischer Fall zum Ruling-Widerruf: Die Cayman-Inseln-Betriebsstätte ([BGE 141 I 161](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-161_2015.html)).** Die Steuerverwaltung des Kantons Zug bestätigte einer Gesellschaft 1999 in einem Ruling, dass vier Teilzeitangestellte auf den Cayman Islands eine steuerbare Betriebsstätte begründen. 2005 forderte die Eidgenössische Steuerverwaltung (ESTV) den Kanton auf, die Steuerausscheidung zu widerrufen. Das Bundesgericht entschied: Die kantonale Behörde war für das Ruling zuständig und das Ruling schuf Vertrauensschutz. Mit der Weiterleitung des ESTV-Widerrufs im Februar 2005 wurde die Vertrauensgrundlage jedoch zerstört. Dem Unternehmen stand lediglich eine Übergangsfrist für das Jahr 2005 zu; ab 2006 griff der Vertrauensschutz mangels Vertrauensgrundlage nicht mehr.
 
+**N 19a** **Vertrauensschutz bei wiederholten Steuerveranlagungen und Selbstdeklaration.** Frühere Steuerveranlagungen entfalten als befristete Verwaltungsakte grundsätzlich keine Rechtskraft für spätere Steuerperioden; die Steuerbehörde darf die tatsächliche und rechtliche Ausgangslage bei jeder Neuveranlagung vollumfänglich überprüfen und abweichend würdigen ([BGer 9C_347/2025 vom 30. November 2026 E. 7.1.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html)). Bei der Zuordnung sogenannter Alternativgüter (wie Kapitalgesellschaftsbeteiligungen) zum Privat- oder Geschäftsvermögen setzen Rechtssicherheit und Treu und Glauben (Art. 9 BV) einer abweichenden Neubeurteilung allerdings dort Grenzen, wo die Behörde eine Qualifizierung über längere Zeit akzeptiert hat und sich die Verhältnisse nicht rechtserheblich verändert haben — es sei denn, die früheren Veranlagungen beruhten ausschliesslich auf unüberprüften Angaben der steuerpflichtigen Person ([BGer 9C_347/2025 vom 30. November 2026 E. 7.1.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html)). In diesem Sinne verneinte das Bundesgericht im Fall eines selbständig erwerbstätigen Belegarztes einen Vertrauensschutz der steuerpflichtigen Eheleute: Dass die Steuerbehörde die Selbstdeklaration der Belegarzt-Aktien als Privatvermögen für die Steuerperioden 2015 und 2016 ohne Überprüfung akzeptierte, vermochte die Behörde nicht zu binden, da Selbstdeklarationen nur eine beschränkte Bindungswirkung entfalten, die zweimalige Zuweisung kaum eine über längere Zeit akzeptierte Qualifizierung darstellt und die Steuerpflichtigen aufgrund der steueramtlichen Korrektur für das Steuerjahr 2014 (Zurechnung zum Geschäftsvermögen) für die Veranlagungen 2015 und 2016 nicht gutgläubig auf eine Behandlung als Privatvermögen vertrauen durften ([BGer 9C_347/2025 vom 30. November 2026 E. 7.2–7.3, 9](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html)).
+
 ---
 
 #### B. Verbot widersprüchlichen Verhaltens und Rechtsmissbrauchsverbot
@@ -172,6 +178,7 @@ revisions:
 | **Ruling bei Auslandsbetriebsstätte** (Steuerausscheidung Cayman Islands nach ESTV-Widerruf) | [BGE 141 I 161 E. 4.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-161_2015.html) | **Vertrauensschutz VERNEINT (ab 2006)** | Die Vertrauensgrundlage wurde durch die Mitteilung des kantonalen Steueramtes vom 9. Februar 2005 zerstört. Vertrauensschutz greift nur bis Ende der angemessenen Übergangsfrist (2005). |
 | **Verjährung von Retrozessionen** (Mandatarin verschweigt geheime Provisionen 10 Jahre lang) | [BGE 143 III 348 E. 5.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-348_2017.html) | **Rechtsmissbrauch VERNEINT** | Die Einrede der Verjährung ist nur missbräuchlich, wenn die Schuldnerin den Gläubiger aktiv von der Klageerhebung abhielt. Der blosse Ablauf der Frist begründet kein Rechtsmissbrauch. |
 | **Widerruf Aufenthaltsbewilligung** (Behörden tolerierten Sozialhilfebezug über Jahre) | [BGer 2C_389/2022 E. 6.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-389-2022_2022-09-23.html) | **Vertrauensschutz VERNEINT** | Blosse Untätigkeit oder vorübergehende Duldung begründet keine behördliche Vertrauensgrundlage; zudem fehlt es an einer irreversiblen nachteiligen Disposition. |
+| **Selbstdeklaration von Belegarzt-Aktien** (Steuerbehörde akzeptiert Privatvermögen unüberprüft für 2015 und 2016 trotz Korrektur 2014) | [BGer 9C_347/2025 E. 7.2–7.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html) | **Vertrauensschutz VERNEINT** | Veranlagungen anhand unüberprüfter Selbstdeklarationen entfalten nur beschränkte Bindungswirkung; eine zweimalige Zuweisung bildet kaum eine über längere Zeit akzeptierte Qualifizierung, und wegen der Korrektur 2014 fehlte der gute Glaube. |
 
 ---
 

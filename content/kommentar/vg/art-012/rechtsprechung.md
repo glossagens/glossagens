@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 12 VG"
 weight: 99
 date: 2026-11-19
-lastmod: 2026-11-19
+lastmod: 2026-12-21
 description: "Umfassende Rechtsprechungsübersicht zu Art. 12 VG: Bundesgerichtliche Leitentscheide (BGE) und Urteile der öffentlich-rechtlichen Abteilungen (BGer 2E_ / BVGE) zum Überprüfungsverbot rechtskräftiger Entscheide, zur Fiktion der Rechtmässigkeit, zur Schrankenwirkung bei Bundesgerichtsurteilen und zur Ausnahmekasuistik bei Justizunrecht."
 tags: ["Rechtsprechung", "VG", "Staatshaftung", "Überprüfungsverbot", "Rechtskraft", "Justizunrecht", "Bundesgericht"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_100/2026 vom 3. November 2026 unter II. Weitere Entscheide; Volltext und Zitierung auf entscheidsuche.ch geprüft."
   - date: 2026-11-19
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -14,7 +18,7 @@ revisions:
 
 # Rechtsprechung zu Art. 12 VG — Überprüfungsverbot formell rechtskräftiger Entscheide
 
-Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesgerichts und des Bundesverwaltungsgerichts zu [Art. 12 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_12). Gegliedert wird in grundlegende Leitentscheide der Amtlichen Sammlung (BGE) sowie Direktprozesse der II. öffentlich-rechtlichen Abteilung des Bundesgerichts ([Art. 120 Abs. 1 lit. c BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_120)) und Urteile des Bundesverwaltungsgerichts (BVGer).
+Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesgerichts und des Bundesverwaltungsgerichts zu [Art. 12 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_12). Gegliedert wird in grundlegende Leitentscheide der Amtlichen Sammlung (BGE) sowie weitere Urteile der II. öffentlich-rechtlichen Abteilung des Bundesgerichts (Direktprozesse nach [Art. 120 Abs. 1 lit. c BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_120) sowie Beschwerden in öffentlich-rechtlichen Angelegenheiten) und Urteile des Bundesverwaltungsgerichts (BVGer).
 
 ---
 
@@ -92,7 +96,17 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesge
 
 ## II. Weitere Entscheide (BGer und BVGer)
 
-### 8. [BGer 2E_3/2025 vom 18.09.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-4-2025_2025-07-02.html) — Staatshaftungsklage gegen den Bund wegen bundesgerichtlicher Rechtsanwendung / Bekräftigung des strikten Überprüfungsverbots
+### 8. [BGer 2C_100/2026 vom 03.11.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-100-2026_2026-11-03.html) — Rechtskräftiger Privatkläger-Ausschluss im Strafverfahren sperrt Staatshaftungsprüfung
+
+**Datum:** 3. November 2026 (publiziert am 21. Dezember 2026) | **Signatur:** [BGer 2C_100/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-100-2026_2026-11-03.html)
+
+- **Sachverhalt:** In einem Bundesstrafverfahren wegen ungetreuer Geschäftsführung (Art. 158 StGB) und Geldwäscherei (Art. 305bis StGB) erkannte die Bundesanwaltschaft die Konkursmasse einer GmbH 2014 zunächst als Privatklägerin an, schloss sie jedoch am 15. November 2017 mangels organisatorischen Zusammenhangs mit der beschuldigten Person wieder aus. Das Bundesstrafgericht bestätigte diesen Ausschluss rechtskräftig (Beschluss BB.2017.205 vom 27. Februar 2018). 2023 machten drei Gläubigergruppen der GmbH beim EFD Staatshaftungsansprüche wegen mutmasslicher Verfehlungen bei der Vermögensbeschlagnahme und dem Strafverfahrens-Ausschluss geltend (Streitwert vor Bundesverwaltungsgericht A-5526/2023 Fr. 600 Millionen; vor Bundesgericht auf Fr. 800 Millionen beziffert).
+- **Kernaussage:** Art. 12 VG konkretisiert den Grundsatz der Einmaligkeit des Rechtsschutzes (*le principe de la protection juridique unique*) und verwehrt es im Primärrechtsschutz unterlegenen Parteien, rechtskräftige Verfügungen und Entscheide im Sekundärrechtsschutz (Staatshaftungsverfahren) infrage zu stellen (E. 7.3). Indem das Bundesstrafgericht den Ausschluss als Privatklägerin beurteilte und bestätigte, kam den Beschwerdeführerinnen genügender Primärrechtsschutz zuteil, weshalb die Ausnahme wegen fehlenden Rechtsschutzes nicht greift und eine erneute Überprüfung im Verantwortlichkeitsverfahren ausgeschlossen ist (E. 7.3–7.5). Nach dem rechtskräftigen Ausschluss fehlte auch den weiteren Vorwürfen gegen die Bundesanwaltschaft bei der Beschlagnahme die Erheblichkeit (E. 7.8.3 f.).
+- **Praxisbedeutung:** Klärt, dass rechtskräftige Beschwerdeentscheide des Bundesstrafgerichts über die Parteistellung im Strafverfahren den vollen Primärrechtsschutz gewährleisten und eine nachfolgende Staatshaftungsklage wegen behaupteter Verfahrensverfehlungen sperren.
+
+---
+
+### 9. [BGer 2E_3/2025 vom 18.09.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-4-2025_2025-07-02.html) — Staatshaftungsklage gegen den Bund wegen bundesgerichtlicher Rechtsanwendung / Bekräftigung des strikten Überprüfungsverbots
 
 **Datum:** 18. September 2026 (publiziert am 19. November 2026) | **Signatur:** Urteil 2E_3/2025 (vgl. Vorbereitungsverfahren [2E_4/2025 vom 02.07.2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-4-2025_2025-07-02.html))
 
@@ -102,7 +116,7 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesge
 
 ---
 
-### 9. [BGer 2E_8/2024 vom 13.02.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-8-2024_2026-02-13.html) — Fristberechnung bei Feiertagen (Allerheiligen Aargau), Rechtsverweigerungsverbot und Haftungsausschluss für Richterwahlen
+### 10. [BGer 2E_8/2024 vom 13.02.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-8-2024_2026-02-13.html) — Fristberechnung bei Feiertagen (Allerheiligen Aargau), Rechtsverweigerungsverbot und Haftungsausschluss für Richterwahlen
 
 **Datum:** 13. Februar 2026 | **Signatur:** [BGer 2E_8/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-8-2024_2026-02-13.html)
 
@@ -112,7 +126,7 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesge
 
 ---
 
-### 10. [BGer 2E_4/2019 vom 28.10.2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-4-2019_2021-10-28.html) — Anonymisierungspraxis des Bundesgerichts und Reichweite der Schrankenwirkung von Art. 12 VG
+### 11. [BGer 2E_4/2019 vom 28.10.2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-4-2019_2021-10-28.html) — Anonymisierungspraxis des Bundesgerichts und Reichweite der Schrankenwirkung von Art. 12 VG
 
 **Datum:** 28. Oktober 2021 | **Signatur:** [BGer 2E_4/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-4-2019_2021-10-28.html)
 
@@ -122,7 +136,7 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesge
 
 ---
 
-### 11. [BGer 2E_1/2018 vom 25.10.2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-1-2018_2019-10-25.html) — Rechtskraft bundesgerichtlicher Nachsteuerurteile und Ausschluss der Justizhaftung
+### 12. [BGer 2E_1/2018 vom 25.10.2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-1-2018_2019-10-25.html) — Rechtskraft bundesgerichtlicher Nachsteuerurteile und Ausschluss der Justizhaftung
 
 **Datum:** 25. Oktober 2019 | **Signatur:** [BGer 2E_1/2018](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-1-2018_2019-10-25.html)
 
@@ -132,7 +146,7 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesge
 
 ---
 
-### 12. [BGer 2E_2/2013 vom 30.10.2014](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-2-2013_2014-10-30.html) — Formelle Rechtsverweigerung bei unterlassener Beistandsbestellung (Art. 41 BGG)
+### 13. [BGer 2E_2/2013 vom 30.10.2014](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-2-2013_2014-10-30.html) — Formelle Rechtsverweigerung bei unterlassener Beistandsbestellung (Art. 41 BGG)
 
 **Datum:** 30. Oktober 2014 | **Signatur:** [BGer 2E_2/2013](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-2-2013_2014-10-30.html)
 
@@ -142,7 +156,7 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesge
 
 ---
 
-### 13. [BGer 2A.246/2005 vom 27.04.2005](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2A-246-2005_2005-04-27.html) — Enteignungsverfahren SBB/EWZ und Schrankenwirkung gegenüber letztinstanzlichen Urteilen
+### 14. [BGer 2A.246/2005 vom 27.04.2005](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2A-246-2005_2005-04-27.html) — Enteignungsverfahren SBB/EWZ und Schrankenwirkung gegenüber letztinstanzlichen Urteilen
 
 **Datum:** 27. April 2005 | **Signatur:** [BGer 2A.246/2005](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2A-246-2005_2005-04-27.html)
 
@@ -152,7 +166,7 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesge
 
 ---
 
-### 14. [BVGer A-2764/2024 vom 18.12.2024](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-2764-2024_2024-12-18.pdf) — Bindungswirkung rechtskräftiger Gerichtsurteile und Ablehnung von Schadenersatzansprüchen
+### 15. [BVGer A-2764/2024 vom 18.12.2024](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-2764-2024_2024-12-18.pdf) — Bindungswirkung rechtskräftiger Gerichtsurteile und Ablehnung von Schadenersatzansprüchen
 
 **Datum:** 18. Dezember 2024 | **Signatur:** [BVGer A-2764/2024](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-2764-2024_2024-12-18.pdf)
 

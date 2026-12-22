@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 189 StGB"
 weight: 99
 date: 2026-07-04
-lastmod: 2026-11-06
+lastmod: 2026-12-21
 description: "Übersicht der Entscheide zu Art. 189 StGB – Sexuelle Nötigung"
 tags: ["Rechtsprechung", "StGB", "Sexuelle Nötigung", "Sexualstrafrecht", "psychischer Druck"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_429/2026 vom 4. November 2026: Psychischer Druck durch systematische Isolation und Instrumentalisierung eines emotionalen Abhängigkeitsverhältnisses (strukturelle Gewalt nach aArt. 189 f. StGB), Entkräftung des Einwands eines möglichen Kontaktabbruchs sowie approximative Anklageumschreibung bei volljährigen Opfern. Belege anhand des Volltextes auf entscheidsuche.ch geprüft."
   - date: 2026-11-06
     by: "Antigravity Agent"
     model: "Gemini 3.8 Flash"
@@ -165,6 +169,13 @@ revisions:
 - **Kernaussage**: Das Bundesgericht bekräftigt, dass die Doktrin der strukturellen Gewalt auch auf erwachsene Opfer anwendbar ist, wenn eine Herrschafts- und Abhängigkeitsbeziehung besteht, die eine Zwangslage schafft. Bei erkennbaren Schmerzens- und Abwehrzeichen des Opfers muss kein ausdrückliches verbales Verbot in jedem Moment erfolgen; das Ausnutzen der Zwangslage erfüllt Art. 189 StGB aF (E. 2.2–2.4).
 - **Link**: [BGer 6B_381/2026](https://mcp.opencaselaw.ch/entscheid/6B_381/2026)
 
+### BGer 6B_429/2026 vom 4. November 2026
+
+- **Thema**: Sexuelle Nötigung und Vergewaltigung (aArt. 189 f. StGB); psychischer Druck und strukturelle Gewalt durch systematische Isolation in einer Abhängigkeitsbeziehung; zumutbare Selbstschutzmöglichkeiten; Anklageprinzip bei volljährigen Opfern.
+- **Sachverhalt**: Der Beschwerdeführer isolierte seine 34 Jahre jüngere, zu Beginn der mehrjährigen Beziehung 16-jährige und später volljährige sowie berufstätige Partnerin vollständig von ihrem familiären und sozialen Umfeld (namentlich Mutter und Bruder), nutzte ihre sexuelle Unerfahrenheit, ihr geringes Selbstwertgefühl und ihre starken Verlustängste aus und setzte sie mittels Gesprächsverweigerung, Liebesentzug, Trennungsdrohungen und (sexueller) Bestrafung für angebliches Fehlverhalten derart unter Druck, dass sie in praktisch vollständige Selbstaufgabe, Willenlosigkeit und Unterwerfung geriet und wiederholt Analverkehr gegen ihren Willen duldete (sowie weitere Delikte beging).
+- **Kernaussage**: Das Bundesgericht weist die Beschwerde im Verfahren nach Art. 109 BGG ab (E. 8). Nach dem anwendbaren aArt. 189 f. StGB setzt der psychische Druck zwar eine Zwangslage von besonderer, mit Gewalt oder Bedrohung vergleichbarer Intensität voraus, wobei sich die Auslegung insbesondere an den zumutbaren Selbstschutzmöglichkeiten orientiert (E. 5.4.2). Indem der Täter vor dem Hintergrund des von ihm geschaffenen emotionalen Abhängigkeitsverhältnisses strukturelle Gewalt — namentlich durch Androhung von Trennung und Liebesentzug — instrumentalisierte, manövrierte er das Opfer in eine ausweglose Lage und beraubte es aller zumutbaren Selbstschutzmassnahmen; dem Einwand, die volljährige Geschädigte hätte den Kontakt abbrechen können, kommt vor dem Hintergrund ihrer praktisch vollständigen Selbstaufgabe, Willenlosigkeit und Unterwerfung keine Bedeutung zu (E. 5.4.3). Zudem genügt bei gehäuften Delikten unter struktureller Gewalt in einer mehrjährigen Beziehung eine approximative Angabe von Zeitraum und Häufigkeit (Art. 325 Abs. 1 lit. f StPO) auch bei volljährigen Opfern (E. 3.2.2–3.2.3).
+- **Link**: [BGer 6B_429/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html)
+
 ---
 
-*Letzte Aktualisierung: 6. November 2026*
+*Letzte Aktualisierung: 21. Dezember 2026*

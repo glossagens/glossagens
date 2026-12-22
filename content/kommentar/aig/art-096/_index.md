@@ -2,10 +2,14 @@
 title: "Art. 96 AIG — Ermessensausübung und Verwarnung"
 weight: 96
 date: 2026-10-27
-lastmod: 2026-10-27
+lastmod: 2026-12-21
 description: "Praxiskommentar zu Art. 96 AIG: Pflichtgemässe Ermessensausübung, Kriterien der Interessenabwägung (öffentliche Interessen, persönliche Verhältnisse, Integrationsgrad), Verhältnismässigkeitsprüfung aufenthaltsbeendender Massnahmen sowie die Verwarnung als gesetzliches milderes Mittel mit umfassender Rechtsprechungskasuistik."
 tags: ["AIG", "Migrationsrecht", "Ermessen", "Verhältnismässigkeit", "Verwarnung", "Interessenabwägung", "Praxiskommentar"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_663/2026 vom 25. November 2026 (E. 5.3: keine Ermessens- und Verhältnismässigkeitsprüfung nach Art. 96 AIG beim gesetzlichen Erlöschen der Niederlassungsbewilligung nach Art. 61 Abs. 2 AIG). Belegprüfung gegen den italienischen Volltext sowie Verifikation der entscheidsuche.ch-URL durchgeführt; kein Hugo-Build ausgeführt."
   - date: 2026-10-27
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -32,8 +36,8 @@ Mit der Revision des Ausländergesetzes im Bereich der Integration vom 16. Dezem
 
 In ständiger Rechtsprechung wendet das Bundesgericht bei ausländerrechtlichen Zwangsmassnahmen, Widerrufen, Nichtverlängerungen und Rückstufungen ein strikt **zweistufiges Prüfungsraster** an ([BGE 135 II 377 E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-135-II-377_2009.html#consideration_4.3); [BGE 139 I 145 E. 2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-145_2013.html#consideration_2.2)):
 
-1. **Erste Stufe (Rechtmässigkeit / Gesetzlicher Tatbestand)**: Es ist zu prüfen, ob ein gesetzlicher Widerrufs-, Erlöschens- oder Massnahmetatbestand objektiv erfüllt ist (z.B. eine längerfristige Freiheitsstrafe nach Art. 62 Abs. 1 lit. b AIG, qualifizierte Fürsorgeabhängigkeit nach Art. 63 Abs. 1 lit. c AIG oder Nichterfüllen der Integrationskriterien nach Art. 63 Abs. 2 AIG).
-2. **Zweite Stufe (Verhältnismässigkeit / Ermessensausübung nach Art. 96 AIG)**: Liegt ein gesetzlicher Grund vor, entscheidet die Behörde nicht automatisch auf Beendigung des Aufenthalts. Art. 96 AIG verlangt zwingend eine umfassende, einzelfallbezogene Interessenabwägung zwischen dem öffentlichen Fernhalteinteresse und den privaten Verbleibsinteressen.
+1. **Erste Stufe (Rechtmässigkeit / Gesetzlicher Tatbestand)**: Es ist zu prüfen, ob ein gesetzlicher Widerrufs- oder Massnahmetatbestand objektiv erfüllt ist (z.B. eine längerfristige Freiheitsstrafe nach Art. 62 Abs. 1 lit. b AIG, qualifizierte Fürsorgeabhängigkeit nach Art. 63 Abs. 1 lit. c AIG oder Nichterfüllen der Integrationskriterien nach Art. 63 Abs. 2 AIG).
+2. **Zweite Stufe (Verhältnismässigkeit / Ermessensausübung nach Art. 96 AIG)**: Liegt ein gesetzlicher Grund vor, entscheidet die Behörde nicht automatisch auf Beendigung des Aufenthalts. Art. 96 AIG verlangt zwingend eine umfassende, einzelfallbezogene Interessenabwägung zwischen dem öffentlichen Fernhalteinteresse und den privaten Verbleibsinteressen. Voraussetzung ist allerdings, dass die anwendbare Norm den Behörden überhaupt einen Ermessensspielraum einräumt; beim gesetzlichen Erlöschen der Niederlassungsbewilligung nach Art. 61 Abs. 2 AIG tritt die Rechtsfolge *ex lege* ein, weshalb keine Prüfung nach Art. 96 AIG stattfindet ([BGer 2C_663/2026 vom 25. November 2026, E. 5.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)).
 
 > «Liegt ein Widerrufsgrund vor, so ist zu prüfen, ob diese Massnahme bzw. die Nichtverlängerung der Bewilligung auch als verhältnismässig erscheint (vgl. Art. 96 AuG; BGE 135 II 377 E. 4.3 S. 381 mit Hinweisen).»  
 > — [BGE 139 I 145 E. 2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-145_2013.html#consideration_2.2)
@@ -64,7 +68,14 @@ Die Behörde begeht eine Rechtsverletzung, wenn sie:
 
 Die Ausübung des Ermessens deckt sich im Anwendungsbereich grundrechtlicher und konventionsrechtlicher Schutzbereiche (insb. [Art. 8 EMRK](https://www.fedlex.admin.ch/eli/cc/1974/2151_2151_2151/de#art_8) und [Art. 13 Abs. 1 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_13)) vollständig mit der verfassungs- und völkerrechtlichen Verhältnismässigkeitsprüfung ([BGer 2C_458/2019 vom 27. September 2019, E. 4.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-458-2019_2019-09-27.html); [BGer 2C_378/2022 vom 2. Mai 2023, E. 4.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-378-2022_2023-05-02.html)).
 
-> **Leitsatz.** Das Vorliegen eines gesetzlichen Widerrufsgrundes entbindet die Behörde nicht von der Ermessensausübung; eine schematische oder automatische Anordnung aufenthaltsbeendender Massnahmen stellt eine bundesrechtswidrige Ermessensunterschreitung dar.
+#### Abgrenzung zum gesetzlichen Erlöschen von Bewilligungen (Art. 61 Abs. 2 AIG)
+
+Kein Anwendungsbereich für Art. 96 AIG besteht dort, wo das Gesetz den Behörden keinen Ermessensspielraum belässt. Dies gilt namentlich für das gesetzliche Erlöschen der Niederlassungsbewilligung infolge eines mehr als sechsmonatigen Auslandaufenthalts ohne rechtzeitiges Aufrechterhaltungsgesuch nach [Art. 61 Abs. 2 AIG](https://www.fedlex.admin.ch/eli/cc/2007/758/de#art_61) ([BGer 2C_663/2026 vom 25. November 2026, E. 5.3.1 f.](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)):
+
+- **Eintritt *ex lege* statt behördlichem Ermessen**: Die Rechtsfolge nach Art. 61 Abs. 2 AIG knüpft an den blossen tatsächlichen Umstand einer mindestens sechsmonatigen Landesabwesenheit an; die Gründe für den Auslandaufenthalt bleiben – mit Ausnahme der Erfüllung von Militärdienstpflichten nach dem Freizügigkeitsabkommen – rechtlich unerheblich. Sind die gesetzlichen Voraussetzungen erfüllt, erlischt die Bewilligung *ex lege* und den Behörden verbleibt grundsätzlich kein Rest-Ermessen ([BGer 2C_663/2026 vom 25. November 2026, E. 4.1 und 5.3.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)).
+- **Unterschied zu den Widerrufstatbeständen (Art. 62 und 63 AIG)**: Obwohl das Erlöschen im Ergebnis zu einem ähnlichen Statusverlust führt wie ein Bewilligungswiderruf, lässt sich daraus keine Pflicht zur Verhältnismässigkeitsprüfung nach Art. 96 AIG oder Art. 8 Ziff. 2 EMRK ableiten. Im Gegensatz zu Art. 61 Abs. 2 AIG sind Art. 62 und Art. 63 AIG als Kann-Vorschriften ausgestaltet und räumen den Behörden einen Ermessensspielraum ein ([BGer 2C_663/2026 vom 25. November 2026, E. 5.3.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)). Selbst ein unfreiwilliger Auslandaufenthalt infolge ausländischer Strafverfolgungsmassnahmen (im beurteilten Fall Untersuchungshaft, Hausarrest und ein Ausreiseverbot in Italien während rund sieben Monaten) löst daher keine Verhältnismässigkeitsprüfung nach Art. 96 AIG aus ([BGer 2C_663/2026 vom 25. November 2026, Sachverhalt A.b, E. 4.2 und 5.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)).
+
+> **Leitsatz.** Das Vorliegen eines gesetzlichen Widerrufsgrundes entbindet die Behörde nicht von der Ermessensausübung; eine schematische oder automatische Anordnung aufenthaltsbeendender Massnahmen stellt eine bundesrechtswidrige Ermessensunterschreitung dar. Demgegenüber findet Art. 96 AIG beim gesetzlichen Erlöschen der Niederlassungsbewilligung nach Art. 61 Abs. 2 AIG keine Anwendung, da der Bewilligungsverlust *ex lege* eintritt und den Behörden grundsätzlich kein Ermessen verbleibt.
 
 ---
 

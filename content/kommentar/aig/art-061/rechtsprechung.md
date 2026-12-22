@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 61 AIG"
 weight: 99
 date: 2026-11-01
-lastmod: 2026-11-25
+lastmod: 2026-12-21
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und kantonaler Gerichtsentscheide zu Art. 61 AIG (Erlöschen von ausländerrechtlichen Bewilligungen mit Abmeldung, Kantonswechsel, Fristablauf, Landesverweisung und Auslandaufenthalt)."
 tags: ["Rechtsprechung", "AIG", "Erlöschen der Bewilligung", "Niederlassungsbewilligung", "Aufenthaltsbewilligung", "Auslandaufenthalt", "Aufrechterhaltung", "Landesverweisung"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 2C_663/2026 vom 25. November 2026 (Erlöschen der Niederlassungsbewilligung EU/EFTA nach Art. 61 Abs. 2 AIG bei Untersuchungshaft/Ausreiseverbot in Italien; FZA-Militärdienstausnahme; keine behördliche Warnpflicht nach Art. 5 Abs. 3/Art. 9 BV; keine Verhältnismässigkeitsprüfung nach Art. 96 AIG bzw. Art. 8 EMRK); Belege gegen den amtlichen Volltext und entscheidsuche.ch geprüft"
   - date: 2026-11-25
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -51,6 +55,11 @@ revisions:
 ---
 
 ### II. Weitere Bundesgerichts- und kantonale Entscheide
+
+* **Erlöschen der Niederlassungsbewilligung EU/EFTA wegen Untersuchungshaft und Ausreiseverbots im Ausland; FZA-Ausnahme nur bei Militärdienst; keine behördliche Warnpflicht und keine Verhältnismässigkeitsprüfung**  
+  [BGer 2C_663/2026 vom 25. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)  
+  *Sachverhalt:* Ein italienischer Staatsangehöriger, der seit 2010 in der Schweiz lebte und ab Januar 2016 eine Niederlassungsbewilligung EU/EFTA im Kanton Tessin besass, wurde am 21. November 2022 in Italien verhaftet und in Untersuchungshaft versetzt. Danach unterstand er bis am 26. Juni 2023 einem Hausarrest bzw. einer Aufenthaltspflicht mit Ausreiseverbot aus Italien, bevor er Ende Juni 2023 in das Tessin zurückkehren konnte. Die Tessiner Migrationsbehörde hatte bereits im Januar 2023 aus den Medien von der Verhaftung erfahren, forderte den Betroffenen aber erst am 31. Mai 2023 – nach Ablauf der sechsmonatigen Frist – zur Stellungnahme auf und stellte schliesslich das Erlöschen der Niederlassungsbewilligung EU/EFTA fest. Der Tessiner Staatsrat sowie das Tessiner Verwaltungsgericht wiesen die Beschwerden und ein Fristwiederherstellungsgesuch ab.  
+  *Kernaussage:* Das Bundesgericht wies die Beschwerde ab, soweit darauf einzutreten war ([BGer 2C_663/2026 E. 6](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)). Gestützt auf Art. 6 Abs. 5, Art. 12 Abs. 5 und Art. 24 Abs. 6 Anhang I FZA schützt das Freizügigkeitsabkommen bei über sechsmonatigen Auslandaufenthalten einzig den Aufenthalt zur Erfüllung militärischer Pflichten, nicht aber eine strafprozessuale Festhaltung im Heimatstaat ([BGer 2C_663/2026 E. 4.1–4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)). Trotz früher Kenntnis der Verhaftung traf die Migrationsbehörde nach Treu und Glauben (Art. 5 Abs. 3, Art. 9 BV) keine Pflicht, den Betroffenen auf das Risiko des Bewilligungserlöschens hinzuweisen ([BGer 2C_663/2026 E. 5.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)); eine Fristwiederherstellung scheiterte jedenfalls daran, dass auch dem beigezogenen Schweizer Anwalt kein unverschuldetes Hindernis nachgewiesen wurde ([BGer 2C_663/2026 E. 5.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)). Da das Erlöschen nach Art. 61 Abs. 2 AIG *ex lege* eintritt und den Behörden im Gegensatz zu den Kann-Vorschriften des Widerrufs (Art. 62 und 63 AIG) keinen Ermessensspielraum belässt, ist weder eine Verhältnismässigkeitsprüfung nach Art. 96 AIG noch nach Art. 8 Ziff. 2 EMRK vorzunehmen ([BGer 2C_663/2026 E. 5.3.1–5.3.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)). Ein Anspruch aus Art. 8 EMRK (Privatleben) bestünde nach bestätigtem Erlöschen nur bei qualifiziert dargelegter besonderer Integration ([BGer 2C_663/2026 E. 5.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)); dem Betroffenen bleibt es jedoch unbenommen, ein neues Aufenthaltsgesuch gestützt auf das FZA bei der kantonalen Migrationsbehörde zu stellen ([BGer 2C_663/2026 E. 5.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-663-2026_2026-11-25.html)).
 
 * **Verspätetes Verlängerungsgesuch nach Art. 61 Abs. 1 lit. c AIG; Pflicht zur Prüfung eines gesetzlichen Anspruchs auf Neuzulassung**  
   [BGer 2C_896/2020 vom 11. März 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-896-2020_2021-03-11.html)  

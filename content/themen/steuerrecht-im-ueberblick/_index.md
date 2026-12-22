@@ -1,7 +1,7 @@
 ---
 title: "Steuerrecht im Überblick: Steuerhoheiten, Steuerarten und Grundsätze"
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-21
 description: "Systematische Übersicht über das schweizerische Steuerrecht: Finanzverfassung und Steuerhoheiten von Bund, Kantonen und Gemeinden, verfassungsrechtliche Besteuerungsgrundsätze, Steuern und Kausalabgaben, direkte Steuern (DBG, StHG), Mehrwertsteuer, Verrechnungssteuer und Stempelabgaben, Doppelbesteuerungsverbot, Veranlagungsverfahren, Steuerumgehung und Steuerstrafrecht."
 tags: ["Steuerrecht", "Finanzverfassung", "DBG", "StHG", "Steuerharmonisierung", "Mehrwertsteuer", "Verrechnungssteuer", "Stempelabgaben", "Leistungsfähigkeitsprinzip", "Doppelbesteuerungsverbot", "Kausalabgaben", "Steuerumgehung", "Steuerhinterziehung"]
 typ: institution
@@ -19,6 +19,7 @@ normen:
   - { gesetz: dbg, art: art-003 }
   - { gesetz: dbg, art: art-009 }
   - { gesetz: dbg, art: art-016 }
+  - { gesetz: dbg, art: art-018 }
   - { gesetz: dbg, art: art-058 }
   - { gesetz: dbg, art: art-068 }
   - { gesetz: dbg, art: art-132 }
@@ -33,6 +34,10 @@ normen:
   - { gesetz: stg, art: art-001 }
 stichworte: ["Steuerrecht", "Finanzverfassung", "Steuerhoheit", "Steuerföderalismus", "Steuerwettbewerb", "Tarifautonomie", "Leistungsfähigkeitsprinzip", "Legalitätsprinzip im Abgaberecht", "Kausalabgabe", "Reinvermögenszugangstheorie", "Massgeblichkeitsprinzip", "Allphasensteuer", "Vorsteuerabzug", "Defraudantensteuer", "interkantonale Doppelbesteuerung", "Steuerumgehung", "Nachsteuer", "straflose Selbstanzeige"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Aktualisierung um BGer 9C_347/2025 vom 30.11.2026 (Abgrenzung Privat-/Geschäftsvermögen nach Art. 18 Abs. 2 DBG und Vertrauensschutz nach Art. 9 BV) sowie ZH VGr SB.2023.00104 vom 25.11.2026 i.V.m. BGE 152 II 116 (Kongruenzprinzip und wirtschaftliche Abbruchreife bei Art. 12 Abs. 1 StHG); Verweise auf die Kommentare zu Art. 12 StHG und Art. 9 BV ergänzt. Belege gegen Volltexte und entscheidsuche.ch (URLs/Anker) geprüft."
   - date: 2026-10-24
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -140,6 +145,8 @@ Direkte Steuern erfassen das Einkommen oder Vermögen unmittelbar bei der Person
 
 **Steuerfreier privater Kapitalgewinn.** Gewinne aus der Veräusserung von Privatvermögen – etwa beim Verkauf von Wertschriften – sind bei der direkten Bundessteuer und den Kantonssteuern steuerfrei (Art. 16 Abs. 3 DBG). Das ist eine bewusste Systemdurchbrechung: «Die Steuerfreiheit der Kapitalgewinne stellt eine Ausnahme vom Grundsatz der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit und von der daraus abgeleiteten Reinvermögenszugangstheorie dar» ([BGE 148 II 378](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-148-II-378_2022.html#consideration_3.3) E. 3.3). Private Gewinne auf **Grundstücken** erfassen die Kantone dagegen mit der Grundstückgewinnsteuer (unten [Grundstückgewinnsteuer](#grundstueckgewinnsteuer)). Wer gewerbsmässig mit Wertschriften oder Liegenschaften handelt, erzielt Einkommen aus selbständiger Erwerbstätigkeit ([Art. 8 StHG](/kommentar/sthg/art-008/)).
 
+**Abgrenzung von Privat- und Geschäftsvermögen.** Kapitalgewinne auf Geschäftsvermögen sind als Einkommen aus selbständiger Erwerbstätigkeit steuerbar (Art. 18 Abs. 2 DBG; Art. 8 Abs. 2 StHG). Ob ein Vermögenswert – auch ein sogenanntes *Alternativgut* wie eine Beteiligung an einer Kapitalgesellschaft – zum Geschäftsvermögen zählt, beurteilt sich nach den gesamten konkreten Umständen, «wobei die technisch-wirtschaftliche Funktion am stärksten zu gewichten ist» ([BGer 9C_347/2025 vom 30. November 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html) E. 4.2.1; Art. 18 Abs. 2 Satz 3 DBG). Bei Beteiligungen genügt ohne beherrschende Stellung eine «hinreichend enge Beziehung» zur selbständigen Tätigkeit (E. 4.2.2, 6.1): Musste ein selbständig erwerbender Belegarzt vertraglich Klinikaktien erwerben und hinterlegen, um die Klinikinfrastruktur nutzen zu können, gehört die gesamte Beteiligung zum Geschäftsvermögen – ungeachtet einer privaten Finanzierung oder Deklaration im privaten Wertschriftenverzeichnis (E. 6.2–6.3). Dass die Steuerbehörde die Selbstdeklaration als Privatvermögen in zwei Vorperioden ungeprüft übernahm, begründet keinen Vertrauensschutz nach [Art. 9 BV](/kommentar/bv/art-009/#a-vertrauensschutz-in-behördliche-auskünfte-und-zusicherungen), wenn zuvor bereits eine Zuweisung zum Geschäftsvermögen erfolgt war (E. 7.1.2–7.3, 9).
+
 **Vermögenssteuer.** Nur die Kantone besteuern das Reinvermögen natürlicher Personen (Art. 2 Abs. 1 lit. a StHG); der Bund hat keine Kompetenz dafür.
 
 ### Gewinn- und Kapitalsteuer juristischer Personen {#juristische-personen}
@@ -153,6 +160,8 @@ Der Bund erhebt einen proportionalen Satz von 8,5 Prozent des Reingewinns (Art. 
 Der Grundstückgewinnsteuer unterliegen Gewinne aus der Veräusserung von Grundstücken des Privatvermögens und land- oder forstwirtschaftlichen Grundstücken, soweit der Erlös die Anlagekosten übersteigt ([Art. 12 Abs. 1 StHG](/kommentar/sthg/art-012/)). Den Veräusserungen gleichgestellt sind wirtschaftliche Handänderungen und unter Umständen die Belastung mit Dienstbarkeiten (Art. 12 Abs. 2 StHG); aufgeschoben wird die Besteuerung namentlich bei Erbgang, Schenkung und Ersatzbeschaffung selbstgenutzten Wohneigentums (Art. 12 Abs. 3 StHG). Kurzfristig realisierte Gewinne sind stärker zu besteuern (Art. 12 Abs. 5 StHG).
 
 Die Kantone können die Grundstückgewinnsteuer auch auf Grundstücken des **Geschäftsvermögens** erheben, wenn sie diese Gewinne von der Einkommens- und Gewinnsteuer ausnehmen oder die Steuer darauf anrechnen (*monistisches* System, Art. 12 Abs. 4 StHG); andernfalls erfassen sie Geschäftsgewinne mit der ordentlichen Einkommens- oder Gewinnsteuer (*dualistisches* System). Die Handänderungssteuer ist davon zu unterscheiden: Sie ist eine kantonale Rechtsverkehrssteuer auf dem Eigentumsübergang selbst und nicht harmonisiert.
+
+Bei der Gewinnermittlung bindet das harmonisierungsrechtliche **Kongruenzprinzip** die Kantone ([Art. 12 Abs. 1 StHG](/kommentar/sthg/art-012/#a-steuerobjekt-und-berechnung-des-grundstückgewinns-abs-1)): «Demzufolge haben sich Erlös und Anlagewert in der Regel auf das umfänglich und inhaltlich gleiche Grundstück zu beziehen» ([BGE 152 II 116](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-116_2026.html#consideration_4.4.2) E. 4.4.2). Wurden Gebäude vor der Veräusserung abgebrochen oder gingen sie unter, dürfen ihre Anlagekosten von Bundesrechts wegen nicht abgezogen werden (E. 5.2). Besteht die Baute dagegen bei der Veräusserung fort und ist sie noch bestimmungsgemäss nutzbar, rechtfertigt eine blosse *wirtschaftliche Abbruchreife* – also ein höheres Renditepotenzial bei Abbruch und Neubau – nach der Praxisänderung des Zürcher Verwaltungsgerichts keine Kürzung der anrechenbaren Anlagekosten auf den reinen Landwert mehr ([ZH VGr SB.2023.00104 vom 25. November 2026](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-SB-2023-00104_2026-11-25.html), E. 2.6, noch nicht rechtskräftig); Korrekturen beschränken sich auf vorab entfernte oder technisch abbruchreife Bauten (E. 2.4, 2.6.2–2.6.5).
 
 ## Die indirekten Steuern des Bundes {#indirekte-steuern}
 
@@ -190,7 +199,7 @@ Die direkten Steuern werden im **gemischten Veranlagungsverfahren** festgesetzt:
 | Beschwerde | 30 Tage an eine von der Steuerbehörde unabhängige Rekurskommission (Art. 140 Abs. 1 DBG) | Kantone können eine weitere kantonale Instanz vorsehen (Art. 145 DBG) |
 | Bundesgericht | Beschwerde in öffentlich-rechtlichen Angelegenheiten (Art. 146 DBG) | auch die kantonale Verwaltung für die direkte Bundessteuer ist beschwerdeberechtigt |
 
-Das Recht, die direkte Bundessteuer zu veranlagen, verjährt fünf Jahre nach Ablauf der Steuerperiode, unterbrochen durch Amtshandlungen oder ausdrückliche Anerkennung, in jedem Fall aber nach 15 Jahren ([BGE 145 II 130](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-145-II-130_2019.html#consideration_2.1) E. 2.1; [Art. 47 StHG](/kommentar/sthg/art-047/)). Ergibt sich nachträglich aus neuen Tatsachen, dass eine Veranlagung zu Unrecht unterblieben oder unvollständig ist, wird die nicht erhobene Steuer samt Zins als **Nachsteuer** eingefordert (Art. 151 Abs. 1 DBG; [Art. 53 StHG](/kommentar/sthg/art-053/)). Hat die steuerpflichtige Person vollständig und genau deklariert und die Behörde die Bewertung anerkannt, ist eine Nachsteuer ausgeschlossen, selbst wenn die Bewertung ungenügend war (Art. 151 Abs. 2 DBG).
+Das Recht, die direkte Bundessteuer zu veranlagen, verjährt fünf Jahre nach Ablauf der Steuerperiode, unterbrochen durch Amtshandlungen oder ausdrückliche Anerkennung, in jedem Fall aber nach 15 Jahren ([BGE 145 II 130](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-145-II-130_2019.html#consideration_2.1) E. 2.1; [Art. 47 StHG](/kommentar/sthg/art-047/)). Frühere Veranlagungen entfalten als befristete Verwaltungsakte keine Rechtskraft für spätere Steuerperioden; eine Bindung der Behörde aus [Treu und Glauben](/kommentar/bv/art-009/#a-vertrauensschutz-in-behördliche-auskünfte-und-zusicherungen) setzt eine über längere Zeit akzeptierte Qualifizierung voraus und entfällt, wenn Vorveranlagungen bloss auf unüberprüften Selbstdeklarationen beruhten (BGer 9C_347/2025 E. 7.1.1–7.2). Ergibt sich nachträglich aus neuen Tatsachen, dass eine Veranlagung zu Unrecht unterblieben oder unvollständig ist, wird die nicht erhobene Steuer samt Zins als **Nachsteuer** eingefordert (Art. 151 Abs. 1 DBG; [Art. 53 StHG](/kommentar/sthg/art-053/)). Hat die steuerpflichtige Person vollständig und genau deklariert und die Behörde die Bewertung anerkannt, ist eine Nachsteuer ausgeschlossen, selbst wenn die Bewertung ungenügend war (Art. 151 Abs. 2 DBG).
 
 Die **Mehrwertsteuer**, die **Verrechnungssteuer** und die **Stempelabgaben** erhebt dagegen die ESTV selbst im Selbstveranlagungsverfahren; gegen Verfügungen der ESTV in Mehrwertsteuersachen ist innert 30 Tagen Einsprache bei der ESTV zu erheben (Art. 83 Abs. 1 und 2 MWSTG); der Einspracheentscheid ist beim Bundesverwaltungsgericht anfechtbar, gegen eine einlässlich begründete Verfügung auch direkt im Weg der Sprungbeschwerde (Art. 83 Abs. 4 MWSTG).
 
@@ -226,6 +235,8 @@ Neben den direkten Steuern sind die indirekten Bundessteuern fiskalisch bedeuten
 - **Steuer oder Kausalabgabe?** Bei kommunalen Abgaben zuerst die Rechtsnatur bestimmen: Für eine Steuer braucht es ein formelles Gesetz mit Steuerpflichtigen, Gegenstand und Bemessung; eine Gebühr ist am Kosten- und Äquivalenzprinzip zu messen (BGE 140 I 176 E. 5.2).
 - **Gestaltungen dokumentieren.** Steuerlich motivierte Strukturen halten einer Prüfung auf Steuerumgehung stand, wenn sich nichtsteuerliche Gründe belegen lassen (BGE 149 II 43 E. 3.6.3). Bei grösseren Vorhaben empfiehlt sich ein Steuerruling der zuständigen Behörde.
 - **Interkantonale Sachverhalte prüfen.** Bei Wohnsitzwechsel, Liegenschaften in mehreren Kantonen oder Betriebsstätten das Doppelbesteuerungsverbot im Auge behalten (Art. 127 Abs. 3 BV; BGE 148 I 65 E. 3.1).
+- **Geschäftsvermögen von Alternativgütern klären.** Steht eine Beteiligung wie Klinikaktien eines Belegarztes in einer vertraglich vorausgesetzten, engen Beziehung zur selbständigen Tätigkeit, zählt sie zum Geschäftsvermögen; eine private Deklaration schützt mangels Vertrauensgrundlage nicht vor einer Besteuerung des Veräusserungsgewinns (BGer 9C_347/2025 E. 6.2, 7.2–7.3).
+- **Anlagekosten bei überbauten Grundstücken wahren.** Ist eine Baute im Veräusserungszeitpunkt noch bestimmungsgemäss nutzbar, rechtfertigt eine blosse *wirtschaftliche Abbruchreife* keine Kürzung der Anlagekosten auf den Landwert; eine Ausscheidung trifft nur vorab entfernte oder technisch abbruchreife Bauten (BGE 152 II 116 E. 5.2; ZH VGr SB.2023.00104 E. 2.6, noch nicht rechtskräftig).
 
 ## Leitentscheide {#leitentscheide}
 
@@ -242,3 +253,6 @@ Neben den direkten Steuern sind die indirekten Bundessteuern fiskalisch bedeuten
 | [BGE 148 I 65](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-148-I-65_2022.html#consideration_3.1) E. 3.1 | Kapitalsteuer eines Vereins in mehreren Kantonen | Formel der interkantonalen Doppelbesteuerung |
 | [BGE 148 II 378](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-148-II-378_2022.html#consideration_3.1) E. 3.1, 3.3 | Entschädigung für eine Bauhöhenbeschränkung | Reinvermögenszugangstheorie, steuerfreier privater Kapitalgewinn |
 | [BGE 149 II 43](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-149-II-43_2023.html#consideration_3.6.3) E. 3.6.3 | Mittelflüsse innerhalb eines Gemeinwesens (MWST) | Voraussetzungen der Steuerumgehung |
+| [BGE 152 II 116](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-116_2026.html#consideration_4.4.2) E. 4.4.2, 5.2 | Ersatzneubau nach Gebäudeabbruch (St. Gallen) | Kongruenzprinzip bei Art. 12 Abs. 1 StHG; keine Anrechnung von Anlagekosten nicht mehr vorhandener Bauten |
+| [BGer 9C_347/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html) | Verkauf von Klinikaktien durch Belegarzt | Abgrenzung Privat-/Geschäftsvermögen (Art. 18 Abs. 2 DBG); kein Vertrauensschutz durch unüberprüfte Selbstdeklaration |
+| [ZH VGr SB.2023.00104](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-SB-2023-00104_2026-11-25.html) (noch nicht rechtskräftig) | Anlagekosten bei gewerblich überbautem Grundstück (Zürich) | Praxisänderung: blosse wirtschaftliche Abbruchreife rechtfertigt keine Kürzung der Anlagekosten auf den reinen Landwert |

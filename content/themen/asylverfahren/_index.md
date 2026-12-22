@@ -1,7 +1,7 @@
 ---
 title: "Asyl in der Schweiz: Voraussetzungen und Verfahren"
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-21
 description: "Wer in der Schweiz Asyl erhält und wie das Verfahren abläuft: Flüchtlingseigenschaft (Art. 3 AsylG), Glaubhaftmachung (Art. 7 AsylG), Asylausschlussgründe, Vorbereitungsphase, Dublin-, beschleunigtes und erweitertes Verfahren, Entscheide des SEM, Wegweisung und vorläufige Aufnahme, Beschwerde an das Bundesverwaltungsgericht."
 tags: ["Asylrecht", "Asylverfahren", "Flüchtlingseigenschaft", "Glaubhaftmachung", "Dublin-Verfahren", "beschleunigtes Verfahren", "erweitertes Verfahren", "vorläufige Aufnahme", "SEM", "Bundesverwaltungsgericht"]
 typ: verfahren
@@ -22,8 +22,12 @@ normen:
   - { gesetz: asylg, art: art-108 }
   - { gesetz: aig, art: art-083 }
   - { gesetz: bgg, art: art-083 }
-stichworte: ["Asylgesuch", "Flüchtlingsbegriff", "Verfolgungsmotiv", "begründete Furcht", "Schutztheorie", "innerstaatliche Schutzalternative", "Kollektivverfolgung", "Nachfluchtgründe", "Asylunwürdigkeit", "Bundesasylzentrum", "Vorbereitungsphase", "Dublin", "AMM-Verordnung", "Rechtsvertretung", "Nichteintretensentscheid", "Wegweisung", "vorläufige Aufnahme", "Mehrfachgesuch"]
+stichworte: ["Asylgesuch", "Flüchtlingsbegriff", "Verfolgungsmotiv", "begründete Furcht", "Schutztheorie", "innerstaatliche Schutzalternative", "Kollektivverfolgung", "Nachfluchtgründe", "Asylunwürdigkeit", "Bundesasylzentrum", "Vorbereitungsphase", "Dublin", "AMM-Verordnung", "Rechtsvertretung", "Nichteintretensentscheid", "Wegweisung", "vorläufige Aufnahme", "Mehrfachgesuch", "Vermögenswertabnahme"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Verdichtete Ergänzung um BVGer F-5785/2026 vom 2. November 2026 (Abgrenzung Verfügung nach Art. 5 VwVG vs. Realakt sowie fehlendes Feststellungsinteresse nach Art. 25 Abs. 2 VwVG beim Vollzug der Vermögenswertabnahme nach Art. 18 AsylV 2) inkl. Verweisen auf die Kommentierungen zu Art. 5 und Art. 25 VwVG. Prüfung: Vollständigen Originaltext anhand der lokalen Datei BVGer_F-5785_2026.txt (verifizierte PDF-URL auf entscheidsuche.ch) gelesen; sämtliche Aussagen und Erwägungsangaben gegen den Wortlaut abgeglichen. Kein Hugo-Build durchgeführt."
   - date: 2026-10-24
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -191,6 +195,10 @@ Die **Beschwerdefristen** (Art. 108 AsylG) betragen:
 
 Das Gericht entscheidet über Beschwerden gegen Ablehnungen innert 20 Tagen (beschleunigtes Verfahren) bzw. 30 Tagen (erweitertes Verfahren), über Nichteintretensentscheide innert fünf Arbeitstagen (Art. 109 Abs. 1–3 AsylG). Sein Entscheid ist endgültig (Art. 83 lit. d Ziff. 1 BGG).
 
+### Vollzugsmitteilungen und Vermögenswertabnahme {#vollzugsmitteilungen}
+
+Anfechtbar nach Art. 105 AsylG sind nur Verfügungen des SEM im Sinne von [Art. 5 VwVG](/kommentar/vwvg/art-005/#2-abgrenzung-zum-realakt), nicht aber blosse Vollzugshandlungen (Realakte). Verfügungen über die Abnahme sichergestellter Vermögenswerte sind zwar grundsätzlich anfechtbar; teilt das SEM nach Ablauf der nicht verlängerbaren siebenmonatigen Ausreisefrist gemäss Art. 18 Abs. 1 und 2 AsylV 2 jedoch lediglich per E-Mail mit, dass die sichergestellten Vermögenswerte infolge Nichtausreise unwiderruflich eingezogen sind, liegt darin nur deklaratorischer Vollzug der rechtskräftigen Ausgangsverfügung und keine selbstständig anfechtbare Verfügung ([BVGer F-5785/2026 vom 2. November 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_F-5785-2026_2026-11-02.pdf) E. 1.2, 1.3.2–1.3.4 und 1.3.7). Auch aus Kulanz gewährte Fristerstreckungen des SEM oder Auskünfte der kantonalen Rückkehrberatung schaffen keine neuen Bedingungen und begründen weder eine Vollstreckungsverfügung noch ein schutzwürdiges Interesse an einer Feststellungsverfügung nach [Art. 25 Abs. 2 VwVG](/kommentar/vwvg/art-025/#2-schutzwürdiges-feststellungsinteresse-abs-2), weshalb eine Rechtsverweigerungsbeschwerde (Art. 46a VwVG) mangels Beschwerdelegitimation zum Nichteintreten führt (E. 1.3.4–1.4; vgl. auch die Abgrenzung zur [Vollstreckungsverfügung](/kommentar/vwvg/art-005/#1-vollstreckungsverfügungen-art-41-abs-1-lit-a-und-b-vwvg) und den [materiellen Verfügungsbegriff bei behördlichen E-Mails](/kommentar/vwvg/art-005/#1-das-primat-des-inhalts-über-die-form-substanz-vor-etikette)).
+
 ### Mehrfachgesuche {#mehrfachgesuche}
 
 Wer innert fünf Jahren nach rechtskräftigem Abschluss erneut um Asyl nachsucht, muss das Gesuch schriftlich und begründet einreichen; eine Vorbereitungsphase findet nicht statt, und die Nichteintretensgründe von Art. 31a Abs. 1–3 AsylG gelten (Art. 111c Abs. 1 AsylG). Unbegründete oder wiederholt gleich begründete Mehrfachgesuche werden formlos abgeschrieben (Art. 111c Abs. 2 AsylG).
@@ -209,11 +217,13 @@ Vor dem Bundesverwaltungsgericht gelten die Kostenregeln des VwVG. Wer von den V
 - **Erreichbar bleiben.** Wer dem Zentrum des Bundes mehr als fünf Tage fernbleibt, verliert das Verfahren durch Abschreibung; ein neues Gesuch ist erst nach drei Jahren möglich (Art. 8 Abs. 3bis AsylG).
 - **Asyl und Vollzug getrennt prüfen.** Auch wer die Flüchtlingseigenschaft nicht glaubhaft machen kann, ist nicht ohne Weiteres auszuschaffen: Unzulässigkeit und Unzumutbarkeit des Vollzugs (Art. 83 Abs. 3 und 4 AIG) sind eigenständige Rügen, für die das Gericht mit voller Kognition entscheidet (BVGE 2014/26).
 - **Dublin-Fälle seit Juni 2026 neu lesen.** Für Gesuche, die unter die Verordnung (EU) 2024/1351 fallen, sind die Zuständigkeits- und Rügeordnung (Art. 107a Abs. 5 AsylG) an der neuen Verordnung zu prüfen, nicht mehr an der Dublin-III-Verordnung.
+- **Vermögenswertabnahme bereits mit der Ausgangsverfügung anfechten.** Wer mit der Rückerstattung oder Einziehung sichergestellter Vermögenswerte nach Art. 18 AsylV 2 nicht einverstanden ist, muss die Ausgangsverfügung des SEM fristgerecht anfechten; spätere Vollzugs-E-Mails nach Ablauf der nicht verlängerbaren Siebenmonatsfrist und aus Kulanz gewährte Fristerstreckungen eröffnen keinen neuen Rechtsweg (BVGer F-5785/2026).
 
 ## Leitentscheide {#leitentscheide}
 
 | Entscheid | Gegenstand | Bedeutung |
 |---|---|---|
+| [BVGer F-5785/2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_F-5785-2026_2026-11-02.pdf) | Vollzug der Vermögenswertabnahme (Art. 18 AsylV 2) | E-Mail-Mitteilung über den unwiderruflichen Einzug nach Ablauf der Siebenmonatsfrist ist blosser Realakt; Kulanzfristen begründen keinen Anspruch auf eine neue oder Feststellungsverfügung |
 | [BVGE 2025 VI/1](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2025-VI-1_2025-06-12.pdf) | Rechtsvertretung im erweiterten Verfahren | Unentgeltliche Begleitung auch bei der erstmaligen Anhörung im Kanton (echte Lücke in Art. 102l Abs. 1 AsylG) |
 | [BVGE 2020 VI/5](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2020-VI-5_2020-06-09.pdf) | Triage beschleunigt/erweitert | Kein Anspruch auf eine Verfahrensart, aber Rückweisung, wenn die kurze Frist eine wirksame Beschwerde verunmöglicht |
 | [BVGE 2018 VI/5](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2018-VI-5_2018-09-25.pdf) | Asylunwürdigkeit (Art. 53 lit. b AsylG) | Vermutung der Gefährdung der Staatssicherheit bei Nähe zu radikaler Organisation; Widerlegung durch Distanzierung |

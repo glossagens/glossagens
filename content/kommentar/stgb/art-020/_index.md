@@ -2,10 +2,14 @@
 title: "Art. 20 StGB — Zweifelhafte Schuldfähigkeit"
 weight: 20
 date: 2026-06-13
-lastmod: "2026-08-31"
+lastmod: 2026-12-21
 description: "Kommentar zu Art. 20 StGB — Zweifelhafte Schuldfähigkeit: Begutachtungspflicht bei ernsthaften Zweifeln an der Schuldfähigkeit, Kriterien für den ernsthaften Anlass, Qualifikation des Sachverständigen und Bindungswirkung des Gutachtens."
 tags: ["StGB", "Schuldfähigkeit", "Begutachtung", "Gutachten", "psychiatrisches Gutachten", "verminderte Schuldfähigkeit", "Allgemeiner Teil"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_660/2026 vom 8. Dezember 2026 (Negativabgrenzung bei Anpassungsstörung, Schlafmangel, heftigem Affekt und erhaltenem Realitätsbezug; Begutachtungsschwelle) eingearbeitet; Belege gegen Volltext (6B_660_2026.txt) geprüft, Entscheidsuche-Link verifiziert"
   - date: 2026-08-31
     by: "Claude Code"
     model: "glm-5.1"
@@ -51,7 +55,7 @@ revisions:
 - Der Art der Tat selbst, die auf eine psychische Störung schliessen lässt
 - Einem Widerspruch zwischen Tat und Täterpersönlichkeit oder völlig unüblichem Verhalten
 
-**6** Zeigt das Verhalten des Täters vor, während und nach der Tat, dass ein Realitätsbezug erhalten war, dass er sich an wechselnde Erfordernisse der Situation anpassen, auf eine Gelegenheit zur Tat warten oder diese gar herbeiführen konnte, so hat eine schwere Beeinträchtigung nicht vorgelegen ([BGE 133 IV 145 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html); [BGer 6B_1029/2019 E. 1.3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1029-2019_2020-02-10.html)).
+**6** Zeigt das Verhalten des Täters vor, während und nach der Tat, dass ein Realitätsbezug erhalten war, dass er sich an wechselnde Erfordernisse der Situation anpassen, auf eine Gelegenheit zur Tat warten oder diese gar herbeiführen konnte, so hat eine schwere Beeinträchtigung nicht vorgelegen ([BGE 133 IV 145 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html); [BGer 6B_1029/2019 E. 1.3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1029-2019_2020-02-10.html); [BGer 6B_660/2026 vom 8. Dezember 2026 E. 1.3.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-660-2026_2026-12-08.html#consideration_1.3.2)).
 
 **7** Der Betroffene muss, zumal der Begriff des normalen Menschen nicht eng zu fassen ist, in hohem Masse in den Bereich des Abnormen fallen. Seine Geistesverfassung muss nach Art und Grad stark vom Durchschnitt nicht bloss der Rechts-, sondern auch der Verbrechensgenossen abweichen ([BGE 116 IV 273 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-116-IV-273_1990-11-06.html); [BGE 133 IV 145 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html)).
 
@@ -61,11 +65,15 @@ revisions:
 
 **9** *Sachverhalt BGer 6B_1029/2019 — Pathologische Spielsucht und gewerbsmässiger Betrug:* A. bot über verschiedene Internet-Verkaufsplattformen Reka-Checks, Goldvreneli und Goldbarren betrügerisch zum Kauf an, verwendete die Einnahmen (Fr. 118'232.30 von 41 Geschädigten) für Glücksspiel und Schuldenbegleichung. Er berief sich auf pathologische Spielsucht und verlangte ein psychiatrisches Gutachten. Das BGer hielt fest: Zwar war die Glücksspieltätigkeit in gewissem Mass von einem Suchtverhalten geprägt und deliktsmotivierend. Das plan- und regelmässige Vorgehen — Verschleierung der Identität, Zerstreuung von Kundenzweifeln, situationelles Abwarten und Anpassen — zeigte jedoch, dass die Einsichts- und Steuerungsfähigkeit nicht wesentlich eingeschränkt waren. Pathologische Spielsucht allein begründet ohne konkrete Anhaltspunkte für eine schwerwiegende Beeinträchtigung keine Begutachtungspflicht (E. 1.3–1.4).
 
+**9a** *Sachverhalt BGer 6B_660/2026 — Anpassungsstörung, Schlafmangel und heftiger Affekt bei Messerangriff:* A. verletzte am 12. Februar 2024 zwei Mitarbeiterinnen eines Landheims gezielt mit einem Messer im Gesicht (unter Schonung des Halses) und bedrohte einen Mitarbeiter mit dem Messer. Das Obergericht des Kantons Zürich verurteilte ihn wegen mehrfacher schwerer Körperverletzung und Drohung zu sechs Jahren Freiheitsstrafe (nebst zehnjähriger Landesverweisung) und wies seinen Antrag auf Einholung eines forensisch-psychiatrischen Gutachtens ab. Das BGer bestätigte die Abweisung und die Negativabgrenzung aus [BGE 133 IV 145 E. 3.3 und 3.5–3.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html): Eine diagnostizierte Anpassungsstörung (ICD-10: F43.2), ein bloss geäusserter und ausdrücklich offengelassener Verdacht auf eine posttraumatische Belastungsstörung (ICD-10: F43.1), unterdurchschnittliche Intelligenz, vorangehende Lebensführungsprobleme (Schlaf-Wach-Umkehr, sozialer Rückzug, exzessiver Mediengebrauch), Schlafmangel als normalpsychologische Befindlichkeit sowie ein bei einer aus Wut verübten Gewalttat typischer heftiger Affekt begründen keinen ernsthaften Anlass zu Zweifeln an der Schuldfähigkeit, wenn das kontrollierte, dosierte und situativ angepasste Tatverhalten einen erhaltenen Realitätsbezug sowie eine erhaltene Einsichts- und Steuerungsfähigkeit belegt. Auch eine Tat aus nichtigem Anlass und in für Aussenstehende nicht nachvollziehbarem Ausmass, eine blosse motivationale Erklärungslücke des Täters oder selbst eine nachträgliche Erinnerungslücke stellt ohne konkrete objektive Anzeichen einer geistigen Abnormität keinen Grund für eine Begutachtung dar. Verneint das Sachgericht anhand des Tatverhaltens Anhaltspunkte für eine tatzeitaktuelle schuldfähigkeitsrelevante Beeinträchtigung, masst es sich nicht an, Fachfragen selbst zu beantworten, und vermengt die Begutachtungsschwelle nach Art. 20 StGB nicht unzulässig mit dem Begutachtungsergebnis ([BGer 6B_660/2026 vom 8. Dezember 2026 E. 1.4.2–1.4.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-660-2026_2026-12-08.html#consideration_1.4.2)).
+
 **10** Keine ernsthaften Zweifel begründen in der Regel:
-- Posttraumatische Belastungs- und Anpassungsstörungen, die nur selten mit Straftaten einhergehen ([BGE 133 IV 145 E. 3.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html))
-- Die blosse Diagnose solcher Störungen ohne konkrete Anhaltspunkte für eine Aufhebung der Einsichtsfähigkeit ([BGE 133 IV 145 E. 3.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html))
+- Posttraumatische Belastungs- und Anpassungsstörungen, die nur selten mit Straftaten einhergehen ([BGE 133 IV 145 E. 3.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html); bestätigt für eine diagnostizierte Anpassungsstörung ICD-10: F43.2 und einen bloss offengelassenen PTBS-Verdacht in [BGer 6B_660/2026 vom 8. Dezember 2026 E. 1.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-660-2026_2026-12-08.html#consideration_1.4.2))
+- Die blosse Diagnose solcher Störungen ohne konkrete Anhaltspunkte für eine Aufhebung der Einsichtsfähigkeit ([BGE 133 IV 145 E. 3.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html); [BGer 6B_660/2026 vom 8. Dezember 2026 E. 1.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-660-2026_2026-12-08.html#consideration_1.4.2))
 - Der Umstand, dass dem Täter eine volle Invalidenrente zugesprochen wurde ([BGE 133 IV 145 E. 3.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-145_2007.html))
 - Pathologische Spielsucht bei planvollem und situationell angepasstem Vorgehen ([BGer 6B_1029/2019 E. 1.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1029-2019_2020-02-10.html))
+- Schlafmangel (Übermüdung und Reizbarkeit als normalpsychologische Befindlichkeiten), problematische Lebensführung sowie ein bei aus Wut verübten Gewalttaten typischer heftiger Affekt bei kontrolliertem, situativ angepasstem Tatverhalten ([BGer 6B_660/2026 vom 8. Dezember 2026 E. 1.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-660-2026_2026-12-08.html#consideration_1.4.2))
+- Eine schwer verständliche Tat aus nichtigem Anlass, eine blosse motivationale Erklärungslücke des Täters oder eine nachträgliche Erinnerungslücke ohne konkrete objektive Anhaltspunkte für eine geistige Abnormität ([BGer 6B_660/2026 vom 8. Dezember 2026 E. 1.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-660-2026_2026-12-08.html#consideration_1.4.2))
 
 ---
 

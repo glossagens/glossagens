@@ -2,10 +2,14 @@
 title: "Art. 9 StPO — Anklagegrundsatz"
 weight: 9
 date: 2026-07-10
-lastmod: 2026-12-05
+lastmod: 2026-12-21
 description: "Praxiskommentar zu Art. 9 StPO (Anklagegrundsatz / Akkusationsprinzip): Umgrenzungs- und Informationsfunktion, Bestimmtheitsgebot bei Mittäterschaft und Dauerdelikten, Umschreibung des subjektiven Tatbestands, Bindung des Gerichts (Immutabilitätsprinzip), Unzulässigkeit von Sachverhaltserweiterungen im Berufungsverfahren, Strafbefehle und kantonale Praxisfragen."
 tags: ["StPO", "Anklagegrundsatz", "Akkusationsprinzip", "Bestimmtheitsgebot", "Umgrenzungsfunktion", "Informationsfunktion", "Immutabilitätsprinzip", "Mittäterschaft", "Strafbefehl", "Kasuistik"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_429/2026 vom 04.11.2026 (Abweisung nach Art. 109 BGG) in Abschnitt C (Bestimmtheitsgebot bei gehäuften/regelmässigen Delikten) und Abschnitt J (Praxishinweise) eingearbeitet: approximative Tatzeitraum- und Häufigkeitsangaben auch bei volljährigen Opfern in von struktureller Gewalt geprägten Abhängigkeitsbeziehungen zulässig (E. 3.2.2–3.2.3). Volltext lokal sowie URL via entscheidsuche geprüft; übriger Text nicht erneut geprüft."
   - date: 2026-12-05
     by: "Claude Code (Commentary Editor)"
     model: "claude-opus-5-5"
@@ -144,6 +148,14 @@ Das Bundesgericht verwarf die Rüge der Verletzung von Art. 9 StPO:
 
 ([BGer 6B_1003/2020 E. 1.2.1 und 1.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1003-2020_2021-04-21.html)).
 
+**Anwendungsfall (Anklagegrundsatz gewahrt — approximative Zeit- und Häufigkeitsangaben bei struktureller Gewalt gegenüber Erwachsenen):**  
+In [BGer 6B_429/2026 vom 4. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html) (Abweisung nach Art. 109 BGG, E. 8) waren dem Beschwerdeführer unter anderem gehäuft und regelmässig begangene sexuelle Nötigungen zum Nachteil seiner 34 Jahre jüngeren, im Tatzeitraum volljährigen und berufstätigen Partnerin vorgeworfen worden. Die Anklageschrift grenzte den Tatzeitraum auf «ca. Oktober 2013 bis ca. April 2018» ein, gab als Häufigkeit «mehrfach, ca. einmal pro Woche, begangen in U.________ und anderswo» an und konkretisierte die Tathandlungen (erzwungener Analverkehr mittels Ins-Schlafzimmer-Zerrens und Aufs-Bett-Drückens sowie durch psychischen Druck mittels Drohung mit Trennung, Liebesentzug und Bestrafung für angebliches Fehlverhalten). Der Beschwerdeführer wandte ein, die zu sexuellen Handlungen mit Kindern entwickelten Lockerungen des Bestimmtheitsgebots liessen sich nicht auf ein erwachsenes, berufstätiges Opfer übertragen.  
+Das Bundesgericht stellte klar, dass die Lockerung nach Art. 9 Abs. 1 und Art. 325 Abs. 1 lit. f StPO nicht auf minderjährige Opfer beschränkt ist:
+
+> «Aus dieser Rechtsprechung lässt sich nicht ableiten, dass die Angabe eines Zeitraums im hiervor erwähnten Sinn lediglich zulässig wäre, um der finanziellen und sozialen Abhängigkeit minderjähriger Kinder bzw. deren unvollständigen kognitiven Entwicklung Rechnung zu tragen. Massgebend ist vielmehr, ob in der konkreten Konstellation vernünftigerweise nicht erwartet werden kann, dass die betroffene Person in der Lage ist, die einzelnen Vorfälle zu individualisieren respektive eine minutiöse Aufarbeitung des Vorgefallenen schwierig für sie ist (vgl. Urteile 6B_379/2013 vom 4. Juli 2013 E. 1.2; 6B_100/2014 vom 18. Dezember 2014 E. 2.3.1). Dies ist in der vorliegenden Konstellation - der Beschwerdeführer und die 34 Jahre jüngere Beschwerdegegnerin 3 führten eine mehrjährige Beziehung, während der es gemäss Anklage unter Ausübung struktureller Gewalt regelmässig zu sexuellen Nötigungen kam - ohne Weiteres auch der Beschwerdegegnerin 3 zuzubilligen.»
+
+([BGer 6B_429/2026 E. 3.2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html); vgl. E. 3.2.2). Da die Anklageschrift die einzelnen Tatmodalitäten präzise umschrieb, blieben die Verteidigungsrechte gewahrt.
+
 **Anwendungsfall (Anklagegrundsatz gewahrt — Auslandtaten und Chauffeurkontrollen):**  
 In [BGE 143 IV 63](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-63_2017.html) wurde ein deutscher Reisebus-Chauffeur im Kanton Nidwalden kontrolliert. Anhand des digitalen Fahrtenschreibers warf ihm die Staatsanwaltschaft vor, die tägliche Höchstlenkzeit um 2 Stunden 56 Minuten überschritten und Lenkpausen unterschritten zu haben. Die Anklage nannte Datum, Uhrzeiten und Minutendauern, enthielt jedoch keine genauen Ortsangaben zu den in Polen und Deutschland durchgeführten Fahrten.  
 Das Bundesgericht schützte die Anklage: Da die Chauffeurverordnung (ARV 1 / AETR) auch Auslandtaten erfasst und die zeitlichen Parameter exakt feststanden, wusste der Chauffeur genau, was ihm angelastet wurde; das Fehlen ausländischer Ortsangaben beeinträchtigte seine Verteidigungsrechte nicht ([E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-63_2017.html#consideration_2.3)).
@@ -166,6 +178,7 @@ Das Bundesgericht hiess die Beschwerde der Staatsanwaltschaft gut und hob den Sc
 |---|---|---|---|
 | **Aktenverweise** | Verweis auf Befragungsprotokolle, Notizen oder Aktenordner | **Unzulässig**: Die Vorwürfe müssen in der Anklageschrift selbst formuliert sein | [BGer 6B_1073/2014](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1073-2014_2015-05-07.html) |
 | **Dauerdelikte / Beziehungstaten** | Sexuelle Handlungen über Jahre im Nahbereich | **Zulässig**: Approximative Zeitspannen genügen, wenn das Opfer keine Kalendertage nennen kann | [BGer 6B_1003/2020](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1003-2020_2021-04-21.html) |
+| **Beziehungsdelikte gegenüber Erwachsenen** | Regelmässige sexuelle Nötigungen über mehrere Jahre unter Ausübung struktureller Gewalt (Tatzeitraum und ca. wöchentliche Häufigkeit) | **Zulässig**: Lockerung gilt auch für volljährige Opfer in Abhängigkeitsbeziehungen, sofern Tathandlungen konkret umschrieben sind | [BGer 6B_429/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html) |
 | **Auslandtaten bei Kontrollverordnungen** | ARV 1 / AETR-Verstösse bei Chauffeurfahrten | **Zulässig**: Exakte Zeit- und Minutendauern genügen; genaue ausländische Streckenorte entbehrlich | [BGE 143 IV 63](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-63_2017.html) |
 | **Rechtsbegriffe / Subsumtion** | «Öffentlich zugänglicher Ort» beim Waffentragen | **Zulässig**: Benennung des realen Orts (Stallvorplatz) reicht; Subsumtion ist Sache des Gerichts | [BGE 141 IV 132](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-132_2015.html) |
 | **Vermögensschaden bei Einpersonen-AG** | Barbezug von Fr. 352'332 vom Firmenkonto bei Art. 158 StGB | **Zulässig**: Umschreibung der Barabhebungen genügt; Antastung des Reinvermögens ist Sache der Subsumtion | [BGer 6B_962/2024](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=14.09.2026_6B_962/2024) |
@@ -349,6 +362,7 @@ Das Obergericht des Kantons Thurgau klärte in [RBOG 2023 Nr. 40](https://entsch
 3. **Lebenssachverhalt auch im Strafbefehl vollständig darstellen.** Auch bei einfachen Übertretungen muss der Strafbefehl Ort, Zeit, Beteiligte und Hergang so präzise schildern, dass er bei Einsprache als vollwertige Anklageschrift standhält ([BGE 140 IV 188 E. 1.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-188_2014.html#consideration_1.5)).
 4. **Keine voreilige Festlegung auf zu tiefe Reinheitsgrade oder Mengen.** Werden in Betäubungsmittelanklagen konkrete Zahlenwerte genannt, bindet dies das Gericht nach oben. Bei unsicherer Beweislage sind Schätzbandbreiten oder ausdrückliche Mindestmengen anzuklagen ([BGer 7B_760/2023 E. 2.4.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-760-2023_2026-02-04.html)).
 5. **Alternative Tatmodalitäten bei Beweisnotstand vorsorglich formulieren.** Steht nicht fest, welcher von mehreren möglichen Abläufen vorlag, sind die Sachverhaltshypothesen in der Anklageschrift ausdrücklich als Eventual- oder Alternativvorwürfe zu formulieren.
+6. **Approximative Zeit- und Häufigkeitsangaben bei mehrjährigen Beziehungsdelikten präzise abstützen.** Bei gehäuften und regelmässigen Sexualdelikten in mehrjährigen Beziehungen — auch gegenüber volljährigen Opfern unter struktureller Gewalt — genügt ein eingegrenzter Zeitraum mit approximativer Häufigkeit, wenn die konkreten Ausführungsmodalitäten und Druckmittel bestimmt geschildert werden ([BGer 6B_429/2026 E. 3.2.2–3.2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html)).
 
 **Für die Verfahrensleitung und das Gericht:**
 

@@ -1,7 +1,7 @@
 ---
 title: "Betreibung, Rechtsvorschlag und Betreibungsregister"
 date: 2026-10-26
-lastmod: 2026-10-26
+lastmod: 2026-12-21
 description: "Praxisorientierte und juristisch fundierte Erklärung des schweizerischen Betreibungsverfahrens: Ablauf vom Betreibungsbegehren zum Zahlungsbefehl, Erhebung und Wirkung des Rechtsvorschlags, Beseitigung durch Rechtsöffnung oder Anerkennungsklage, Abwehrklagen des Schuldners (Aberkennung, Art. 85 und 85a SchKG) sowie Registereintrag, Einsichtsrecht und Nichtbekanntgabe nach Art. 8a SchKG."
 tags: ["SchKG", "Betreibung", "Zahlungsbefehl", "Rechtsvorschlag", "Rechtsöffnung", "Schuldanerkennung", "Aberkennungsklage", "Anerkennungsklage", "Betreibungsregister", "Nichtbekanntgabe", "Existenzminimum"]
 typ: verfahren
@@ -22,6 +22,10 @@ normen:
   - { gesetz: schkg, art: art-088 }
 stichworte: ["Schuldbetreibung", "Zahlungsbefehl", "Rechtsvorschlag", "Rechtsöffnung", "definitive Rechtsöffnung", "provisorische Rechtsöffnung", "Schuldanerkennung", "Anerkennungsklage", "Aberkennungsklage", "Feststellungsklage", "Betreibungsregister", "Nichtbekanntgabe", "Einsichtsrecht"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Abschnitt zu Art. 85a SchKG (#feststellungsklage), Praxishinweise (#tipps-fuer-schuldner) und Leitentscheide-Tabelle verdichtet um BGer 5A_349/2026 vom 2. Dezember 2026 E. 3.3 (Kognitionsgrenze des Zivilrichters bei öffentlich-rechtlichen Forderungen / rechtskräftigen Verwaltungsverfügungen) ergänzt sowie Verweis auf den Kommentar zu Art. 85a SchKG (#vii-grenzkasuistik) gesetzt. Volltext (5A_349_2026.txt) und document_url via entscheidsuche.ch geprüft."
   - date: 2026-10-26
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -163,6 +167,8 @@ Mit [Art. 85a SchKG](/kommentar/schkg/art-085a/) hat der Gesetzgeber eine umfass
 
 Erscheint dem Gericht die Klage bei summarischer Prüfung als sehr wahrscheinlich begründet, stellt es die Betreibung bereits vorläufig ein (Art. 85a Abs. 2 SchKG). Wird die Klage im Endurteil gutgeheissen, hebt das Gericht die Betreibung formell auf. Der Nachteil für den Schuldner liegt im Kostenrisiko des Zivilprozesses (Gerichtskostenvorschuss und Parteientschädigungsrisiko).
 
+**Schranken bei öffentlich-rechtlichen Forderungen**: Die Klage nach Art. 85a SchKG steht zwar auch bei öffentlich-rechtlichen Forderungen auf Grundlage von Verwaltungsverfügungen (wie Steuerveranlagungen) offen; die Kognition des Zivilrichters beschränkt sich dabei jedoch strikt auf die betreibungsrechtlichen Folgen nach Art. 85a Abs. 2 und 3 SchKG (vorläufige Einstellung sowie Aufhebung oder Einstellung der Betreibung). Den materiellen Bestand der Forderung oder eine nachträgliche Verjährung prüft ausschliesslich die zuständige Verwaltungsbehörde; rechtskräftige Verfügungen können nur mit den ordentlichen oder ausserordentlichen Verwaltungsrechtsmitteln angefochten werden, und das Zivilgericht darf — unter Vorbehalt von Ausnahmen oder Bedingungen aus dem Titel selbst — lediglich echte neue Tatsachen (*echte Noven*, wie nachträgliche Tilgung oder einen neuen Rechtsmittelentscheid) berücksichtigen ([BGer 5A_349/2026 vom 2. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html) E. 3.3; vertieft unter [Art. 85a SchKG (Grenzkasuistik)](/kommentar/schkg/art-085a/#vii-grenzkasuistik)).
+
 ### 4. SchKG-Beschwerde und Nichtigkeit bei Rechtsmissbrauch (Art. 17 und 22 SchKG) {#rechtsmissbrauch-nichtigkeit}
 
 Dient eine Betreibung einzig und allein dazu, eine Person zu schikanieren, deren Kreditwürdigkeit gezielt zu schädigen oder sie zur Unterzeichnung unberechtigter Vergleiche zu erpressen (sogenannte Schikane- oder Rachebetreibung), kann die Betreibung nichtig sein.
@@ -223,6 +229,7 @@ Das Gesetz kennt vier Wege, um die Nichtbekanntgabe vor Ablauf der 5 Jahre zu be
 3. **Niemals zahlen ohne Rückzugszusicherung**: Ist die Forderung eigentlich berechtigt und wollen Sie zahlen, um einen sauberen Betreibungsauszug zu behalten, verlangen Sie vom Gläubiger vor oder Zug-um-Zug mit der Zahlung eine schriftliche Bestätigung, dass er die Betreibung beim Betreibungsamt bedingungslos zurückzieht. Wer zahlt, ohne den Rückzug zu erwirken, bleibt für fünf Jahre mit dem Eintrag im Betreibungsregister belastet ([BGE 147 III 486](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-486_2021.html#consideration_3.5.3) E. 3.5.3).
 4. **Kalendereintrag nach 3 Monaten**: Wurden Sie ungerechtfertigt betrieben und haben Rechtsvorschlag erhoben, notieren Sie sich den Stichtag exakt drei Monate nach Zustellung des Zahlungsbefehls. Reichen Sie an diesem Tag sofort das Gesuch um Nichtbekanntgabe nach Art. 8a Abs. 3 lit. d SchKG beim Betreibungsamt ein.
 5. **Bei provisorischer Rechtsöffnung schnell handeln**: Erteilt das Gericht dem Gläubiger die provisorische Rechtsöffnung, läuft eine strenge Frist von nur 20 Tagen für die Aberkennungsklage (Art. 83 Abs. 2 SchKG). In diesem Fall ist unverzüglich rechtlicher Beistand beizuziehen.
+6. **Verwaltungsrechtsmittel bei Steuer- und Abgabeforderungen nicht versäumen**: Die negative Feststellungsklage nach Art. 85a SchKG ist kein Ersatz für versäumte Einsprachen oder Beschwerden im Verwaltungsverfahren. Gegen eine rechtskräftige Steuerveranlagung prüft der Zivilrichter im Art. 85a-Verfahren weder die materielle Richtigkeit noch eine nachträgliche Verjährung; solche Einwände sind direkt bei der zuständigen Verwaltungsbehörde vorzubringen ([BGer 5A_349/2026 vom 2. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html) E. 3.3).
 
 ### Für Gläubiger {#tipps-fuer-glaeubiger}
 
@@ -245,6 +252,7 @@ Das Gesetz kennt vier Wege, um die Nichtbekanntgabe vor Ablauf der 5 Jahre zu be
 | [BGE 147 III 544](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-544_2021.html#consideration_3.1) E. 3.1 | Zweck des Betreibungsregisters und Schutz vor Registereinträgen | Das Betreibungsregister dient dem Kreditschutz Dritter; das Gesetz gewährt dem Schuldner Schutz vor ungerechtfertigten Einträgen durch die Nichtbekanntgabe nach Art. 8a Abs. 3 lit. d SchKG. |
 | [BGE 147 III 486](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-486_2021.html#consideration_3.5.3) E. 3.5.3 | Keine Nichtbekanntgabe bei nachträglicher Begleichung | Wer eine Forderung nach Zustellung des Zahlungsbefehls bezahlt, anerkennt die Schuld und kann die Nichtbekanntgabe nicht gestützt auf Art. 8a Abs. 3 lit. d SchKG verlangen; erforderlich ist ein Rückzug des Gläubigers. |
 | [BGE 125 III 334](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-334_1999-08-18.html#consideration_3.) E. 3 | Voraussetzungen der Nichtbekanntgabe nach Art. 8a Abs. 3 lit. a SchKG | Eine Nichtbekanntgabe wegen gerichtlicher Aufhebung setzt voraus, dass sich aus dem Urteil zweifelsfrei ergibt, dass die Betreibung unberechtigt war; blosse Klagerückzüge genügen nicht. |
+| [BGer 5A_349/2026 vom 2.12.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-349-2026_2026-12-02.html) E. 3.3 | Art. 85a SchKG bei öffentlich-rechtlichen Forderungen | Bei rechtskräftigen Verwaltungsverfügungen (Steuerveranlagung) entscheidet das Zivilgericht nur über die betreibungsrechtlichen Folgen nach Art. 85a Abs. 2 und 3 SchKG; Bestand der Forderung und nachträgliche Verjährung prüft allein die Verwaltungsbehörde (kein Ersatz für versäumte Verwaltungsrechtsmittel). |
 
 ## Literatur {#literatur}
 

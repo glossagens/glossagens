@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 StGB"
 weight: 99
 date: 2026-09-11
-lastmod: 2026-10-17
+lastmod: 2026-12-21
 description: "Übersicht der Entscheide zur Begründungspflicht der Strafzumessung (Art. 50 StGB) — BGE, Bundesgerichtsentscheide und kantonale Praxis inkl. Kurzfassungen der tragenden Erwägungen."
 tags: ["Rechtsprechung", "Strafzumessung", "Begründungspflicht", "Art. 50 StGB"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_655/2026 v. 11.11.2026: Zulässiger Verzicht auf bezifferte Asperation bei Bindung an das Verschlechterungsverbot (Art. 391 Abs. 2 StPO) sowie Begründungspflicht im Berufungsverfahren (Art. 50 StGB, Art. 112 Abs. 1 lit. b BGG, Art. 408 StPO). Volltext lokal sowie via entscheidsuche.ch (search_by_case_number) geprüft."
   - date: 2026-10-17
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -76,6 +80,15 @@ Grundlage der Kommentierung: Entscheide des Bundesgerichts (publiziert und nicht
 ---
 
 ## Bundesgerichtsentscheide (nicht publiziert)
+
+### BGer, 6B_655/2026 v. 11.11.2026, E. 2.2.4–2.2.6, 2.8.2 und 2.9
+- **Thema**: Verzicht auf bezifferte Asperation unter dem Verschlechterungsverbot (Art. 391 Abs. 2 StPO); Begründungspflicht der Berufungsinstanz (Art. 50 StGB, Art. 112 Abs. 1 lit. b BGG)
+- **Kernaussage**: Abweisung der Beschwerde, soweit darauf eingetreten wird (I. strafrechtliche Abteilung, 3er-Besetzung). Das Obergericht des Kantons Aargau bestätigte auf Berufung der Beschuldigten die erstinstanzlich wegen gewerbs- und bandenmässigen Diebstahls, mehrfacher Sachbeschädigung und mehrfachen Hausfriedensbruchs ausgesprochene Freiheitsstrafe von 5 Jahren und 5 Monaten. Dabei erhöhte es bei unverändertem Sachverhalt die Einsatzstrafe für den qualifizierten Diebstahl von 4 Jahren und 6 Monaten auf 6 Jahre (mittelschweres bis schweres Verschulden), liess aber die Asperationserhöhungen für die Nebendelikte und die hypothetische Gesamtstrafe wegen des Verschlechterungsverbots (Art. 391 Abs. 2 StPO) unbeziffert. Das Bundesgericht bestätigte, dass dies weder Art. 50 StGB noch Art. 112 Abs. 1 lit. b BGG verletzt:
+  1. *Abweichung von der ersten Instanz (Art. 408 StPO)*: Die Berufungsinstanz fällt ein neues Urteil nach eigenem Ermessen und muss eine Abweichung von der erstinstanzlichen Verschuldensbewertung oder Strafzumessung auch bei unverändertem Sachverhalt nicht gesondert rechtfertigen (E. 2.2.5 und 2.8.2).
+  2. *Verzicht auf bezifferte Asperation unter Art. 391 Abs. 2 StPO*: Ist die Berufungsinstanz an das Verschlechterungsverbot gebunden, darf sie auf die konkrete Bezifferung der weiteren asperationsweise vorzunehmenden Straferhöhungen verzichten, wenn bereits die nachvollziehbar begründete Einsatzstrafe auch nach Berücksichtigung allfälliger Strafmilderungs- und -minderungsgründe die erstinstanzliche Gesamtstrafe übersteigt — vorausgesetzt, die Strafzumessung bleibt bis zu diesem Punkt nachvollziehbar und überprüfbar (E. 2.2.6 und 2.8.2; Abgrenzung zu BGer 6B_91/2022 E. 3.4.3).
+  3. *Rechtsschutzinteresse (Art. 81 Abs. 1 lit. b BGG)*: Übersteigt bereits die bundesrechtskonform bemessene Einsatzstrafe die ausgesprochene Gesamtstrafe, fehlt es an einem rechtlich geschützten Interesse an Rügen gegen die straferhöhende Gewichtung der unbeziffert gebliebenen Nebendelikte (E. 2.9).
+- **Einschlägig für**: Abs. D (Gesamtstrafe/Asperation), F (Berufungs-/Beschwerdeverfahren)
+- [Entscheid auf entscheidsuche.ch](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-655-2026_2026-11-11.html)
 
 ### BGer, 6B_710/2025 v. 5.10.2026, E. 5.6–5.9
 - **Thema**: Verletzung der Begründungspflicht bei Gesamtstrafen (Art. 49 Abs. 1 StGB) und beim Vollzugsaufschub (Art. 42/43 StGB); spezialpräventive Begründung der Strafartenwahl (Art. 41 StGB)
@@ -205,4 +218,4 @@ Grundlage der Kommentierung: Entscheide des Bundesgerichts (publiziert und nicht
 
 ---
 
-*Letzte Aktualisierung: 2026-10-17. Alle Zitate maschinell geprüft: BGE/BGer via entscheidsuche.ch; die dort noch nicht indexierten Entscheide 6B_814/2025 und 6B_710/2025 via swiss-caselaw/opencaselaw (Volltext), verlinkt über die opencaselaw-Rückfallebene. Gesetzestext: Fedlex SR 311.0 (Konsolidierung 1. Oktober 2026).*
+*Letzte Aktualisierung: 2026-12-21. Alle Zitate maschinell geprüft: BGE/BGer via entscheidsuche.ch (inkl. 6B_655/2026, Volltext zudem lokal verifiziert); die zum jeweiligen Zeitpunkt noch nicht indexierten Entscheide 6B_814/2025 und 6B_710/2025 via swiss-caselaw/opencaselaw (Volltext), verlinkt über die opencaselaw-Rückfallebene. Gesetzestext: Fedlex SR 311.0 (Konsolidierung 1. Oktober 2026).*

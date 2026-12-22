@@ -2,10 +2,14 @@
 title: "Art. 190 StGB — Vergewaltigung"
 weight: 190
 date: 2026-07-04
-lastmod: 2026-11-02
+lastmod: 2026-12-21
 description: "Praxiskommentar zu Art. 190 StGB: Vergewaltigung nach dem revidierten Sexualstrafrecht (seit 1. Juli 2024) — Grundtatbestand des Widerspruchsprinzips («Nein heisst Nein») und Schockzustand (Abs. 1), Nötigungsqualifikation (Abs. 2) und schwere Qualifikation (Abs. 3) mit umfassender Sachverhaltskasuistik, Beweiswürdigung bei Aussage gegen Aussage und rollenspezifischen Praxishinweisen."
 tags: ["StGB", "Vergewaltigung", "Sexualstrafrecht", "Widerspruchsprinzip", "Nein heisst Nein", "Schockzustand", "Freezing", "Nötigung", "Beweiswürdigung", "Aussage gegen Aussage", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_429/2026 vom 4. November 2026 (Abweisung nach Art. 109 BGG; psychischer Druck bzw. Instrumentalisierung struktureller Gewalt durch systematische Isolation in einer Abhängigkeitsbeziehung unter aArt. 189 f. StGB, Bestätigung von BGE 131 IV 167); Volltext über entscheidsuche.ch (CH_BGer_006_6B-429-2026_2026-11-04) und lokalen Urteilstext geprüft, Belege gegen den Erwägungswortlaut beurteilt."
   - date: 2026-11-02
     by: "Antigravity"
     model: "Gemini 3.8 Flash"
@@ -185,6 +189,8 @@ Als Nötigungsmittel erfasst Abs. 2 das Unter-psychischen-Druck-Setzen. Damit we
 
 Der psychische Zwang muss eine Intensität erreichen, die der Anwendung physischer Gewalt oder schwerer Drohung gleichwertig ist. Das blosse Ausnützen eines bestehenden Machtgefälles, einer wirtschaftlichen Notlage (Art. 193 StGB) oder einer arbeitsrechtlichen Unterordnung erfüllt Art. 190 Abs. 2 StGB nicht: Der Täter muss die Zwangssituation aktiv herbeiführen.
 
+Allerdings kann eine Situation für das Opfer bereits aufgrund der sozialen und körperlichen Dominanz des Täters aussichtslos sein, ohne dass diese Dominanz notwendigerweise mit der Furcht vor körperlicher Gewalt verknüpft sein muss ([BGer 6B_429/2026 E. 5.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html#consideration_5.4.2)). Massgeblich ist, ob vom Opfer unter den gegebenen Umständen und in Anbetracht seiner persönlichen Verhältnisse verständlicherweise kein Widerstand erwartet werden kann bzw. ihm ein solcher nicht zuzumuten ist, wobei sich die Auslegung insbesondere an der Frage der zumutbaren Selbstschutzmöglichkeiten orientiert ([BGE 131 IV 167 E. 3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-167_2005.html); [BGer 6B_429/2026 E. 5.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html#consideration_5.4.2)). Baut der Täter gezielt ein emotionales Abhängigkeitsverhältnis auf und beraubt er das Opfer durch systematische Isolation sowie fortgesetzte Drohungen mit Trennung und Liebesentzug aller zumutbaren Selbstschutzmassnahmen («Instrumentalisierung struktureller Gewalt»), ist das Nötigungsmittel des psychischen Drucks erfüllt ([BGer 6B_429/2026 E. 5.4.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html#consideration_5.4.3)).
+
 #### 2. Zweiseitige Kasuistik: Angewandt vs. Verworfen
 
 > **Anwendungsfall I: Fortlaufendes Drangsalieren in der Ehe (BGE 126 IV 124)**  
@@ -195,18 +201,22 @@ Der psychische Zwang muss eine Intensität erreichen, die der Anwendung physisch
 > Nach Eröffnung der Scheidungsabsicht kam es in der Küche zu einem heftigen Streit zwischen den Ehegatten. Der Mann hielt der Frau den Mund zu, bis sie vor Panik hyperventilierte. Danach trug er sie ins Schlafzimmer, legte sie aufs Bett, zog sie aus und forderte aggressiv, sie habe ihm eine letzte Chance auf das gewünschte dritte Kind zu geben und solle endlich «ja» sagen. Die Frau fügte sich aus Angst vor einer erneuten Gewaltexplosion in das Unvermeidliche und sagte: «De mach haut», bat ihn aber, ein Kondom zu nutzen.  
 > **Beurteilung:** Das Bundesgericht verwarf die Schutzbehauptung, die Frau habe eingewilligt. Die verbale Äusserung «de mach haut» war keine Zustimmung, sondern der erzwungene Verzicht auf Widerstand in einer durch Einschüchterung geschaffenen Zwangslage. Der psychische Druck erreichte Nötigungsqualität ([BGer 6B_278/2011 E. 3.3.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-278-2011_2011-06-16.html)).
 
+> **Anwendungsfall III: Systematische Isolation und Instrumentalisierung struktureller Gewalt in einer Abhängigkeitsbeziehung (BGer 6B_429/2026)**  
+> Der Beschuldigte führte über mehrere Jahre (ca. Oktober 2013 bis ca. April 2018) eine Beziehung mit der 34 Jahre jüngeren, anfangs 16-jährigen und später volljährigen, berufstätigen Geschädigten. Er isolierte sie vollständig von ihrem sozialen Umfeld (namentlich Mutter und Bruder), baute ein extremes emotionales Abhängigkeitsverhältnis auf und nutzte ihr geringes Selbstwertgefühl sowie starke Verlustängste gezielt aus. Durch das sich wiederholende Verhaltensmuster aus Drohung mit Gesprächsverweigerung, Trennung, Liebesentzug und (sexueller) Bestrafung für angebliches Fehlverhalten trieb er sie in einen Zustand vollständiger Selbstaufgabe, Willenlosigkeit und Unterwerfung und beging so über Jahre hinweg wiederholt Vergewaltigungen und sexuelle Nötigungen (u.a. Analverkehr gegen ihren Willen). Im Verfahren wandte er ein, es fehle an einem tauglichen Nötigungsmittel und der erwachsenen, berufstätigen Frau habe mit dem Kontaktabbruch eine zumutbare Selbstschutzmöglichkeit offengestanden.  
+> **Beurteilung:** Das Bundesgericht wies die Beschwerde im Verfahren nach Art. 109 BGG ab und bestätigte den Schuldspruch wegen mehrfacher Vergewaltigung und mehrfacher sexueller Nötigung nach aArt. 189 f. StGB ([BGer 6B_429/2026 E. 5.4.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html#consideration_5.4.3) und [E. 8](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html#consideration_8)). In Bestätigung von [BGE 131 IV 167 E. 3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-167_2005.html) betonte es, dass sich die Auslegung insbesondere an den zumutbaren Selbstschutzmöglichkeiten des Opfers orientiert ([BGer 6B_429/2026 E. 5.4.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html#consideration_5.4.2)). Indem der Beschuldigte die Geschädigte vor dem Hintergrund des geschaffenen emotionalen Abhängigkeitsverhältnisses mittels Androhung von Trennung und Liebesentzug — und damit durch «Instrumentalisierung struktureller Gewalt» — in eine ausweglose Situation manövrierte, beraubte er sie aller zumutbaren Selbstschutzmassnahmen; angesichts der praktisch vollständigen Selbstaufgabe, Willenlosigkeit und Unterwerfung kam auch einem allfälligen Kontaktabbruch keine Bedeutung als Selbstschutzmöglichkeit zu ([BGer 6B_429/2026 E. 5.4.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html#consideration_5.4.3)).
+
 > **Verwerfungsfall: Strukturelle Autorität des Lehrers ohne Zwang (BGE 131 IV 107)**  
 > Ein Reallehrer verleitete über mehrere Jahre Schülerinnen zu sexuellen Handlungen. Er nutzte dabei sein Ansehen als väterlicher Mentor und Partner der Mutter einer Geschädigten aus. Er wandte weder Gewalt noch konkrete Drohungen an, noch drohte er mit schulischen Sanktionen.  
 > **Beurteilung:** Das Bundesgericht verneinte die Nötigungsqualifikation. Das blosse Ausnützen eines Autoritäts- oder Abhängigkeitsverhältnisses genügt für Art. 190 Abs. 2 / Art. 189 StGB nicht. Erforderlich ist ein aktiver Nötigungsdruck; das Ausnutzen einer bestehenden Unterordnung fällt unter Schutzvorschriften wie Art. 187 oder Art. 188 StGB ([BGE 131 IV 107 E. 2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-107_2005.html)).
 
-| Kriterium | [BGE 126 IV 124](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-126-IV-124_2000-06-05.html) — **Nötigung bejaht** | [BGE 131 IV 107](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-107_2005.html) — **Nötigung verneint** |
-|---|---|---|
-| Täterrolle / Beziehung | Ehemann im gemeinsamen Haushalt | Reallehrer / väterlicher Freund |
-| Tathandlung | Andauerndes Schikanieren, Schreien, Psychoterror | Ausnutzen von Respekt, Vertrauen und mentorhafter Nähe |
-| Opferreaktion | Resignation in auswegloser häuslicher Zwangslage | Beeinflussung ohne Furcht vor Repressalien |
-| Rechtliche Würdigung | Aktive Zwangslage geschaffen; Abs. 2 erfüllt | Blosse Ausnützung struktureller Macht; Abs. 2 nicht erfüllt |
+| Kriterium | [BGE 126 IV 124](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-126-IV-124_2000-06-05.html) — **Nötigung bejaht** | [BGer 6B_429/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html) — **Nötigung bejaht** | [BGE 131 IV 107](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-131-IV-107_2005.html) — **Nötigung verneint** |
+|---|---|---|---|
+| Täterrolle / Beziehung | Ehemann im gemeinsamen Haushalt | 34 Jahre älterer Beziehungspartner | Reallehrer / väterlicher Freund |
+| Tathandlung | Andauerndes Schikanieren, Schreien, Psychoterror | Systematische Isolation vom Umfeld, Aufbau extremer emotionaler Abhängigkeit, Drohung mit Trennung und Liebesentzug («Instrumentalisierung struktureller Gewalt») | Ausnutzen von Respekt, Vertrauen und mentorhafter Nähe |
+| Opferreaktion | Resignation in auswegloser häuslicher Zwangslage | Praktisch vollständige Selbstaufgabe, Willenlosigkeit und Unterwerfung; Kontaktabbruch unzumutbar | Beeinflussung ohne Furcht vor Repressalien |
+| Rechtliche Würdigung | Aktive Zwangslage geschaffen; Abs. 2 erfüllt | Abhängigkeit geschaffen und strukturelle Gewalt instrumentalisiert; aArt. 189 f. StGB erfüllt | Blosse Ausnützung struktureller Macht; Abs. 2 nicht erfüllt |
 
-> **Leitsatz.** Psychischer Druck nach Art. 190 Abs. 2 StGB setzt voraus, dass der Täter durch andauernde Schikanen oder akute Einschüchterung eine ausweglose Zwangssituation schafft; das blosse Ausnützen eines bestehenden Autoritäts- oder Abhängigkeitsverhältnisses ohne zusätzlichen Zwang genügt nicht.
+> **Leitsatz.** Psychischer Druck nach Art. 190 Abs. 2 StGB setzt voraus, dass der Täter durch andauernde Schikanen, akute Einschüchterung oder den gezielten Aufbau einer emotionalen Abhängigkeit mit systematischer Isolation («Instrumentalisierung struktureller Gewalt») eine ausweglose Zwangssituation schafft, die dem Opfer zumutbare Selbstschutzmöglichkeiten nimmt; das blosse Ausnützen eines bestehenden Autoritäts- oder Abhängigkeitsverhältnisses ohne zusätzlichen Zwang genügt nicht.
 
 ---
 
@@ -336,7 +346,7 @@ Das Kantonsgericht St. Gallen und das Bundesgericht haben in [BGer 6B_643/2021](
 
 1. **Differenzierte Befragungstechnik bei Vier-Augen-Konstellationen**: Die Einvernahmen müssen trichterförmig und offen geführt werden, um Realkennzeichen (Detailreichtum, Schilderung von Komplikationen, eigene Gedanken) ungefiltert zu erfassen. Suggestivfragen zerstören den Beweiswert eines späteren Aussagegutachtens.
 2. **Abnahme aller Entstehungsbeweise (Art. 6 StPO)**: Bei Anzeigeverzögerung sind Erstansprechpartner (Ärzte, Therapeuten, Erstkonsultationsanwälte) zwingend zu ermitteln und zu befragen; deren Unterlassung führt zur Aufhebung des Urteils durch das Bundesgericht ([BGE 147 IV 409 E. 5.3.1 f.](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-147-IV-409_2021.html)).
-3. **Sorgfältige Qualifikationsabgrenzung in der Anklageschrift**: In der Anklageschrift ist präzise zu differenzieren, ob Abs. 1 (blosses Hinwegsetzen über den Willen / Schockzustand) oder Abs. 2 (Gewaltanwendung, Bedrohung, Zwangslage) angeklagt wird, da Abs. 2 eine Mindeststrafe von einem Jahr Freiheitsstrafe nach sich zieht.
+3. **Sorgfältige Qualifikationsabgrenzung und Zeitraumumschreibung in der Anklageschrift**: In der Anklageschrift ist präzise zu differenzieren, ob Abs. 1 (blosses Hinwegsetzen über den Willen / Schockzustand) oder Abs. 2 (Gewaltanwendung, Bedrohung, Zwangslage) angeklagt wird, da Abs. 2 eine Mindeststrafe von einem Jahr Freiheitsstrafe nach sich zieht. Bei gehäuften und regelmässigen Sexualdelikten über eine mehrjährige Abhängigkeitsbeziehung unter Ausübung struktureller Gewalt genügt nach dem Anklagegrundsatz (Art. 325 Abs. 1 lit. f StPO) eine approximative zeitliche und quantitative Umschreibung der Übergriffe auch dann, wenn das Opfer im Tatzeitraum volljährig und berufstätig war, sofern ihm eine Individualisierung einzelner Vorfälle vernünftigerweise nicht zuzumuten ist ([BGer 6B_429/2026 E. 3.2.2 f.](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-429-2026_2026-11-04.html#consideration_3.2.2)).
 
 **Für das Sachgericht und die Verfahrensleitung:**
 

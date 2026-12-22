@@ -1,7 +1,7 @@
 ---
 title: "Das System der Militärdienstpflicht in der Schweiz: Verfassungsprinzip, Ersatzdienste und Wehrpflichtersatz"
 date: 2026-11-06
-lastmod: 2026-11-06
+lastmod: 2026-12-21
 description: "Das schweizerische System der Militärdienstpflicht nach Art. 59 BV: Milizprinzip, Zivildienst mit Tatbeweis, Wehrpflichtersatzabgabe, Gleichheitskonflikt nach Art. 8 BV und Vereinbarkeit mit der EMRK (Urteile Glor und Brun)."
 tags: ["Militärdienstpflicht", "Wehrpflicht", "Zivildienst", "Wehrpflichtersatz", "Art. 59 BV", "Milizarmee", "Gleichheitsgebot", "EMRK", "Sicherheitspolitik"]
 typ: institution
@@ -13,6 +13,10 @@ normen:
   - { gesetz: emrk, art: art-014 }
 stichworte: ["Militärdienstpflicht", "Wehrpflicht", "Milizprinzip", "Zivildienst", "Tatbeweis", "Wehrpflichtersatz", "Wehrpflichtersatzabgabe", "Art. 59 BV", "Art. 8 BV", "Glor gegen Schweiz", "Brun c. Suisse", "Doppelbürger", "Aushebung", "Diensttauglichkeit", "Erwerbsersatzordnung"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Aktualisierung um BGer 9C_239/2026 vom 30.11.2026 (autonome Dauer der Wehrpflichtersatzpflicht zwischen dem 19. und 37. Altersjahr bzw. während höchstens 11 Jahren auch bei altersbedingtem Entfallen der Rekrutierung nach mehrfacher Verschiebung). Urteilsvolltext und document_url via entscheidsuche.ch sowie Art. 2 und 3 WPEG, Art. 12 VMDP via Fedlex verifiziert."
   - date: 2026-11-06
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -28,7 +32,7 @@ Historisch war das Recht zur Führung von Waffen und die Pflicht zur Landesverte
 2. **Ziviler Ersatzdienst (Zivildienst)**: Die waffenlose Ersatzdienstleistung für Personen, die den Militärdienst mit ihrem Gewissen nicht vereinbaren können, zugänglich über das Prinzip des Tatbeweises (1,5-fache Dienstdauer);
 3. **Wehrpflichtersatzabgabe**: Eine Ausgleichsabgabe in Geld für jene dienstpflichtigen Männer, die aus medizinischen oder tatsächlichen Gründen weder Militär- noch Zivildienst leisten.
 
-Gleichzeitig steht die traditionelle Ausgestaltung der Wehrpflicht im Zentrum intensiver rechtsdogmatischer, menschenrechtlicher und gesellschaftspolitischer Kontroversen: Die Beschränkung der Dienstpflicht auf Schweizer Männer bei gleichzeitiger Freiwilligkeit für Schweizerinnen begründet ein Spannungsverhältnis zum verfassungsrechtlichen Gebot der Geschlechtergleichstellung gemäss [Art. 8 Abs. 3 BV](/kommentar/bv/art-008/#abs-3--gleichstellung-von-mann-und-frau). Zudem verlangte der Europäische Gerichtshof für Menschenrechte (EGMR) im Grundsatzurteil *Glor gegen Schweiz* den Schutz vor Diskriminierung von Menschen mit leichten Behinderungen, was die Einführung neuer Dienstmodelle (*Dienstleistung für Personen mit Teiltauglichkeit*) erzwang.
+Gleichzeitig steht die traditionelle Ausgestaltung der Wehrpflicht im Zentrum intensiver rechtsdogmatischer, menschenrechtlicher und gesellschaftspolitischer Kontroversen: Die Beschränkung der Dienstpflicht auf Schweizer Männer bei gleichzeitiger Freiwilligkeit für Schweizerinnen begründet ein Spannungsverhältnis zum verfassungsrechtlichen Gebot der Geschlechtergleichstellung gemäss [Art. 8 Abs. 3 BV](/kommentar/bv/art-008/#c-abs-3--gleichstellung-von-frau-und-mann-und-lohngleichheitsgebot). Zudem verlangte der Europäische Gerichtshof für Menschenrechte (EGMR) im Grundsatzurteil *Glor gegen Schweiz* den Schutz vor Diskriminierung von Menschen mit leichten Behinderungen, was die Einführung neuer Dienstmodelle (*Dienstleistung für Personen mit Teiltauglichkeit*) erzwang.
 
 ## Verfassungsrechtliche Grundlagen und Milizprinzip {#verfassungsrechtliche-grundlagen}
 
@@ -112,7 +116,7 @@ Die Abgabe stellt die Rechtsgleichheit her zwischen jenen Bürgern, die persönl
 
 #### Bemessung und Schwellenwerte {#bemessung-ersatzabgabe}
 * **Tarif**: Die Abgabe beträgt 3 % des taxpflichtigen Reineinkommens, mindestens aber 400 Franken pro Ersatzjahr (Art. 13 WPEG).
-* **Dauer**: Die Ersatzpflicht beginnt im 19. Altersjahr und dauert bis zum vollendeten 37. Altersjahr (Art. 3 WPEG; infolge der Weiterentwicklung der Armee [WEA] per 1. Januar 2019 verlängert; vgl. [BGE 150 I 144](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-150-I-144_2024.html#consideration_7.2) E. 7.2).
+* **Dauer**: Die Ersatzpflicht beginnt frühestens am Anfang des Jahres, in dem der Wehrpflichtige das 19. Altersjahr vollendet, und dauert längstens bis zum Ende des Jahres, in dem er das 37. Altersjahr vollendet, wobei die Abgabe während höchstens elf Jahren geschuldet ist (Art. 3 Abs. 1 und 2 WPEG; infolge der Weiterentwicklung der Armee [WEA] per 1. Januar 2019 verlängert; vgl. [BGE 150 I 144](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-150-I-144_2024.html#consideration_7.2) E. 7.2). Das WPEG regelt die Dauer der Ersatzpflicht autonom: Sie entfällt auch dann nicht, wenn eine stellungspflichtige Person ihre Rekrutierung mehrfach verschiebt, dadurch die Rekrutierungsaltersgrenze überschreitet und mangels Gesuchs um Nachrekrutierung (Art. 9 Abs. 3 MG; Art. 12 Abs. 2 VMDP) nicht mehr rekrutiert wird; nach Art. 2 Abs. 1 lit. a WPEG ist der Grund der fehlenden Einteilung unerheblich ([BGer 9C_239/2026 vom 30.11.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-239-2026_2026-11-30.html) E. 3 und E. 5.1–5.3).
 * **Anrechnung geleisteter Dienste**: Für jeden geleisteten Diensttag ermässigt sich die Abgabe prozentual; wer die Gesamtzahl der vorgeschriebenen Militär- oder Zivildiensttage vollständig absolviert hat, erhält bezahlte Ersatzabgaben rückerstattet (Art. 39 WPEG).
 
 #### Ersatzbefreiung bei Behinderung {#ersatzbefreiung}
@@ -219,6 +223,7 @@ Um den Abgang von Armeeangehörigen in den Zivildienst nach bereits absolvierter
 * **Zulassung zum Zivildienst (Tatbeweis)**: Das Gesuch um Zulassung zum Zivildienst kann jederzeit eingereicht werden (vor der RS, während der RS oder während der WK-Jahre). Beachten Sie, dass das Gesuch die Pflicht zur Einrückung zu einem bereits rechtskräftig aufgebotenen Militärdienst erst dann aufhebt, wenn das Zulassungsverfahren formell bestätigt ist oder die Dienstverschiebung bewilligt wurde.
 * **Betreibungsschutz durchsetzen**: Wird Ihnen während eines Militär- oder Zivildienstes ein Zahlungsbefehl zugestellt, ist diese Betreibungshandlung nach Art. 57 SchKG nichtig ([BGE 127 III 173](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-127-III-173_2001-02-13.html#consideration_3.)). Rügen Sie die Nichtigkeit unverzüglich bei der kantonalen Aufsichtsbehörde in Betreibungssachen, um Rechtsklarheit im Betreibungsregister zu schaffen.
 * **Veranlagung der Wehrpflichtersatzabgabe prüfen**: Prüfen Sie jede Veranlagungsverfügung der kantonalen Wehrpflichtersatzverwaltung. Behinderungsbedingte Mehrkosten sowie Einkommenseinbussen infolge von Krankheit oder Invalidität berechtigen unter den Voraussetzungen von Art. 4 WPEG zur Ersatzbefreiung ([BGE 124 II 241](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-124-II-241_1998-02-27.html#consideration_4.); [BGE 126 II 275](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-126-II-275_2000-06-22.html#consideration_3.)).
+* **Altersgrenze der Rekrutierung beendet Ersatzpflicht nicht**: Mehrfaches Verschieben der Rekrutierung über das ordentliche Rekrutierungsalter hinaus befreit nicht von der Wehrpflichtersatzabgabe; die Ersatzpflicht greift zwischen dem 19. und 37. Altersjahr (höchstens 11 Jahre) unabhängig vom Grund der fehlenden Einteilung ([BGer 9C_239/2026 vom 30.11.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-239-2026_2026-11-30.html) E. 5.2).
 
 ### Für Arbeitgeber {#hinweise-arbeitgeber}
 * **Sperrfristen strikt beachten**: Kündigungen, die während des Dienstes oder in der vierwöchigen Vor- und Nachfrist ausgesprochen werden, sind absolut nichtig ([Art. 336c Abs. 1 lit. a OR](/kommentar/or/art-336c/#anwendungsbereich-und-voraussetzungen-abs-1)). Wurde die Kündigung vor Beginn der Sperrfrist mitgeteilt, wird die Kündigungsfrist für die Dauer der Dienstleistung sistiert.
@@ -236,6 +241,7 @@ Um den Abgang von Armeeangehörigen in den Zivildienst nach bereits absolvierter
 | [BGE 122 II 56](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-122-II-56_1996-02-08.html#consideration_1.) | Wehrpflicht von Doppelbürgern und Personalhoheit | Die Wehrpflicht knüpft kraft staatlicher Personalhoheit an das Bürgerrecht an; die Pflichten von Doppelbürgern bestimmen sich nach dem Landesrecht und zwischenstaatlichen Abkommen (E. 1). |
 | [BGE 121 II 166](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-121-II-166_1995-08-11.html#consideration_3.) | Zivildienst als Erfüllungsform der Wehrpflicht | Der verfassungsrechtliche Zivildienst ist ein Ersatzdienst für den Militärdienst und bildet eine vollwertige Form der Erfüllung der allgemeinen Wehrpflicht (E. 3). |
 | [BGE 118 IV 74](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-118-IV-74_1992-01-24.html#consideration_3.) | Rechtsnatur der Wehrpflichtersatzabgabe (Wehrhoheit) | Die Ersatzabgabe wurzelt in der Wehrhoheit, nicht in der Fiskalhoheit; sie stellt den Rechtsausgleich zu den persönlichen Naturallasten der Dienstleistenden her (E. 3b). |
+| [BGer 9C_239/2026 vom 30.11.2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-239-2026_2026-11-30.html) | Wehrpflichtersatzpflicht nach Überschreiten des Rekrutierungsalters | Die Ersatzpflicht nach Art. 2 Abs. 1 lit. a und Art. 3 WPEG gilt autonom zwischen dem 19. und 37. Altersjahr (höchstens 11 Jahre) und entfällt nicht bei altersbedingtem Ausbleiben der Rekrutierung nach mehrfacher Verschiebung (E. 3 und E. 5.2). |
 | [BGer 2C_1051/2016 vom 24.8.2017](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-1051-2016_2017-08-24.html) | Vereinbarkeit der Männerwehrpflicht mit Art. 8 BV und EMRK | Die Beschränkung der Pflicht auf Männer steht zwar im Widerspruch zu Art. 8 BV, Art. 59 BV geht als *lex specialis* jedoch vor; Vereinbarkeit mit Art. 14 EMRK bejaht (E. 3.3 und 3.4). |
 | [BGer 2C_221/2009 vom 21.1.2010](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-221-2009_2010-01-21.html) | Wehrpflicht und Milizprinzip | Die allgemeine Wehrpflicht für Männer ist die notwendige funktionale Ergänzung zur verfassungsrechtlichen Verankerung der Milizarmee (E. 2.1). |
 | [EGMR Brun c. Suisse vom 4.6.2026](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_012_20260604-50885-16_2026-06-04.html) | Männerwehrpflicht und Ersatzabgabe vor Art. 14 / Art. 4 EMRK | Keine Verletzung der EMRK: Die unterschiedliche Behandlung von Männern gegenüber Frauen und Ausländern bei Dienst- und Ersatzpflicht liegt im weiten Ermessen der Staaten bei der Landesverteidigung. |

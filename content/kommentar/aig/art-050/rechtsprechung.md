@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 AIG"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-12-15
+lastmod: 2026-12-21
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und kantonaler Urteile zu Art. 50 AIG (Nachaufenthaltsrecht, Dreijahresfrist, häusliche Gewalt und nachehelicher Härtefall)."
 tags: ["Rechtsprechung", "Aufenthaltsbewilligung", "AIG", "Nachaufenthaltsrecht", "häusliche Gewalt", "Härtefall"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_422/2026 vom 10. November 2026 (publiziert am 21. Dezember 2026): Bestätigung der absoluten Dreijahresfrist nach Art. 50 Abs. 1 lit. a AIG bei Verfehlen um vier Tage (5. August 2020 bis 1. August 2023) und des Erfordernisses eines gegenseitigen Ehewillens (E. 5.2–5.5, 6), FZA-Günstigkeitsklausel (E. 5.1) sowie Verneinung eines Härtefalls nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. c AIG bei wirtschaftlichen Schwierigkeiten im Kosovo und von Art. 8 EMRK (E. 7, 8.1–8.4). Volltext lokal und über entscheidsuche.ch abgerufen sowie alle Aussagen und Pinpoints gegen den deutschen Originaltext geprüft (D.1)."
   - date: 2026-12-15
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -184,6 +188,13 @@ revisions:
 - **Einschlägig für**: Abs. 1 lit. b i.V.m. Abs. 2 lit. c (stark gefährdete soziale Wiedereingliederung, Art. 3 EMRK) und Art. 52 AIG (eingetragene Partnerschaft).
 - **Link**: [BGer 2C_121/2026 vom 17. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_121_2026)
 
+### [BGer 2C_422/2026 vom 10. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-422-2026_2026-11-10.html) E. 5.1–5.5, 6, 7 und 8.1–8.4
+- **Thema**: Absolute Dreijahresfrist und gegenseitiger Ehewille (Art. 50 Abs. 1 lit. a AIG), nachehelicher Härtefall bei wirtschaftlichen Schwierigkeiten im Herkunftsland (Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. c AIG) sowie Privat- und Familienleben nach Art. 8 EMRK bei EU/EFTA-Abstammung.
+- **Sachverhalt**: Ein 1994 geborener kosovarischer Staatsangehöriger reiste am 1. August 2020 mit einer slowenischen Staatsangehörigen in die Schweiz ein, heiratete sie am 5. August 2020 und erhielt eine bis zum 31. Juli 2025 gültige Aufenthaltsbewilligung EU/EFTA. Nach der Scheidung am 15. Juli 2024 verweigerte das Migrationsamt des Kantons Zürich die Bewilligungsverlängerung und wies ihn weg. Gestützt auf die Abmeldeerklärung der Ehefrau vom 21. Mai 2025 (Ausreisedatum 1. August 2023), deren behördliche Auskunft vom 5. September 2025 sowie die Angabe des Paars im Scheidungsurteil (faktische Auflösung seit August 2023) stellte das Verwaltungsgericht Zürich eine Ehedauer bis zum 1. August 2023 fest; eine im Rekursverfahren vom 22. Dezember 2025 nachgereichte anderslautende Erklärung der Ehefrau (bis Ende September 2023) sowie die Berufung auf wirtschaftliche Not im Kosovo und eine Tätigkeit im Baugewerbe blieben erfolglos.
+- **Kernaussage**: Bei einer infolge Trennung inhaltsleer gewordenen Ehe mit einer EU-Bürgerin entfällt der FZA-Anspruch, doch bleibt Art. 50 AIG über die Günstigkeitsklausel von Art. 2 FZA anwendbar (E. 5.1). Eine relevante Ehegemeinschaft im Sinne von Art. 50 Abs. 1 lit. a AIG liegt nur vor, solange die eheliche Beziehung in der Schweiz tatsächlich gelebt wird und ein gegenseitiger Ehewille besteht; ein bloss einseitiger Ehewille eines Ehegatten bis zur Scheidung ist unerheblich, und die dreijährige Frist gilt absolut — ein Zusammenleben vom 5. August 2020 bis am 1. August 2023 verfehlt sie um vier Tage und begründet keinen Anspruch (E. 5.2, 5.5, 6). Dass ein Leben in der Schweiz einfacher wäre als eine Rückkehr ohne Arbeit und Beziehungen in das Herkunftsland (Kosovo), begründet keinen nachehelichen Härtefall nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. c AIG (E. 7). Bei einer Aufenthaltsdauer von weniger als sechs Jahren (inklusive prozeduralem Aufenthalt) belegt eine normale Integration (Tätigkeit im Baugewerbe, keine Betreibungen oder Straffälligkeit) keine besonders ausgeprägte Integration für das Privatleben nach Art. 8 EMRK, und das Hüten von Kindern im Verwandtenkreis ohne konkrete Angaben begründet kein besonderes Abhängigkeitsverhältnis für das Familienleben (E. 8.1–8.4).
+- **Einschlägig für**: Abs. 1 lit. a (absolute Dreijahresfrist, gegenseitiger Ehewille, Beweiswürdigung), Abs. 1 lit. b i.V.m. Abs. 2 lit. c (wirtschaftliche Schwierigkeiten im Herkunftsland), FZA-Günstigkeitsklausel und Art. 8 EMRK.
+- **Link**: [BGer 2C_422/2026 vom 10. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-422-2026_2026-11-10.html)
+
 ---
 
-*Stand der Rechtsprechung: 15. Dezember 2026*
+*Stand der Rechtsprechung: 21. Dezember 2026*

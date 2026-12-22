@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 EMRK"
 weight: 99
 date: 2026-05-10
-lastmod: 2026-12-10
-description: "Übersicht der massgeblichen Entscheide zu Art. 6 EMRK — faires Verfahren, Unschuldsvermutung, Verteidigungsrechte, Beschleunigungsgebot, Zugang zum Gericht, Konfrontationsrecht, Unmittelbarkeitsprinzip (BGer 6B_152/2024), nemo tenetur, Unabhängigkeit, Unparteiischkeit, Öffentlichkeit und mündliche Verhandlung (BGer 2C_477/2025, BGer 5A_640/2026), Beweisverwertungsverbote, Waffengleichheit, Replikrecht, Strafbefehlsverfahren und kantonale Praxisfragen"
-tags: ["Rechtsprechung", "EMRK", "faires Verfahren", "Unschuldsvermutung", "Verteidigungsrechte", "Beschleunigungsgebot", "Waffengleichheit", "Zugang zum Gericht", "Konfrontationsrecht", "Unmittelbarkeitsprinzip", "nemo tenetur", "Beweisverwertungsverbote", "Replikrecht"]
+lastmod: 2026-12-21
+description: "Übersicht der massgeblichen Entscheide zu Art. 6 EMRK — faires Verfahren, Unschuldsvermutung, Verteidigungsrechte, Beschleunigungsgebot, Zugang zum Gericht, Konfrontationsrecht, Unmittelbarkeitsprinzip (BGer 6B_152/2024), Verfahrensverzicht im abgekürzten Verfahren (BGer 6B_831/2025), nemo tenetur, Unabhängigkeit, Unparteiischkeit, Öffentlichkeit und mündliche Verhandlung (BGer 2C_477/2025, BGer 5A_640/2026), Beweisverwertungsverbote, Waffengleichheit, Replikrecht, Strafbefehlsverfahren und kantonale Praxisfragen"
+tags: ["Rechtsprechung", "EMRK", "faires Verfahren", "Unschuldsvermutung", "Verteidigungsrechte", "Beschleunigungsgebot", "Waffengleichheit", "Zugang zum Gericht", "Konfrontationsrecht", "Unmittelbarkeitsprinzip", "nemo tenetur", "Beweisverwertungsverbote", "Replikrecht", "abgekürztes Verfahren"]
 revisions:
+  - date: 2026-12-21
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_831/2025 vom 26. November 2026 (Fünferbesetzung, E. 3.2.4, 3.4.5.1, 3.4.6, 3.5): Wirksamer Verfahrens- und Rechtsmittelverzicht im abgekürzten Verfahren (Art. 358 ff. StPO) nach Art. 6 EMRK setzt volle Kenntnis der finanziellen Folgen bzw. bezifferten Vorverfahrenskosten voraus; Bindung des Gerichts an die Kostenregelung in der Anklageschrift (Art. 362 Abs. 2 StPO). Kernaussage gegen den französischen Originalvolltext geprüft; entscheidsuche.ch-Link gesetzt."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -127,6 +131,15 @@ revisions:
 - **BGE 143 I 304** — Die Behörden haben den Entschluss der beschuldigten Person, zu schweigen, zu respektieren und dürfen keine List anwenden, um ihr dennoch belastende Angaben zu entlocken (E. 2.3).
 
 ### Zugang zum Gericht
+
+### [BGer 6B_831/2025 vom 26. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-831-2025_2026-11-26.html) *(Fünferbesetzung, zur Publikation vorgesehen)*
+
+- **Thema**: Wirksamer Verfahrens- und Rechtsmittelverzicht nach Art. 6 EMRK im abgekürzten Verfahren (Art. 358 ff. StPO); Bindung des Gerichts an die bezifferten Vorverfahrenskosten in der Anklageschrift (Art. 362 Abs. 2 StPO)
+- **Sachverhalt**: Die Staatsanwaltschaft Lausanne erhob gegen den Beschuldigten im abgekürzten Verfahren Anklage wegen fahrlässiger Tötung und mehrerer SVG-Delikte, beantragte eine bedingte Freiheitsstrafe von 9 Monaten sowie eine Busse von Fr. 100.-- und bezifferte die durch die Untersuchung entstandenen Verfahrenskosten auf Fr. 18'733.25. Der Beschuldigte akzeptierte die Anklageschrift und bestätigte seine Zustimmung an der Hauptverhandlung vor dem Polizeigericht, an der die Verfahrenskosten nicht thematisiert wurden. Das Polizeigericht übernahm zwar die Anklageschrift unter Ziff. I seines Dispositivs, auferlegte dem Beschuldigten unter Ziff. III jedoch Verfahrenskosten von insgesamt Fr. 63'347.75 — einschliesslich nicht in der Anklageschrift enthaltener Fahrzeugverwahrungskosten (*frais de gardiennage*) von Fr. 35'214.50 (neben der Entschädigung des amtlichen Verteidigers von Fr. 9'000.-- und der Gerichtsgebühr von Fr. 400.--). Das Kantonsgericht Waadt wies die Berufung ab.
+- **Kernaussage**: Das Bundesgericht heisst die Beschwerde gut und reformiert das Urteil dahingehend, dass dem Beschuldigten als Vorverfahrenskosten nur der in der Anklageschrift bezifferte Betrag von Fr. 18'733.25 (zuzüglich der unangefochtenen Gerichtsgebühr von Fr. 400.-- und der amtlichen Verteidigungsentschädigung von Fr. 9'000.--) auferlegt wird (E. 4). Unter Verweis auf die EGMR-Rechtsprechung (*V.C.L und A.N. v. Vereinigtes Königreich*, § 201; *Sejdovic v. Italien*, § 86; *Natsvlishvili und Togonidze v. Georgien*, § 92) hält es fest, dass ein wirksamer Verzicht auf ein ordentliches Verfahren und auf Rechtsmittel nach Art. 6 EMRK im Rahmen einer strafprozessualen Absprache (*transaction pénale*) voraussetzt, dass die Zustimmung wirklich freiwillig sowie in voller Kenntnis des Sachverhalts und der rechtlichen Folgen des Geschäfts erfolgt (E. 3.2.4). Weil die Annahme der Anklageschrift im abgekürzten Verfahren unwiderruflich ist (Art. 360 Abs. 2 StPO) und die Kosten des Vorverfahrens für den Verurteilten von erheblicher wirtschaftlicher Tragweite sein können, umfasst die Urteilsgleichstellung nach Art. 362 Abs. 2 StPO auch die genau bezifferte Regelung der Vorverfahrenskosten und -entschädigungen nach Art. 360 Abs. 1 lit. g StPO (E. 3.4.5.1, 3.4.6). Ohne Zustimmung der Parteien an der Verhandlung darf das erstinstanzliche Gericht nicht vom in der Anklageschrift bezifferten Kostenbetrag zu Ungunsten des Beschuldigten abweichen (E. 3.5).
+- **Einschlägig für**: Art. 6 EMRK (Verfahrens- und Rechtsmittelverzicht, volle Kenntnis der rechtlichen und finanziellen Folgen), Art. 360 Abs. 1 lit. g und Abs. 2, Art. 362 Abs. 2 und Abs. 5 StPO.
+
+---
 
 - **[BGE 140 IV 82](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-82_2014.html)** — Strafbefehlsverfahren und Rückzugsfiktion: Der Strafbefehl ist ein Vorschlag zur Erledigung. Die gesetzliche Fiktion des Rückzugs der Einsprache bei Säumnis (Art. 355 Abs. 2 StPO) darf nach Art. 6 EMRK nur greifen, wenn der Betroffene nachweisbar tatsächliche Kenntnis von der Vorladung und den Säumnisfolgen hatte (E. 2.6 f.).
 
@@ -734,4 +747,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 10.12.2026*
+*Letzte Aktualisierung: 21.12.2026*
