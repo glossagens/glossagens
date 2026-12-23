@@ -2,10 +2,14 @@
 title: "Art. 286 — Hinderung einer Amtshandlung"
 weight: 286
 date: 2026-08-07
-lastmod: "2026-08-30"
+lastmod: 2026-12-23
 description: "Kommentar zu Art. 286 StGB: Hinderung einer Amtshandlung — Passiver Widerstand, Erschwerung von Amtshandlungen ohne Gewalt, Beamtenbegriff und Abgrenzung zur straflosen Selbstbegünstigung."
 tags: ["StGB", "Hinderung einer Amtshandlung", "Amtshandlung", "Beamtenbegriff", "Selbstbegünstigung", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 6B_473/2026 vom 3. Dezember 2026 (Hinderung einer Amtshandlung durch Verketten mit PVC-Rohren und Sitzenbleiben bei Räumung einer Besetzung trotz Vermerk «passiv» im Polizeirapport; keine Berufung auf Art. 10/11 EMRK auf Privatgrund ohne Zutrittsrecht, E. 1.2, 2.1–2.2, 3.1–3.3). Auf entscheidsuche.ch nicht indexiert (0 Treffer); Original-Volltext direkt ab relevancy.bger.ch geladen, Erwägungen und Sachverhalt gegen den französischen Wortlaut geprüft und auf relevancy.bger.ch verlinkt. Ergänzungen in II.3, II.5 und in rechtsprechung.md."
   - date: 2026-08-30
     by: "Claude Code"
     model: "glm-5.1"
@@ -52,9 +56,15 @@ revisions:
 
 **4** Das Hindern erfasst jede Handlung oder Unterlassung, welche die Ausführung der Amtshandlung **erschwert oder verunmöglicht**, ohne dass es einer Gewaltanwendung oder Drohung bedarf ([BGE 120 IV 136](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-120-IV-136_1994-05-10.html) E. 2a). Nicht tatbestandsmässig ist das blosse Warnen Dritter vor Verkehrskontrollen, solange keine laufende Kontrolle behindert wird ([BGE 103 IV 186](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-103-IV-186_1977-11-03.html) E. 4). Eine bloss passive Widersetzlichkeit ohne tätliche Einwirkung auf die Amtshandlung genügt hingegen nicht; erforderlich ist ein positives Tun, das die Amtshandlung tatsächlich behindert ([BGE 107 IV 113](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-107-IV-113_1981-09-04.html) E. 4).
 
+**4a** Bei Blockaden und Besetzungen genügt blosser Ungehorsam gegenüber einer polizeilichen Anordnung nicht; der Tatbestand setzt eine gewisse Aktivität voraus, welche die Amtshandlung erschwert, behindert oder verzögert ([BGer 6B_473/2026 vom 3. Dezember 2026, E. 2.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.12.2026_6B_473/2026)). Wer während der polizeilichen Vollstreckung einer zivilgerichtlichen Räumungsverfügung auf dem Boden sitzen bleibt, nachdem er sich mittels PVC-Rohren um die Arme an andere Demonstrierende gekettet hat, sodass er von der Polizei ausgelöst und entfernt werden muss, überschreitet die Schwelle des blossen Ungehorsams und leistet aktiven Widerstand — auch wenn im Polizeirapport bezüglich des Verhaltens bei der Anhaltung das Feld «passiv» angekreuzt wurde ([BGer 6B_473/2026 vom 3. Dezember 2026, E. 1.2 und 2.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.12.2026_6B_473/2026)). In subjektiver Hinsicht genügt Eventualvorsatz; dieser ist gegeben, wenn die betroffene Person weiss, dass der Polizeieinsatz der Räumung dient, und sich gleichwohl gezielt zu Widerstandszwecken ankettet ([BGer 6B_473/2026 vom 3. Dezember 2026, E. 2.1–2.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.12.2026_6B_473/2026)).
+
 ### 4. Anstiftung bei Kundgebungen
 
 **5** Wer Teilnehmer einer Demonstration dazu aufruft, Polizeikräfte durch Blockaden an Amtshandlungen zu hindern, macht sich der **Anstiftung** nach Art. 286 StGB schuldig. Dies ist mit der Meinungsäusserungsfreiheit ([Art. 16 BV](https://www.fedlex.admin.ch/eli/cc/1999/404_404_404/de#art_16); [Art. 10 EMRK](https://www.fedlex.admin.ch/eli/cc/1974/2151_2151_2151/de#art_10)) vereinbar, sofern der Polizeieinsatz tatsächlich behindert wird ([BGE 127 IV 115](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-127-IV-115_2001-05-14.html) E. 2). Die Meinungsäusserungsfreiheit deckt nicht den Aufruf zu strafbaren Handlungen.
+
+### 5. Besetzungen auf Privatgrundstücken (Art. 10 und 11 EMRK)
+
+**5a** Zwar umfasst die Versammlungsfreiheit nach [Art. 11 EMRK](https://www.fedlex.admin.ch/eli/cc/1974/2151_2151_2151/de#art_11) (als *lex specialis* gegenüber [Art. 10 EMRK](https://www.fedlex.admin.ch/eli/cc/1974/2151_2151_2151/de#art_10)) grundsätzlich auch die Wahl von Ort und Modalitäten einer friedlichen Versammlung; beide Konventionsgarantien verschaffen jedoch keine freie Forumswahl im Sinne eines Rechts, in Privatgrundstücke einzudringen ([BGer 6B_473/2026 vom 3. Dezember 2026, E. 3.1.2–3.1.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.12.2026_6B_473/2026)). Wer ein Privatgrundstück ohne Zutrittsrecht besetzt und sich dort bei einer gerichtlich angeordneten polizeilichen Räumung bis zum Abend an andere Demonstrierende kettet, kann sich gegenüber einer Verurteilung nach Art. 286 StGB weder auf Art. 10 EMRK noch auf Art. 11 EMRK berufen, selbst wenn die Protestaktion friedlich und politisch motiviert war ([BGer 6B_473/2026 vom 3. Dezember 2026, E. 3.2–3.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.12.2026_6B_473/2026)).
 
 ---
 

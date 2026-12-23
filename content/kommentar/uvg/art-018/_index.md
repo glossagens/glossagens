@@ -2,10 +2,14 @@
 title: "Art. 18 UVG — Invalidität"
 weight: 18
 date: 2026-07-18
-lastmod: 2026-10-15
-description: "Kommentar zu Art. 18 UVG: Anspruch auf Invalidenrente — Invaliditätsgrad ab 10 %, Referenzalter, Bemessung nach Art. 8 und 16 ATSG. KEINE analoge Anwendung von Art. 26 und 26bis Abs. 3 IVV auf die UVG (BGer 8C_254/2025, bestätigt durch 8C_188/2026 und 8C_65/2026). Beweiswert unvollständiger Gutachten ohne MRI stark vermindert (8C_165/2026)."
+lastmod: 2026-12-23
+description: "Kommentar zu Art. 18 UVG: Anspruch auf Invalidenrente — Invaliditätsgrad ab 10 %, Referenzalter, Bemessung nach Art. 8 und 16 ATSG. KEINE analoge Anwendung von Art. 26 und 26bis Abs. 3 IVV auf die UVG (BGer 8C_254/2025, bestätigt durch 8C_188/2026 und 8C_65/2026). Verwertbarkeit der Restarbeitsfähigkeit auf dem ausgeglichenen Arbeitsmarkt (8C_114/2026). Beweiswert unvollständiger Gutachten ohne MRI stark vermindert (8C_165/2026)."
 tags: ["UVG", "Invalidenrente", "Sozialversicherung", "Invalidität", "IVV"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 8C_114/2026 vom 26. November 2026 (publ. 23.12.2026) eingearbeitet: Verwertbarkeit der Restarbeitsfähigkeit auf dem ausgeglichenen Arbeitsmarkt (Art. 18 Abs. 1 UVG i.V.m. Art. 7 Abs. 1 und Art. 16 ATSG). Prüfweg: entscheidsuche-Suche nach 8C_114/2026 ergab 0 Treffer; Originalvolltext direkt ab http://relevancy.bger.ch/cgi-bin/JumpCGI?id=26.11.2026_8C_114/2026 (ISO-8859-1) geladen und Sachverhalt, Dispositiv sowie Erwägungen 2–5 wörtlich gegen die Aussagen geprüft (Belegprüfung D.1)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -78,6 +82,16 @@ Massgebend ist das Einkommen, das die versicherte Person trotz der Unfallfolgen 
 - **Statistisches Einkommen**: Andernfalls ist auf die LSE-Tabellenlöhne abzustellen (Branche, Kompetenzniveau).
 - **Leidensbedingter Abzug**: Vom Tabellenlohn kann nach der unfallversicherungsrechtlichen Praxis ein Abzug gewährt werden, um behinderungsbedingten Nachteilen Rechnung zu tragen. Massgebend bleibt die dazu ergangene Rechtsprechung; die **pauschalen Abzüge von 10 bzw. 20 Prozent nach Art. 26bis Abs. 3 IVV gelten im UVG-Bereich nicht** (dazu sogleich).
 
+### Verwertbarkeit der Restarbeitsfähigkeit auf dem ausgeglichenen Arbeitsmarkt
+
+Für die Bemessung des Invalideneinkommens ist massgebend, ob die versicherte Person ihre verbliebene Arbeitskraft auf dem hypothetisch **ausgeglichenen Arbeitsmarkt** (Art. 7 Abs. 1 ATSG) noch wirtschaftlich verwerten kann. Eine Arbeitsgelegenheit ist erst dann zu verneinen, wenn die zumutbare Tätigkeit nur in so eingeschränkter Form möglich ist, dass sie der ausgeglichene Arbeitsmarkt praktisch nicht kennt oder sie nur unter nicht realistischem Entgegenkommen eines durchschnittlichen Arbeitgebers möglich wäre ([BGer 8C_114/2026 vom 26. November 2026, E. 3.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=26.11.2026_8C_114/2026)). Ob die Verwertung nach allgemeiner Lebenserfahrung noch zumutbar ist, prüft das Bundesgericht als Rechtsfrage frei; Unverwertbarkeit wird nicht leichthin angenommen (E. 3.3).
+
+In **[BGer 8C_114/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=26.11.2026_8C_114/2026)** (vom 26. November 2026) hiess das Bundesgericht die Beschwerde der Suva gut und hob die kantonal zugesprochene 100-%-Invalidenrente auf (Bestätigung der Suva-Rente bei einem Invaliditätsgrad von 14 %):
+
+- **Pausenbedarf**: Ein aufgrund schwerer Inkontinenz ausgewiesener Bedarf an zusätzlichen betriebsunüblichen Pausen von 2 × 15 Minuten am Vormittag und 2 × 15 Minuten am Nachmittag (Leistungsreduktion von insgesamt einer Stunde pro Tag bei sonst voller Arbeitsfähigkeit in leichter, überwiegend sitzender Tätigkeit) schliesst die Verwertbarkeit nicht aus; der ausgeglichene Arbeitsmarkt verfügt durchaus über Stellen, bei denen bei Bedarf jederzeit eine Pause eingelegt werden kann (E. 4.1.1, E. 5).
+- **Fürsorgepflicht und Nischenarbeitsplätze**: Ein allfälliger Überzeugungs- und Integrationsaufwand des Arbeitgebers sowie der Umstand, dass der Versicherte mit seiner Inkontinenz nicht hausieren gehen will, sprechen nicht gegen die Verwertbarkeit. Es greift die generelle Fürsorgepflicht der Arbeitgeberin gegenüber allen Mitarbeitenden, woraus sich kein unrealistisches Entgegenkommen ableiten lässt, zumal der ausgeglichene Arbeitsmarkt auch Nischenarbeitsplätze umfasst (E. 5).
+- **Limitierte Gehdistanz und Toilettennähe**: Heutzutage sind die meisten Betriebe mit einer Vielzahl von sanitären Anlagen ausgestattet, sodass eine Toilette in der Nähe des Arbeitsplatzes aufgesucht werden kann, ohne die zumutbare Gehdistanz von 4 × 300 m pro Tag zu überschreiten; diese Anforderungen sind nicht realitätsfremd (E. 5).
+
 ### Analogie von Art. 26bis Abs. 3 IVV im UVG-Bereich — Verneint
 
 **Wichtige Korrektur**: Das Bundesgericht hat mit **BGer 8C_254/2025** (vom 23. Juni 2026, zur Veröffentlichung bestimmt) **verneint**, dass Art. 26 und Art. 26bis Abs. 3 IVV (Sozialabzug und Einkommensparallelisierung) im Bereich der Unfallversicherung analog anwendbar seien. Zuvor hatte das Tessiner kantonale Verwaltungsgericht diese Normen analog angewandt — das Bundesgericht hob dies auf.
@@ -127,4 +141,4 @@ Die Rechtsprechung zu Art. 18 UVG ist umfangreich und konzentriert sich auf zwei
 
 ## Fazit
 
-Art. 18 UVG ist die zentrale Anspruchsgrundlage für die Invalidenrente der Unfallversicherung. Die Norm verweist auf das ATSG und die IVV, deren analoge Anwendung jedoch Grenzen hat: **BGer 8C_254/2025, 8C_682/2025 und 8C_188/2026 haben klargestellt, dass Art. 26 und 26bis Abs. 3 IVV im UVG-Bereich nicht analog anwendbar sind.** Die Bemessung des Invaliditätsgrades erfolgt nach dem Einkommensvergleich mit den bisherigen Korrekturmethoden (Einkommensparallelisierung nach 8C_141/2016). Zum Beweiswert medizinischer Gutachten präzisiert **8C_165/2026**, dass Gutachten ohne MRI-Bildgebung stark verminderten Beweiswert haben und der Status quo sine bei degenerativer Überlagerung zur Leistungseinstellung führen kann. Die Bagatellgrenze von 10 % und das Referenzalter begrenzen den Anspruch der Rentenleistung auf Fälle mit erheblicher, unfallbedingter Erwerbseinbusse vor dem pensionsfähigen Alter.
+Art. 18 UVG ist die zentrale Anspruchsgrundlage für die Invalidenrente der Unfallversicherung. Die Norm verweist auf das ATSG und die IVV, deren analoge Anwendung jedoch Grenzen hat: **BGer 8C_254/2025, 8C_682/2025 und 8C_188/2026 haben klargestellt, dass Art. 26 und 26bis Abs. 3 IVV im UVG-Bereich nicht analog anwendbar sind.** Die Bemessung des Invaliditätsgrades erfolgt nach dem Einkommensvergleich mit den bisherigen Korrekturmethoden (Einkommensparallelisierung nach 8C_141/2016), wobei eine Unverwertbarkeit der Restarbeitsfähigkeit auf dem ausgeglichenen Arbeitsmarkt nicht leichthin angenommen wird (**BGer 8C_114/2026**). Zum Beweiswert medizinischer Gutachten präzisiert **8C_165/2026**, dass Gutachten ohne MRI-Bildgebung stark verminderten Beweiswert haben und der Status quo sine bei degenerativer Überlagerung zur Leistungseinstellung führen kann. Die Bagatellgrenze von 10 % und das Referenzalter begrenzen den Anspruch der Rentenleistung auf Fälle mit erheblicher, unfallbedingter Erwerbseinbusse vor dem pensionsfähigen Alter.

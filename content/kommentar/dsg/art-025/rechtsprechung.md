@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 25 DSG"
 weight: 99
 date: 2026-08-07
-lastmod: 2026-08-15
+lastmod: 2026-12-23
 description: "Übersicht der Entscheide zu Art. 25 DSG (Auskunftsrecht, Mindestinhalt, Rechtsmissbrauch/Fishing Expedition)"
 tags: ["Rechtsprechung", "DSG", "Auskunftsrecht", "Rechtsmissbrauch"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 4A_4/2026 vom 17. November 2026 (zur Publikation vorgesehen, 5er-Besetzung) unter II. Weitere Entscheide. Prüfweg: entscheidsuche-Suche (search_by_case_number '4A_4/2026': 0 Treffer), anschliessend Abruf und wörtliche Belegprüfung (Sachverhalt, Dispositiv, E. 3.1.3–3.3, 4.1.1–4.3) am französischen Originalvolltext über relevancy.bger.ch."
   - date: 2026-08-07
     by: "Claude Code"
     model: "claude-sonnet-5"
@@ -47,4 +51,12 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-15*
+### Ausschluss juristischer Personen, Übergangsrecht und Reichweite des Auskunftsrechts eines GmbH-Geschäftsführers
+[BGer 4A_4/2026 vom 17. November 2026 (zur Publikation vorgesehen, 5er-Besetzung)](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_4A_4/2026) (E. 3.1.3–3.3, 4.1.1–4.3)
+* **Sachverhalt:** Nach einer Baustellenkontrolle und einer wiedererwägungsweise aufgehobenen Konventionalstrafe erstattete eine Genfer paritätische Berufskommission im Mai 2022 gegen eine Bau-GmbH Anzeige bei der kantonalen Schwarzarbeitsbehörde. Im Dezember 2022 bzw. April 2023 klagten sowohl die GmbH als auch ihr Alleingesellschafter und einzelzeichnungsberechtigter Geschäftsführer (über eine Holding-GmbH) gegen die paritätische Kommission auf datenschutzrechtliche Auskunft. Die Genfer Gerichte wiesen die Klage mangels Aktivlegitimation ab; das Bundesgericht wies die Beschwerde in Fünferbesetzung ab.
+* **Kernaussage:** Art. 70 DSG gilt auch für hängige Zivilprozesse: Lag am 1. September 2023 noch kein erstinstanzlicher Entscheid vor, gelangt im Umkehrschluss (*e contrario*) das revidierte DSG zur Anwendung, das juristische Personen in Art. 5 lit. b DSG von der Aktivlegitimation ausschliesst (E. 3.1.3–3.3). Das persönliche Auskunftsrecht des Geschäftsführers gemäss Art. 25 Abs. 1 i.V.m. Art. 5 lit. a DSG beschränkt sich auf seine eigenen Personendaten (hier lediglich zwei rein funktionale Nennungen als Geschäftsführer bzw. Patron) und erfasst weder Daten über die Geschäftstätigkeit der Gesellschaft noch solche über deren Mitarbeitende (E. 4.2–4.3). Aufgrund der rechtlichen Selbstständigkeit juristischer Personen (Art. 52 ZGB) gilt dies auch bei einer Einpersonengesellschaft: Ein Auskunftsrecht der dahinterstehenden natürlichen Person über Gesellschaftsdaten besteht nur, soweit diese zugleich ihre eigenen Personendaten darstellen, nicht aber zur Erlangung von Daten Dritter (E. 4.3).
+* **Einschlägig für**: Abs. 1 und Abs. 2 lit. b (Auskunftsrecht natürlicher Personen vs. Drittdaten), Art. 5 lit. a und b DSG, Art. 70 DSG (Übergangsrecht)
+
+---
+
+*Letzte Aktualisierung: 2026-12-23*

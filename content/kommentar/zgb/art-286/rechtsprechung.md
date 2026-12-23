@@ -2,8 +2,8 @@
 title: "Rechtsprechung zu Art. 286 ZGB"
 weight: 99
 date: 2026-12-09
-lastmod: 2026-12-09
-description: "Übersicht der Rechtsprechung zu Art. 286 ZGB — Abänderung des Kindesunterhalts bei veränderten Verhältnissen, Anpassungsklauseln im Erstentscheid, Betreuungsunterhalt, Rechtsmissbrauch (inkl. BGer 5A_964/2025) und ausserordentliche Bedürfnisse."
+lastmod: 2026-12-23
+description: "Übersicht der Rechtsprechung zu Art. 286 ZGB — Abänderung des Kindesunterhalts bei veränderten Verhältnissen, Anpassungsklauseln im Erstentscheid, Betreuungsunterhalt, Rechtsmissbrauch (inkl. BGer 5A_964/2025) und Korrektur anfänglicher Rechenfehler (BGer 5A_282/2026)."
 tags:
   - "Rechtsprechung"
   - "ZGB"
@@ -13,6 +13,10 @@ tags:
   - "Betreuungsunterhalt"
   - "Ausserordentliche Bedürfnisse"
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung unter II. Weitere Entscheide um BGer 5A_282/2026 vom 2. Dezember 2026 (offensichtlicher Rechenfehler bei der Wohnkostenverteilung im vorsorglichen Kindesunterhalt; Korrektur im Abänderungsverfahren nach Art. 286 Abs. 2 ZGB bzw. im definitiven Unterhaltsentscheid, fehlende Ergebniswillkür unter Art. 98 BGG). Prüfweg: entscheidsuche-Suche für 5A_282/2026 (0 Treffer), Abruf und wörtliche Prüfung des Originalvolltexts über http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_5A_282/2026 (Sachverhalt A–D, E. 1–5.3, Dispositiv) sowie Belegabgleich gegen Sachverhalt und Kernaussage."
   - date: 2026-12-09
     by: "Antigravity"
     model: "claude-sonnet"
@@ -77,6 +81,13 @@ Die nachstehende Übersicht versammelt die Leitentscheide des Bundesgerichts sow
 ---
 
 ## II. Weitere Entscheide
+
+### **Offensichtlicher Rechenfehler im vorsorglichen Kindesunterhalt: Korrektur im Abänderungs- oder Hauptverfahren**
+* **Fundstelle**: [BGer 5A_282/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_5A_282/2026), E. 4.1–4.9
+* **Sachverhalt**: Im Rahmen vorsorglicher Massnahmen während eines Vaterschafts- und Unterhaltsprozesses teilte das Kantonsgericht Schwyz die Wohnkosten der Mutter und ihrer drei minderjährigen Kinder (Fr. 3'010.– inkl. Nebenkosten) irrtümlich durch 7 statt durch 5 Köpfe (Mutter 2/7 = Fr. 860.– statt 2/5 = Fr. 1'204.–; Tochter 1/7 = Fr. 430.– statt 1/5 = Fr. 602.–) und verpflichtete den Vater zu Fr. 1'839.– Kindesunterhalt (Fr. 612.– Barunterhalt und Fr. 1'227.– Betreuungsunterhalt). Die Mutter rügte vor Bundesgericht unter Art. 98 BGG Willkür, weil sich der Gesamtunterhalt wegen des begrenzten väterlichen Überschusses (Fr. 1'840.05) zwar kaum verändere, bei korrigierter Berechnung aber der Barunterhalt Fr. 784.15 statt Fr. 612.– betrage (und der Betreuungsunterhalt Fr. 1'055.90), was sich beim bevorstehenden Kindergarteneintritt der Tochter nachteilig auf den Unterhalt bzw. die Alimentenbevorschussung auswirke.
+* **Kernaussage**: Eine Abänderungsklage bezweckt nicht die Korrektur eines fehlerhaften rechtskräftigen Urteils, sondern dessen Anpassung an veränderte Verhältnisse; ein offensichtlicher Rechenfehler bei der Aufteilung der Wohnkosten bildet für sich allein daher keinen Abänderungsgrund (E. 4.8). Fehlt im vorsorglichen Massnahmeentscheid eine phasenweise Abstufung nach dem Schulstufenmodell (Art. 286 Abs. 1 ZGB), besteht die Unterhaltspflicht bei Eintritt des Kindes in den Kindergarten unverändert weiter, doch begründet der Kindergarteneintritt grundsätzlich einen Abänderungsgrund nach Art. 286 Abs. 2 ZGB (E. 4.7). Liegt ein solcher Abänderungsgrund vor, sind sämtliche Berechnungsparameter zu aktualisieren — ausdrücklich auch solche, die von Beginn weg falsch waren, da sie nicht der Realität entsprechen (im Unterschied zu vorbestehenden Parametern, welche die Parteien damals nicht geltend machten, E. 4.8). Da der Rechenfehler somit in einem künftigen Abänderungsverfahren oder im definitiven Unterhaltsentscheid korrigiert werden darf und muss, erweist sich der Massnahmeentscheid unter Art. 98 BGG zumindest im Ergebnis nicht als willkürlich (E. 4.9).
+
+---
 
 ### **Rechtsmissbrauch bei selbstverschuldeter Strafhaft nach schwerer Straftat gegen die Kindsmutter**
 * **Fundstelle**: [BGer 5A_964/2025 vom 16. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_964_2025) (Fünferbesetzung, zur Publikation vorgesehen; Vorinstanz: [Obergericht SO ZKBER.2025.46 vom 7. Oktober 2025](https://www.entscheidsuche.ch/docs/SO_Omni/SO_OG_004_ZKBER-2025-46_2025-10-07.html)), E. 3.4, E. 3.5 und E. 4.3

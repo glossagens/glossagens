@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 18 OR"
 weight: 99
 date: 2026-09-11
-lastmod: 2026-12-17
+lastmod: 2026-12-23
 description: "Übersicht der Leitentscheide des Bundesgerichts und ausgewählter kantonaler Entscheide zu Art. 18 OR – Vertragsauslegung, subjektiver Konsens, Vertrauensprinzip, Simulation, Umgehungsgeschäfte und Gutglaubensschutz nach Art. 18 Abs. 2 OR."
 tags: ["Rechtsprechung", "OR", "Vertragsauslegung", "Simulation", "Scheingeschäft", "Vertrauensprinzip", "Falsa demonstratio"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 4A_298/2026 vom 11. November 2026 (E. 4.2–4.3) und BGer 4A_161/2026 vom 18. November 2026 (E. 4.1, 4.5, 5) unter II. Weitere Entscheide ergänzt; entscheidsuchen-Abfrage ohne Treffer, daher wörtlich gegen die französischen Originalvolltexte auf relevancy.bger.ch geprüft und direkt dorthin verlinkt."
   - date: 2026-12-17
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -140,3 +144,17 @@ revisions:
 - **Thema**: Ergänzende Vertragsauslegung bei unwirksamer Kündigungsfrist für ausserordentliche Kündigung / Franchisevertrag als Dauerschuldverhältnis
 - **Kernaussage**: Das Recht zur ausserordentlichen Kündigung von Dauerschuldverhältnissen aus wichtigem Grund ist zwingend und darf vertraglich weder vollständig wegbedungen noch beschnitten werden. Sieht ein Franchisevertrag für die Kündigung aus wichtigem Grund (wesentliche Erschwerung oder Verunmöglichung der Kooperation) eine sechsmonatige Kündigungsfrist vor, ist diese Fristbeschränkung unwirksam, wenn die Vertragsfortsetzung nicht mehr zumutbar ist. Die dadurch entstehende Vertragslücke ist — vorliegend gestützt auf die salvatorische Klausel — durch richterliche Vertragsergänzung (ergänzende Vertragsauslegung nach Art. 18 OR anhand des hypothetischen Parteiwillens redlicher Vertragspartner sowie von Wesen und Zweck des Vertrags) dahin zu schliessen, dass das ausserordentliche Kündigungsrecht im Grundsatz wirksam bleibt und fristlos (mit sofortiger Wirkung) ausgeübt werden kann.
 - **Einschlägig für**: Art. 18 Abs. 1 OR (Richterliche Vertragsergänzung und hypothetischer Parteiwille bei Teilunwirksamkeit einer Kündigungsklausel in Dauerschuldverhältnissen)
+
+---
+
+### [BGer 4A_298/2026 vom 11. November 2026 E. 4.2–4.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.11.2026_4A_298/2026)
+- **Thema**: Vorrang des wirklichen Parteiwillens vor objektivierter Auslegung und Unklarheitenregel (*in dubio contra stipulatorem*) / Stufenweise Umsatzbeteiligung im Arbeitsvertrag
+- **Kernaussage**: Lässt der Wortlaut einer arbeitsvertraglichen Umsatzbeteiligungsklausel mit drei Prozentsätzen (35 %, 40 %, 45 %) offen, ob bei Erreichen eines Schwellenwerts der höhere Satz auf den gesamten Umsatz oder progressiv je Tranche anzuwenden ist, darf die Vorinstanz aus über Jahre hinweg widerspruchslos entgegengenommenen monatlichen Lohnabrechnungen, aus denen die Tranchenberechnung klar hervorgeht, auf einen übereinstimmenden wirklichen Parteiwillen schliessen. Gelingt die Feststellung des subjektiven Parteiwillens (Tatfrage), ist für eine objektive Auslegung nach dem Vertrauensprinzip und damit auch für die nur subsidiär eingreifende Unklarheitenregel (*in dubio contra stipulatorem*) kein Raum.
+- **Einschlägig für**: Art. 18 Abs. 1 OR (Stufenordnung der Vertragsauslegung, nachträgliches Parteiverhalten und Subsidiarität von *in dubio contra stipulatorem*)
+
+---
+
+### [BGer 4A_161/2026 vom 18. November 2026 E. 4.1, 4.5 und E. 5](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=18.11.2026_4A_161/2026)
+- **Thema**: Simulation eines 30-%-Pensums zur Umgehung des Genfer Mindestlohns bei tatsächlichem Vollpensum / Keine Anfechtungsobliegenheit und kein *venire contra factum proprium*
+- **Kernaussage**: Unterzeichnen Arbeitgeberin und Arbeitnehmer einen schriftlichen Arbeitsvertrag mit einem 30-%-Pensum auf reiner Provisionsbasis, um gegenüber dem Arbeitsinspektorat (OCIRT) die Einhaltung des kantonalen Mindestlohns vorzutäuschen, obwohl ihr wirklicher übereinstimmender Wille auf eine Vollzeitanstellung von 40 Wochenstunden gerichtet ist, liegt hinsichtlich des 30-%-Pensums ein simuliertes Scheingeschäft und hinsichtlich des Vollpensums ein dissimuliertes Geschäft vor. Nach Art. 18 Abs. 1 OR ist die simulierte Teilzeitabrede nichtig und entfaltet keinerlei Wirkung, ohne dass der Arbeitnehmer den unterzeichneten Vertrag zuvor anfechten (*invalider*) müsste. Eine Arbeitgeberin, die den simulierten Vertrag bewusst zur Verschleierung eines Mindestlohnverstosses redigiert hat, kann der Nachforderung des Vollzeitlohns auch kein rechtsmissbräuchliches Verhalten (*venire contra factum proprium*, Art. 2 Abs. 2 ZGB) entgegenhalten.
+- **Einschlägig für**: Art. 18 Abs. 1 OR i.V.m. Art. 2 Abs. 2 ZGB (Simuliertes Teilpensum, Wirksamkeit des dissimulierten Arbeitsverhältnisses ohne vorgängige Anfechtung und Ausschluss der Rechtsmissbrauchseinrede bei Bösgläubigkeit des Verfassers)

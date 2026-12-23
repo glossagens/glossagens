@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 93 SchKG"
 weight: 99
 date: 2026-09-12
-lastmod: 2026-12-11
+lastmod: 2026-12-23
 description: "Übersicht der Rechtsprechung zu Art. 93 SchKG — Beschränkt pfändbare Vermögenswerte, Existenzminimum, Notbedarfsberechnung, Krankenkassenprämien, BVG-Leistungen, Säule 3a, IV-Taggelder, Einjahresfrist, Konkubinat, Mitwirkungspflicht."
 tags: ["Rechtsprechung", "SchKG", "Lohnpfändung", "Existenzminimum", "Notbedarf", "Krankenkassenprämien", "BVG-Leistungen", "Säule 3a", "IV-Taggelder", "Konkubinat", "Mitwirkungspflicht"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_849/2026 vom 10. Dezember 2026 (publiziert am 23.12.2026) unter II. Weitere Entscheide: Berücksichtigung ungedeckter Arzt- und Medikamentenkosten zulasten der Franchise im Existenzminimum sowie Zahlungsnachweis für die Rückerstattung einmaliger Auslagen. Volltext über offiziellen BGer-Text (relevancy.bger.ch, ISO-8859-1) geprüft; auf entscheidsuche.ch noch nicht indexiert, Direktlink auf relevancy.bger.ch."
   - date: 2026-12-11
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -161,6 +165,17 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
+### [BGer 5A_849/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.12.2026_5A_849/2026) (10. Dezember 2026)
+- **Thema**: Ungedeckte Arzt- und Medikamentenkosten zulasten der Franchise im Existenzminimum; Erfordernis eines Zahlungsnachweises für die Rückerstattung
+- **Kernaussage**:
+  1. Nach der vorinstanzlich angewandten Praxis können notwendige, von der obligatorischen Krankenversicherung nicht gedeckte Arzt- und Arzneimittelkosten bei der Berechnung des Existenzminimums berücksichtigt werden, wenn es sich um regelmässig notwendige, laufende oder unmittelbar bevorstehende bzw. grössere, entsprechend belegte Auslagen handelt; den Schuldner trifft hierbei gemäss [BGE 119 III 70](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-119-III-70_1993-05-05.html) E. 1 die Mitwirkungspflicht, die Behörde über wesentliche Tatsachen zu unterrichten und zugängliche Beweise anzugeben (E. 3.1, 4.1; Nichteintreten auf die unzureichend begründeten materiellen Rügen mangels Auseinandersetzung mit der Qualifikation als bloss einzelne, bereits angefallene Beträge).
+  2. Es ist mit Art. 93 SchKG vereinbar, dass das Betreibungsamt die Rückerstattung von nicht im Existenzminimum berücksichtigten, einmaligen medizinischen Auslagen vom Vorliegen eines Zahlungsbelegs abhängig macht, nachdem der Schuldner die Kosten aus seinem Grundbetrag vorgeschossen hat (E. 3.2, 4.2).
+  3. Soweit sich der Schuldner auf allfällige künftige Auslagen im Rahmen seiner Franchise beruft, geht dies an der Sache vorbei, wenn es sich nach den verbindlichen Feststellungen um einmalige Auslagen handelt (E. 4.2).
+- **Konkreter Sachverhalt**: Während einer laufenden Einkommenspfändung reichte der Schuldner dem Betreibungsamt zwei unbezahlte Leistungsabrechnungen der obligatorischen Krankenkasse über Fr. 113.15 (ärztlich verordnete Medikamente) und Fr. 213.35 (augenärztliche Behandlung) zulasten der Franchise ein und verlangte die Erhöhung des Existenzminimums bzw. eine Kostenerstattung ohne Zahlungsnachweis. Das Betreibungsamt, die bernische Aufsichtsbehörde und das Bundesgericht wiesen das Begehren ab (soweit auf die Beschwerde eingetreten werden konnte).
+- **Einschlägig für**: Art. 93 Abs. 1 SchKG; Art. 42 Abs. 2 und Art. 106 Abs. 2 BGG
+
+---
+
 ## III. Kantonale Rechtsprechung
 
 ### [BE Aufsichtsbehörde, ABS 2018 180](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_007_ABS-2018-180_2019-03-13.pdf) (2019)
@@ -170,4 +185,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-12-11*
+*Letzte Aktualisierung: 2026-12-23*

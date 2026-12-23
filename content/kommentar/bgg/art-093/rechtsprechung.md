@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 93 BGG"
 weight: 99
 date: 2026-07-09
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 description: "Übersicht der Leitentscheide und weiteren Urteile zu Art. 93 BGG – Vor- und Zwischenentscheide, nicht wieder gutzumachender Nachteil (lit. a), Verfahrensökonomie (lit. b)"
 tags: ["Rechtsprechung", "BGG", "Zwischenentscheid", "nicht wieder gutzumachender Nachteil", "Verfahrensökonomie"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_575/2026 vom 27. November 2026 (vorsorgliche Massnahmen betreffend vorläufige Unterhaltsbeiträge bzw. «acomptes» im Eheschutzverfahren als Zwischenentscheid nach Art. 93 BGG, E. 1.2; Ausdehnung der Ausnahme für Geldleistungen auf unterhaltsberechtigte Personen in schweren finanziellen Schwierigkeiten und Bejahung des nicht wieder gutzumachenden Nachteils nach Art. 93 Abs. 1 lit. a BGG bei erheblicher Verschuldung, E. 1.3–1.4). Entscheidsuche-Abfrage (search_by_case_number) ergab total: 0; französischer Originalvolltext direkt von http://relevancy.bger.ch/cgi-bin/JumpCGI?id=27.11.2026_5A_575/2026 (ISO-8859-1) abgerufen, Sachverhalt, Dispositiv und Erwägungen (insb. E. 1.2–1.4 sowie E. 2–6) wörtlich geprüft und direkt auf relevancy.bger.ch verlinkt."
   - date: 2026-12-22
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -228,6 +232,12 @@ revisions:
 - **Kernaussage**: Die instruktionsrichterliche Verfügung über den verweigerten Entzug der aufschiebenden Wirkung schliesst das Verfahren nicht ab, betrifft weder die Zuständigkeit noch den Ausstand (Art. 92 BGG) und ist damit ein selbständig eröffneter Zwischenentscheid nach Art. 93 BGG, wobei der Rechtsweg jenem der Hauptsache folgt (hier Verbandsbeschwerde nach Art. 12 NHG i.V.m. Art. 89 Abs. 2 lit. d BGG gegen eine Bundesaufgabe im Biotop- und Artenschutz; E. 1). Ein drohender irreparabler Nachteil nach Art. 93 Abs. 1 lit. a BGG ist zu bejahen, wenn der Beschwerdeführer hinreichend substanziiert geltend macht, der verweigerte Entzug der aufschiebenden Wirkung verzögere die bundesrechtlich gebotene Umsetzung des Schutzes einer Aue, eines Flachmoors und eines Wasser- und Zugvogelreservats je von nationaler Bedeutung um mehrere Monate, wenn nicht Jahre, und die daraus potenziell resultierenden ökologischen Beeinträchtigungen könnten selbst mit einem späteren günstigen Endentscheid nicht vollständig behoben werden (E. 1). In der Sache gilt gemäss Art. 98 BGG die Beschränkung auf Verfassungsrügen (E. 2); vorliegend wies das Bundesgericht die Beschwerde ab, weil die Verweigerung des Entzugs der aufschiebenden Wirkung weder Art. 29 Abs. 1 BV noch Art. 29a BV verletzte (E. 3 und 4).
 - **Einschlägig für**: Abs. 1 (Zwischenentscheid über aufschiebende Wirkung), Abs. 1 lit. a (nicht wieder gutzumachender Nachteil bei Verzögerung nationalen Biotopschutzes / Verbandsbeschwerde), Schnittstelle Art. 98 BGG
 
+### [BGer 5A_575/2026 vom 27. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=27.11.2026_5A_575/2026)
+- **Thema**: Vorsorgliche Massnahmen im Eheschutzverfahren (vorläufige Unterhaltsbeiträge / «acomptes») als Zwischenentscheid; nicht wieder gutzumachender Nachteil für unterhaltsberechtigte Partei bei schwerer Verschuldung
+- **Sachverhalt**: Nach Aufhebung eines Eheschutz-Berufungsurteils durch das Bundesgericht (5A_429/2024 vom 3. März 2025) beantragte die seit 2020 getrennt lebende Ehefrau A.A. beim Einzelrichter der Cour d'appel civile des Kantonsgerichts Waadt im Rahmen des Rückweisungsverfahrens mit «requête urgente» vom 1. Oktober 2025 (präzisiert im März 2026) provisorische Unterhaltsbeiträge («acomptes») von CHF 14'130 für Juli bis September 2025 sowie ab 1. Oktober 2025 von monatlich CHF 9'830 (CHF 2'720 und CHF 5'110 für die beiden Töchter sowie CHF 2'000 für sich selbst). Mit Verfügung vom 15. Mai 2026 verpflichtete der Einzelrichter den Ehemann ab Zustellung bis zum Entscheid über die Berufungen lediglich zu monatlichen «acomptes» von CHF 1'440 bzw. CHF 3'060 für die Kinder (total CHF 4'500 statt zuvor CHF 3'000) und sprach der Ehefrau keinen eigenen Vorschuss zu.
+- **Kernaussage**: Im Eheschutzverfahren erlassene vorsorgliche Massnahmen — namentlich über vorläufige Unterhaltsbeiträge («acomptes») in Anrechnung an die später festzusetzenden Eheschutzbeiträge — stellen Zwischenentscheide im Sinne von Art. 93 BGG dar (E. 1.2). Zwar begründet die blosse Verpflichtung zu einer Geldleistung grundsätzlich keinen nicht wieder gutzumachenden Nachteil rechtlicher Natur nach Art. 93 Abs. 1 lit. a BGG; die Ausnahme bei schweren finanziellen Schwierigkeiten oder drohender Uneinbringlichkeit der Rückforderung gilt jedoch gleichermassen, wenn eine unterhaltsberechtigte Person (*crédirentier*) in schweren finanziellen Schwierigkeiten Beschwerde erhebt, um höhere als die zugesprochenen Unterhaltsbeiträge zu erwirken (E. 1.3). Indem die Beschwerdeführerin anhand konkreter Aktenstücke eine seit der Trennung entstandene Verschuldung von mindestens CHF 440'000 (einschliesslich Darlehen Nahestehender für laufende Ausgaben und unbestrittener Privatschul-Rückstände von CHF 132'116.50) sowie drohende Vertragskündigungen (Miete, Krankenversicherung) darlegte, wies sie die Wahrscheinlichkeit eines nicht wieder gutzumachenden Nachteils hinreichend nach — unerachtet dessen, dass die Zahlen vom 1. Oktober 2025 stammten und Mahnungen bislang noch zu keiner Vertragsauflösung geführt hatten (E. 1.4). In der Sache hiess das Bundesgericht die Beschwerde unter der Kognitionsbeschränkung von Art. 98 BGG teilweise gut und wies die Sache zur Berücksichtigung des Ehegattenunterhalts, der tieferen IV-Rente sowie aktueller Bedarfspositionen der Beschwerdeführerin und der Kinder zurück (E. 2–6).
+- **Einschlägig für**: Abs. 1 (vorsorgliche Massnahmen im Eheschutzverfahren als Zwischenentscheid), Abs. 1 lit. a (nicht wieder gutzumachender Nachteil für unterhaltsberechtigte Person bei schwerer Verschuldung / Geldleistungen), Schnittstelle Art. 98 BGG
+
 ---
 
 ## III. Kantonale Entscheide
@@ -252,4 +262,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 22. Dezember 2026*
+*Letzte Aktualisierung: 23. Dezember 2026*

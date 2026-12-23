@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 277 ZGB"
 weight: 99
 date: 2026-11-26
-lastmod: 2026-11-26
+lastmod: 2026-12-23
 description: "Rechtsprechungsübersicht zu Art. 277 ZGB (Dauer der Unterhaltspflicht und Volljährigenunterhalt): Leitentscheide des Bundesgerichts und kantonale Praxis zu Erstausbildung, persönlicher und wirtschaftlicher Zumutbarkeit, Kontaktabbruch, zweistufiger Methode und Unterhaltsrangordnung."
 tags: ["Rechtsprechung", "ZGB", "Volljährigenunterhalt", "Kindesunterhalt", "Ausbildung", "Zumutbarkeit", "Kontaktabbruch", "Rangordnung"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_162/2026 vom 11.11.2026 unter II. Weitere Entscheide; Belegprüfung gegen den Originalvolltext auf relevancy.bger.ch (entscheidsuche.ch ohne Treffer)."
   - date: 2026-11-26
     by: "Antigravity"
     model: "gemini-2.5-pro"
@@ -70,6 +74,13 @@ Die Rechtsprechung zu Art. 277 ZGB gliedert sich in zwei Hauptbereiche: Die dogm
 ---
 
 ## II. Weitere Entscheide
+
+### **Aufhebung des Volljährigenunterhalts bei über zehnjähriger Kontaktverweigerung ohne belegte medizinische Gründe**
+[BGer 5A_162/2026 vom 11.11.2026 E. 3.1, 7.1.2, 7.2.2, 8.2, 8.7](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.11.2026_5A_162/2026)
+* **Sachverhalt:** Eine 2003 geborene Studentin, die seit September 2023 in den Niederlanden studierte, lehnte seit über zehn Jahren jeden auch nur minimalen Kontakt zu ihrem geschiedenen Vater ab, änderte ohne dessen Wissen ihren Namen und bezog gestützt auf eine im Scheidungsurteil von 2009 bzw. der Verfügung vom 27. Mai 2010 genehmigte Regelung Unterhaltsbeiträge von monatlich Fr. 1'680.-- zuzüglich Kinderzulagen von Fr. 320.--. Auf Abänderungsklage des Vaters vom Februar 2022 hob das Kantonsgericht Freiburg die Unterhaltspflicht ab dem 1. August 2024 auf. Die Tochter berief sich insbesondere auf psychische Diagnosen (u. a. Autismus-Spektrum-Störung, CPTSD) sowie auf fehlende Kontaktversuche des Vaters nach ihrem Wegzug ins Ausland und vorübergehende Unterhaltsrückstände.
+* **Kernaussage:** Auch wenn eine ablehnende Haltung des Kindes während der Minderjährigkeit aufgrund einer schwierigen und spannungsgeladenen Familiengeschichte noch nachvollziehbar war, darf vom inzwischen erwachsenen Kind erwartet werden, das in der Kindheit gewonnene Bild vom Elternteil eigenständig zu überprüfen. Beharrt das volljährige Kind über mehr als zehn Jahre auf der Verweigerung selbst minimaler schriftlicher Kontakte und degradiert den Vater zum blossen «Zahlvater», wird diesem weiterer Volljährigenunterhalt nach Art. 277 Abs. 2 ZGB persönlich unzumutbar. Macht das Kind gesundheitliche Gründe geltend, trifft es – selbst bei allfälliger Geltung des uneingeschränkten Untersuchungsgrundsatzes nach Art. 296 Abs. 1 ZPO (dessen Anwendbarkeit auf den Volljährigenunterhalt ausdrücklich offenbleibt) – eine Mitwirkungspflicht zur Vorlage schlüssiger, aktueller fachärztlicher Berichte; bleiben die medizinischen Gründe unbelegt und ist keine krankheitsbedingte Unfähigkeit zur Unterscheidung zwischen Erlebtem und nicht Erlebtem erstellt, scheidet eine Entlastung analog zu BGer 5A_706/2022 aus.
+
+---
 
 ### **Präzisierung der Unterhaltsrangordnung und Behandlung nicht gemeinsamer Kinder**
 [BGer 5A_615/2025 vom 09.09.2026 E. 4.1, 4.3](https://entscheidsuche.ch/view/CH_BGer_005_5A-615-2025_2026-09-09)

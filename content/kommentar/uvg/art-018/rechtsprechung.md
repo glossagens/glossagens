@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 18 UVG"
 weight: 99
 date: 2026-07-18
-lastmod: "2026-08-31"
-description: "Übersicht der Rechtsprechung zu Art. 18 UVG — Invalidenrente, Kausalzusammenhang, Bemessung des Invaliditätsgrades, Beweiswert medizinischer Gutachten und Ausschluss der analogen Anwendung von Art. 26/26bis IVV (BGer 8C_65/2026, 8C_188/2026, 8C_254/2025)."
+lastmod: 2026-12-23
+description: "Übersicht der Rechtsprechung zu Art. 18 UVG — Invalidenrente, Kausalzusammenhang, Bemessung des Invaliditätsgrades, Verwertbarkeit der Restarbeitsfähigkeit, Beweiswert medizinischer Gutachten und Ausschluss der analogen Anwendung von Art. 26/26bis IVV (BGer 8C_114/2026, 8C_65/2026, 8C_188/2026, 8C_254/2025)."
 tags: ["Rechtsprechung", "UVG", "Invalidenrente", "Invalidität", "Beweiswert", "Status quo sine"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 8C_114/2026 vom 26. November 2026 (publ. 23.12.2026) unter III. Weitere BGer-Entscheide integriert (Verwertbarkeit der Restarbeitsfähigkeit auf dem ausgeglichenen Arbeitsmarkt nach Art. 18 Abs. 1 UVG i.V.m. Art. 7 Abs. 1 und Art. 16 ATSG). Prüfweg: entscheidsuche-Suche nach 8C_114/2026 ergab 0 Treffer; Originalvolltext direkt ab http://relevancy.bger.ch/cgi-bin/JumpCGI?id=26.11.2026_8C_114/2026 (ISO-8859-1) geladen und Sachverhalt, Dispositiv sowie Erwägungen 2–5 wörtlich geprüft (Belegprüfung D.1)."
   - date: 2026-08-31
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -95,6 +99,13 @@ revisions:
 
 ## III. Weitere BGer-Entscheide
 
+### BGer 8C_114/2026 — Verwertbarkeit der Restarbeitsfähigkeit (Pausenbedarf, Toilettennähe und Gehdistanz)
+
+[BGer 8C_114/2026 vom 26. November 2026, E. 3.2–3.3, E. 5](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=26.11.2026_8C_114/2026) (3er-Besetzung, Gutheissung der Suva-Beschwerde)
+
+* **Sachverhalt:** Ein 1964 geborener Bohrgehilfe erlitt 2020 bei einem Arbeitsunfall unter anderem eine Beckenringfraktur, eine Urethraverletzung und eine Rhabdomyolyse. Die Suva sprach ihm gestützt auf das Zumutbarkeitsprofil (leichte, überwiegend sitzende Tätigkeiten, Gehdistanz 4 × 300 m/Tag, zusätzliche betriebsunübliche Pausen von insgesamt einer Stunde täglich wegen schwerer Inkontinenz) eine Invalidenrente bei einem Invaliditätsgrad von 14 % zu. Das Versicherungsgericht des Kantons St. Gallen hielt die Restarbeitsfähigkeit für unverwertbar und verpflichtete die Suva zur Ausrichtung einer 100-%-Invalidenrente.
+* **Kernaussage:** Das Bundesgericht hob den kantonalen Entscheid auf und bestätigte den Einspracheentscheid der Suva (E. 5, Dispositiv Ziff. 1). Die Unverwertbarkeit der Restarbeitsfähigkeit auf dem hypothetisch ausgeglichenen Arbeitsmarkt (Art. 7 Abs. 1 ATSG) ist eine vom Bundesgericht frei überprüfbare Rechtsfrage und wird nicht leichthin angenommen (E. 3.2–3.3). Der ausgeglichene Arbeitsmarkt bietet durchaus Stellen mit der Möglichkeit zu jederzeitigen Pausen bei Bedarf und umfasst auch Nischenarbeitsplätze; wegen der generellen Fürsorgepflicht der Arbeitgeberin lässt ein allfälliger Überzeugungs- und Integrationsaufwand nicht auf ein unrealistisches Entgegenkommen schliessen (E. 5). Zudem sind die meisten Betriebe heute mit einer Vielzahl sanitärer Anlagen ausgestattet, sodass eine Toilette in Arbeitsplatznähe innerhalb der zumutbaren Gehdistanz von 4 × 300 m pro Tag aufgesucht werden kann; die Anforderungen an eine optimal angepasste Tätigkeit sind daher nicht realitätsfremd (E. 5).
+
 ### BGer 8C_17/2026 — Kausalzusammenhang in der Unfallversicherung
 
 [BGer 8C_17/2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-17-2026_2026-06-29.html) (29. Juni 2026) — Gutheissung einer Beschwerde, die den adäquaten Kausalzusammenhang zwischen einem Unfall und einem Gesundheitsschaden betraf. Das Bundesgericht bestätigte seine Rechtsprechung, dass der natürliche Kausalzusammenhang zu bejahen ist, wenn der Unfall eine ursächliche Bedingung für den Gesundheitsschaden war, und der adäquate Kausalzusammenhang nach den etablierten Kriterien zu prüfen ist.
@@ -115,4 +126,4 @@ revisions:
 
 Die Hilflosenentschädigung nach Art. 10 UVG ist eine **andere Leistung**, die nicht an den Invaliditätsgrad, sondern an die Hilflosigkeit (dauernde Pflegebedürftigkeit) anknüpft. Die Invalidenrente (Art. 18 UVG) kann kumulativ mit einer Hilflosenentschädigung bezogen werden, sofern beide Voraussetzungen erfüllt sind. Das Referenzalter (Art. 18 Abs. 1 UVG) gilt nur für die Invalidenrente, nicht für die Hilflosenentschädigung.
 
-*Letzte Aktualisierung: 2026-08-22*
+*Letzte Aktualisierung: 2026-12-23*

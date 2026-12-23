@@ -2,7 +2,7 @@
 title: "Rechtsprechung zu Art. 18 DBG"
 weight: 99
 date: 2026-12-22
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 description: "Übersicht der Leitentscheide und weiteren Entscheide zu Art. 18 DBG — Begriff der selbstständigen Erwerbstätigkeit, gewerbsmässiger Liegenschaften-, Wertschriften- und Kunsthandel, Präponderanzmethode, Beteiligungen im Geschäftsvermögen (inkl. Belegarzt-Klinikaktien), Privatentnahme, Buchführung und landwirtschaftliche Grundstücke."
 tags:
   - "Rechtsprechung"
@@ -12,13 +12,17 @@ tags:
   - "Präponderanzmethode"
   - "Kapitalgewinne"
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 9C_695/2025 vom 30.11.2026 (5er-Besetzung) unter II. Weitere Entscheide (nun 17 Entscheide: 7 BGE, 10 weitere Entscheide). Prüfweg: `search_by_case_number` auf entscheidsuche.ch ergab 0 Treffer; französischer Originalvolltext über `http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.11.2026_9C_695/2025` (ISO-8859-1) abgerufen und Sachverhalt, E. 4–6 sowie Dispositiv wörtlich geprüft."
   - date: 2026-12-22
     by: "Antigravity"
     model: "inherit"
     note: "Erstkommentierung der Rechtsprechungsübersicht zu Art. 18 DBG; 16 ausgewählte Entscheide (7 Leitentscheide des Bundesgerichts als BGE und 9 weitere Bundesgerichts- sowie kantonale Entscheide inkl. BGer 9C_347/2025 vom 30.11.2026) anhand der Volltexte auf entscheidsuche.ch verifiziert."
 ---
 
-Die nachstehende Auswahl dokumentiert die Leitentscheide des Bundesgerichts sowie jüngere höchstrichterliche und kantonale Urteile zu Art. 18 DBG. Alle zitierten Entscheide werden nach der Fundstelle bzw. dem Urteilsdatum auf [entscheidsuche.ch](https://entscheidsuche.ch) verlinkt.
+Die nachstehende Auswahl dokumentiert die Leitentscheide des Bundesgerichts sowie jüngere höchstrichterliche und kantonale Urteile zu Art. 18 DBG. Alle zitierten Entscheide werden nach der Fundstelle bzw. dem Urteilsdatum auf [entscheidsuche.ch](https://entscheidsuche.ch) (bzw. bei noch nicht indexierten Neuentscheiden direkt auf die amtliche Publikation des Bundesgerichts) verlinkt.
 
 ## I. Leitentscheide
 
@@ -65,6 +69,11 @@ Die nachstehende Auswahl dokumentiert die Leitentscheide des Bundesgerichts sowi
 [BGer 9C_347/2025 vom 30. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-347-2025_2026-11-30.html) (E. 4–7)
 * **Sachverhalt:** Ein selbstständig praktizierender Belegarzt hatte 25 Namenaktien der Klinikbetreibergesellschaft erworben, weil die Belegarztverträge und Statuten eine solche Beteiligung zur Ausübung der operativen Belegarzttätigkeit und Nutzung der Klinikinfrastruktur voraussetzten. Bei deren Veräusserung im Jahr 2015 machte er einen steuerfreien privaten Kapitalgewinn nach Art. 16 Abs. 3 DBG sowie Vertrauensschutz aus früherer unbeanstandeter Deklaration als Privatvermögen geltend.
 * **Kernaussage:** Auch eine Minderheitsbeteiligung ohne beherrschenden Einfluss gehört zum Geschäftsvermögen nach Art. 18 Abs. 2 DBG, wenn sie aufgrund vertraglicher oder faktischer Vorgaben in einer «hinreichend engen Beziehung» zur eigenen Erwerbstätigkeit steht, indem sie deren Ausübung ermöglicht oder die Ertragschancen direkt verbessert (E. 4.3.2, 5.2). Fehlt eine konkrete frühere behördliche Überprüfung der Vermögenszuordnung, vermag die blosse Entgegennahme der Wertschriftenverzeichnis-Deklaration keinen Vertrauensschutz gegen die spätere Umqualifizierung zu begründen (E. 7).
+
+**Gewerbsmässiger Liegenschaftenhandel durch Baukonsortium trotz 20-jähriger Haltedauer und Zwangsversteigerung; AHV-Abzug von Amtes wegen (5er-Besetzung)**  
+[BGer 9C_695/2025 vom 30. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=30.11.2026_9C_695/2025) (E. 4–6)
+* **Sachverhalt:** Ein Bauingenieur schloss im April 2001 mit zwei Architekten eine schriftliche Vereinbarung zum gemeinsamen Erwerb, Umbau und anschliessenden En-bloc-Weiterverkauf einer Liegenschaft (acht Mietwohnungen und ein Gewerbelokal) zu je einem Drittel (Finanzierung zu 80 % mit Fremdmitteln, Übernahme des Ingenieurdossiers gegen Honorar durch den Beschwerdeführer, Projektführung durch einen der Architekten). Nach einem 2012 ausgebrochenen Gesellschafterstreit wurde die Liegenschaft nach rund 20-jähriger Haltedauer im November 2021 aufgrund eines Zivilurteils öffentlich versteigert; die Genfer Steuerbehörde besteuerte den Gewinnanteil als Einkommen aus selbstständiger Erwerbstätigkeit nach Art. 18 Abs. 2 DBG, ohne den AHV-Beitragsabzug anzupassen.
+* **Kernaussage:** Bilden mehrere Personen für ein Immobilienprojekt eine einfache Gesellschaft (Baukonsortium nach Art. 530 OR) und setzen einzelne Gesellschafter dabei ihre Fachkenntnisse als Immobilienprofis für Rechnung aller ein, vermutet das Bundesgericht in 5er-Besetzung eine selbstständige Erwerbstätigkeit, wobei auch dem bloss finanziell mitwirkenden Gesellschafter die Tätigkeit des leitenden Spezialisten zugerechnet wird (E. 4.3–4.4, 4.6.1). Gehört das Grundstück wegen der Projektanlage und der 80-prozentigen Fremdfinanzierung von Anfang an zum Geschäftsvermögen (Art. 18 Abs. 2 DBG), ändern weder ein behaupteter Vorsorgezweck noch der Zeitablauf von 20 Jahren noch die gerichtlich angeordnete Versteigerung etwas an dieser Qualifikation (E. 4.1, 4.6.2–4.6.4). Qualifiziert eine Steuerbehörde einen Gewinn neu als Einkommen aus selbstständiger Erwerbstätigkeit um, hat sie jedoch von Amtes wegen die darauf geschuldeten AHV-Beiträge nach Art. 33 Abs. 1 lit. d DBG zu schätzen und durch Bilanzkorrektur zurückzustellen; unterlässt sie dies, führt dies im Bundesgerichtsverfahren von Amtes wegen zur teilweisen Gutheissung und Rückweisung an die Veranlagungsbehörde (E. 5.1–5.2, E. 6 für die kantonalen und kommunalen Steuern nach Art. 9 Abs. 2 lit. d StHG).
 
 **Kanzleisynergien: Anwalt mit 50 %-Beteiligung an Treuhand-AG (Anwendungsfall)**  
 [BGer 9C_54/2025 vom 19. November 2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-54-2025_2025-11-19.html) (E. 1.2, E. 4–7)

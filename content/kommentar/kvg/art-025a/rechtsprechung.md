@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 25a KVG"
 weight: 99
 date: 2026-07-24
-lastmod: 2026-12-05
+lastmod: 2026-12-23
 description: "Übersicht der verifizierten Entscheide zu Art. 25a KVG — Pflegefinanzierung, Restfinanzierung, Wirtschaftlichkeitsgebot, interkantonale Zuständigkeit"
 tags: ["Rechtsprechung", "KVG", "Pflegefinanzierung", "Restfinanzierung"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von SG VSG KV 2026/3 vom 30. Oktober 2026 (E. 3.1, 3.3, 3.3.3–3.3.4, 4.1) unter II. Weitere Entscheide; Link auf entscheidsuche.ch-PDF (ohne Anker), Sachverhalt und Kernaussage gegen PDF-Volltext via curl/pdftotext geprüft."
   - date: 2026-12-05
     by: "Antigravity"
     model: "Antigravity"
@@ -20,7 +24,7 @@ revisions:
     note: "Neuanlage — alle Entscheide via opencaselaw-MCP (cite, get_case_brief, find_leading_cases) verifiziert"
 ---
 
-## Leitentscheide (BGE)
+## I. Leitentscheide
 
 ### [BGE 144 V 280](https://mcp.opencaselaw.ch/entscheid/bge_BGE_144_V_280), E. 3.1–3.3, 7.4, 7.4.3
 - **Thema**: Systemwechsel Pflegefinanzierung; drei Kostenkategorien; kantonale Höchstansätze
@@ -54,7 +58,7 @@ revisions:
 
 ---
 
-## Weitere Bundesgerichtsentscheide
+## II. Weitere Entscheide
 
 ### [BGer 9C_721/2025, 9C_722/2025 v. 17.8.2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_721_2025), E. 5.4.4 — abstrakte Normenkontrolle (5er-Besetzung)
 - **Sachverhalt:** Thurgauer Spitex-Organisation und Geschäftsführer fochten u.a. § 43a Abs. 3 TG KVV an, der den Tarif für Grundpflege durch angestellte Angehörige auf Fr. 50.50/h festlegte.
@@ -108,6 +112,13 @@ revisions:
 - **Kernaussage**: Bestätigt, dass die kantonale Restfinanzierung auch bei Heimaufenthalt den effektiven Pflegebedarf abdecken muss; der Selbstbehalt von max. 20 % des höchsten OKP-Beitrags darf nicht überschritten werden.
 - **Einschlägig für**: Art. 25a Abs. 5 (Selbstbehalt, Heimaufenthalt)
 - **Verifiziert via**: opencaselaw-MCP (case-brief)
+
+### [SG VSG KV 2026/3 v. 30.10.2026](https://www.entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_KV-2026-3_2026-10-30.pdf), E. 3.1, 3.3, 3.3.3–3.3.4, 4.1 — Versicherungsgericht des Kantons St. Gallen (Abteilung III)
+- **Thema**: Grundpflege durch angestellte Eltern; Übertragung der Schadenminderungs- und Beistandspflicht bei Minderjährigen; krankheitsbedingter Mehraufwand
+- **Sachverhalt:** Die bei einer Spitex-Organisation angestellte Mutter eines elfjährigen Knaben mit Asperger-Syndrom und ADHS schnitt diesem monatlich zweimal die Fingernägel (je 5 Minuten) und einmal die Zehennägel (5 Minuten), total 15 Minuten pro Monat (Positionen 10108 und 10109 des Spitex-Leistungskatalogs). Die Krankenversicherung verweigerte die Vergütung unter Berufung auf die Schadenminderungspflicht bzw. die elterliche Fürsorgepflicht (Sorge und Obhut), da gegenüber einem gleichaltrigen Kind kein krankheitsbedingter Mehraufwand vorliege.
+- **Kernaussage:** Das Versicherungsgericht übertrug die bisher hauptsächlich zu pflegenden Ehegatten ergangene Rechtsprechung zur nicht verrechenbaren Pflege (BGE 145 V 161 E. 3.3.2) im Grundsatz auf die Frage, was einem Elternteil eines minderjährigen Kindes im Rahmen der Schadenminderungspflicht sowie der elterlichen Sorge und Obhut (Art. 272 und Art. 296 ZGB) zuzumuten ist. Eine pauschale Streichung angeordneter Leistungen unter dem Titel der Schadenminderungs-, Beistands- oder Fürsorgepflicht ist unzulässig; massgebend sind stets die gesamten konkreten Umstände des Einzelfalls. Da laut Pflegedokumentation beim Versicherten gegenüber einem gleichaltrigen Kind ein erheblicher krankheitsbedingter Mehraufwand bestand (Angst vor dem Schneiden, teilweise Verweigerung, Notwendigkeit von gutem Zureden und Handmassage sowie aufwändige Unterstützung im Alltag), der bei der Bedarfsermittlung durch die Pflegefachfrau bereits genügend berücksichtigt worden war, durften die Positionen 10108 und 10109 nicht gekürzt werden (Gutheissung der Beschwerde).
+- **Einschlägig für**: Art. 25a Abs. 1 KVG, Art. 7 Abs. 2 lit. c KLV (Grundpflege durch Angehörige, Schadenminderungspflicht und elterliche Fürsorgepflicht)
+- **Verifiziert via**: entscheidsuche.ch PDF-Volltext (`curl` + `pdftotext -enc UTF-8`)
 
 ---
 

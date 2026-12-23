@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 6 UVG"
 weight: 99
 date: 2026-07-03
-lastmod: 2026-12-18
+lastmod: 2026-12-23
 description: "Übersicht der Entscheide zu Art. 6 UVG: Unfallbegriff und ungewöhnlicher äusserer Faktor, Schreckereignis, ärztlicher Eingriff, Listenverletzung nach Abs. 2 und Entlastungsbeweis, Behandlungsschäden nach Abs. 3, Status quo sine sowie Beweiswert versicherungsinterner Berichte."
 tags: ["Rechtsprechung", "UVG", "Unfallversicherung", "Unfallbegriff", "Ungewöhnlichkeit", "Listenverletzung", "Entlastungsbeweis", "Status quo sine", "Schreckereignis", "Behandlungsschaden", "Beweiswert"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_60/2026 vom 18. November 2026 (E. 1, 3.1–3.2, 4, 5.1–5.2.2, 6) zu Dahinfallen der natürlichen Kausalität bei Status quo sine vel ante, Beweislast des Unfallversicherers, geringen Zweifeln an versicherungsinternen Beurteilungen aufgrund fachärztlicher Gegenmeinung mit intraoperativen Arthroskopiebefunden sowie direkter Rückweisung an den Versicherer zur externen Begutachtung nach Art. 44 ATSG unter «Kausalität, Status quo sine und Beweisrecht»; Entscheid auf entscheidsuche.ch geprüft (0 Treffer via search_by_case_number; Vorinstanz ZG VG S 2024 76 vom 28.11.2025 gefunden), Sachverhalt, Kernaussagen und Pinpoints gegen den deutschen Originalvolltext ab relevancy.bger.ch (ISO-8859-1) verifiziert und auf diesen verlinkt."
   - date: 2026-12-18
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -238,6 +242,19 @@ revisions:
   - Die Frage nach einer «reinen Unfallfolge» ist ungenau bzw. verwirrlich formuliert, da Teilursächlichkeit genügt; umgekehrt genügt eine bloss als «möglich» eingestufte Kausalität dem Beweismass der überwiegenden Wahrscheinlichkeit nicht (E. 5.1). Die Rückweisung zu erneuter Abklärung mit noch offenem Ausgang gilt auch hinsichtlich eines Teilaspekts als vollständiges Obsiegen der beschwerdeführenden Versicherung (E. 6).
 - **Vorinstanz**: [BL KG 725 25 23 vom 13. November 2025](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_002_725-25-23_2025-11-13.pdf) — teilweise abgeändert
 - **Einschlägig für**: Merkmale 11 und 14
+
+---
+
+### [BGer 8C_60/2026 vom 18. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=18.11.2026_8C_60/2026)
+- **Thema**: Dahinfallen der natürlichen Unfallkausalität (Status quo ante / Status quo sine); Beweislast des Unfallversicherers; geringe Zweifel an versicherungsinterner Beurteilung trotz ausführlicher Replik bei Gegenmeinung mit intraoperativen Befunden; Rückweisung zur Begutachtung nach Art. 44 ATSG
+- **Sachverhalt**: Ein 1972 geborener, seit 2012 im Strassenunterhalt tätiger Versicherter blieb am 12. Dezember 2022 beim Schneeräumen mit einer Schaufel am Boden hängen und erlitt einen Schlag in die rechte Schulter. Nach konservativer Behandlung (Erstbehandlung am 15. Dezember 2022; im Arztzeugnis UVG vom 15. Januar 2024 dokumentierte SLAP-Läsion und Supraspinatussehnen-Teilruptur) wurde die Schulter am 22. Januar 2024 arthroskopisch operiert. Gestützt auf eine versicherungsmedizinische Beurteilung von Dr. med. B. vom 15. März 2024 (vorbestehende Veränderungen im MRI vom 3. Januar 2023, keine strukturellen unfallbedingten Läsionen mangels echtzeitlicher Pseudoparalyse, Abheilung einer Schulterdistorsion oder -kontusion innert vier bis sechs Wochen) stellte die Suva ihre Leistungen per 21. Januar 2024 ein und verneinte die Kostenübernahme für die Operation. Im Beschwerdeverfahren reichte der Versicherte eine Stellungnahme seines behandelnden Orthopäden Dr. med. C. ein, die Dr. med. B. in einer weiteren Beurteilung zu widerlegen suchte; das Verwaltungsgericht des Kantons Zug wies die Beschwerde ab.
+- **Kernaussagen**:
+  - Die Leistungspflicht nach Art. 6 Abs. 1 UVG entfällt bei einem durch den Unfall verschlimmerten oder erst manifest gewordenen krankhaften Vorzustand erst, wenn der Status quo ante oder Status quo sine erreicht ist, der Unfall also keine natürliche Ursache des Gesundheitsschadens mehr bildet. Da es sich um eine anspruchsaufhebende Tatsache handelt, trägt der Unfallversicherer die Beweislast für das Dahinfallen jeder kausalen Bedeutung unfallbedingter Ursachen mit überwiegender Wahrscheinlichkeit; die blosse Möglichkeit genügt nicht (E. 3.1).
+  - Bestehen auch nur geringe Zweifel an der Zuverlässigkeit und Schlüssigkeit versicherungsinterner ärztlicher Feststellungen, sind ergänzende Abklärungen vorzunehmen (E. 3.2). Auch wenn das kantonale Gericht darlegte, weshalb es dem sich ausführlich äussernden Versicherungsmediziner folgte (Unfallmechanismus, fehlende echtzeitliche Pseudoparalyse, klinischer Verlauf), vermochte es die fachärztlich begründete, namentlich auch auf die intraoperativen Arthroskopiebefunde vom 22. Januar 2024 und die begrenzte Aussagekraft der vorangegangenen Bildgebung gestützte abweichende Kausalitätsbeurteilung des behandelnden Orthopäden nicht derart zu entkräften, dass auch nur geringe Zweifel ausgeschlossen werden konnten (E. 5.2.1).
+  - Weil umgekehrt auch nicht unbesehen auf den behandelnden Orthopäden abgestellt werden kann, blieb der rechtserhebliche Sachverhalt (Erreichen des Status quo sine vel ante bis zum 21. Januar 2024) ungenügend abgeklärt. Gestützt auf den Untersuchungsgrundsatz (Art. 43 Abs. 1 ATSG) wies das Bundesgericht die Sache direkt an die Suva zurück, damit sie im Verfahren nach Art. 44 ATSG eine versicherungsexterne Begutachtung veranlasst und neu verfügt (E. 5.2.1 f.; Dispositiv Ziff. 1).
+  - Bei Streitigkeiten über den Fallabschluss mit Einstellung von Taggeld- und Heilkostenleistungen prüft das Bundesgericht den für beide Rechtsverhältnisse erheblichen Sachverhalt frei (Art. 97 Abs. 2, Art. 105 Abs. 3 BGG; E. 1). Die Rückweisung gilt auch dann als vollständiges Obsiegen der versicherten Person im Kosten- und Entschädigungspunkt, wenn sie nur im Eventualantrag beantragt wurde (E. 6).
+- **Vorinstanz**: [ZG VG S 2024 76 vom 28. November 2025](https://entscheidsuche.ch/docs/ZG_Verwaltungsgericht/ZG_VG_001_S-2024-76_2025-11-28.pdf) — aufgehoben
+- **Einschlägig für**: Merkmale 12 und 14
 
 ---
 

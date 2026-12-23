@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 286 StGB"
 weight: 99
 date: 2026-08-30
-lastmod: "2026-08-30"
+lastmod: 2026-12-23
 description: "Übersicht der Rechtsprechung zu Art. 286 StGB — Hinderung einer Amtshandlung: Erfolgsdelikt, hinreichend konkrete Amtshandlung, Flucht vor Kontrolle, Anstiftung bei Kundgebungen, Selbstbegünstigung und Mittäterschaft."
 tags: ["Rechtsprechung", "StGB", "Hinderung einer Amtshandlung", "Amtshandlung", "Beamtenbegriff", "Selbstbegünstigung", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 6B_473/2026 vom 3. Dezember 2026 (Hinderung einer Amtshandlung durch Verketten mit PVC-Rohren und Sitzenbleiben bei Räumung einer Besetzung trotz Vermerk «passiv» im Polizeirapport; keine Berufung auf Art. 10/11 EMRK bei Besetzung eines Privatgrundstücks ohne Zutrittsrecht, E. 1.2, 2.1–2.2, 3.1–3.3). Auf entscheidsuche.ch nicht indexiert (0 Treffer); Original-Volltext direkt ab relevancy.bger.ch geladen, gegen den französischen Wortlaut geprüft und auf relevancy.bger.ch verlinkt."
   - date: 2026-08-30
     by: "Claude Code"
     model: "glm-5.1"
@@ -38,7 +42,16 @@ revisions:
 
 ---
 
-## II. Weitere BGer- und BGE-Entscheide
+## II. Weitere Entscheide
+
+### [BGer 6B_473/2026 vom 3. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.12.2026_6B_473/2026) E. 1.2, 2.1–2.2, 3.1–3.3 — Verketten mit PVC-Rohren bei Räumung einer Besetzung; kein Schutz durch Art. 10/11 EMRK auf Privatgrund
+
+- **Gericht/Abteilung**: Bundesgericht, I. strafrechtliche Abteilung (Dreierbesetzung: Muschietti [Präsident], Wohlhauser, Glassey; Gerichtsschreiberin Meriboute).
+- **Sachverhalt**: Eine Demonstrantin besetzte ohne Berechtigung ein Privatgrundstück einer Aktiengesellschaft und leistete am 30. März 2021 den ab 7:20 Uhr ergangenen polizeilichen Aufforderungen zum Vollzug einer zivilgerichtlichen Räumungsverfügung keine Folge. Sie blieb bis zu ihrer Anhaltung um 18:30 Uhr auf dem Boden sitzen, nachdem sie sich mittels PVC-Rohren um ihre Arme an drei weitere Demonstrantinnen gekettet hatte, sodass sie von der Polizei ausgelöst und entfernt werden musste. Im Polizeirapport war ihr Verhalten bei der Anhaltung mit dem angekreuzten Feld «passiv» vermerkt. Die Vorinstanz (Cour d'appel pénale du Tribunal cantonal vaudois) bestätigte die Verurteilung wegen Hinderung einer Amtshandlung nach Art. 286 StGB (15 Tagessätze Geldstrafe zu Fr. 30.–, bedingt bei zwei Jahren Probezeit).
+- **Kernaussage**: Das Bundesgericht wies die Beschwerde ab, soweit darauf einzutreten war. Für Art. 286 StGB genügt zwar blosser Ungehorsam nicht; erforderlich ist jedoch eine gewisse Aktivität, welche die Amtshandlung erschwert, behindert oder verzögert (E. 2.1). Auch wenn im Polizeirapport bei der Anhaltung das Kästchen «passiv» angekreuzt war, stellt das Sitzenbleiben auf dem Boden in Verbindung mit dem Verketten der Arme mittels PVC-Rohren an drei weitere Demonstrierende eine aktive Widerstandshandlung dar, die das polizeiliche Räumungseingreifen erschwerte und über blossen Ungehorsam hinausging; subjektiv genügt Eventualvorsatz, wobei die Beschwerdeführerin um den Räumungszweck wusste und sich gezielt zu Widerstandszwecken ankettete (E. 2.1–2.2). Weder Art. 10 EMRK noch Art. 11 EMRK vermitteln ein Recht, zur Ausübung der Meinungs- oder Versammlungsfreiheit in ein Privatgrundstück einzudringen; bei einer friedlichen, aber unberechtigten Besetzung auf Privatgrund kann sich die demonstrierende Person gegenüber der Anwendung von Art. 286 StGB nicht auf Art. 10 oder 11 EMRK berufen (E. 3.1.3, 3.2–3.3).
+- **Einschlägig für**: Art. 286 StGB, Art. 16, 22 BV, Art. 10, 11 EMRK (aktiver Widerstand durch Verketten mit PVC-Rohren, Polizeirapport-Vermerk «passiv», Besetzung auf Privatgrund).
+
+---
 
 ### [BGE 133 IV 97](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-133-IV-97_2007.html) E. 6 — Selbstbegünstigung und hinreichend konkrete Amtshandlung
 

@@ -1,7 +1,7 @@
 ---
 title: "Datenschutzrecht der Schweiz"
 date: 2026-10-27
-lastmod: 2026-10-27
+lastmod: 2026-12-23
 description: "Systematik des schweizerischen Datenschutzrechts: Verfassungsrechtliche Grundlagen (Art. 13 Abs. 2 BV), das totalrevidierte DSG, Bearbeitungsgrundsätze, Abgrenzung von Privaten und Bundesorganen, Rechte der betroffenen Personen, Aufsicht durch den EDÖB und strafrechtliche Sanktionen."
 tags: ["Datenschutz", "DSG", "Datenschutzgesetz", "Privatsphäre", "informationelle Selbstbestimmung", "EDÖB", "Auskunftsrecht", "Personendaten", "Profiling"]
 typ: grundlage
@@ -21,8 +21,13 @@ normen:
   - { gesetz: dsg, art: art-031 }
   - { gesetz: dsg, art: art-034 }
   - { gesetz: dsg, art: art-041 }
+  - { gesetz: dsg, art: art-070 }
 stichworte: ["Datenschutz", "Datenschutzgesetz", "DSG", "informationelle Selbstbestimmung", "Personendaten", "Bearbeitungsgrundsätze", "Auskunftsrecht", "EDÖB", "Rechtfertigungsgrund", "Datensicherheit", "Profiling", "DSGVO"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 4A_4/2026 vom 17. November 2026 (Übergangsrecht nach Art. 70 DSG für hängige Zivilklagen; Abgrenzung persönlicher Daten eines GmbH-Geschäftsführers von Gesellschaftsdaten nach Art. 5 lit. a/b und Art. 25 DSG). Volltext auf relevancy.bger.ch geprüft (entscheidsuche.ch ohne Treffer); Art. 5 und 70 DSG über Fedlex geprüft."
   - date: 2026-10-27
     by: "Antigravity"
     model: "Gemini 3.8 Flash"
@@ -76,6 +81,7 @@ Das Bundesgesetz über den Datenschutz (DSG, SR 235.1) konkretisiert den Verfass
 1. **Persönlicher Schutzbereich (Nur natürliche Personen)**: Ein zentraler Paradigmenwechsel des revDSG gegenüber dem alten Recht von 1992 ist die Beschränkung des Schutzobjekts auf *natürliche Personen* (Art. 1 und Art. 2 Abs. 1 DSG). Daten juristischer Personen (z.B. AG, GmbH, Vereine) fallen nicht mehr unter das DSG; deren Schutz richtet sich nach dem allgemeinen Zivilrecht ([Art. 28 ZGB](/kommentar/zgb/art-028/)), dem Lauterkeitsrecht (UWG) oder dem Strafrecht (z.B. Art. 162 StGB). Damit schloss die Schweiz zur europäischen Regelungstradition der DSGVO auf.
 2. **Sachlicher Geltungsbereich**: Das Gesetz erfasst das Bearbeiten von Personendaten durch private Personen und Bundesorgane (Art. 2 Abs. 1 DSG). Ausgenommen sind ausschliesslich persönliche und familiäre Bearbeitungen ohne Aussenbezug (Art. 2 Abs. 2 lit. a DSG), parlamentarische Beratungen der Bundesversammlung (lit. b) sowie hängige Gerichts- und Strafverfahren, in denen das jeweilige Prozessrecht vorgeht (lit. c).
 3. **Räumlicher Geltungsbereich (Marktortprinzip)**: Das DSG gilt für Sachverhalte, die sich in der Schweiz auswirken, selbst wenn sie im Ausland veranlasst werden (Art. 3 Abs. 1 DSG). Ausländische Unternehmen, die Waren oder Dienstleistungen in der Schweiz anbieten oder das Verhalten von Personen in der Schweiz beobachten, unterstehen dem schweizerischen Datenschutzrecht und müssen unter bestimmten Voraussetzungen eine Schweizer Vertretung bezeichnen (Art. 14 DSG).
+4. **Zeitlicher Geltungsbereich (Übergangsrecht, Art. 70 DSG)**: Nach Art. 70 DSG gilt das alte Recht von 1992 nur noch für laufende Untersuchungen des EDÖB sowie für hängige Beschwerden gegen erstinstanzliche Entscheide, die vor dem 1. September 2023 ergangen sind. Im Umkehrschluss findet das revidierte DSG sofort Anwendung auf Zivilklagen, die am 1. September 2023 noch in erster Instanz hängig waren und in denen vor dem Inkrafttreten noch kein erstinstanzlicher Entscheid vorlag; Art. 70 DSG gilt nicht nur für Verwaltungsverfahren, sondern ausdrücklich auch für Zivilprozesse ([BGer 4A_4/2026 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_4A_4/2026) E. 3.1.4, E. 3.3). Für juristische Personen führte dies zum Wegfall der Aktivlegitimation auch in bereits eingeleiteten, erstinstanzlich noch hängigen Auskunftsklagen (BGer 4A_4/2026 E. 3.3).
 
 ---
 
@@ -96,6 +102,8 @@ In [BGE 136 II 508](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-136-II-
 > — BGE 136 II 508 E. 3.2
 
 Das Bundesgericht vertritt einen *relativen Personenbezug*: Massgebend ist, ob der Datenbearbeiter oder ein Dritter mit vernünftigem Aufwand an Mitteln und Zeit die Identität aufdecken kann. Dynamische IP-Adressen stellen nach dieser Rechtsprechung für denjenigen Personendaten dar, der über die rechtlichen und tatsächlichen Mittel verfügt, die Identität des Anschlussinhabers beim Provider in Erfahrung zu bringen.
+
+Obschon der Begriff der Personendaten nach Art. 5 lit. a DSG weit auszulegen ist und auch berufliche sowie soziale Zusammenhänge einschliesst, bleiben die Daten einer juristischen Person aufgrund des rechtlichen Trennungsprinzips (Art. 52 ZGB) strikt von den Personendaten ihrer Organe oder der hinter ihr stehenden natürlichen Personen geschieden ([BGer 4A_4/2026 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_4A_4/2026) E. 4.1.1, E. 4.3). Auch bei einer Einpersonengesellschaft führt eine wirtschaftliche Personenidentität nicht automatisch zu einer Identität der Personendaten: Informationen über die Geschäftstätigkeit der Gesellschaft, deren Unterstellung unter einen Gesamtarbeitsvertrag oder kontrollierte Arbeitnehmende sind keine Personendaten des Geschäftsführers, selbst wenn dessen Name in Berichten funktional als Organ oder Patron erwähnt wird (BGer 4A_4/2026 E. 4.2 f.).
 
 ### Besonders schützenswerte Personendaten {#besonders-schuetzenswerte-daten}
 
@@ -201,6 +209,8 @@ Die Auskunft ist grundsätzlich innert 30 Tagen schriftlich oder in der Form, in
 
 Das Auskunftsrecht darf auch zur Vorbereitung eines künftigen Zivilprozesses genutzt werden ([BGE 144 III 519](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-519_2018.html#consideration_5.2.1) E. 5.2.1). Die Grenze bildet das Rechtsmissbrauchsverbot: Es darf nicht zu einer verpönten Beweisausforschung missbraucht werden, wenn das Begehren ausschliesslich prozessfremden Schikanen oder reiner Neugier dient ([BGE 147 III 139](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-139_2021.html#consideration_1.7.2) E. 1.7.2: «Sowohl für den materiellen Anspruch auf Auskunft nach Datenschutzgesetz als auch für den zivilprozessualen Anspruch auf Beweisabnahme gilt sodann, dass diese nicht zu einer verpönten Beweisausforschung missbraucht werden dürfen»).
 
+In persönlicher Hinsicht setzt das Auskunftsrecht nach [Art. 25 Abs. 1 DSG](/kommentar/dsg/art-025/) i.V.m. Art. 5 lit. b DSG voraus, dass eigene Personendaten der gesuchstellenden natürlichen Person bearbeitet werden; ein Anspruch auf Auskunft über Daten Dritter besteht nicht ([BGer 4A_4/2026 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_4A_4/2026) E. 4.1.2, E. 4.1.4). Organe oder Alleingesellschafter einer juristischen Person können über ihr eigenes Auskunftsrecht deshalb nicht mittelbar Daten herausverlangen, die ausschliesslich die Gesellschaft (oder deren Mitarbeitende) betreffen — ein Durchgriff kommt nur dort in Betracht, wo sich die bearbeiteten Daten zugleich unmittelbar auf die natürliche Person selbst beziehen (BGer 4A_4/2026 E. 4.2 f.).
+
 Einschränkungen der Auskunft sind nur unter den engen Voraussetzungen von [Art. 26 DSG](/kommentar/dsg/art-026/) zulässig (gesetzliche Geheimhaltungspflichten, überwiegende Interessen Dritter oder überwiegende eigene Interessen des Verantwortlichen, wenn die Daten nicht an Dritte weitergegeben werden).
 
 ### Weitere Betroffenenrechte {#weitere-betroffenenrechte}
@@ -254,11 +264,13 @@ Ein besonderes Merkmal des schweizerischen Rechts ist das strafrechtliche Sankti
 - **Auftragsbearbeitungsverträge (AVV) abschliessen**: Wer Dienstleister (SaaS, Cloud, Hosting, HR) einbindet, muss sicherstellen, dass schriftliche Vereinbarungen gemäss Art. 9 DSG vorliegen, welche die datenschutzkonforme Bearbeitung und Datensicherheit garantieren.
 - **Data-Breach-Prozesse definieren**: Bei Vorfällen mit hohem Risiko für Betroffene tickt die Uhr: Art. 24 DSG verlangt die Meldung an den EDÖB *so rasch als möglich*. Unternehmen benötigen ein Notfallkonzept zur raschen Risikobewertung.
 - **Auskunftsbegehren strukturiert behandeln**: Auskunftsbegehren nach Art. 25 DSG müssen in der Regel binnen 30 Tagen beantwortet werden. Die vorsätzliche Erteilung falscher oder unvollständiger Auskunft ist strafbar (Art. 60 Abs. 1 lit. b DSG).
+- **Auskunftsbegehren von Organen und juristischen Personen abgrenzen**: Juristische Personen besitzen unter dem revDSG kein datenschutzrechtliches Auskunftsrecht mehr — auch nicht in am 1. September 2023 erstinstanzlich hängigen Zivilverfahren (Art. 70 DSG). Verlangen Geschäftsführer oder Alleingesellschafter Auskunft nach [Art. 25 DSG](/kommentar/dsg/art-025/), beschränkt sich der Anspruch auf Angaben über diese natürliche Person selbst, nicht auf Daten über die Gesellschaft oder deren Personal (BGer 4A_4/2026 E. 4.3).
 
 ### Für betroffene Personen {#praxishinweise-betroffene}
 
 - **Formlose Auskunftsbegehren**: Ein Auskunftsbegehren bedarf keiner besonderen Begründung und ist kostenlos. Es genügt ein schriftliches oder elektronisches Gesuch unter Beilage einer Identitätskopie.
 - **Auskunft zur Vorbereitung von Ansprüchen**: Das Auskunftsrecht darf zulässigerweise genutzt werden, um Tatsachen für arbeitsrechtliche, versicherungsrechtliche oder haftpflichtrechtliche Streitigkeiten zu beschaffen. Erst wenn das Gesuch rein schikanös oder mutwillig ist, greift der Einwand des Rechtsmissbrauchs.
+- **Keine mittelbare Auskunft für Gesellschaften**: Geschäftsführer oder Alleingesellschafter einer AG oder GmbH können über ihr persönliches Auskunftsrecht keine Informationen über den Geschäftsbetrieb der Gesellschaft oder kontrollierte Arbeitnehmende erzwingen (BGer 4A_4/2026 E. 4.3). Hierfür bleiben gesellschafts-, vertrags- oder zivilprozessrechtliche Einsichtsrechte massgebend.
 - **Anzeige an den EDÖB**: Bei systematischen Missständen oder verweigerter Zusammenarbeit durch Datenbearbeiter kann jede Person den EDÖB informieren, damit dieser eine aufsichtsrechtliche Untersuchung einleitet.
 
 ---
@@ -278,6 +290,7 @@ Ein besonderes Merkmal des schweizerischen Rechts ist das strafrechtliche Sankti
 | [BGE 142 III 263](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-263_2016.html#consideration_2.1) | Videoüberwachung in Liegenschaft | Videoüberwachung in Wohnliegenschaften berührt die Privatsphäre; Beseitigung und Unterlassung stützen sich auf das Zusammenspiel von Art. 28 ZGB und DSG. |
 | [BGE 138 III 425](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-425_2012.html#consideration_4.1) | Bonitätsdaten, Wirtschaftsauskunftei | Bearbeitung und Weitergabe von Bonitätsdaten durch Auskunfteien bedürfen eines überwiegenden Interesses und unterliegen strengen Aktualitäts- und Relevanzanforderungen. |
 | [BGE 148 II 349](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-148-II-349_2022.html#consideration_4.1) | Informationspflicht, Amtshilfe | Tragweite der behördlichen Informationspflicht bei der Beschaffung und Weitergabe von Personendaten Dritter im internationalen Steueramtshilfeverfahren. |
+| [BGer 4A_4/2026 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_4A_4/2026) | Art. 5 lit. a/b, Art. 25, Art. 70 DSG, Auskunftsrecht GmbH und Geschäftsführer | Art. 70 DSG gilt auch für am 1. September 2023 in erster Instanz hängige Zivilklagen (Wegfall der Aktivlegitimation juristischer Personen). Daten über die Gesellschaft und deren Arbeiter sind auch bei einer Einpersonengesellschaft keine Personendaten des Geschäftsführers. |
 
 ---
 

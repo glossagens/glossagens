@@ -2,10 +2,14 @@
 title: "Art. 296 — Untersuchungs- und Offizialgrundsatz"
 weight: 296
 date: 2026-09-06
-lastmod: 2026-10-15
+lastmod: 2026-12-23
 description: "Praxiskommentar zu Art. 296 ZPO — Untersuchungs- und Offizialgrundsatz: amtswegige Sachverhaltsermittlung im Kindesunterhalt, Mitwirkungspflicht bei Abstammungsabklaerung, Entscheidung ohne Bindung an Parteiantraege, Durchgriff auf nachehelichen Unterhalt."
 tags: ["ZPO", "Untersuchungsgrundsatz", "Untersuchungsmaxime", "Offizialgrundsatz", "Kindesunterhalt", "Amtswegige Sachverhaltsermittlung", "Offizialmaxime", "Abstammung"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_575/2026 vom 27. November 2026 (E. 4, 5.1–5.4, 6) zu vorsorglichen Unterhaltsbeiträgen im Eheschutz- und Rückweisungsverfahren sowie zur Aktualisierungspflicht nach Art. 296 Abs. 1 ZPO anhand sofort verfügbarer Beweismittel in Abs. B und Praxishinweise eingearbeitet. Prüfweg: Suche auf entscheidsuche.ch (search_by_case_number: 0 Treffer), anschliessend Abruf des französischen Originalvolltexts über relevancy.bger.ch und wörtliche Belegprüfung von Sachverhalt, Dispositiv und Erwägungen."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -61,6 +65,10 @@ Art. 296 Abs. 1 ZPO verpflichtet das Gericht, den Sachverhalt **von Amtes wegen 
 
 > **Leitsatz.** Die im Kindesunterhaltsverfahren geltende strenge Untersuchungsmaxime (Art. 296 Abs. 1 ZPO) enthebt die Parteien von der subjektiven Beweislast oder Beweisfuehrungslast, befreit sie aber nicht davon, die erforderlichen Unterlagen herauszugeben und bei der Sachverhaltsabklaerung mitzuwirken (BGE 147 III 265 E. 2.4.7; BGE 151 III 261 E. 2.4).
 
+**Vorsorgliche Unterhaltsbeiträge im Eheschutz- und Rückweisungsverfahren ([BGer 5A_575/2026 vom 27. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=27.11.2026_5A_575/2026)):** Im Rahmen eines nach bundesgerichtlicher Rückweisung hängigen Eheschutzverfahrens präzisierte das Bundesgericht die Anforderungen an die Sachverhaltsabklärung bei der Bemessung vorläufiger Unterhaltsbeiträge («acomptes» / «contributions provisoires») bis zum Endentscheid (teilweise Gutheissung und Rückweisung, Dispositiv Ziff. 1):
+- **Aktualisierungspflicht im Rückweisungsverfahren (E. 5.3):** Stellen sich Kinderbelange, verpflichtet die uneingeschränkte Untersuchungsmaxime nach Art. 296 Abs. 1 ZPO die kantonale Instanz nach einer Rückweisung durch das Bundesgericht, die für ihren Entscheid massgebenden Tatsachen im Rahmen der Rückweisungspunkte zu aktualisieren. Betrifft die Rückweisung die Berechnung des Kinderunterhalts, kann die unterhaltsberechtigte Partei verlangen, dass Veränderungen der finanziellen Verhältnisse der Eltern und der Kinder auch bei der Bemessung vorläufiger Unterhaltsbeiträge berücksichtigt werden.
+- **Prüfung anhand sofort verfügbarer Beweismittel (E. 5.1–5.3, E. 4, E. 6):** Von dem Gericht, das über vorläufige Unterhaltsbeiträge entscheidet, kann zwar keine detaillierte und erschöpfende Prüfung der finanziellen Verhältnisse wie im Endentscheid verlangt werden; es muss aber **anhand der sofort verfügbaren Beweismittel** die Mittel und den Bedarf der Familie feststellen, die voraussichtlich nach einer Prima-facie-Prüfung im Endentscheid zu berücksichtigen sein werden, damit der Zweck vorsorglicher Massnahmen — den Unterhaltsgläubiger vor ernsthaften finanziellen Schwierigkeiten zu bewahren — nicht vereitelt wird (E. 5.2). Im konkreten Fall war es willkürlich (Art. 9 BV), dass die Vorinstanz weder die neu geltend gemachten und urkundlich zum Beweis verstellten Kinderkosten (öffentliche Schule, Kantine, Transport, psychologische Betreuung; E. 5.3) noch die erhöhten Bedarfspositionen der Ehefrau (E. 5.2) sowie deren Einkommensrückgang auf eine Invalidenrente (5'796.45 Fr. statt bisher angerechneter 7'409.95 Fr.; E. 5.1) abklärte und den Antrag auf vorläufige Ehegattenunterhaltsbeiträge überging (E. 4). Demgegenüber wies das Bundesgericht die Rüge ab, das Einkommen des selbstständigerwerbenden Ehemannes hätte anhand seiner Privatentnahmen geschätzt werden müssen (E. 5.4).
+
 ### C. Mitwirkungspflicht bei Abstammungsabklaerung (Abs. 2)
 
 Art. 296 Abs. 2 ZPO statuiert eine **zwingende Mitwirkungspflicht** fuer Parteien und Dritte bei der Abstammungsabklaerung:
@@ -103,6 +111,7 @@ Art. 296 Abs. 3 ZPO befreit das Gericht von der Bindung an die Parteiantraege (O
 5. Die amtswegige Sachverhaltsermittlungspflicht (Abs. 1) geht ueber die Fragepflicht nach Art. 56 ZPO hinaus. Das Gericht muss den Sachverhalt selbststaendig und vollstaendig aufklaeren, nicht nur Rueckfragen stellen.
 6. Fuer den Kindesunterhalt gewonnene Erkenntnisse duerfen fuer den nachehelichen Unterhalt nicht ausgeblendet werden. Fuer ausschliesslich den nachehelichen Unterhalt betreffende Streitpunkte bleibt es bei der Verhandlungsmaxime (BGE 152 III 257 E. 7.1).
 7. Die zweistufig-konkrete Methode ist verbindlich. Abstrakte Methoden und Quotenmethoden sind unzulaessig (BGE 147 III 265 E. 6.2–6.6).
+8. Bei vorsorglichen Unterhaltsbeiträgen («acomptes») im hängigen Eheschutz- oder Rückweisungsverfahren sind veränderte Kinderkosten sowie Einkommen und Bedarf der Parteien anhand der sofort verfügbaren Beweismittel prima facie abzuklären und zu aktualisieren ([BGer 5A_575/2026 vom 27. November 2026 E. 5.1–5.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=27.11.2026_5A_575/2026)).
 
 ---
 

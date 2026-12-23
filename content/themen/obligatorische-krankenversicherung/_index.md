@@ -1,7 +1,7 @@
 ---
 title: "Das System der obligatorischen Krankenversicherung (OKP)"
 date: 2026-10-26
-lastmod: 2026-10-26
+lastmod: 2026-12-23
 description: "Umfassender Leitfaden zum schweizerischen Krankenversicherungssystem (OKP nach KVG): Obligatorium, Leistungskatalog, Kopfprämien, Franchise, Selbstbehalt, Spitalbeitrag, alternative Versicherungsmodelle, Abrechnung und Kassenwechsel."
 tags: ["Krankenversicherung", "KVG", "OKP", "Grundversicherung", "Franchise", "Selbstbehalt", "Kopfprämie", "Prämienverbilligung", "Sozialversicherungsrecht"]
 typ: institution
@@ -11,12 +11,17 @@ normen:
   - { gesetz: bv, art: art-117 }
   - { gesetz: kvg, art: art-003 }
   - { gesetz: kvg, art: art-025 }
+  - { gesetz: kvg, art: art-025a }
   - { gesetz: kvg, art: art-032 }
   - { gesetz: kvg, art: art-061 }
   - { gesetz: kvg, art: art-064 }
   - { gesetz: kvg, art: art-065 }
 stichworte: ["Krankenversicherung", "Grundversicherung", "OKP", "Franchise", "Selbstbehalt", "Spitalbeitrag", "Kopfprämie", "Wahlfranchise", "Aufnahmezwang", "Freizügigkeit", "Tiers garant", "Tiers payant", "Hausarztmodell", "Telmed", "HMO", "Prämienverbilligung", "Kassenwechsel"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von SG Versicherungsgericht KV 2026/3 vom 30. Oktober 2026 (Grundpflege durch Angehörige nach Art. 25a KVG / Art. 7 KLV, Übertragung der Schadenminderungsregel gemäss BGE 145 V 161 auf die elterliche Pflege, Verbot pauschaler Kürzung). Volltext von KV 2026/3 via entscheidsuche.ch (pdftotext) sowie BGE 145 V 161 (HTML) geprüft; pruefen.py und build-check.sh bestanden."
   - date: 2026-10-26
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -109,6 +114,8 @@ Gestützt auf [Art. 25 KVG](/kommentar/kvg/art-025/) umfasst die OKP:
 * **Pflegeleistungen**: Leistungen der häuslichen Krankenpflege (*Spitex*) und im Pflegeheim nach [Art. 25a KVG](/kommentar/kvg/art-025a/).
 * **Mutterschaft**: Kontrolluntersuchungen, Ultraschall, Geburtsvorbereitung, Entbindung und Stillberatung nach Art. 29 KVG.
 * **Medizinische Rehabilitation und Transportkosten**: Transport- und Rettungskosten zu 50 % bis zu gesetzlichen Jahresgrenzen (Art. 26 und 27 KLV).
+
+Bei [Pflegeleistungen nach Art. 25a KVG](/kommentar/kvg/art-025a/) können auch bei einer Spitex-Organisation angestellte Familienangehörige ohne pflegerische Fachausbildung Massnahmen der *Grundpflege* (Art. 7 Abs. 2 lit. c Ziff. 1 KLV) zulasten der OKP erbringen, während Leistungen der Untersuchungs- und Behandlungspflege (Art. 7 Abs. 2 lit. b KLV) Fachpersonen vorbehalten bleiben ([BGE 145 V 161](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-145-V-161_2019.html#consideration_5.1) E. 5.1). Nicht verrechenbar ist allerdings jener Aufwand, der Familienangehörigen im Rahmen der sozialversicherungsrechtlichen Schadenminderungspflicht und Ehegatten aufgrund ihrer Beistandspflicht nach Art. 159 Abs. 3 ZGB zumutbar ist ([BGE 145 V 161](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-145-V-161_2019.html#consideration_3.3.2) E. 3.3.2). Diese Grundsätze hat das Versicherungsgericht des Kantons St. Gallen auf die elterliche Pflege minderjähriger Kinder (Art. 272 und 296 ZGB) übertragen und zugleich festgehalten, dass eine pauschale Leistungskürzung unter Berufung auf die elterliche Fürsorgepflicht unzulässig ist: Massgebend sind stets die konkreten Umstände des Einzelfalls; ergibt sich aus der Pflegedokumentation ein krankheitsbedingter Mehraufwand (etwa 15 Minuten pro Monat für das Nägelschneiden bei einem elfjährigen Kind mit Asperger-Syndrom und ADHS wegen Angst und Verweigerung), darf die Krankenkasse die Vergütung nicht streichen ([SG Versicherungsgericht KV 2026/3 vom 30. Oktober 2026](https://entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_KV-2026-3_2026-10-30.pdf) E. 3.3.3 f.).
 
 ### Was die Grundversicherung NICHT bezahlt {#leistungsausschlusse}
 
@@ -354,6 +361,11 @@ Wer mit Prämien oder Kostenbeteiligungen im Rückstand ist, darf den Krankenver
 * Möchte man auch die Zusatzversicherungen (VVG) wechseln, muss man bei der neuen Kasse zuerst den Gesundheitsfragebogen einreichen und die **schriftliche, vorbehaltlose Aufnahmebestätigung** abwarten, bevor man die alten Zusatzversicherungen kündigt. Im Gegensatz zur Grundversicherung darf die neue Kasse den Aufnahmeantrag für Zusatzversicherungen jederzeit grundlos ablehnen oder Vorbehalte anbringen.
 * Die Grundversicherung kann problemlos bei Kasse A geführt werden, während die Zusatzversicherung bei Kasse B verbleibt. Kassen dürfen dies nicht verweigern.
 
+### Grundpflege durch Angehörige: Bedarfsabklärung und Dokumentationspflicht {#pflege-durch-angehoerige}
+
+* **Spitex-Anstellung und Leistungsabgrenzung:** Angehörige ohne pflegerische Fachausbildung können nur Leistungen der *Grundpflege* (Art. 7 Abs. 2 lit. c Ziff. 1 KLV) über die OKP abrechnen, wenn sie bei einer anerkannten Spitex-Organisation angestellt sind (BGE 145 V 161 E. 5.1); Untersuchungs- und Behandlungspflege erfordert eine Fachausbildung.
+* **Krankheitsbedingten Mehraufwand dokumentieren:** Gegenüber pflegenden Eltern darf die Krankenkasse Bedarfspositionen nicht pauschal mit dem Hinweis auf die elterliche Fürsorgepflicht kürzen (SG Versicherungsgericht KV 2026/3 E. 3.3.4). In der Bedarfsabklärung (Art. 8a KLV) und der laufenden Pflegedokumentation sollte deshalb konkret festgehalten werden, worin der krankheits- oder behinderungsbedingte Mehraufwand gegenüber gleichaltrigen Kindern besteht (z. B. Verweigerung, Beruhigungs- oder Motivationsaufwand).
+
 ## Leitentscheide {#leitentscheide}
 
 | Entscheid | Gegenstand | Kernaussage |
@@ -368,6 +380,8 @@ Wer mit Prämien oder Kostenbeteiligungen im Rückstand ist, darf den Krankenver
 | [BGE 141 V 546](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-141-V-546_2015.html#consideration_4.) E. 4.1 | Alternative Versicherungsmodelle und Tiers payant | Verbindlichkeit vertraglicher Wahleinschränkungen bei Managed-Care- und Hausarztmodellen sowie deren Verhältnis zum Vergütungssystem des Tiers payant. |
 | [BGE 144 V 380](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-144-V-380_2018.html#consideration_6.2) E. 6.2.1 | Kassenwechsel und Ausstände (Art. 64a KVG) | Ein Wechsel des Krankenversicherers ist bei Zahlungsrückständen solange ausgeschlossen, bis alle Prämien, Kostenbeteiligungen und Betreibungskosten getilgt sind. |
 | [BGE 145 I 26](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-145-I-26_2019.html#consideration_6.1) E. 6.1 | Prämienverbilligung IPV (Art. 65 KVG) | Kantone müssen die Bundesvorgabe zur 50%igen Verbilligung für Kinder und junge Erwachsene aus unteren und mittleren Einkommen wirksam umsetzen. |
+| [BGE 145 V 161](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-145-V-161_2019.html#consideration_5.1) E. 3.3.2 & E. 5.1 | Pflegeleistungen durch Angehörige (Art. 25a KVG) | Angestellte Familienangehörige ohne Fachausbildung können Grundpflege zulasten der OKP erbringen (nicht Behandlungspflege); Grenze bildet die Schadenminderungs- bzw. eheliche Beistandspflicht. |
+| [SG Versicherungsgericht KV 2026/3 vom 30.10.2026](https://entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_KV-2026-3_2026-10-30.pdf) E. 3.3.3 f. | Elterliche Grundpflege und Schadenminderungspflicht | Übertragung von BGE 145 V 161 auf Eltern minderjähriger Kinder: Keine pauschale Kürzung unter Berufung auf die elterliche Fürsorgepflicht; Einzelfallwürdigung des krankheitsbedingten Mehraufwands (Nägelschneiden bei Asperger-Syndrom/ADHS). |
 
 ## Literatur {#literatur}
 

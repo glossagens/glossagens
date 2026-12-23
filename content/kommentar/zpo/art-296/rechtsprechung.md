@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 296 ZPO"
 weight: 99
 date: 2026-09-06
-lastmod: 2026-09-06
+lastmod: 2026-12-23
 description: "Rechtsprechung zu Art. 296 ZPO: Untersuchungs- und Offizialgrundsatz, amtswegige Sachverhaltsermittlung im Kindesunterhalt, Mitwirkungspflicht bei Abstammungsabklaerung, Entscheidung ohne Bindung an Parteiantraege."
 tags: ["Rechtsprechung", "ZPO", "Untersuchungsmaxime", "Offizialmaxime", "Kindesunterhalt", "Abstammung", "Mitwirkungspflicht"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 5A_575/2026 vom 27. November 2026 (E. 4, 5.1–5.4, 6) unter II. Weitere Entscheide ergänzt und Abschnittsgliederung an I. Leitentscheide / II. Weitere Entscheide angeglichen (bisherige Einträge inhaltlich unverändert). Prüfweg: Suche auf entscheidsuche.ch (search_by_case_number: 0 Treffer), anschliessend Abruf des französischen Originalvolltexts über relevancy.bger.ch und wörtliche Belegprüfung von Sachverhalt, Dispositiv und Erwägungen."
   - date: 2026-09-06
     by: "Claude Code"
     model: "claude-5-sonnet-20250902"
@@ -14,7 +18,7 @@ revisions:
 
 # Rechtsprechungssammlung zu Art. 296 ZPO
 
-## Bundesgerichtsentscheide (publiziert — BGE)
+## I. Leitentscheide
 
 ### BGE 145 III 393 (2019)
 - **Thema**: Art. 279 Abs. 1, 304, 306 Abs. 2 und 3 ZGB, Art. 299 ZPO; Vertretung des minderjaehrigen Kindes im selbststaendigen Kindesunterhaltsprozess durch den obhutsberechtigten Elternteil; Frage der Interessenkollision
@@ -54,7 +58,14 @@ revisions:
 
 ---
 
-## Bundesgerichtsentscheide (nicht publiziert)
+## II. Weitere Entscheide
+
+### BGer 5A_575/2026 vom 27. November 2026
+- **Thema**: Art. 296 Abs. 1 ZPO; uneingeschränkter Untersuchungsgrundsatz im Eheschutz- und Rückweisungsverfahren; Bemessung vorsorglicher Unterhaltsbeiträge («acomptes») anhand sofort verfügbarer Beweismittel
+- **Sachverhalt**: Nach Aufhebung eines Eheschutz-Berufungsurteils durch das Bundesgericht (5A_429/2024 vom 3. März 2025) beantragte die Ehefrau während des hängigen Rückweisungsverfahrens vorläufige monatliche Unterhaltsbeiträge («acomptes») für die beiden minderjährigen Kinder sowie für sich selbst. Der Einzelrichter des Waadtländer Kantonsgerichts sprach am 15. Mai 2026 lediglich Akontozahlungen für die Kinder von insgesamt 4'500 Fr. zu, ohne den Antrag der Ehefrau auf eigene vorläufige Beiträge zu behandeln, ohne deren krankheitsbedingten Einkommensrückgang auf eine Invalidenrente und deren erhöhte Auslagen zu prüfen und ohne die neu geltend gemachten Kinderkosten vollständig abzuklären. Das Bundesgericht hiess die Beschwerde teilweise gut, hob die Verfügung auf und wies die Sache zu neuer Entscheidung zurück (Dispositiv Ziff. 1).
+- **Kernaussage**: Stellen sich Kinderbelange, verpflichtet die uneingeschränkte Untersuchungsmaxime (Art. 296 Abs. 1 ZPO) das kantonale Gericht nach einer bundesgerichtlichen Rückweisung, die massgebenden Tatsachen im Rahmen der Rückweisungspunkte zu aktualisieren (E. 5.3). Bei der Festsetzung vorsorglicher Unterhaltsbeiträge («acomptes» / «contributions provisoires») kann zwar keine erschöpfende Prüfung wie im Endentscheid verlangt werden; das Gericht muss jedoch anhand der sofort verfügbaren Beweismittel die Mittel und den Bedarf der Familie prima facie feststellen, die voraussichtlich im Endentscheid zu berücksichtigen sein werden (E. 5.2). Im konkreten Fall war es willkürlich (Art. 9 BV), dass die Vorinstanz weder die durch Urkunden zum Beweis verstellten neuen Kinderkosten (öffentliche Schule, Kantine, Transport, psychologische Betreuung; E. 5.3) noch die erhöhten Bedarfspositionen der Ehefrau (E. 5.2) sowie den Einkommensrückgang auf eine Invalidenrente von 5'796.45 Fr. (gegenüber bisher angerechneten 7'409.95 Fr.; E. 5.1) abklärte und den Antrag auf eigene vorläufige Beiträge der Ehefrau überging (E. 4). Die Rüge betreffend Schätzung des Einkommens des selbstständigerwerbenden Ehemannes anhand von Privatentnahmen wurde mangels rechtsgenüglicher Begründung abgewiesen (E. 5.4).
+- **Einschlägig für**: Abs. 1 (uneingeschränkter Untersuchungsgrundsatz); Sachverhaltsaktualisierung im Rückweisungsverfahren; vorsorgliche Unterhaltsbeiträge im Eheschutz
+- **Link**: [BGer 5A_575/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=27.11.2026_5A_575/2026)
 
 ### BGer 5A_183/2026 vom 9. Juni 2026
 - **Thema**: Art. 296 ZPO; Untersuchungs- und Offizialmaxime im Kindesunterhaltsverfahren; Verletzung des rechtlichen Gehoers
@@ -76,8 +87,6 @@ revisions:
 
 ---
 
-## Kantonale Entscheide
-
 ### VS BZG C1 25 88 (2026)
 - **Thema**: Art. 296 Abs. 1 und 3 ZPO; Untersuchungs- und Offizialmaxime im Kindesunterhaltsverfahren
 - **Kernaussage**: Das Gericht erforscht den Sachverhalt von Amtes wegen (Art. 296 Abs. 1 ZPO). In Kinderbelangen ist das Gericht nicht an die Parteiantraege gebunden (Art. 296 Abs. 3 ZPO). Bestaetigt die uneingeschraenkte Untersuchungsmaxime und die Offizialmaxime im Kindesunterhaltsverfahren.
@@ -98,4 +107,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-09-06*
+*Letzte Aktualisierung: 2026-12-23*

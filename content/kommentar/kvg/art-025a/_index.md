@@ -2,10 +2,14 @@
 title: "Art. 25a — Pflegeleistungen bei Krankheit"
 weight: 25
 date: 2026-07-24
-lastmod: 2026-12-05
+lastmod: 2026-12-23
 description: "Kommentar zu Art. 25a KVG — Pflegefinanzierung, Restfinanzierung der Pflegekosten, Wirtschaftlichkeitsgebot, kantonaler Ermessenspielraum, Hauspflege durch Angehörige"
 tags: ["KVG", "Krankenversicherung", "Pflegefinanzierung", "Restfinanzierung", "Spitex"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von SG VSG KV 2026/3 vom 30. Oktober 2026 (E. 3.1, 3.3, 3.3.3–3.3.4, 4.1) zu Grundpflege durch angestellte Eltern und Schadenminderungs-/Fürsorgepflicht bei Minderjährigen; Link auf entscheidsuche.ch-PDF (ohne Anker), alle Aussagen gegen PDF-Volltext via curl/pdftotext sowie BGE 145 V 161 E. 3.3.2 via entscheidsuche.ch geprüft."
   - date: 2026-12-05
     by: "Antigravity"
     model: "Antigravity"
@@ -49,6 +53,8 @@ revisions:
 **7** **Hauspflege durch angestellte Familienangehörige — Grundpflege ja, Behandlungspflege nein.** Bei einer Organisation der Krankenpflege und Hilfe zu Hause (Spitex) angestellte Familienangehörige können grundsätzlich auch **ohne pflegerische Fachausbildung** Massnahmen der Grundpflege gemäss Art. 7 Abs. 2 lit. c Ziff. 1 KLV zulasten der OKP erbringen; ein «gewisses Anlernen» genügt (BGE 145 V 161, E. 5.1). Demgegenüber erfordern Vorkehren der **Untersuchungs- und Behandlungspflege** nach Art. 7 Abs. 2 lit. b KLV entsprechende berufliche Fähigkeiten — hierfür ist eine pflegerische Ausbildung Voraussetzung, da der Verordnungsgeber für diese Leistungen höhere Beiträge vorsieht und ein erhebliches Missbrauchs- und Gesundheitsrisiko bestünde, würden fachlich nicht ausgebildete Angehörige solche Leistungen zulasten der OKP abrechnen können (BGE 145 V 161, E. 5.1, 5.1.1–5.1.3). Diese Abgrenzung bestätigt das Bundesgericht unter Verweis auf die bundesrätliche Systematik der KLV-Anhänge, welche zwischen Grund- und Behandlungspflege differenziert (BGer 8C_44/2012, E. 4.2; BGer 8C_226/2014, E. 4.1).
 
 **7a** **Pflegebedarfsermittlung und Abgrenzung Haushaltsführung vs. Pflege.** Die Ermittlung des Pflegebedarfs obliegt der versicherten Person, die einen konkreten Nachweis zu erbringen hat; die blosse Behauptung, es bestehe Pflegebedarf, genügt nicht (BGE 138 V 377, E. 4.2). Rein haushältliche Verrichtungen und Hilfestellungen im Alltag, die nicht spezifisch krankheits- oder behinderungsbedingt sind, fallen nicht unter den Begriff der Pflegeleistungen im Sinne von Art. 25a Abs. 1 KVG (BGer 9C_912/2017, E. 4.2; BGer 9C_446/2017, E. 3.1).
+
+**7b** **Schadenminderungspflicht und elterliche Fürsorgepflicht bei Angehörigenpflege für Kinder (kantonale Praxis).** Nach der Rechtsprechung des Bundesgerichts ist zulasten der OKP nicht verrechenbar, was Familienangehörigen im Rahmen der Schadenminderungspflicht — und einem Ehegatten im Besonderen aufgrund der ehelichen Beistandspflicht nach Art. 159 Abs. 3 ZGB — an nicht zu entschädigender Pflege zuzumuten ist ([BGE 145 V 161 E. 3.3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-145-V-161_2019.html#consideration_3.3.2); trotz fehlender ausdrücklicher gesetzlicher Grundlage im Bereich der OKP als allgemeines Prinzip des Sozialversicherungsrechts angewendet, worauf in der Lehre kritisch hingewiesen wird, vgl. [SG VSG KV 2026/3 vom 30. Oktober 2026](https://www.entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_KV-2026-3_2026-10-30.pdf), E. 3.3 mit Verweis auf Hardy Landolt). Das Versicherungsgericht des Kantons St. Gallen hat diese bisher hauptsächlich zu pflegenden Ehegatten ergangene Rechtsprechung im Grundsatz auf die Frage übertragen, was einem Elternteil eines minderjährigen Kindes im Rahmen der Schadenminderungspflicht sowie der elterlichen Sorge und Obhut (insbesondere Art. 272 und Art. 296 ZGB) an nicht zu entschädigender Pflege zuzumuten ist ([SG VSG KV 2026/3 vom 30. Oktober 2026](https://www.entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_KV-2026-3_2026-10-30.pdf), E. 3.3.3). Eine pauschale Streichung angeordneter Leistungen unter dem Titel der Schadenminderungs-, Beistands- oder Fürsorgepflicht ist unzulässig; vielmehr sind stets die gesamten konkreten Umstände des Einzelfalls zu würdigen ([SG VSG KV 2026/3 vom 30. Oktober 2026](https://www.entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_KV-2026-3_2026-10-30.pdf), E. 3.3.3 f.). Im konkreten Fall verpflichtete das Gericht die Krankenkasse, das Schneiden der Finger- und Zehennägel eines elfjährigen Sohnes mit Asperger-Syndrom und ADHS durch die bei einer Spitex-Organisation angestellte Mutter im Umfang von 15 Minuten pro Monat (Positionen 10108 und 10109 des Spitex-Leistungskatalogs) zu vergüten: Zwar erscheint diese Verrichtung isoliert betrachtet im Rahmen der elterlichen Pflichten grundsätzlich zumutbar, doch belegte die Pflegedokumentation gegenüber einem gleichaltrigen Kind einen krankheitsbedingten Mehraufwand (Angst vor dem Schneiden, teilweise Verweigerung, Notwendigkeit von gutem Zureden und Handmassage sowie aufwändiger Unterstützungsbedarf im Alltag), den die Pflegefachfrau bei der Bedarfsermittlung bereits hinreichend berücksichtigt hatte ([SG VSG KV 2026/3 vom 30. Oktober 2026](https://www.entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_KV-2026-3_2026-10-30.pdf), Sachverhalt A.a und E. 3.1, 3.3.4, 4.1).
 
 > **Annotation**
 >
@@ -109,6 +115,7 @@ revisions:
 - Art. 10, 11 ELG — Ergänzungsleistungen bei Heimaufenthalt
 - Art. 21 ELG — Zuständigkeitsperpetuierung (Analogiefigur)
 - Art. 49 Abs. 1 BV — Vorrang des Bundesrechts
+- Art. 159 Abs. 3, Art. 272, 296 ZGB — Eheliche Beistandspflicht, elterliche Sorge und Obhut
 
 ## Literaturhinweise
 

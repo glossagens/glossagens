@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 261 ZPO"
 weight: 99
 date: 2026-07-18
-lastmod: 2026-12-01
+lastmod: 2026-12-23
 description: "Übersicht der Rechtsprechung zu Art. 261 ZPO — Vorsorgliche Massnahmen, Glaubhaftmachung, nicht leicht wiedergutzumachender Nachteil, Kasuistik."
 tags: ["Rechtsprechung", "ZPO", "Summarisches Verfahren", "Vorsorgliche Massnahmen", "Kasuistik"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung von BGer 5A_575/2026 vom 27. November 2026 unter II. Weitere Entscheide des Bundesgerichts (vorsorgliche Unterhaltszahlungen / «Vorschüsse» im hängigen Eheschutzverfahren anhand sofort verfügbarer Beweismittel). Prüfweg: entscheidsuche.ch via search_by_case_number abgefragt (total: 0); französischen Originalvolltext direkt von relevancy.bger.ch geladen (ISO-8859-1) und Sachverhalt, Kernaussage sowie Pinpoints (E. 1.2–1.4, 2.3, 4, 5.1–5.4) wörtlich geprüft."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -63,6 +67,14 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts
+
+### [BGer 5A_575/2026 vom 27. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=27.11.2026_5A_575/2026)
+- **Thema**: Vorsorgliche Unterhaltsbeiträge («Vorschüsse») im hängigen Eheschutzverfahren — Pflicht zur Berücksichtigung aktueller Einkommens- und Bedarfsverhältnisse anhand sofort verfügbarer Beweismittel
+- **Kernaussage**: Bei sog. «Vorschüssen» (*«acomptes»*) während eines hängigen Eheschutzverfahrens handelt es sich der Sache nach um vorsorgliche Unterhaltsbeiträge (*«contributions provisoires»*), die an den späteren Sachentscheid anzurechnen sind (E. 5.2). Vom Massnahmegericht kann dabei zwar keine erschöpfende Prüfung der finanziellen Verhältnisse wie im Sachentscheid verlangt werden; es muss jedoch anhand der sofort verfügbaren Beweismittel die aktuellen Einkünfte und Bedarfspositionen der Familie feststellen, deren Berücksichtigung nach einer Prima-facie-Prüfung im Sachentscheid anzunehmen ist (E. 5.2). Stellt das Gericht stattdessen blind auf veraltete Zahlen einer früheren Verfügung ab und übergeht belegte Einkommenseinbussen, gesundheitsbedingte Bedarfssteigerungen, neue Kinderkosten oder einen beantragten Ehegattenunterhaltsvorschuss, verletzt dies das Willkürverbot (Art. 9 BV) und entleert die vorsorgliche Massnahme ihres Zwecks, ernsthafte finanzielle Schwierigkeiten durch Deckung des nicht komprimierbaren Existenzbedarfs abzuwenden (E. 4, E. 5.1–5.3). Bei Kinderbelangen verpflichtet zudem Art. 296 Abs. 1 ZPO nach einer Rückweisung zur Aktualisierung des massgeblichen Sachverhalts (E. 5.3). Demgegenüber besteht ohne hinreichenden Nachweis unglaubhafter Angaben oder ungenügender Buchhaltungsbelege kein Anspruch darauf, das Einkommen eines Selbstständigerwerbenden bereits im Massnahmeverfahren anhand früherer Privatbezüge zu schätzen (E. 5.4).
+- **Konkreter Sachverhalt**: Nach Aufhebung eines Berufungsurteils im Eheschutzverfahren durch das Bundesgericht (BGer 5A_429/2024) verlangte die getrennt lebende Ehefrau wegen langwieriger Beweisabnahmen zur Anwaltskanzlei des Ehemannes dringliche monatliche «Vorschüsse» für sich (Fr. 2'000.–) und die beiden Töchter (Fr. 2'720.– bzw. Fr. 5'110.–), da sie schwer verschuldet sei (mindestens Fr. 440'000.– Schulden, darunter Fr. 132'116.50 Privatschulrückstände) und nur noch eine Invalidenrente von Fr. 5'796.45 beziehe. Der Juge unique des Kantonsgerichts Waadt sprach lediglich Kindervorschüsse von total Fr. 4'500.– auf Basis von Zahlen aus dem Jahr 2022 zu und äusserte sich zum Ehegattenunterhalt nicht. Das Bundesgericht bejahte einen drohenden nicht wieder gutzumachenden Nachteil (Art. 93 Abs. 1 lit. a BGG; E. 1.3–1.4), hiess die Beschwerde teilweise gut, hob die Verfügung auf und wies die Sache zur Neuprüfung anhand der sofort verfügbaren Beweismittel zurück.
+- **Einschlägig für**: Art. 261 Abs. 1 ZPO, Art. 296 Abs. 1 ZPO, vorsorgliche Unterhaltsbeiträge im Eheschutzverfahren, Prima-facie-Prüfung, Art. 93 Abs. 1 lit. a und Art. 98 BGG
+
+---
 
 ### [BGer 5A_695/2026 vom 12. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_695_2026) *(zur Publikation vorgesehen)*
 - **Thema**: Unanfechtbarkeit superprovisorischer Massnahmen gegen periodisch erscheinende Medien (Art. 265, Art. 266 lit. a nZPO) und Vereinbarkeit mit Art. 10 und Art. 13 EMRK
@@ -159,4 +171,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-12-01*
+*Letzte Aktualisierung: 2026-12-23*

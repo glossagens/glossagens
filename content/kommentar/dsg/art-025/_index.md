@@ -2,10 +2,14 @@
 title: "Art. 25 DSG — Auskunftsrecht"
 weight: 25
 date: 2026-08-07
-lastmod: 2026-08-15
+lastmod: 2026-12-23
 description: "Kommentar zu Art. 25 DSG: das allgemeine Auskunftsrecht als Grundpfeiler des Datenschutzrechts, Mindestinhalt der Auskunft, Kostenlosigkeit, 30-Tage-Frist und Grenzen bei rechtsmissbräuchlicher (zweckwidriger) Geltendmachung."
 tags: ["DSG", "Datenschutz", "Auskunftsrecht", "Transparenz", "Rechtsmissbrauch", "Fishing Expedition"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 4A_4/2026 vom 17. November 2026 (zur Publikation vorgesehen, 5er-Besetzung) zu Art. 25 Abs. 1, Art. 5 lit. a und b sowie Art. 70 DSG (Ausschluss juristischer Personen, Übergangsrecht bei hängigen Zivilklagen, Auskunftsrecht von Organen/Einpersonengesellschaften). Prüfweg: entscheidsuche-Suche (search_by_case_number '4A_4/2026': 0 Treffer), anschliessend Abruf und wörtliche Belegprüfung (E. 3.1.3–3.3, 4.1.1–4.3) am französischen Originalvolltext über relevancy.bger.ch."
   - date: 2026-08-07
     by: "Claude Code"
     model: "claude-sonnet-5"
@@ -35,7 +39,7 @@ Art. 25 DSG regelt das Auskunftsrecht als **«Grundpfeiler des Datenschutzrechts
 
 ## II. Abs. 1: Grundsatz
 
-**1** Jede Person kann vom Verantwortlichen Auskunft darüber verlangen, **ob** Personendaten über sie bearbeitet werden. Verantwortlicher im Sinne dieser Bestimmung kann sowohl eine private Person als auch ein Bundesorgan sein (Art. 2 DSG). Das Begehren muss nicht begründet werden; ein Auskunftsinteresse wird nicht vorausgesetzt (dazu näher Rz. 12).
+**1** Jede Person kann vom Verantwortlichen Auskunft darüber verlangen, **ob** Personendaten über sie bearbeitet werden. Verantwortlicher im Sinne dieser Bestimmung kann sowohl eine private Person als auch ein Bundesorgan sein (Art. 2 DSG). Auskunftsberechtigt sind unter dem seit dem 1. September 2023 geltenden DSG ausschliesslich **natürliche Personen** (Art. 5 lit. b DSG; zum Ausschluss juristischer Personen samt Übergangsrecht und Organstellung unten Rz. 13 f.). Das Begehren muss nicht begründet werden; ein Auskunftsinteresse wird nicht vorausgesetzt (dazu näher Rz. 8).
 
 ## III. Abs. 2: Umfang und Mindestinhalt der Auskunft
 
@@ -84,6 +88,12 @@ Art. 25 DSG regelt das Auskunftsrecht als **«Grundpfeiler des Datenschutzrechts
 ### 3. Zugangsrecht bei internen Untersuchungsberichten
 
 **12** Das datenschutzrechtliche Auskunftsrecht nach Art. 25 DSG umfasst grundsätzlich auch den Zugang zu **internen Untersuchungsberichten** (z.B. internen Audits oder Compliance-Untersuchungen), sofern diese personenbezogene Daten über die auskunftssuchende Person enthalten ([BGer 4A_504/2025](https://mcp.opencaselaw.ch/entscheid/bger_4A_504_2025) vom 14. August 2026). Eine interne Untersuchung führt nicht per se zu einem überwiegenden Geheimhaltungsinteresse des Verantwortlichen, das eine Verweigerung nach Art. 26 DSG rechtfertigt; das Geheimhaltungsinteresse ist vom Verantwortlichen vielmehr konkret und substanziiert darzulegen.
+
+### 4. Persönlicher Geltungsbereich: Ausschluss juristischer Personen, Übergangsrecht (Art. 70 DSG) und Organe
+
+**13** Während Art. 3 lit. b aDSG sowohl natürliche als auch juristische Personen als betroffene Personen erfasste, beschränkt Art. 5 lit. b DSG diesen Begriff seit dem 1. September 2023 auf **natürliche Personen** (vgl. Botschaft DSG, BBl 2017 6565, S. 6639); juristische Personen sind vom persönlichen Geltungsbereich des DSG ausgeschlossen und für ein Auskunftsbegehren nach Art. 25 Abs. 1 DSG nicht mehr aktivlegitimiert ([BGer 4A_4/2026 vom 17. November 2026, E. 3.1.3 und 3.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_4A_4/2026), zur Publikation vorgesehen). Die Übergangsbestimmung von **Art. 70 DSG** regelt das intertemporale Recht auch für hängige Zivilverfahren ausdrücklich: Im Umkehrschluss (*e contrario*) aus Art. 70 DSG findet das neue DSG Anwendung, wenn am 1. September 2023 in einem bereits rechtshängigen Zivilprozess noch kein erstinstanzlicher Entscheid vorlag; für allgemeine Grundsätze des intertemporalen Rechts bleibt daneben kein Raum (E. 3.1.4 und 3.3). Eine vor dem 1. September 2023 von einer juristischen Person eingeleitete Auskunftsklage verliert damit mangels Aktivlegitimation ihre Grundlage, wenn das erstinstanzliche Zivilgericht erst nach diesem Stichtag entscheidet (E. 3.3).
+
+**14** Der Begriff der Personendaten nach Art. 5 lit. a DSG ist zwar sehr weit zu fassen und extensiv auszulegen (E. 4.1.1); die Reichweite des Auskunftsrechts nach Art. 25 DSG bleibt jedoch auf die **eigenen Personendaten** des Gesuchstellers beschränkt und schliesst Auskünfte über Daten Dritter aus (E. 4.1.4). Verlangt ein Organ (z.B. der Geschäftsführer einer GmbH) Auskunft über Unterlagen einer Kontrollinstanz (im konkreten Fall einer paritätischen Berufskommission), beschränken sich seine eigenen Personendaten im Sinne von Art. 5 lit. a und Art. 25 Abs. 2 lit. b DSG auf blosse Nennungen seiner Person, wenn diese rein funktional in seiner Eigenschaft als Geschäftsführer bzw. Patron erfolgen (E. 4.2 und 4.3). Informationen über die Geschäftstätigkeit der Gesellschaft (GAV-Unterstellung, behördliche Anzeige, Überwachung) oder über kontrollierte Mitarbeitende stellen ausschliesslich Daten der Gesellschaft bzw. der betroffenen Arbeitnehmenden dar (E. 4.3). Aufgrund der rechtlichen Selbstständigkeit juristischer Personen (Art. 52 ZGB) begründet selbst bei einer **Einpersonengesellschaft** die wirtschaftliche Identität keine Identität der Personendaten: Eine natürliche Person kann über Art. 25 DSG nicht mittelbar auf Daten zugreifen, die ausschliesslich die juristische Person betreffen; dies ist nur möglich, soweit die bearbeiteten Daten inhaltlich zugleich eigene Personendaten der dahinterstehenden natürlichen Person bilden (E. 4.3, unter ausdrücklicher Ablehnung weitergehender Lehrmeinungen, die Organen einen mittelbaren Zugriff auf Daten juristischer Personen eröffnen wollen).
 
 ## Spezialliteraturverzeichnis
 

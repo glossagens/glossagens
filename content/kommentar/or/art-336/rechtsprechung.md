@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 336 OR"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 description: "Übersicht der Entscheide zu Art. 336 OR — missbräuchliche Kündigung des Arbeitsvertrags: Leitentscheide des Bundesgerichts zu den benannten und ungeschriebenen Missbrauchstatbeständen, zu Motivkausalität, Beweismass und Einspracheobliegenheit sowie ausgewählte kantonale Entscheide."
 tags: ["OR", "Arbeitsvertrag", "Kündigung", "missbräuchliche Kündigung", "Arbeitsrecht", "Rechtsprechung"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 4A_95/2026 vom 10. November 2026 (Prüfweg: entscheidsuche.ch search_by_case_number ergab 0 Treffer, deshalb französischer Originalvolltext über relevancy.bger.ch geladen und Sachverhalt, Dispositiv sowie Erwägungen 4–5.5 wörtlich geprüft): Rachekündigung nach Art. 336 Abs. 1 lit. d OR und Änderungskündigung — fehlende Gutgläubigkeit bei Geltendmachung eines Lohnklassenanspruchs ohne erforderliches Lehrdiplom sowie Behauptungs- und Beweislast."
   - date: 2026-12-22
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -221,6 +225,20 @@ Ausführliche Auswertung mit den Sachverhalten: → [Kommentar zu Art. 336 OR](.
 **KERNAUSSAGE:** Die Kündigungsfreiheit findet ihre Grenze am Missbrauchsverbot (Art. 336 OR). Verletzt der Arbeitgeber seine Fürsorgepflicht (Art. 328 OR), indem er trotz deutlicher Alarmsignale keine objektive Untersuchung des Teamkonflikts anordnet, eine Mitarbeiterin trotz entlastenden Fachgutachtens im Abseits stehen lässt und die selbst herbeigeführte Notlage ausnutzt, um eine massive Verschlechterung der Arbeitsbedingungen durchzusetzen, ist die nach Ablehnung der Änderungskündigung ausgesprochene Kündigung missbräuchlich. Werden die vom Arbeitgeber zur Rechtfertigung vorgeschobenen sachlichen Vorwürfe im Verfahren vollumfänglich widerlegt, begründet dies ein starkes Indiz für die Missbräuchlichkeit des Kündigungsmotivs.
 
 **EINSCHLÄGIG FÜR:** Art. 336 Abs. 1, Art. 328 OR
+
+---
+
+### [BGer 4A_95/2026 vom 10. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.11.2026_4A_95/2026) — Rachekündigung und Änderungskündigung: fehlender guter Glaube bei Lohnklassenanspruch
+
+**THEMA:** Rachekündigung / Änderungskündigung / guter Glaube / Behauptungs- und Beweislast
+
+**SACHVERHALT:** Ein seit 2009 bei einer Genfer Stiftung privatrechtlich angestellter Sportlehrer (*enseignant d'éducation physique adaptée*) war analog zur staatlichen Besoldungsskala in Lohnklasse 17 eingereiht. Nachdem der Kanton Genf die Maximal-Lohnklasse für Sportlehrpersonen der Sekundarstufe I und II (DIP) auf Klasse 19 angehoben hatte, verlangte er ab Juni 2021 ebenfalls Klasse 19, obwohl er das für die Sekundarstufe erforderliche pädagogische Diplom (MASE I/II) nicht besass. Die Stiftung lehnte dies am 9. Mai 2022 mit ausführlichen Erläuterungen ab. Als der Arbeitnehmer eine Reduktion seines Pensums auf 50 % beantragte, unterbreitete ihm die Stiftung am 23. Juni 2022 einen neuen Standardvertrag mit angepassten Nebenpunkten und unveränderter Lohnklasse 17 (Annuität 6). Am 24. Juni 2022 verweigerte er die Unterzeichnung unter Verweis auf seine Lohnklassenforderung, worauf ihm die Stiftung am 29. Juni 2022 ordentlich auf den 30. September 2022 kündigte. Das Tribunal des prud'hommes sprach ihm noch Fr. 20'000 netto wegen missbräuchlicher Kündigung zu; die Genfer Cour de justice wies die Klage vollständig ab, und das Bundesgericht bestätigte dies.
+
+**KERNAUSSAGE:** Eine Rachekündigung nach Art. 336 Abs. 1 lit. d OR setzt voraus, dass die gekündigte Partei ihre Ansprüche in guten Treuen für berechtigt hielt; sie trägt hierfür auch die Behauptungs- und Beweislast (E. 5.3). Wusste der Arbeitnehmer spätestens aufgrund der schriftlichen Erläuterungen der Arbeitgeberin und leicht zugänglicher Informationen (DIP-Lehrpersonen im Betrieb, Internet, Nachfrage beim DIP), dass ihm mangels ergänzender Lehrerausbildung kein Anspruch auf zwei höhere Lohnklassen zukommt, fehlt der gute Glaube und es liegt kein berechtigter Zweifel vor (E. 5, 5.4). Die Kündigung nach beharrlicher Ablehnung eines neuen Vertrags, mit dem die Arbeitgeberin bloss eine rechtmässige Vergütung vorschlägt, ist nicht missbräuchlich (E. 5, 5.1). Ein angeblicher Verstoss gegen eine GAV-Anhörungspflicht bleibt ohne Auswirkung, wenn nach über einjährigem Streit feststeht, dass ein weiteres Gespräch keine Einigung herbeigeführt hätte, und keine Nichtigkeit oder Missbräuchlichkeit abgeleitet wird (E. 5, 5.5).
+
+**EINSCHLÄGIG FÜR:** Art. 336 Abs. 1 lit. d OR, Änderungskündigung, Art. 8 ZGB, Art. 55 ZPO
+
+*Hinweis: Der Entscheid ist auf entscheidsuche.ch noch nicht abrufbar; verlinkt ist daher das Original auf relevancy.bger.ch.*
 
 ---
 

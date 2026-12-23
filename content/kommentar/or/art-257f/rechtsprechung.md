@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 257f OR"
 weight: 99
 date: 2026-05-22
-lastmod: 2026-11-25
+lastmod: 2026-12-23
 description: "Übersicht der Entscheide zu Art. 257f OR – Sorgfalts- und Rücksichtnahmepflicht, ausserordentliche Kündigung"
 tags: ["Rechtsprechung", "OR", "Mietrecht", "Sorgfaltspflicht", "ausserordentliche Kündigung"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung von BGer 4A_606/2025 vom 14. Juli 2026 (veröffentlicht am 23.12.2026) unter II. Weitere Entscheide: Ausserordentliche Kündigung nach Art. 257f Abs. 3 OR wegen verdeckter Verpachtung/Untervermietung unter dem Titel eines «Gesellschaftsvertrags» und Auskunftsverweigerung nach Art. 262 Abs. 2 lit. a OR. Abgleich gegen den französischen Originalvolltext auf bger.ch (auf entscheidsuche.ch noch nicht indexiert)."
   - date: 2026-11-25
     by: "Antigravity"
     model: "gemini-4-neon"
@@ -65,6 +69,11 @@ revisions:
 [BGer 4A_44/2026 vom 28. Oktober 2026 E. 3.1 und 3.2](https://mcp.opencaselaw.ch/entscheid/bger_4A_44_2026) *(opencaselaw-Fallback, auf entscheidsuche noch nicht indexiert)*
 * **Sachverhalt:** Die Mieterin einer 4-Zimmer-Duplexwohnung im Kanton Genf rügte seit 2017/2018 Schimmel und Feuchtigkeit und hinterlegte ab Dezember 2018 die Mietzinse, verweigerte Handwerkern aber wiederholt den Zutritt (Türhobeln, Abdichtungen), schaltete eine installierte Luftentfeuchtungszentrale wieder aus und reagierte nicht auf die schriftliche Mahnung vom 1. September 2023 zur Duldung von Hygrometer-Sonden.
 * **Kernaussage:** Die beharrliche Verweigerung notwendiger Instandhaltungs- und Messarbeiten verletzt die Sorgfalts- und Duldungspflicht (Art. 257f Abs. 1 i.V.m. Art. 257h OR). Die Fortsetzung des Mietverhältnisses ist für die Vermieterin unzumutbar, wenn die Mieterin Mietzinse hinterlegt, zugleich aber die Mängelbehebung vereitelt und das Mietobjekt weiterer Verschlechterung aussetzt.
+
+### **Verdeckte Geschäftspacht unter dem Titel eines «Gesellschaftsvertrags»; Auskunftsverweigerung (Art. 262 Abs. 2 lit. a OR)**
+[BGer 4A_606/2025 vom 14. Juli 2026 E. 3, 4.1 und 4.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=14.07.2026_4A_606/2025) *(bger.ch-Direktlink, auf entscheidsuche.ch noch nicht indexiert)*
+* **Sachverhalt:** Die Mieterin eines Genfer Café-Restaurants, die vertraglich zur persönlichen Führung (*«par la locataire exclusivement»*) verpflichtet war, schloss am 5. Oktober 2021 mit einer Betriebsgesellschaft drei Vereinbarungen — darunter einen «contrat de société» samt Nachtrag (*avenant*) und Kaufoption — ab. Danach übernahm die Betriebsgesellschaft faktisch die gesamte Geschäfts- und Personalführung sowie das Verlustrisiko, während der Mieterin bei Verzicht auf jede Gewinnbeteiligung eine feste monatliche Entschädigung (*redevance*) von Fr. 20'000.-- (abgesichert durch eine Einlage von Fr. 60'000.--) zustand. Auf die schriftliche Abmahnung der Vermieterin vom 21. Oktober 2021 und die Aufforderung zur Offenlegung der Zusammenarbeitsbedingungen hin legte die Mieterin keinen der Verträge vor, worauf die Vermieterin am 26. November 2021 per 31. Dezember 2021 nach Art. 257f Abs. 3 OR kündigte.
+* **Kernaussage:** Für die rechtliche Qualifikation eines Vertrags (Art. 18 OR) ist nicht auf dessen blosse Bezeichnung abzustellen, sondern auf den tatsächlichen gemeinsamen Willen anhand des Gesamtzusammenhangs; trägt allein die Dritte das Verlustrisiko sowie die operative Führung und erhält die Mieterin eine fixe monatliche Entschädigung, liegt trotz Betitelung als «Gesellschaftsvertrag» keine einfache Gesellschaft, sondern eine nichtlandwirtschaftliche Geschäftspacht (*bail à ferme non agricole*) bzw. Untermiete vor. Verweigert die Mieterin nach Abmahnung die Herausgabe der Verträge, steht der Vermieterin ein Verweigerungsgrund nach Art. 262 Abs. 2 lit. a OR zu, was die ausserordentliche Kündigung nach Art. 257f Abs. 3 OR rechtfertigt; auf guten Glauben kann sich nicht berufen, wer einen Gesellschaftsvertrag simuliert hat, um eine vertragliche Eigenbetriebspflicht zu umgehen.
 
 ### **Fristmangel bei Art. 257f Abs. 3 OR: analoge Terminverschiebung nach Art. 266a Abs. 2 OR**
 [BGer 4A_561/2025 vom 27. April 2026 E. 1.2.2 und 3.2.3–3.2.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-561-2025_2026-04-27.html)

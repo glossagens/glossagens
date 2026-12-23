@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 BV"
 weight: 99
 date: 2026-08-10
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 description: "Übersicht der Entscheide zu Art. 50 BV — Begriff der Gemeindeautonomie, geschützter Autonomiebereich, Beschwerdebefugnis der Gemeinde"
 tags: ["Rechtsprechung", "BV", "Gemeindeautonomie", "Föderalismus", "Gemeinden"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 1C_381/2026, 1C_382/2026, 1C_383/2026 vom 16. November 2026 unter «II. Weitere Entscheide» ergänzt und bestehende Entscheide in «I. Leitentscheide» (BGE) und «II. Weitere Entscheide» (BGer) gegliedert. Prüfweg: search_by_case_number auf entscheidsuche.ch ergab 0 Treffer; italienischer Originalvolltext (ISO-8859-1) direkt von relevancy.bger.ch geladen, Sachverhalt, Dispositiv sowie E. 2.1–2.2 und E. 6.2–6.6 wörtlich geprüft (Teil D.1) und darauf verlinkt."
   - date: 2026-12-22
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -23,6 +27,8 @@ revisions:
 ## Rechtsprechung zu Art. 50 BV
 
 Jeder Block nennt die Kernaussage in der Fassung, in der sie gegen den Entscheidtext geprüft wurde.
+
+## I. Leitentscheide
 
 ### Begriff der Gemeindeautonomie
 
@@ -68,6 +74,32 @@ Jeder Block nennt die Kernaussage in der Fassung, in der sie gegen den Entscheid
 
 ---
 
+### Beschwerdebefugnis der Gemeinde
+
+#### BGE 138 I 143 (25. Januar 2012) — Public Voting im Vergaberecht
+
+**Kernaussage**: Das Bundesgericht bejaht im konkreten Fall die Voraussetzungen, unter denen eine Gemeinde zur Beschwerde wegen Verletzung der Gemeindeautonomie befugt ist.
+
+**Bedeutung**: Massgebend für die Prozessvoraussetzungen. Der Entscheid betraf zugleich die Zulässigkeit des Zuschlagskriteriums «Public Voting» im kantonalzürcherischen Vergaberecht.
+
+- **OCL**: [BGE 138 I 143](https://mcp.opencaselaw.ch/entscheid/bge_BGE_138_I_143)
+
+---
+
+## II. Weitere Entscheide
+
+#### BGer 1C_381/2026, 1C_382/2026, 1C_383/2026 (16. November 2026) — Planungsautonomie und Verhältnismässigkeit bei interkommunalem Nutzungsplan (Pian Scairolo)
+
+**Sachverhalt**: Die Gemeinden Collina d'Oro, Lugano und Grancia verabschiedeten 2016 den interkommunalen Nutzungsplan des Pian Scairolo (PR-CIPPS), der für strategische Teilgebiete sieben Quartierpläne (PQ) vorsieht. Zur Verwirklichung einer vom kantonalen Richtplan geforderten Grünachse entlang dem rechten Ufer der Roggia Scairolo belegte der Plan die dortigen Grundstücke mit der Festlegung «area edificabile non costruibile», liess jedoch gemäss Art. 8.3.1 NAPR oberirdische Bauten und Anlagen für Sport und Freizeit (Funktionsgruppe As) zu, ohne in den Bauvorschriften (Art. 33–35 NAPR) eine Überbauungsziffer oder einen Mindestgrünflächenanteil festzulegen. Nach der Genehmigung durch den Tessiner Staatsrat im September 2020 hob das Verwaltungsgericht auf Beschwerde mehrerer Grundeigentümer mit drei Urteilen vom 1. Juni 2026 die Genehmigung der Quartierplanzonen PQ5, PQ6 und PQ7 (unter Vorbehalt einzelner Verkehrs-, Gewässerraum- und Mobilitätsindex-Festlegungen) auf und stellte insoweit die früheren kommunalen Nutzungspläne wieder her. Die drei Gemeinden erhoben Beschwerde in öffentlich-rechtlichen Angelegenheiten wegen Verletzung der Gemeindeautonomie (Art. 50 BV; Art. 16 Abs. 2 Verf./TI) und des Willkürverbots (Art. 9 BV); das Bundesgericht vereinigte die Verfahren und wies die Beschwerden ab, soweit es darauf eintrat (Dispositiv Ziff. 1).
+
+**Kernaussage**: Im Bau- und Raumplanungsrecht verfügen die Tessiner Gemeinden bei der Erstellung des Nutzungsplans, beim Erlass der Durchführungsvorschriften und bei deren Anwendung über einen weiten Entscheidungs- und Ermessensspielraum; das Bundesgericht prüft frei, ob die kantonale Rechtsmittelinstanz diesen Spielraum respektiert hat (E. 6.2). Die gebotene Zurückhaltung der kantonalen Rechtsmittelinstanz bedeutet jedoch mit Blick auf Art. 33 Abs. 3 lit. b RPG und Art. 29a BV keine Beschränkung auf eine blosse Willkürprüfung: Sie muss eingreifen, wenn das gemeindliche Ermessen gegen übergeordnetes Recht, die Rechtsgleichheit oder das Verhältnismässigkeitsprinzip verstösst, die Lösung objektiv unhaltbar ist oder hinsichtlich überkommunaler Interessen unangemessen erscheint (E. 6.2). Da die Bestimmungen für die Quartierpläne PQ5–PQ7 mangels Begrenzung der Überbauung oder eines Mindestgrünflächenanteils eine vollständige Überbauung des rechten Ufers mit Sport- und Freizeitanlagen nicht ausschliessen und daher ungeeignet sind, die vom kantonalen Richtplan (Scheda R/M3) geforderte Grünachse zu sichern, verletzt ihre Aufhebung wegen fehlender Eignung (Art. 36 Abs. 3 BV) weder das Willkürverbot noch Art. 50 BV (E. 6.4.1–6.4.2, 6.6). Auch die Wiederherstellung der früheren kommunalen Nutzungspläne zur Vermeidung eines Planungsvakuums (Art. 2 RPG) ist eine blosse prozessuale Folge der Teilaufhebung und keine unzulässige eigene Planungsentscheidung des Gerichts anstelle der Gemeinden (E. 6.5.2).
+
+**Bedeutung**: Klärt das Verhältnis zwischen kommunaler Planungsautonomie (Art. 50 Abs. 1 BV), voller Überprüfungsbefugnis der kantonalen Rechtsmittelinstanz (Art. 33 Abs. 3 lit. b RPG, Art. 29a BV) und richtplanbasierten überkommunalen Interessen bei interkommunalen Nutzungsplänen. Bestätigt zudem die Beschwerdebefugnis der Gemeinden nach Art. 89 Abs. 2 lit. c BGG sowie die qualifizierte Rügepflicht nach Art. 106 Abs. 2 BGG (E. 2.1–2.2).
+
+- **BGer**: [BGer 1C_381/2026 vom 16. November 2026, E. 2.1–2.2 und 6.2–6.6](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_1C_381/2026)
+
+---
+
 #### BGer 2C_33/2026 (17. November 2026) — Streikrecht und Mindestdienst (Stadt Genf)
 
 **Sachverhalt**: Der Conseil administratif der Stadt Genf erliess eine allgemeine Direktive zum Streik (Ziff. 6 i.V.m. Anhang 3 und Erläuterungsdokument) und bestätigte mit Schreiben vom 13. März 2025 gegenüber den Gewerkschaften SIT und SSP die Anordnung eines Mindestdienstes für 19 von 45 Dienststellen (betreffend 306 bis 333 von rund 4'000 Mitarbeitenden). Die Cour de justice hob die Verfügung vom 13. März 2025 und Ziff. 6 der Direktive mangels formeller gesetzlicher Grundlage auf.
@@ -89,18 +121,6 @@ Jeder Block nennt die Kernaussage in der Fassung, in der sie gegen den Entscheid
 **Bedeutung**: Präzisiert die zweistufige Autonomieprüfung und die Kognition des Bundesgerichts im Baubewilligungsverfahren (freie Prüfung der Respektierung des Autonomiebereichs, Willkürprüfung bei der übrigen Auslegung des PBG/ZH, E. 5.1). Bestätigt zudem die Beschwerdebefugnis nach Art. 89 Abs. 2 lit. c BGG (E. 1.3) und den nicht wieder gutzumachenden Nachteil nach Art. 93 Abs. 1 lit. a BGG bei einem Rückweisungsentscheid mit Verfahrensvorgaben an die Gemeinde (E. 1.4).
 
 - **BGer**: [BGer 1C_694/2025 vom 5. November 2026, E. 1.3–1.4, 5.1–5.4 und 6.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=05.11.2026_1C_694/2025)
-
----
-
-### Beschwerdebefugnis der Gemeinde
-
-#### BGE 138 I 143 (25. Januar 2012) — Public Voting im Vergaberecht
-
-**Kernaussage**: Das Bundesgericht bejaht im konkreten Fall die Voraussetzungen, unter denen eine Gemeinde zur Beschwerde wegen Verletzung der Gemeindeautonomie befugt ist.
-
-**Bedeutung**: Massgebend für die Prozessvoraussetzungen. Der Entscheid betraf zugleich die Zulässigkeit des Zuschlagskriteriums «Public Voting» im kantonalzürcherischen Vergaberecht.
-
-- **OCL**: [BGE 138 I 143](https://mcp.opencaselaw.ch/entscheid/bge_BGE_138_I_143)
 
 ---
 

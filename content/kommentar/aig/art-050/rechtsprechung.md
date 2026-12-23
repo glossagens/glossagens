@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 AIG"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-12-21
+lastmod: 2026-12-23
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und kantonaler Urteile zu Art. 50 AIG (Nachaufenthaltsrecht, Dreijahresfrist, häusliche Gewalt und nachehelicher Härtefall)."
 tags: ["Rechtsprechung", "Aufenthaltsbewilligung", "AIG", "Nachaufenthaltsrecht", "häusliche Gewalt", "Härtefall"]
 revisions:
+  - date: 2026-12-23
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_235/2026 vom 3. November 2026 (publiziert am 23. Dezember 2026 auf bger-update.ch): Anwendbarkeit von Art. 50 AIG in der Fassung seit 1. Januar 2025 bei Widerrufsverfügung nach Inkrafttreten (E. 3), Abgrenzung der kurzen Ehedauer von Abs. 1 lit. a und Anforderungen an das Glaubhaftmachen häuslicher Gewalt anhand von Art. 50 Abs. 2 lit. a Ziff. 1–6 AIG inkl. Beweiswert verspäteter Arztberichte, Nichtanhandnahmeverfügung, später Vorwürfe und Trennungsinitiative (E. 4.1–4.8), Wiedereingliederung in Brasilien (E. 5) sowie Art. 8 EMRK (E. 6.1–6.2; echte Noven nach Art. 99 Abs. 1 BGG, E. 2.3). entscheidsuche search_by_case_number ohne Treffer für 2C_235/2026 (total: 0), daher Rückfall-URL; deutscher Originalvolltext über relevancy.bger.ch geladen sowie Sachverhalt, Dispositiv und Erwägungen wörtlich geprüft (D.1)."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -195,6 +199,13 @@ revisions:
 - **Einschlägig für**: Abs. 1 lit. a (absolute Dreijahresfrist, gegenseitiger Ehewille, Beweiswürdigung), Abs. 1 lit. b i.V.m. Abs. 2 lit. c (wirtschaftliche Schwierigkeiten im Herkunftsland), FZA-Günstigkeitsklausel und Art. 8 EMRK.
 - **Link**: [BGer 2C_422/2026 vom 10. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-422-2026_2026-11-10.html)
 
+### [BGer 2C_235/2026 vom 3. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.11.2026_2C_235/2026) E. 2.3, 3, 4.1–4.8, 5 und 6.1–6.2
+- **Thema**: Anforderungen an das Glaubhaftmachen häuslicher Gewalt unter der seit 1. Januar 2025 geltenden Fassung von Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. a AIG bei kurzer Ehedauer, Beweiswürdigung des Hinweiskatalogs (Ziff. 1–6), Wiedereingliederung im Herkunftsstaat (Abs. 2 lit. c) und Art. 8 EMRK.
+- **Sachverhalt**: Eine 1982 geborene brasilianische Staatsangehörige reiste nach zwei früheren Aufenthalten (2007–2009 und 2016–2019) im Februar 2023 erneut in die Schweiz ein und heiratete am 22. Februar 2023 einen Schweizer Bürger (Scheidung am 30. November 2023). Nach Verweigerung der Bewilligungsverlängerung und Wegweisung (8. Juli 2024) heiratete sie am 20. August 2024 einen anderen Schweizer Bürger und erhielt eine bis 19. August 2025 befristete Aufenthaltsbewilligung; ab dem 14. November 2024 lebten die Ehegatten getrennt (Ehedauer knapp drei Monate). Am 10. Juni 2025 widerrief das Migrationsamt des Kantons Zürich die Bewilligung. Erst im Rekursverfahren erhob die Betroffene Gewaltvorwürfe, nachdem sie zuvor nur Spannungen, Eifersucht und unterschiedliche Rollenverständnisse geschildert und auf eine Wiedervereinigung gehofft hatte. Sie reichte einen rund acht Monate nach der Trennung erstellten hausärztlichen Bericht (30. Juli 2025) sowie Chatverläufe ein und erstattete am 11. August 2025 (rund neun Monate nach dem Auszug) Strafanzeige, welche die Staatsanwaltschaft Zürich-Sihl am 27. Oktober 2025 mangels erhärteten Tatverdachts nicht an die Hand nahm; ein Frauenhaus oder eine spezialisierte Fachstelle suchte sie nicht auf.
+- **Kernaussage**: Wurde die Widerrufsverfügung nach dem 1. Januar 2025 erlassen, ist Art. 50 AIG in der revidierten Fassung anwendbar (E. 3). Eine kurze Ehedauer (knapp drei Monate) schliesst lediglich Art. 50 Abs. 1 lit. a AIG aus, nicht aber die gesonderte Prüfung eines nachehelichen Härtefalls nach Abs. 1 lit. b (E. 4.6). Für das Glaubhaftmachen häuslicher Gewalt genügt eine gewisse Wahrscheinlichkeit aufgrund objektiver Anhaltspunkte, wobei die Behörden sämtliche Beweismittel und Umstände unter Einbezug des Hinweiskatalogs von Art. 50 Abs. 2 lit. a Ziff. 1–6 AIG — oder dessen Fehlens — gesamthaft würdigen (E. 4.3, 4.7). Es ist nicht willkürlich, einem rund acht Monate nach der Trennung erstellten, weitgehend auf Eigenangaben beruhenden Arztbericht nur reduzierten Beweiswert beizumessen, eine mangels Tatverdachts ergangene Nichtanhandnahmeverfügung sowie verspätete und zu früheren Aussagen widersprüchliche Gewaltvorwürfe gegen die Glaubhaftigkeit zu werten und in Chatverläufen bloss wechselseitige Spannungen statt Gewalt in der erforderlichen Intensität zu sehen; von wem die Trennungsinitiative ausging, darf hingegen nicht entscheidend sein (E. 4.7). Zudem verneinte das Bundesgericht bei erst dreijährigem ununterbrochenem Aufenthalt und vorhandenen nahen Angehörigen (Mutter und Sohn) eine stark gefährdete Wiedereingliederung in Brasilien (E. 5) sowie einen Anspruch aus Art. 8 EMRK bei einem rund achtmonatigen neuen Konkubinat und bloss normaler Integration (E. 6.1–6.2; spätere Scheidung und Schwangerschaftsbestätigung als echte Noven nach Art. 99 Abs. 1 BGG unzulässig, E. 2.3).
+- **Einschlägig für**: Abs. 1 lit. b i.V.m. Abs. 2 lit. a Ziff. 1–6 (Glaubhaftmachen häuslicher Gewalt unter Fassung 2025 bei kurzer Ehedauer), Abs. 2 lit. c (soziale Wiedereingliederung), Art. 8 EMRK und Art. 99 Abs. 1 BGG.
+- **Link**: [BGer 2C_235/2026 vom 3. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.11.2026_2C_235/2026)
+
 ---
 
-*Stand der Rechtsprechung: 21. Dezember 2026*
+*Stand der Rechtsprechung: 23. Dezember 2026*
