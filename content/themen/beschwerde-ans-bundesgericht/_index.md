@@ -1,0 +1,161 @@
+---
+title: "Beschwerde ans Bundesgericht: Einheitsbeschwerden, Verfassungsbeschwerde und Eintretensvoraussetzungen"
+date: 2026-12-23
+lastmod: 2026-12-23
+description: "Weg ans Bundesgericht: Wahl des Rechtsmittels, Anfechtungsobjekt, Vorinstanz, Legitimation, Streitwert, Frist, Begründung, Sachverhalt, Urteil und die BGG-Teilrevision vom 2. Oktober 2026."
+tags: ["Bundesgericht", "Beschwerde", "Verfassungsbeschwerde", "Prozessrecht", "BGG"]
+typ: verfahren
+kurz: "Mit einer der drei Einheitsbeschwerden oder mit der subsidiären Verfassungsbeschwerde lassen sich letztinstanzliche Entscheide ans Bundesgericht weiterziehen, in der Regel innert 30 Tagen. Das Bundesgericht prüft Rechtsfragen, den Sachverhalt aber nur eingeschränkt, und tritt auf ungenügend begründete Eingaben nicht ein. Eine am 2. Oktober 2026 verabschiedete Teilrevision ändert verschiedene Zugangsregeln."
+sachgebiete: [bundesrechtspflege, zivilprozess, strafprozess, verwaltungsverfahren]
+normen:
+  - { gesetz: bgg, art: art-042 }
+  - { gesetz: bgg, art: art-072 }
+  - { gesetz: bgg, art: art-074 }
+  - { gesetz: bgg, art: art-075 }
+  - { gesetz: bgg, art: art-078 }
+  - { gesetz: bgg, art: art-081 }
+  - { gesetz: bgg, art: art-083 }
+  - { gesetz: bgg, art: art-089 }
+  - { gesetz: bgg, art: art-093 }
+  - { gesetz: bgg, art: art-095 }
+  - { gesetz: bgg, art: art-099 }
+  - { gesetz: bgg, art: art-100 }
+  - { gesetz: bgg, art: art-106 }
+  - { gesetz: bgg, art: art-107 }
+  - { gesetz: bgg, art: art-113 }
+stichworte: ["Einheitsbeschwerde", "subsidiäre Verfassungsbeschwerde", "Eintreten", "Rügeprinzip", "Zwischenentscheid", "Beschwerdefrist"]
+revisions:
+  - date: 2026-12-23
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Erstfassung. Normtexte aus Fedlex (scripts/wortlaut.py); Entscheide im Volltext von entscheidsuche.ch geladen und die zitierten Erwägungen bzw. Regesten gelesen (nicht die ganzen Entscheide). Teilrevision: Referendumsvorlage BBl 2026 2721 auf Fedlex gelesen; Geschäftsangaben zu 25.088 via opencaselaw. Ob das Referendum ergriffen wird, wurde nicht geprüft."
+---
+
+## Überblick {#ueberblick}
+
+Das Bundesgerichtsgesetz (BGG) kennt für den Weg ans Bundesgericht drei sogenannte Einheitsbeschwerden: die Beschwerde in Zivilsachen, in Strafsachen und in öffentlich-rechtlichen Angelegenheiten. Daneben steht die subsidiäre Verfassungsbeschwerde. Ob ein Rechtsmittel zulässig ist, prüft das Bundesgericht von Amtes wegen und mit freier Kognition ([BGE 133 III 489](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-133-III-489_2007.html#consideration_3.) E. 3).
+
+Die Prüfung folgt zweckmässig dieser Reihenfolge:
+
+| Schritt | Frage | Norm |
+|---|---|---|
+| 1 | Welches Rechtsmittel? | Art. 72, 78, 82, 113 BGG |
+| 2 | Welche Vorinstanz, und ist der Instanzenzug ausgeschöpft? | Art. 75, 80, 86 BGG |
+| 3 | Ist der Entscheid anfechtbar? | Art. 90–94 BGG |
+| 4 | Greift eine Ausnahme oder Streitwertgrenze? | Art. 74, 79, 83, 85 BGG |
+| 5 | Wer ist legitimiert? | Art. 76, 81, 89, 115 BGG |
+| 6 | Ist die Frist gewahrt? | Art. 44–48, 100 BGG |
+| 7 | Genügen Anträge und Begründung? | Art. 42, 106 BGG |
+
+## Wahl des Rechtsmittels {#rechtsmittel}
+
+Das Rechtsmittel richtet sich nach dem Gegenstand: Zivilsachen samt Schuldbetreibung und Konkurs sowie bestimmte öffentlich-rechtliche Entscheide mit engem Zivilrechtsbezug (Art. 72 BGG), Strafsachen einschliesslich Vollzug und gemeinsam mit der Strafsache behandelter Zivilansprüche ([Art. 78 BGG](/kommentar/bgg/art-078/)), öffentlich-rechtliche Angelegenheiten, kantonale Erlasse und Stimmrechtssachen (Art. 82 BGG).
+
+Eine falsche Bezeichnung schadet nicht, sofern die Voraussetzungen des richtigen Rechtsmittels erfüllt sind und die Eingabe als Ganzes umgedeutet werden kann ([BGE 134 III 379](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-379_2008.html#consideration_1.2) E. 1.2).
+
+### Subsidiäre Verfassungsbeschwerde {#verfassungsbeschwerde}
+
+{{< wortlaut gesetz="bgg" art="art-113" >}}
+
+{{< wortlaut gesetz="bgg" art="art-116" >}}
+
+Sie steht nur gegen Entscheide letzter kantonaler Instanzen offen, nicht gegen solche des Bundesverwaltungsgerichts. Die Legitimation ist enger als bei den ordentlichen Beschwerden: Art. 115 lit. b BGG verlangt ein rechtlich geschütztes Interesse. «Das erforderliche rechtlich geschützte Interesse ergibt sich dabei nicht bereits aus dem verfassungsrechtlichen Willkürverbot oder dem Verhältnismässigkeitsgebot» ([BGE 137 II 305](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-137-II-305_2011.html#consideration_2.) E. 2; grundlegend [BGE 133 I 185](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-133-I-185_2007.html#consideration_4.) E. 4). Wer willkürliche Rechtsanwendung rügen will, braucht eine Norm, die einen Anspruch verleiht oder den Schutz der eigenen Interessen bezweckt.
+
+Unabhängig davon kann die Verletzung von Parteirechten gerügt werden, die auf eine formelle Rechtsverweigerung hinausläuft, die sogenannte *Star-Praxis* ([BGE 133 I 185](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-133-I-185_2007.html#consideration_6.2) E. 6.2).
+
+Werden gegen denselben Entscheid eine ordentliche Beschwerde und die Verfassungsbeschwerde erhoben, gehören beide in dieselbe Rechtsschrift (Art. 119 BGG).
+
+## Vorinstanz und Instanzenzug {#instanzenzug}
+
+Vorinstanzen sind in Zivil- und Strafsachen grundsätzlich obere kantonale Gerichte, die als Rechtsmittelinstanzen urteilen, sowie bestimmte Bundesgerichte (Art. 75 und 80 BGG); für öffentlich-rechtliche Angelegenheiten gilt Art. 86 BGG. Der kantonale Instanzenzug muss «für die Rügen, die dem Bundesgericht vorgetragen werden, ausgeschöpft sein» ([BGE 134 III 524](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-524_2008.html#consideration_1.3) E. 1.3). Es genügt also nicht, dass kein kantonales Rechtsmittel mehr offensteht.
+
+Wo ein erneutes kantonales Rechtsmittel von vornherein nutzlos wäre, weil die obere Instanz an ihren eigenen Rückweisungsentscheid gebunden ist, kann ausnahmsweise direkt gegen den nachfolgenden erstinstanzlichen Endentscheid Beschwerde geführt werden ([BGE 143 III 290](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-290_2017.html#consideration_1.6) E. 1.6). Gegen superprovisorische Massnahmen ist der Weg grundsätzlich verschlossen, weil der kantonale Instanzenzug nicht ausgeschöpft ist ([BGE 137 III 417](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-137-III-417_2011.html#consideration_1.2) E. 1.2).
+
+## Anfechtungsobjekt: End-, Teil- und Zwischenentscheide {#anfechtungsobjekt}
+
+Anfechtbar sind Endentscheide (Art. 90 BGG) und Teilentscheide (Art. 91 BGG). Selbständig eröffnete Zwischenentscheide über Zuständigkeit und Ausstand müssen sofort angefochten werden (Art. 92 BGG). Für die übrigen gilt [Art. 93 BGG](/kommentar/bgg/art-093/):
+
+{{< wortlaut gesetz="bgg" art="art-093" >}}
+
+Der nicht wieder gutzumachende Nachteil «muss rechtlicher Natur sein»; es «reichen rein tatsächliche Nachteile wie die Verfahrensverlängerung oder -verteuerung nicht aus» ([BGE 141 III 395](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-395_2015.html#consideration_2.5) E. 2.5). Die beschwerdeführende Partei hat die Voraussetzung darzutun, wenn sie nicht geradezu in die Augen springt (ebenda).
+
+Auch Rückweisungsentscheide sind grundsätzlich Zwischenentscheide, selbst wenn sie eine Grundsatzfrage beantworten ([BGE 133 V 477](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-133-V-477_2007.html#consideration_4.2) E. 4.2). Anders verhält es sich, wenn der unteren Instanz kein Entscheidungsspielraum bleibt und die Rückweisung nur noch der rechnerischen Umsetzung dient: Dann liegt in Wirklichkeit ein Endentscheid vor ([BGE 134 II 124](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-124_2008.html#consideration_1.3) E. 1.3).
+
+## Streitwert und Ausnahmen {#ausnahmen}
+
+In vermögensrechtlichen Zivilsachen beträgt die Grenze 15 000 Franken in arbeits- und mietrechtlichen Fällen und 30 000 Franken in den übrigen ([Art. 74 BGG](/kommentar/bgg/art-074/)). Darunter bleibt die Beschwerde namentlich bei einer *Rechtsfrage von grundsätzlicher Bedeutung* möglich. Der Begriff ist restriktiv auszulegen; die blosse Anwendung bestehender Grundsätze auf den Einzelfall genügt nicht ([BGE 135 III 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-135-III-1_2009.html#consideration_1.3) E. 1.3). Erfüllt ist die Voraussetzung, wenn ein allgemeines Interesse an der höchstrichterlichen Klärung besteht, um das Bundesrecht einheitlich anzuwenden und Rechtssicherheit herzustellen (ebenda). Scheidet die ordentliche Beschwerde aus, bleibt die Verfassungsbeschwerde.
+
+In öffentlich-rechtlichen Angelegenheiten führt [Art. 83 BGG](/kommentar/bgg/art-083/) einen Ausnahmekatalog, etwa für die ordentliche Einbürgerung, Teile des Ausländerrechts, Asylentscheide des Bundesverwaltungsgerichts und Prüfungsergebnisse. Weitere Sonderregeln enthalten Art. 84, 84a und 85 BGG.
+
+## Legitimation {#legitimation}
+
+| Rechtsmittel | Norm | Kern der Voraussetzung |
+|---|---|---|
+| Zivilsachen | Art. 76 BGG | Teilnahme an der Vorinstanz, besondere Berührtheit und schutzwürdiges Interesse |
+| Strafsachen | [Art. 81 BGG](/kommentar/bgg/art-081/) | Teilnahme und rechtlich geschütztes Interesse |
+| Öffentliches Recht | [Art. 89 BGG](/kommentar/bgg/art-089/) | Teilnahme, besondere Berührtheit, schutzwürdiges Interesse |
+| Verfassungsbeschwerde | Art. 115 BGG | Teilnahme und rechtlich geschütztes Interesse |
+
+Die Teilnahme an der Vorinstanz ist nicht verlangt, wenn keine Möglichkeit dazu bestand. In öffentlich-rechtlichen Angelegenheiten bleibt die Popularbeschwerde, von spezialgesetzlichen Fällen abgesehen, ausgeschlossen ([BGE 139 II 499](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-139-II-499_2013.html#consideration_2.2) E. 2.2). Die Privatklägerschaft ist in Strafsachen legitimiert, soweit sich der Entscheid auf die Beurteilung ihrer Zivilansprüche auswirken kann, und hat die dafür nötigen Tatsachen darzulegen ([BGE 141 IV 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-1_2015.html#consideration_1.1) E. 1.1); daneben bestehen weitere Legitimationsgründe ([Art. 81 BGG](/kommentar/bgg/art-081/)).
+
+## Frist und Form {#frist}
+
+{{< wortlaut gesetz="bgg" art="art-100" >}}
+
+Der Fristenstillstand (Art. 46 BGG) gilt nicht in allen Verfahren, etwa nicht bei vorsorglichen Massnahmen, in Stimmrechtssachen und in der internationalen Rechtshilfe in Strafsachen. Die Frist ist auch gewahrt, wenn die Eingabe rechtzeitig bei der Vorinstanz oder bei einer unzuständigen Behörde eingereicht wird (Art. 48 Abs. 3 BGG).
+
+Die Beschwerde hat in der Regel keine aufschiebende Wirkung (Art. 103 BGG, mit Ausnahmen in Abs. 2); der Instruktionsrichter oder die Instruktionsrichterin kann anderes anordnen.
+
+## Anträge und Begründung {#begruendung}
+
+{{< wortlaut gesetz="bgg" art="art-042" >}}
+
+Weil das Bundesgericht in der Sache selbst entscheiden kann ([Art. 107 BGG](/kommentar/bgg/art-107/)), genügt ein blosser Aufhebungs- oder Rückweisungsantrag grundsätzlich nicht. Ausnahmsweise reicht er, wenn das Gericht wegen fehlender Feststellungen nicht selbst entscheiden könnte ([BGE 133 III 489](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-133-III-489_2007.html#consideration_3.1) E. 3.1).
+
+Die Begründung muss sich wenigstens kurz mit den Erwägungen des angefochtenen Entscheids auseinandersetzen. Wer nur die kantonale Rechtsschrift wiederholt, riskiert das Nichteintreten; einen Anspruch auf eine Nachfrist zur Verbesserung der Begründung gibt es nicht ([BGE 134 II 244](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-244_2008.html#consideration_2.1) E. 2.1–2.4).
+
+Für Grundrechte sowie kantonales und interkantonales Recht gilt das *qualifizierte Rügeprinzip* ([Art. 106 Abs. 2 BGG](/kommentar/bgg/art-106/)). Geprüft werden nur klar und detailliert erhobene Rügen; «auf rein appellatorische Kritik am angefochtenen Entscheid tritt es nicht ein» ([BGE 134 II 244](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-244_2008.html#consideration_2.2) E. 2.2).
+
+## Kognition: Recht, Sachverhalt, Noven {#kognition}
+
+Die zulässigen Rügegründe nennt [Art. 95 BGG](/kommentar/bgg/art-095/). Das Recht wendet das Bundesgericht von Amtes wegen an, prüft aber grundsätzlich nur die vorgetragenen Rügen, sofern Mängel nicht geradezu offensichtlich sind ([BGE 133 II 249](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-133-II-249_2007.html#consideration_1.4.1) E. 1.4.1).
+
+An den Sachverhalt der Vorinstanz ist es grundsätzlich gebunden (Art. 97 und 105 BGG). *Offensichtlich unrichtig* bedeutet willkürlich ([BGE 133 II 249](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-133-II-249_2007.html#consideration_1.2.2) E. 1.2.2), und der Mangel muss für den Ausgang entscheidend sein können. «Dass die von Sachgerichten gezogenen Schlüsse nicht mit der eigenen Darstellung des Beschwerdeführers übereinstimmen, belegt keine Willkür» ([BGE 140 III 264](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-264_2014.html#consideration_2.3) E. 2.3). Eine Ausnahme von der Bindung besteht bei Geldleistungen der Unfall- und der Militärversicherung (Art. 97 Abs. 2 und 105 Abs. 3 BGG).
+
+Neue Tatsachen und Beweismittel sind nur zulässig, soweit erst der angefochtene Entscheid dazu Anlass gibt; neue Begehren sind unzulässig ([Art. 99 BGG](/kommentar/bgg/art-099/); [BGE 139 III 120](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-120_2013.html#consideration_3.1.2) E. 3.1.2). Bei vorsorglichen Massnahmen können nur verfassungsmässige Rechte gerügt werden (Art. 98 BGG).
+
+## Entscheid des Bundesgerichts {#entscheid}
+
+Das Gericht darf nicht über die Begehren hinausgehen. Heisst es die Beschwerde gut, entscheidet es selbst oder weist die Sache zu neuer Beurteilung zurück ([Art. 107 BGG](/kommentar/bgg/art-107/)). Für offensichtlich unzulässige oder ungenügend begründete Eingaben besteht ein vereinfachtes Verfahren ([Art. 108 BGG](/kommentar/bgg/art-108/)). Gegen das Urteil selbst steht die Revision aus den gesetzlichen Gründen offen (Art. 121 ff. BGG).
+
+## Stand der Gesetzgebung {#stand-der-gesetzgebung}
+
+*Stichtag 23. Dezember 2026.* Die Bundesversammlung hat am 2. Oktober 2026 eine Teilrevision des BGG verabschiedet (Geschäft [25.088](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250088); Referendumsvorlage [BBl 2026 2721](https://www.fedlex.admin.ch/eli/fga/2026/2721/de)). Die Referendumsfrist läuft bis zum 21. Januar 2027; das Inkrafttreten bestimmt der Bundesrat. Die Darstellung oben gibt das **geltende** Recht wieder. Für das Thema bedeutsam sind namentlich:
+
+- **Strafsachen** (Art. 79 und 79a in der neuen Fassung): keine Beschwerde gegen die Verurteilung wegen einer Übertretung zu Busse bis 500 Franken oder Verweis, sofern nicht eine diese Grenzen übersteigende Strafe verlangt wird; Streitwertgrenzen wie in Zivilsachen, wenn nur der Zivilpunkt angefochten ist.
+- **Fristenstillstand** (Art. 46 Abs. 2): zusätzliche Ausnahmen, namentlich für Zwangsmassnahmen nach der StPO.
+- **Ausnahmekatalog** (Art. 83): Neufassung insbesondere der Ausnahme zur inneren und äusseren Sicherheit.
+- **Stimmrechtssachen** (Art. 97 Abs. 2 und 105 Abs. 3): freie Sachverhaltsprüfung, wenn kein Gericht als unmittelbare Vorinstanz entschieden hat.
+
+Nach dem Übergangsrecht (Art. 132c Abs. 1) gilt für Beschwerden gegen Entscheide, die vor dem Inkrafttreten ergangen sind, das bisherige Recht.
+
+## Praxishinweise {#praxishinweise}
+
+- Die Frist zuerst bestimmen: 30 Tage sind nur die Regel, in einzelnen Gebieten gelten 10, 5 oder 3 Tage.
+- Bei Zwischen- und Rückweisungsentscheiden die Voraussetzung von Art. 92 oder 93 BGG ausdrücklich darlegen.
+- Unterhalb der Streitwertgrenze die Grundsatzfrage begründen oder Verfassungsrügen erheben, gegebenenfalls beides in derselben Rechtsschrift.
+- Einen Antrag in der Sache stellen, bei Geldforderungen mit Betrag.
+- Sachverhaltsrügen mit Aktenstellen belegen und die Entscheiderheblichkeit aufzeigen.
+- Grundrechtsrügen einzeln benennen und begründen; die aufschiebende Wirkung gesondert beantragen.
+
+## Leitentscheide {#leitentscheide}
+
+| Entscheid | Gegenstand | Bedeutung |
+|---|---|---|
+| [BGE 133 I 185](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-133-I-185_2007.html) | Verfassungsbeschwerde | Willkürverbot allein verschafft keine Legitimation |
+| [BGE 133 II 249](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-133-II-249_2007.html) | Kognition und Rügen | Sachverhaltsrügen und Rügeprinzip |
+| [BGE 133 III 489](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-133-III-489_2007.html) | Rechtsbegehren | Antrag in der Sache erforderlich |
+| [BGE 133 V 477](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-133-V-477_2007.html) | Rückweisung | Grundsätzlich Zwischenentscheid |
+| [BGE 134 II 244](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-244_2008.html) | Begründung | Auseinandersetzung mit dem Entscheid |
+| [BGE 135 III 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-135-III-1_2009.html) | Streitwert | Rechtsfrage von grundsätzlicher Bedeutung |
+| [BGE 141 III 395](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-395_2015.html) | Zwischenentscheid | Nachteil rechtlicher Natur |
