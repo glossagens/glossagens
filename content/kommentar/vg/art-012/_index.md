@@ -2,10 +2,14 @@
 title: "Art. 12 VG — Überprüfungsverbot rechtskräftiger Entscheide (Staatshaftung)"
 weight: 12
 date: 2026-11-19
-lastmod: 2026-12-21
+lastmod: 2026-12-24
 description: "Praxiskommentar zu Art. 12 VG: Das Überprüfungsverbot formell rechtskräftiger Urteile, Verfügungen und Entscheide im Staatshaftungsverfahren gegen den Bund — Grundsatz der materiellen Rechtskraft, Ausnahme bei Justizunrecht und krassen Amtspflichtverletzungen, Verhältnis zu EMRK und Rechtsmitteln."
 tags: ["VG", "Staatshaftung", "Überprüfungsverbot", "Rechtskraft", "Justizunrecht", "Richterliche Handlungen", "Bundesgericht", "Amtspflichtverletzung"]
 revisions:
+  - date: 2026-12-24
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Praxishinweis zu den Fristen berichtigt: Sechsmonatsfrist nur in den Fällen von Art. 10 Abs. 2 VG und nur für die Klage beim Bundesgericht; 20-Jahres-Frist bei Personenschäden ergänzt. Geprüft am Wortlaut von Art. 10 und 20 VG und Art. 60 OR (Fedlex). Übriger Text nicht erneut geprüft."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -255,7 +259,7 @@ Ein direkter Rückgriff auf die Staatshaftungsklage gegen den Bund nach Art. 3 i
 - **Rechtsmittel vor Haftungsklage**: Versäumen Sie niemals eine Rechtsmittelfrist in der Hoffnung, den Schaden später über eine Staatshaftungsklage liquidieren zu können. Art. 12 VG führt bei ungenutztem Primärrechtsschutz ausnahmslos zur Abweisung der Haftungsklage.
 - **Klagebegründung bei richterlichen Akten**: Rügen Sie vor Bundesgericht bei Klagen nach Art. 120 BGG nicht bloss die «Fehlerhaftigkeit» oder «Willkür» des Urteils. Legen Sie im Detail dar, inwiefern eine **krasse Fehlleistung** und eine Verletzung elementarer richterlicher Amtspflichten vorliegt, die über eine vertretbare Rechtsfindung hinausgeht.
 - **Revisionsweg zwingend vorziehen**: Liegen Revisionsgründe nach Art. 121 ff. BGG vor (z.B. Verletzung von Verfahrensvorschriften, Versehen bei Aktenstellen), stellen Sie zwingend zuerst ein Revisionsgesuch beim urteilenden Gericht. Wird die Rechtskraft nicht beseitigt, steht Art. 12 VG der Schadenersatzklage entgegen.
-- **Verwirkungsfristen beachten**: Staatshaftungsansprüche gegen den Bund verjähren nach [Art. 20 Abs. 1 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20) in drei Jahren seit Kenntnis des Schadens und der Person des Schädigers, absolut in zehn Jahren. Nach Erlass der ablehnenden Stellungnahme des Bundesrates bzw. EFD gilt eine strikte Verwirkungsfrist von sechs Monaten für die Klageerhebung beim Bundesgericht bzw. Bundesverwaltungsgericht (Art. 20 Abs. 3 VG).
+- **Fristen beachten**: Staatshaftungsansprüche gegen den Bund verjähren nach [Art. 20 Abs. 1 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20) in Verbindung mit Art. 60 OR in drei Jahren seit Kenntnis des Schadens und der ersatzpflichtigen Person, längstens in zehn Jahren, bei Tötung und Körperverletzung in zwanzig Jahren. Nur in den Fällen von Art. 10 Abs. 2 VG gilt zusätzlich eine Verwirkungsfrist von sechs Monaten für die Klage beim Bundesgericht (Art. 20 Abs. 3 VG).
 
 ### Für die Bundesverwaltung und das EFD
 - **Prüfung von Art. 12 VG als Vorfrage**: Prüfen Sie im EFD-Vorverfahren nach Art. 10 VG stets als Erstes, ob der geltend gemachte Anspruch seinen Ursprung in einer formell rechtskräftigen Verfügung oder einem Gerichtsurteil hat. Trifft dies zu, ist die Forderung bereits gestützt auf Art. 12 VG abzulehnen, ohne dass aufwändige Abklärungen zu Schadenshöhe oder hypothetischer Kausalität vorgenommen werden müssen.

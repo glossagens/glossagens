@@ -2,10 +2,14 @@
 title: "Art. 3 VG — Haftung des Bundes"
 weight: 3
 date: 2026-09-02
-lastmod: 2026-10-15
+lastmod: 2026-12-24
 description: "Praxiskommentar zu Art. 3 VG: Kausalhaftung des Bundes für amtliches Handeln, Abgrenzung zu Spezialgesetzen, Erfolgs- und Verhaltensunrecht bei reinem Vermögensschaden, wesentliche Amtspflichtverletzung bei Verfügungen und Gerichtsentscheiden, Haftungsmassstab bei Notverordnungen des Bundesrates (CS-Rettung, Pandemie), Garantenstellung bei Unterlassungen (Armeewaffen) sowie das EFD-Vorverfahren — mit ausführlicher Grenzkasuistik und Judikaturvergleichen."
 tags: ["VG", "Staatshaftung", "Widerrechtlichkeit", "Bundesrat", "Kausalhaftung", "Notrecht", "Beamtenhaftung", "Schutznormlehre", "Garantenstellung", "Verwirkungsfristen", "Credit Suisse"]
 revisions:
+  - date: 2026-12-24
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Fristenangaben berichtigt: Verjährung nach OR (Art. 20 Abs. 1 VG in der seit 1.1.2020 geltenden Fassung) statt Verwirkung nach einem Jahr; Sechsmonatsfrist nur in den Fällen von Art. 10 Abs. 2 VG. Geprüft am Wortlaut von Art. 10 und 20 VG und Art. 60 OR (Fedlex) und an BGer 2E_8/2024 E. 1.1–1.3 (entscheidsuche). Übriger Text nicht erneut geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -44,7 +48,7 @@ Die folgende Tabelle stellt die Tatbestandsmerkmale und Prozessvoraussetzungen i
 
 | Nr. | Merkmal | Was zu prüfen ist | Behauptungs- und Beweislast / Beweismass | Abschnitt |
 |---|---|---|---|---|
-| **0** | **Vorfragen: Subsidiarität und EFD-Vorverfahren** | Greift eine spezialgesetzliche Haftungsordnung vor (Abs. 2)? Wurde das obligatorische Vorverfahren beim EFD fristgerecht durchgeführt (Art. 10 Abs. 1 und 2, Art. 20 VG)? | Klägerische Partei; Verwirkungseinrede durch EFD | [A](#a-vorfragen-subsidiarität-und-vorverfahren-beim-efd) |
+| **0** | **Vorfragen: Subsidiarität und EFD-Vorverfahren** | Greift eine spezialgesetzliche Haftungsordnung vor (Abs. 2)? Wurde das obligatorische Vorverfahren durchgeführt und die Verjährung gewahrt (Art. 10 Abs. 1 und 2, Art. 20 VG)? | Klägerische Partei; Verjährungs- oder Verwirkungseinrede des Bundes | [A](#a-vorfragen-subsidiarität-und-vorverfahren-beim-efd) |
 | **1** | **Funktioneller Beamtenbegriff** | Handelt eine Person, die unmittelbar mit öffentlich-rechtlichen Aufgaben des Bundes betraut ist (Art. 1 Abs. 1 lit. e und Abs. 2 VG, Art. 19 VG)? | Klägerische Partei; Rechtsfrage | [B](#b-funktioneller-beamtenbegriff-art-1-vg) |
 | **2** | **In Ausübung amtlicher Tätigkeit** | Besteht ein direkter funktioneller Zusammenhang zwischen amtlicher Funktion und Schadensverursachung (vs. blosse Gelegenheit / Privathandeln)? | Klägerische Partei | [C](#c-in-ausübung-amtlicher-tätigkeit-funktioneller-zusammenhang) |
 | **3** | **Widerrechtlichkeit I: Erfolgs- vs. Verhaltensunrecht** | Eingriff in ein absolutes Recht (Erfolgsunrecht) oder bei reinem Vermögensschaden Verstoss gegen eine vermögensschützende Verhaltensnorm (Schutznormdoktrin)? | Klägerische Partei | [D](#d-widerrechtlichkeit-i-erfolgsunrecht-vs-schutznormdoktrin-bei-vermögensschaden) |
@@ -54,7 +58,7 @@ Die folgende Tabelle stellt die Tatbestandsmerkmale und Prozessvoraussetzungen i
 | **7** | **Widerrechtlichkeit V: Information und Auskünfte** | Haftung für fehlerhafte amtliche Auskünfte, Warnungen, Medienkonferenzen und Krisenkommunikation. | Klägerische Partei | [H](#h-widerrechtlichkeit-v-amtliche-informationen-warnungen-und-auskünfte) |
 | **8** | **Schaden und Kausalzusammenhang** | Unfreiwillige Vermögensverminderung (Differenztheorie; Vertrauensschaden vs. Erfüllungsinteresse); natürlicher und adäquater Kausalzusammenhang; Selbstverschulden. | Klägerische Partei; voller Nachweis | [I](#i-schaden-differenztheorie-und-kausalzusammenhang) |
 | **9** | **Beamtenprivileg und Streitverkündung (Abs. 3 und 4)** | Ausschluss der Direktklage gegen den Beamten; Benachrichtigungspflicht des Bundes zur Wahrung des internen Rückgriffs (Art. 7 VG). | Von Amtes wegen zu beachten | [J](#j-ausschluss-der-direktklage-und-benachrichtigung-des-beamten-abs-3-und-4) |
-| **10** | **Prozessuale Durchsetzung und Verwirkung** | Einhaltung der relativen und absoluten Verwirkungsfristen (Art. 20 VG); Klage ans BVGer bzw. Direktklage ans BGer (Art. 120 Abs. 1 lit. c BGG). | Klägerische Partei / EFD | [K](#k-prozessuale-durchsetzung-zuständigkeit-und-verwirkungsfristen) |
+| **10** | **Prozessuale Durchsetzung und Verwirkung** | Verjährung (Art. 20 Abs. 1 VG) und, in den Fällen von Art. 10 Abs. 2 VG, Klagefrist (Art. 20 Abs. 3 VG); Klage ans BVGer bzw. Direktklage ans BGer (Art. 120 Abs. 1 lit. c BGG). | Klägerische Partei / EFD | [K](#k-prozessuale-durchsetzung-zuständigkeit-und-verwirkungsfristen) |
 
 ---
 
@@ -297,18 +301,19 @@ Streitigkeiten aus Art. 3 VG folgen zwei unterschiedlichen Verfahrenswegen ([Art
 
 1. **Regelfall (Bundespersonal und Bundesverwaltung)**:
    - Schriftliches Gesuch beim Eidgenössischen Finanzdepartement (EFD).
-   - Erlass einer anfechtbaren Verfügung durch das EFD ([Art. 10 Abs. 1 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_10)).
+   - Erlass einer anfechtbaren Verfügung durch die zuständige Behörde ([Art. 10 Abs. 1 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_10)).
    - Beschwerde an das Bundesverwaltungsgericht ([Art. 31 ff. VGG](https://www.fedlex.admin.ch/eli/cc/2006/216/de#art_31)) und anschliessend Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht ([Art. 82 lit. a BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_82)).
 2. **Sonderfall (Bundesrat, Bundesrichter, Bundesversammlung)**:
-   - Begehren an das EFD zur vorprozessualen Stellungnahme ([Art. 20 Abs. 3 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20)).
-   - Bei Ablehnung: **Direktklage an das Bundesgericht als einzige Instanz** gemäss [Art. 120 Abs. 1 lit. c BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_120) i.V.m. Art. 10 Abs. 2 und Art. 1 Abs. 1 lit. a–cbis VG ([BGer 2E_8/2024 E. 1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-8-2024_2026-02-13.html); [BGer 2E_1/2024 E. 1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-1-2024_2025-05-23.html)).
+   - Schriftliches Begehren an das EFD ([Art. 20 Abs. 2 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20)).
+   - Bestreitet der Bund den Anspruch oder bleibt die Stellungnahme drei Monate aus: **Direktklage an das Bundesgericht als einzige Instanz** gemäss [Art. 120 Abs. 1 lit. c BGG](https://www.fedlex.admin.ch/eli/cc/2006/218/de#art_120) i.V.m. Art. 10 Abs. 2 und Art. 1 Abs. 1 lit. a–cbis VG ([BGer 2E_8/2024 E. 1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-8-2024_2026-02-13.html); [BGer 2E_1/2024 E. 1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-1-2024_2025-05-23.html)).
    - Das Verfahren vor Bundesgericht richtet sich nach dem Bundeszivilprozessgesetz (BZP, SR 273). Das Bundesgericht urteilt mit voller Kognition in Tat- und Rechtsfragen ([BGer 2E_8/2024 E. 2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-8-2024_2026-02-13.html)).
 
-#### 2. Strenge Verwirkungsfristen (Art. 20 VG)
-Die Ansprüche gegen den Bund verjähren bzw. verwirken nach [Art. 20 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20):
-- **Relative Frist**: 1 Jahr seit Kenntnis des Schadens (bzw. 3 Jahre nach revidiertem Verjährungsrecht);
-- **Absolute Frist**: 10 Jahre seit dem schädigenden Verhalten;
-- **Klagefrist nach EFD-Stellungnahme**: 6 Monate seit Eröffnung der ablehnenden Stellungnahme des Bundesrates bzw. EFD ([Art. 20 Abs. 3 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20); [BGer 2E_8/2024 E. 1.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-8-2024_2026-02-13.html)).
+#### 2. Verjährung und Klagefrist (Art. 20 VG)
+- **Verjährung**: Der Anspruch gegen den Bund verjährt nach den Bestimmungen des OR über die unerlaubten Handlungen ([Art. 20 Abs. 1 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20), Fassung in Kraft seit 1. Januar 2020). Nach Art. 60 Abs. 1 und 1bis OR sind dies drei Jahre ab Kenntnis des Schadens und der ersatzpflichtigen Person, längstens zehn Jahre seit dem schädigenden Verhalten, bei Tötung und Körperverletzung zwanzig Jahre.
+- **Unterbrechung**: Die schriftliche Geltendmachung beim EFD unterbricht die Verjährung ([Art. 20 Abs. 2 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20)).
+- **Klagefrist**: Nur in den Fällen von Art. 10 Abs. 2 VG (Personen nach Art. 1 Abs. 1 lit. a–cbis VG) gilt: Bestreitet der Bund den Anspruch oder nimmt er innert dreier Monate nicht Stellung, ist innert weiterer sechs Monate Klage einzureichen, sonst ist der Anspruch verwirkt ([Art. 20 Abs. 3 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20); [BGer 2E_8/2024 E. 1.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-8-2024_2026-02-13.html)).
+
+Ältere Entscheide zur früheren Fassung von Art. 20 VG, die von Verwirkungsfristen ausgeht, lassen sich nicht unbesehen übertragen.
 
 ---
 
@@ -332,7 +337,7 @@ Ein praktischer Streitpunkt zwischen Bundes- und kantonaler Gerichtspraxis betri
 2. **Primärrechtsschutz ausschöpfen**: Niemals eine fehlerhafte Verfügung formell rechtskräftig werden lassen in der Hoffnung auf einen späteren Schadenersatzprozess. Wegen der Schrankenwirkung von [Art. 12 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_12) gilt die unwiderlegbare Fiktion der Rechtmässigkeit. Anfechtbare Akte müssen im Verwaltungs- oder Beschwerdeverfahren bekämpft werden ([BGE 150 II 225 E. 4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-225_2024.html)).
 3. **Schutznorm bei Vermögensschäden substanziieren**: Bei reinen Vermögensschäden genügt die Behauptung einer gesetzwidrigen Handlung nicht. Es muss in der Klageschrift konkret nachgewiesen werden, welche Gesetzesnorm den Schutz des privaten Vermögens vor dem eingetretenen Schaden bezweckt ([BGer 2E_1/2024 E. 6.5.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-1-2024_2025-05-23.html)).
 4. **Schaden präzise nach Differenztheorie beziffern**: Entgangener Gewinn ist ausserhalb gesetzlicher Kontrahierungszwänge regelmässig nicht ersatzfähig. Bei frustrierten Aufwendungen (negatives Interesse) müssen die Offert- oder Vorbereitungskosten detailliert belegt werden ([BGE 150 II 225 E. 8](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-225_2024.html)).
-5. **Verwirkungsfristen wahren**: Die 1-jährige relative Frist ab Schadenskenntnis und die 6-monatige Klagefrist nach der EFD-Stellungnahme ([Art. 20 Abs. 3 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20)) sind Verwirkungsfristen und können nicht erstreckt werden.
+5. **Fristen wahren**: Die dreijährige relative und die absolute Verjährungsfrist im Auge behalten und den Anspruch rechtzeitig schriftlich beim EFD geltend machen ([Art. 20 Abs. 1 und 2 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20)). In den Fällen von Art. 10 Abs. 2 VG zusätzlich die sechsmonatige Klagefrist beachten; sie ist eine Verwirkungsfrist ([Art. 20 Abs. 3 VG](https://www.fedlex.admin.ch/eli/cc/1958/1413_1483_1489/de#art_20)).
 
 ### Für die verfügende Bundesbehörde und Verwaltung:
 
