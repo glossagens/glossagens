@@ -11,6 +11,10 @@ norm: "Art. 191 OR"
 sr: "220"
 gesetz: "or"
 revisions:
+  - date: 2026-12-24
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Audit: drei Literaturlinks entfernt (zwei führten ins Leere, einer auf eine fremde Arbeit). Die betroffenen Literaturangaben (Gabus/Bandle, Stanislas, Thévenoz) sind ungeprüft. Grounding-Befunde (teilweise oder nicht gestützt) noch offen."
   - date: "2026-12-24"
     action: "Ersterstellung"
     by: "Antigravity (Commentary Editor)"
@@ -260,7 +264,7 @@ In der Westschweizer und Walliser Praxis zeigen zwei Entscheide die strengen pra
 
 - **Cavin, Pierre:** Kauf, Tausch und Schenkung, in: Schweizerisches Privatrecht, Band VII/1, Basel/Stuttgart 1978, S. 4 ff. und 49 ff.
 - **Engel, Pierre:** Contrats de droit suisse, 2. Aufl., Bern 2000 (sowie Traité des obligations en droit suisse, 2. Aufl., Bern 1997).
-- **Gabus, Pierre / Bandle, Anne Laure:** L'art a-t-il un prix ? — Quelques considérations juridiques autour de la détermination du prix et de la preuve du dommage en matière d'objets d'art, Genf 2014 ([Archive ouverte UNIGE](https://archive-ouverte.unige.ch/unige:74986)).
+- **Gabus, Pierre / Bandle, Anne Laure:** L'art a-t-il un prix ? — Quelques considérations juridiques autour de la détermination du prix et de la preuve du dommage en matière d'objets d'art, Genf 2014.
 - **Gauch, Peter / Schluep, Walter R. / Emmenegger, Susan:** Schweizerisches Obligationenrecht, Allgemeiner Teil, Band II, 11. Aufl., Zürich 2020.
 - **Giger, Hans:** Berner Kommentar zum schweizerischen Privatrecht, Band VI/2/1/1: Kauf und Tausch — Die Schenkung, Art. 184–215 OR, Bern 1979, Art. 190 und Art. 191 OR.
 - **Keller, Max / Siehr, Kurt:** Kaufrecht, 3. Aufl., Zürich 1995.
@@ -269,10 +273,10 @@ In der Westschweizer und Walliser Praxis zeigen zwei Entscheide die strengen pra
 - **Oser, Hugo / Schönenberger, Wilhelm:** Zürcher Kommentar zum Schweizerischen Zivilgesetzbuch, Das Obligationenrecht, Zweiter Teil (Art. 184–418 OR), 2. Aufl., Zürich 1936, Art. 191 OR.
 - **Schenker, Franz:** Die Voraussetzungen und die Folgen des Schuldnerverzugs im schweizerischen Obligationenrecht, Diss. Freiburg 1987, Freiburg 1988.
 - **Schönle, Herbert:** Zürcher Kommentar zum Schweizerischen Zivilgesetzbuch, Band V/2a: Kauf und Schenkung, Erste Lieferung: Art. 184–191 OR, 3. Aufl., Zürich 1993, Art. 190 und Art. 191 OR.
-- **Stanislas, Guy:** Le droit de résolution dans le contrat de vente, Diss. Genf 1979 ([Archive ouverte UNIGE](https://archive-ouverte.unige.ch/unige:10772)).
+- **Stanislas, Guy:** Le droit de résolution dans le contrat de vente, Diss. Genf 1979.
 - **Stucki, Oliver:** Vorteilsherausgabe nach vorsätzlichen Vertragsverletzungen im nationalen und internationalen Recht, Bern 2026 ([BORIS Bern](https://boris.unibe.ch/232961/)).
 - **Tercier, Pierre / Bieri, Laurent / Carron, Blaise:** Les contrats spéciaux, 5. Aufl., Zürich 2016.
-- **Thévenoz, Luc:** Le contrat inexécuté en droit suisse — Remarques sur l'exécution forcée et les dommages-intérêts, ZSR 1999 II, S. 265 ff. ([Archive ouverte UNIGE](https://archive-ouverte.unige.ch/unige:1696)).
+- **Thévenoz, Luc:** Le contrat inexécuté en droit suisse — Remarques sur l'exécution forcée et les dommages-intérêts, ZSR 1999 II, S. 265 ff..
 - **Venturi, Silvio / Zen-Ruffinen, Marie-Noëlle:** Commentaire romand, Code des obligations I, Art. 191 OR (3. Aufl., Basel 2021).
 - **Vulliety, Jean-Paul:** Le transfert des risques dans la vente internationale — Comparaison entre le Code suisse des obligations et la Convention de Vienne des Nations Unies du 11 avril 1980, Basel 1998 ([Archive ouverte UNIGE](https://archive-ouverte.unige.ch/unige:107165)).
 
