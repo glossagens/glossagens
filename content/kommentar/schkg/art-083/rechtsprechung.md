@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 83 SchKG"
 weight: 99
 date: 2026-12-24
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 description: "Übersicht der Entscheide zu Art. 83 SchKG."
 tags: ["Rechtsprechung", "SchKG", "Aberkennungsklage"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Audit: Kernsätze aller Entscheide am Volltext von entscheidsuche.ch geprüft (Erwägungen, Dispositiv). Präzisiert: BGE 130 III 285 (Betreibung am schweizerischen Wohnsitz des Schuldners), BGE 115 III 91 (Fristbeginn nach Rechtsmittelfrist in den Betreibungsferien), 4A_131/2012 (Entscheid über die unentgeltliche Rechtspflege, summarische Prüfung), 5A_186/2023 (Stillstand bis zum Entscheid über die Verspätung). Übrige Kernsätze bestätigt."
   - date: 2026-12-24
     by: "Claude Code"
     model: "claude-sonnet-5-6"
@@ -32,7 +36,7 @@ revisions:
 | [BGE 128 III 44](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-128-III-44_2002.html) | Bestand und Fälligkeit bei Einleitung der Betreibung; nachträgliche Abtretung einer fälligen Forderung schadet dem Gläubiger nicht. |
 | [BGE 84 II 645](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-84-II-645_1958-12-16.html) | Nach Erlass des Zahlungsbefehls eingetretene Fälligkeit ist unbeachtlich. |
 | [BGE 149 III 268](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-268_2023.html) | Identität der Forderung erforderlich; der im Zahlungsbefehl genannte Rechtsgrund beschränkt den Streitgegenstand nicht. |
-| [BGE 130 III 285](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-285_2004.html) | Keine Umkehr der Beweislast; Klage in der Schweiz auch unter dem Lugano-Übereinkommen. |
+| [BGE 130 III 285](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-285_2004.html) | Keine Umkehr der Beweislast; betreibt ein Gläubiger aus einem anderen Staat des Lugano-Übereinkommens am schweizerischen Wohnsitz des Schuldners, kann dieser die Aberkennungsklage in der Schweiz erheben. |
 | [BGE 131 III 268](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-131-III-268_2005.html) | Die Schuldanerkennung kehrt die Beweislast für den Verpflichtungsgrund um; konnexe Widerklage zulässig. |
 
 ## Klagefrist
@@ -42,12 +46,12 @@ revisions:
 | [BGE 100 III 76](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-100-III-76_1974-12-18.html) | Früheres Recht: Bei ordentlichem Rechtsmittel beginnt die Frist erst mit dessen Erledigung. |
 | [BGE 101 III 40](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-101-III-40_1975-05-15.html) | Ohne aufschiebende Wirkung beginnt die Frist mit Mitteilung des erstinstanzlichen Entscheids. |
 | [BGE 127 III 569](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-127-III-569_2001-10-02.html) | Erteilte aufschiebende Wirkung wirkt zurück; die Frist beginnt mit Zustellung des Rechtsmittelentscheids. |
-| [BGE 115 III 91](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-91_1989-10-26.html) | Betreibungsferien und Fristbeginn nach früherem Recht; seit Art. 56 Abs. 2 SchKG für die Klagefrist insoweit überholt. |
+| [BGE 115 III 91](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-91_1989-10-26.html) | Früheres Recht: Endet die Frist eines ordentlichen kantonalen Rechtsmittels in den Betreibungsferien, verlängert sie sich nach Art. 63 SchKG; die Klagefrist beginnt erst danach. |
 | [OGer ZH, LB140026 vom 5. Mai 2014](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LB140026_2014-05-05.pdf) | Die Frist läuft ab Eröffnung auch des unbegründeten Rechtsöffnungsentscheids. |
 | [OGer ZH, LB150035 vom 13. August 2015](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LB150035_2015-08-13.pdf) | Bestätigung: Das Begehren um Begründung verlängert die Klagefrist nicht. |
 | [BGE 109 III 49](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-109-III-49_1983-03-02.html) | Früheres Recht: Nachfrist nach Nichteintreten wegen Unzuständigkeit. |
 | [BGE 141 III 481](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-481_2015.html) | Art. 63 ZPO: Neueinreichung der identischen Eingabe innert 20 Tagen; mehrmals möglich. |
-| [BGer 4A_131/2012 vom 28. August 2012](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-131-2012_2012-08-28.html) | Verspätete Aberkennungsklage kann als Klage nach Art. 85a SchKG entgegengenommen werden. |
+| [BGer 4A_131/2012 vom 28. August 2012](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-131-2012_2012-08-28.html) | Verspätete Aberkennungsklage kann als Klage nach Art. 85a SchKG entgegengenommen werden (Entscheid über die unentgeltliche Rechtspflege, summarische Prüfung der Aussichten; Rückweisung). |
 
 ## Zuständigkeit und Verfahren
 
@@ -65,4 +69,4 @@ revisions:
 | Entscheid | Kernaussage |
 |---|---|
 | [BGE 134 III 656](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-656_2008.html) | Abweisendes Aberkennungsurteil als definitiver Rechtsöffnungstitel in späterer Betreibung. |
-| [BGer 5A_186/2023 vom 29. November 2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) | Stillstand der Jahresfrist des Art. 88 Abs. 2 SchKG; keine Verlängerung durch die umgewandelte Klage. |
+| [BGer 5A_186/2023 vom 29. November 2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) | Stillstand der Jahresfrist des Art. 88 Abs. 2 SchKG; die umgewandelte Klage verlängert sie nicht, bis zum Entscheid über die Verspätung steht sie aber still (Konkursandrohung gültig). |

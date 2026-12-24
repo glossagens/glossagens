@@ -2,10 +2,14 @@
 title: "Art. 83 — Wirkungen der provisorischen Rechtsöffnung, Aberkennungsklage"
 weight: 83
 date: 2026-12-24
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 description: "Kommentar zu Art. 83 SchKG: provisorische Pfändung und Güterverzeichnis, Aberkennungsklage (Streitgegenstand, Beweislast, Frist, Zuständigkeit), definitive Wirkung."
 tags: ["SchKG", "Aberkennungsklage", "provisorische Rechtsöffnung", "provisorische Pfändung", "Güterverzeichnis"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-opus-5-5"
+    note: "Audit: alle 28 verlinkten Entscheide im Volltext von entscheidsuche.ch gelesen (Erwägungen, Sachverhalt, Dispositiv); die 19 Audit-Befunde (nicht bzw. teilweise gestützt) sind Fehlalarme, die Aussagen stehen jeweils in der zitierten Erwägung. Korrigiert: BGE 130 III 285 auf den entschiedenen Fall eingeschränkt (Betreibung am schweizerischen Wohnsitz des Schuldners); 5A_186/2023 ergänzt (Stillstand der Jahresfrist bis zum Entscheid über die Verspätung, Konkursandrohung gültig); BGE 115 III 91 genauer wiedergegeben (betraf den Fristbeginn über die Rechtsmittelfrist) und 4A_131/2012 E. 3.1 beigefügt. Ungeprüft: Verweisnormen (Fedlex beim Prüfen nicht erreichbar), Lehre, Materialien, Auswirkung der ZPO-Revision 2025 auf den Fristbeginn bei unbegründetem Entscheid."
   - date: 2026-12-24
     by: "Claude Code"
     model: "claude-sonnet-5-6"
@@ -92,7 +96,7 @@ Für Klagen nach dem SchKG, die bei einem Gericht einzureichen sind, gelten auss
 - vom 15. Juli bis und mit dem 15. August,
 - vom 18. Dezember bis und mit dem 2. Januar.
 
-Die frühere Praxis, wonach die Betreibungsferien nach Art. 63 SchKG auf diese Frist einwirken (vgl. [BGE 115 III 91](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-91_1989-10-26.html) E. 3), ist für die Klagefrist selbst insoweit überholt. Das ergibt sich aus dem neuen Gesetzeswortlaut; Rechtsprechung zum neuen Recht wurde nicht gefunden.
+Nach früherem Recht wirkten die Betreibungsferien (Art. 63 SchKG) auf die Klagefrist ein. Endete die Frist eines ordentlichen kantonalen Rechtsmittels gegen den Rechtsöffnungsentscheid in den Betreibungsferien, verlängerte sie sich, und die Klagefrist begann erst danach zu laufen ([BGE 115 III 91](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-91_1989-10-26.html) E. 3). Auch das Ende der Klagefrist selbst wurde so hinausgeschoben (in [4A_131/2012](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-131-2012_2012-08-28.html) E. 3.1 unbestritten). Für die Klagefrist selbst ist diese Praxis überholt. Das ergibt sich aus dem neuen Gesetzeswortlaut; Rechtsprechung zum neuen Recht wurde nicht gefunden.
 
 #### Unzuständiges Gericht
 
@@ -104,11 +108,11 @@ Die besonderen Klagefristen des SchKG bleiben nach Art. 63 Abs. 3 ZPO vorbehalte
 
 #### Verspätete Klage
 
-Ob die Frist gewahrt ist, entscheidet das angerufene Gericht von Amtes wegen. Die Betreibungsbehörden dürfen die Betreibung nur fortsetzen, wenn die Verspätung von vornherein unzweifelhaft ist ([5A_496/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-496-2021_2022-02-10.html) E. 2.3.2; [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.3.1). Eine verspätete Aberkennungsklage ist als Feststellungsklage nach [Art. 85a SchKG](/kommentar/schkg/art-085a/) entgegenzunehmen ([4A_131/2012](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-131-2012_2012-08-28.html) E. 3.5; [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.3.1). Sie hat aber nicht dieselben Wirkungen: Ohne gerichtlich angeordnete Einstellung der Betreibung verlängert die umgewandelte Klage die Jahresfrist des Art. 88 Abs. 2 SchKG nicht ([5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.2.4).
+Ob die Frist gewahrt ist, entscheidet das angerufene Gericht von Amtes wegen. Die Betreibungsbehörden dürfen die Betreibung nur fortsetzen, wenn die Verspätung von vornherein unzweifelhaft ist ([5A_496/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-496-2021_2022-02-10.html) E. 2.3.2; [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.3.1). Eine verspätete Aberkennungsklage ist als Feststellungsklage nach [Art. 85a SchKG](/kommentar/schkg/art-085a/) entgegenzunehmen ([4A_131/2012](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-131-2012_2012-08-28.html) E. 3.5; [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.3.1). Sie hat aber nicht dieselben Wirkungen: Ohne gerichtlich angeordnete Einstellung der Betreibung verlängert die umgewandelte Klage die Jahresfrist des Art. 88 Abs. 2 SchKG nicht ([5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.2.4). Bis das angerufene Gericht über die Verspätung entschieden hat, steht die Jahresfrist aber still, weil dem Gläubiger bis dahin keine Untätigkeit vorzuwerfen ist; im beurteilten Fall blieb die Konkursandrohung deshalb gültig (E. 3.3.5 f.).
 
 ### Zuständigkeit und Verfahren
 
-**Ort.** Zuständig ist das Gericht am Betreibungsort; der Schuldner soll trotz der Klägerrolle den Gerichtsstand an seinem Wohnsitz nicht verlieren ([BGE 135 V 124](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-135-V-124_2009.html#consideration_4.3.2) E. 4.3.2). Der Gerichtsstand ist nicht zwingend und kann durch Vereinbarung oder Sondervorschrift ersetzt werden ([BGE 135 V 124](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-135-V-124_2009.html#consideration_4.3.2) E. 4.3.2; [BGE 87 III 23](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-87-III-23_1961-02-23.html)). Hat der Gläubiger seinen Sitz in einem Staat des Lugano-Übereinkommens und wählt er die Betreibung in der Schweiz, kann die Aberkennungsklage auch hier erhoben werden ([BGE 130 III 285](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-285_2004.html) E. 2–5).
+**Ort.** Zuständig ist das Gericht am Betreibungsort; der Schuldner soll trotz der Klägerrolle den Gerichtsstand an seinem Wohnsitz nicht verlieren ([BGE 135 V 124](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-135-V-124_2009.html#consideration_4.3.2) E. 4.3.2). Der Gerichtsstand ist nicht zwingend und kann durch Vereinbarung oder Sondervorschrift ersetzt werden ([BGE 135 V 124](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-135-V-124_2009.html#consideration_4.3.2) E. 4.3.2; [BGE 87 III 23](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-87-III-23_1961-02-23.html)). Hat der Gläubiger seinen Sitz in einem anderen Staat des Lugano-Übereinkommens und wählt er statt der Forderungsklage die Betreibung am schweizerischen Wohnsitz des Schuldners, kann der Schuldner die Aberkennungsklage auch hier erheben ([BGE 130 III 285](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-285_2004.html) E. 2–5).
 
 **Schiedsgericht.** Ist für die Forderung ein Schiedsgericht vereinbart, ist dieses zwingend zuständig. Der Schuldner muss innert 20 Tagen die ihm obliegenden Schritte zur Bestellung des Gerichts unternehmen und dabei bereits sein individualisiertes Rechtsbegehren unterbreiten; nach der Konstituierung läuft eine weitere Frist von 20 Tagen für die Klage ([5A_496/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-496-2021_2022-02-10.html) E. 2.3.1).
 
