@@ -21,6 +21,9 @@ gruppen:
   - name: "Allgemeine Bestimmungen — Verjährung"
     von: 97
     bis: 101
+  - name: "Allgemeine Bestimmungen — Verantwortlichkeit des Unternehmens"
+    von: 102
+    bis: 102
   - name: "Allgemeine Bestimmungen — Übertretungen"
     von: 103
     bis: 109
