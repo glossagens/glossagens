@@ -2,10 +2,14 @@
 title: "Art. 25a RPG — Grundsätze der Koordination"
 weight: 25
 date: 2026-05-22
-lastmod: "2026-10-29"
-description: "Kommentar zu Art. 25a RPG: Grundsätze der Koordination bei Verfügungen mehrerer Behörden, intrakantonale Geltung, Ausschluss interkantonaler Koordinationspflicht (BGer 1C_171/2026), Vermeidung von Widersprüchen, gemeinsame Auflage und Eröffnung"
-tags: ["RPG", "Raumplanung", "Koordination", "Gesamtentscheid", "Bauplanungsrecht", "Verfahrenskoordinierung", "Interkantonale Koordination", "BGer 1C_171/2026"]
+lastmod: 2026-12-24
+description: "Kommentar zu Art. 25a RPG: Grundsätze der Koordination bei Verfügungen mehrerer Behörden, intrakantonale Geltung, Ausschluss interkantonaler Koordinationspflicht (BGer 1C_171/2026), Heilung erstinstanzlicher Koordinationsmängel (BGer 1C_140/2026), Vermeidung von Widersprüchen, gemeinsame Auflage und Eröffnung"
+tags: ["RPG", "Raumplanung", "Koordination", "Gesamtentscheid", "Bauplanungsrecht", "Verfahrenskoordinierung", "Interkantonale Koordination", "BGer 1C_171/2026", "BGer 1C_140/2026"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 1C_140/2026 vom 20. November 2026 eingearbeitet: Heilung erstinstanzlicher Koordinationsmängel (Art. 25a RPG) und Gehörsverletzungen (Art. 29 Abs. 2 BV) im kantonalen Rechtsmittelverfahren mit voller Kognition; kein formalistischer Leerlauf. Prüfweg: entscheidsuche.ch führte nur den Vorinstanz-Entscheid (GR_KG_999_VR3-2025-28_2026-02-04), mcp.opencaselaw.ch/entscheid/bger_1C_140_2026 lieferte HTTP 404; Volltext direkt ab relevancy.bger.ch (JumpCGI) geladen und E. 3.1–3.4 sowie E. 5/Dispositiv wörtlich geprüft."
   - date: 2026-10-29
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -77,6 +81,17 @@ Die Verfügungen sind inhaltlich aufeinander abzustimmen und möglichst gemeinsa
 
 **Praxisbeispiel — Einheit des Bauentscheids und Nebenbestimmungen:** In [BGer 1C_235/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-235-2024_2026-03-13.html) befasste sich das Bundesgericht mit dem Grundsatz der Einheit des Bauentscheids und dem Koordinationsgebot von Art. 25a RPG. Der Grundsatz der Einheit des Bauentscheids soll eine einheitliche Beurteilung eines baurechtlichen Sachverhalts sicherstellen. Nachgelagerte Verfahren sind nur zulässig, wenn dies von der Sache her sinnvoll ist — etwa wenn die Beurteilung der Farb- und Materialwahl während der Bauausführung besser möglich ist — und sich daraus keine wesentlichen neuen Auswirkungen oder Änderungen für das Projekt ergeben (E. 5.4). Die Regelung über Nebenbestimmungen (§ 321 Abs. 1 PBG) dient der Beachtung dieses Grundsatzes und des Koordinationsgebots (E. 5.5).
 
+### e) Heilung von Koordinationsmängeln im Rechtsmittelverfahren (BGer 1C_140/2026)
+
+Die Verfahrenskoordination nach Art. 25a RPG ist kein Selbstzweck, sondern soll neben der inhaltlichen Abstimmung vor allem die materielle Kohärenz der verschiedenen Entscheide sicherstellen sowie Verfahrensaufspaltungen und Wiederholungen von Einsprache- und Rechtsmittelverfahren unter Wahrung der Parteirechte vermeiden ([BGer 1C_140/2026 vom 20. November 2026 E. 3.2.2 und E. 3.4](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.11.2026_1C_140/2026)).
+
+Unterlaufen der erstinstanzlichen Baubewilligungsbehörde formelle Koordinations- und Gehörsfehler — etwa indem eine koordinationspflichtige Zusatzbewilligung (wie eine feuerpolizeiliche Bewilligung) zwar in den öffentlich aufgelegten Gesuchsunterlagen enthalten war, aber in der Publikationsanzeige nicht erwähnt, vor Ablauf der Auflagefrist erteilt und dem Einsprecher erst nach Eintritt der formellen Rechtskraft eröffnet wurde —, rechtfertigt dies nicht zwingend eine Rückweisung zur Wiederholung des erstinstanzlichen Verfahrens. Eine Heilung des Koordinationsmangels (Art. 25a RPG) und der damit verbundenen Verletzung des rechtlichen Gehörs ([Art. 29 Abs. 2 BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_29)) im kantonalen Rechtsmittelverfahren ist vielmehr zulässig, wenn kumulativ folgende Voraussetzungen erfüllt sind (E. 3.2.1, E. 3.3 f.):
+- **Zugänglichkeit der Unterlagen und nachträgliche Anfechtbarkeit:** Das Gesuch um die Zusatzbewilligung lag mit der Hauptdokumentation öffentlich auf, und der zugehörige Entscheid wurde dem Beschwerdeführer nachträglich eröffnet, sodass er ihn im kantonalen Beschwerdeverfahren anfechten konnte (E. 3.4).
+- **Volle Kognition der Rechtsmittelinstanz:** Die kantonale Rechtsmittelinstanz verfügt in Bezug auf die betroffene Frage über volle Kognition (gleiche Überprüfungsbefugnis wie die Vorinstanz, im konkreten Fall gemäss Art. 51 VRG/GR; E. 3.2.1, E. 3.4).
+- **Kein materieller Widerspruch und kein schutzwürdiger praktischer Nutzen einer Rückweisung:** Der Beschwerdeführer macht weder einen inhaltlichen Widerspruch zwischen der Baubewilligung und der Zusatzbewilligung noch konkrete materielle Rügen gegen die Zusatzbewilligung geltend, noch legt er dar, welche Fragen infolge der mangelnden Koordination ungeprüft geblieben wären oder welche Argumente er bei Wahrung seines Gehörs vorgebracht hätte (E. 3.2.1, E. 3.4).
+
+Unter diesen Umständen liefe eine Rückweisung an die kommunale Behörde auf einen blossen «formalistischen Leerlauf» hinaus; dies verletzt weder Art. 25a RPG noch Art. 29 Abs. 2 BV (E. 3.4; im konkreten Fall erfolgte gleichwohl eine Rückweisung an die Vorinstanz, allerdings aus materiellen Gründen wegen unvollständiger Sachverhaltsfeststellung zur Zonenkonformität nach Art. 22 Abs. 2 lit. a RPG, E. 4.5–4.6 und E. 5).
+
 ## IV. Widerspruchsverbot (Abs. 3)
 
 Die Verfügungen dürfen **keine Widersprüche** enthalten. Dieser Grundsatz ist die zentrale materielle Leitlinie: Ein Gesamtentscheid ist mangelhaft, wenn erforderliche Bewilligungen fehlen ([BGE 127 II 273](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-127-II-273_2001-08-28.html)) oder wenn sich die einzelnen Verfügungen widersprechen ([BGE 127 II 238](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-127-II-238_2001-03-21.html)).
@@ -116,6 +131,7 @@ Die Koordinationsgrundsätze von Art. 25a RPG spielen eine besondere Rolle bei V
 
 | Entscheidung | Jahr | Kernsatz |
 |---|---|---|
+| [BGer 1C_140/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.11.2026_1C_140/2026) | 2026 | Heilung erstinstanzlicher Koordinationsmängel (Art. 25a RPG) und Gehörsverletzungen (Art. 29 Abs. 2 BV) im kantonalen Rechtsmittelverfahren mit voller Kognition; kein formalistischer Leerlauf |
 | [BGer 1C_171/2026](https://mcp.opencaselaw.ch/entscheid/bger_1C_171_2026) | 2026 | Keine bundesrechtliche Pflicht zur interkantonalen Koordination oder Verfahrenssistierung bei kantonsübergreifenden Vorhaben (Biogasanlage TG/SG) |
 | [BGer 1C_310/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-310-2025_2025-11-12.html) | 2025 | Verletzung des Koordinationsgebots bei Strassenausbau und Rodung; keine materielle noch formelle Koordination |
 | [BGer 1C_235/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-235-2024_2026-03-13.html) | 2026 | Einheit des Bauentscheids; Nebenbestimmungen und Koordinationsgebot |
@@ -134,4 +150,4 @@ Die Koordinationsgrundsätze von Art. 25a RPG spielen eine besondere Rolle bei V
 - **NHG (Art. 6, 7)**: Natur- und Heimatschutz — Einbindung der ENHK als Fachbehörde im Koordinationsverfahren
 - **GSchG (Art. 19)**: Gewässerschutzrechtliche Ausnahmebewilligungen — Koordination mit Baubewilligungsverfahren
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-24*

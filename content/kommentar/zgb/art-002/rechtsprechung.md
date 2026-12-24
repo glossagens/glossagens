@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 2 ZGB"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-12-11
+lastmod: 2026-12-24
 description: "Systematische Übersicht der bundesgerichtlichen und kantonalen Rechtsprechung zu Art. 2 ZGB (Handeln nach Treu und Glauben und Verbot des offenbaren Rechtsmissbrauchs): Vertrauensprinzip, Informationspflichten, Vertrauenshaftung, clausula rebus sic stantibus, venire contra factum proprium, Verwirkung, Verjährungseinrede, Formmängel, zweckwidrige Verwendung von Rechtsinstituten, Durchgriff, Interessenmissverhältnis und prozessuale Durchsetzung."
 tags: ["Rechtsprechung", "ZGB", "Treu und Glauben", "Rechtsmissbrauch", "Venire contra factum proprium", "Verwirkung", "Formmangel", "Durchgriff"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 9C_676/2025 vom 17. November 2026 unter II. Weitere Entscheide (Nr. 12; nachfolgende Einträge fortlaufend auf Nr. 13–27 angepasst): Rechtsmissbrauch nach Art. 2 Abs. 2 ZGB / Art. 5 Abs. 3 BV bei der absoluten steuerrechtlichen Bezugsverjährung (Art. 121 Abs. 3 DBG) und Präzisierung des Kausalitätserfordernisses. Prüfweg: Abgleich auf entscheidsuche.ch (total: 0) und mcp.opencaselaw.ch (HTTP 404); Verifikation aller Sachverhaltsangaben, Erwägungen (E. 3–5, 7–8), Rechtsfolgen und des Dispositivs direkt gegen den amtlichen Volltext (FR) auf relevancy.bger.ch; Verlinkung auf die amtliche JumpCGI-URL."
   - date: 2026-12-11
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -140,7 +144,17 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ## II. Weitere Entscheide
 
-### 12. [BGer 4A_82/2026 vom 2. Oktober 2026 E. 6.1–6.5](https://mcp.opencaselaw.ch/entscheid/bger_4A_82_2026) (zur Publikation vorgesehen) — Rechtsmissbräuchliche Rückabwicklungsdrohung trotz Beurkundungsmangels bei Grundstückgewinnsteuerüberwälzung
+### 12. [BGer 9C_676/2025 vom 17. November 2026 E. 4 und 8.1–8.4](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_9C_676/2025) — Keine rechtsmissbräuchliche Berufung auf die steuerrechtliche Bezugsverjährung trotz Zahlungszusagen bei jahrelanger Passivität der Behörde
+
+- **Thema**: Rechtsmissbrauch bei der Verjährungseinrede (Art. 2 Abs. 2 ZGB; im öffentlichen Recht analog Art. 5 Abs. 3 BV); Präzisierung des Kausalitätserfordernisses bei der absoluten steuerrechtlichen Bezugsverjährung (Art. 121 Abs. 3 DBG).
+- **Sachverhalt**: Die Waadtländer Steuerverwaltung hatte gegen A.A. für die Steuerperioden 2005–2007 am 1. Dezember 2011 Nachsteuer- und Bussenverfügungen erlassen, die nach Beschwerderückzug (Dezember 2013) Anfang 2014 rechtskräftig wurden. Nachdem ein Ende 2013 unterzeichneter Zahlungsplan («engagements» samt Avenant von 2014) ab Juli 2015 nicht mehr eingehalten wurde, beantragte der Steuerpflichtige Aufschub bis Januar 2016 unter Hinweis auf erwartete CHF 150'000.– aus Immobilienprojekten, ersuchte im August 2016 um Zustimmung zu einer Grundstückparzellierung und kündigte 2018 sowie 2019 per E-Mail ein Bauprojekt bzw. Liegenschaftsverkäufe an (zuletzt im Januar 2020 ein bedingter Terminkauf für CHF 6 Mio., wobei eine ausserhalb notarieller Aufsicht geleistete Anzahlung von CHF 600'000.– nicht an die Steuerverwaltung floss). Die Behörde versandte zwischen 2016 und 2018 zehn Mahnungen ohne rechtliche Vollstreckung, liess rund eineinhalb Jahre bis zur Rückerlangung des neuen Schuldbriefs und über ein Jahr nach Kündigung des Zahlungsplans (August 2018) verstreichen, sicherte die Anzahlung von 2020 nicht ab und leitete Betreibungen erst ab März 2020 (Periode 2007) bzw. April 2022 (Perioden 2005–2006) ein. Im Januar 2025 verlangte A.A. die Feststellung der am 31. Dezember 2024 eingetretenen zehnjährigen absoluten Bezugsverjährung.
+- **Kernaussage**: Ein Schuldner handelt bei der Verjährungseinrede nach Art. 2 Abs. 2 ZGB (bzw. im öffentlichen Recht nach Art. 5 Abs. 3 BV) nur dann rechtsmissbräuchlich, wenn sein Verhalten — selbst ohne böse Absicht — den Gläubiger während der Frist zum Verzicht auf rechtliche Schritte veranlasst, die Verzögerung bei objektiver, vernünftiger Würdigung verständlich erscheint und ein **Kausalzusammenhang** zwischen Schuldnerverhalten und Untätigkeit des Gläubigers besteht (E. 4). Obwohl die Gesuche und Zusicherungen des Steuerpflichtigen eine gewisse Verzögerung begünstigten, erscheint das schliessliche jahrelange Zuwarten der über rechtskräftige Veranlagungen (definitive Rechtsöffnungstitel) verfügenden Steuerbehörde angesichts ihrer wiederholten Passivität objektiv nicht verständlich (E. 8.1–8.4). Deshalb fehlt es am Kausalzusammenhang — selbst wenn der Steuerpflichtige die schliesslich eingeleiteten Betreibungen mit grossmehrheitlich dilatorischen Rechtsmitteln verzögert hat (E. 5, 8.4).
+- **Ausgang**: Abweisung der Beschwerde der Waadtländer Steuerverwaltung; Bestätigung des Eintritts der absoluten Bezugsverjährung per 31. Dezember 2024 (mit Ausnahme einer durch Verlustschein vom 21. Februar 2023 gedeckten Teilforderung von CHF 103'197.50).
+- **Einschlägig für**: Art. 2 Abs. 2 ZGB, Art. 5 Abs. 3 BV, Art. 121 Abs. 3 DBG, Art. 238 Abs. 3 LI/VD.
+
+---
+
+### 13. [BGer 4A_82/2026 vom 2. Oktober 2026 E. 6.1–6.5](https://mcp.opencaselaw.ch/entscheid/bger_4A_82_2026) (zur Publikation vorgesehen) — Rechtsmissbräuchliche Rückabwicklungsdrohung trotz Beurkundungsmangels bei Grundstückgewinnsteuerüberwälzung
 
 - **Thema**: Rechtsmissbrauch (Art. 2 Abs. 2 ZGB) bei Formmängeln im Grundstückkauf; Ablehnung der starren Regel von BGE 68 II 229 unter Würdigung aller Umstände; krasses Interessenmissverhältnis und zweckwidrige Berufung auf Formnichtigkeit durch Rückabwicklungsdrohung.
 - **Sachverhalt**: Ein Verkäufer parzellierte im eigenen Interesse eine kleinere Scheune von seinem Grundstück ab (Fläche reduziert von 431 m² auf 271 m²) und verkaufte das verbliebene Wohnhaus mit angrenzender Scheune mit öffentlich beurkundetem Vertrag vom 13. Januar 2020 für CHF 293'000.– an ein Ehepaar, das gemäss Ziff. 2.11 «eine etwaige Grundstückgewinnsteuer vollumfänglich» übernahm. Weil der tiefe Erwerbspreis von 2015 (CHF 180'000.– gegenüber einem Angebotspreis von CHF 276'000.–) und die Folgen der Abparzellierung unerörtert blieben, betrug die 2022 veranlagte Steuer CHF 47'650.– (statt rund CHF 28'987.– ohne Abparzellierung). Die Käufer hatten das Wohnhaus inzwischen umgebaut und bewohnt; sie wollten am Kaufvertrag festhalten, lehnten aber die Steuerzahlung ab (eingeklagt CHF 48'442.80 nebst Zins).
@@ -150,7 +164,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 13. [BGer 4A_304/2025 vom 28. Oktober 2026 E. 5.6.3, 6.1.2 und 6.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025) — Informationspflicht nach Treu und Glauben ohne direkten Vertrag und rechtsmissbräuchliche Verjährungseinrede («dynastische Klausel»)
+### 14. [BGer 4A_304/2025 vom 28. Oktober 2026 E. 5.6.3, 6.1.2 und 6.3](https://mcp.opencaselaw.ch/entscheid/bger_4A_304_2025) — Informationspflicht nach Treu und Glauben ohne direkten Vertrag und rechtsmissbräuchliche Verjährungseinrede («dynastische Klausel»)
 
 - **Thema**: Informationspflicht nach Art. 2 Abs. 1 ZGB ausserhalb direkter Vertragsverhältnisse (Einzelfallprüfung anhand offener Kriterienliste); Rechtsmissbrauch bei der Verjährungseinrede nach Art. 2 Abs. 2 ZGB (*venire contra factum proprium*).
 - **Sachverhalt**: Die Gesellschafter einer Genfer Privatbank vereinbarten in ihren *Actes d'association* (1982–1988) eine «dynastische Klausel» als echte Begünstigtenabrede zugunsten Dritter (Art. 112 Abs. 2 OR) für Nachkommen des Genfer Familienzweigs (darunter die uninformierten Brüder R.A. und S.A.). Ab Juli 1990 verhandelten die Gesellschafter über eine Fusion (vollzogen per 1. Januar 1991), bei der die Klausel ohne Information der Begünstigten gestrichen wurde. Als die Brüder 1999 im Nachlass ihres Vaters Entwürfe von 1982 fanden, stritt der Gesellschafter und Verwandte B.A. kurz vor Ablauf der zehnjährigen Verjährungsfrist (1. Juli 2000) jegliche Rechte ab und verschwieg den unterzeichneten Vertrag von 1988. Nach mündlicher Bestätigung 2014 leiteten die Brüder 2016 ein Binnenschiedsverfahren ein; das Schiedsgericht sprach ihnen je CHF 1 Mio. nebst 5 % Zins zu.
@@ -160,7 +174,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 14. [BGE 149 III 12 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-12_2023.html#consideration_3.2) — Keine Verwirkung der Rüge einer ungültigen Klagebewilligung ohne Rügegelegenheit
+### 15. [BGE 149 III 12 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-12_2023.html#consideration_3.2) — Keine Verwirkung der Rüge einer ungültigen Klagebewilligung ohne Rügegelegenheit
 
 - **Thema**: Prozessuales Gebot von Treu und Glauben (Art. 2 Abs. 2 ZGB / Art. 52 ZPO); Pflicht zur sofortigen Rüge von Verfahrensmängeln.
 - **Sachverhalt**: In einer Erbschaftsklage vor dem Friedensrichteramt Zürich erteilte der Friedensrichter den erschienenen Parteien nur kurz zur Vorstellung das Wort, schloss die Verhandlung sofort ohne Durchführung eines Schlichtungsversuchs und stellte die Klagebewilligung aus. Als die Beklagten in der Klageantwort vor Bezirksgericht Zürich die Ungültigkeit der Klagebewilligung rügten, warfen ihnen die Kläger Rechtsmissbrauch wegen unterlassener sofortiger Intervention in der Schlichtungsverhandlung vor.
@@ -170,7 +184,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 15. [BGE 140 III 491 E. 4.2.3–4.2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-491_2014.html#consideration_4.2.3) — Berufung auf fehlende Kündigungszustellung an die definitiv ausgezogene Mitmieterin
+### 16. [BGE 140 III 491 E. 4.2.3–4.2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-491_2014.html#consideration_4.2.3) — Berufung auf fehlende Kündigungszustellung an die definitiv ausgezogene Mitmieterin
 
 - **Thema**: Zweckwidrige Berufung auf eine drittschützende Formvorschrift im Mietrecht.
 - **Sachverhalt**: Ehemann A.A. und seine Ehefrau (Tochter der Vermieter) waren gemeinsame Mieter eines Hauses. Nachdem die Ehefrau das Haus Ende Februar 2012 definitiv verlassen hatte, kündigten die Vermieter wegen Zahlungsrückstands nur gegenüber dem im Haus verbliebenen Ehemann. Dieser focht die Kündigung als nichtig an, weil Zahlungsaufforderung und Kündigung nicht auch separat seiner ausgezogenen Ehefrau zugestellt worden seien.
@@ -180,7 +194,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 16. [BGE 138 III 425 E. 5.2–5.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-425_2012.html#consideration_5.2) — Datenschutzrechtliches Auskunftsbegehren von Bankkunden zur Abklärung von Prozesschancen
+### 17. [BGE 138 III 425 E. 5.2–5.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-425_2012.html#consideration_5.2) — Datenschutzrechtliches Auskunftsbegehren von Bankkunden zur Abklärung von Prozesschancen
 
 - **Thema**: Beweislast für Rechtsmissbrauch; Abgrenzung zwischen legitimer Datenkontrolle und zweckwidriger Beweisausforschung.
 - **Sachverhalt**: Zwei Bankkunden verlangten nach hohen Optionsverlusten von ihrer Bank gestützt auf das Datenschutzgesetz (Art. 8 aDSG / heute Art. 25 DSG) Herausgabe sämtlicher über sie gespeicherter Kundendaten inkl. internen Risikoprofils. Die Bank verweigerte die Auskunft wegen rechtsmissbräuchlicher vorprozessualer Beweisausforschung.
@@ -190,7 +204,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 17. [BGE 134 III 52 E. 2.1–2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-52_2008.html#consideration_2.1) — Keine Rechtsmissbrauchseinrede der Drittschuldnerin wegen Gläubigerschädigung des Zedenten
+### 18. [BGE 134 III 52 E. 2.1–2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-52_2008.html#consideration_2.1) — Keine Rechtsmissbrauchseinrede der Drittschuldnerin wegen Gläubigerschädigung des Zedenten
 
 - **Thema**: Schutzbereich der Gläubigerschädigungsnormen; kein materielles Unrecht für den Drittschuldner.
 - **Sachverhalt**: Ein betriebener Schuldner trat eine Forderung über CHF 37'522.75 unentgeltlich an seine Ehefrau ab. Als die Ehefrau die Drittschuldnerin einklagte, verweigerten die Aargauer Vorinstanzen der Ehefrau die Aktivlegitimation; die Drittschuldnerin rügte Rechtsmissbrauch nach Art. 2 Abs. 2 ZGB.
@@ -200,7 +214,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 18. [BGE 133 III 61 E. 2.2.1, 4.1–4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-133-III-61_2007.html#consideration_2.2.1) — Vertrauensprinzip und Berufung auf die Nichtigkeit einer Hypothekarzinsklausel im Mietvertrag
+### 19. [BGE 133 III 61 E. 2.2.1, 4.1–4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-133-III-61_2007.html#consideration_2.2.1) — Vertrauensprinzip und Berufung auf die Nichtigkeit einer Hypothekarzinsklausel im Mietvertrag
 
 - **Thema**: Auslegung nach dem Vertrauensprinzip (Art. 2 Abs. 1 ZGB); kein Rechtsmissbrauch bei Anrufung zwingenden Mietrechts (Art. 2 Abs. 2 ZGB).
 - **Sachverhalt**: Eine Pensionskasse hatte in Lausanner Mietverträgen vorformuliert, dass Veränderungen des Hypothekarzinssatzes bei der Mietzinsfestsetzung und -anpassung nicht berücksichtigt würden. Als die Mieterinnen bei sinkendem Referenzzinssatz eine Mietzinssenkung verlangten, hielt ihnen die Vermieterin widersprüchliches Verhalten nach Art. 2 Abs. 2 ZGB vor.
@@ -210,7 +224,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 19. [BGE 132 III 489 E. 3.1–3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-132-III-489_2006.html#consideration_3.1) — Strenge Voraussetzungen des gesellschaftsrechtlichen Durchgriffs bei der Schenkungsanfechtung
+### 20. [BGE 132 III 489 E. 3.1–3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-132-III-489_2006.html#consideration_3.1) — Strenge Voraussetzungen des gesellschaftsrechtlichen Durchgriffs bei der Schenkungsanfechtung
 
 - **Thema**: Gesellschaftsrechtlicher Durchgriff kraft Art. 2 Abs. 2 ZGB; Vorrang der Rückgabe in natura nach Art. 291 Abs. 1 SchKG.
 - **Sachverhalt**: Ein Unterhaltsschuldner trat die Stammanteile seiner L. GmbH (Nettounternehmenswert CHF 850'047.– dank einer Liegenschaft) für CHF 25'000.– an seinen Sohn ab. Nach Verkauf der Liegenschaft verurteilte das Kantonsgericht St. Gallen den Sohn im Anfechtungsprozess unter Berufung auf einen «Durchgriff» direkt zur Zahlung von Wertersatz in Geld statt zur Duldung der Pfändung der GmbH-Stammanteile.
@@ -220,7 +234,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 20. [BGE 132 III 115 E. 2.2, 2.4, 5.4–5.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-132-III-115_2006.html#consideration_2.2) — Krasses Missverhältnis der Interessen und Gebot schonender Rechtsausübung bei Alterskündigung
+### 21. [BGE 132 III 115 E. 2.2, 2.4, 5.4–5.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-132-III-115_2006.html#consideration_2.2) — Krasses Missverhältnis der Interessen und Gebot schonender Rechtsausübung bei Alterskündigung
 
 - **Thema**: Fallgruppe des krassen Interessenmissverhältnisses und Gebot schonender Rechtsausübung (Art. 2 ZGB i.V.m. Art. 336 OR).
 - **Sachverhalt**: Ein 63-jähriger Heizungsmonteur wurde nach 44 klaglosen Dienstjahren 14 Monate vor der ordentlichen Pensionierung ohne Vorgespräch und unter sofortiger Freistellung entlassen, weil er sich kritisch zu einem neuen Stundenerfassungsmodell geäussert und ein gespanntes Verhältnis zu einem Serviceleiter hatte.
@@ -230,7 +244,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 21. [BGE 131 III 535 E. 4.2–4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-131-III-535_2005.html#consideration_4.2) — «Sündenbock-Kündigung» eines schuldlosen Bankdirektors als zweckwidrige Rechtsausübung
+### 22. [BGE 131 III 535 E. 4.2–4.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-131-III-535_2005.html#consideration_4.2) — «Sündenbock-Kündigung» eines schuldlosen Bankdirektors als zweckwidrige Rechtsausübung
 
 - **Thema**: Krasses Missverhältnis der Interessen und zweckwidrige Rechtsausübung ohne Schädigungsabsicht.
 - **Sachverhalt**: Nach Aufdeckung eines 11-Millionen-Betrugs eines Bankangestellten entliess eine Genfer Bank ihren seit über 26 Jahren klaglos tätigen stellvertretenden Generaldirektor, obwohl ihn nach dem internen Untersuchungsbericht keinerlei Verschulden traf, einzig um gegenüber der Öffentlichkeit ein Zeichen zu setzen («fusible»).
@@ -240,7 +254,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 22. [BGE 131 III 439 E. 5.1–5.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-131-III-439_2005.html#consideration_5.1) — Keine Verwirkung des Auslagenersatzes eines Handelsreisenden wegen verzögerter Geltendmachung
+### 23. [BGE 131 III 439 E. 5.1–5.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-131-III-439_2005.html#consideration_5.1) — Keine Verwirkung des Auslagenersatzes eines Handelsreisenden wegen verzögerter Geltendmachung
 
 - **Thema**: Anforderungen an die Verwirkung innerhalb laufender Verjährungsfristen; Abkehr von BGE 91 II 372.
 - **Sachverhalt**: Ein Aussendienstmitarbeiter eines Glückwunschkarten-Vertriebs nahm während zehn Monaten eine mündlich vereinbarte Spesenpauschale von CHF 1'000.–/Monat vorbehaltlos entgegen und stellte erst nach der Kündigung seine effektiven höheren Spesen (CHF 17'000.–) zur Verrechnung gegen ein Arbeitgeberdarlehen.
@@ -250,7 +264,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 23. [BGE 127 III 357 E. 4c](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-127-III-357_2001-06-28.html#consideration_4) — Keine Verkürzung der Verjährungsfrist über Art. 2 Abs. 2 ZGB bei heimlichem Rentenverzicht
+### 24. [BGE 127 III 357 E. 4c](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-127-III-357_2001-06-28.html#consideration_4) — Keine Verkürzung der Verjährungsfrist über Art. 2 Abs. 2 ZGB bei heimlichem Rentenverzicht
 
 - **Thema**: Verwirkung wegen langen Zuwartens; Vorrang des gerichtlichen Genehmigungserfordernisses bei Scheidungskonventionen.
 - **Sachverhalt**: Eine Ehefrau unterzeichnete 1986 gleichzeitig mit der gerichtlich genehmigten Scheidungskonvention (CHF 400.– Monatsrente für acht Jahre als «Pro-Forma-Rente») einen dem Gericht verheimlichten unwiderruflichen Inkassoverzicht. Nach acht Jahren betrieb sie den geschiedenen Mann für sämtliche unverjährten Renten (CHF 29'127.37). Im anschliessenden Anwaltshaftungsprozess berief sich der Anwalt darauf, die Forderung der Ehefrau sei nach Art. 2 Abs. 2 ZGB verwirkt und widersprüchlich gewesen.
@@ -260,7 +274,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 24. [BGE 125 III 257 E. 2–3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-257_1999-06-24.html#consideration_2) — Keine verpönte Vertragsumgehung bei Forderungszession an den Sohn des Mitgesellschafters
+### 25. [BGE 125 III 257 E. 2–3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-257_1999-06-24.html#consideration_2) — Keine verpönte Vertragsumgehung bei Forderungszession an den Sohn des Mitgesellschafters
 
 - **Thema**: Abgrenzung zwischen verpönter Vertragsumgehung und zulässiger Rechtsgestaltung; Berücksichtigung des Schutzbedarfs des Schuldners.
 - **Sachverhalt**: Zwei Bauunternehmer hafteten der Graubündner Kantonalbank als einfache Gesellschafter solidarisch für Hypothekarzinsen; intern galt eine Schiedsklausel. Als der Kläger seinen hälftigen Zinsanteil (CHF 12'280.–) nicht zahlte, finanzierte der Mitgesellschafter H.S. seinem Sohn den Kauf und die Zession der Bankforderung, worauf der Sohn den säumigen Kläger vor den ordentlichen Gerichten betrieb.
@@ -270,7 +284,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 25. [BGE 112 II 107 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-112-II-107_1986-03-25.html#consideration_3) und [Verwaltungsgericht Zürich VK.2004.00002 E. 3.2–3.3](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VK-2004-00002_2005-03-03.html) — Formmangel bei öffentlich-rechtlichen Erschliessungsverträgen nach Erfüllung zur Hauptsache
+### 26. [BGE 112 II 107 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-112-II-107_1986-03-25.html#consideration_3) und [Verwaltungsgericht Zürich VK.2004.00002 E. 3.2–3.3](https://entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VK-2004-00002_2005-03-03.html) — Formmangel bei öffentlich-rechtlichen Erschliessungsverträgen nach Erfüllung zur Hauptsache
 
 - **Thema**: Rechtsmissbräuchliche Berufung auf fehlende öffentliche Beurkundung (Art. 657 ZGB) nach Erfüllung zur Hauptsache.
 - **Sachverhalt**: In **BGE 112 II 107** verweigerte die Einwohnergemeinde Kaiseraugst nach Bau und Bezahlung neuer Erschliessungsstrassen für rund CHF 5 Mio. durch die Kernkraftwerk Kaiseraugst AG die in der Baubewilligung unentgeltlich versprochene, aber nicht öffentlich beurkundete Abtretung zweier ausgedienter Wegparzellen. Umgekehrt verweigerte im Zürcher Fall (**VK.2004.00002**) eine private Baugesellschaft nach Überbauung ihrer Parzellen die im nicht öffentlich beurkundeten Erschliessungsvertrag von 1986 versprochene unentgeltliche Abtretung der Strassen- und Trottoirflächen (942 m² und 314 m²) an die Gemeinde.
@@ -280,7 +294,7 @@ Ausführliche Auswertung der Sachverhalte im dogmatischen Prüfschema: → [Komm
 
 ---
 
-### 26. [Obergericht Zürich NG240007 vom 13. November 2024 E. III.4–5](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_NG240007_2024-11-13.pdf) und [Kantonsgericht St. Gallen BO.2015.34 vom 6. Juli 2018 E. III.2](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BO-2015-34_2018-07-06.pdf) — Kantonale Praxis zur Evidenzschwelle und zur Mitwirkungsobliegenheit
+### 27. [Obergericht Zürich NG240007 vom 13. November 2024 E. III.4–5](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_NG240007_2024-11-13.pdf) und [Kantonsgericht St. Gallen BO.2015.34 vom 6. Juli 2018 E. III.2](https://entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_BO-2015-34_2018-07-06.pdf) — Kantonale Praxis zur Evidenzschwelle und zur Mitwirkungsobliegenheit
 
 - **Thema**: Abgrenzung von Art. 271 OR und Art. 2 Abs. 2 ZGB bei Tatsachen nach der Kündigung (Obergericht Zürich); Mitwirkungsobliegenheit beim Beweis fehlenden Eigeninteresses im Nachbarrecht (Kantonsgericht St. Gallen).
 - **Sachverhalt**: Im Zürcher Fall (**NG240007**) gab ein wegen Gesamtsanierung gekündigter Mieter *nach* Erhalt der Kündigung eine vorbehaltlose Auszugsgarantie für die Bauzeit ab; das Mietgericht Zürich hob die Kündigung wegen unnützer Rechtsausübung nach Art. 2 Abs. 2 ZGB auf. Im St. Galler Fall (**BO.2015.34**) verlangte die Eigentümerin einer frisch eingezonten, noch unbebauten Bauparzelle die Entfernung von fünf hochstämmigen Tannen der Nachbarin im Grenzabstand, wogegen die Nachbarin interessenlose Rechtsausübung und jahrzehntelange Duldung einwandte.

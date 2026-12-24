@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 264 StPO"
 weight: 99
 date: 2025-07-16
-lastmod: 2026-12-09
+lastmod: 2026-12-24
 description: "Übersicht der verifizierten Entscheide zu Art. 264 StPO – Einschränkungen der Beschlagnahme, Siegelungsverfahren, Inhouse Counsel und Berufsgeheimnisse"
-tags: ["Rechtsprechung", "StPO", "Beschlagnahme", "Anwaltsgeheimnis", "Siegelung", "Inhouse Privilege", "Quellenschutz", "Smartphones", "Triage"]
+tags: ["Rechtsprechung", "StPO", "Beschlagnahme", "Anwaltsgeheimnis", "Siegelung", "Inhouse Privilege", "Rechtsschutzversicherung", "Quellenschutz", "Smartphones", "Triage"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_452/2025 vom 17. November 2026 unter Abschnitt II eingearbeitet (Ausschluss von Mitarbeitenden einer Rechtsschutzversicherung — auch mit Anwaltspatent — vom Berufsgeheimnis nach Art. 171 Abs. 1 und Art. 264 Abs. 1 lit. c StPO in Fortführung von BGer 7B_544/2026); entscheidsuche.ch lieferte total: 0 und opencaselaw HTTP 404, amtlicher Volltext direkt über relevancy.bger.ch geladen und Sachverhalt sowie E. 1, E. 2.1–2.4 wörtlich geprüft."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -182,6 +186,15 @@ Alle nachstehenden Entscheide sind im Volltext verifiziert; die Kernaussagen st�
 
 ---
 
+### [BGer 7B_452/2025 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_7B_452/2025) *(Fünferbesetzung)* — E. 1 und E. 2.2–2.4
+- **Thema**: Ausschluss von Mitarbeitenden einer Rechtsschutzversicherung (auch mit Anwaltspatent) vom Berufsgeheimnisschutz nach Art. 171 Abs. 1 und Art. 264 Abs. 1 lit. c StPO; Fortführung von BGer 7B_544/2026; offengelassene Konstellation bei Mandatierung eines externen Anwalts
+- **Sachverhalt**: Die Staatsanwaltschaft Lenzburg-Aarau ermittelte gegen B. wegen versuchter qualifizierter Brandstiftung etc., nachdem er beim Betreibungsamt U. eine Glastür eingetreten, anschliessend A. — eine über das Anwaltspatent verfügende Mitarbeiterin der Rechtsschutzversicherung C. AG — angerufen und ihr gegenüber angekündigt haben soll, das Betreibungsamt anzuzünden (und wenig später mit Brennspiritus vor dem Betreibungsamt angehalten wurde). Die C. AG und A. reichten das Gesprächsprotokoll ein und beantragten dessen Siegelung. Das Zwangsmassnahmengericht des Kantons Aargau behandelte das Siegelungsgesuch von A. wegen Versäumung der nicht erstreckbaren zehntägigen Stellungnahmefrist (Art. 248a Abs. 3 StPO) als zurückgezogen, liess die Frage eines Aussageverweigerungsrechts nach Art. 171 Abs. 1 StPO offen und bewilligte die Entsiegelung.
+- **Kernaussage**: Für eine nicht beschuldigte Drittperson stellt der Entsiegelungsentscheid einen gemäss Art. 90 f. BGG anfechtbaren End- bzw. Teilentscheid dar (E. 1). In Fortführung von BGer 7B_544/2026 hält das Bundesgericht fest, dass neben Unternehmensjuristen auch bei einer Rechtsschutzversicherung angestellte Juristinnen und Juristen keine Geheimnisträger gemäss Art. 171 StPO und Art. 321 StGB sind, da sie dem Arbeitsrecht unterstehen und sich die Interessen der Rechtsschutzversicherung und ihrer Versicherungsnehmer widersprechen können (E. 2.2.2). Zudem verzichtete der Gesetzgeber bei der ZPO-Revision (Art. 167a ZPO) trotz entsprechender Vernehmlassungsvorschläge sowohl auf eine Übernahme in die StPO als auch auf die Einbeziehung der Schadensdienste von Rechtsschutzversicherungen (E. 2.2.2). Dass die Mitarbeiterin über ein Anwaltspatent verfügt, ändert am fehlenden Schutz nach Art. 171 StPO nichts (E. 2.3). Ausdrücklich offen liess das Bundesgericht, ob und inwieweit die Kommunikation mit einer Rechtsschutzversicherung geschützt wäre, wenn die versicherte Person kundtut, einen selbstständigen Rechtsanwalt mandatieren zu wollen (E. 2.3). Mangels materiellen Schutzes nach Art. 171 StPO erübrigte sich eine Prüfung der Zustellungs- und Säumnisrüge zu Art. 248a Abs. 3 StPO (E. 2.4).
+- **Ausgang**: Abweisung der Beschwerde der Mitarbeiterin der Rechtsschutzversicherung.
+- **Einschlägig für**: Abs. 1 lit. c (und Abgrenzung zu lit. d); Art. 171 Abs. 1 StPO; Art. 167a ZPO; Rechtsschutzversicherungen
+
+---
+
 ### [BGer 7B_165/2026 vom 5. August 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-165-2026_2026-08-05.html) — E. 2.4.1–2.4.4
 - **Thema**: Form des Entsiegelungsgesuchs; analoge Anwendung von Art. 110 StPO
 - **Sachverhalt**: Die Staatsanwaltschaft Limmattal/Albis reichte am 4. August 2025 ein eingescanntes, handschriftlich unterzeichnetes, aber nicht elektronisch signiertes Entsiegelungsgesuch per E-Mail beim Zwangsmassnahmengericht ein. Das ZMG trat mangels gültiger Form nicht ein. Die Beschuldigte hatte zwei Mobiltelefone, drei Laptops und Akten gleichentags siegeln lassen; die 20-tägige Frist von Art. 248 Abs. 3 StPO war abgelaufen.
@@ -242,4 +255,4 @@ Alle nachstehenden Entscheide sind im Volltext verifiziert; die Kernaussagen st�
 
 ---
 
-*Letzte Aktualisierung: 9. Dezember 2026*
+*Letzte Aktualisierung: 24. Dezember 2026*

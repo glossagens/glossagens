@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 25a RPG"
 weight: 99
 date: 2026-05-22
-lastmod: "2026-10-29"
-description: "Übersicht der massgeblichen Entscheide zu Art. 25a RPG — Grundsätze der Koordination und Ausschluss interkantonaler Koordinationspflicht (BGer 1C_171/2026)"
-tags: ["Rechtsprechung", "RPG", "Raumplanung", "Koordination", "Gesamtentscheid", "Interkantonale Koordination", "BGer 1C_171/2026", "Nutzungsplan"]
+lastmod: 2026-12-24
+description: "Übersicht der massgeblichen Entscheide zu Art. 25a RPG — Grundsätze der Koordination, Ausschluss interkantonaler Koordinationspflicht (BGer 1C_171/2026) und Heilung von Koordinationsmängeln (BGer 1C_140/2026)"
+tags: ["Rechtsprechung", "RPG", "Raumplanung", "Koordination", "Gesamtentscheid", "Interkantonale Koordination", "BGer 1C_171/2026", "BGer 1C_140/2026", "Nutzungsplan"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 1C_140/2026 vom 20. November 2026 ergänzt: Heilung erstinstanzlicher Koordinations- und Gehörsmängel (Art. 25a RPG / Art. 29 Abs. 2 BV) im kantonalen Rechtsmittelverfahren mit voller Kognition; kein formalistischer Leerlauf. Prüfweg: entscheidsuche.ch führte nur den Vorinstanz-Entscheid (GR_KG_999_VR3-2025-28_2026-02-04), mcp.opencaselaw.ch/entscheid/bger_1C_140_2026 lieferte HTTP 404; Volltext direkt ab relevancy.bger.ch (JumpCGI) geladen und E. 3.1–3.4 sowie Dispositiv wörtlich geprüft."
   - date: 2026-10-29
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -19,6 +23,16 @@ revisions:
 Zurück zum Kommentar: [Art. 25a RPG — Grundsätze der Koordination](./)
 
 ## I. Materielle und formelle Koordination
+
+### BGer 1C_140/2026 vom 20. November 2026 — Heilung erstinstanzlicher Koordinations- und Gehörsmängel im kantonalen Rechtsmittelverfahren
+
+Im Baubewilligungsverfahren für eine Betonmischanlage in der Gewerbezone der Gemeinde Poschiavo (GR) war das Gesuch um die feuerpolizeiliche Zusatzbewilligung der Gebäudeversicherung Graubünden zwar in den öffentlich aufgelegten Unterlagen enthalten, wurde jedoch in der Publikationsanzeige nicht erwähnt. Zudem wurde die feuerpolizeiliche Bewilligung vor Ablauf der Auflagefrist erteilt und dem einsprechenden Nachbarn erst nach Eintritt der formellen Rechtskraft eröffnet. Das Obergericht des Kantons Graubünden (Tribunale d'appello) anerkannte eine Verletzung der Koordinationsvorschriften und des rechtlichen Gehörs, erachtete die Mängel jedoch im kantonalen Beschwerdeverfahren als geheilt.
+
+Das Bundesgericht hiess die Beschwerde des Nachbarn zwar in der Sache wegen unvollständiger und offensichtlich unrichtiger Sachverhaltsfeststellung zur Zonenkonformität (Art. 22 Abs. 2 lit. a RPG) gut und wies die Sache zurück (E. 4.5–4.6, E. 5), **wies die Rüge der Verletzung von Art. 25a RPG und Art. 29 Abs. 2 BV jedoch ab** (E. 3.4). Die Verfahrenskoordination ist kein Selbstzweck, sondern dient vorab der Sicherstellung der materiellen Kohärenz der Entscheide und der Vermeidung von Verfahrensaufspaltungen unter Wahrung der Parteirechte (E. 3.2.2, E. 3.4). Da das feuerpolizeiliche Gesuch öffentlich auflag, der Entscheid dem Beschwerdeführer nachträglich eröffnet wurde, er diesen vor dem kantonalen Gericht mit voller Kognition anfechten konnte, jedoch weder einen materiellen Widerspruch zur Baubewilligung noch konkrete Rügen in feuerpolizeilicher Hinsicht oder einen schutzwürdigen praktischen Nutzen einer Rückweisung dartat, hätte eine Rückweisung an die Gemeinde einen blossen «formalistischen Leerlauf» dargestellt (E. 3.4).
+
+**Einschlägig für:** Art. 25a Abs. 2 lit. b und d, Abs. 3 RPG; Art. 29 Abs. 2 BV; Heilung formeller Koordinationsmängel im Rechtsmittelverfahren mit voller Kognition; kein formalistischer Leerlauf; [BGer 1C_140/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.11.2026_1C_140/2026) E. 3.1–3.4
+
+---
 
 ### BGer 1C_171/2026 vom 1. Oktober 2026 — Keine interkantonale Koordinationspflicht bei kantonsübergreifenden Anlagen (Biogasanlage TG/SG)
 
@@ -112,4 +126,4 @@ Begleitmassnahmen zur Bahnübergangsanicherung fallen unter das eisenbahnrechtli
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-24*

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 251 StGB"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-11-17
-description: "Übersicht der massgebenden Leitentscheide und weiteren Urteile zu Art. 251 StGB: Urkundenfälschung i.e.S., Geistigkeitstheorie, Vertretung juristischer Personen, Falschbeurkundung, qualifizierte schriftliche Lüge, Buchführung, Covid-19-Kredite (BGE 151 IV 113, BGE 151 IV 201, BGer 6B_148/2026), Mietzinsformulare, Rechnungen und echte Konkurrenz zum Betrug."
-tags: ["Rechtsprechung", "StGB", "Urkundenfälschung", "Falschbeurkundung", "Urkundenbegriff", "Erhöhte Glaubwürdigkeit", "Covid-19-Kredit", "Besonderer Teil"]
+lastmod: 2026-12-24
+description: "Übersicht der massgebenden Leitentscheide und weiteren Urteile zu Art. 251 StGB: Urkundenfälschung i.e.S., Geistigkeitstheorie, Vertretung juristischer Personen, Falschbeurkundung, qualifizierte schriftliche Lüge, Buchführung, Covid-19-Kredite (BGE 151 IV 113, BGE 151 IV 201, BGer 6B_148/2026), COVID-19-Impfzertifikate (BGer 6B_695/2026), Mietzinsformulare, Rechnungen und echte Konkurrenz zum Betrug."
+tags: ["Rechtsprechung", "StGB", "Urkundenfälschung", "Falschbeurkundung", "Urkundenbegriff", "Erhöhte Glaubwürdigkeit", "Covid-19-Kredit", "COVID-19-Zertifikat", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_695/2026 vom 26. November 2026 (Falschbeurkundung nach Art. 251 Ziff. 1 StGB durch mittels offizieller Bundessoftware generierte COVID-19-Impfzertifikate mit falschem Inhalt; Beweiswürdigung bei fehlenden Zertifikaten im Dossier; Verneinung von Notstand nach Art. 17/18 StGB); Volltext und Erwägungen E. 4.2 und 5.2–5.5 direkt ab relevancy.bger.ch sowie via swiss-caselaw MCP (get_decision) verifiziert; entscheidsuche.ch ohne Treffer (0 Hits) und mcp.opencaselaw.ch/entscheid/bger_6B_695_2026 mit HTTP 404, Verlinkung auf http://relevancy.bger.ch/cgi-bin/JumpCGI?id=26.11.2026_6B_695/2026."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -107,6 +111,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und der kantonalen Gerichte
+
+### [BGer 6B_695/2026 vom 26. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=26.11.2026_6B_695/2026) E. 4.2, 5.2–5.5 — Falschbeurkundung durch echte, über das offizielle Behördensystem generierte COVID-19-Impfzertifikate mit falschem Inhalt
+
+- **Sachverhalt**: Im Sommer 2021 liess A. über einen im Zivilschutz tätigen Mitarbeiter eines Genfer Impfzentrums acht «offizielle» COVID-19-Impfzertifikate (pass sanitaires) für sich, seine Ehefrau sowie weitere Familienangehörige und Bekannte erstellen. Er übermittelte dem Mitarbeiter die jeweiligen Personendaten und wirkte so aktiv an der Erstellung der Zertifikate mit, die fälschlicherweise eine nicht erfolgte COVID-19-Impfung bescheinigten. Der Mitarbeiter nutzte hierzu die offizielle Software des Bundes zur Generierung von COVID-Zertifikaten; zudem erstellte er ein entsprechendes funktionsfähiges Zertifikat für eine verdeckte Ermittlerin. Die acht für A. und seine Angehörigen generierten Zertifikate lagen im Strafverfahren nicht bei den Akten. Die Chambre pénale d'appel et de révision der Cour de justice des Kantons Genf verurteilte A. am 25. August 2026 wegen Urkundenfälschung (Art. 251 Ziff. 1 StGB) für sämtliche Komplexe zu einer bedingten Geldstrafe von 180 Tagessätzen zu Fr. 220.–.
+- **Kernaussage**: Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat. Die Vorinstanz durfte willkürfrei annehmen, dass der Mitarbeiter im Impfzentrum mittels der offiziellen Software des Bundes echte, von der zuständigen Behörde stammende Impfzertifikate generierte, deren Inhalt unwahr war, weil sie eine nicht erfolgte Impfung attestierten («vrais-faux certificats de vaccination»). Aufgrund der im kontradiktorischen Verfahren erhobenen Aussagen des Fälschers und seines erwiesenen *modus operandi* (einschliesslich des funktionsfähigen Zertifikats für eine verdeckte Ermittlerin) durfte die Vorinstanz trotz Fehlens der inkriminierten Zertifikate bei den Akten über deren Natur befinden und auf Falschbeurkundung erkennen (E. 4.2). Ein rechtfertigender (Art. 17 StGB) oder entschuldbarer Notstand (Art. 18 StGB) schied aus: Eine bloss potenzielle bzw. antizipierte Impfpflicht durch Staat oder Arbeitgeber begründete keine aktuelle, konkrete Gefahr (E. 5.2, 5.5), allfällige gesundheitliche Impfschäden blieben unbewiesen, die Einzelinteressen überwogen nicht gegenüber dem auf kollektive Immunität gerichteten Impfziel, und mangels Nutzung rechtmässiger Alternativen (namentlich ärztliche Abklärung einer Ausnahmebescheinigung) fehlte es an der absoluten Subsidiarität (E. 5.3, 5.5).
+- **Einschlägig für**: Falschbeurkundung (Art. 251 Ziff. 1 StGB), echte amtliche COVID-19-Impfzertifikate mit falschem Inhalt («vrais-faux certificats»), Beweiswürdigung bei fehlenden Urkunden im Dossier, Notstand (Art. 17/18 StGB) bei erwarteter Impfpflicht.
+
+---
 
 ### [BGer 6B_421/2026 vom 26. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_421_2026) E. 1.2, 2.2.1, 2.2.2 — Materielle Urkundenfälschung bei Errichtung im Namen einer gelöschten oder nicht vertretenen juristischen Person (Operation «Papyrus»)
 

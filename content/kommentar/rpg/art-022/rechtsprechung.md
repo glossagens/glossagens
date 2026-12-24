@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 22 RPG"
 weight: 99
 date: 2026-07-16
-lastmod: 2026-10-02
-description: "Übersicht der massgeblichen Leitentscheide und Praxisurteile zu Art. 22 RPG (Baubewilligungspflicht, Bauten und Anlagen, Unterhaltsabgrenzung, Erschliessung, Wiederherstellung)."
-tags: ["Rechtsprechung", "RPG", "Baubewilligung", "Unterhalt", "Wiederherstellung", "Erschliessung", "Fahrnisbauten"]
+lastmod: 2026-12-24
+description: "Übersicht der massgeblichen Leitentscheide und Praxisurteile zu Art. 22 RPG (Baubewilligungspflicht, Bauten und Anlagen, Unterhaltsabgrenzung, Zonenkonformität, Erschliessung, Wiederherstellung)."
+tags: ["Rechtsprechung", "RPG", "Baubewilligung", "Unterhalt", "Zonenkonformität", "Wiederherstellung", "Erschliessung", "Fahrnisbauten"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 1C_140/2026 vom 20.11.2026 (Betonzentrale in der Gewerbezone Poschiavo GR): Zonenkonformität anhand effektiver Betriebsart, Gesamtdauer aller Betriebsabläufe, Materiallagerung und abstraktem Immissionspotenzial; kein Ersatz durch blosse LSV-Immissionskonformität; Planungszonen und Heilung von Koordinationsmängeln (Art. 25a RPG). Belege gegen den amtlichen italienischen Volltext auf bger.ch geprüft (entscheidsuche.ch und opencaselaw führten den Entscheid noch nicht)."
   - date: 2026-10-02
     by: "Hermes"
     model: "glm-5.2"
@@ -101,6 +105,20 @@ revisions:
 
 ### Bundesgericht
 
+#### BGer 1C_140/2026 (20.11.2026) — Zonenkonformität einer Betonzentrale in der Gewerbezone (Poschiavo GR)
+- **Thema**: Zonenkonformität nach Art. 22 Abs. 2 lit. a RPG; Abgrenzung Gewerbezone vs. Industriezone; effektive Betriebsintensität, Materiallagerung und abstraktes Immissionspotenzial; Heilung von Koordinationsmängeln (Art. 25a RPG); Planungszone (Art. 27 RPG).
+- **Kernaussage**: Die Beurteilung der Zonenkonformität einer Anlage nach Art. 22 Abs. 2 lit. a RPG setzt voraus, dass die Merkmale der Anlage sowie die effektive Art und Intensität ihres Betriebs — einschliesslich sämtlicher Teilvorgänge im Lärmschutznachweis und der Herkunft gelagerter Materialien — hinreichend abgeklärt werden. Die Einhaltung umweltrechtlicher Immissionsvorschriften (Empfindlichkeitsstufe III nach LSV, Tagbetrieb, technische Kapselung) ist für die enge Prüfung der Zonenkonformität grundsätzlich nicht ausschlaggebend; massgebend ist die Zulässigkeit der vorgesehenen Anlagenfunktion in der betreffenden Zone anhand des dem Anlagentyp eigenen abstrakten Immissionspotenzials (E. 4.5.1–4.5.4). Eine auf eine unvollständige und offensichtlich unrichtige Sachverhaltsfeststellung gestützte Bejahung der Zonenkonformität verletzt unmittelbar materielles Bundesrecht (E. 4.1, 4.6). Bei hängiger Planungszone (Art. 27 Abs. 1 RPG) sind auch zwischenzeitlich gereifte Planungsziele einzubeziehen (E. 4.6). Formelle Koordinationsmängel nach Art. 25a RPG bei Zusatzbewilligungen können ausnahmsweise im kantonalen Beschwerdeverfahren geheilt werden, wenn kein materieller Widerspruch zwischen den Bewilligungen dargetan ist (E. 3.2.2, 3.4).
+- **Sachverhalt**: Das Konsortium `B.________` (fünf Bauunternehmen) ersuchte am 15. Februar 2024 um die Baubewilligung für eine stationäre Betonzentrale (Typ CBS 105 SL, max. 7'000 m³/Jahr für lokale Bauunternehmen, Betrieb März–November werktags 07:00–19:00 Uhr) in der Gewerbezone (*zona artigianale*, Art. 46 LE Poschiavo, der u. a. das Deponieren von Abbau-, Aushub- und Abbruchmaterialien untersagt) mit Quartierplan «Vial-Milimort» in Poschiavo. Der Gemeindevorstand erteilte am 18. Februar 2025 gegen die Einsprache des Nachbarn `A.________` die Bewilligung; das Obergericht des Kantons Graubünden (VR3 25 28) wies dessen Beschwerde am 4. Februar 2026 ab, wobei es ein Materialdepot wegen gekapselter Silos pauschal verneinte, auf die Einhaltung der Empfindlichkeitsstufe III abstellte und von einer auf 90 Minuten täglich beschränkten Betriebsdauer ausging.
+- **Erwägungen**:
+  - E. 3.2.2, 3.4: Fehlende Erwähnung der feuerpolizeilichen Bewilligung in der Publikation und spätere Zustellung waren vorliegend im kantonalen Rechtsmittelverfahren mit voller Kognition heilbar, da das Gesuch öffentlich aufgelegen hatte und kein materieller Widerspruch zur Baubewilligung geltend gemacht wurde (Vermeidung eines «formalistischen Leerlaufs»).
+  - E. 4.1, 4.2: Offensichtlich unvollständige Sachverhaltsfeststellung wegen unzutreffender Relevanzeinschätzung verletzt unmittelbar materielles Bundesrecht; Auslegung kommunalen Zonenrechts in Bauzonen prüft das Bundesgericht auf Willkür (Art. 9 BV).
+  - E. 4.5.2: Silokapselung beschreibt nur die Lagerungsart, klärt aber weder die Herkunft der Betonzuschlagstoffe (mögliches Depotverbot nach Art. 46 Abs. 2 LE) noch die Art der Verarbeitung/Produktion (ausdrücklich nur in Art. 47 LE erwähnt).
+  - E. 4.5.3: Die angenommenen 90 Minuten täglich betrafen im Lärmschutznachweis nur die Betonabgabe (`EQ01`), nicht aber die sieben weiteren Lärmquellen (`EQ02–EQ08`, u. a. Abladen, Zementsilos, Waschen, Schwerverkehr; summiert über 160 Minuten täglich).
+  - E. 4.5.4: LSV-Empfindlichkeitsstufe III, Tagbetrieb und technische Emissionsbegrenzungen ersetzen nicht die Prüfung der Zonenkonformität anhand der Funktion und des abstrakten Immissionspotenzials des Anlagentyps.
+  - E. 4.6: Rückweisung zu neuer Feststellung; bei erneuter Prüfung der geltenden Planungszone (Art. 27 Abs. 1 RPG) sind auch zwischenzeitlich gereifte Planungskonzepte und -ziele zu berücksichtigen.
+- **Dispositiv**: Gutheissung der Beschwerde (soweit zulässig), Aufhebung des kantonalen Urteils vom 4. Februar 2026 und Rückweisung an das Obergericht des Kantons Graubünden zu neuer Sachverhaltsfeststellung und Entscheidung.
+- **Link**: [BGer 1C_140/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.11.2026_1C_140/2026)
+
 #### BGer 1C_37/2013 (09.10.2013) — Wohnwagen in der Landwirtschaftszone Hütten ZH
 - **Thema**: Bewilligungspflicht von Fahrnisbauten; Zirkus-/Wohnwagen mit festen Leitungsanschlüssen.
 - **Kernaussage**: Zivilrechtliche Fahrnisbauten nach Art. 677 ZGB unterstehen der Baubewilligungspflicht nach Art. 22 Abs. 1 RPG, wenn sie ortsfest und dauerhaft bewohnt werden. Leitungsrückbau und Beseitigung geschützt.
@@ -168,4 +186,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-10-02*
+*Letzte Aktualisierung: 2026-12-24*

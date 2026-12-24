@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 29 StPO"
 weight: 99
 date: 2026-07-12
-lastmod: 2026-11-02
+lastmod: 2026-12-24
 description: "Übersicht der Entscheide zu Art. 29 StPO – Grundsatz der Verfahrenseinheit."
 tags: ["Rechtsprechung", "StPO", "Verfahrenseinheit", "Mittäterschaft", "Teilnahme", "Jugendstrafprozessrecht"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026 (Verfahrenseinheit zwecks Gesamtstrafenbildung nach Art. 49 Abs. 1 StGB im Berufungsverfahren; Folgenlosigkeit mangels nachteiliger Auswirkung auf das Strafmass; Substantiierungspflicht bei Rügen nach Art. 29 StPO). Prüfweg: search_by_case_number auf entscheidsuche.ch ergab total: 0 für den Entscheid selbst, mcp.opencaselaw.ch/entscheid/bger_6B_116_2025 lieferte HTTP 404; offizieller Volltext direkt von http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025 geladen und Sachverhalt, Kernaussage sowie Pinpoints (E. 1.1, E. 4.3.1–4.3.5, E. 4.4.2) gegen den wörtlichen Text geprüft; bestehende ältere Einträge nicht erneut geprüft; kein hugo-Build oder Audit."
   - date: 2026-11-02
     by: "Antigravity"
     model: "Gemini 3.8 Flash"
@@ -114,6 +118,12 @@ Die Rechtsprechung des Bundesgerichts zu Art. 29 StPO lässt sich in folgende th
 
 **Bedeutung:** Grundsatzurteil zur Koordination bei mehreren jugendlichen Mitbeschuldigten. Das Bundesgericht stellt klar, dass Art. 11 Abs. 1 JStPO die Verfahrenstrennung nur im Verhältnis zwischen Jugendlichen und Erwachsenen anordnet. Bei mehreren jugendlichen Mitbeschuldigten schliesst Art. 3 Abs. 2 JStPO die Anwendung von Art. 29 StPO nicht aus. Die weit verbreitete Praxis kantonaler Jugendstrafbehörden, stets getrennte Dossiers zu führen, ist keine bundesrechtliche Pflicht. Zur Verhinderung widersprüchlicher Urteile bei gegenseitigen Belastungen ist die Berufungsinstanz befugt, ein Berufungsverfahren gestützt auf Art. 314 StPO analog zu sistieren, bis die übrigen jugendlichen Beschuldigten erstinstanzlich beurteilt sind, um anschliessend eine gemeinsame Berufungsverhandlung durchzuführen.
 
+### 9. Verfahrenseinheit und Gesamtstrafenbildung im Berufungsverfahren
+
+#### [BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025) (E. 1.1, 4.3.1–4.3.5, 4.4.2)
+* **Sachverhalt:** Gegen B. (Beschwerdeführer 2) liefen im Kanton Aargau zwei Strafverfahren: eines wegen Widerhandlungen gegen die Covid-19-Verordnung 2 und das AIG (ST.2020.111; erstinstanzlich beurteilt durch das Bezirksgericht Lenzburg) sowie eines zusammen mit A. (Beschwerdeführerin 1) wegen Ungehorsams gegen amtliche Verfügungen und mehrfacher falscher Anschuldigung (ST.2021.50/51; nach Ausstand der Präsidien des Bezirksgerichts Lenzburg durch das Bezirksgericht Muri beurteilt). Im Berufungsverfahren waren ab Ende Juni 2024 beide Verfahren gleichzeitig beim Obergericht des Kantons Aargau hängig. Dieses lehnte eine Verfahrensvereinigung ab und fällte am 20. November 2024 sowie am 4. Dezember 2024 zwei getrennte Urteile mit unabhängigen Geldstrafen (u.a. 120 Tagessätze Geldstrafe wegen des Verschlechterungsverbots im ersten Urteil statt der schuldangemessenen Strafe von wesentlich über 190 Tagessätzen; 60 Tagessätze Geldstrafe bzw. 40 Tagessätze Einsatzstrafe plus 20 Tagessätze asperiert sowie 15 Tagessätze Verbindungsbusse im zweiten Urteil).
+* **Kernaussage:** Der Grundsatz der Verfahrenseinheit nach Art. 29 StPO soll nicht nur widersprüchliche Entscheide vermeiden, sondern auch die Bildung einer Gesamtstrafe nach Art. 49 Abs. 1 StGB (Asperationsprinzip) ermöglichen. Fällt der erstinstanzliche Trennungsgrund (Ausstandsproblematik) im Berufungsverfahren dahin und sind beide Verfahren gegen dieselbe Person gleichzeitig bei der Berufungsinstanz hängig, verletzt die unterlassene Verfahrensvereinigung Art. 29 StPO; weder die Zusatzstrafe (Art. 49 Abs. 2 StGB) noch die nachträgliche Gesamtstrafenbildung (Art. 34 Abs. 3 StPO) rechtfertigen den Verzicht auf die Vereinigung (E. 4.3.4.2). Bleibt die unterlassene Asperation jedoch im Ergebnis ohne nachteilige Auswirkung auf das Strafmass – weil der im ersten Urteil infolge des Verschlechterungsverbots (Art. 391 Abs. 2 StPO) nicht ausgeschöpfte Strafzumessungsüberschuss selbst bei voller Einbeziehung der Strafen aus dem zweiten Urteil keine tiefere Gesamtstrafe erlaubt hätte –, führt die Bundesrechtsverletzung weder zur Aufhebung noch zur Nichtigkeit der Urteile und begründet auch keinen Anschein der Befangenheit nach Art. 56 lit. f StPO (E. 4.3.4.3–4.3.4.4, E. 4.4.2). Eine solche Kompensation ist im ordentlichen Berufungsverfahren nach Art. 408 StPO zulässig (E. 4.3.4.3). Zudem erfordert die Rüge einer Verletzung der Verfahrenseinheit vor Bundesgericht gemäss Art. 42 Abs. 2 BGG die konkrete Darlegung eines Nachteils; pauschale Vorbringen zur Erschwernis der Verteidigung genügen nicht (E. 4.3.3).
+
 ### Zusammenfassung der Rechtsprechungsgrundsätze
 
 | Grundsatz | Quelle |
@@ -129,3 +139,5 @@ Die Rechtsprechung des Bundesgerichts zu Art. 29 StPO lässt sich in folgende th
 | Verfahrensstellung nach rechtskräftiger Verurteilung | BGE 144 IV 97 E. 2 und 3 |
 | Konfrontationsanspruch bei getrennten Verfahren | BGer 6B_295/2016 |
 | Verfahrenseinheit gilt auch bei mehreren jugendlichen Mitbeschuldigten (Art. 3 Abs. 2 JStPO) | BGer 7B_213/2026 E. 2.5.3 |
+| Verfahrenseinheit bezweckt auch Gesamtstrafenbildung nach Art. 49 Abs. 1 StGB (auch im Berufungsverfahren) | BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 E. 4.3.4.2 |
+| Unterlassene Vereinigung bleibt folgenlos, wenn rechnerisch keine mildere Gesamtstrafe resultiert hätte | BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 E. 4.3.4.3 f. |

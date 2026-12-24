@@ -2,10 +2,14 @@
 title: "Art. 29 StPO — Grundsatz der Verfahrenseinheit"
 weight: 29
 date: 2026-07-12
-lastmod: 2026-11-02
+lastmod: 2026-12-24
 description: "Kommentar zu Art. 29 StPO – Grundsatz der Verfahrenseinheit; gemeinsame Verfolgung und Beurteilung bei mehreren Straftaten, Mittäterschaft und Teilnahme."
 tags: ["StPO", "Verfahrenseinheit", "Mittäterschaft", "Teilnahme", "Prozessökonomie", "Zuständigkeit", "Jugendstrafprozessrecht"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026 (V.5 Ermöglichung der Gesamtstrafenbildung nach Art. 49 Abs. 1 StGB; VIII.4 Rechtsfolgen und Rügeanforderungen bei unterlassener Verfahrensvereinigung im Berufungsverfahren, Folgenlosigkeit mangels nachteiliger Auswirkung auf das Strafmass; IX.6 Fallgruppe Berufungsinstanz). Prüfweg: search_by_case_number auf entscheidsuche.ch ergab total: 0 für den Entscheid selbst (nur 3 Zitierungen), mcp.opencaselaw.ch/entscheid/bger_6B_116_2025 lieferte HTTP 404; offizieller Volltext direkt von http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025 geladen und alle Aussagen sowie Pinpoints (E. 1.1, E. 4.3.1–4.3.5, E. 4.4.2) gegen den wörtlichen Text geprüft; bestehende ältere Belege nicht erneut geprüft; kein hugo-Build oder Audit."
   - date: 2026-11-02
     by: "Antigravity"
     model: "Gemini 3.8 Flash"
@@ -101,6 +105,10 @@ Der Grundsatz der Verfahrenseinheit gewährleistet das **Gleichbehandlungsgebot*
 
 Der Grundsatz der Verfahrenseinheit bildet gemäss der Rechtsprechung des Bundesgerichts ein **Wesensmerkmal des schweizerischen Strafprozessrechts** und gewährleistet insofern auch das **Fairnessgebot** ([Art. 3](art-003) Abs. 2 lit. c StPO).[^18] Die massgebliche Beschneidung der Parteirechte von getrennt Beschuldigten über einen längeren Zeitraum hinweg kann gegen das Fairnessgebot verstossen.
 
+### 5. Ermöglichung der Gesamtstrafenbildung (Art. 49 Abs. 1 StGB)
+
+Über die Vermeidung widersprüchlicher Entscheide hinaus soll der Grundsatz der Verfahrenseinheit nach Art. 29 StPO die **Bildung einer Gesamtstrafe nach Art. 49 Abs. 1 StGB** (Asperationsprinzip statt Kumulationsprinzip) ermöglichen und fungiert insoweit als strafverfahrensrechtliches Gegenstück zum materiell-rechtlichen Gesamtstrafenprinzip.[^34] Besteht ein gesetzlicher Grund für eine gemeinsame Verfolgung und Beurteilung – etwa bei mehreren derselben beschuldigten Person vorgeworfenen Taten (Art. 29 Abs. 1 lit. a StPO) –, muss diese Einheit grundsätzlich auch noch im **Berufungsverfahren** hergestellt werden, sobald mehrere Verfahren gleichzeitig bei der Berufungsinstanz hängig sind und ein allfälliger erstinstanzlicher Trennungsgrund (wie eine Ausstandsproblematik am erstinstanzlichen Gericht) weggefallen ist.[^35] Weder das Aussprechen einer **Zusatzstrafe nach Art. 49 Abs. 2 StGB** (bei zeitnah erlassenen Berufungsurteilen fehlt es an einer rechtskräftigen Erststrafe) noch die **nachträgliche Gesamtstrafenbildung nach Art. 34 Abs. 3 StPO** (die auf Fälle beschränkt ist, in denen eine Gesamtstrafenbildung aus sachlichen oder prozessualen Gründen im Sachurteil nicht möglich war) vermögen eine unterlassene Verfahrensvereinigung zu rechtfertigen.[^35]
+
 ## VI. Verfahrensstellung nach rechtskräftiger Verurteilung
 
 Eine Person, die in einem **getrennten Verfahren** für die abzuklärende oder eine damit in Zusammenhang stehende Straftat **rechtskräftig verurteilt** wurde, ist grundsätzlich in analoger Anwendung von Art. 162 ff. StPO als Zeuge oder Zeugin einzuvernehmen.[^19] Dies bedeutet, dass die Verfahrenseinheit durch eine bereits rechtskräftig abgeschlossene Strafverfolgung gegen einen Mitbeschuldigten durchbrochen werden kann, soweit die Person in diesem Verfahren ihre Stellung als beschuldigte Person verliert und als Zeuge einzuvernehmen ist.
@@ -137,6 +145,12 @@ Wird eine Verfahrenstrennung ohne sachlichen Grund vorgenommen, liegt eine **Ver
 
 Der blosse Umstand, dass die Staatsanwaltschaft gegen einen Mitbeschuldigten ein **abgekürztes Verfahren** (Art. 358 StPO) durchführen möchte, vermag für sich allein noch keine sachliche Ausnahme vom Grundsatz der Verfahrenseinheit zu begründen.[^28] Das abgekürzte Verfahren kann nicht als Argument für die Umgehung des Grundsatzes der Verfahrenseinheit dienen.
 
+### 4. Rügeanforderungen und Folgenlosigkeit bei unterlassener Verfahrensvereinigung
+
+Wer vor Bundesgericht eine Verletzung des Grundsatzes der Verfahrenseinheit geltend macht, muss den Rüge- und Begründungsanforderungen von Art. 42 Abs. 2 BGG genügen und **konkret darlegen, inwiefern sich die getrennte Verfahrensführung nachteilig ausgewirkt hat**. Pauschale Behauptungen, die getrennte Verfahrensführung habe die Verteidigung unzumutbar erschwert oder Parteirechte krass verletzt, genügen ohne nachvollziehbare Konkretisierung nicht.[^36] Ebenso wenig vermittelt Art. 29 StPO einer mitbeschuldigten Person einen Anspruch auf Vereinigung mit einem Verfahren, das andere, ausschliesslich einen Dritten betreffende Tatvorwürfe beschlägt, sofern ihre eigenen Verfahrensrechte dadurch nicht tangiert werden.[^36]
+
+Selbst wenn die Berufungsinstanz Bundesrecht verletzt, indem sie gleichzeitig bei ihr hängige Verfahren gegen dieselbe beschuldigte Person nicht vereinigt und dadurch dem Grundsatz der Gesamtstrafenbildung nach Art. 49 Abs. 1 StGB nicht Rechnung trägt, bleibt dies im Ergebnis **folgenlos**, wenn die fehlende Asperation keine nachteiligen Folgen für die Sanktion zeitigt.[^37] Dies trifft insbesondere dann zu, wenn die im ersten Berufungsurteil als schuldangemessen erachtete Strafe die aufgrund des Verschlechterungsverbots (Art. 391 Abs. 2 StPO) tatsächlich ausgefällte Strafe derart deutlich übersteigt, dass bei rechnerischer Einbeziehung der im zweiten Berufungsurteil sanktionierten Delikte auch bei korrekter Asperation keine tiefere Gesamtstrafe resultiert hätte.[^37] Im ordentlichen Berufungsverfahren ist eine solche Kompensation zulässig, da das Berufungsgericht die Gesamtstrafe nach seinem pflichtgemässen Ermessen frei zu bestimmen hat (Art. 408 StPO) – anders als bei der Zusatzstrafe oder der nachträglichen Gesamtstrafenbildung, wo ein Zurückkommen auf die rechtskräftige Erststrafe ausgeschlossen ist.[^37] Mangels nachteiliger Auswirkung besteht weder eine Grundlage für die Aufhebung oder die Nichtigkeit der Urteile[^38] noch begründet die unterlassene Vereinigung für sich allein den Anschein einer Befangenheit des Gerichts im Sinne von Art. 56 lit. f StPO.[^39]
+
 ## IX. Praxisbeispiele und Fallgruppen
 
 ### 1. Gegenseitige Beschuldigungen (Polizei-/Notwehrkonstellation)
@@ -163,6 +177,10 @@ Im Leitentscheid [BGer 7B_213/2026 vom 30. September 2026](https://mcp.opencasel
 - **Anwendbarkeit von Art. 29 StPO**: Art. 3 Abs. 2 JStPO schliesst die Anwendbarkeit des Grundsatzes der Verfahrenseinheit (Art. 29 StPO) im Jugendstrafverfahren nicht aus. Art. 11 Abs. 1 JStPO gebietet getrennte Verfahren ausschliesslich im Verhältnis zwischen Jugendlichen und Erwachsenen.
 - **Keine bundesrechtliche Pflicht zu getrennten Dossiers**: Die weit verbreitete Praxis kantonaler Jugendanwaltschaften, für jeden jugendlichen Tatbeteiligten zwingend ein separates Dossier anzulegen, beruht zwar auf dem Bestreben nach Individualisierung, stellt aber keine bundesrechtliche Pflicht dar.
 - **Verfahrensvereinigung und Sistierung im Berufungsverfahren**: Haben mehrere Jugendliche gemeinsam Straftaten gegen dieselbe geschädigte Person begangen und besteht die Gefahr gegenseitiger Schuldzuweisungen, ist eine gemeinsame Beurteilung sachlich geboten, um widersprüchliche Urteile zu vermeiden. Die kantonale Berufungsinstanz ist im Rahmen ihres weiten Ermessens (Art. 314 StPO analog) befugt, ein hängiges Berufungsverfahren zu sistieren, bis die erstinstanzlichen Urteile gegen die übrigen jugendlichen Mitbeschuldigten vorliegen, um anschliessend eine gemeinsame Berufungsverhandlung durchzuführen.
+
+### 6. Unterlassene Verfahrensvereinigung im Berufungsverfahren trotz Wegfalls des Trennungsgrunds
+
+Im Urteil [BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025) waren zwei Strafverfahren gegen denselben Beschuldigten erstinstanzlich wegen eines Ausstands an einem Bezirksgericht getrennt worden und wurden von verschiedenen Bezirksgerichten beurteilt. Im anschliessenden Berufungsverfahren waren beide Verfahren ab Ende Juni 2024 gleichzeitig beim Obergericht hängig, wo die erstinstanzliche Ausstandsproblematik nicht mehr bestand; dennoch wies das Obergericht Vereinigungsanträge ab und fällte im Abstand von zwei Wochen zwei getrennte Urteile mit unabhängigen Geldstrafen. Das Bundesgericht stellte fest, dass die unterlassene Verfahrensvereinigung im Berufungsverfahren gegen Art. 29 StPO (i.V.m. Art. 49 Abs. 1 StGB) verstiess, weil eine gemeinsame Beurteilung möglich gewesen wäre und die Verfahrenseinheit auch die Gesamtstrafenbildung sicherstellen soll (E. 4.3.4.2). Aufzuheben waren die Urteile dennoch nicht: Da das Obergericht im ersten Urteil bereits eine schuldangemessene Strafe ermittelt hatte, die wegen des Verschlechterungsverbots (Art. 391 Abs. 2 StPO) nicht voll ausgeschöpft worden war, und dieser Überschuss (wesentlich mehr als 70 Tagessätze) selbst den nicht asperierten Strafanteil aus dem zweiten Urteil (maximal 55 Tagessätze) überstieg, hätte bei korrekter Asperation rechnerisch keine mildere Gesamtstrafe resultiert (E. 4.3.4.3 f.). Gleichzeitig wies das Bundesgericht darauf hin, dass die Verfahrensvereinigung vor Bundesgericht eigenen Regeln folgt (Art. 71 BGG i.V.m. Art. 24 Abs. 2 lit. b BZP) und anderen Gesichtspunkten als Art. 29 StPO untersteht (E. 1.1).
 
 ## X. Literatur und Fundstellen
 
@@ -208,3 +226,9 @@ Im Leitentscheid [BGer 7B_213/2026 vom 30. September 2026](https://mcp.opencasel
 [^31]: BGer 1B_124/2016 vom 12. August 2016 E. 5.9; BGer 6B_23/2021 vom 20. Juli 2021.
 [^32]: BGer 6B_295/2016 vom 24. Oktober 2016.
 [^33]: BGer 7B_213/2026 vom 30. September 2026 E. 2.4 f., E. 2.5.3.
+[^34]: [BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026 E. 4.3.4.1 f.](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025)
+[^35]: [BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026 E. 4.3.4.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025)
+[^36]: [BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026 E. 4.3.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025)
+[^37]: [BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026 E. 4.3.4.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025)
+[^38]: [BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026 E. 4.3.4.4](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025)
+[^39]: [BGer 6B_116/2025, 6B_117/2025, 6B_173/2025 vom 16. November 2026 E. 4.4.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.11.2026_6B_116/2025)

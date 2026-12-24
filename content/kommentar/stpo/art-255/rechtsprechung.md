@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 255 StPO"
 weight: 99
 date: 2026-08-30
-lastmod: 2026-12-21
+lastmod: 2026-12-24
 description: "Übersicht der Rechtsprechung zu Art. 255 StPO: Leitentscheide des Bundesgerichts sowie Bundesgerichts- und Kantonsgerichtsurteile zu DNA-Probenahme, CODIS-Profilierung, Schwellenwerten, Polizeikompetenzen und Löschungsfristen."
 tags: ["Rechtsprechung", "StPO", "DNA-Profil", "Probenahme", "Wangenabstrich", "CODIS", "Verhältnismässigkeit", "Polizei", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-24
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung von BGer 7B_1131/2026 vom 10. Dezember 2026 (publiziert am 24.12.2026): Bestätigung der Rechtsprechung zu wiederholten DNA-Profilierungen nach Art. 255 Abs. 1bis StPO und zur zwingenden Feststellung früherer Anordnungen sowie der konkreten Löschfrist im CODIS nach Art. 16 DNA-Profil-Gesetz (Art. 259 StPO); Aufhebung des Genfer Entscheids und Rückweisung nach Art. 112 Abs. 3 BGG bei bloss hypothetischer Annahme der Vorinstanz sowie Präzisierung zum Novenverbot betreffend einen erstmals eingereichten IPAS-Auszug (Art. 99 Abs. 1 BGG) und zu den Eintretensschranken (Art. 80 Abs. 1, Art. 90, Art. 99 Abs. 2 BGG). Volltext (FR) direkt ab http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.12.2026_7B_1131/2026 (Sachverhalt, E. 1.1–1.3, E. 2.1–2.2, E. 3 und Dispositiv) geprüft; entscheidsuche__search_by_case_number ergab 0 Treffer und https://mcp.opencaselaw.ch/entscheid/bger_7B_1131_2026 lieferte HTTP 404, daher auf verifizierte bger.ch-URL verlinkt; kein hugo-Build und kein git-Befehl ausgeführt."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -202,6 +206,18 @@ revisions:
 
 ---
 
+### [BGer 7B_1131/2026 vom 10. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.12.2026_7B_1131/2026) E. 1.1–1.3 und E. 2.1–2.2
+- **Thema**: Erneute DNA-Profilierung (Art. 255 Abs. 1bis StPO); zwingende Feststellung früherer Anordnungen und der konkreten CODIS-Löschfrist nach Art. 16 DNA-Profil-Gesetz; Rückweisung nach Art. 112 Abs. 3 BGG; Unberücksichtigbarkeit eines neuen IPAS-Auszugs vor Bundesgericht (Art. 99 Abs. 1 BGG)
+- **Sachverhalt**: Am 4. Februar 2026 hielt die Genfer Polizei den 1986 geborenen guineischen Staatsangehörigen A. im Quartier des Pâquis bei einer Hand-zu-Hand-Übergabe mit einer anderen Person an, die spontan eine Kokainkugel aushändigte; bei A. wurden CHF 672.– sichergestellt und es bestand ein bis Februar 2030 gültiges Einreiseverbot. Mit Strafbefehl vom 5. Februar 2026 verurteilte ihn die Staatsanwaltschaft Genf wegen Widerhandlung gegen Art. 19 Abs. 1 lit. c BetmG sowie Art. 115 Abs. 1 lit. a und b AIG (Einsprache erhoben). Sein Schweizer Strafregisterauszug wies zwischen 2013 und 2025 elf Verurteilungen auf (u.a. AIG- und BetmG-Delikte, Sachbeschädigung, Verweisungsbruch und Hinderung einer Amtshandlung); zudem waren zwei weitere Verfahren hängig. Gleichentags ordnete die Staatsanwaltschaft die Erstellung seines DNA-Profils an. Die Genfer Chambre pénale de recours wies die Beschwerde am 3. August 2026 (ACPR/738/2026) ab und erwog, es bestehe ein überwiegendes öffentliches Interesse, «selbst wenn ein [solches Profil] bereits ein- oder mehrmals angeordnet worden wäre und dessen Löschung erst nach vielen Jahren erfolgen würde».
+- **Kernaussage**:
+  1. Bestätigung der Eintretensgrundsätze: Die Anordnung nach Art. 255 Abs. 1bis StPO ohne Zusammenhang zum hängigen Verfahren ist ein Endentscheid (Art. 78 Abs. 1, Art. 90 BGG; E. 1.1.1), gegen den die beschuldigte Person ein rechtlich geschütztes Interesse hat (Art. 81 Abs. 1 lit. a und lit. b Ziff. 1 BGG; E. 1.1.2). Subsidiäre Feststellungsbegehren sind unzulässig (E. 1.2); ein Antrag auf Vernichtung der DNA-Proben überschreitet den Streitgegenstand und ist als neues Begehren unzulässig, wenn die Verfügung nur die «Erstellung» des Profils betraf (Art. 80 Abs. 1, Art. 99 Abs. 2 BGG; E. 1.2). Neue Beweismittel vor Bundesgericht sind unzulässig (Art. 99 Abs. 1 BGG; E. 1.3).
+  2. Art. 255 Abs. 1bis StPO regelt als repressive Massnahme die Erstellung eines DNA-Profils zur Aufklärung möglicher vergangener Straftaten (BBl 2019 6697 [FF 2019 6351], S. 6369 und 6405; BGer 7B_642/2025 E. 4.3.2), während sich Speicherungsdauer und Löschung im Informationssystem über Art. 259 StPO nach dem DNA-Profil-Gesetz (SR 363) richten (E. 2.1.1 f.).
+  3. Unter Bestätigung von BGer 7B_139/2026 (E. 5.5.1 f.) und BGer 7B_1157/2025 (E. 2.3.2) verstösst eine erneute Profilierungsanordnung gegen das Verhältnismässigkeitsprinzip, wenn dasselbe Profil bereits im CODIS gespeichert ist und die Löschfrist nach Art. 16 DNA-Profil-Gesetz länger läuft als die Verjährungsfrist der nach Art. 255 Abs. 1bis StPO in Betracht kommenden Delikte (E. 2.2).
+  4. Der vom Beschwerdeführer erstmals vor Bundesgericht eingereichte IPAS-Auszug kann wegen des Novenverbots (Art. 99 Abs. 1 BGG) nicht berücksichtigt werden, da nicht geltend gemacht wird, er sei im kantonalen Sachverhalt willkürlich übergangen worden (E. 2.2). Da der angefochtene Entscheid jedoch bloss hypothetisch von möglichen Vorprofilierungen ausgeht und weder Feststellungen zu früheren DNA-Profilierungsanordnungen noch zu einer allfälligen Löschfrist nach Art. 16 DNA-Profil-Gesetz trifft, hebt das Bundesgericht den Entscheid teilweise auf und weist die Sache nach Art. 112 Abs. 3 BGG an die Vorinstanz zurück (E. 2.2 und 3 sowie Dispositiv Ziff. 1; reduzierte Parteientschädigung von CHF 500.– wegen knapper «Copy-Paste»-Beschwerdeschrift).
+- **Einschlägig für**: Art. 255 Abs. 1bis und Art. 259 StPO; Art. 16 DNA-Profil-Gesetz; Art. 36 BV; Art. 80 Abs. 1, Art. 90, Art. 99 Abs. 1 und 2 sowie Art. 112 Abs. 3 BGG
+
+---
+
 ### [BGer 7B_176/2023 vom 24. Mai 2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-176-2023_2024-05-24.html) E. 3.3 f.
 - **Thema**: Ungeeignetheit des DNA-Beweises bei Cyberkriminalität, Ransomware-Erpressung und Geldwäscherei
 - **Sachverhalt**: Die Staatsanwaltschaft II des Kantons Zürich ermittelte gegen einen IT-Spezialisten wegen gewerbsmässiger Datenbeschädigung, schwerer Geldwäscherei und versuchter Erpressung. Dem Beschuldigten wurde vorgeworfen, Ransomware-Angriffe auf Firmennetzwerke orchestriert und Kryptowährungen erpresst zu haben. Bei der Durchsuchung fand sich zudem Kinderpornografie. Die Staatsanwaltschaft ordnete einen Wangenabstrich zur Erstellung eines DNA-Profils für CODIS an; das Obergericht Zürich schützte die Massnahme unter Hinweis auf die Schwere der Straftaten.
@@ -297,4 +313,4 @@ revisions:
 
 ---
 
-*Stand der Rechtsprechung: 21. Dezember 2026*
+*Stand der Rechtsprechung: 24. Dezember 2026*

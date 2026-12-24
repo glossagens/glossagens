@@ -167,6 +167,30 @@ Aufgrund des täglichen Rechtsprechungs-Monitors (Abgleich von Leitentscheiden v
 - **Leitentscheid**: [BGer 8C_380/2026 vom 4. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=04.12.2026_8C_380/2026) (publiziert am 23.12.2026, Gutheissung i.S.d.E., E. 1–4)
 - **Relevanz für die Praxis**: Illustriert das Verfahren bei interkantonalen negativen Kompetenzkonflikten im Sozialversicherungsprozess (Art. 58 Abs. 1 und 3 ATSG i.V.m. Art. 100 Abs. 5 BGG) sowie die Bestimmung des zivilrechtlichen Wohnsitzes nach Art. 13 Abs. 1 ATSG i.V.m. Art. 23 Abs. 1 ZGB bei Pflegeheim- und Anstaltsaufenthalten im Bereich der Ergänzungsleistungen. Schliesst im stark erschlossenen `ATSG` die Lücke beim gerichtlichen Gerichtsstand.
 
+### 38. Art. 171 StPO — Zeugnisverweigerungsrecht aufgrund eines Berufsgeheimnisses: Ausschluss von Rechtsschutzversicherungs-Juristinnen und -Juristen (Strafprozessrecht)
+- **Leitentscheid**: [BGer 7B_452/2025 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_7B_452/2025) (publiziert am 24.12.2026, Fünferbesetzung, E. 2.2–2.3, im Anschluss an `BGer 7B_544/2026`)
+- **Relevanz für die Praxis**: Das Bundesgericht bestätigt in Fünferbesetzung, dass Mitarbeitende von Rechtsschutzversicherungen — auch wenn sie über ein Anwaltspatent verfügen — nicht unter das anwaltliche Berufsgeheimnis nach Art. 171 Abs. 1 StPO fallen, weshalb entsprechende Gesprächsprotokolle entsiegelt werden dürfen. Während `Art. 248a` und `Art. 264 StPO` ausführlich kommentiert sind, fehlt `Art. 171 StPO` als materielle Grundnorm der Berufsgeheimnisse bislang vollständig.
+
+### 39. Art. 16 Abs. 2bis und Art. 20 Abs. 2 VStG (SR 642.21) — Meldeverfahren und Verzugszinsen auf der Verrechnungssteuer bei bloss indirekter Konzernbeteiligung (Steuerrecht)
+- **Leitentscheid**: [BGer 9C_403/2025 vom 1. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=01.12.2026_9C_403/2025) (publiziert am 24.12.2026, Fünferbesetzung, E. 3.3–3.4, E. 4.1–4.3)
+- **Relevanz für die Praxis**: Klärt in Fünferbesetzung die Reichweite von Art. 16 Abs. 2bis VStG sowie die fehlende direkte Anwendbarkeit von Art. 20 Abs. 2 Satz 2 VStG: Bei verdeckten Gewinnausschüttungen an eine bloss indirekt beteiligte ausländische Konzernobergesellschaft bleibt das unmittelbare Beteiligungserfordernis (Art. 4 Abs. 2 lit. a VO DBA CH-US) massgebend, sodass Verzugszinsen auf dem vollen Verrechnungssteuerbetrag von 35 % geschuldet sind. Das `VStG` besitzt bei Glossagens bislang noch keinen einzigen Artikelkommentar.
+
+### 40. Art. 364a und Art. 364b Abs. 2 StPO — Sicherheitshaft im selbstständigen gerichtlichen Nachverfahren und Haftzuständigkeit im Rechtsmittelstadium (Strafprozessrecht / Massnahmenvollzug)
+- **Leitentscheid**: [BGer 7B_1465/2026, 7B_1487/2026 vom 10. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.12.2026_7B_1465/2026) (publiziert am 24.12.2026, teilweise Gutheissung, E. 4–5)
+- **Relevanz für die Praxis**: Präzisiert bei der Verlängerung einer stationären Massnahme (`Art. 59 Abs. 4 StGB`), dass die Berufungsinstanz gemäss Art. 364b Abs. 2 StPO für die Sicherheitshaft im Nachverfahren unzuständig ist und die Beschwerdeinstanz unter Art. 5 Ziff. 4 EMRK auch gerügte Haftbedingungen (`Art. 3 EMRK`) prüfen muss. Schliesst im stark nachgefragten Haft- und Massnahmenrecht die Lücke zwischen `Art. 221 StPO` und `Art. 59 StGB`.
+
+### 41. Art. 191 Abs. 3 OR — Abstrakte Schadensberechnung bei Nichterfüllung im kaufmännischen Verkehr (Kaufrecht / Haftungsrecht)
+- **Leitentscheid**: [BGer 4A_458/2025 vom 6. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=06.10.2026_4A_458/2025) (publiziert am 24.12.2026, E. 3.1–3.4)
+- **Relevanz für die Praxis**: Beleuchtet anhand eines Kaufvertrags über vier Sammler-Ferraris die Abgrenzung zwischen Spezies- und Gattungskauf, die Reichweite der abstrakten Schadensberechnung nach Art. 191 Abs. 3 OR im Verhältnis zu `Art. 42 Abs. 2 OR` sowie die prozessuale Substanziierungslast der Bestreitung. Im Kaufrecht des `OR` fehlen die zentralen Verzugs- und Schadenersatznormen (`Art. 190–191 OR`) bislang vollständig.
+
+### 42. Art. 121 Abs. 3 DBG — Absolute Bezugsverjährung im Steuerrecht und Kausalitätserfordernis beim Rechtsmissbrauch (Steuerrecht)
+- **Leitentscheid**: [BGer 9C_676/2025 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_9C_676/2025) (publiziert am 24.12.2026, E. 5–8)
+- **Relevanz für die Praxis**: Klärt für die Praxis der Steuerbezugsbehörden, dass selbst objektiv irreführende Zusicherungen von Steuerpflichtigen den Eintritt der absoluten Bezugsverjährung nach Art. 121 Abs. 3 DBG nicht über `Art. 2 Abs. 2 ZGB` / `Art. 5 Abs. 3 BV` hemmen, wenn sie nicht kausal für eine jahrelange Untätigkeit trotz rechtskräftiger Vollstreckungstitel waren. Im `DBG` fehlen die Verjährungsnormen (`Art. 120–121 DBG`) bisher.
+
+### 43. Art. 121 Abs. 2 StPO — Übergang der Privatklägerschaft bei ausländischer gesellschaftsrechtlicher Universalsukzession (Strafprozessrecht)
+- **Leitentscheid**: [BStGer BB.2023.160 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bstger_BB.2023.160) (erfasst am 23.12.2026 im Annex auf bger-update.ch, im Anschluss an `BGer 6B_1213/2023` und `6B_1274/2023`)
+- **Relevanz für die Praxis**: Während `Art. 118–120` und `Art. 122 StPO` kommentiert sind, fehlt `Art. 121 StPO` (Rechtsnachfolge). Das Bundesstrafgericht wendet die jüngste BGer-Rechtsprechung auf eine luxemburgische «dissolution simplifiée» an und bestätigt, dass eine auf freiwilligem Gesellschaftsbeschluss beruhende Universalsukzession keine gesetzliche Subrogation im Sinne von Art. 121 Abs. 2 StPO begründet.
+
 ## Lücken aus bestehenden Themen
 
 Hier stehen jene Bestimmungen, die bereits von mindestens einem Thema bei Glossagens geführt werden, aber noch keinen eigenen Gesetzeskommentar besitzen:
