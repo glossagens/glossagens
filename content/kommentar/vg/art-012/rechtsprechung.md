@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 12 VG"
 weight: 99
 date: 2026-11-19
-lastmod: 2026-12-21
+lastmod: 2026-12-24
 description: "Umfassende Rechtsprechungsübersicht zu Art. 12 VG: Bundesgerichtliche Leitentscheide (BGE) und Urteile der öffentlich-rechtlichen Abteilungen (BGer 2E_ / BVGE) zum Überprüfungsverbot rechtskräftiger Entscheide, zur Fiktion der Rechtmässigkeit, zur Schrankenwirkung bei Bundesgerichtsurteilen und zur Ausnahmekasuistik bei Justizunrecht."
 tags: ["Rechtsprechung", "VG", "Staatshaftung", "Überprüfungsverbot", "Rechtskraft", "Justizunrecht", "Bundesgericht"]
 revisions:
+  - date: 2026-12-24
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Darstellung von BGer 2E_3/2025 berichtigt: Das Urteil wies die Klage mangels wesentlicher Amtspflichtverletzung ab, nicht gestützt auf eine uneingeschränkte Geltung von Art. 12 VG (E. 4.6, 5.3–5.4; vgl. 2E_8/2024 E. 5.5); 2E_4/2025 ist kein Vorbereitungsverfahren. Links auf 2E_3/2025 und BGE 132 II 449 korrigiert. Geprüft am Volltext (entscheidsuche). Übriger Text nicht erneut geprüft."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -106,13 +110,13 @@ Die nachfolgende Übersicht dokumentiert die massgebliche Judikatur des Bundesge
 
 ---
 
-### 9. [BGer 2E_3/2025 vom 18.09.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-4-2025_2025-07-02.html) — Staatshaftungsklage gegen den Bund wegen bundesgerichtlicher Rechtsanwendung / Bekräftigung des strikten Überprüfungsverbots
+### 9. [BGer 2E_3/2025 vom 18.09.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-3-2025_2026-09-18.html) — Staatshaftungsklage wegen zweier Urteile des Bundesgerichts: keine wesentliche Amtspflichtverletzung
 
-**Datum:** 18. September 2026 (publiziert am 19. November 2026) | **Signatur:** Urteil 2E_3/2025 (vgl. Vorbereitungsverfahren [2E_4/2025 vom 02.07.2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2E-4-2025_2025-07-02.html))
+**Datum:** 18. September 2026 | **Signatur:** Urteil 2E_3/2025
 
-- **Sachverhalt:** Ein Kläger erhob nach Ablehnung durch den Bundesrat Direktklage nach Art. 120 Abs. 1 lit. c BGG gegen die Schweizerische Eidgenossenschaft und forderte Schadenersatz wegen zweier rechtskräftiger Urteile des Bundesgerichts (1C_424/2022 und 1C_354/2021 betreffend Nichtanerkennung eines Führerausweises). Er brachte vor, das Bundesgericht habe staatsvertragliche Vorgaben und Verfassungsrecht schwer fehlerhaft ausgelegt und ihm dadurch massiven Schaden zugefügt.
-- **Kernaussage:** Das Bundesgericht weist die Klage gestützt auf Art. 12 VG und Art. 61 BGG ab. Urteile des Bundesgerichts erwachsen mit Ausfällung in Rechtskraft. Das Überprüfungsverbot formell rechtskräftiger Entscheide gilt uneingeschränkt auch für höchstrichterliche Urteile. Schadenersatzklagen wegen fehlerhafter Anwendung von Gesetzen oder Staatsverträgen durch das Bundesgericht scheitern an Art. 12 VG; eine Haftung greift ausschliesslich bei krassen richterlichen Fehlleistungen und schwersten Amtspflichtverletzungen (Justizunrecht), die vorliegend nicht ansatzweise dargetan wurden.
-- **Praxisbedeutung:** Jüngstes Grundsatzurteil zur Bestätigung der restriktiven Praxis: Art. 12 VG schützt die richterliche Rechtsanwendung des Bundesgerichts vollumfänglich vor einer Aushebelung über das Staatshaftungsverfahren.
+- **Sachverhalt:** Nach ablehnender Stellungnahme des Bundesrates klagte der Kläger direkt beim Bundesgericht auf Fr. 20'000.– Schadenersatz wegen der Urteile 1C_354/2021 und 1C_424/2022 betreffend seinen ausländischen Führerausweis. Er warf dem Bundesgericht namentlich vor, Staatsverträge falsch angewendet zu haben.
+- **Kernaussage:** Das Bundesgericht hält fest, dass die Rechtsprechung zur Überprüfung eigener Urteile im Staatshaftungsverfahren uneinheitlich ist. Die Klage scheitert, weil eine wesentliche Amtspflichtverletzung nicht dargetan ist und es damit an der Widerrechtlichkeit fehlt (E. 4.6, 5.3–5.4).
+- **Praxisbedeutung:** Wer Schadenersatz wegen eines Urteils des Bundesgerichts verlangt, muss zumindest eine qualifizierte Amtspflichtverletzung darlegen; die Behauptung einer falschen Rechtsanwendung genügt nicht.
 
 ---
 
