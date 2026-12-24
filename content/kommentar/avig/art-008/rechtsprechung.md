@@ -2,10 +2,18 @@
 title: "Rechtsprechung zu Art. 8 AVIG"
 weight: 99
 date: 2026-09-09
-lastmod: 2026-12-16
+lastmod: 2026-12-24
 description: "Übersicht der Leitentscheide und kantonalen Entscheide zu den Anspruchsvoraussetzungen nach Art. 8 AVIG"
 tags: ["Rechtsprechung", "AVIG", "Anspruchsvoraussetzungen", "Vermittlungsfähigkeit", "Beitragszeit", "Arbeitgeberähnliche Stellung"]
 revisions:
+  - date: 2026-12-24
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Grounding-Audit, inhaltliche Sanierung: falsch wiedergegebene Verfahrensausgänge (BS SVG AL.2019.11, BGE 120 V 385, BGer 8C_729/2022), nicht zutreffende Sachverhalte und Aussagen ohne Grundlage (u. a. Heimarbeit, kantonale Praxisfragen, Wohnsitz, Rahmenfristwechsel) anhand der Entscheidtexte auf entscheidsuche.ch neu geschrieben oder gestrichen; Art. 3 UVG und Art. 27 AVIV gegen Fedlex geprüft. Nicht alle Belegpaare formell im Judge-Ledger erfasst."
+  - date: 2026-12-24
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Grounding-Audit: Falsches Linkziel zu BGer 8C_744/2025 berichtigt; BGer 8C_381/2026 von opencaselaw auf entscheidsuche.ch umgestellt. Nur Verlinkung geändert; die inhaltlichen Befunde sind im darüberstehenden Eintrag bearbeitet."
   - date: 2026-12-16
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -65,7 +73,7 @@ revisions:
 ### [BGE 131 V 444](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-131-V-444_2005.html) (12.09.2005)
 - **Thema**: **Beitragszeitnachweis durch tatsächliche Beschäftigung statt zwingenden Lohnfluss**
 - **Kernaussage**: Voraussetzung für den Anspruch auf Arbeitslosenentschädigung unter dem Gesichtspunkt der erfüllten Beitragszeit (Art. 8 Abs. 1 lit. e i.V.m. Art. 13 Abs. 1 AVIG) ist grundsätzlich einzig die tatsächliche Ausübung einer beitragspflichtigen Beschäftigung während der Mindestdauer. Der Nachweis tatsächlicher Lohnzahlung auf ein Bankkonto ist keine selbstständige Anspruchsvoraussetzung, sondern ein wichtiges Beweisindiz.
-- **Sachverhalt**: Eine Versicherte arbeitete in zwei Unternehmen, bei denen ihr Ehemann Geschäftsführer und einziger Verwaltungsrat war. Die Löhne wurden über interne Kontokorrente gutgeschrieben, ohne dass Banküberweisungen stattfanden. Die Kasse verweigerte Taggelder wegen fehlenden Lohnflusses. Das EVG hob den Entscheid auf: Unter Ehegatten ist die Form der Lohnzahlung frei (Art. 163 ZGB); massgebend ist die reale Arbeitsleistung.
+- **Sachverhalt**: Eine Versicherte gab an, in zwei Firmen gearbeitet zu haben, in denen ihr Ehemann Geschäftsführer und Verwaltungsrat mit Einzelunterschrift war. Lohnauszahlungen oder -überweisungen an sie waren nicht ausgewiesen; eine Firma führte Gutschriften auf einem internen Kontokorrent. Das EVG verlangte ergänzende Abklärungen zur tatsächlichen Beschäftigung und eine neue Verfügung.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. e i.V.m. Art. 13 Abs. 1 AVIG
 
 ---
@@ -73,7 +81,7 @@ revisions:
 ### [BGE 120 V 385](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-120-V-385_1994-09-21.html) (21.09.1994)
 - **Thema**: **Vermittlungsfähigkeit von Studierenden (Werkstudent vs. Ferienarbeit)**
 - **Kernaussage**: Ein Student gilt nur dann als vermittlungsfähig im Sinne von Art. 8 Abs. 1 lit. f i.V.m. Art. 15 Abs. 1 AVIG, wenn er bereit und in der Lage ist, neben dem Studium dauernd einer Voll- oder Teilzeitbeschäftigung nachzugehen. Wer dagegen nur während der Semesterferien oder sporadisch arbeiten will, ist nicht vermittlungsfähig.
-- **Sachverhalt**: Ein Wirtschaftsstudent an der Universität Bern meldete sich vor den Semesterferien arbeitslos und suchte ausschliesslich für die viermonatige vorlesungsfreie Zeit eine Stelle. Das EVG bestätigte die Verneinung der Vermittlungsfähigkeit: Wer das Studium priorisiert und nur vorübergehend dem Arbeitsmarkt zur Verfügung steht, trägt das Beschäftigungsrisiko selbst.
+- **Sachverhalt**: Der Student J. meldete sich noch vor Ende des Sommersemesters 1992 zur Arbeitsvermittlung an und suchte nach seinen Angaben bis zum Ende der Semesterferien eine Teilzeit- oder Vollzeitbeschäftigung; die kantonale Amtsstelle verneinte die Vermittlungsfähigkeit. Weil nicht auszuschliessen war, dass er auch eine dauerhafte Teilzeitstelle gesucht hatte, wies das EVG die Verwaltung an, den Anspruch ab 24. Juni 1992 erneut zu prüfen.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. f i.V.m. Art. 15 Abs. 1 AVIG
 
 ---
@@ -81,7 +89,7 @@ revisions:
 ### [BGE 143 V 168](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-143-V-168_2017.html) (03.02.2017)
 - **Thema**: **Vermittlungsfähigkeit bei Mutterschutz und Kinderbetreuung**
 - **Kernaussage**: Die Vermittlungsfähigkeit einer Mutter zwischen der 8. und 16. Woche nach der Niederkunft darf nicht mit der Begründung verneint werden, Arbeitgeber würden sie wegen der Schutzrechte nach Art. 35b ArG (Recht auf Ablehnung von Nachtarbeit) nicht einstellen; eine solche Verweigerungshaltung unterstellt Arbeitgebern eine verbotene Anstellungsdiskriminierung nach Art. 3 GlG. Bei Nachtarbeit ist jedoch der Nachweis gesicherter Tagesbetreuung für Schlafzeiten erforderlich.
-- **Sachverhalt**: Eine Pflegeassistentin und zweifache Mutter suchte ab der 9. Woche nach der Geburt Nachtwachen im Spital, wobei der Ehemann nachts die Kinder hütete. Das Vorinstanz verneinte die Vermittlungsfähigkeit unter Verweis auf Art. 35b ArG. Das Bundesgericht verwarf dieses Argument gestützt auf das GlG, reduzierte das anrechenbare Pensum aber auf 50 %, weil die Tagesbetreuung zur Sicherung der Ruhezeiten nicht nachgewiesen war.
+- **Sachverhalt**: Eine Pflegeassistentin und zweifache Mutter suchte nach Ablauf des Arbeitsverbots nach der Geburt Nachtwachen. Die Vorinstanz verneinte die Vermittlungsfähigkeit bis zur 16. Woche nach der Niederkunft unter Verweis auf Art. 35b ArG und anerkannte ab 8. April 2015 einen anrechenbaren Arbeitsausfall von 50 %. Das Bundesgericht hob die Schlechterstellung für die Zeit bis 7. April 2015 auf; im Übrigen blieb es beim kantonalen Entscheid, weil eine tragfähige Kinderbetreuung zur Sicherung der Ruhezeiten tagsüber fehlte.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. f AVIG i.V.m. Art. 35b ArG und Art. 3 GlG
 
 ---
@@ -89,7 +97,7 @@ revisions:
 ### [BGE 139 V 579](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-579_2013.html) (21.11.2013)
 - **Thema**: **BVG-Versicherungsschutz bei Auffangeinrichtung bei Erfüllung von Art. 8 AVIG**
 - **Kernaussage**: Eine versicherte Person, die nach der Anmeldung bei der Arbeitslosenversicherung, aber noch vor dem Bezug von Taggeldern infolge einer Erkrankung arbeitsunfähig und später invalid wird, ist bei der Stiftung Auffangeinrichtung BVG versichert, wenn sie im Zeitpunkt des Eintritts der Arbeitsunfähigkeit die Voraussetzungen nach Art. 8 AVIG erfüllte.
-- **Sachverhalt**: Eine arbeitslose Frau meldete sich per 1. September 2006 bei der Arbeitslosenversicherung an und erkrankte am 19. September 2006, bevor Taggelder ausbezahlt wurden. Das Bundesgericht verpflichtete die Auffangeinrichtung BVG zur Ausrichtung von Invalidenleistungen, da die materielle Erfüllung von Art. 8 AVIG den Vorsorgeschutz begründet.
+- **Sachverhalt**: Eine Geschäftsstellenleiterin stellte am 8. August 2006 Antrag auf Arbeitslosenentschädigung; die Rahmenfrist lief ab 1. November 2006. Am 26. September 2006, vor dem ersten Taggeldbezug, erlitt sie eine Aneurysma-Ruptur und wurde in der Folge invalid. Das Bundesgericht hiess ihre Beschwerde gegen die Abweisung der Klage gegen die Stiftung Auffangeinrichtung BVG gut.
 - **Einschlägig für**: Art. 8 AVIG i.V.m. Art. 2 Abs. 3 BVG
 
 ---
@@ -104,8 +112,8 @@ revisions:
 
 ### [BGE 133 V 161](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-133-V-161_2007.html) (21.03.2007)
 - **Thema**: **Unfallversicherungsschutz bei probeweisem Arbeitseinsatz**
-- **Kernaussage**: Für Unfälle, die sich während eines unbezahlten, auf eigene Initiative geleisteten Probeeinsatzes in einem Unternehmen zur Erprobung der Eignung ereignen, haftet der Unfallversicherer des Einsatzbetriebs und nicht die Suva als Versicherer der arbeitslosen Personen nach Art. 1a Abs. 1 UVG.
-- **Sachverhalt**: Ein bei der Arbeitslosenkasse gemeldeter Versicherter leistete einen viertägigen Probeeinsatz in einer Schreinerei ohne Lohnabrede und verunfallte an einer Kreissäge. Die Suva lehnte die Deckung ab. Das EVG schützte den Suva-Entscheid: Durch die faktische Arbeitsleistung galt er für Betriebsunfälle als beim Betrieb unfallversichert.
+- **Kernaussage**: Leistet ein Arbeitsloser auf eigene Initiative in einem Unternehmen einen Einsatz, um Leistungsbereitschaft, Eignung und Arbeitsfähigkeit im Hinblick auf eine Festanstellung zu testen, ohne dass Lohn vereinbart oder bezahlt wird, ist für Unfälle bei der Arbeit der Unfallversicherer des Unternehmens zuständig und nicht die Suva.
+- **Sachverhalt**: Ein Taggeldbezüger absolvierte im Mai 2001 «Schnuppertage» ohne Lohn und stürzte beim Abladen eines Lieferwagens von der Ladefläche. Umstritten war zwischen den Versicherern, wer leistungspflichtig ist. Das EVG hiess die Beschwerde der SUVA gut: Aufzukommen hat der Unfallversicherer der Firma.
 - **Einschlägig für**: Art. 8 AVIG i.V.m. Art. 1a Abs. 1 UVG
 
 ---
@@ -113,7 +121,7 @@ revisions:
 ### [BGE 136 V 95](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-136-V-95_2010.html) (04.03.2010)
 - **Thema**: **Koordination ALV/IV und Vorleistungspflicht bei gesundheitlicher Teileinschränkung**
 - **Kernaussage**: Eine bei der Invalidenversicherung angemeldete Person, die aus gesundheitlichen Gründen nur noch teilzeitlich arbeitsfähig ist, gilt nach Art. 15 Abs. 2 AVIG als vermittlungsfähig, wenn sie bereit ist, eine Stelle im Umfang ihrer Restarbeitsfähigkeit anzunehmen. Die Arbeitslosenversicherung ist vorleistungspflichtig und hat das Taggeld basierend auf dem vollen versicherten Verdienst auszurichten.
-- **Sachverhalt**: Ein Versicherter mit Bandscheibenleiden meldete sich bei der IV und beim RAV an; er war zu 50 % arbeitsunfähig. Die Kasse richtete nur reduzierte Taggelder aus. Das Bundesgericht verurteilte die Kasse zur vollen Vorleistung nach Art. 70 Abs. 2 lit. b ATSG.
+- **Sachverhalt**: Ein Maschinenführer konnte nach einem Arbeitsunfall seine Stelle nicht mehr ausüben, meldete sich bei der Arbeitslosenversicherung und gab an, höchstens zu 50 % erwerbstätig sein zu können; die Invalidenversicherung klärte den Anspruch noch ab. Die Kasse bemass die Taggelder nach einem Arbeitsausfall von 50 %. Das Bundesgericht bejahte den Anspruch auf eine volle Arbeitslosenentschädigung, hiess die Beschwerde gut und wies die Sache zur Neufestsetzung zurück.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. f i.V.m. Art. 15 Abs. 2 AVIG und Art. 70 ATSG
 
 ---
@@ -121,15 +129,15 @@ revisions:
 ### [BGE 112 V 326](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-112-V-326_1986-10-07.html) (07.10.1986)
 - **Thema**: **Vermittlungsfähigkeit bei Vorbereitung einer selbständigen Erwerbstätigkeit**
 - **Kernaussage**: Wer Vorbereitungshandlungen zur Aufnahme einer selbständigen Erwerbstätigkeit trifft und deshalb dem Arbeitsmarkt nicht mehr für eine Dauerstelle als Arbeitnehmer zur Verfügung steht, ist vermittlungsunfähig. Bemühungen um den Aufbau eines eigenen Geschäfts stellen keine Arbeitsbemühungen nach Art. 17 Abs. 1 AVIG dar.
-- **Sachverhalt**: Ein arbeitsloser Ingenieur bereitete die Gründung eines eigenen Ingenieurbüros vor und bewarb sich nicht mehr auf Festanstellungen. Das EVG schützte die Verweigerung von Arbeitslosentaggeldern mangels Vermittlungsbereitschaft.
+- **Sachverhalt**: Ein Versicherter wandte sich nach der Kündigung ab Oktober 1984 dem Aufbau eines eigenen Handelsgeschäfts mit elektronischen Bestandteilen zu und wollte eine Anstellung nur bei dessen Scheitern suchen. Das EVG verneinte die Vermittlungsfähigkeit für die strittigen Zeiträume.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. f i.V.m. Art. 15 Abs. 1 und Art. 17 Abs. 1 AVIG
 
 ---
 
 ### [BGE 139 V 524](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-139-V-524_2013.html) (21.10.2013)
 - **Thema**: **Pflicht zu persönlichen Arbeitsbemühungen während der Kündigungsfrist**
-- **Kernaussage**: Die Pflicht zur Stellensuche vor Eintritt der Arbeitslosigkeit fliesst unmittelbar aus der in Art. 17 Abs. 1 AVIG verankerten Schadenminderungspflicht. Qualifizierte Berufsleute dürfen ihre Bemühungen zu Beginn der Kündigungsfrist zunächst auf ihren angestammten Berufszweig beschränken, sofern offene Stellen vorhanden sind.
-- **Sachverhalt**: Ein kaufmännischer Angestellter bewarb sich während seiner dreimonatigen Kündigungsfrist nur sporadisch und erst im letzten Monat intensiver. Das Bundesgericht bestätigte die Einstellung in der Anspruchsberechtigung wegen ungenügender Arbeitsbemühungen vor Stellenverlust.
+- **Kernaussage**: Vor der Anmeldung bei der Arbeitslosenversicherung fliesst die Pflicht zur Stellensuche aus der in Art. 17 Abs. 1 AVIG verankerten allgemeinen Schadenminderungspflicht. Qualifizierte Berufsleute dürfen ihre Bemühungen zu Beginn zunächst auf ihren bisherigen Berufszweig beschränken, sofern dieser offene Stellen anbietet.
+- **Sachverhalt**: Ein Amtsvormund, dessen Arbeitsverhältnis in gegenseitigem Einvernehmen auf Ende Februar 2012 aufgelöst wurde, wurde wegen ungenügender Arbeitsbemühungen vor der Arbeitslosigkeit für drei Tage in der Anspruchsberechtigung eingestellt. Das Obergericht hob die Einstellung auf; das Bundesgericht hiess die Beschwerde des Arbeitsamts gut und erachtete die Einstellung als rechtmässig.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. g i.V.m. Art. 17 Abs. 1 und Art. 30 Abs. 1 lit. c AVIG
 
 ---
@@ -144,7 +152,7 @@ revisions:
 
 ---
 
-### [BGer 8C_381/2026](https://mcp.opencaselaw.ch/entscheid/bger_8C_381_2026) (17.11.2026)
+### [BGer 8C_381/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-381-2026_2026-11-17.html) (17.11.2026)
 - **Thema**: **Keine Beitragszeit bei Abrechnung über *Portage salarial* und Befugnis der Kasse zur Eigenprüfung trotz AHV-Statut**
 - **Kernaussage**: Die Abgrenzung zwischen unselbstständiger und selbstständiger Erwerbstätigkeit richtet sich in der Arbeitslosenversicherung grundsätzlich nach dem AHV-Beitragsstatut, das unter Vorbehalt eines offensichtlichen Irrtums verbindlich ist (E. 4). Personen, die ihre Tätigkeit über ein *Portage-salarial*-Unternehmen abrechnen, gelten aus sozialversicherungsrechtlicher Sicht jedoch im Allgemeinen als Selbstständigerwerbende (Bestätigung von BGer 8C_312/2022) und erwerben mangels Beitragspflicht als Arbeitnehmer (Art. 2 Abs. 1 lit. a AVIG) keine Beitragszeit nach Art. 8 Abs. 1 lit. e i.V.m. Art. 13 Abs. 1 AVIG; in solchen Konstellationen sind die Arbeitslosenkasse und das kantonale Gericht befugt, das Erwerbsstatut vertieft selbst zu prüfen und nicht bei summarischen Mitteilungen der AHV-Durchführungsorgane stehen zu bleiben (E. 7.2.1). Bei investitionsarmen Beratungsleistungen tritt das Kriterium des wirtschaftlichen Risikos hinter jenes der wirtschaftlichen und organisatorischen Unabhängigkeit zurück, wobei sämtliche Umstände des Verhältnisses sowohl zur Portage-Gesellschaft als auch zu den Endkunden gesamthaft zu würdigen sind (E. 5, E. 7.2.2–7.2.3).
 - **Sachverhalt**: Eine Versicherte verfügte innerhalb der Beitragsrahmenfrist vom 1. Januar 2022 bis 31. Dezember 2023 nur über neun Monate unselbstständiger Beschäftigung bei ihrer früheren Arbeitgeberin. Vom 1. Oktober bis 29. Dezember 2023 rechnete sie Beratungstätigkeiten als Projektleiterin für zwei Endkunden über eine *Portage-salarial*-Gesellschaft ab, welche lediglich 3 % Verwaltungskosten abzog, während die Versicherte Arbeitnehmer- und Arbeitgeberbeiträge selbst trug, ihre Kundschaft selbst akquirierte, Pauschalpreise (EUR 10'000 bzw. Fr. 3'000.–) aushandelte, die Auftragsverträge direkt und ohne Erwähnung der Portage-Gesellschaft abschloss und im Homeoffice zeitlich sowie örtlich frei arbeitete. Die Kantonale Arbeitslosenkasse Waadt verneinte den Leistungsanspruch ab 1. Januar 2024 mangels zwölfmonatiger Beitragszeit. Das Kantonsgericht Waadt und das Bundesgericht wiesen die Beschwerde ab: Weder eine Honorarhaftungsbegrenzung noch eine nachvertragliche Konkurrenzklausel oder eine blosse Pflicht zum Stundenreporting vermochten im Gesamtbild ein Arbeitsverhältnis zu begründen.
@@ -161,9 +169,9 @@ revisions:
 ---
 
 ### [BGer 8C_729/2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-729-2022_2023-01-12.html) (12.01.2023)
-- **Thema**: **Absoluter Leistungsausschluss bei Bezug einer AHV-Altersrente**
-- **Kernaussage**: Art. 8 Abs. 1 lit. d AVIG schliesst Personen, die eine Altersrente der AHV beziehen, absolut vom Leistungsanspruch aus. Fragen nach einer Beitragsbefreiung nach Art. 14 AVIG sind diesfalls nicht mehr zu prüfen.
-- **Sachverhalt**: Ein AHV-Rentner meldete sich zum Taggeldbezug an und verlangte die Prüfung einer Beitragsbefreiung. Das Bundesgericht trat auf die Beschwerde mangels hinreichender Begründung im vereinfachten Verfahren nicht ein.
+- **Thema**: **Ausschluss bei Bezug einer AHV-Altersrente (Nichteintreten)**
+- **Kernaussage**: Nichteintreten mangels genügender Begründung. Die Vorinstanz hatte den Anspruch eines Beziehers einer AHV-Altersrente gestützt auf Art. 8 Abs. 1 lit. d AVIG verneint und eine Befreiung von der Beitragszeit nach Art. 14 AVIG deshalb nicht geprüft.
+- **Sachverhalt**: Ein AHV-Rentner meldete sich zum Taggeldbezug an und rügte vor Bundesgericht, die Befreiung von der Beitragszeit sei nicht geprüft worden; er legte nicht dar, weshalb dies Bundesrecht verletze.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. d AVIG
 
 ---
@@ -179,9 +187,9 @@ revisions:
 
 ### [SG VSG AVI 2007/44](https://entscheidsuche.ch/docs/SG_Gerichte/SG_VSG_001_AVI-2007-44_2007-10-02.pdf) (02.10.2007)
 - **Kanton**: St. Gallen
-- **Thema**: **Fortbestand der arbeitgeberähnlichen Stellung bei amtierendem Liquidator**
+- **Thema**: **Arbeitgeberähnliche Stellung des Ehegatten als Liquidator**
 - **Kernaussage**: Ist der Ehegatte einer versicherten Person Gesellschafter und Geschäftsführer einer GmbH, führt dies zum Ausschluss der versicherten Person. Daran ändert sich nichts, wenn die Liquidation beschlossen wird und der Ehegatte als Liquidator amtiert, da er die Rechtsmacht über die Gesellschaft behält.
-- **Sachverhalt**: Eine mitarbeitende Ehefrau verlangte nach Beschluss der Liquidation der GmbH Taggelder. Da ihr Ehemann als Liquidator im Handelsregister eingetragen blieb, verneinte das Versicherungsgericht St. Gallen den Anspruch bis zur definitiven Firmenlöschung.
+- **Sachverhalt**: Eine Versicherte hatte vorübergehend als Köchin in der GmbH ihres Ehemannes gearbeitet, der dort Gesellschafter und Geschäftsführer war, und meldete sich im September 2006 zur Arbeitsvermittlung. Im Januar 2007 wurde die Liquidation beschlossen und der Ehemann als Liquidator eingesetzt. Das Versicherungsgericht wies die Beschwerde ab.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. b AVIG
 
 ---
@@ -199,17 +207,17 @@ revisions:
 - **Kanton**: St. Gallen
 - **Thema**: **Erfüllung von Art. 8 AVIG als Massstab für BVG-Vorsorgeschutz trotz gesetzlicher Wartetage**
 - **Kernaussage**: Für den Eintritt des Versicherungsschutzes bei der Auffangeinrichtung BVG ist massgebend, dass die materiellen Anspruchsvoraussetzungen nach Art. 8 AVIG im Zeitpunkt der Arbeitsunfähigkeit erfüllt waren. Gesetzliche Wartetage (Art. 18 AVIG) oder ein Ruhen der Taggelder nach Art. 28 Abs. 2 AVIG hindern den Vorsorgeschutz nicht.
-- **Sachverhalt**: Ein Kläger wurde während der gesetzlichen Wartetage nach der Anmeldung arbeitsunfähig. Das Versicherungsgericht St. Gallen verpflichtete die Pensionskasse zur Rentenzahlung, da Art. 8 AVIG materiell erfüllt war.
+- **Sachverhalt**: Ein Versicherter, der sich bei der Arbeitslosenversicherung angemeldet hatte, wurde während der Wartetage arbeitsunfähig und später invalid. Das Versicherungsgericht verpflichtete die Stiftung Auffangeinrichtung BVG zur Ausrichtung einer Invalidenrente; die Klage gegen die frühere Pensionskasse wies es ab.
 - **Einschlägig für**: Art. 8 AVIG i.V.m. Art. 23 BVG
 
 ---
 
-### [BGer 8C_744/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_C-169-2006_2007-03-09.html) (19.05.2026)
+### [BGer 8C_744/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-744-2025_2026-05-19.html) (19.05.2026)
 - **Thema**: **Neuerfüllung der Voraussetzungen von Art. 8 AVIG bei Rahmenfristwechsel**
 - **Kernaussage**: Bei der Eröffnung einer zweiten Rahmenfrist für den Leistungsbezug müssen sämtliche Anspruchsvoraussetzungen nach Art. 8 AVIG, einschliesslich der Beitragszeit nach Art. 13 AVIG, innerhalb der neuen Beitragsrahmenfrist vollständig neu erfüllt sein.
-- **Sachverhalt**: Ein Versicherter forderte nach Auslaufen seiner ersten Rahmenfrist nahtlos weitere Taggelder, ohne während der Rahmenfrist beitragspflichtig gearbeitet zu haben. Das Bundesgericht bestätigte die Abweisung des Anspruchs.
+- **Sachverhalt**: Ein Versicherter hatte den Höchstanspruch an Taggeldern der ersten Rahmenfrist nicht ausgeschöpft und beanspruchte ab August 2025 weitere Leistungen. Für die neue Rahmenfrist wies er nur 8,96 Beitragsmonate auf. Das Bundesgericht wies die Beschwerde ab.
 - **Einschlägig für**: Art. 8 Abs. 1 lit. e i.V.m. Art. 9 Abs. 3 und Art. 13 AVIG
 
 ---
 
-*Letzte Aktualisierung: 2026-12-16*
+*Letzte Aktualisierung: 2026-12-24*
