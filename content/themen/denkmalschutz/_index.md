@@ -1,7 +1,7 @@
 ---
 title: "Denkmalschutz in der Schweiz: Kompetenzordnung, Schutzinstrumente, Eigentumsgarantie und ISOS"
 date: 2026-11-09
-lastmod: 2026-11-09
+lastmod: 2026-12-25
 description: "Systematische Darstellung des schweizerischen Denkmalschutzrechts: Föderalismus und kantonale Kernkompetenz (Art. 78 Abs. 1 BV), Granada-Übereinkommen, Inventarisierung und formelle Unterschutzstellung, Eigentumsbeschränkung und materielle Enteignung (Art. 26 BV), wirtschaftliche Zumutbarkeit, das Bundesinventar der schützenswerten Ortsbilder (ISOS) bei Bundesaufgaben (Art. 2, 6 NHG), Verbandsbeschwerde sowie Zielkonflikte mit innerer Verdichtung und Energiewende (Art. 18a RPG)."
 tags: ["Denkmalschutz", "Denkmalpflege", "Ortsbildschutz", "ISOS", "Heimatschutz", "Eigentumsgarantie", "Bundesaufgabe", "NHG", "RPG"]
 typ: institution
@@ -21,6 +21,10 @@ normen:
   - { gesetz: rpg, art: art-024 }
 stichworte: ["Denkmalschutz", "Denkmalpflege", "Baudenkmäler", "ISOS", "Heimatschutz", "Granada-Übereinkommen", "wirtschaftliche Zumutbarkeit", "materielle Enteignung", "Schutzzonen", "Bundesaufgabe", "EKD", "ENHK"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Falschen Link entfernt: Art. 18a RPG führte auf den Kommentar zu Art. 24 RPG"
   - date: 2026-11-09
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -75,7 +79,7 @@ Auf Bundesebene verpflichtet das Bundesgesetz über die Raumplanung (RPG, SR 700
 
 {{< wortlaut gesetz="rpg" art="art-017" >}}
 
-Überdies regelt [Art. 18a RPG](/kommentar/rpg/art-024/) das Verhältnis zwischen dem Ausbau der Solarenergie und dem Schutz von Kultur- und Naturdenkmälern sowie Ortsbildern von nationaler oder kantonaler Bedeutung:
+Überdies regelt Art. 18a RPG das Verhältnis zwischen dem Ausbau der Solarenergie und dem Schutz von Kultur- und Naturdenkmälern sowie Ortsbildern von nationaler oder kantonaler Bedeutung:
 
 {{< wortlaut gesetz="rpg" art="art-018a" >}}
 

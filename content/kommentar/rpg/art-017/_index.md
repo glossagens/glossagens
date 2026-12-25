@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Pinpoints zu 1C_663/2020 (E. 6 und E. 7.3 statt E. 5.1 und E. 6) und BGE 135 I 176 (E. 8.2 statt E. 7.3) am Volltext berichtigt."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage. Wortlaut über scripts/wortlaut.py aus Fedlex; Entscheide über entscheidsuche gesucht und an den verwendeten Stellen im geladenen Text gelesen (BGE, BGer, kantonale Gerichte). Grenzen: Lehre und Materialien nicht selbst ausgewertet (Literaturstellen nur, soweit in Entscheiden wiedergegeben); Rechtskraft kantonaler Entscheide nicht geprüft, ausser wo im Dokument vermerkt; kein auf Art. 17 RPG gestützter Entscheid des BVGer oder BStGer gefunden."
 ---
 
@@ -122,7 +126,7 @@ Zwei Entscheide zu Magerwiesen zeigen die Spannweite. In Villigen AG schützte d
 
 Das Bundesgericht bezeichnet die Schutzzone als die Massnahme, die das Gesetz in erster Linie ins Auge fasst: Sie legt Schutz, Ziel und Regelung klar fest ([BGE 135 I 176](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-135-I-176_2009.html#consideration_3.1) E. 3.1; ebenso [1C_498/2020 vom 3. November 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-498-2020_2021-11-03.html) E. 1.6, in der Begründung eines Nichteintretensentscheids). Abs. 2 lässt andere Mittel zu, namentlich Inventare und Unterschutzstellungen, allgemeine Schutz- und Ästhetikklauseln, Verträge, die förmliche Enteignung und vorsorgliche Massnahmen (BGE 135 I 176 E. 3.1). Die Wahl richtet sich nach Schutzziel und Objekt und hat verhältnismässig zu sein (E. 3.3).
 
-Ein Vorrang der planerischen Massnahme kann sich aus dem kantonalen Recht ergeben. Im Zürcher Fall 1C_663/2020 liess das Bundesrecht die Kombination von Landwirtschaftszone und Schutzverordnung an sich zu (E. 5.1); unzulässig wurde sie, weil das kantonale Recht den planerischen Massnahmen Vorrang gibt und eine Verschlechterung des Schutzes triftige Gründe verlangt hätte (E. 6 und 7). In 1C_338/2021 E. 8.4 hielt das Bundesgericht fest, der Biotopschutzauftrag werde in der Regel im Rahmen der Raumplanung und damit über Schutzzonen erfüllt. Die Aussage, die Zone sei «in erster Linie» vorgesehen, bedeutet demnach keine bundesrechtliche Pflicht zur Zone, wo ein anderes Mittel das Schutzziel erreicht.
+Ein Vorrang der planerischen Massnahme kann sich aus dem kantonalen Recht ergeben. Im Zürcher Fall 1C_663/2020 liess das Bundesrecht die Kombination von Landwirtschaftszone und Schutzverordnung an sich zu (E. 6); unzulässig wurde sie, weil das kantonale Recht den planerischen Massnahmen Vorrang gibt und eine Verschlechterung des Schutzes triftige Gründe verlangt hätte (E. 7.3). In 1C_338/2021 E. 8.4 hielt das Bundesgericht fest, der Biotopschutzauftrag werde in der Regel im Rahmen der Raumplanung und damit über Schutzzonen erfüllt. Die Aussage, die Zone sei «in erster Linie» vorgesehen, bedeutet demnach keine bundesrechtliche Pflicht zur Zone, wo ein anderes Mittel das Schutzziel erreicht.
 
 Das Bundesamt für Umwelt vertritt laut 1C_338/2021 E. 8.3 mit Verweis auf Waldmann/Hänni, andere Massnahmen kämen in Betracht, wo die Zone unverhältnismässig oder unzureichend wäre.
 
@@ -155,7 +159,7 @@ Ein Zonenzuweisungsentscheid allein genügt nicht, wenn die Abwägung fehlt. In 
 
 Schutzmassnahmen beschränken das Eigentum und bedürfen nach Art. 36 BV einer gesetzlichen Grundlage, eines öffentlichen Interesses und der Verhältnismässigkeit ([BGE 135 I 176](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-135-I-176_2009.html#consideration_4.) E. 4; siehe auch [Art. 36 BV](/kommentar/bv/art-036/) und [Art. 26 BV](/kommentar/bv/art-026/)). Art. 17 Abs. 1 und 2 RPG bilden mit dem kantonalen Recht die Grundlage (BGE 135 I 176 E. 4 und 5).
 
-Das öffentliche Interesse wird objektbezogen geprüft, die Zumutbarkeit nach Intensität des Eingriffs und Alternativen. In St-Sulpice überwog der Schutz der Häuschen das Interesse an einer Villa (E. 7.3); da die Eigentümer des Bodens nicht Eigentümer der Häuschen waren, konnte ihnen der Unterhalt nicht auferlegt werden. In Kestenholz SO wurde die Zumutbarkeit bejaht, weil Alternativstandorte bestanden (VWBES.2016.406 E. 6). Der Basler Fall VD.2016.47 bejahte Grundlage, Interesse und Verhältnismässigkeit für die Naturschutzzone auf einem als Garten genutzten Parzellenteil. Dem Gleichbehandlungsgebot kommt in der Planung nur abgeschwächte Bedeutung zu (ebenda E. 3.4.2).
+Das öffentliche Interesse wird objektbezogen geprüft, die Zumutbarkeit nach Intensität des Eingriffs und Alternativen. In St-Sulpice überwog der Schutz der Häuschen das Interesse an einer Villa (E. 8.2); da die Eigentümer des Bodens nicht Eigentümer der Häuschen waren, konnte ihnen der Unterhalt nicht auferlegt werden. In Kestenholz SO wurde die Zumutbarkeit bejaht, weil Alternativstandorte bestanden (VWBES.2016.406 E. 6). Der Basler Fall VD.2016.47 bejahte Grundlage, Interesse und Verhältnismässigkeit für die Naturschutzzone auf einem als Garten genutzten Parzellenteil. Dem Gleichbehandlungsgebot kommt in der Planung nur abgeschwächte Bedeutung zu (ebenda E. 3.4.2).
 
 ## IX. Rechtsfolgen
 
@@ -192,7 +196,7 @@ Verbände sind gegen Zonenfestsetzungen nach dem NHG nur legitimiert, wenn eine 
 **Gemeinden und Planungsbehörden**
 
 1. Wählen Sie das Instrument nach Schutzziel und Objekt und begründen Sie die Wahl (BGE 135 I 176 E. 3.3).
-2. Prüfen Sie, ob das kantonale Recht planerischen Massnahmen Vorrang gibt, bevor Sie eine Zone durch eine Verordnung ersetzen (1C_663/2020 E. 6).
+2. Prüfen Sie, ob das kantonale Recht planerischen Massnahmen Vorrang gibt, bevor Sie eine Zone durch eine Verordnung ersetzen (1C_663/2020 E. 7.3).
 3. Setzen Sie ISOS-Anliegen mit einer offengelegten Abwägung um und verschieben Sie sie nicht ohne Sicherung auf ein späteres Sondernutzungsplanverfahren (1C_459/2020 E. 4 und 5).
 4. Verwenden Sie keine Schutzbezeichnung für eine Zone, die der Legalisierung privater Nutzungen dient (1C_443/2018 E. 4.5).
 

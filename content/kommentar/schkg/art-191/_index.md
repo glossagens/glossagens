@@ -2,10 +2,14 @@
 title: "Art. 191 SchKG — Insolvenzerklärung des Schuldners"
 weight: 191
 date: 2026-06-13
-lastmod: 2026-10-15
+lastmod: 2026-12-25
 description: "Kommentar zu Art. 191 SchKG: Insolvenzerklärung des Schuldners (Privatkonkurs) — Voraussetzungen, missbräuchliche Insolvenzerklärung, Schuldenbereinigung, unentgeltliche Rechtspflege, Sperrwirkung und Grenzkasuistik."
 tags: ["SchKG", "Insolvenzerklärung", "Konkurs", "Privatkonkurs", "Selbstantrag", "Rechtsmissbrauch", "Schuldenbereinigung", "Unentgeltliche Rechtspflege", "Sperrwirkung", "Kasuistik", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Rz. 30 berichtigt: die Tilgungsdauer ist erheblich; belegt mit KGer BL 100 07 379 und 410 17 280 (Volltexte geprüft). Übriger Kommentar nicht geprüft"
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -137,7 +141,7 @@ Ein Sozialhilfeempfänger ohne jegliches verwertbares Vermögen beantragt den Pr
 **Rz. 29** **Konkurs nach Scheitern der Schuldenbereinigung ([BGer 5A_197/2025 E. 4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-197-2025_2025-06-20.html#consideration_4))**:
 Der Schuldner legt ein konkretes Vergleichskonzept vor, das von einem Teil der Gläubiger unterstützt wird. Besteht eine **realistische Aussicht** auf Annahme durch die Gläubigergemeinschaft, ist der Konkursantrag abzuweisen. Das Bundesgericht hob die vorinstanzliche Konkurseröffnung auf: Das Gericht muss vor Eröffnung zwingend prüfen, ob die Voraussetzungen für eine Schuldenbereinigung gegeben sind; ein tragfähiges Konzept schliesst die Eröffnung aus.
 
-**Rz. 30** **Einkommen über Pfändungsfreigrenze**: Verfügt der Schuldner über ein Einkommen, das nach Abzug der Pfändungsfreigrenzen (Art. 93 SchKG) einen Überschuss ergibt, der zur Schuldentilgung eingesetzt werden kann, kann eine Schuldenbereinigung nach Art. 333 ff. SchKG möglich sein. Das Gericht hat diesen Überschuss in die Prüfung nach Abs. 2 einzubeziehen. Dies gilt selbst dann, wenn der Überschuss nur langfristig zur Tilgung der Schulden führt — massgeblich ist die **Existenz** einer realistischen Tilgungsperspektive, nicht deren Dauer.
+**Rz. 30** **Einkommen über Pfändungsfreigrenze**: Verfügt der Schuldner über ein Einkommen, das nach Abzug der Pfändungsfreigrenzen (Art. 93 SchKG) einen Überschuss ergibt, der zur Schuldentilgung eingesetzt werden kann, kann eine Schuldenbereinigung nach Art. 333 ff. SchKG möglich sein. Das Gericht hat diesen Überschuss in die Prüfung nach Abs. 2 einzubeziehen. Ein Überschuss allein genügt indessen nicht; auf die **Dauer** der Tilgung kommt es an. Das Kantonsgericht Basel-Landschaft nimmt eine Aussicht auf Schuldenbereinigung in der Regel an, wenn der Schuldner mit dem Überschuss über dem erweiterten Existenzminimum einen beträchtlichen Teil der Schulden in angemessener Zeit tilgen kann. Eine Dauer von mehr als sieben Jahren ([KGer BL, 26. Juni 2007, 100 07 379](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_005_100-2007-379_2007-06-26.html)) und von 8,2 Jahren ([KGer BL, 3. Oktober 2017, 410 17 280](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_001_410-17-280_2017-10-03.pdf)) hat es als unzumutbar lang erachtet und den Konkurs eröffnet.
 
 **Rz. 31** **Keine Schuldenbereinigung trotz Vergleichsangebots**: Ein Vergleichsangebot des Schuldners, das von den Gläubigern mehrheitlich abgelehnt wurde, begründet keine Aussicht auf Schuldenbereinigung im Sinne von Abs. 2. Das Gericht hat nicht die Aufgabe, einen Vergleich aufzuzwingen; es prüft lediglich, ob **realistische** Sanierungschancen bestehen.
 

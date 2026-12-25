@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Pinpoints zu BGE 152 III 92 berichtigt (E. 4.2.5 statt 4.5; E. 4.3.3-4.6 statt 4.4-4.6) und Verweis (E. 4) als BGE 96 III 111 E. 4 bezeichnet; am Volltext geprüft. Inhaltliche Befunde sind nicht angewendet."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage mit Rechtsprechungsübersicht. Wortlaut aus Fedlex (scripts/wortlaut.py), Art. 336 ZPO an der Fedlex-HTML-Fassung nachgelesen. Entscheide im Volltext von entscheidsuche.ch bezogen und an den zitierten Stellen gelesen, bei längeren kantonalen Urteilen nur die einschlägigen Erwägungen. Lehre und Materialien wurden nicht ausgewertet; die Literaturangaben sind den Entscheiden entnommen und nicht eingesehen. Die Rechtskraft der kantonalen Urteile wurde nicht geprüft. Zu Abs. 3 wurde bei der Recherche kein Entscheid gefunden."
 ---
 
@@ -88,7 +92,7 @@ Ein zurückgesandtes Begehren lebt nicht wieder auf, wenn die Voraussetzungen sp
 
 > **Leitsatz.** «Bei ungenutztem Ablauf der Maximalfrist von einem Jahr verwirkt der Gläubiger sein Recht, die Fortsetzung der Betreibung zu verlangen: Der Zahlungsbefehl verliert seine Gültigkeit und die Betreibung fällt dahin» ([BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.1.1) E. 4.1.1).
 
-Die Frist soll eine übermässig lange Untätigkeit des Gläubigers verhindern (ebenda). Verwirkt ist nur die Betreibung, nicht die Forderung; diese kann mit einem neuen Betreibungsbegehren wieder geltend gemacht werden, sofern sie materiell noch besteht. Eine auf ein verspätetes Begehren vollzogene Pfändung ist nichtig ([BGE 96 III 111](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-96-III-111_1970-03-05.html#consideration_4.) E. 4a; [7B.139/2006](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-139-2006_2006-09-28.html) E. 2.2). Auch das mit einer Widerspruchsklage befasste Gericht darf eine zweifelsfrei nichtige Pfändung berücksichtigen, ohne die Betreibungsbehörden vorher entscheiden zu lassen (E. 4).
+Die Frist soll eine übermässig lange Untätigkeit des Gläubigers verhindern (ebenda). Verwirkt ist nur die Betreibung, nicht die Forderung; diese kann mit einem neuen Betreibungsbegehren wieder geltend gemacht werden, sofern sie materiell noch besteht. Eine auf ein verspätetes Begehren vollzogene Pfändung ist nichtig ([BGE 96 III 111](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-96-III-111_1970-03-05.html#consideration_4.) E. 4a; [7B.139/2006](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-139-2006_2006-09-28.html) E. 2.2). Auch das mit einer Widerspruchsklage befasste Gericht darf eine zweifelsfrei nichtige Pfändung berücksichtigen, ohne die Betreibungsbehörden vorher entscheiden zu lassen (BGE 96 III 111 E. 4).
 
 ### 2. Beginn und Berechnung
 
@@ -141,7 +145,7 @@ Seit der Revision von 1997 erfasst die Bestimmung nicht mehr nur die «Klage», 
 | Schlichtungsverfahren | ja | [BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.3.2) E. 4.3.2 |
 | Definitive und provisorische Rechtsöffnung | ja | [BGE 149 III 410](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-410_2023.html#consideration_5.) E. 5 |
 | Aberkennungsklage | ja, ab Erhebung | [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.4; [7B.89/2002](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-89-2002_2002-07-26.html) E. 3 |
-| Feststellung neuen Vermögens, summarisch und ordentlich | ja | [BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.5) E. 4.5 |
+| Feststellung neuen Vermögens, summarisch und ordentlich | ja | [BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.2.5) E. 4.2.5 |
 | Verwaltungsverfahren zur Beseitigung | ja | [9C_414/2015](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-414-2015_2015-10-16.html) E. 4.2 |
 | Klagen nach Art. 85 und 85a SchKG während gerichtlich verfügter Einstellung | ja | [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.2.4 |
 
@@ -156,7 +160,7 @@ Ein Zivilprozess ist grundsätzlich mit der Rechtshängigkeit (Art. 62 ff. ZPO) 
 Drei Besonderheiten:
 
 - War die Anerkennungsklage bei Zustellung des Zahlungsbefehls schon hängig, läuft die Frist erst gar nicht ([BGE 113 III 120](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-113-III-120_1987-10-13.html#consideration_3.) E. 3).
-- Beim Rechtsvorschlag mangels neuen Vermögens steht die Frist schon ab dessen Erhebung still, weil das Amt die Sache von Amtes wegen überweist und der Gläubiger nichts beschleunigen kann. Eine vom Amt gewährte Bedenkfrist zum Rückzug ändert daran nichts ([BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.4) E. 4.4-4.6; anders noch die Vorinstanz [GR SBK 24 81](https://www.entscheidsuche.ch/docs/GR_Gerichte/GR_KG_999_SBK-2024-81_2025-01-22.pdf)).
+- Beim Rechtsvorschlag mangels neuen Vermögens steht die Frist schon ab dessen Erhebung still, weil das Amt die Sache von Amtes wegen überweist und der Gläubiger nichts beschleunigen kann. Eine vom Amt gewährte Bedenkfrist zum Rückzug ändert daran nichts ([BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.3.3) E. 4.3.3-4.6; anders noch die Vorinstanz [GR SBK 24 81](https://www.entscheidsuche.ch/docs/GR_Gerichte/GR_KG_999_SBK-2024-81_2025-01-22.pdf)).
 - Im Verwaltungsverfahren der Sozialversicherung eröffnet der Rechtsvorschlag selbst das Verfahren zu seiner Beseitigung ([9C_414/2015](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-414-2015_2015-10-16.html) E. 4.2.2).
 
 ### 3. Ende

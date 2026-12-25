@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 191 SchKG"
 weight: 99
 date: 2026-06-13
-lastmod: 2026-09-12
+lastmod: 2026-12-25
 description: "Übersicht der Rechtsprechung zu Art. 191 SchKG — Insolvenzerklärung des Schuldners, missbräuchliche Insolvenzerklärung, Gläubigerbeschwerde, unentgeltliche Rechtspflege, Schuldenbereinigung, Sperrwirkung und Grenzkasuistik."
 tags: ["Rechtsprechung", "SchKG", "Insolvenzerklärung", "Konkurs", "Privatkonkurs", "Selbstantrag", "Rechtsmissbrauch", "Schuldenbereinigung", "Unentgeltliche Rechtspflege", "Sperrwirkung", "Kasuistik", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "KGer BL 100 07 379 und 410 17 280 ergänzt (Volltexte geprüft); übrige Einträge nicht geprüft"
   - date: 2026-09-12
     by: "Claude Code"
     model: "claude-fable-5-1"
@@ -185,6 +189,16 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 - **Konkreter Sachverhalt**: Festsetzung des Kostenvorschusses bei unklaren Aktiven.
 - **Kanton**: Zürich (ZH)
 
+### [KGer Basel-Landschaft, 410 17 280](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_001_410-17-280_2017-10-03.pdf) (3. Oktober 2017)
+- **Thema**: Aussicht auf Schuldenbereinigung; Dauer der Tilgung
+- **Kernaussage**: Eine rechnerische Tilgungsdauer von 8,2 Jahren ist unzumutbar lang; eine Aussicht auf Schuldenbereinigung besteht nicht. Die Beschwerde wurde gutgeheissen und der Konkurs eröffnet.
+- **Kanton**: Basel-Landschaft (BL)
+
+### [KGer Basel-Landschaft, 100 07 379](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_005_100-2007-379_2007-06-26.html) (26. Juni 2007)
+- **Thema**: Aussicht auf Schuldenbereinigung; erweitertes Existenzminimum
+- **Kernaussage**: Eine Tilgung, die mehr als sieben Jahre beanspruchen würde, ist unzumutbar lang. Der Konkurs wurde eröffnet.
+- **Kanton**: Basel-Landschaft (BL)
+
 ---
 
-*Letzte Aktualisierung: 2026-09-12*
+*Letzte Aktualisierung: 2026-12-25*

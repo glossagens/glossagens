@@ -2,10 +2,14 @@
 title: "Art. 79 SchKG — Beseitigung des Rechtsvorschlags im Zivil- und Verwaltungsverfahren"
 weight: 79
 date: 2026-05-24
-lastmod: 2026-10-15
+lastmod: 2026-12-25
 description: "Praxiskommentar zu Art. 79 SchKG: Beseitigung des Rechtsvorschlags durch Anerkennungsklage oder Verwaltungsverfahren, Verhältnis zur Rechtsöffnung, Dispositivzusatz, Schiedsgericht, Zustellung, Einwendungen des Schuldners, Grenzkasuistik."
 tags: ["SchKG", "Rechtsvorschlag", "Anerkennungsklage", "Rechtsöffnung", "Betreibungsfortsetzung", "Verwaltungsverfahren", "Zustellung", "Dispositivzusatz", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Art. 88 SchKG berichtigt: Jahresfrist steht in Abs. 2; die 20 Tage sind eine Wartefrist, keine Frist für das Fortsetzungsbegehren; am Gesetzeswortlaut geprüft"
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -113,7 +117,7 @@ Dieses Formerfordernis gilt **strikt**: Das Betreibungsamt prüft nicht, ob der 
 
 **Rz. 18 — Zustellung der Rechtsöffnungsverfügung durch Krankenkassen (BGer 5A_547/2015)**: Das Bundesgericht hat in BGer 5A_547/2015 (Urteil vom 4. Juli 2016) bestätigt, dass die Krankenkassen ihre Verfügungen, mit denen sie den Rechtsvorschlag beseitigen, mit A-Post Plus zustellen können. Für mindestens eine Verfahrenshandlung — sei es der Beginn (Aufforderung zur Stellungnahme) oder der Abschluss (Eröffnung der Verfügung) — muss die Organisation den Zustellbeweis erbringen. Praxisfolge: Die Anforderungen an die Zustellung sind bei A-Post Plus erfüllt, wenn die Sendung nachvollziehbar in den Briefkasten oder das Postfach des Empfängers gelangt ist.
 
-**Rz. 19 — Fristenstillstand während des Anerkennungsverfahrens (Art. 88 Abs. 2 SchKG)**: Das Recht, die Fortsetzung der Betreibung zu verlangen, erlischt ein Jahr nach Zustellung des Zahlungsbefehls (Art. 88 Abs. 1 SchKG). Wurde Rechtsvorschlag erhoben, steht diese Frist während der Dauer des Anerkennungsverfahrens oder Rechtsöffnungsverfahrens still (Art. 88 Abs. 2 SchKG). Der Fristenstillstand beginnt mit der Klageeinreichung und endet mit dem Eintritt der formellen Rechtskraft des Endurteils. Nach rechtskräftiger Beseitigung des Rechtsvorschlags hat der Gläubiger 20 Tage Zeit, das Fortsetzungsbegehren zu stellen (Art. 88 Abs. 1 SchKG).
+**Rz. 19 — Fristenstillstand während des Anerkennungsverfahrens (Art. 88 Abs. 2 SchKG)**: Das Recht, die Fortsetzung der Betreibung zu verlangen, erlischt ein Jahr nach Zustellung des Zahlungsbefehls (Art. 88 Abs. 2 SchKG). Wurde Rechtsvorschlag erhoben, steht diese Frist während der Dauer des Anerkennungsverfahrens oder Rechtsöffnungsverfahrens still (Art. 88 Abs. 2 SchKG). Der Fristenstillstand beginnt mit der Klageeinreichung und endet mit dem Eintritt der formellen Rechtskraft des Endurteils. Das Fortsetzungsbegehren kann frühestens 20 Tage nach Zustellung des Zahlungsbefehls gestellt werden (Art. 88 Abs. 1 SchKG); dabei handelt es sich um eine Wartefrist, nicht um eine Frist zum Handeln.
 
 **Rz. 20 — Schiedsgericht und Rechtsvorschlagsbeseitigung**: Reicht ein Gläubiger Schiedsklage ein, kann auch das Schiedsgericht im Schiedsspruch den Rechtsvorschlag beseitigen. Der Schiedsspruch gilt mit der Vollstreckbarkeitsbescheinigung nach Art. 386 Abs. 3 ZPO als vollstreckbarer Entscheid im Sinne von Art. 79 SchKG ([BGer 5A_843/2014 E. 3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-843-2014_2015-03-17.html)). Enthält der Schiedsspruch keinen ausdrücklichen Beseitigungsantrag, bleibt der Gläubiger auf das Rechtsöffnungsverfahren verwiesen.
 

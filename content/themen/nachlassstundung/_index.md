@@ -1,7 +1,7 @@
 ---
 title: "Ablauf der Nachlassstundung"
 date: 2026-11-27
-lastmod: 2026-11-27
+lastmod: 2026-12-25
 description: "Ablauf der Nachlassstundung nach Art. 293–336 SchKG: Einleitung, provisorische und stille Stundung, definitive Stundung und Verlängerung, Wirkungen auf Gläubigerrechte und Dauerschuldverhältnisse, Unternehmensverkauf nach Art. 298 Abs. 2 SchKG, Inventar, Schuldenruf, Gläubigerversammlung, Ausstieg durch Sanierung, Nachlassvertrag oder Konkurs sowie Rechtsmittelweg und Kosten."
 tags: ["SchKG", "Nachlassstundung", "Nachlassverfahren", "Sanierung", "Sachwalter", "Nachlassvertrag", "Gläubigerversammlung", "Konkurs", "Schuldenbereinigung"]
 typ: verfahren
@@ -44,6 +44,10 @@ normen:
   - { gesetz: or, art: art-725b }
 stichworte: ["Nachlassstundung", "provisorische Nachlassstundung", "definitive Nachlassstundung", "stille Nachlassstundung", "Sachwalter", "Gläubigerausschuss", "Nachlassvertrag", "Dividendenvergleich", "Nachlassvertrag mit Vermögensabtretung", "Sanierung", "Pre-pack", "Schuldenruf", "Gläubigerversammlung", "einvernehmliche private Schuldenbereinigung"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Art. 305 Abs. 3 SchKG neu mit BGE 135 III 321 E. 3.2 belegt (BGE 142 III 705 E. 3.1 gibt nur die Vorinstanz wieder); private Schuldenbereinigung nicht auf natürliche Personen beschränkt (Art. 333 Abs. 1 SchKG); Entscheidtext und Wortlaut geprüft"
   - date: 2026-11-27
     by: "Antigravity Agent"
     model: "gemini-4-neon"
@@ -185,7 +189,7 @@ Der Nachlassvertrag ist nach Art. 305 Abs. 1 SchKG angenommen, wenn ihm bis zum 
 - die **Mehrheit der Gläubiger**, die zugleich mindestens **zwei Drittel** des Gesamtbetrags der Forderungen vertreten; oder
 - **ein Viertel der Gläubiger**, die mindestens **drei Viertel** des Gesamtbetrags der Forderungen vertreten.
 
-Privilegierte Gläubiger (erste und zweite Klasse nach Art. 219 Abs. 4 SchKG) sowie Ehegatte bzw. eingetragene Partnerin oder Partner zählen weder nach Köpfen noch nach Forderungsbetrag mit; pfandgesicherte Forderungen zählen nur für den ungedeckten Teil (Art. 305 Abs. 2 SchKG). Über die Mitzählung bestrittener oder bedingter Forderungen für das Quorum entscheidet das Nachlassgericht, ohne dem materiellen Prozess vorzugreifen (Art. 305 Abs. 3 SchKG; [BGE 142 III 705](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-705_2016.html#consideration_3.1) E. 3.1).
+Privilegierte Gläubiger (erste und zweite Klasse nach Art. 219 Abs. 4 SchKG) sowie Ehegatte bzw. eingetragene Partnerin oder Partner zählen weder nach Köpfen noch nach Forderungsbetrag mit; pfandgesicherte Forderungen zählen nur für den ungedeckten Teil (Art. 305 Abs. 2 SchKG). Über die Mitzählung bestrittener oder bedingter Forderungen für das Quorum entscheidet das Nachlassgericht, ohne dem materiellen Prozess vorzugreifen (Art. 305 Abs. 3 SchKG). Bestrittene Forderungen sind beim Quorum zu berücksichtigen, wenn sie wahrscheinlich sind, unabhängig davon, ob darüber bereits ein Prozess hängig ist ([BGE 135 III 321 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-135-III-321_2009.html#consideration_3.2)).
 
 Das Nachlassgericht bestätigt den angenommenen Vertrag nach Art. 306 Abs. 1 SchKG nur, wenn drei kumulative Voraussetzungen erfüllt sind:
 
@@ -208,7 +212,7 @@ Wird die definitive Stundung erst durch die Rechtsmittelinstanz aufgehoben und d
 
 ## Abgrenzung: Einvernehmliche private Schuldenbereinigung {#private-schuldenbereinigung}
 
-Für **natürliche Personen**, die nicht der Konkursbetreibung unterliegen, steht neben dem ordentlichen Nachlassverfahren die **einvernehmliche private Schuldenbereinigung** offen (Art. 333–336 SchKG). Das Nachlassgericht gewährt eine Stundung von höchstens **drei Monaten** (verlängerbar auf höchstens **sechs Monate**) und ernennt einen Sachwalter, der mit den Gläubigern über einen Bereinigungsvorschlag verhandelt (Art. 334 und 335 SchKG). Anders als beim gerichtlichen Nachlassvertrag besteht **kein Mehrheitszwang**: Jeder Gläubiger muss zustimmen. Während dieser Stundung bleibt die Betreibung für periodische familienrechtliche Unterhalts- und Unterstützungsbeiträge zulässig (Art. 334 Abs. 3 SchKG). Folgt dennoch ein ordentliches Nachlassverfahren, wird die bisherige Stundungsdauer angerechnet (Art. 336 SchKG).
+Für **Schuldner**, die nicht der Konkursbetreibung unterliegen, steht neben dem ordentlichen Nachlassverfahren die **einvernehmliche private Schuldenbereinigung** offen (Art. 333–336 SchKG). Das Nachlassgericht gewährt eine Stundung von höchstens **drei Monaten** (verlängerbar auf höchstens **sechs Monate**) und ernennt einen Sachwalter, der mit den Gläubigern über einen Bereinigungsvorschlag verhandelt (Art. 334 und 335 SchKG). Anders als beim gerichtlichen Nachlassvertrag besteht **kein Mehrheitszwang**: Jeder Gläubiger muss zustimmen. Während dieser Stundung bleibt die Betreibung für periodische familienrechtliche Unterhalts- und Unterstützungsbeiträge zulässig (Art. 334 Abs. 3 SchKG). Folgt dennoch ein ordentliches Nachlassverfahren, wird die bisherige Stundungsdauer angerechnet (Art. 336 SchKG).
 
 ## Rechtsmittelweg {#rechtsmittelweg}
 
@@ -258,6 +262,7 @@ Mit der Vorlage [25.019 — Bundesgesetz über Schuldbetreibung und Konkurs (San
 |---|---|---|
 | [BGE 141 III 188](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-188_2015.html#consideration_4.2) | Beschwerde gegen provisorische Nachlassstundung und Kostenvorschuss | Art. 293d SchKG schliesst kantonale und bundesgerichtliche Rechtsmittel gegen Bewilligung und Sachwalterernennung aus; Kostenvorschuss nach Art. 319 ff. ZPO anfechtbar |
 | [BGE 142 III 364](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-364_2016.html#consideration_2.3) | Verweigerung der provisorischen Stundung mit Konkurseröffnung | Keine vorsorgliche Massnahme nach Art. 98 BGG; volle bundesgerichtliche Rechtsprüfung nach Art. 95 BGG |
+| [BGE 135 III 321](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-135-III-321_2009.html#consideration_3.2) | Bestrittene Forderungen beim Quorum | Wahrscheinliche bestrittene Forderungen zählen mit, ob darüber ein Prozess hängig ist oder nicht (Art. 305 SchKG) |
 | [BGE 142 III 705](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-705_2016.html#consideration_4.2) | Vom Sachwalter gekürzte privilegierte AHV-Forderung | Rechtskräftiger Bestätigungsentscheid bindet auch privilegierte Gläubiger, wenn diese keine Beschwerde nach Art. 307 Abs. 1 SchKG erheben |
 | [BGE 143 III 173](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-173_2017.html#consideration_6.) | Ausweisungsklage gegen Mieterin in Nachlassstundung | Rückgabeanspruch nach Art. 267 Abs. 1 OR ist keine Nachlassforderung; keine Sistierung nach Art. 297 Abs. 5 SchKG; kein Fortführungsanspruch aus Art. 297a SchKG |
 | [BGE 144 III 247](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-247_2018.html#consideration_2.3.2) | Kompetenzen des Vollziehers beim ordentlichen Nachlassvertrag | Streit über Entstehungszeitpunkt oder Zustimmung des Sachwalters (Art. 310 Abs. 1 SchKG) entscheidet das Zivilgericht, nicht der Vollzieher oder die Aufsichtsbehörde |

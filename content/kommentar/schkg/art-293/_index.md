@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Pinpoint PS250219 zur Beschwerdefrist von E. 2.2 auf E. 2.2-2.3 ergänzt. Weitere inhaltliche Befunde gemeldet, noch nicht umgesetzt."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage. Wortlaut per scripts/wortlaut.py aus Fedlex (Stand 1.1.2026), weitere Normen aus dem Fedlex-HTML gelesen. Entscheide über entscheidsuche gesucht und im Volltext an den zitierten Stellen gelesen. Nicht ausgewertet: Lehre und Materialien (Hinweise darauf nur, soweit in den Entscheiden wiedergegeben). Rechtskraft und Weiterzug kantonaler Entscheide nicht systematisch geprüft. In BVGer- und BStGer-Praxis keine einschlägigen Entscheide gefunden (Suche nicht erschöpfend)."
 ---
 
@@ -163,7 +167,7 @@ Eine falsche Darstellung der Vermögenslage kann strafbar sein; das Obergericht 
 | Entscheid | Rechtsmittel | Grundlage |
 |---|---|---|
 | Bewilligung der provisorischen Stundung, Einsetzung des provisorischen Sachwalters | Keines | Art. 293d SchKG |
-| Abweisung oder Nichteintreten | Beschwerde nach ZPO, Frist zehn Tage | [PS250219](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS250219_2025-09-04.pdf) E. 2.2 (e contrario aus Art. 293d; Art. 251 lit. a, 321 Abs. 2 ZPO); ebenso [GR KSK 2021 13](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2021-13_2021-06-02.pdf) E. 1 |
+| Abweisung oder Nichteintreten | Beschwerde nach ZPO, Frist zehn Tage | [PS250219](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS250219_2025-09-04.pdf) E. 2.2-2.3 (e contrario aus Art. 293d; Art. 251 lit. a, 321 Abs. 2 ZPO); ebenso [GR KSK 2021 13](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2021-13_2021-06-02.pdf) E. 1 |
 | Abweisung mit Konkurseröffnung, vor Bundesgericht | Beschwerde in Zivilsachen mit allen Rügen nach Art. 95 BGG; keine vorsorgliche Massnahme | [BGE 142 III 364 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-364_2016.html#consideration_2.3) |
 | Verweigerung ohne Konkurseröffnung, vor Bundesgericht | Vorsorgliche Massnahme, nur Verfassungsrügen (Art. 98 BGG) | [5A_898/2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-898-2024_2025-05-19.html) E. 1.2 |
 | Aussetzung des Konkursentscheids wegen Stundung | Beschwerde zulässig (Art. 126 Abs. 2 ZPO) | [PS260141](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS260141_2026-06-03.pdf) |

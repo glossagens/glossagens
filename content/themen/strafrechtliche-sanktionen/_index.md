@@ -1,7 +1,7 @@
 ---
 title: "Das schweizerische Sanktionensystem"
 date: 2026-10-31
-lastmod: 2026-10-31
+lastmod: 2026-12-25
 description: "Systematischer Überblick über die strafrechtlichen Sanktionen in der Schweiz: Das dualistisch-vikariierende System von Strafen und Massnahmen, Geld- und Freiheitsstrafe, Busse, bedingter Vollzug, Strafzumessung sowie therapeutische Massnahmen, Verwahrung, Landesverweisung und Einziehung."
 tags: ["Strafrecht", "Sanktionen", "Geldstrafe", "Freiheitsstrafe", "Busse", "Massnahmen", "Verwahrung", "Strafzumessung", "Konkurrenz", "Landesverweisung"]
 typ: rechtsfolgen
@@ -30,6 +30,10 @@ normen:
   - { gesetz: stgb, art: art-106 }
 stichworte: ["Sanktionensystem", "Strafen und Massnahmen", "Geldstrafe", "Freiheitsstrafe", "Busse", "Gemeinnützige Arbeit", "Tagessatzsystem", "Bedingte Strafe", "Teilbedingte Strafe", "Strafaufschub", "Strafzumessung", "Konkurrenz", "Asperrationsprinzip", "Dualismus", "Vikariieren", "Therapeutische Massnahmen", "Stationäre Behandlung", "Ambulante Behandlung", "Verwahrung", "Landesverweisung", "Tätigkeitsverbot", "Einziehung", "Ersatzforderung"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Ausführungen zu Art. 41 StGB an die seit 1. Januar 2018 geltende Fassung angepasst; Pinpoint BGE 144 IV 313 zur Begründungspflicht von E. 1.1.2 auf E. 1.2 berichtigt; Wortlaut und Entscheidtext geprüft"
   - date: 2026-10-31
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -110,11 +114,11 @@ Die Freiheitsstrafe stellt den schwersten strafrechtlichen Eingriff dar und reic
 
 {{< wortlaut gesetz="stgb" art="art-040" >}}
 
-Besondere gesetzliche Hürden gelten für die **kurze unbedingte Freiheitsstrafe** von weniger als sechs Monaten:
+Besondere gesetzliche Voraussetzungen gelten für die **Freiheitsstrafe anstelle einer Geldstrafe**, was vor allem im Bereich kurzer Strafen bedeutsam ist:
 
 {{< wortlaut gesetz="stgb" art="art-041" >}}
 
-Eine Freiheitsstrafe unter sechs Monaten darf das Gericht gemäss [Art. 41 Abs. 1 StGB](/kommentar/stgb/art-041/) nur verhängen, wenn die Voraussetzungen für eine bedingte Strafe ([Art. 42 StGB](/kommentar/stgb/art-042/)) fehlen und zu erwarten ist, dass eine Geldstrafe nicht vollzogen werden kann. Erkennt das Gericht anstelle einer Geldstrafe auf eine Freiheitsstrafe, trifft es gemäss [Art. 41 Abs. 2 StGB](/kommentar/stgb/art-041/) eine qualifizierte Begründungspflicht ([BGE 144 IV 313](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-313_2018.html#consideration_1.1.2) E. 1.1.2).
+Das Gericht kann gemäss [Art. 41 Abs. 1 StGB](/kommentar/stgb/art-041/) statt auf eine Geldstrafe auf eine Freiheitsstrafe erkennen, wenn eine solche geboten erscheint, um den Täter von der Begehung weiterer Verbrechen oder Vergehen abzuhalten (lit. a), oder wenn eine Geldstrafe voraussichtlich nicht vollzogen werden kann (lit. b). Es hat die Wahl der Freiheitsstrafe nach [Art. 41 Abs. 2 StGB](/kommentar/stgb/art-041/) näher zu begründen ([BGE 144 IV 313](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-313_2018.html#consideration_1.2) E. 1.2).
 
 ### Gemeinnützige Arbeit als Vollzugsform {#gemeinnuetzige-arbeit}
 
@@ -267,7 +271,7 @@ Vermögensabschöpfende Massnahmen stellen sicher, dass sich strafbares Verhalte
 ### Für die Verteidigung {#hinweise-verteidigung}
 
 1. **Tagessatzhöhe bei Geldstrafen methodisch bestreiten**: Gerichte und Staatsanwaltschaften schätzen Tagessätze im Strafbefehlsverfahren häufig pauschal nach steuerlichen Richtwerten oder groben Durchschnittszahlen. Die Verteidigung hat zwingend auf die Abzüge nach [Art. 34 Abs. 2 StGB](/kommentar/stgb/art-034/) (Krankenkassen-Grundprämie, Steuern, reale Unterhaltsbeiträge und Notbedarf nach SchKG) hinzuwirken. Bei nachgewiesener Mittellosigkeit oder Sozialhilfebezug ist ein Tagessatz von 10 bis 30 Franken zu beantragen ([BGE 134 IV 60](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-60_2008.html#consideration_6.1) E. 6.1).
-2. **Vorrang der Geldstrafe vor kurzen Freiheitsstrafen einfordern**: Verhängt die Anklage oder Vorinstanz bei Strafen unter sechs Monaten Freiheitsstrafen, ist unter Hinweis auf [Art. 41 StGB](/kommentar/stgb/art-041/) und [BGE 134 IV 97](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-97_2008.html#consideration_4.2.2) E. 4.2.2 die gesetzliche Subsidiarität der Freiheitsstrafe zu rügen. Das Fehlen einer detaillierten Begründung der Vollzugsunfähigkeit verletzt die Bundesrechtspflicht nach [Art. 41 Abs. 2 StGB](/kommentar/stgb/art-041/).
+2. **Vorrang der Geldstrafe vor kurzen Freiheitsstrafen einfordern**: Wird statt einer in Betracht fallenden Geldstrafe eine Freiheitsstrafe beantragt oder ausgesprochen, ist zu prüfen, ob eine der Voraussetzungen von [Art. 41 Abs. 1 StGB](/kommentar/stgb/art-041/) erfüllt ist. Zum Vorrang der Geldstrafe bei gleichwertig geeigneten Sanktionen siehe [BGE 144 IV 313](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-313_2018.html#consideration_1.1.1) E. 1.1.1. Fehlt die nähere Begründung der Strafart, ist [Art. 41 Abs. 2 StGB](/kommentar/stgb/art-041/) verletzt.
 3. **Strafartenwahl und Konkurrenz trennen**: Bei Vorliegen mehrerer Delikte darf das Gericht nicht vorab eine Gesamtfreiheitsstrafe bilden, um die Höchstgrenze der Geldstrafe zu umgehen. Die Verteidigung muss für jedes Delikt die hypothetische Einzelstrafart verlangen ([BGE 144 IV 217](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-217_2018.html#consideration_2.2) E. 2.2).
 4. **Härtefallprüfung bei Landesverweisungen substanziieren**: Bei Katalogtaten nach [Art. 66a Abs. 1 StGB](/kommentar/stgb/art-066a/) muss die Verteidigung bereits im Untersuchungsverfahren die Voraussetzungen des Härtefalls (Aufenthaltsdauer, Geburt/Schulbesuch in der Schweiz, familiäre Bindungen, Reintegrationshindernisse im Herkunftsland) detailliert belegen ([BGE 146 IV 105](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-146-IV-105_2020.html#consideration_3.4.2) E. 3.4.2).
 
@@ -284,9 +288,9 @@ Vermögensabschöpfende Massnahmen stellen sicher, dass sich strafbares Verhalte
 | Entscheid | Gegenstand | Bedeutung |
 |---|---|---|
 | [BGE 134 IV 60](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-60_2008.html#consideration_4.) | Grundlagen und Bemessung der Geldstrafe (Art. 34 StGB) | Definition des zweistufigen Tagessatzsystems; Bemessung der Tagessatzhöhe nach dem Nettoeinkommensprinzip und Berücksichtigung des Existenzminimums. |
-| [BGE 134 IV 97](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-97_2008.html#consideration_4.2.2) | Wahl der Sanktionsart; Vorrang der Geldstrafe (Art. 41 StGB) | Grundsatzurteil zur Subsidiarität der Freiheitsstrafe im Bereich unter sechs Monaten; Geldstrafe als gesetzliche Regelsanktion. |
+| [BGE 134 IV 97](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-97_2008.html#consideration_4.2.2) | Wahl der Sanktionsart; Vorrang der Geldstrafe (Art. 41 StGB) | Grundsatzurteil zum Vorrang der Geldstrafe, ergangen zum Recht vor der Revision vom 1. Januar 2018. |
 | [BGE 144 IV 217](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-217_2018.html#consideration_2.2) | Konkurrenz und Gesamtstrafenbildung (Art. 49 Abs. 1 StGB) | Ausschluss der Gesamtstrafenbildung bei ungleichartigen Strafarten (konkrete Methode); Geld- und Freiheitsstrafe sind nicht gleichartig. |
-| [BGE 144 IV 313](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-313_2018.html#consideration_1.1.1) | Strafartenwahl und Begründungspflicht (Art. 41 Abs. 2 StGB) | Bindung an das Höchstmass jeder Strafart; Pflicht zur näheren Begründung, wenn anstelle einer Geldstrafe auf Freiheitsstrafe erkannt wird. |
+| [BGE 144 IV 313](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-313_2018.html#consideration_1.2) | Strafartenwahl und Begründungspflicht (Art. 41 Abs. 2 StGB) | Bindung an das Höchstmass jeder Strafart; Pflicht zur näheren Begründung, wenn anstelle einer Geldstrafe auf Freiheitsstrafe erkannt wird. |
 | [BGE 134 IV 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-1_2008.html#consideration_4.2.2) | Bedingte und teilbedingte Strafe (Art. 42, 43 StGB) | Grundsatzurteil: Strafaufschub ist bei Freiheitsstrafen bis zu zwei Jahren die Regel; Grundsätze der Legalprognose und Verbindungsstrafen. |
 | [BGE 144 IV 277](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-277_2018.html#consideration_3.1.1) | Teilbedingter Strafvollzug bei Vorstrafen (Art. 43 StGB) | Teilbedingte Strafe als Mittellösung zwischen Vollaufschub und Vollzug; Einbeziehung der Warnwirkung des Teilvollzugs in die Legalprognose. |
 | [BGE 136 IV 55](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-55_2010.html#consideration_5.5) | Strafzumessung und Begründungspflicht (Art. 47 StGB) | Zweistufige Ermittlung der Strafe (Tat- und Täterkomponenten); Gesamteinschätzung des Tatverschuldens als Begründungspflicht. |

@@ -1,7 +1,7 @@
 ---
 title: "Rechtsformwahl: Einzelfirma oder GmbH im Kleingewerbe"
 date: 2026-11-01
-lastmod: 2026-11-01
+lastmod: 2026-12-25
 description: "Rechtlicher und praktischer Vergleich zwischen Einzelfirma und GmbH für kleine Gewerbebetriebe und freiberufliche Praxen: Gründung, Haftung, SchKG-Betreibung, Steuern, Sozialversicherungen und KVG-Zulassung."
 tags: ["Gesellschaftsrecht", "Rechtsformen", "Einzelfirma", "Einzelunternehmen", "GmbH", "Haftung", "Sozialversicherungen", "Steuern", "Physiotherapie", "KVG"]
 typ: grundlage
@@ -18,6 +18,10 @@ normen:
   - { gesetz: kvg, art: art-035 }
 stichworte: ["Rechtsformwahl", "Einzelfirma", "Einzelunternehmen", "GmbH", "Kleingewerbe", "Praxisgründung", "Physiotherapie", "Haftung", "Trennungsprinzip", "Durchgriff", "Sozialversicherungen", "Scheinselbständigkeit", "wirtschaftliche Doppelbesteuerung", "Konkursbetreibung"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Beleg zur Konkursbetreibung für sämtliche Schulden ersetzt: BGE 120 III 4 E. 5 statt BGE 80 III 97 (betrifft die Massgeblichkeit des Registerstands); E. 5 am Entscheidtext geprüft"
   - date: 2026-11-01
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -83,7 +87,7 @@ Wird die Einzelfirma im Handelsregister eingetragen, greift zudem das scharfe Vo
 
 {{< wortlaut gesetz="schkg" art="art-039" >}}
 
-Gemäss Art. 39 Abs. 1 Ziff. 1 SchKG unterliegt der Inhaber einer im Handelsregister eingetragenen Einzelfirma zwingend der **Konkursbetreibung** – und zwar für alle Schulden, gleichgültig ob sie geschäftlicher oder rein privater Natur sind ([BGE 80 III 97](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-80-III-97_1954-11-05.html)). 
+Gemäss Art. 39 Abs. 1 Ziff. 1 SchKG unterliegt der Inhaber einer im Handelsregister eingetragenen Einzelfirma zwingend der **Konkursbetreibung** – und zwar für alle Schulden, gleichgültig ob sie geschäftlicher oder rein privater Natur sind ([BGE 120 III 4 E. 5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-120-III-4_1994-01-21.html#consideration_5.)). 
 
 Wird der Betrieb aufgegeben und die Einzelfirma im Handelsregister gelöscht, schützt dies die Gründerin nicht sofort: Nach Art. 40 Abs. 1 SchKG bleibt die Konkursfähigkeit noch während eines halben Jahres nach der Veröffentlichung im Schweizerischen Handelsamtsblatt (SHAB) bestehen. Das Bundesgericht hielt in [BGE 122 III 204](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-122-III-204_1996-06-18.html#consideration_2.) E. 2. unmissverständlich fest:
 

@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Urteilsdatum von OGer ZH PS260005 nach dem Urteilskopf berichtigt (02.03.2026 statt 25.02.2026)."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage. Entscheide über entscheidsuche gesucht und im Volltext an den zitierten Stellen gelesen; Auswahl nicht abschliessend. Rechtskraft und Weiterzug kantonaler Entscheide nicht systematisch geprüft."
 ---
 
@@ -39,7 +43,7 @@ Zurück zum [Kommentar zu Art. 293 SchKG](../). Die Auswahl ist nicht abschliess
 | [OGer ZH PS240220](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS240220_2024-11-26.pdf) | 26.11.2024 | Missbrauch; anwaltlich vertretene Schuldnerin ohne Anspruch auf Nachfrist |
 | [OGer ZH PS250219](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS250219_2025-09-04.pdf) | 04.09.2025 | Anfechtung von Abweisung und Nichteintreten; Darlegung auch für Unvertretene |
 | [OGer ZH PS220174](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS220174_2022-11-07.pdf) | 07.11.2022 | Stundung ist kein Überbrückungsinstrument |
-| [OGer ZH PS260005](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS260005_2026-02-25.pdf) | 25.02.2026 | Zugang zum Nachlassverfahren; definitive Stundung verlangt positive Aussicht |
+| [OGer ZH PS260005](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS260005_2026-02-25.pdf) | 02.03.2026 | Zugang zum Nachlassverfahren; definitive Stundung verlangt positive Aussicht |
 | [OGer ZH PS250206](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS250206_2025-08-29.pdf) | 29.08.2025 | Eingeschränkte Untersuchungsmaxime; Verweigerung der definitiven Stundung und Konkurs |
 | [KGer GR KSK 2021 13](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2021-13_2021-06-02.pdf) | 02.06.2021 | Offensichtliche Aussichtslosigkeit; vorweggenommene Beweiswürdigung |
 | [OGer ZG BZ 2023 62](https://entscheidsuche.ch/docs/ZG_Obergericht/ZG_OG_003_BZ-2023-62_2023-08-22.pdf) | 22.08.2023 | Missbrauchskontrolle; bei Zweifel Stundung bewilligen |

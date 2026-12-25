@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Anker zu BGE 152 III 92 E. 4 berichtigt. Inhaltliche Befunde sind nicht angewendet."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage zum Kommentar. Entscheide im Volltext von entscheidsuche.ch bezogen; Kernaussagen an den angegebenen Stellen gelesen. Die Rechtskraft der kantonalen Urteile wurde nicht geprüft."
 ---
 
@@ -74,7 +78,7 @@ revisions:
 | [BGE 117 III 17](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-117-III-17_1991-09-03.html#consideration_2.) E. 1-2 | 3. September 1991 | Aberkennungsklage vor dem Rechtsöffnungsentscheid; Rechtzeitigkeit prüft das Gericht. |
 | [BGE 136 III 152](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-136-III-152_2010.html#consideration_4.1) E. 4 | 2010 | Stillstand bei aufschiebender Wirkung der Beschwerde gegen die Konkursandrohung. |
 | [BGE 149 III 410](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-410_2023.html#consideration_6.3) E. 5-6 | 3. August 2023 | Rechtsöffnung: Stillstand bis Zustellung; ungenutzte Rechtsmittel- und Aberkennungsfrist verlängern nicht. |
-| [BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.5) E. 4 | 25. November 2025 | Bei Rechtsvorschlag mangels neuen Vermögens Stillstand ab dessen Erhebung. |
+| [BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.) E. 4 | 25. November 2025 | Bei Rechtsvorschlag mangels neuen Vermögens Stillstand ab dessen Erhebung. |
 | [7B.89/2002](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-89-2002_2002-07-26.html) E. 3 | 26. Juli 2002 | Stillstand während des Aberkennungsprozesses auch für die provisorische Pfändung. |
 | [9C_414/2015](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-414-2015_2015-10-16.html) E. 4.2 | 16. Oktober 2015 | Sozialversicherung: Stillstand bis zur Zustellung des letztinstanzlichen Urteils. |
 | [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3 | 29. November 2023 | Stillstand bei Rechtsöffnung, Aberkennungs- und Art.-85a-Klage; Fristberechnung. |
