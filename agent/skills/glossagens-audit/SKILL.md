@@ -164,6 +164,71 @@ verschwindet die richtige Aussage mit dem falschen Beleg. Er wird markiert und v
 - `/audit {gesetz}` — alle Bundles eines Gesetzes
 - `/audit` ohne Argument → nachfragen
 
+## Belegprotokoll und Freigabe vor dem Push (`belege.py`)
+
+**Pflicht für jeden neuen oder inhaltlich überarbeiteten Kommentar, vor dem Push.** Das ist
+nicht das `/audit` (das bleibt auf ausdrücklichen Wunsch), sondern der Teil, der verhindert,
+dass Fehler erst nach der Veröffentlichung gefunden werden. Er braucht kein opencaselaw.
+
+Anlass: Das Audit von zehn neuen Kommentaren am 25.12.2026 ergab Belegquoten über 90 % und
+trotzdem in jedem Kommentar Sachfehler — Vorinstanz- und Parteivorbringen als Gerichtsaussage,
+verkehrte Verfahrensausgänge, früheres Recht, überholter Verfahrensstand. Viele lagen in
+Sätzen und Tabellen, die `audit.py` nicht als Paar erfasst.
+
+### 1. Beim Lesen protokollieren (Autor)
+
+```bash
+python3 agent/skills/glossagens-audit/belege.py holen URL …   # nennt die Volltextdatei
+```
+
+Aus dieser Datei lesen und **sofort** je Aussage-Beleg-Paar eine Zeile nach
+`audit-jobs/{gesetz}-{nr}/belege.jsonl` schreiben — nicht nachträglich aus dem Gedächtnis:
+
+```json
+{"url":"…","aussage":"wörtlicher Ausschnitt aus dem Artikel","erwaegung":"4.2","traeger":"wörtlicher Satz aus dem Entscheid","sprecher":"gericht","ausgang":"wörtlich aus Dispositiv oder Schlusserwägung","rechtskraft":"rechtskraeftig"}
+```
+
+| Feld | Inhalt |
+|---|---|
+| `sprecher` | `gericht` (eigene Erwägung) · `regeste` · `vorinstanz` · `partei` · `lehre`. Alles ausser `gericht`/`regeste` muss der Artikel als solches ausweisen |
+| `ausgang` | Pflicht einmal je Entscheid; ohne ihn keine Ausgangsangabe im Artikel |
+| `rechtskraft` | bei kantonalen und erstinstanzlichen Entscheiden `rechtskraeftig`, `offen` oder `unbekannt`; bei `offen` nach der nächsten Instanz suchen |
+| `erwaegung` | wie im Anker, sonst `null` |
+
+### 2. Mechanisch prüfen (Autor)
+
+```bash
+python3 agent/skills/glossagens-audit/belege.py pruefen content/kommentar/{gesetz}/art-{nr}
+```
+
+Fehler: verlinkter Entscheid ohne Protokoll, Trägersatz oder Zitat nicht wörtlich vorhanden,
+falsche Erwägung, fehlender Anker, Aussage nicht (mehr) im Artikel. Warnungen: fremder
+Sprecher, fehlender Ausgang, offene Rechtskraft, Entscheid älter als die letzte Änderung der
+**kommentierten** Norm (andere zitierte Normen erkennt das Skript nicht).
+
+### 3. Unabhängig widerlegen (Prüfer mit eigenem Kontext)
+
+```bash
+python3 agent/skills/glossagens-audit/belege.py auftrag content/kommentar/{gesetz}/art-{nr}
+```
+
+Ein Subagent oder eine neue Sitzung, **nie der Autor**, arbeitet `pruefauftrag.md` ab (je
+Eintrag Träger mit Umfeld, Kopf und Schluss des Entscheids), liest danach den ganzen Artikel
+und schreibt `pruefung.jsonl`. Der Prüfer ändert den Artikel nicht.
+
+### 4. Korrigieren und freigeben
+
+Der Autor korrigiert Artikel und Protokoll. Geänderte Einträge verlieren ihr Urteil und gehen
+erneut an den Prüfer.
+
+```bash
+python3 agent/skills/glossagens-audit/belege.py freigabe content/kommentar/{gesetz}/art-{nr}
+```
+
+**Kein Push ohne «FREIGABE erteilt».** Die `note` des Revisionseintrags nennt Zahl der
+Einträge und offene Warnungen. Das Protokoll belegt nicht, dass Lehre und Materialien
+ausgewertet wurden.
+
 ## Schritt 1 — Mechanische Stufen 0–6
 
 ```bash

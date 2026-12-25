@@ -305,6 +305,7 @@ Jeder Hinweis bleibt belegt und verdichtet nur, was die Kommentierung bereits en
 
 Praxiskommentare enthalten niemals erfundene Urteilssachverhalte oder spekulative Sachverhaltsdetails.
 - **Volltextrecherche**: Jeder geschilderte Sachverhalt stammt aus einem Urteil, das über `entscheidsuche.ch` oder `mcp.opencaselaw.ch` im Volltext gesichtet wurde.
+- **Belegprotokoll**: Beim Lesen je Aussage Trägersatz, Sprecher, Ausgang und Rechtskraft festhalten; vor dem Push unabhängige Prüfung und `belege.py freigabe` (Skill `glossagens-audit`).
 - **Wörtliche Zitate**: Die entscheidende Begründung des Gerichts wird als Blockzitat (`> «...»`) verbatim übernommen.
 - **Exakte Verlinkung**: Verlinkung auf `entscheidsuche.ch` (bzw. opencaselaw-Fallback), bei BGE-Entscheiden wenn möglich mit Erwägungsanker (`#consideration_X.Y`).
 
@@ -378,4 +379,5 @@ Vor dem Commit ist der geschriebene Text gegen folgende Punkte zu prüfen:
 - [ ] **Praxishinweise am Schluss**: Gibt es den zwingenden Schlussabschnitt «Praxishinweise», nach Adressatenrollen gegliedert und nummeriert — und ist jeder Hinweis belegt sowie in der Kommentierung bereits entwickelt (Abschnitt 4.3 und 6.6)?
 - [ ] **Zuspitzung nur dort**: Findet sich direkte Ansprache, Befehlsform und taktische Zuspitzung ausschliesslich in den Praxishinweisen und nirgends in der Kommentierung?
 - [ ] **Volltext-Verifikation**: Ist jeder Sachverhalt und jedes wörtliche Zitat gegen das Originalurteil auf `entscheidsuche.ch` abgeglichen (keine Halluzinationen)?
+- [ ] **Freigabe vor dem Push**: Liefert `belege.py freigabe` «FREIGABE erteilt»?
 - [ ] **Schweizer Rechtschreibung**: Durchgehend kein Eszett («ss»), korrekte Schweizer Rechtsterminologie.

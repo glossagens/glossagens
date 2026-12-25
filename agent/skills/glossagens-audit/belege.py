@@ -1,0 +1,329 @@
+#!/usr/bin/env python3
+"""Belegprotokoll und Prüfung vor dem Push (nur Standardbibliothek, ohne opencaselaw).
+
+Wer einen Kommentar schreibt, hält beim Lesen jedes Entscheids fest, worauf sich
+jede Aussage stützt. Daraus entstehen mechanische Prüfungen und der Auftrag für
+einen unabhängigen Prüfer.
+
+    belege.py holen URL [URL …]      Volltext laden; der Schreibende liest diese Datei
+    belege.py pruefen BUNDLE         Protokoll gegen Artikel und Volltexte prüfen
+    belege.py auftrag BUNDLE         pruefauftrag.md für den unabhängigen Prüfer
+    belege.py freigabe BUNDLE        Exit 0 nur, wenn alles geprüft und nichts offen ist
+
+BUNDLE = content/kommentar/{gesetz}/art-{nr}. Arbeitsdateien liegen unter
+audit-jobs/{gesetz}-{art}/ (nicht versioniert): belege.jsonl, pruefauftrag.md,
+pruefung.jsonl. Format: SKILL.md, Abschnitt «Belegprotokoll».
+"""
+import hashlib
+import html
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import unicodedata
+import urllib.request
+
+REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
+CACHE = os.path.expanduser("~/.cache/glossagens-belege")
+SPRECHER = ("gericht", "regeste", "vorinstanz", "partei", "lehre")
+DATEIEN = ("_index.md", "rechtsprechung.md")
+LINK = re.compile(
+    r"https://(?:www\.)?(?:entscheidsuche\.ch/(?:docs|view)/|mcp\.opencaselaw\.ch/entscheid/)[^)\s\"<>]+")
+AUSGANG_WORTE = re.compile(
+    r"abgewiesen|gutgeheissen|aufgehoben|nicht eingetreten|zurückgewiesen|freigesprochen|schuldig|"
+    r"rejeté|admis|irrecevable|annulé|respinto|accolto|inammissibile", re.I)
+
+
+def flat(s):
+    s = unicodedata.normalize("NFKC", s or "")
+    for a, b in (("«", '"'), ("»", '"'), ("„", '"'), ("“", '"'), ("”", '"'),
+                 ("’", "'"), ("‘", "'"), ("–", "-"), ("—", "-"), ("\u00ad", "")):
+        s = s.replace(a, b)
+    return re.sub(r"\s+", "", s).casefold()
+
+
+def ohne_markup(md):
+    md = re.sub(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\([^)]*\)", r"\1", md)
+    return re.sub(r"[*_`]|<[^>]+>", "", md)
+
+
+def klartext(roh):
+    t = re.sub(r"(?s)<(script|style).*?</\1>", " ", roh)
+    t = re.sub(r"(?i)</(p|div|h\d|li|tr)>|<br\s*/?>", "\n", t)
+    t = html.unescape(re.sub(r"<[^>]+>", "", t))
+    # Seitenmarken der amtlichen Sammlung stehen mitten im Satz.
+    return re.sub(r"(BGE|ATF|DTF) \d+ [IVX]+[ab]? \d+ (S\.|p\.) \d+", " ", t)
+
+
+def basis(url):
+    return url.split("#")[0].rstrip(".,;")
+
+
+def holen(url):
+    """Liefert (Klartext, HTML oder None) des Entscheids, mit Cache."""
+    url = basis(url)
+    os.makedirs(CACHE, exist_ok=True)
+    ziel = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest()[:16])
+    if not os.path.exists(ziel + ".txt"):
+        req = urllib.request.Request(url, headers={"User-Agent": "glossagens-belege/1.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            daten = r.read()
+        if daten[:5] == b"%PDF-":
+            if not shutil.which("pdftotext"):
+                raise RuntimeError("PDF, aber pdftotext fehlt")
+            with open(ziel + ".pdf", "wb") as f:
+                f.write(daten)
+            subprocess.run(["pdftotext", "-layout", ziel + ".pdf", ziel + ".tmp"], check=True)
+            with open(ziel + ".tmp", encoding="utf-8", errors="replace") as f:
+                text = f.read()
+            text = re.sub(r"(\w)-\n\s*(\w)", r"\1\2", text)
+        else:
+            roh = daten.decode("utf-8", errors="replace")
+            with open(ziel + ".html", "w", encoding="utf-8") as f:
+                f.write(roh)
+            text = klartext(roh)
+        with open(ziel + ".txt", "w", encoding="utf-8") as f:
+            f.write(text)
+    with open(ziel + ".txt", encoding="utf-8") as f:
+        text = f.read()
+    roh = None
+    if os.path.exists(ziel + ".html"):
+        with open(ziel + ".html", encoding="utf-8") as f:
+            roh = f.read()
+    return text, roh, ziel + ".txt"
+
+
+def erwaegung_text(roh, nr):
+    """Text der Erwägung samt Untererwägungen; None, wenn es den Anker nicht gibt."""
+    marken = [(m.start(), m[1].rstrip(".")) for m in re.finditer(r'id="consideration_([^"]+)"', roh)]
+    for i, (pos, name) in enumerate(marken):
+        if name == nr:
+            ende = next((p for p, n in marken[i + 1:] if not n.startswith(nr + ".")), len(roh))
+            return klartext(roh[roh.rfind("<", 0, pos):ende])
+    return None
+
+
+def arbeitsordner(bundle):
+    gesetz, art = os.path.normpath(bundle).split(os.sep)[-2:]
+    d = os.path.join(REPO, "audit-jobs", f"{gesetz}-{art.replace('art-', '').lstrip('0')}")
+    os.makedirs(d, exist_ok=True)
+    return d, gesetz, art
+
+
+def jsonl(pfad):
+    if not os.path.exists(pfad):
+        return []
+    with open(pfad, encoding="utf-8") as f:
+        return [json.loads(z) for z in f if z.strip()]
+
+
+def schluessel(e):
+    """Ändert sich Aussage, Träger oder Sprecher, verfällt das Prüfurteil."""
+    roh = "\x1f".join([basis(e.get("url", "")), flat(e.get("aussage")), flat(e.get("traeger")),
+                       e.get("sprecher", ""), flat(e.get("ausgang"))])
+    return hashlib.sha1(roh.encode()).hexdigest()[:12]
+
+
+def artikel(bundle):
+    out = {}
+    for name in DATEIEN:
+        p = os.path.join(bundle, name)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                t = f.read()
+            out[name] = t[t.find("\n---", 3) + 4:] if t.startswith("---") else t
+    return out
+
+
+def letzte_revision_norm(gesetz, art):
+    p = os.path.join(REPO, "data", "wortlaut", gesetz, art + ".json")
+    if not os.path.exists(p):
+        return None
+    with open(p, encoding="utf-8") as f:
+        h = re.sub(r"<[^>]+>", " ", json.load(f).get("html", ""))
+    jahre = [int(j) for j in re.findall(r"in Kraft seit\s+\d+\.\s*\w+\.?\s+(\d{4})", h)]
+    return max(jahre) if jahre else None
+
+
+def urteilsjahr(url):
+    m = re.search(r"_(\d{4})(?:-\d\d-\d\d)?\.(?:html|pdf)$", basis(url))
+    return int(m[1]) if m else None
+
+
+def pruefen(bundle):
+    ordner, gesetz, art = arbeitsordner(bundle)
+    texte = artikel(bundle)
+    eintraege = jsonl(os.path.join(ordner, "belege.jsonl"))
+    fehler, warnungen = [], []
+    gesamt = flat(ohne_markup("\n".join(texte.values())))
+    links = {basis(m) for t in texte.values() for m in LINK.findall(t)}
+    belegt = {basis(e.get("url", "")) for e in eintraege}
+    for u in sorted(links - belegt):
+        fehler.append(f"ohne Protokolleintrag: {u}")
+
+    geladen = {}
+    for u in sorted(links | belegt):
+        try:
+            geladen[u] = holen(u)
+        except Exception as ex:  # Netz, PDF: nie als geprüft zählen
+            fehler.append(f"nicht ladbar: {u} ({ex})")
+
+    for name, t in texte.items():
+        for m in LINK.finditer(t):
+            u, _, anker = m[0].rstrip(".,;").partition("#") if "#" in m[0] else (basis(m[0]), "", "")
+            anker = m[0].split("#", 1)[1] if "#" in m[0] else ""
+            roh = geladen.get(basis(m[0]), (None, None, None))[1]
+            if anker and roh and f'id="{anker}"' not in roh:
+                fehler.append(f"{name}: Anker fehlt im Entscheid: {m[0]}")
+
+    ausgang_je_url = {}
+    for i, e in enumerate(eintraege, 1):
+        wo = f"Eintrag {i}"
+        u = basis(e.get("url", ""))
+        for feld in ("url", "aussage", "traeger", "sprecher"):
+            if not e.get(feld):
+                fehler.append(f"{wo}: Feld `{feld}` fehlt")
+        if e.get("sprecher") and e["sprecher"] not in SPRECHER:
+            fehler.append(f"{wo}: sprecher muss eines von {', '.join(SPRECHER)} sein")
+        if e.get("aussage") and flat(ohne_markup(e["aussage"])) not in gesamt:
+            fehler.append(f"{wo}: Aussage steht (so) nicht mehr im Artikel: «{e['aussage'][:80]}»")
+        if u not in geladen:
+            continue
+        text, roh, _ = geladen[u]
+        for feld in ("traeger", "ausgang"):
+            if e.get(feld) and flat(e[feld]) not in flat(text):
+                fehler.append(f"{wo}: `{feld}` steht nicht wörtlich im Entscheid: «{e[feld][:80]}»")
+        if e.get("ausgang"):
+            if not AUSGANG_WORTE.search(e["ausgang"]):
+                warnungen.append(f"{wo}: `ausgang` nennt kein Ergebnis: «{e['ausgang'][:80]}»")
+            ausgang_je_url[u] = e["ausgang"]
+        nr = str(e.get("erwaegung") or "").rstrip(".")
+        if nr and roh and "consideration_" in roh:
+            block = erwaegung_text(roh, nr)
+            if block is None:
+                fehler.append(f"{wo}: E. {nr} gibt es im Entscheid nicht")
+            elif e.get("traeger") and flat(e["traeger"]) not in flat(block):
+                fehler.append(f"{wo}: Trägersatz steht nicht in E. {nr}")
+        if e.get("sprecher") in ("vorinstanz", "partei", "lehre"):
+            warnungen.append(f"{wo}: Träger spricht als {e['sprecher']}; der Artikel muss das so ausweisen")
+        if re.search(r"/docs/(?!CH_)", u) and e.get("rechtskraft") != "rechtskraeftig":
+            warnungen.append(f"{wo}: Rechtskraft nicht festgestellt ({u.rsplit('/', 1)[1]})")
+
+    for u in sorted(belegt - set(ausgang_je_url)):
+        warnungen.append(f"kein Verfahrensausgang protokolliert: {u.rsplit('/', 1)[-1]}")
+
+    rev = letzte_revision_norm(gesetz, art)
+    if rev:
+        alt = [f"{u.rsplit('/', 1)[1]} ({urteilsjahr(u)})" for u in sorted(links)
+               if (urteilsjahr(u) or rev) < rev]
+        if alt:
+            warnungen.append(f"{len(alt)} Entscheide sind älter als die letzte Änderung der Norm ({rev}); "
+                             f"prüfen, ob die Aussage noch gilt: {', '.join(alt)}")
+
+    # Wörtliche Zitate im Artikel gegen die geladenen Entscheide und den Wortlaut.
+    quellen = flat(" ".join(g[0] for g in geladen.values()))
+    wl = os.path.join(REPO, "data", "wortlaut", gesetz, art + ".json")
+    if os.path.exists(wl):
+        with open(wl, encoding="utf-8") as f:
+            quellen += flat(re.sub(r"<[^>]+>", " ", json.load(f).get("html", "")))
+    for name, t in texte.items():
+        for z in re.findall(r"«([^«»]{30,})»", ohne_markup(t)):
+            teile = [p for p in re.split(r"\[[^\]]*\]|…|\.\.\.", z) if len(flat(p)) > 8]
+            if any(flat(p).rstrip(".,;:") not in quellen for p in teile):
+                fehler.append(f"{name}: Zitat in keiner Quelle gefunden: «{z[:80]}»")
+
+    print(f"Entscheide verlinkt: {len(links)} · protokolliert: {len(links & belegt)} · "
+          f"Einträge: {len(eintraege)}")
+    for f_ in fehler:
+        print("FEHLER   " + f_)
+    for w in warnungen:
+        print("WARNUNG  " + w)
+    print(f"{len(fehler)} Fehler, {len(warnungen)} Warnungen")
+    return fehler, warnungen, eintraege, geladen, ordner
+
+
+def auftrag(bundle):
+    fehler, warnungen, eintraege, geladen, ordner = pruefen(bundle)
+    z = [f"# Prüfauftrag {os.path.normpath(bundle)}", "",
+         "Du hast den Artikel NICHT geschrieben. Versuche jede Aussage zu **widerlegen**.",
+         "Prüfe je Eintrag: Trägt der Träger die Aussage in ihrer ganzen Reichweite (Qualifikatoren)?",
+         "Stimmt der angegebene Sprecher, oder referiert das Gericht Vorinstanz/Partei? Stimmt der Ausgang",
+         "mit dem Schluss des Entscheids? Gilt das Recht noch, auch bei anderen Normen als der kommentierten? Reicht der Ausschnitt nicht, lies die Volltextdatei.",
+         "Lies danach beide Dateien des Artikels ganz und prüfe auch Sätze, Tabellenzeilen und Leitsätze",
+         "OHNE eigenen Protokolleintrag (Verallgemeinerungen, Zusammenfassungen, Gesetzeswiedergaben).",
+         "", "Urteile nach `pruefung.jsonl` im selben Ordner, eine Zeile je Eintrag:",
+         '`{"id":"…","urteil":"haelt|haelt_nicht|unklar","grund":"…","vorschlag":"alt → neu"}`',
+         'Befunde ausserhalb des Protokolls: `{"id":"frei-1","urteil":"haelt_nicht",…}`.', ""]
+    if fehler or warnungen:
+        z += ["## Mechanische Befunde", ""] + [f"- FEHLER {f}" for f in fehler] + \
+             [f"- WARNUNG {w}" for w in warnungen] + [""]
+    gezeigt = set()
+    for i, e in enumerate(eintraege, 1):
+        u = basis(e.get("url", ""))
+        z += [f"## Eintrag {i} · id `{schluessel(e)}`", f"- Aussage: {e.get('aussage')}",
+              f"- Entscheid: {u} E. {e.get('erwaegung') or '—'}",
+              f"- Sprecher laut Autor: **{e.get('sprecher')}** · Ausgang: {e.get('ausgang') or '—'}"
+              f" · Rechtskraft: {e.get('rechtskraft') or 'unbekannt'}",
+              f"- Träger: «{e.get('traeger')}»"]
+        if u in geladen:
+            text, _, datei = geladen[u]
+            glatt = re.sub(r"\s+", " ", text)
+            kern = re.sub(r"\s+", " ", e.get("traeger") or "")[:40]
+            p = glatt.find(kern)
+            z.append(f"- Volltext: {datei}")
+            if p >= 0:
+                z += ["", "Umfeld:", "> " + glatt[max(0, p - 900):p + 900]]
+            if u not in gezeigt:
+                gezeigt.add(u)
+                z += ["", "Kopf:", "> " + glatt[:500], "", "Schluss:", "> " + glatt[-900:]]
+        z.append("")
+    ziel = os.path.join(ordner, "pruefauftrag.md")
+    with open(ziel, "w", encoding="utf-8") as f:
+        f.write("\n".join(z))
+    print("→", ziel)
+
+
+def freigabe(bundle):
+    fehler, _, eintraege, _, ordner = pruefen(bundle)
+    urteile = {v.get("id"): v for v in jsonl(os.path.join(ordner, "pruefung.jsonl"))}
+    offen = [i for i, e in enumerate(eintraege, 1) if schluessel(e) not in urteile]
+    ids = {schluessel(e) for e in eintraege}
+    # Befunde ausserhalb des Protokolls bleiben offen, bis der Prüfer sie auf «haelt» setzt.
+    nein = [v for k, v in urteile.items()
+            if v.get("urteil") != "haelt" and (k in ids or str(k).startswith("frei"))]
+    if not eintraege:
+        fehler.append("leeres Protokoll")
+    if offen:
+        print(f"OFFEN    ohne Prüfurteil: Einträge {', '.join(map(str, offen))}")
+    for v in nein:
+        print(f"OFFEN    {v.get('id')}: {v.get('urteil')} — {v.get('grund', '')[:160]}")
+    ok = not (fehler or offen or nein)
+    print("FREIGABE erteilt" if ok else "FREIGABE verweigert")
+    return 0 if ok else 1
+
+
+def main(argv):
+    if len(argv) >= 2 and argv[0] == "holen":
+        for u in argv[1:]:
+            text, roh, datei = holen(u)
+            anker = re.findall(r'id="consideration_([^"]+)"', roh or "")
+            print(f"{datei}  ({len(text)} Zeichen; Erwägungen: {', '.join(anker) or '—'})")
+        return 0
+    if len(argv) == 2 and argv[0] in ("pruefen", "auftrag", "freigabe"):
+        if not os.path.isfile(os.path.join(argv[1], "_index.md")):
+            print("Kein Artikel-Bundle:", argv[1])
+            return 2
+        if argv[0] == "freigabe":
+            return freigabe(argv[1])
+        if argv[0] == "auftrag":
+            auftrag(argv[1])
+            return 0
+        return 1 if pruefen(argv[1])[0] else 0
+    print(__doc__)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

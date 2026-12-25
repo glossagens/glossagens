@@ -84,6 +84,7 @@ SEARCH_TOOLS = {
 # Teil des Cache-Keys: bei Änderungen am Antwort-Parsing hochzählen, sonst
 # liefert der Cache Ergebnisse der alten Auswertung zurück.
 PARSER_VERSION = 10
+MIN_PRUEFTEXT = 300  # Zeichen; darunter gilt ein Paar als nicht verifizierbar
 CACHE_PATH = os.path.expanduser("~/.cache/glossagens-audit/mcp-cache.json")
 MIN_QUOTE_LEN = 30
 # Stufe 5 ist ~98% der Laufzeit: check_claim_support ist serverseitig ein
@@ -503,14 +504,15 @@ def pruef_text(mcp, unit, pinpoint, decision_id, pinpoints):
     sonst Volltextkopf. Alle drei sind Lookups ohne LLM-Anteil."""
     if pinpoint:
         t = (pinpoints.get("{} E. {}".format(unit["reference"], pinpoint)) or {}).get("text")
-        if t:
+        # Blosse Rubrik- oder Titelzeilen tragen kein Urteil: weiter zum Volltext.
+        if t and len(t.strip()) >= MIN_PRUEFTEXT:
             return t, "Erwägung {}".format(pinpoint)
     r = mcp.call("get_regeste", {"decision_id": decision_id})
-    if r.get("regeste"):
+    if len((r.get("regeste") or "").strip()) >= MIN_PRUEFTEXT:
         return r["regeste"], "Regeste"
     d = mcp.call("get_decision", {"decision_id": decision_id})
     ft = d.get("full_text") or d.get("text") or ""
-    if len(ft.strip()) >= 30:
+    if len(ft.strip()) >= MIN_PRUEFTEXT:
         return ft[:VOLLTEXT_BUDGET], "Volltext (erste {} Zeichen)".format(VOLLTEXT_BUDGET)
     return None, None
 

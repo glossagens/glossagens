@@ -555,7 +555,10 @@ einzige Stelle, die diese Struktur festlegt; `.agents/rules/glossagens-kommentar
 # Build-Check
 hugo --minify 2>&1 | tail -5
 
-# Commit (nur bei erfolgreichen Build)
+# Freigabe (Skill glossagens-audit, «Belegprotokoll und Freigabe vor dem Push»)
+python3 agent/skills/glossagens-audit/belege.py freigabe content/kommentar/{gesetz}/art-{nr}
+
+# Commit (nur bei erfolgreichem Build und erteilter Freigabe)
 git add content/kommentar/{gesetz}/
 git commit -m "feat: {ABBREV} Art. {N} kommentiert"
 git push origin main
@@ -775,6 +778,13 @@ ohne Pinpoint ist korrekt, ein Zitat mit falschem Pinpoint nicht.
 Nur Bundesentscheide haben strukturierte Erwägungen; bei kantonalen entfällt der Schritt.
 
 ---
+
+## D.1a — Belegprotokoll führen (Pflicht)
+
+Volltext mit `belege.py holen` laden und beim Lesen je Aussage eine Zeile nach
+`belege.jsonl` schreiben (Trägersatz, Sprecher, Ausgang, Rechtskraft). Vor dem Push folgen
+unabhängige Prüfung und `belege.py freigabe` — Ablauf im Skill `glossagens-audit`,
+«Belegprotokoll und Freigabe vor dem Push».
 
 ## D.2 — Existenz und Wortlaut
 
