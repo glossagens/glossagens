@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Antigravity (Subagent)"
     model: "inherit"
+    note: "Korrekturen nach unabhängiger Prüfung des Belegprotokolls (belege.py): Sachverhalte, Pinpoints und Begriffe gegen die Volltexte präzisiert (BGE 139 IV 233, BGE 142 IV 229, BGE 148 IV 137, BGer 6B_831/2025, BGer 6B_1201/2023, BGer 6B_414/2024, SH OG 51/2013/45 und 46). belege.py freigabe: FREIGABE erteilt (82/82 Einträge, 14/14 frei-* haelt, 0 Fehler, 41 erwartbare Warnungen)."
+  - date: 2026-12-25
+    by: "Antigravity (Subagent)"
+    model: "inherit"
     note: "Erstfassung mit 20 im Volltext über entscheidsuche.ch abgerufenen und geprüften Entscheiden (8 BGE, 5 BGer inkl. BGer 6B_831/2025 vom 26. November 2026 in Fünferbesetzung, 2 BStGer, 5 kantonale Entscheide). Alle Sachverhalte, Pinpoints und Kernaussagen gegen den jeweiligen Volltext abgeglichen; Links verbatim aus entscheidsuche.ch übernommen."
 ---
 
@@ -20,12 +24,12 @@ Die nachstehenden 20 Entscheide sind anhand der Volltexte auf entscheidsuche.ch 
 
 ### Bestätigung des Geständnisses an der Hauptverhandlung; Aussageverweigerung als faktischer Widerruf
 [BGE 139 IV 233 E. 2.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-139-IV-233_2013.html#consideration_2.6)
-* **Sachverhalt:** Nach schriftlicher Zustimmung zu einer Anklageschrift im abgekürzten Verfahren (mehrfache qualifizierte Widerhandlung gegen das BetmG, vier Jahre Freiheitsstrafe) erklärte der Beschuldigte an der Hauptverhandlung vor dem Bezirksgericht Zürich, er wisse nicht, was er sagen solle, und berief sich auf sein Aussageverweigerungsrecht. Bezirks- und Obergericht Zürich verurteilten ihn dennoch unter Berufung auf die Unwiderruflichkeit nach Art. 360 Abs. 2 StPO.
+* **Sachverhalt:** Nach schriftlicher Zustimmung zu einer Anklageschrift im abgekürzten Verfahren (mehrfache qualifizierte Widerhandlung gegen das BetmG, vier Jahre Freiheitsstrafe) erklärte der Beschuldigte an der Hauptverhandlung vor dem Bezirksgericht Zürich, er wisse nicht, was er sagen solle, und berief sich auf sein Aussageverweigerungsrecht. Das Bezirksgericht Zürich verurteilte ihn dennoch; das Obergericht wies die Berufung mit Beschluss ab unter Berufung auf die Unwiderruflichkeit nach Art. 360 Abs. 2 StPO.
 * **Kernaussage:** Ein Urteil im abgekürzten Verfahren setzt voraus, dass die beschuldigte Person ihr Geständnis an der erstinstanzlichen Hauptverhandlung erneuert (Art. 361 Abs. 2 lit. a StPO). Beruft sie sich auf ihr Aussageverweigerungsrecht, kann das Gericht seine Prüfungspflichten nach Art. 362 Abs. 1 lit. b StPO nicht wahrnehmen und muss die Akten nach Art. 362 Abs. 3 Satz 1 StPO an die Staatsanwaltschaft zurückweisen; die faktische Widerrufsmöglichkeit ist hinzunehmen.
 
 ### Unwiderruflichkeit der Zustimmung; Vertagung nach erfolgter Befragung
 [BGE 142 IV 229 E. 2.3.2–2.3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-142-IV-229_2016.html#consideration_2.3.3)
-* **Sachverhalt:** Der Beschuldigte stimmte der Anklageschrift der Staatsanwaltschaft Kreuzlingen (11 Monate unbedingte Freiheitsstrafe, Fr. 800.– Busse, Fr. 1'200.– Ersatzforderung) unwiderruflich zu und bestätigte dies vor dem Bezirksgericht Kreuzlingen am 3. Dezember 2014 vorbehaltlos. Nachdem das Gericht die Verhandlung zwecks Beobachtung der Entzugstherapie vertagt hatte, verlangte der Beschuldigte am Fortsetzungstermin vom 17. Juni 2015 Rückweisung ins ordentliche Verfahren.
+* **Sachverhalt:** Der Beschuldigte stimmte der Anklageschrift der Staatsanwaltschaft Kreuzlingen (11 Monate unbedingte Freiheitsstrafe, Fr. 800.– Busse; das Urteil auferlegte zudem Fr. 1'200.– Ersatzforderung) unwiderruflich zu und bestätigte dies vor dem Bezirksgericht Kreuzlingen am 3. Dezember 2014 vorbehaltlos. Nachdem das Gericht die Verhandlung zwecks Beobachtung der Entzugstherapie vertagt hatte, verlangte der Beschuldigte am Fortsetzungstermin vom 17. Juni 2015 Rückweisung ins ordentliche Verfahren.
 * **Kernaussage:** Wird die erstinstanzliche Hauptverhandlung nach erfolgter persönlicher Befragung im Sinne von Art. 361 Abs. 2 StPO vertagt, um etwa die Entwicklung einer laufenden Therapie im Hinblick auf die Angemessenheit der Sanktion (Art. 362 Abs. 1 lit. c StPO) abzuwarten, muss die Befragung zur Anerkennung des Sachverhalts am Fortsetzungstermin nicht wiederholt werden.
 
 ### Sperrwirkung gegen nachträgliche stationäre therapeutische Massnahme (Art. 65 Abs. 1 StGB)
@@ -62,19 +66,19 @@ Die nachstehenden 20 Entscheide sind anhand der Volltexte auf entscheidsuche.ch 
 
 ## II. Weitere Entscheide
 
-### Bindungswirkung der Anklageschrift bei Verfahrenskosten des Vorverfahrens (Fünferbesetzung, zur Publikation vorgesehen)
+### Bindungswirkung der Anklageschrift bei Verfahrenskosten des Vorverfahrens (Fünferbesetzung)
 [BGer 6B_831/2025 vom 26. November 2026 E. 1.3, E. 3.4–3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-831-2025_2026-11-26.html)
 * **Sachverhalt:** Die Staatsanwaltschaft Lausanne bezifferte die Untersuchungskosten in der Anklageschrift vom 14. April 2025 auf Fr. 18'733.25 («au jour de l'acte d'accusation»). Das Tribunal de police genehmigte die Anklageschrift, auferlegte dem Beschuldigten aber zusätzlich Fr. 35'214.50 für die Verwahrung zweier beschlagnahmter Fahrzeuge bis zum 13. April 2025 (Rechnungen vom 22. April 2025), ohne ihn darüber zu informieren oder seine Zustimmung einzuholen.
 * **Kernaussage:** Die Aufzählung in Art. 362 Abs. 2 StPO ist nicht abschliessend. Nach systematischer und teleologischer Auslegung im Lichte von Art. 6 EMRK (vollständige Kenntnis der Folgen beim Verzicht auf das ordentliche Verfahren) und Art. 361 Abs. 4 StPO umfasst der zum Urteil erhobene Inhalt auch die genau zu beziffernde Regelung der Kosten und Entschädigungen des Vorverfahrens (Art. 360 Abs. 1 lit. g StPO). Einseitige Nachbelastungen durch das Gericht begründen einen Berufungsgrund nach Art. 362 Abs. 5 StPO; der Mehrbetrag fällt zulasten des Kantons. Die Gehörsrüge (Begründungspflicht, Art. 29 Abs. 2 BV) wurde abgewiesen (E. 1.3).
 
 ### SIS-Ausschreibung der Landesverweisung in der Anklageschrift
 [BGer 6B_1201/2023 vom 19. Mai 2025 E. 1.2–1.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1201-2023_2025-05-19.html)
-* **Sachverhalt:** Die Urner Anklageschrift vom 4. Januar 2023 beantragte eine Landesverweisung, enthielt aber keinen Antrag zur Ausschreibung im SIS oder zum Verzicht darauf. Das Landgericht Uri erklärte an der Verhandlung vom 14. März 2023, darüber mangels Erwähnung in der Anklageschrift nicht befinden zu können, und verzichtete im Ergebnis auf die Ausschreibung.
-* **Kernaussage:** Im abgekürzten Verfahren muss die Anklageschrift bei Beantragung einer Landesverweisung stets auch die Ausschreibung im SIS oder den ausdrücklichen Verzicht darauf enthalten (Art. 360 Abs. 1 lit. c StPO). Fehlt diese Angabe, hat das Erstgericht die Staatsanwaltschaft zur Ergänzung aufzufordern; erlässt es stattdessen einen einseitigen Verzicht, entspricht das Urteil nicht der Anklageschrift (Art. 362 Abs. 5 StPO).
+* **Sachverhalt:** Die Urner Anklageschrift vom 4. Januar 2023 beantragte eine Landesverweisung, enthielt aber keinen Antrag zur Ausschreibung im SIS oder zum Verzicht darauf. Das Landgericht Uri erklärte an der Verhandlung vom 14. März 2023, darüber mangels Erwähnung in der Anklageschrift nicht befinden zu können, und verzichtete im Dispositiv ausdrücklich auf die Ausschreibung.
+* **Kernaussage:** Im abgekürzten Verfahren muss die Anklageschrift bei Beantragung einer Landesverweisung gegen Drittstaatsangehörige stets auch die Ausschreibung im SIS oder den ausdrücklichen Verzicht darauf enthalten (Art. 360 Abs. 1 lit. c StPO). Fehlt diese Angabe, hat das Erstgericht die Staatsanwaltschaft zur Ergänzung aufzufordern; erlässt es stattdessen einen einseitigen Verzicht, entspricht das Urteil nicht der Anklageschrift (Art. 362 Abs. 5 StPO).
 
 ### Schwerwiegender Willensmangel bei Verdacht auf Menschenhandel
-[BGer 6B_414/2024 vom 2. Dezember 2025 E. 2.2 und E. 3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-414-2024_2025-12-02.html)
-* **Sachverhalt:** Eine 2021 im abgekürzten Verfahren wegen qualifizierter BetmG- und AIG-Widerhandlung zu 36 Monaten Freiheitsstrafe (12 Monate unbedingt) und acht Jahren Landesverweisung (SIS) verurteilte Frau verlangte 2024 Revision wegen schwerwiegenden Willensmangels unter Vorbringen, sie sei Opfer von Menschenhandel und durch einen «juju»-Fluch/Todesdrohung unter Druck gesetzt worden. Das Kantonsgericht Waadt trat nicht ein.
+[BGer 6B_414/2024 vom 2. Dezember 2025 E. 2.2.3.2, E. 2.5.2 und E. 3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-414-2024_2025-12-02.html)
+* **Sachverhalt:** Eine 2021 im abgekürzten Verfahren wegen qualifizierter BetmG- und AIG-Widerhandlung zu 36 Monaten Freiheitsstrafe (12 Monate unbedingt) und acht Jahren Landesverweisung (SIS) verurteilte Frau verlangte 2024 Revision wegen schwerwiegenden Willensmangels unter Vorbringen, sie sei Opfer von Menschenhandel und durch eine Fluch-/Ritual- und Todesdrohung unter Druck gesetzt worden. Das Kantonsgericht Waadt trat nicht ein.
 * **Kernaussage:** Indizien auf Menschenhandel können einen schwerwiegenden Willensmangel begründen, der zur Revision eines im abgekürzten Verfahren gefällten Urteils berechtigt. Die Behörde darf das Nichteintreten nicht damit begründen, dass die betroffene Person im abgekürzten Verfahren anwaltlich vertreten war, weil mögliche Versäumnisse eines Anwalts beim Erkennen von Menschenhandel den Staat nicht von seinen Prüfungspflichten befreien (mit Hinweis auf EGMR *V.C.L. und A.N. gegen Vereinigtes Königreich*, § 198 f.).
 
 ### Restriktiver Massstab bei Berufung wegen Willensmängeln
@@ -115,7 +119,7 @@ Die nachstehenden 20 Entscheide sind anhand der Volltexte auf entscheidsuche.ch 
 ### Unzulässigkeit und Anfechtbarkeit sofortiger Rückweisung vor Hauptverhandlung
 [SH OG 51/2013/45 und 46 vom 11. März 2014 E. 1–2](https://entscheidsuche.ch/docs/SH_OG/SH_OG_001_51-2013-45-und-46_2021-02-03.pdf)
 * **Sachverhalt:** Das Kantonsgericht Schaffhausen wies eine Anklage im abgekürzten Verfahren wegen Betäubungsmitteldelikten (20 Monate bedingt plus Widerruf früherer Geldstrafe) ohne Anhörung und ohne Hauptverhandlung direkt an die Staatsanwaltschaft zurück, weil es die beantragte Sanktion für unangemessen hielt.
-* **Kernaussage:** Die Nichtanfechtbarkeit nach Art. 362 Abs. 3 Satz 3 StPO gilt nur für einen Rückweisungsbeschluss nach ordnungsgemäss durchgeführter Hauptverhandlung. Eine sofortige materielle Rückweisung vor der Hauptverhandlung ist unzulässig und mit Beschwerde (Art. 393 Abs. 1 lit. b StPO) anfechtbar; die anschliessende Hauptverhandlung hat in anderer Gerichtsbesetzung zu erfolgen (publ. 2021).
+* **Kernaussage:** Die Nichtanfechtbarkeit nach Art. 362 Abs. 3 Satz 3 StPO gilt nur für einen Rückweisungsbeschluss nach ordnungsgemäss durchgeführter Hauptverhandlung. Eine sofortige materielle Rückweisung vor der Hauptverhandlung ist unzulässig und mit Beschwerde (Art. 393 Abs. 1 lit. b StPO) anfechtbar; die anschliessende Hauptverhandlung hat in anderer Gerichtsbesetzung zu erfolgen (publ. im Amtsbericht SH 2014; vgl. Fn. 21 zur differenzierteren Lage bei ordentlichem Folgeverfahren).
 
 ### Kein Berufungsgrund wegen fehlenden Strafantrags nach Art. 362 Abs. 5 StPO
 [SZ KG STK 2017 62 vom 16. Januar 2018 E. 3a–b](https://www.entscheidsuche.ch/docs/SZ_Gerichte/SZ_KG_003_STK-2017-62_2018-01-16.html)
