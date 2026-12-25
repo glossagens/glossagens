@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Kernsatz zu 2A.408/2000 auf die Ansprüche der Versicherten eingeschränkt; am Volltext geprüft."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage zum Kommentar. Entscheide im Volltext von entscheidsuche.ch bezogen; Kernaussagen an den angegebenen Stellen gelesen. Die Rechtskraft der kantonalen Urteile wurde nicht geprüft."
 ---
 
@@ -36,7 +40,7 @@ revisions:
 |---|---|---|
 | [BGE 97 III 83](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-97-III-83_1971-03-25.html#consideration_5.) E. 5 f. | 25. März 1971 | Früheres Stiftungsprivileg unabhängig vom Entstehungsgrund; Verspätung im Nachlass schadet dem Privileg nicht. |
 | [BGE 126 V 443](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-126-V-443_2000-11-06.html#consideration_4.) E. 4 | 6. November 2000 | Wegfall und Wiedereinführung des Privilegs für Sozialversicherungsbeiträge; Schadenskenntnis der Ausgleichskasse. |
-| [Urteil 2A.408/2000](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2A-408-2000_2001-05-04.html) | 4. Mai 2001 | Privileg nur für die nicht obligatorische Vorsorge, unabhängig vom Sicherheitsfonds. |
+| [Urteil 2A.408/2000](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2A-408-2000_2001-05-04.html) | 4. Mai 2001 | Privileg der Versicherten nur für Ansprüche aus der nicht obligatorischen Vorsorge, unabhängig vom Sicherheitsfonds. |
 | [BGE 127 III 470](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-127-III-470_2001-08-02.html#consideration_3.) E. 3 | 2. August 2001 | KVG: keine Mahn- und Bearbeitungskosten; Betreibungsamt entscheidet über den Rang. |
 | [BGE 129 III 468](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-129-III-468_2003.html#consideration_3.5) E. 3 | 6. Juni 2003 | Alle Forderungen der Vorsorgeeinrichtung gegen den Arbeitgeber privilegiert. |
 | [BGE 135 III 171](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-135-III-171_2009.html#consideration_4.3) E. 4–5 | 23. Oktober 2008 | Auch Anleihensobligationen; Forderung, nicht Gläubiger ist privilegiert. |

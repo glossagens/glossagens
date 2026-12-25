@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit-Korrekturen: Vorbehalt zu BGE 115 III 18 und Prüfungsmassstab bei 5P.344/2006 ergänzt."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage zum Kommentar. Entscheide im Volltext von entscheidsuche.ch bezogen; Kernaussagen an den angegebenen Stellen gelesen. Die Rechtskraft der kantonalen Urteile wurde nicht geprüft."
 ---
 
@@ -37,7 +41,7 @@ revisions:
 
 | Entscheid | Datum | Kernaussage |
 |---|---|---|
-| [5P.344/2006](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5P-344-2006_2006-12-04.html) E. 3 | 4. Dezember 2006 | Summe in Franken und Zinsfuss; bekannter Zinssatz genügt; nachgelieferter Kurs heilt. |
+| [5P.344/2006](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5P-344-2006_2006-12-04.html) E. 3 | 4. Dezember 2006 | Summe in Franken und Zinsfuss; bekannter Zinssatz genügt; nachgelieferter Kurs heilt (staatsrechtliche Beschwerde, Willkürprüfung). |
 | GR Kantonsgericht [KSK 09 48](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2009-48_2009-10-06.pdf) | 6. Oktober 2009 | Falsch übernommener Zinsbeginn: Zahlungsbefehl nichtig. |
 
 ## IV. Forderungsurkunde und Forderungsgrund
@@ -74,7 +78,7 @@ revisions:
 
 | Entscheid | Datum | Kernaussage |
 |---|---|---|
-| [BGE 115 III 18](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-18_1989-03-17.html#consideration_3.) E. 3 | 17. März 1989 | Wiederholte hohe Betreibungen ohne Weiterverfolgung: missbräuchlich; Amt greift nur ausnahmsweise ein. |
+| [BGE 115 III 18](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-18_1989-03-17.html#consideration_3.) E. 3 | 17. März 1989 | Wiederholte hohe Betreibungen ohne Weiterverfolgung: grundsätzlich missbräuchlich (für den konkreten Fall offengelassen); Amt greift nur ausnahmsweise ein. |
 | [BGE 140 III 481](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-481_2014.html#consideration_2.3.3) E. 2.3, 2.4 | 19. September 2014 | Zweitbetreibung kurz vor Vergleichsverhandlung missbräuchlich. |
 | [5A_223/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-223-2023_2024-03-22.html) E. 2–4 | 22. März 2024 | Fantasiebetrag von Fr. 100 Mio. auch bei Verjährungsunterbrechung nichtig; Plausibilisierung zumutbar. |
 | ZH Obergericht [PS110127](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS110127_2011-09-30.pdf) E. 4 | 30. September 2011 | Fr. 300 Mio. ohne Anhaltspunkt: Zahlungsbefehl aufgehoben. |

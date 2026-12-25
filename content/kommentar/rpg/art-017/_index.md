@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit, Nachprüfung am Volltext: tragenden Grund zu 1C_397/2015 ergänzt; Aussagen zu 1C_390/2020, 1C_700/2013 und 1C_338/2021 berichtigt; nicht tragenden Beleg VD.2016.47 im Praxishinweis gestrichen."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Audit: Pinpoints zu 1C_663/2020 (E. 6 und E. 7.3 statt E. 5.1 und E. 6) und BGE 135 I 176 (E. 8.2 statt E. 7.3) am Volltext berichtigt."
   - date: 2026-12-25
     by: "Claude Code"
@@ -98,7 +102,7 @@ Umgekehrt half Art. 17 Abs. 1 lit. a RPG einem Nachbarn in Gersau nicht: Das Bau
 
 Schutzzonen und damit verbundene Beschränkungen sind auch in der Landwirtschaftszone zulässig, wenn sie dem Landschaftsschutz angemessen sind ([1C_315/2023 vom 25. Januar 2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-315-2023_2024-01-25.html) E. 3).
 
-In Burgdorf BE wurde ein Stall in einem kommunalen Landschaftsbildgebiet verweigert; das Bundesgericht hielt die Verweigerung für verhältnismässig und verneinte eine Verletzung von Art. 26 und 27 BV (1C_315/2023, Beschwerde abgewiesen). In Wuppenau TG sollte eine Geflügelmasthalle von 62 mal 24 Metern mit Silos teilweise in einer Landschaftsschutzzone entstehen. Das Bundesgericht erteilte nach Abwägung von Landschaftsbild, Vorkommen geschützter Vogelarten und Waldabstand den Bauabschlag ([1C_397/2015 vom 9. August 2016](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-397-2015_2016-08-09.html) E. 4). Anders im Fall Salenstein (1C_390/2020), in dem die Beeinträchtigung als gering beurteilt wurde.
+In Burgdorf BE wurde ein Stall in einem kommunalen Landschaftsbildgebiet verweigert; das Bundesgericht hielt die Verweigerung für verhältnismässig und verneinte eine Verletzung von Art. 26 und 27 BV (1C_315/2023, Beschwerde abgewiesen). In Wuppenau TG sollte eine Geflügelmasthalle von 62 mal 24 Metern mit Silos teilweise in einer Landschaftsschutzzone entstehen. Das Bundesgericht erteilte den Bauabschlag, weil das Vorhaben dem Zweck der kommunalen Landschaftsschutzzone widersprach ([1C_397/2015 vom 9. August 2016](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-397-2015_2016-08-09.html) E. 3.4); zusätzlich hielt es fest, dass auch die Interessenabwägung nach neuem Recht (Landschaftsbild, geschützte Vogelarten, Waldabstand) gegen die Bewilligung ausfiele (E. 4). Anders im Fall Salenstein (1C_390/2020), in dem die Beschwerdeführerin keine Beeinträchtigung des Zonenzwecks dargetan hatte und die Beeinträchtigung der Schutzziele des BLN-Objekts als leicht galt (E. 4.3).
 
 Kantonal: Das Verwaltungsgericht Solothurn schützte eine überlagernde Landschaftsschutzzone, die eine Betriebsverlegung in Kestenholz verhinderte, als geeignet, erforderlich und wegen der intakten Landschaft und der Kapelle St. Peter im öffentlichen Interesse liegend ([VWBES.2016.406 vom 16. August 2017](https://entscheidsuche.ch/docs/SO_Omni/SO_VG_001_VWBES-2016-406_2017-08-16.html) E. 6). Das Kantonsgericht Luzern bestätigte dagegen die Nichtgenehmigung einer gemeindeweiten Beschränkung der Stalllänge in der Landwirtschaftszone; die Vorinstanz hatte darauf hingewiesen, dass die Gemeinde bei Bedarf eine überlagernde Schutzzone ausscheiden könne ([V 13 31 vom 19. Juli 2013](https://entscheidsuche.ch/docs/LU_Gerichte/LU_KG_004_V-13-31_2013-07-19.html) E. 4.3 und 5, laut Entscheidkopf rechtskräftig). Gezielte Überlagerung und flächendeckende Regel sind danach verschieden zu beurteilen.
 
@@ -110,7 +114,7 @@ Im selben Urteil hatte Mühleberg den Eisenbahnviadukt Gümmenen unter Schutz ge
 
 Dass ein Gebäude nicht in eine Schutzzone aufgenommen wurde, schliesst seine spätere Unterschutzstellung nicht aus und begründet insoweit kein Vertrauen ([BGE 118 Ia 384](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-118-IA-384_1992-11-18.html#consideration_3.) E. 3a, Theater Küchlin Basel). Der Schutz kann sich auf die Umgebung erstrecken und etwa über einen Gestaltungsplan sichergestellt werden ([BGE 116 Ia 41](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-116-IA-41_1990-02-14.html#consideration_4.) E. 4).
 
-Ortsbildschutz ist über die Nutzungsplanung umzusetzen; ausserhalb davon bleibt er dem kantonalen Recht überlassen ([1C_700/2013 vom 11. März 2014](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-700-2013_2014-03-11.html), Nichteintreten). Zu Schutzwirkungen und Zumutbarkeit im Einzelnen: [Denkmalschutz](/themen/denkmalschutz/#schutzwirkungen).
+Die allgemein verbindliche Umsetzung des ISOS im Ortsbild- und Denkmalschutz bleibt dem kantonalen Recht überlassen und hat über die Nutzungsplanung (Art. 14 ff. RPG) zu erfolgen ([1C_700/2013 vom 11. März 2014](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-700-2013_2014-03-11.html), Nichteintreten). Zu Schutzwirkungen und Zumutbarkeit im Einzelnen: [Denkmalschutz](/themen/denkmalschutz/#schutzwirkungen).
 
 ### Lebensräume (lit. d)
 
@@ -118,7 +122,7 @@ Lebensräume schutzwürdiger Tiere und Pflanzen sind grundsätzlich einer Schutz
 
 Der bundesrechtliche Biotopschutz wird innerhalb der Raumplanung erfüllt, namentlich durch Schutzzonen oder andere Massnahmen ([BGE 118 Ib 485](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-118-IB-485_1992-11-19.html#consideration_3.) E. 3c, Eisvogel). Die Nutzungsplanung ist geeignet, die Abgrenzung im Einzelnen vorzunehmen ([BGE 146 II 347](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-146-II-347_2020.html#consideration_3.2) E. 3.2, Rheinschlucht Trin). Im selben Urteil wurde der Zonenplan aufgehoben, weil ein neuer Wanderweg im Auengebiet ohne nationales Interesse nicht zulässig war (E. 7). Zum Verhältnis zum NHG: [Biotopschutz](/themen/natur-und-landschaftsschutz/#biotopschutz).
 
-Zwei Entscheide zu Magerwiesen zeigen die Spannweite. In Villigen AG schützte das Bundesgericht die Zuweisung einer bewirtschafteten Magerwiese zur Naturschutzzone, obwohl seit 2003 ein Bewirtschaftungsvertrag bestand; die Zone ist mit der Qualifikation als Fruchtfolgefläche vereinbar, soweit sie extensiv bleibt ([1C_338/2021 vom 25. Januar 2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-338-2021_2022-01-25.html) E. 7–9, Beschwerde abgewiesen). In der Stadt Zürich wurde die Umzonung einer Magerwiese von der Freihalte- in die Landwirtschaftszone trotz paralleler Schutzverordnung als rechtswidrig beurteilt ([1C_663/2020 vom 2. November 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-663-2020_2021-11-02.html) E. 6 und 7, Beschwerde gutgeheissen).
+Zwei Entscheide zu Magerwiesen zeigen die Spannweite. In Villigen AG schützte das Bundesgericht die Zuweisung einer bewirtschafteten Magerwiese zur Naturschutzzone, obwohl seit 2003 ein Bewirtschaftungsvertrag bestand; die Zone ist mit der Qualifikation als Fruchtfolgefläche vereinbar, weil die Bodenfruchtbarkeit bei extensiver Bewirtschaftung erhalten bleibt ([1C_338/2021 vom 25. Januar 2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-338-2021_2022-01-25.html) E. 7–9, Beschwerde abgewiesen). In der Stadt Zürich wurde die Umzonung einer Magerwiese von der Freihalte- in die Landwirtschaftszone trotz paralleler Schutzverordnung als rechtswidrig beurteilt ([1C_663/2020 vom 2. November 2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-663-2020_2021-11-02.html) E. 6 und 7, Beschwerde gutgeheissen).
 
 ## VI. Schutzzone und andere geeignete Massnahmen (Abs. 2)
 
@@ -190,7 +194,7 @@ Verbände sind gegen Zonenfestsetzungen nach dem NHG nur legitimiert, wenn eine 
 **Grundeigentümerschaft**
 
 1. Prüfen Sie, ob Ihr Grundstück durch Zone, Verordnung, Verfügung oder nur durch ein Inventar erfasst ist; ein Informationsinventar bindet nicht (BGE 118 Ia 384 E. 3b).
-2. Begründen Sie bei der Anfechtung der Schutzfestlegung Eingriff, fehlende Erforderlichkeit und Alternativen konkret (VD.2016.47 E. 3).
+2. Begründen Sie bei der Anfechtung der Schutzfestlegung Eingriff, fehlende Erforderlichkeit und Alternativen konkret.
 3. Machen Sie eine materielle Enteignung mit Blick auf die verbleibende Nutzung der gesamten Parzelle geltend, nicht mit dem entgangenen Höchstertrag (1C_275/2025 E. 4.3 und 5.1).
 
 **Gemeinden und Planungsbehörden**

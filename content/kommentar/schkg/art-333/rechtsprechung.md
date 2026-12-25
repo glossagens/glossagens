@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Kernaussagen zu AG ZSU.2022.142, BGer 5A_201/2026, VD vom 4. Mai 2021, GE A/3744/2021 und ZH PS150198 am Volltext nachgeprüft und berichtigt."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage zum Kommentar. Entscheide von entscheidsuche.ch bezogen; Kernaussagen an den angegebenen Stellen gelesen, fremdsprachige Entscheide sinngemäss wiedergegeben. Die Rechtskraft der kantonalen Entscheide wurde nicht systematisch geprüft."
 ---
 
@@ -21,7 +25,7 @@ revisions:
 | [BGer 5A_1035/2019](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-1035-2019_2020-03-12.html) | 12. März 2020 | Nur der Schuldner kann das Verfahren einleiten; Gläubiger erstinstanzlich nicht Partei, im Rechtsmittelverfahren Parteistellung; Interesse entfällt mit dem Zuschlag der eingeplanten Grundstücke. |
 | [BGer 5A_116/2018](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-116-2018_2018-03-08.html) | 8. März 2018 | Refinanzierung mit fremdem Vermögen und Masseaktiven genügt nicht. |
 | [BGer 5A_277/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-277-2026_2026-04-22.html) | 22. April 2026 | Nichteintreten auf Beschwerde gegen Abweisung mangels Überschuss oder anderer Mittel. |
-| [BGer 5A_201/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-201-2026_2026-06-17.html) | 17. Juni 2026 | Bei Überschuss, der alle Schulden in 16 Monaten tilgt, keine Zahlungsunfähigkeit; Nichteintreten. |
+| [BGer 5A_201/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-201-2026_2026-06-17.html) | 17. Juni 2026 | Nichteintreten; die Vorinstanz hatte bei Tilgung aller Schulden in 16 Monaten die Zahlungsunfähigkeit verneint. |
 
 ## II. Anwendungsbereich und Verfahren
 
@@ -47,7 +51,7 @@ revisions:
 | [Kantonsgericht BL 410 17 280](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_001_410-17-280_2017-10-03.pdf) | 3. Oktober 2017 | Kein vorgängiger Sanierungsversuch nötig; 8,2 Jahre nicht zumutbar. |
 | [Obergericht ZH PS200010](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS200010_2020-04-03.pdf) | 3. April 2020 | Erweitertes Existenzminimum; kantonale Richtwerte. |
 | [Obergericht ZH PS230189](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS230189_2023-10-27.pdf) | 27. Oktober 2023 | Erstinstanzlich Aussicht bei Volltilgung in drei Jahren bejaht; auf Beschwerde nicht eingetreten. |
-| [Obergericht AG ZSU.2022.142](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_001_ZSU-2022-142_2022-09-21.pdf) | 21. September 2022 | Weitgehende Tilgung in drei Jahren; Beschwerde gegen Abweisung des Konkursgesuchs abgewiesen. |
+| [Obergericht AG ZSU.2022.142](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_001_ZSU-2022-142_2022-09-21.pdf) | 21. September 2022 | Konkursgesuch mangels Aktiven rechtsmissbräuchlich; in einer Eventualerwägung Aussicht bei Tilgung von rund 68 % in drei Jahren. |
 | [Kantonsgericht FR 102 2025 177](https://entscheidsuche.ch/docs/FR_Gerichte/FR_TC_001_102-2025-177_2025-10-10.pdf) | 10. Oktober 2025 | Kantonale Richtwerte; Konkursgesuch ohne Aktiven rechtsmissbräuchlich. |
 | [Obergericht SO ZKBES.2016.155](https://entscheidsuche.ch/docs/SO_Omni/SO_OG_004_ZKBES-2016-155_2016-10-13.html) | 13. Oktober 2016 | Schuldenbereinigung ist nicht Volltilgung; Verhandlungen auch mit dem Hauptgläubiger zu prüfen. |
 | [Obergericht SO ZKBES.2019.51](https://entscheidsuche.ch/docs/SO_Omni/SO_OG_004_ZKBES-2019-51_2019-04-16.html) | 16. April 2019 | Unbelegte Darlehensschuld unberücksichtigt; Konkurs verweigert. |
@@ -59,7 +63,7 @@ revisions:
 | [Tribunale d’appello TI 14.1997.54](https://entscheidsuche.ch/docs/TI_Gerichte/TI_TRAC_006_14-1997-54_1997-07-21.html) | 21. Juli 1997 | Sicherstellungspflicht absolut; Verfahren vor Privatkonkurs als obligatorisch bezeichnet. |
 | [Tribunal cantonal VD, Cour des poursuites et faillites, Arrêt vom 29. April 2010](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_009_b149545a-fd7e-4027-81f2-ed2dbfe2ac8c.pdf) | 29. April 2010 | Honorar des Sachwalters; Stundenansatz von Fr. 200 für einen Agent d'affaires. |
 | [Tribunal cantonal VD, Cour des poursuites et faillites, Arrêt vom 26. September 2019](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_009_86ad0c37-bf2f-441f-a97a-77a2a090f4f6.pdf) | 26. September 2019 | Schuldner nimmt nie Kontakt zum Sachwalter auf: Einigung ausgeschlossen. |
-| [Tribunal cantonal VD, Cour des poursuites et faillites, Arrêt vom 4. Mai 2021](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_009_183a2d1b-ec5d-49c4-bc78-fe3a5b9f1470.pdf) | 4. Mai 2021 | Fehlende Auskünfte und fehlender Honorarvorschuss: Einigung nicht erreichbar. |
+| [Tribunal cantonal VD, Cour des poursuites et faillites, Arrêt vom 4. Mai 2021](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_009_183a2d1b-ec5d-49c4-bc78-fe3a5b9f1470.pdf) | 4. Mai 2021 | Rekurs unzulässig; erstinstanzlich war ohne Auskünfte und Honorarvorschuss eine Einigung als nicht erreichbar beurteilt worden. |
 | [Verwaltungsgericht BE 100 2016 39](https://entscheidsuche.ch/docs/BE_Verwaltungsgericht/BE_VG_001_100-2016-39_2019-03-05.pdf) | 5. März 2019 | Bernische Regelung zur Zustimmung des Gemeinwesens. |
 | [Kantonsgericht SG VZ.2007.31](https://www.entscheidsuche.ch/docs/SG_Gerichte/SG_KG_002_VZ-2007-31_2007-08-21.pdf) | 21. August 2007 | Erlass von Gerichtskosten kann der Beteiligung des Staates an einer Bereinigung dienen. |
 
@@ -68,8 +72,8 @@ revisions:
 | Entscheid | Datum | Kernaussage |
 |---|---|---|
 | [Obergericht BE ABS 11 262](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_007_ABS-2011-262_2012-03-14.pdf) | 14. März 2012 | Keine Verfügungsbeschränkung; Stellung und Aufsicht des Sachwalters. |
-| [Cour de justice GE A/3744/2021](https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_007_A-3744-2021_2021-12-16.pdf) | 16. Dezember 2021 | Lohnpfändung während der Stundung aufzuheben; eingezogene Beträge zurückzuerstatten. |
+| [Cour de justice GE A/3744/2021](https://entscheidsuche.ch/docs/GE_Gerichte/GE_CJ_007_A-3744-2021_2021-12-16.pdf) | 16. Dezember 2021 | Lohnpfändung während der Stundung zu sistieren; eingezogene Beträge zurückzuerstatten. |
 | [Obergericht ZH PS150179](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS150179_2015-10-23.pdf) | 23. Oktober 2015 | Fristenstillstand; Pfändungswerte ohne Rückzug der Betreibung nicht herauszugeben. |
 | [Obergericht ZH PS150184](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS150184_2015-10-23.pdf) | 23. Oktober 2015 | Widerruf nach Scheitern; Nachlassverfahren ist ein neues Verfahren. |
-| [Obergericht ZH PS150198](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS150198_2015-12-09.pdf) | 9. Dezember 2015 | Nachlassstundung nicht im Beschwerdeverfahren zum Widerruf beantragbar. |
+| [Obergericht ZH PS150198](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS150198_2015-12-09.pdf) | 9. Dezember 2015 | Nachlassverfahren nicht mit der Beschwerde gegen die Erledigung des Bereinigungsverfahrens einleitbar. |
 | [Kantonsgericht FR 102 2016 234](https://entscheidsuche.ch/docs/FR_Gerichte/FR_TC_001_102-2016-234_2017-01-26.pdf) | 26. Januar 2017 | Konkursgericht prüft Bereinigungsmöglichkeit und verlangt Aufstellung nach Art. 333 Abs. 2 SchKG. |

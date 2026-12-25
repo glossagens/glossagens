@@ -2,10 +2,14 @@
 title: "Art. 264a StGB — Verbrechen gegen die Menschlichkeit"
 weight: 264
 date: 2026-11-16
-lastmod: 2026-11-16
+lastmod: 2026-12-25
 description: "Praxiskommentar zu Art. 264a StGB (Verbrechen gegen die Menschlichkeit): Chapeau-Kriterien, Grenzkasuistik (Sonko, Kosiah, Nezzar), Rückwirkungsverbot nach BGer 6B_1332/2023 und universelle Gerichtsbarkeit."
 tags: ["StGB", "Völkerstrafrecht", "Verbrechen gegen die Menschlichkeit", "Universelle Gerichtsbarkeit", "Rückwirkungsverbot", "Folter", "Zivilbevölkerung"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Fall Sonko nachgeführt: Berufungsurteil CA.2025.3 vom 1. Dezember 2026 (nicht rechtskräftig), Wiedergabe nach BStGer CN.2026.1 (Volltext geprüft); übriger Text nicht geprüft"
   - date: 2026-11-16
     by: "Glossagens Agent"
     model: "google/gemini-2.5-pro"
@@ -135,6 +139,7 @@ Die Reichweite von Art. 264a StGB erschliesst sich in der Praxis durch die Gegen
 
 - **Sachverhalt:** Ousman Sonko war von 2006 bis September 2016 Innenminister der Republik Gambia unter dem autoritären Regime von Präsident Yahya Jammeh. Dem Ministerium unterstanden die gambische Polizei, der Strafvollzug und faktisch Teile des Geheimdienstes National Intelligence Agency (NIA). Am 14. April 2016 demonstrierte die Oppositionspartei United Democratic Party (UDP) in Westfield friedlich für eine Wahlrechtsreform. Sicherheitskräfte verhafteten Dutzende Demonstranten und brachten sie ins NIA-Hauptquartier und ins Gefängnis Mile 2. Die Inhaftierten wurden mit Elektroschocks, Schlägen mit Plastikrohren und Scheinexekutionen gefoltert. Der Parteifunktionär Solo Sandeng verstarb an den Folgen der Folter. Zudem wurden weibliche Angehörige von Oppositionellen wiederholt vergewaltigt. Sonko reiste nach seiner Entlassung im November 2016 in die Schweiz ein und stellte ein Asylgesuch.
 - **Würdigung (Tatbestand bejaht):** Die Strafkammer des Bundesstrafgerichts bejahte das Vorliegen eines systematischen Angriffs des Jammeh-Regimes gegen die Zivilbevölkerung und politische Oppositionelle. Das Gericht verurteilte Sonko wegen vorsätzlicher Tötung (lit. a), mehrfacher Folter (lit. f), schwerwiegendem Freiheitsentzug (lit. d) und mehrfacher Vergewaltigung (lit. g) zu 20 Jahren Freiheitsstrafe. Als Innenminister trug er die Mitverantwortung für die systematischen Übergriffe, die er duldete und anordnete.
+- **Berufung (nicht rechtskräftig):** Die Berufungskammer sprach Sonko mit Urteil CA.2025.3 vom 1. Dezember 2026 unter anderem der vorsätzlichen Tötung als Verbrechen gegen die Menschlichkeit in besonders schweren Fällen (Art. 264a Abs. 1 lit. a i.V.m. Abs. 2 StGB), der Folter (lit. f) und der Verletzung der sexuellen Selbstbestimmung (lit. g) schuldig, stellte das Verfahren in einzelnen Punkten ein und bestrafte ihn mit einer lebenslänglichen Freiheitsstrafe ([BStGer CN.2026.1](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_CN-2026-1_2026-12-01.pdf) lit. B.5, E. 3.1.3). Die nachstehenden Ausführungen zum erstinstanzlichen Urteil sind entsprechend einzuordnen.
 - **Schranke für Taten vor 2011:** Soweit Sonko Handlungen aus den Jahren 2000 bis 2006 vorgeworfen wurden (z.B. Beteiligung an der Tötung von Almamo Manneh im Januar 2000), hielt das Bundesstrafgericht fest, dass diese mangels Rückwirkung von Art. 264a StGB nur als gemeines Recht geprüft werden konnten und die extraterritoriale Zuständigkeit der Schweiz fehlte ([BStGer SK.2023.23](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_SK-2023-23_2024-05-15.pdf) E. 1.2.2.6).
 
 #### 2. Der Fall Alieu Kosiah ([BStGer CA.2022.8 vom 30. Mai 2023](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_CA-2022-8_2023-05-30.pdf))

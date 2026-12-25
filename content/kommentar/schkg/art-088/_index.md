@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit-Korrektur: 5A_383/2017 richtig wiedergegeben (nach unbenutzter Beschwerdefrist nur Anfechtbarkeit), 7B.236/2001 gegen die spätere Rechtsprechung eingeordnet, Begründung von ZSU.2024.30 eingeordnet, Bezug von BGE 149 III 410 E. 5 auf Art. 166 Abs. 2 ergänzt. Stellen am Volltext geprüft."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Audit: Pinpoints zu BGE 152 III 92 berichtigt (E. 4.2.5 statt 4.5; E. 4.3.3-4.6 statt 4.4-4.6) und Verweis (E. 4) als BGE 96 III 111 E. 4 bezeichnet; am Volltext geprüft. Inhaltliche Befunde sind nicht angewendet."
   - date: 2026-12-25
     by: "Claude Code"
@@ -30,7 +34,7 @@ Den Gesamtablauf stellen die Themen [Betreibung und Rechtsvorschlag](/themen/bet
 
 | Schritt | Frage | Folge bei Verneinung |
 |---|---|---|
-| 1 | Liegt ein rechtskräftiger Zahlungsbefehl vor (kein Rechtsvorschlag, Rückzug oder vollstreckbare Beseitigung)? | Begehren abzuweisen; eine trotzdem vorgenommene Fortsetzung ist nichtig |
+| 1 | Liegt ein rechtskräftiger Zahlungsbefehl vor (kein Rechtsvorschlag, Rückzug oder vollstreckbare Beseitigung)? | Begehren abzuweisen; eine trotzdem vorgenommene Fortsetzung ist unwirksam, nach unbenutzter Beschwerdefrist ab Pfändungsurkunde nur noch anfechtbar (III.4) |
 | 2 | Sind 20 Tage seit Zustellung des Zahlungsbefehls abgelaufen? | Verfrühtes Begehren: Rücksendung, Ausnahme bei höchstens zwei Tagen |
 | 3 | Ist die Jahresfrist unter Berücksichtigung aller Stillstände gewahrt? | Recht verwirkt; eine dennoch vollzogene Pfändung ist nichtig |
 | 4 | Ist das Begehren unbedingt, formgerecht und auf eine Summe in Schweizer Franken gerichtet? | Unwirksam bzw. zurückzuweisen |
@@ -52,7 +56,7 @@ Zieht der Schuldner den Rechtsvorschlag erst spät zurück, kommt es darauf an, 
 
 **Zustellung.** Die Zustellung der Beseitigungsverfügung eines Krankenversicherers darf nicht fingiert werden, denn mit ihr beginnt gegenüber der Betreibung ein neues Verfahren. Wurde die eingeschriebene Sendung nicht abgeholt, bleibt der Rechtsvorschlag bestehen ([BGE 130 III 396](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-396_2004.html#consideration_1.2.3) E. 1.2.3; bestätigt in [7B.240/2004](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-240-2004_2005-01-14.html) E. 5 bei einem Zurückbehalteauftrag an die Post). Bestreitet der Schuldner den Erhalt, muss die ordnungsgemässe Eröffnung nachgewiesen sein ([SOG 1989 Nr. 10](https://entscheidsuche.ch/docs/SO_Omni/SO_OG_003_ZZ-1989-10_1989-03-22.html)). Die Beweislast für die Zustellung trägt der Gläubiger ([5A_831/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-831-2023_2024-04-11.html) E. 10, unter Hinweis auf BGE 142 III 599 E. 2.1).
 
-Davon abweichend hielt das Bundesgericht in [7B.236/2001](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-236-2001_2001-12-20.html) E. 3b fest, dass das Betreibungsamt einem mit Rechtskraftbescheinigung versehenen Entscheid ohne weiteres Folge zu geben habe; Mängel der Zustellung seien mit dem Rechtsmittel gegen den Entscheid zu rügen, ausser er sei gar nicht versandt worden oder offensichtlich nichtig. Das Urteil erging vor BGE 130 III 396. Wer die Zustellung bestreitet, sollte beide Wege wahren: Beschwerde nach [Art. 17 SchKG](/kommentar/schkg/art-017/) und Rechtsmittel gegen den Entscheid.
+Davon abweichend hielt das Bundesgericht in [7B.236/2001](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-236-2001_2001-12-20.html) E. 3b fest, dass das Betreibungsamt einem mit Rechtskraftbescheinigung versehenen Entscheid ohne weiteres Folge zu geben habe; Mängel der Zustellung seien mit dem Rechtsmittel gegen den Entscheid zu rügen, ausser er sei gar nicht versandt worden oder offensichtlich nichtig. Diese Aussage lässt sich nicht mit der als konstant bezeichneten Rechtsprechung vereinbaren, wonach die Betreibungsbehörden die Fortsetzung verweigern müssen, wenn der Schuldner weder eine Vorladung zur Rechtsöffnungsverhandlung noch den Entscheid erhalten hat ([5A_859/2011](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-859-2011_2012-05-21.html) E. 3.2; [5A_831/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-831-2023_2024-04-11.html) E. 10; vgl. [BGE 130 III 396](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-396_2004.html#consideration_1.2.2) E. 1.2.2); vorbehalten bleibt eine zulässige Zustellfiktion. Wer die Zustellung bestreitet, kann dies mit Beschwerde nach [Art. 17 SchKG](/kommentar/schkg/art-017/) geltend machen und sollte vorsorglich auch das Rechtsmittel gegen den Entscheid ergreifen.
 
 **Vollstreckbarkeit.** Verlangt wird nicht in jedem Fall formelle Rechtskraft. Ein Rechtsöffnungsentscheid ist mit seiner Eröffnung vollstreckbar; die Konkursandrohung kann auch bei hängiger Beschwerde erlassen werden, solange ihr keine aufschiebende Wirkung erteilt ist ([5A_783/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-783-2021_2021-12-03.html) E. 3.3). Die später erteilte aufschiebende Wirkung hemmt die Konkursandrohung, hebt sie aber nicht auf ([BGE 130 III 657](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-657_2004.html#consideration_2.2) E. 2.2). Entsprechendes gilt für die Beschwerde an das Bundesgericht gegen das Aberkennungsurteil ([5A_77/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-77-2021_2022-03-01.html) E. 3.3).
 
@@ -66,7 +70,7 @@ Ist die Forderung nicht bestritten, kann der Gläubiger nach dem Entscheid im su
 
 ### 4. Folgen fehlender Voraussetzungen
 
-Das Betreibungsamt prüft von Amtes wegen, ob ein rechtskräftiger Zahlungsbefehl vorliegt. Solange der Rechtsvorschlag nicht beseitigt ist, muss es die Fortsetzung verweigern; seine Handlungen wären sonst nichtig ([5A_577/2018](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-577-2018_2019-05-16.html) E. 3.1). Aufzuheben ist auch eine Fortsetzung, die auf dem Übersehen eines gültigen Rechtsvorschlags beruht ([BGE 85 III 14](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-85-III-14_1959-02-20.html)). Anders liegt es, wenn die Akten keinen Hinweis auf einen Rechtsvorschlag enthalten; die Behauptung allein genügt nicht (vgl. [5A_383/2017](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-383-2017_2017-11-03.html), wo die gegenteilige Feststellung der Vorinstanz für eine der Betreibungen aktenwidrig war, die Beschwerde im Ergebnis aber abgewiesen wurde).
+Das Betreibungsamt prüft von Amtes wegen, ob ein rechtskräftiger Zahlungsbefehl vorliegt. Solange der Rechtsvorschlag nicht beseitigt ist, muss es die Fortsetzung verweigern; seine Handlungen wären sonst nichtig ([5A_577/2018](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-577-2018_2019-05-16.html) E. 3.1). Aufzuheben ist auch eine Fortsetzung, die auf dem Übersehen eines gültigen Rechtsvorschlags beruht ([BGE 85 III 14](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-85-III-14_1959-02-20.html)). Dieser Schutz ist jedoch begrenzt: Trotz Rechtsvorschlags vorgenommene Fortsetzungshandlungen sind nur so lange von Amtes wegen als unwirksam zu betrachten, wie der Betriebene keinen Anlass hatte, sie mit Beschwerde anzufechten. Massgebend ist die Zustellung der Pfändungsurkunde, sofern das Amt die Nichtanerkennung des Rechtsvorschlags nicht schon vorher förmlich verfügt hat. Wer die zehntägige Frist des Art. 17 Abs. 2 SchKG verstreichen lässt, kann sich nicht mehr auf den Rechtsvorschlag berufen ([5A_383/2017](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-383-2017_2017-11-03.html) E. 4.3 f.).
 
 ## IV. Die Zahlungsfrist von 20 Tagen (Abs. 1)
 
@@ -141,9 +145,9 @@ Seit der Revision von 1997 erfasst die Bestimmung nicht mehr nur die «Klage», 
 
 | Verfahren | Stillstand | Beleg |
 |---|---|---|
-| Anerkennungsklage ([Art. 79 SchKG](/kommentar/schkg/art-079/)), auch zwischen Klagebewilligung und Klage | ja | [BGE 149 III 410](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-410_2023.html#consideration_5.) E. 5 |
+| Anerkennungsklage ([Art. 79 SchKG](/kommentar/schkg/art-079/)), auch zwischen Klagebewilligung und Klage | ja | [BGE 149 III 410](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-410_2023.html#consideration_5.) E. 5 (zu Art. 166 Abs. 2 SchKG) |
 | Schlichtungsverfahren | ja | [BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.3.2) E. 4.3.2 |
-| Definitive und provisorische Rechtsöffnung | ja | [BGE 149 III 410](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-410_2023.html#consideration_5.) E. 5 |
+| Definitive und provisorische Rechtsöffnung | ja | [BGE 149 III 410](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-149-III-410_2023.html#consideration_5.) E. 5 (zu Art. 166 Abs. 2 SchKG) |
 | Aberkennungsklage | ja, ab Erhebung | [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) E. 3.4; [7B.89/2002](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-89-2002_2002-07-26.html) E. 3 |
 | Feststellung neuen Vermögens, summarisch und ordentlich | ja | [BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.2.5) E. 4.2.5 |
 | Verwaltungsverfahren zur Beseitigung | ja | [9C_414/2015](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-414-2015_2015-10-16.html) E. 4.2 |
@@ -212,7 +216,7 @@ Bei der Arrestprosequierung gilt für das Fortsetzungsbegehren neben Art. 88 Sch
 
 **Schadet es, wenn die Vollstreckbarkeitsbescheinigung erst nachgereicht wird?** Im Fall [5A_186/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-186-2023_2023-11-29.html) stellte der Gläubiger das Begehren am 3. Juni 2022 und reichte die Bescheinigung am 17. Juni 2022 nach; die darauf gestützte Konkursandrohung hielt stand, weil die Frist an beiden Tagen noch lief. Wer die Jahresfrist fast ausgeschöpft hat, sollte sich darauf nicht verlassen.
 
-**Kann der Schuldner im Rechtsöffnungsverfahren die Verwirkung geltend machen?** Nur, wenn sie offensichtlich ist ([BGE 125 III 45](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-45_1998-11-02.html#consideration_3.) E. 3a). Das Aargauer Obergericht korrigierte einen erstinstanzlichen Nichteintretensentscheid, weil beim Rechtsvorschlag mangels neuen Vermögens die Frist erst mit dem Entscheid darüber zu laufen begann und somit nicht verwirkt war ([ZSU.2024.30](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_001_ZSU-2024-30_2024-05-27.pdf) E. 3).
+**Kann der Schuldner im Rechtsöffnungsverfahren die Verwirkung geltend machen?** Nur, wenn sie offensichtlich ist ([BGE 125 III 45](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-45_1998-11-02.html#consideration_3.) E. 3a). Das Aargauer Obergericht korrigierte einen erstinstanzlichen Nichteintretensentscheid, weil beim Rechtsvorschlag mangels neuen Vermögens die Frist erst mit dem Entscheid darüber zu laufen begann und somit nicht verwirkt war ([ZSU.2024.30](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_001_ZSU-2024-30_2024-05-27.pdf) E. 3). Zutreffender ist, dass die mit der Zustellung des Zahlungsbefehls beginnende Frist ab Erhebung des Rechtsvorschlags stillstand (Art. 88 Abs. 2 SchKG; [BGE 152 III 92](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-152-III-92_2026.html#consideration_4.) E. 4); am Ergebnis ändert dies nichts.
 
 ## XII. Praxishinweise
 
@@ -229,7 +233,7 @@ Bei der Arrestprosequierung gilt für das Fortsetzungsbegehren neben Art. 88 Sch
 **Für Schuldner**
 
 - Bei Pfändungsankündigung oder Konkursandrohung zuerst prüfen, ob der Rechtsvorschlag beseitigt und die Jahresfrist gewahrt ist.
-- Innert zehn Tagen Beschwerde nach [Art. 17 SchKG](/kommentar/schkg/art-017/) erheben; Nichtigkeit kann zwar jederzeit festgestellt werden, ein bloss verfrühtes Begehren ist aber nur anfechtbar.
+- Innert zehn Tagen Beschwerde nach [Art. 17 SchKG](/kommentar/schkg/art-017/) erheben; Nichtigkeit kann zwar jederzeit festgestellt werden, ein bloss verfrühtes Begehren ist aber nur anfechtbar. Eine trotz Rechtsvorschlags vollzogene Pfändung spätestens innert zehn Tagen seit Zustellung der Pfändungsurkunde anfechten ([5A_383/2017](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-383-2017_2017-11-03.html) E. 4.4).
 - Beim Weiterzug eines Rechtsöffnungsentscheids die aufschiebende Wirkung beantragen; ohne sie läuft die Betreibung weiter.
 
 **Für Betreibungsämter**

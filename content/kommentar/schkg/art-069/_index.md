@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit-Korrekturen am Volltext: Begründung der Vorinstanz bei 5A_14/2024 zugeordnet; Periodenangabe bei 4A_304/2024, Aussage zu BGE 142 III 210 und Vorbehalt zu BGE 115 III 18 berichtigt; 5P.344/2006, KSK 18 77 und PS110127 präzisiert."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage. Entscheide im Volltext von entscheidsuche.ch bezogen, Kernaussagen an den angegebenen Stellen gelesen; Wortlaut über scripts/wortlaut.py (Fedlex). Lehre und Materialien nicht ausgewertet (Literaturhinweise nur so, wie sie in den Entscheiden vorkommen); Rechtskraft der kantonalen Urteile nicht geprüft."
 ---
 
@@ -74,7 +78,7 @@ Beim Zins ist zu unterscheiden:
 | Zinssatz 9 % nicht ausgeschrieben, aber aus den genannten Handelsgerichtsurteilen und dem Arrestgesuch bekannt | genügend erkennbar | [5P.344/2006](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5P-344-2006_2006-12-04.html) E. 3.3 |
 | Fremdwährungsforderung ohne Angabe des Umrechnungskurses, nachträglich nachgeliefert | geheilt; ob die Angabe nötig ist, blieb offen | [5P.344/2006](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5P-344-2006_2006-12-04.html) E. 3.2 |
 
-Die Linien lassen sich nur teilweise vereinbaren: Das Bündner Urteil verlangt, dass der richtige Betrag aus dem Zahlungsbefehl ohne Weiteres hervorgeht, und hielt ein Versehen des Amtes für den Schuldner nicht für erkennbar; das Bundesgericht stellt in 5P.344/2006 auf das Vorwissen des Schuldners ab.
+Die Linien lassen sich nur teilweise vereinbaren: Das Bündner Urteil verlangt, dass der richtige Betrag aus dem Zahlungsbefehl ohne Weiteres hervorgeht, und hielt ein Versehen des Amtes für den Schuldner nicht für erkennbar; das Bundesgericht stellt in 5P.344/2006 auf das Vorwissen des Schuldners ab (im Rahmen der Willkürprüfung).
 
 Eine Betreibung unterbricht die Verjährung nur im Umfang des betriebenen Betrags; das rechtfertigt keinen Fantasiebetrag ([5A_223/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-223-2023_2024-03-22.html) E. 2.4; siehe [Art. 135 OR](/kommentar/or/art-135/)).
 
@@ -99,16 +103,16 @@ Die Bezeichnung eines Rechtsgrundes begrenzt den Streitgegenstand nicht. Er wird
 | «Kostenbeteiligung», Rechnungsnummer und Behandlungsdatum, nach Abrechnung und Mahnungen | genügend | Versicherungsgericht Aargau [VBE.2022.232](https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_007_VBE-2022-232_2022-12-16.pdf) E. 4.3 |
 | Darlehensrückzahlung «gemäss Vertrag» mit Datum | allfällige Mängel nur mit Beschwerde, keine Nichtigkeit | [5A_667/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-667-2021_2022-08-03.html) E. 6.2 |
 
-Ein in einer anderen Rubrik genannter Zweck kann mitgelesen werden: Die Angabe «Schadenersatz, Genugtuung. Dient zur Unterbrechung der Verjährungsfrist» liess Raum für Missverständnisse, machte den Zahlungsbefehl aber nicht nichtig ([BGE 142 III 210](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-210_2016.html#consideration_4.1) E. 4.1).
+Selbst das Fehlen jeglichen Hinweises auf den Forderungsgrund macht den Zahlungsbefehl noch nicht nichtig; bei der Angabe «Schadenersatz, Genugtuung. Dient zur Unterbrechung der Verjährungsfrist» hielt das Bundesgericht in einem Streit über die abgeurteilte Sache unterschiedliche Verständnisse des Forderungsgrunds für nicht ausgeschlossen ([BGE 142 III 210](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-210_2016.html#consideration_4.1) E. 4.1).
 
 ### 3. Periodische Leistungen und mehrere Forderungen
 
 Bei Unterhalt, Lohn oder Mietzins ist die Periode anzugeben; das blosse Stichwort genügt nicht ([5A_861/2013](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-861-2013_2014-04-15.html) E. 2.3; [BGE 141 III 173](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-173_2015.html#consideration_2.2.2) E. 2.2.2). Fehlt sie, ist der Zahlungsbefehl anfechtbar, nicht nichtig. Die Folgen reichen aber bis in die Rechtsöffnung:
 
 - Kantonsgericht Basel-Landschaft [410 25 58](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_001_410-2025-58_2025-07-29.pdf) E. 2.5 und 2.6: Trotz unterlassener Beschwerde darf das Rechtsöffnungsgericht die Rechtsöffnung verweigern, wenn die Forderungsidentität nicht feststeht; eine spätere Präzisierung im Rechtsöffnungsverfahren ist unbeachtlich. Die provisorische Rechtsöffnung für Fr. 22'156.25 wurde dennoch erteilt, weil sich Zeitraum und Zusammensetzung dem Mieter aus einer früheren Rechnung erschlossen.
-- [4A_304/2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-304-2024_2024-11-05.html) E. 6.4: Bei einer definitiven Rechtsöffnung für Kinderunterhalt, die nur ein «Gerichtsurteil» nannte, durfte die Erstinstanz die fehlende genaue Bezeichnung des Titels und die fehlende Berechnung nicht beanstanden; Verfahrensfehler wären mit Beschwerde zu rügen gewesen. Die nachträgliche Spezifizierung im Rechtsöffnungsgesuch wurde nicht beanstandet (E. 6.5).
+- [4A_304/2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-304-2024_2024-11-05.html) E. 6.4: Bei einer definitiven Rechtsöffnung für Kinderunterhalt, bei welcher der Zahlungsbefehl zwar die Periode (April 2022 bis Juni 2023), als Titel aber nur ein «Gerichtsurteil» nannte, durfte die Erstinstanz die fehlende genaue Bezeichnung des Titels und die fehlende Berechnung nicht beanstanden; Verfahrensfehler wären mit Beschwerde zu rügen gewesen. Die nachträgliche Spezifizierung im Rechtsöffnungsgesuch wurde nicht beanstandet (E. 6.5).
 
-Die beiden Urteile gewichten die Nachholbarkeit unterschiedlich. Für die Praxis ist die Perioden- und Summenangabe schon im Begehren der sichere Weg.
+Die beiden Urteile sind nur bedingt vergleichbar: In Basel-Landschaft ging die Periode aus dem Zahlungsbefehl nicht hervor, in 4A_304/2024 war sie angegeben, und es fehlten die genaue Bezeichnung des Titels und die Berechnung. Für die Praxis ist die Perioden- und Summenangabe schon im Begehren der sichere Weg.
 
 ### 4. Identität mit dem Titel
 
@@ -153,7 +157,7 @@ Aufgehobene oder nichtige Betreibungen werden nicht gelöscht, sondern mit einem
 
 ### 2. Kein Rechtsschutzinteresse
 
-Hat der Gläubiger auf die Weiterführung verzichtet, weil der Schuldner direkt an ihn zahlte, entfällt das schutzwürdige Interesse an der Feststellung der Nichtigkeit. Die direkte Zahlung führt weder zum Erlöschen noch zur Nichtigkeit der Betreibung; auch wenn sich Zahlung und Begehren kreuzen, bleibt der Zahlungsbefehl gültig ([5A_14/2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-14-2024_2024-04-09.html) E. 2.4.2 und 2.4.4, als Eventualbegründung; das Bundesgericht trat nicht ein).
+Das Obergericht Bern schrieb ein Beschwerdeverfahren gegen einen Zahlungsbefehl insoweit als gegenstandslos ab, weil es die Anzeige der Gläubigerin über die direkte Zahlung als Verzicht auf die Weiterführung wertete (wiedergegeben in [5A_14/2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-14-2024_2024-04-09.html) E. 2.1; vom Bundesgericht mangels hinreichender Rüge nicht geprüft). Nach der Eventualbegründung des Bundesgerichts führt die direkte Zahlung weder zum Erlöschen noch zur Nichtigkeit der Betreibung; auch wenn sich Zahlung und Begehren kreuzen, bleibt der Zahlungsbefehl gültig ([5A_14/2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-14-2024_2024-04-09.html) E. 2.4.2 und 2.4.4, als Eventualbegründung; das Bundesgericht trat nicht ein).
 
 ## H. Rechtsmissbrauch
 
@@ -163,10 +167,10 @@ Rechtsmissbräuchlich ist eine Betreibung, die offensichtlich Ziele verfolgt, di
 |---|---|
 | Fr. 100 Mio. ohne ansatzweise plausiblen Anspruch in dieser Höhe, auch nicht bei angeblicher Verjährungsunterbrechung ([5A_223/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-223-2023_2024-03-22.html) E. 3.2, 4.7) | Mehrfachbetreibungen an verschiedenen Arrestorten zur Prosequierung ([5A_729/2019](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-729-2019_2019-12-18.html) E. 4.3; [KSK 18 77](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2018-77_2020-07-13.pdf) E. 4.7) |
 | Zweite Betreibung über Fr. 1'392'000.– drei Tage vor der Vergleichsverhandlung, im Widerspruch zum eigenen Verhalten ([BGE 140 III 481](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-481_2014.html#consideration_2.3.3) E. 2.3.3) | Mahnspesen als Prämie mitbetrieben, Differenz Fr. 50.–; Höhe ist Sache des Rechtsvorschlags ([LP 16 53](https://entscheidsuche.ch/docs/VS_Gerichte/VS_BZG_999_LP-16-53_2017-09-15.pdf) E. 2.1, 2.2) |
-| Wiederholte Betreibungen über Fr. 775'000.– innert 15 Monaten ohne je Rechtsöffnung oder Klage zu verfolgen, mit Warnung des Schuldners an das Amt ([BGE 115 III 18](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-18_1989-03-17.html#consideration_3.) E. 3) | Ein einzelner Zahlungsbefehl, für sich allein betrachtet (im selben Urteil zum fünften Zahlungsbefehl; erst der Zusammenhang mit den früheren liess die Schikane erkennen) |
+| Wiederholte Betreibungen über Fr. 775'000.– innert 15 Monaten ohne je Rechtsöffnung oder Klage zu verfolgen, mit Warnung des Schuldners an das Amt ([BGE 115 III 18](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-18_1989-03-17.html#consideration_3.) E. 3; «grundsätzlich» rechtsmissbräuchlich, für den konkreten Fall offengelassen) | Ein einzelner Zahlungsbefehl, für sich allein betrachtet (im selben Urteil zum fünften Zahlungsbefehl; erst der Zusammenhang mit den früheren liess die Schikane erkennen) |
 | Schadenersatz Fr. 300 Mio. mit dem Stichwort «Schadenersatzansprüche», kurz nach Klage und Betreibung der Gegenseite, ohne jeden Anhaltspunkt: Zahlungsbefehl aufgehoben ([PS110127](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS110127_2011-09-30.pdf) E. 4) | Blosse Bestreitung des Bestands der Forderung ([PS110127](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS110127_2011-09-30.pdf) E. 4.3, 4.4) |
 
-Bei exorbitanten Beträgen darf vom Gläubiger im Beschwerdeverfahren verlangt werden, die Forderung plausibel zu machen; geprüft wird nur, ob die behaupteten Tatsachen, als wahr unterstellt, den Anspruch in dieser Höhe tragen könnten ([5A_223/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-223-2023_2024-03-22.html) E. 4.4). Das Amt darf beim Verdacht keine Erklärungen zum Anspruch verlangen und das Begehren nicht schon wegen Unglaubwürdigkeit abweisen; es greift nur bei ganz aussergewöhnlichen Fällen ein ([BGE 115 III 18](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-18_1989-03-17.html#consideration_3.) E. 3b). Es muss den Missbrauch auch nicht erkennen, den erst die Aufsichtsbehörde im kontradiktorischen Verfahren sieht ([BGE 140 III 481](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-481_2014.html#consideration_2.4) E. 2.4). Zum Ganzen siehe [Art. 2 ZGB](/kommentar/zgb/art-002/) und [Rechtsmissbrauch und Nichtigkeit](/themen/betreibung-und-rechtsvorschlag/#rechtsmissbrauch-nichtigkeit).
+Bei exorbitanten Beträgen darf vom Gläubiger im Beschwerdeverfahren verlangt werden, die Forderung plausibel zu machen; geprüft wird nur, ob die behaupteten Tatsachen, als wahr unterstellt, den Anspruch in dieser Höhe tragen könnten ([5A_223/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-223-2023_2024-03-22.html) E. 4.4). Das Amt darf beim Verdacht keine Erklärungen zum Anspruch verlangen und das Begehren nicht schon wegen Unglaubwürdigkeit abweisen; es greift nur bei ganz aussergewöhnlichen Fällen ein ([BGE 115 III 18](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-18_1989-03-17.html#consideration_3.) E. 3b). Es muss den Missbrauch auch nicht erkennen, den erst die Aufsichtsbehörde im kontradiktorischen Verfahren sieht ([BGE 140 III 481](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-481_2014.html#consideration_2.4) E. 2.4). Weiter geht das Obergericht Zürich, nach dem das Amt bei entsprechenden Anhaltspunkten befugt und sogar verpflichtet ist, die Ausstellung des Zahlungsbefehls zu verweigern ([PS110127](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS110127_2011-09-30.pdf) E. 4.1). Zum Ganzen siehe [Art. 2 ZGB](/kommentar/zgb/art-002/) und [Rechtsmissbrauch und Nichtigkeit](/themen/betreibung-und-rechtsvorschlag/#rechtsmissbrauch-nichtigkeit).
 
 ## Verfahren und Beweislast
 
@@ -174,7 +178,7 @@ Die Beschwerde richtet sich an die kantonale Aufsichtsbehörde; das Verfahren is
 
 ## Kantonale Praxisfragen
 
-- **Verweis auf Beilageblätter**: Graubünden lässt ihn zu, wenn sich die Angaben zweifelsfrei entnehmen lassen und dem Schuldner nach den Umständen verständlich sind ([KSK 18 77](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2018-77_2020-07-13.pdf) E. 4.4).
+- **Verweis auf Beilageblätter**: Graubünden lässt ihn zu, wenn sich die Angaben zweifelsfrei entnehmen lassen und dem Schuldner nach den Umständen verständlich sind; zudem musste der Schuldner die nötigen Kenntnisse schon bei Ausstellung des Zahlungsbefehls haben ([KSK 18 77](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2018-77_2020-07-13.pdf) E. 4.4).
 - **Falscher Zinsbeginn**: Graubünden hat einen Zahlungsbefehl als nichtig behandelt ([KSK 09 48](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2009-48_2009-10-06.pdf)); ein Schuldner, der sich nicht auf die Unklarheit verlassen will, beschwert sich dennoch innert zehn Tagen.
 - **Periodenangaben**: Basel-Landschaft lässt trotz unterlassener Beschwerde eine Abweisung der Rechtsöffnung zu ([410 25 58](https://entscheidsuche.ch/docs/BL_Gerichte/BL_KG_001_410-2025-58_2025-07-29.pdf) E. 2.5).
 - **Zahlungsbefehle mit dürftigem Grund**: Zürich hat die Aufhebung bei einem unverständlichen Freitext bestätigt ([PS160001](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS160001_2016-02-04.pdf)) und bei exorbitantem Betrag Rechtsmissbrauch bejaht ([PS110127](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS110127_2011-09-30.pdf)).

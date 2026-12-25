@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Zeilen zu SK.2023.23, CN.2026.1, BGE 116 IV 300 und 1C_116/2016 an den Volltexten nachgeprüft und berichtigt."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Erstfassung. Entscheide über entscheidsuche.ch geladen und an den angegebenen Stellen auszugsweise gelesen; BGE-Daten aus dem Urteilskopf bzw. dem Entscheidtext. Rechtskraft kantonaler und bundesstrafgerichtlicher Urteile nicht geprüft. BVGer-Entscheide nicht ausgewertet; Auswahl nicht abschliessend."
 ---
 
@@ -32,15 +36,15 @@ revisions:
 | [6B_599/2013](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-599-2013_2014-05-08.html) E. 2–3 | 08.05.2014 | Höchstmass der Strafart bindend; 20 Jahre für Mord bestätigt; Schwelle zur lebenslänglichen Strafe offengelassen. |
 | [BGE 132 IV 102](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-132-IV-102_2006.html) E. 9 | 14.11.2006 | Zusatzstrafe: zwei zeitige Strafen dürfen nicht über 20 Jahre führen; lebenslängliche Gesamtstrafe setzt lebenslängliche Grund- oder Zusatzstrafe voraus. |
 | [BGE 142 IV 265](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-142-IV-265_2016.html) E. 2.4 | 30.06.2016 | Methode der Zusatzstrafe bei retrospektiver Konkurrenz. |
-| [SK.2023.23](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_SK-2023-23_2024-05-15.pdf) (BStGer) E. 8.6, 10.1 | 15.05.2024 | Verbrechen gegen die Menschlichkeit: Asperation durch 20 Jahre begrenzt; besonders schwerer Fall nach Art. 264a Abs. 2 StGB verneint. Nicht rechtskräftig: Berufung CA.2025.3 hängig (Stand 1.12.2026). |
+| [SK.2023.23](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_SK-2023-23_2024-05-15.pdf) (BStGer) E. 8.6, 10.1 | 15.05.2024 | Verbrechen gegen die Menschlichkeit: Asperation durch 20 Jahre begrenzt; besonders schwerer Fall nach Art. 264a Abs. 2 StGB verneint. In der Berufung abgeändert: Urteil CA.2025.3 vom 1.12.2026 (nicht rechtskräftig) bejaht den besonders schweren Fall, lebenslänglich. |
 | [SK 2024 244](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_005_SK-2024-244_2025-02-07.pdf) (OGer BE) | 07.02.2025 | Einsatzstrafe 20 Jahre für Mord; weitere Delikte nicht mehr asperierbar. Rechtskraft nicht geprüft. |
-| [CN.2026.1](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_CN-2026-1_2026-12-01.pdf) (BStGer) | 01.12.2026 | Verlängerung der Sicherheitshaft; belegt die Hängigkeit der Berufung gegen SK.2023.23. |
+| [CN.2026.1](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_CN-2026-1_2026-12-01.pdf) (BStGer) | 01.12.2026 | Verlängerung der Sicherheitshaft; gibt Schuldspruch und Strafe des Berufungsurteils CA.2025.3 wieder (Prozessgeschichte lit. B.5). |
 
 ## Lebenslängliche Freiheitsstrafe
 
 | Entscheid | Datum | Kernsatz |
 |---|---|---|
-| [BGE 116 IV 300](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-116-IV-300_1990-11-22.html) E. 2 | 22.11.1990 | Altes Recht: bei Konkurrenz eines vermindert zurechnungsfähig begangenen Mordes mit weiterer Straftat lebenslänglich möglich. |
+| [BGE 116 IV 300](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-116-IV-300_1990-11-22.html) E. 2 | 22.11.1990 | Altes Recht: bei Konkurrenz eines vermindert zurechnungsfähig begangenen Mordes mit weiterer Straftat lebenslänglich möglich; nach BGE 132 IV 102 E. 9.1 beruhte die Schärfung auf der Mehrzahl der Morde. |
 | [BGE 141 IV 61](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-61_2015.html) E. 6 | 23.01.2015 | Lebenslänglich durch Konkurrenz bei mehreren so bedrohten Taten; qualifizierte Begründung. |
 | [6B_89/2012](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-89-2012_2012-06-29.html) E. 1 | 29.06.2012 | Keine «sauvagerie indescriptible» nötig; lebenslänglich hier namentlich im Vergleich zum Mittäter aufgehoben. |
 | [6B_748/2016](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-748-2016_2016-08-22.html) E. 7 | 22.08.2016 | 17 Jahre für Mord bestätigt; ungeklärtes Motiv führt nicht zur Mindeststrafe. |
@@ -65,7 +69,7 @@ revisions:
 | [VB.2022.00615](https://www.entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2022-00615_2023-05-09.html) (VGer ZH) | 09.05.2023 | Kein Entlassungsanspruch allein durch Zeitablauf; keine Konventionsverletzung. |
 | [7B_243/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-243-2023_2023-11-14.html) | 14.11.2023 | Bestätigung von VB.2022.00615: ungünstige Prognose nicht bundesrechtswidrig. |
 | [7B_482/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-482-2025_2025-10-02.html) | 02.10.2025 | Keine bedingte Entlassung aus lebenslänglicher Strafe mit Verwahrung nach 15 Jahren. |
-| [1C_116/2016](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-116-2016_2016-04-14.html) | 14.04.2016 | Auslieferung bei lebenslänglicher Strafe mit Entlassungsmöglichkeit nach 30 Jahren zulässig. |
+| [1C_116/2016](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-116-2016_2016-04-14.html) | 14.04.2016 | Auslieferung bei lebenslänglicher Strafe mit Entlassungsmöglichkeit nach 30 Jahren; Nichteintretensentscheid, kein besonders bedeutender Fall (E. 1.2). |
 
 ## Verfahren
 

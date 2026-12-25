@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit-Korrektur: Kernaussagen zu 5A_383/2017, 7B.236/2001 und 5A_859/2011 am Volltext berichtigt bzw. ergänzt."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Audit: Anker zu BGE 152 III 92 E. 4 berichtigt. Inhaltliche Befunde sind nicht angewendet."
   - date: 2026-12-25
     by: "Claude Code"
@@ -26,10 +30,10 @@ revisions:
 | [BGE 126 III 479](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-126-III-479_2000-10-30.html#consideration_2.) E. 2 | 30. Oktober 2000 | Keine Rechtskraftbescheinigung nötig, wenn sich die Vollstreckbarkeit klar aus dem Gesetz ergibt. |
 | [BGE 130 III 396](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-396_2004.html#consideration_1.2.3) E. 1.2.3 | 3. Juni 2004 | Keine Zustellfiktion für die Beseitigungsverfügung der Krankenkasse. |
 | [BGE 130 III 657](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-657_2004.html#consideration_2.2) E. 2 | 23. August 2004 | Aufschiebende Wirkung hemmt die gültig erlassene Konkursandrohung, hebt sie nicht auf. |
-| [7B.236/2001](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-236-2001_2001-12-20.html) E. 3 | 20. Dezember 2001 | Betreibungsamt prüft die Eröffnung des mit Rechtskraftbescheinigung versehenen Entscheids grundsätzlich nicht. |
+| [7B.236/2001](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-236-2001_2001-12-20.html) E. 3 | 20. Dezember 2001 | Betreibungsamt prüft die Eröffnung des mit Rechtskraftbescheinigung versehenen Entscheids grundsätzlich nicht; mit der späteren Rechtsprechung nicht vereinbar (5A_859/2011 E. 3.2; 5A_831/2023 E. 10). |
 | [7B.240/2004](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-240-2004_2005-01-14.html) E. 5 | 14. Januar 2005 | Kein Fristbeginn durch fingierte Zustellung trotz Zurückbehalteauftrag. |
 | [5A_487/2014](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-487-2014_2014-10-27.html) E. 2 | 27. Oktober 2014 | Umfang eines Rechtsvorschlags mangels neuen Vermögens ist nach dem Vertrauensprinzip auszulegen. |
-| [5A_383/2017](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-383-2017_2017-11-03.html) E. 4 | 3. November 2017 | Nichtigkeitsprüfung bei behauptetem Rechtsvorschlag auch nach verpasster Beschwerdefrist. |
+| [5A_383/2017](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-383-2017_2017-11-03.html) E. 4 | 3. November 2017 | Nach unbenutzter Beschwerdefrist ab Zustellung der Pfändungsurkunde ist die Fortsetzung trotz Rechtsvorschlags nur noch anfechtbar. |
 | [5A_577/2018](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-577-2018_2019-05-16.html) E. 3 | 16. Mai 2019 | Ohne materielle Leistungsverfügung keine Fortsetzung durch Krankenversicherer. |
 | [5A_783/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-783-2021_2021-12-03.html) E. 3 | 3. Dezember 2021 | Rechtsöffnungsentscheid mit Eröffnung vollstreckbar; Konkursandrohung auch bei hängiger Beschwerde ohne aufschiebende Wirkung. |
 | [5A_77/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-77-2021_2022-03-01.html) E. 3.3 | 1. März 2022 | Nachträgliche aufschiebende Wirkung im Aberkennungsverfahren hemmt nur. |
@@ -96,6 +100,6 @@ revisions:
 | [BGE 137 III 623](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-137-III-623_2011.html#consideration_3.) E. 3 | 2011 | Umrechnung zum Kurs am Tag des Betreibungsbegehrens. |
 | ZH [RT150211](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_RT150211_2016-03-10.pdf) E. 6.3 | 10. März 2016 | Erneute Umrechnung nach Art. 88 Abs. 4 SchKG zulässig. |
 | [7B.63/2003](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-63-2003_2003-07-02.html) E. 3 | 2. Juli 2003 | Arrestprosequierung; zurückgesandtes verfrühtes Begehren lebt nicht auf. |
-| [5A_859/2011](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-859-2011_2012-05-21.html) E. 3.1 | 21. Mai 2012 | Vorlage der Rechtskraftbescheinigung mit dem Begehren. |
+| [5A_859/2011](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-859-2011_2012-05-21.html) E. 3.1-3.2 | 21. Mai 2012 | Vorlage der Rechtskraftbescheinigung mit dem Begehren; keine Fortsetzung, wenn der Schuldner weder Vorladung noch Entscheid erhalten hat. |
 | [5A_1067/2020](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-1067-2020_2021-04-19.html) E. 2.6 | 19. April 2021 | Arrest: 20 Tage für das Fortsetzungsbegehren, auch nach Beseitigung des Rechtsvorschlags. |
 | ZH [PS180077](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS180077_2018-06-25.pdf) | 25. Juni 2018 | Rückweisung des Begehrens ohne vollstreckbaren Sachentscheid. |

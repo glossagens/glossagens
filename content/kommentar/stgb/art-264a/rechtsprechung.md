@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 264a StGB"
 weight: 99
 date: 2026-11-16
-lastmod: 2026-11-16
+lastmod: 2026-12-25
 description: "Übersicht der massgebenden Leitentscheide und weiteren Gerichtsentscheide zu Art. 264a StGB (Verbrechen gegen die Menschlichkeit)."
 tags: ["Rechtsprechung", "StGB", "Völkerstrafrecht", "Verbrechen gegen die Menschlichkeit"]
 revisions:
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Fall Sonko nachgeführt: Berufungsurteil CA.2025.3 vom 1. Dezember 2026 (nicht rechtskräftig), Wiedergabe nach BStGer CN.2026.1 (Volltext geprüft); übriger Text nicht geprüft"
   - date: 2026-11-16
     by: "Glossagens Agent"
     model: "google/gemini-2.5-pro"
@@ -27,7 +31,13 @@ revisions:
 ### [BStGer SK.2023.23 vom 15. Mai 2024](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_SK-2023-23_2024-05-15.pdf)
 - **Thema**: Erstinstanzliche Verurteilung wegen mehrfacher Verbrechen gegen die Menschlichkeit (Fall Ousman Sonko)
 - **Kernaussage**: Die Strafkammer des Bundesstrafgerichts verurteilte den ehemaligen gambischen Innenminister Ousman Sonko wegen mehrfacher Verbrechen gegen die Menschlichkeit (vorsätzliche Tötung nach Art. 264a Abs. 1 lit. a StGB, mehrfache Folter nach Art. 264a Abs. 1 lit. f StGB, Freiheitsentzug nach Art. 264a Abs. 1 lit. d StGB und Vergewaltigung nach Art. 264a Abs. 1 lit. g StGB) zu einer Freiheitsstrafe von 20 Jahren und zu 15 Jahren Landesverweisung. Das Gericht bejahte einen staatlich gelenkten, systematischen Angriff des Regimes von Präsident Yahya Jammeh gegen die Zivilbevölkerung und die politische Opposition, in dessen Kontext sich die Handlungen des Beschuldigten als Mittäter oder Vorgesetzter einfügten.
+- **Instanzenzug**: In der Berufung abgeändert durch CA.2025.3 vom 1. Dezember 2026 (nicht rechtskräftig).
 - **Einschlägig für**: Gesamttatkontext, Tötung, Folter, Vergewaltigung, Freiheitsentzug, Vorgesetztenverantwortlichkeit
+
+### [BStGer CN.2026.1 vom 1. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_CN-2026-1_2026-12-01.pdf)
+- **Thema**: Sicherheitshaft nach Eröffnung des Berufungsurteils CA.2025.3 (Fall Ousman Sonko)
+- **Kernaussage**: Gibt Schuldspruch und Strafe des Berufungsurteils wieder: unter anderem besonders schwere Fälle nach Art. 264a Abs. 1 lit. a i.V.m. Abs. 2 StGB und eine lebenslängliche Freiheitsstrafe (lit. B.5, E. 3.1.3).
+- **Einschlägig für**: Verfahrensstand im Fall Sonko, Sicherheitshaft
 
 ### [BStGer CA.2022.8 vom 30. Mai 2023](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_CA-2022-8_2023-05-30.pdf)
 - **Thema**: Berufungsurteil gegen einen liberianischen Kriegsherrn (Fall Alieu Kosiah); Verbrechen gegen die Menschlichkeit und Kriegsverbrechen

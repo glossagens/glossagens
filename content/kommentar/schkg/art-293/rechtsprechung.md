@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Kernaussagen zu 5A_898/2024 und ZG BZ 2025 106 an den Kommentar angeglichen."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Audit: Urteilsdatum von OGer ZH PS260005 nach dem Urteilskopf berichtigt (02.03.2026 statt 25.02.2026)."
   - date: 2026-12-25
     by: "Claude Code"
@@ -24,7 +28,7 @@ Zurück zum [Kommentar zu Art. 293 SchKG](../). Die Auswahl ist nicht abschliess
 |---|---|---|
 | [BGE 147 III 226](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-147-III-226_2021.html) | 18.03.2021 | Tiefe Anforderungen an die provisorische Stundung; Untersuchungsgrundsatz; Konkurs ex nunc |
 | [BGE 142 III 364](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-364_2016.html) | 2016 | Verweigerung mit Konkurseröffnung ist keine vorsorgliche Massnahme; verfrühte oder missbräuchliche Gesuche |
-| [5A_898/2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-898-2024_2025-05-19.html) | 19.05.2025 | Verbesserung bei fehlenden Unterlagen; Nichteintreten ohne Konkurs; Abweisung ohne Nachfrist im Einzelfall |
+| [5A_898/2024](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-898-2024_2025-05-19.html) | 19.05.2025 | Verbesserung bei fehlenden Unterlagen; Nichteintreten ohne Konkurs; unterbliebene Nachfrist nicht gerügt |
 | [5A_510/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-510-2023_2023-11-16.html) | 16.11.2023 | Anforderungen an Gesuch und schriftlichen Sanierungsplan; Konkurs bestätigt |
 | [5A_481/2023](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-481-2023_2023-11-29.html) | 29.11.2023 | Begründungspflicht trotz Glaubhaftmachung; hypothetischer Investor |
 | [5A_556/2021](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-556-2021_2022-09-20.html) | 20.09.2022 | Aussetzung nach Art. 173a, Koordination, Konkurs ohne Gläubigerantrag |
@@ -48,7 +52,7 @@ Zurück zum [Kommentar zu Art. 293 SchKG](../). Die Auswahl ist nicht abschliess
 | [KGer GR KSK 2021 13](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_003_KSK-2021-13_2021-06-02.pdf) | 02.06.2021 | Offensichtliche Aussichtslosigkeit; vorweggenommene Beweiswürdigung |
 | [OGer ZG BZ 2023 62](https://entscheidsuche.ch/docs/ZG_Obergericht/ZG_OG_003_BZ-2023-62_2023-08-22.pdf) | 22.08.2023 | Missbrauchskontrolle; bei Zweifel Stundung bewilligen |
 | [OGer ZG BZ 2024 21](https://entscheidsuche.ch/docs/ZG_Obergericht/ZG_OG_003_BZ-2024-21_2024-05-21.pdf) | 21.05.2024 | Nachbesserung bei fehlenden Unterlagen |
-| [OGer ZG BZ 2025 106](https://entscheidsuche.ch/docs/ZG_Obergericht/ZG_OG_003_BZ-2025-106_2025-12-16.pdf) | 16.12.2025 | Sanierung von Einigung mit Hauptgläubiger abhängig: illusorisch |
+| [OGer ZG BZ 2025 106](https://entscheidsuche.ch/docs/ZG_Obergericht/ZG_OG_003_BZ-2025-106_2025-12-16.pdf) | 16.12.2025 | Sanierung von Einigung mit Hauptgläubiger abhängig: illusorisch (Aussetzung nach Art. 173a) |
 | [OGer TG RBOG 2023 Nr. 32](https://www.entscheidsuche.ch/docs/TG_OG/TG_OG_001_RBOG-2023-Nr--32_2023.html) | 15.02.2023 | Höhere Anforderungen an die definitive Stundung; Novenverbot |
 | [TC VD CPF 2024/177](https://www.entscheidsuche.ch/docs/VD_FindInfo/VD_TC_009_454dd94e-fe47-482c-a634-c8f0969f9df7.pdf) | 11.09.2024 | Widerruf bei fehlendem Plan und fehlenden Abschlüssen |
 

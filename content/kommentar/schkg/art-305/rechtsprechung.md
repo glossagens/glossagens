@@ -9,6 +9,10 @@ revisions:
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
+    note: "Audit: Kernaussage zu 5C.309/2006 berichtigt und zu BGE 106 III 34 ergänzt; am Volltext geprüft."
+  - date: 2026-12-25
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
     note: "Neuanlage. Entscheide im Volltext von entscheidsuche.ch geladen und an den verwendeten Stellen gelesen; Rechtskraft kantonaler Entscheide nicht geprüft; Auswahl ohne Anspruch auf Vollständigkeit."
 ---
 
@@ -45,7 +49,7 @@ Zum [Kommentar zu Art. 305 SchKG](/kommentar/schkg/art-305/).
 | Entscheid | Datum | Kernaussage |
 |---|---|---|
 | [EVG H 162/2001](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_H-162-2001_2005-09-15.html) | 15.09.2005 | Zustimmung ohne Vorgehen nach Art. 303 verwirkt Ansprüche gegen Mitverpflichtete. |
-| [BGer 5C.309/2006](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5C-309-2006_2007-03-05.html) | 05.03.2007 | Einholen der Stellungnahme des Mitbürgen wahrt die Rechte. |
+| [BGer 5C.309/2006](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5C-309-2006_2007-03-05.html) | 05.03.2007 | Rechte gewahrt, wenn der Gläubiger die Weisung des Mitbürgen einholt und befolgt; blosses Anfragen genügt nicht. |
 | [BGE 71 IV 33](https://entscheidsuche.ch/docs/CH_UNIBE/CH_BGB_006_BGE-71-IV-33.pdf) | 02.02.1945 | Stimmenkauf setzt weder Zustandekommen noch Kausalität voraus. |
 | [BGE 86 III 94](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-86-III-94_1960-10-14.html#consideration_5.) | 14.10.1960 | Durch Vorteilsversprechen erwirkte Vollmachten sind ungültig (Konkurs). |
 
@@ -53,7 +57,7 @@ Zum [Kommentar zu Art. 305 SchKG](/kommentar/schkg/art-305/).
 
 | Entscheid | Datum | Kernaussage |
 |---|---|---|
-| [BGE 106 III 34](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-106-III-34_1980-07-03.html#consideration_2.) | 03.07.1980 | Bei erfüllten Voraussetzungen Anspruch auf Bestätigung. |
+| [BGE 106 III 34](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-106-III-34_1980-07-03.html#consideration_2.) | 03.07.1980 | Bei erfüllten Voraussetzungen Anspruch auf Bestätigung; keine stillschweigende Zustimmung. |
 | [BGE 122 III 398](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-122-III-398_1996-09-23.html#consideration_2.) | 23.09.1996 | Nichteintreten ohne Widerspruch vor erster Instanz nicht willkürlich. |
 | [BGer 5P.164/2003](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5P-164-2003_2003-10-29.html) | 29.10.2003 | Aufhebung einer verweigerten Homologation; Postposition offengelassen. |
 | [BGer 5A_768/2010](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-768-2010_2010-12-02.html) | 02.12.2010 | Ausgeschlossene Gläubigerin nur insoweit legitimiert; verspätete Eingabe. |
