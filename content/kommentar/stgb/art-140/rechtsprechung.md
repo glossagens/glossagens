@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 140 StGB"
 weight: 99
 date: 2026-07-04
-lastmod: "2026-10-20"
+lastmod: "2026-12-25"
 description: "Übersicht der massgebenden Rechtsprechung zu Art. 140 StGB — Raub: Nötigungsmittel, Handtaschenraub vs. Entreissdiebstahl, Zeitfenster des räuberischen Diebstahls, Ausschluss bei Betäubungsmitteln, Waffenqualifikation und Alltagsgegenstände, Zweierbande, besondere Gefährlichkeit, Lebensgefahr und Grausamkeit."
 tags: ["Rechtsprechung", "StGB", "Raub", "Diebstahl", "Schusswaffe", "Bande", "Gefährlichkeit", "Lebensgefahr", "Besonderer Teil"]
 revisions:
+  - date: 2026-12-25
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung von BStGer BG.2026.90 vom 26. November 2026 (Gerichtsstandsentscheid, in dubio pro duriore) unter «II. Weitere Bundesgerichts- und kantonale Entscheide»: Abgrenzung von Art. 140 Ziff. 3 Abs. 3 StGB und Art. 140 Ziff. 4 StGB beim Würgen bis zur vorgetäuschten Ohnmacht. Volltext via swiss-caselaw (get_decision, Originalquelle bstger.weblaw.ch) und entscheidsuche.ch (CH_BSTG_001_BG-2026-90_2026-11-26.pdf) wörtlich geprüft; Verlinkung verbatim auf entscheidsuche.ch (PDF ohne Anker)."
   - date: 2026-10-20
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -121,6 +125,14 @@ revisions:
 - **Sachverhalt**: Eishockeyfans schlugen und traten rivalisierende Fans im Zug und entrissen ihnen Vereinsfahnen und Fanschals als «Trophäen» für das nächste Derby. Der Beschuldigte berief sich auf ein «Fanritual» und fehlenden materiellen Marktwert.
 - **Kernaussage**: Motive wie Provokation oder Demütigung lassen die Bereicherungsabsicht nicht entfallen. Der Vermögensvorteil kann im Gebrauchswert und im Besitz an sich liegen. Das Erbeuten einer Trophäe, die im Fankreis Ansehen verschafft, begründet einen relevanten Vermögenswert. Art. 140 Ziff. 1 StGB ist vollendet (E. 2.5).
 - **Einschlägig für**: Art. 140 Ziff. 1 Abs. 1 StGB — Bereicherungsabsicht, ideeller Wert.
+
+---
+
+### [BStGer BG.2026.90 vom 26. November 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-90_2026-11-26.pdf) E. 2, 3.3.2, 3.5.1–3.5.3 — Gerichtsstandsentscheid: Besondere Gefährlichkeit vs. Lebensgefahr beim Würgen bis zur vorgetäuschten Ohnmacht
+
+- **Sachverhalt**: Interkantonaler Gerichtsstandskonflikt (Art. 40 Abs. 2 StPO) zwischen den Kantonen Aargau und Solothurn — *kein Sachurteil*, sondern Beurteilung der vorläufigen Verdachtslage. Dem körperlich überlegenen Beschuldigten wird u.a. vorgeworfen, am 24. Juli 2026 in Olten seiner Ex-Partnerin aufgelauert und versucht zu haben, ihr die Handtasche (mit Mobiltelefon und Wohnungsschlüssel) wegzureissen. Als sie die Tasche festhielt, würgte er sie von hinten mit dem linken Arm bzw. der linken Hand. Ihre Abwehrversuche (Kratzen, Schlagen bzw. Kneifen gemäss Vollzugsprotokoll) blieben wirkungslos; da sie befürchtete, das Bewusstsein zu verlieren, stellte sie sich ohnmächtig, worauf der Beschuldigte von ihr abliess und sich mit der Handtasche entfernte. Ein Spitalbericht lag nicht vor; Dauer des Würgegriffs und konkrete Strangulationsfolgen gingen aus den Aussagen nicht hervor, doch gab die Geschädigte an, die Folgen eine Woche später noch zu spüren. Die Oberstaatsanwaltschaft Aargau beantragte die Zuständigkeit Solothurns (versuchte vorsätzliche Tötung, eventualiter Art. 140 Ziff. 4 oder Ziff. 3 StGB). Die Beschwerdekammer hiess das Gesuch gut und erklärte die Strafverfolgungsbehörden des Kantons Solothurn für berechtigt und verpflichtet, die B. zur Last gelegten Straftaten zu verfolgen und zu beurteilen (keine Gerichtsgebühr).
+- **Kernaussage**: Im Gerichtsstandsverfahren gilt auf Basis der aktuellen Verdachtslage der Grundsatz *in dubio pro duriore* (E. 2). Dass der Beschuldigte abliess, sobald sich das Opfer ohnmächtig stellte, spricht gegen einen Tötungsvorsatz; Art. 111 StGB scheidet für die Gerichtsstandsbestimmung aus (E. 3.5.1). Für Art. 140 Ziff. 3 Abs. 3 StGB genügt die Schaffung einer konkreten Gefahr (auch ohne Verletzungen) mit Eventualvorsatz; bei Würgevorfällen setzt eine unmittelbare Lebensgefahr nach Art. 140 Ziff. 4 StGB demgegenüber eine naheliegende, konkrete, unmittelbare, akute und hochgradige Lebensgefahr voraus, die namentlich bei Stauungsblutungen oder Asphyxiesymptomen angenommen wird, aber nicht zwingend äusserliche Verletzungen oder Bewusstlosigkeit bedingt (E. 3.3.2). Angesichts der körperlichen Überlegenheit, des Fehlens einer Abwehrchance, der vorgetäuschten Bewusstlosigkeit, der noch eine Woche später spürbaren Folgen und des Ablassens erst nach Wegfall der Gegenwehr ist der Würgegriff im Rahmen von *in dubio pro duriore* (einschliesslich Eventualvorsatz bezüglich der Gefährdung) vorläufig unter Art. 140 Ziff. 3 Abs. 3 StGB zu subsumieren; hingegen fehlen konkrete Hinweise auf eine Lebensgefahr i.S.v. Art. 140 Ziff. 4 StGB (E. 3.5.2 f.). Die Frage nach Art. 190 Abs. 2 StGB konnte damit offenbleiben (E. 3.5.3).
+- **Einschlägig für**: Art. 140 Ziff. 3 Abs. 3, Ziff. 4 StGB; Art. 34 Abs. 1, Art. 40 Abs. 2 StPO — Abgrenzung besondere Gefährlichkeit vs. Lebensgefahr, Würgen/Strangulation, Gerichtsstand (*in dubio pro duriore*).
 
 ---
 

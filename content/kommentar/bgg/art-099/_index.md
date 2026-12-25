@@ -2,10 +2,14 @@
 title: "Art. 99 — Neue Tatsachen und Beweismittel"
 weight: 99
 date: 2026-06-13
-lastmod: 2026-10-26
+lastmod: 2026-12-25
 description: "Kommentar zu Art. 99 BGG – Novenrecht vor Bundesgericht, unechte und echte Noven, Kognition des Bundesgerichts"
 tags: ["BGG", "Noven", "Beweismittel", "Kognition", "Beschwerde"]
 revisions:
+  - date: 2026-12-25
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Nachführung von BGer 5A_1203/2026 vom 15. Dezember 2026 (publiziert am 24.12.2026, fr.): Zulässigkeit einer erst nach dem angefochtenen Entscheid erstellten Zahlungsbestätigung als neues Beweismittel zum Nachweis der fristgerechten Bezahlung des kantonalen Kostenvorschusses (Ausnahme bei Zulässigkeitsfragen des kantonalen Rechtsmittels, Verweis auf Art. 99 BGG via Bovey sowie BGer 5A_582/2026 E. 2.3 und 5A_794/2025). Volltexte via swiss-caselaw (get_decision) und entscheidsuche.ch (CH_BGer_005_5A-1203-2026_2026-12-15) geprüft."
   - date: 2026-10-26
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -38,13 +42,14 @@ revisions:
 
 **(a) Unechte Noven** sind Tatsachen und Beweismittel, die bereits im Zeitpunkt des vorinstanzlichen Verfahrens existierten, aber aus berechtigtem Grund nicht vorgebracht werden konnten. Unechte Noven sind zulässig, wenn der angefochtene Entscheid dazu Anlass gibt (Art. 99 Abs. 1 BGG).
 
-**(b) Echte Noven** sind Tatsachen, die sich erst **nach dem vorinstanzlichen Entscheid** ereignet haben. Echte Noven sind vor Bundesgericht **grundsätzlich unzulässig** — der angefochtene Entscheid kann nicht dazu Anlass geben, Tatsachen zu berücksichtigen, die zum Zeitpunkt seines Erlasses noch gar nicht existierten (BGE 149 III 465 E. 5.5.1; BGE 148 I 160 E. 1.7).
+**(b) Echte Noven** sind Tatsachen, die sich erst **nach dem vorinstanzlichen Entscheid** ereignet haben. Echte Noven sind vor Bundesgericht **grundsätzlich unzulässig** — der angefochtene Entscheid kann nicht dazu Anlass geben, Tatsachen zu berücksichtigen, die zum Zeitpunkt seines Erlasses noch gar nicht existierten (BGE 149 III 465 E. 5.5.1; BGE 148 I 160 E. 1.7). Davon zu unterscheiden sind erst nach dem angefochtenen Entscheid erstellte **Beweismittel** über eine bereits *vor* dem Entscheid eingetretene verfahrensrelevante Tatsache: So hat das Bundesgericht eine nach einem Nichteintretensentscheid ausgestellte Zahlungsbestätigung (*«pièce nouvelle, postérieure à l'arrêt entrepris»*) über die rechtzeitig erfolgte Bezahlung des kantonalen Kostenvorschusses zugelassen, weil sie die Zulässigkeit des kantonalen Rechtsmittels betrifft ([BGer 5A_1203/2026 vom 15. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-1203-2026_2026-12-15.html), mit Verweis auf Bovey, Commentaire de la LTF, 3. Aufl. 2022, N 23 zu Art. 99 BGG, sowie [BGer 5A_582/2026 vom 18. August 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-582-2026_2026-08-18.html) E. 2.3 und [BGer 5A_794/2025 vom 5. Dezember 2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-794-2025_2025-12-05.html) E. 2.3 zur Ausnahme nach Art. 99 Abs. 1 BGG).
 
 **4** Die Abgrenzung zwischen echten und unechten Noven ist in der Praxis häufig streitig. Typische Konstellationen:
 
 - Ein nach dem angefochtenen Entscheid abgeschlossener Arbeitsvertrag ist ein **echtes Novum** und damit unzulässig (BGer 8C_3/2026 E. 6.2.4.1).
 - Ein im kantonalen Verfahren bereits existierendes, aber aus berechtigtem Grund nicht vorgebrachtes Beweismittel ist ein **unechtes Novum** und kann zulässig sein.
 - Eine nachträgliche Änderung der Rechtsprechung ist kein Novum im Sinne von Art. 99 BGG, sondern eine Frage der rechtlichen Würdigung.
+- Eine erst **nach dem angefochtenen Entscheid ausgestellte Zahlungsbestätigung**, die eine bereits vor dem Entscheid erfolgte, fristgerechte Bezahlung des kantonalen Kostenvorschusses belegt, ist vor Bundesgericht zulässig, soweit sie die Zulässigkeit des kantonalen Rechtsmittels betrifft ([BGer 5A_1203/2026 vom 15. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-1203-2026_2026-12-15.html)).
 
 ### III. Voraussetzungen der Zulässigkeit (Abs. 1)
 
@@ -72,6 +77,7 @@ revisions:
 
 ### VII. Kasuistik
 
+- **[BGer 5A_1203/2026 vom 15. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-1203-2026_2026-12-15.html)** (Präsidialentscheid ohne nummerierte Erwägungen): Die Genfer Cour de justice trat auf ein kantonales Rechtsmittel mangels Bezahlung des Kostenvorschusses von CHF 500.– innert Nachfrist nicht ein. Eine erst nach dem angefochtenen Entscheid erstellte Zahlungsbestätigung (*«pièce nouvelle, postérieure à l'arrêt entrepris»*), welche die fristgerechte Überweisung vom PostFinance-Konto des Direktors der Beschwerdeführerin belegte, wurde vom Bundesgericht berücksichtigt, weil sie die Zulässigkeit des kantonalen Rechtsmittels betrifft (Verweis auf Art. 99 BGG via Bovey sowie [BGer 5A_582/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-582-2026_2026-08-18.html) E. 2.3 und [BGer 5A_794/2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-794-2025_2025-12-05.html) E. 2.3). Gutheissung, Aufhebung des Nichteintretensentscheids und Rückweisung zum Eintreten.
 - **[BGer 6B_403/2025 vom 16. September 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_403_2025), E. 6.3.2 & 6.4**: Echte Noven sind im bundesgerichtlichen Verfahren ausnahmslos unzulässig (Bestätigung von BGE 149 III 465 E. 5.5.1 und BGE 148 V 174 E. 2.2). Auch bei der Prüfung einer obligatorischen Landesverweisung (Art. 66a StGB) kann eine erst nach dem Berufungsurteil eingetretene Schwangerschaft der Partnerin vor Bundesgericht nicht vorgebracht werden; der Rechtsschutz ist auf das kantonale Revisionsverfahren (Art. 410 StPO) verwiesen.
 - **[BGE 149 III 465, E. 5.5.1](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=BGE_149_III_465)**: Echte Noven nach dem angefochtenen Urteil sind vor Bundesgericht grundsätzlich unzulässig. Neue Arbeitsverträge nach dem vorinstanzlichen Urteil können nicht berücksichtigt werden.
 - **[BGE 148 I 160, E. 1.7](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=BGE_148_I_160)**: Bestätigung der Grundsätze zu echten und unechten Noven im Verwaltungsrecht.

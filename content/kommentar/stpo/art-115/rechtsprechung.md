@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 115 StPO"
 weight: 99
 date: 2026-07-11
-lastmod: 2026-10-23
+lastmod: 2026-12-25
 description: "Übersicht der Rechtsprechung zu Art. 115 StPO – Begriff der geschädigten Person: Leitentscheide zur Rechtsgutstheorie, zu Kollektiv- und Verkehrsdelikten, Urkunden- und Konkursdelikten, juristischen Personen vs. Erbengemeinschaft, Zession und SchKG-Abtretung sowie zur Strafantragsfiktion."
 tags: ["Rechtsprechung", "StPO", "Geschädigte Person", "Rechtsgutstheorie", "Privatklägerschaft", "Reflexschaden", "Zession"]
 revisions:
+  - date: 2026-12-25
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 7B_353/2026 vom 1. Dezember 2026 (publiziert am 24.12.2026, italienisch; fehlende Geschädigtenstellung des Treugebers bzw. wirtschaftlich Berechtigten bei ungetreuer Geschäftsbesorgung wegen Eigentumsübergangs im Treuhandverhältnis; rechtliches Gehör bei Qualifizierung als Treuhandverhältnis). Volltext via swiss-caselaw (get_decision) und entscheidsuche (fetch_document, ID CH_BGer_007_7B-353-2026_2026-12-01) geprüft; auf entscheidsuche.ch verlinkt."
   - date: 2026-10-23
     by: "Hermes Agent"
     model: "glm-5.2"
@@ -74,6 +78,12 @@ revisions:
 
 ## II. Weitere Entscheide des Bundesgerichts (BGer)
 
+### [BGer 7B_353/2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-353-2026_2026-12-01.html) (1. Dezember 2026)
+- **Thema**: Fehlende Geschädigtenstellung des Treugebers bzw. wirtschaftlich Berechtigten bei ungetreuer Geschäftsbesorgung; rechtliches Gehör bei rechtlicher Qualifizierung als Treuhandverhältnis (italienisch)
+- **Sachverhalt**: Ein Anzeiger erstattete im Kanton Tessin Strafanzeige wegen ungetreuer Geschäftsbesorgung (*amministrazione infedele*). Bei den fraglichen Aktien- und Geldtransfers hatte er sich zur Abschirmung seiner Vermögenswerte (u.a. aus steuerlichen Gründen und gegenüber seiner ersten Ehefrau) treuhänderisch einer in eigenem Namen handelnden Mittelsperson bedient. Die Staatsanwaltschaft verfügte die Nichtanhandnahme; die Tessiner Beschwerdekammer trat mangels Geschädigtenstellung nicht auf die Beschwerde ein.
+- **Kernaussage**: Ein Treuhandverhältnis bewirkt zivilrechtlich den Übergang des Eigentums auf den Treuhänder, sodass der Treugeber bloss über einen schuldrechtlichen Rückerstattungsanspruch verfügt (mit Verweis auf BGer 1B_498/2017 E. 4.2). Der bloss wirtschaftlich Berechtigte erleidet mangels Eigentums keinen unmittelbaren Schaden und ist nicht geschädigte Person i.S.v. Art. 115 Abs. 1 StPO (E. 4.2, 4.3.2 und 4.4). Weder vertragliche Ansprüche gegenüber dem Treuhänder (Art. 400 Abs. 1, Art. 475 Abs. 1, Art. 318 OR) noch ein angerufener Anspruch nach Art. 401 Abs. 1 OR begründen eine unmittelbare Rechtsgutsträgerschaft gegenüber dem angezeigten Dritten (E. 4.4). Zudem verletzt die gerichtliche Qualifizierung des festgestellten Sachverhalts als Treuhandverhältnis bei der von Amtes wegen vorgenommenen Prüfung der Beschwerdelegitimation das rechtliche Gehör (Art. 29 Abs. 2 BV) nicht, zumal es sich nicht um ein neues und unvorhersehbares Thema handelte und der Beschwerdeführer anwaltlich vertreten war (E. 2.3).
+- **Einschlägig für**: Abs. 1 (Vermögensdelikte, Trägerschaft, Treuhandverhältnis, Unmittelbarkeit); rechtliches Gehör
+
 ### [BGer 6B_840/2025](https://mcp.opencaselaw.ch/entscheid/bger_6B_840_2025) (9. September 2026)
 - **Thema**: Schadloshaltung durch den Täter und Massgeblichkeit des Anklagesachverhalts (Art. 158, 251 StGB)
 - **Sachverhalt**: Eine Bankkundenberaterin überwies eigenmächtig USD 1'249'000.-- von Konten anderer Kunden auf das Konto eines von ihr betreuten Kunden, um dessen Shortfall aus Gold-Forward-Geschäften zu beseitigen. Sie wurde im abgekürzten Verfahren der mehrfachen ungetreuen Geschäftsbesorgung und Urkundenfälschung schuldig gesprochen. Der Kunde konstituierte sich nachträglich als Privatkläger und griff die Berufung auf.
@@ -125,4 +135,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 23. Oktober 2026*
+*Letzte Aktualisierung: 25. Dezember 2026*

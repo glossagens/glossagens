@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 34 StPO"
 weight: 99
 date: "2026-07-12"
-lastmod: 2026-08-22
+lastmod: 2026-12-25
 description: "Übersicht der Entscheide zu Art. 34 StPO — Durch Begehungsort bestimmte Zuständigkeit"
 tags: ["Rechtsprechung", "StPO", "Zuständigkeit", "Gerichtsstand", "Verfahrenseinheit"]
 revisions:
+  - date: 2026-12-25
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BStGer BG.2026.90 vom 26. November 2026 unter C. Gerichtsstandskonflikte ergänzt (bestehende Gliederung A./B./C. und Anker erhalten). Volltext via swiss-caselaw (BG.2026.90) und entscheidsuche (CH_BSTG_001_BG-2026-90_2026-11-26, PDF-document_url ohne Anker) verifiziert."
   - date: 2026-08-22
     by: "Claude Code"
     model: "claude-opus-5"
@@ -26,6 +30,7 @@ revisions:
 
 Die folgende Übersicht enthält Entscheide des Bundesstrafgerichts, die sich mit Gerichtsstandskonflikten im Zusammenhang mit Art. 34 StPO befassen:
 
+- **Schwerste-Tat-Prinzip und *in dubio pro duriore* bei Deliktsmehrheit (Würgevorfall beim Raub):** [BStGer BG.2026.90 vom 26. November 2026, E. 2, E. 3.1 und E. 3.5.1–3.6](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-90_2026-11-26.pdf): Gerichtsstandskonflikt (Art. 40 Abs. 2 StPO) zwischen den Kantonen Aargau und Solothurn. **Sachverhalt:** Gegen den Beschuldigten B. liefen Strafverfahren im Kanton Solothurn (u.a. wegen eines Vorfalls vom 24. Juli 2026 in Olten/SO, bei dem er der geschädigten Person A. nach deren Schilderung bei der Wegnahme ihrer Handtasche von hinten so lange den Hals würgte, bis sie sich bewusstlos stellte) und im Kanton Aargau (u.a. wegen Diebstahls, Hausfriedensbruchs, Raubs, Drohung und mehrfacher Vergewaltigung). Aargau machte gestützt auf Art. 34 Abs. 1 StPO die Zuständigkeit Solothurns wegen eines versuchten Tötungsdelikts oder eines qualifizierten Raubs nach [Art. 140 Ziff. 3 bzw. 4 StGB](/kommentar/stgb/art-140/) geltend, während Solothurn eine Vergewaltigung nach Art. 190 Abs. 2 StGB im Kanton Aargau als schwerer erachtete. **Kernaussage:** Für den Gerichtsstand ist die aktuelle Verdachtslage massgebend; nach dem Grundsatz *in dubio pro duriore* ist im Zweifelsfall auf den ungünstigeren Sachverhalt bzw. das schwerere Delikt abzustellen (E. 2). Da der Beschuldigte abliess, als A. Bewusstlosigkeit vortäuschte, scheidet ein Tötungsvorsatz (Art. 111 i.V.m. Art. 22 Abs. 1 StGB) aus (E. 3.5.1). Mangels konkreter Hinweise auf eine unmittelbare, akute und hochgradige Lebensgefahr entfällt auch Art. 140 Ziff. 4 StGB; gestützt auf die körperliche Überlegenheit, die geschilderte Abwehrlosigkeit und die nach einer Woche noch spürbaren Folgen lässt sich der Vorfall jedoch *in dubio pro duriore* eventualvorsätzlich unter die besondere Gefährlichkeit gemäss Art. 140 Ziff. 3 Abs. 3 StGB subsumieren (E. 3.5.2). Damit ist der Kanton Solothurn für die Verfolgung und Beurteilung sämtlicher Taten zuständig; ob im Kanton Aargau auch nach Art. 190 Abs. 2 StGB zu ermitteln ist, konnte dahingestellt bleiben (E. 3.5.3–3.6, Dispositiv Ziff. 1).
 - [BStGer BG.2014.10 vom 10. Juni 2014](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2014.10): Gerichtsstandskonflikt (Art. 40 Abs. 2 StPO).
 - [BStGer BG.2011.49 vom 19. Januar 2012](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2011.49): Anfechtung des Gerichtsstands (Art. 41 Abs. 2 StPO). Unentgeltliche Rechtspflege (Art. 29 Abs. 3 BV).
 - [BStGer BG.2011.33 vom 28. September 2011](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2011.33): Gerichtsstandskonflikt (Art. 40 Abs. 2 StPO).
@@ -54,7 +59,7 @@ Die folgende Übersicht enthält Entscheide des Bundesstrafgerichts, die sich mi
 
 ## Prüfvermerk
 
-Alle 25 im Kommentar und auf dieser Seite angeführten Entscheide wurden am 22.08.2026 über die opencaselaw-MCP verifiziert; sämtliche existieren und betreffen den Gerichtsstand nach Art. 34 StPO oder die eng verzahnten Art. 29 f., 39 ff. StPO bzw. Art. 49 StGB.
+Alle 25 bereits am 22.08.2026 im Kommentar und auf dieser Seite angeführten Entscheide wurden am 22.08.2026 über die opencaselaw-MCP verifiziert; sämtliche existieren und betreffen den Gerichtsstand nach Art. 34 StPO oder die eng verzahnten Art. 29 f., 39 ff. StPO bzw. Art. 49 StGB. Der Entscheid BStGer BG.2026.90 vom 26. November 2026 wurde am 25.12.2026 im Volltext via swiss-caselaw (`BG.2026.90`) und entscheidsuche (`CH_BSTG_001_BG-2026-90_2026-11-26`) verifiziert und direkt auf die PDF-`document_url` von entscheidsuche.ch verlinkt.
 
 Korrigierte Erwägungsangaben:
 
@@ -66,4 +71,4 @@ Korrigierte Erwägungsangaben:
 
 Die im Audit-Bericht als «unrelated» gemeldeten BStGer-Entscheide (BG.2011.17, BG.2011.25, BG.2012.7, BG.2013.31, BG.2014.10, BG.2015.47, BG.2016.19, BG.2016.28, BG.2016.29, BG.2019.20) sind Auswertungsartefakte: Die Prüfung hat dort jeweils den Linktext des vorangehenden Eintrags einer Aufzählung als Aussage gelesen. Die Entscheide sind sämtlich einschlägig.
 
-*Letzte Aktualisierung: 2026-08-22*
+*Letzte Aktualisierung: 2026-12-25*

@@ -2,10 +2,14 @@
 title: "Art. 34 StPO — Gerichtsstand bei mehreren an verschiedenen Orten verübten Straftaten"
 weight: 34
 date: "2026-07-12"
-lastmod: 2026-10-15
+lastmod: 2026-12-25
 description: "Kommentar zu Art. 34 StPO: Zuständigkeitsbestimmung bei mehreren Straftaten an verschiedenen Orten (Schwerste-Tat-Prinzip), Verfahrenstrennung bei bereits erhobener Anklage, gerichtliche Gesamtstrafenfestsetzung."
 tags: ["StPO", "Zuständigkeit", "Gerichtsstand", "Verfahrenseinheit", "Gesamtstrafe", "Gerichtsstandskonflikt", "Asperation"]
 revisions:
+  - date: 2026-12-25
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BStGer BG.2026.90 vom 26. November 2026 eingearbeitet (Schwerste-Tat-Prinzip, Verdachtslage und in dubio pro duriore bei Deliktsmehrheit; Abgrenzung Art. 111/22, Art. 140 Ziff. 3 Abs. 3 und Ziff. 4 StGB) inkl. internem Link auf /kommentar/stgb/art-140/. Volltext via swiss-caselaw (BG.2026.90) und entscheidsuche (CH_BSTG_001_BG-2026-90_2026-11-26, PDF-document_url ohne Anker) verifiziert."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -35,6 +39,8 @@ Art. 34 StPO steht im Kontext der Art. 31–37 StPO (örtliche Zuständigkeit) u
 ### 1. Grundregel
 
 Abs. 1 Satz 1 bestimmt: Sind mehrere Straftaten an verschiedenen Orten verübt worden, so sind die Behörden des Ortes zuständig, an dem die **mit der schwersten Strafe bedrohte Tat** begangen worden ist. Das Kriterium ist somit **abstrakt**: Es kommt auf die im Gesetz angedrohte Höchststrafe an, nicht auf die im konkreten Fall ausgefällte Strafe. Der Ort der schwersten Tat «zieht» das gesamte Verfahren an sich — der Grundsatz der Verfahrenseinheit wird dadurch gewahrt ([BGE 138 IV 214, E. 3.6](https://mcp.opencaselaw.ch/entscheid/bge_BGE_138_IV_214#e-3-6)).
+
+Für die Bestimmung des Gerichtsstands ist die **aktuelle Verdachtslage** massgebend — nicht das, was letztlich nachgewiesen werden kann, sondern der Tatbestand, der Gegenstand der Untersuchung bildet, sofern er sich nicht von vornherein als haltlos erweist oder sicher ausgeschlossen ist. Dabei stützt sich die Beschwerdekammer des Bundesstrafgerichts auf Fakten, nicht auf Hypothesen, und wendet den Grundsatz ***in dubio pro duriore*** an: Im Zweifelsfall ist auf den für die beschuldigte Person ungünstigeren Sachverhalt abzustellen bzw. das schwerere Delikt anzunehmen ([BStGer BG.2026.90 vom 26. November 2026, E. 2](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-90_2026-11-26.pdf)). In diesem interkantonalen Konflikt zwischen den Kantonen Aargau und Solothurn über einen Würgevorfall bei der Wegnahme einer Handtasche in Olten/SO verneinte das Gericht mangels Hinweisen auf einen Tötungsvorsatz (Ablassen nach vorgetäuschter Bewusstlosigkeit) einen Tötungsversuch nach Art. 111 i.V.m. Art. 22 Abs. 1 StGB (E. 3.5.1) sowie mangels konkreter Hinweise auf eine unmittelbare, akute und hochgradige Lebensgefahr die Qualifikation nach Art. 140 Ziff. 4 StGB (E. 3.5.2). Gestützt auf *in dubio pro duriore* subsumierte es den Vorfall jedoch als besondere Gefährlichkeit beim qualifizierten Raub ([Art. 140 Ziff. 3 Abs. 3 StGB](/kommentar/stgb/art-140/)), bejahte auch bezüglich der Gefährdung Eventualvorsatz und erklärte den Kanton Solothurn als Ort der schwersten Tat für zuständig; die umstrittene Frage, ob im Kanton Aargau wegen Art. 190 Abs. 2 StGB zu ermitteln ist, konnte dahingestellt bleiben (E. 3.5.2–3.6).
 
 ### 2. Bei gleicher Strafdrohung
 
@@ -78,7 +84,7 @@ Die kantonalen Behörden können bei einem Gerichtsstandskonflikt die **Anklagek
 
 ### 2. Praxis des Bundesstrafgerichts
 
-Das Bundesstrafgericht entscheidet in Gerichtsstandskonfliktssachen regelmässig nach Art. 34 StPO i.V.m. Art. 40 Abs. 2 StPO. Dabei prüft es, welcher Kanton nach dem Schwerste-Tat-Prinzip (Abs. 1) oder — bei gleicher Strafdrohung — nach dem Prioritätsprinzip (Abs. 1 Satz 2) zuständig ist ([BStGer BG.2014.10 vom 10. Juni 2014](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2014.10); [BStGer BG.2011.17 vom 15. Juli 2011](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2011.17); [BStGer BG.2016.28 vom 25. Oktober 2016](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2016.28); [BStGer BG.2015.47 vom 1. März 2016](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2015.47); [BStGer BG.2013.31 vom 28. Januar 2014](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2013.31); [BStGer BG.2019.20 vom 24. April 2019](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2019.20); [BStGer BG.2012.7 vom 16. März 2012](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2012.7); [BStGer BG.2016.19 vom 20. Juli 2016](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2016.19); [BStGer BG.2011.25 vom 28. September 2011](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2011.25); [BStGer BG.2016.29 vom 5. Dezember 2016](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2016.29)).
+Das Bundesstrafgericht entscheidet in Gerichtsstandskonfliktssachen regelmässig nach Art. 34 StPO i.V.m. Art. 40 Abs. 2 StPO. Dabei prüft es, welcher Kanton nach dem Schwerste-Tat-Prinzip (Abs. 1) oder — bei gleicher Strafdrohung — nach dem Prioritätsprinzip (Abs. 1 Satz 2) zuständig ist ([BStGer BG.2026.90 vom 26. November 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-90_2026-11-26.pdf); [BStGer BG.2014.10 vom 10. Juni 2014](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2014.10); [BStGer BG.2011.17 vom 15. Juli 2011](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2011.17); [BStGer BG.2016.28 vom 25. Oktober 2016](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2016.28); [BStGer BG.2015.47 vom 1. März 2016](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2015.47); [BStGer BG.2013.31 vom 28. Januar 2014](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2013.31); [BStGer BG.2019.20 vom 24. April 2019](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2019.20); [BStGer BG.2012.7 vom 16. März 2012](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2012.7); [BStGer BG.2016.19 vom 20. Juli 2016](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2016.19); [BStGer BG.2011.25 vom 28. September 2011](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2011.25); [BStGer BG.2016.29 vom 5. Dezember 2016](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2016.29)).
 
 Die **Anfechtung des Gerichtsstands** nach Art. 41 Abs. 2 StPO steht der beschuldigten Person zu; dabei sind die Grundsätze der **unentgeltlichen Rechtspflege** (Art. 29 Abs. 3 BV) zu beachten ([BStGer BG.2011.49 vom 19. Januar 2012](https://mcp.opencaselaw.ch/entscheid/bstger_BG.2011.49)).
 

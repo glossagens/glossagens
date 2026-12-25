@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 221 StPO"
 weight: 99
 date: 2026-08-30
-lastmod: 2026-12-17
+lastmod: 2026-12-25
 description: "Übersicht der Rechtsprechung zu Art. 221 StPO – Dringender Tatverdacht, Fluchtgefahr, Kollusionsgefahr, einfache und qualifizierte Wiederholungsgefahr (Abs. 1bis n.F.), Ausführungsgefahr und Ersatzmassnahmen."
 tags: ["Rechtsprechung", "StPO", "Haft", "Untersuchungshaft", "Sicherheitshaft", "Tatverdacht", "Fluchtgefahr", "Kollusionsgefahr", "Wiederholungsgefahr", "Ausführungsgefahr", "Zwangsmassnahmen"]
 revisions:
+  - date: 2026-12-25
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_1556/2026 vom 14. Dezember 2026 (publiziert am 24.12.2026, französisch) unter II. Weitere Bundesgerichtsentscheide: Sicherheitshaft wegen qualifizierter Wiederholungsgefahr nach Art. 221 Abs. 1bis StPO bei Sexualdelikten und schwerer antisozialer Persönlichkeitsstörung mit ausgeprägten psychopathischen Zügen; Abgrenzung zu Art. 221 Abs. 1 lit. c StPO (keine einschlägigen Sexualstraf-Vorstrafen); Beweiskraft des psychiatrischen Gutachtens trotz Teilfreispruchs (E. 2.3); Unmittelbarkeit («einige Monate») und umgekehrte Proportionalität (E. 3.2.2–3.4); Untauglichkeit von ambulanter Behandlung (Art. 63 StGB), Suchtbegleitung («Drop-in»), Bewährungshilfe und Kontaktverbot gegenüber anderen potenziellen Opfern (E. 4.2–4.4). Prüfweg: Volltext via entscheidsuche.ch (CH_BGer_007_7B-1556-2026_2026-12-14, scrape_date 2026-12-24) und swiss-caselaw (get_decision) abgeglichen; alle Aussagen und Pinpoints gegen den französischen Originaltext geprüft."
   - date: 2026-12-17
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -211,6 +215,17 @@ revisions:
 - **Kernaussage**: Werden einem Beschuldigten Vergewaltigungen zum Nachteil zweier vormaliger Partnerinnen vorgeworfen und diagnostiziert die Psychiatrie dranghafte Sexualität sowie dissoziale Züge, entfällt die Wiederholungsgefahr nicht mit dem Einwand, die Partnerschaften seien beendet; die Risikofaktoren aktualisieren sich bei jeder neuen Bekanntschaft. Ersatzmassnahmen (wie Sexualitäts- und Deeskalations-Coachings) können Haft erst ersetzen, wenn sie bereits in Haft begonnen wurden und erste verlässliche Berichte über die Kooperationsbereitschaft vorliegen.
 - **Einschlägig für**: Abs. 1bis lit. b und Art. 237 StPO
 
+### [BGer 7B_1556/2026 vom 14. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1556-2026_2026-12-14.html) E. 2.3, E. 3.2–3.4 und E. 4.2–4.4
+- **Thema**: Sicherheitshaft wegen qualifizierter Wiederholungsgefahr nach revidiertem Art. 221 Abs. 1bis StPO (Sexualdelikte, schwere antisoziale Persönlichkeitsstörung) und Beweiskraft eines psychiatrischen Gutachtens trotz Teilfreispruchs
+- **Sachverhalt**: Das *Tribunal criminel des Montagnes et du Val-de-Ruz* (NE) verurteilte den Beschuldigten am 7. Juli 2026 u.a. wegen Vergewaltigungen (Art. 190 Abs. 2 StGB), sexueller Handlungen mit einem Kind (Art. 187 Ziff. 1 StGB) und mit einer urteilsunfähigen oder zum Widerstand unfähigen Person (Art. 191 StGB) am 3./4. September 2024 sowie wegen Nötigung (Art. 181 StGB), Betäubungsmittel- und Waffendelikten zu einer Gesamtfreiheitsstrafe von 5 Jahren (Widerruf eines bedingten Vollzugs von 60 Tagen), ambulanter Behandlung (Art. 63 StGB) und lebenslangem Tätigkeitsverbot (Art. 67 Abs. 3 StGB), bei gleichzeitigen Teilfreisprüchen und vollständigen Freisprüchen von einzelnen Vorwürfen (insb. Vergewaltigung zum Nachteil von B.________). Während der Beschuldigte Berufung einlegte, beantragte die Staatsanwaltschaft Neuchâtel per Anschlussberufung die Verwahrung (Art. 64 StGB). Einschlägige Sexualstraf-Vorstrafen fehlten; der Beschuldigte war aber früher wegen versuchter schwerer Körperverletzung, Freiheitsberaubung und Entführung verurteilt worden. Das forensisch-psychiatrische Gutachten (23. Juni 2025 / Ergänzung 27. Juli 2025) diagnostizierte eine schwere antisoziale Persönlichkeitsstörung (mit ausgeprägten psychopathischen Zügen) und attestierte ein hohes Rückfallrisiko für sexuelle Gewaltdelikte. Die *Cour pénale* des Kantonsgerichts Neuchâtel lehnte das Haftentlassungsgesuch am 14. Oktober 2026 ab und bestätigte die Sicherheitshaft.
+- **Kernaussage**:
+  1. *Abgrenzung zu Abs. 1 lit. c und Massstab von Abs. 1bis*: Die qualifizierte Wiederholungsgefahr nach Art. 221 Abs. 1bis StPO setzt — anders als Abs. 1 lit. c — keine rechtskräftig beurteilte gleichartige Vortat voraus (E. 3.2.2 mit Verweis auf BGE 151 IV 207 E. 4.1; 150 IV 360 E. 3.2.2; 150 IV 149 E. 3.6.2). Für das zeitliche Erfordernis der Unmittelbarkeit (*«imminent»*) genügt ein Risiko, das sich einige Monate später verwirklichen kann; zudem gilt das Prinzip der umgekehrten Proportionalität (E. 3.2.2; BGE 150 IV 360 E. 3.2.3 f., 3.4.4).
+  2. *Beweiskraft des Gutachtens trotz Teilfreispruchs*: Ein forensisch-psychiatrisches Gutachten, das methodisch von der Arbeitshypothese der Tatbegehung ausgeht, verliert erst bei einem vollständigen Freispruch seine Grundlage. Bei einem blossen Teilfreispruch neben erstinstanzlichen Verurteilungen wegen weiterer schwerer Sexualdelikte behält es seine Beweiskraft, solange nicht dargelegt wird, dass sich der Experte ausschliesslich auf die freigesprochenen Taten gestützt hat; das Nichtbehandeln dieses Einwands verletzt Art. 29 Abs. 2 BV nicht (E. 2.3).
+  3. *Bestätigung der qualifizierten Wiederholungsgefahr*: Bei schweren erstinstanzlich abgeurteilten Sexualdelikten, unbestrittener schwerer antisozialer Persönlichkeitsstörung und hohem gutachterlichem Rückfallrisiko ist die Sicherheitshaft zu schützen; blosse appellatorische Einwände ohne Willkürrüge (Art. 106 Abs. 2 BGG) — darunter rund fünf Monate straffreie Freiheit vor der Festnahme in Bezug auf Sexualdelikte, über eineinhalb Jahre Haft, Anerkennung eines Sohnes oder Wohnmöglichkeit bei den Eltern — entkräften die Prognose nicht (E. 3.3 f.).
+  4. *Untauglichkeit von Ersatzmassnahmen*: Trotz theoretisch denkbarer ambulanter Behandlung (Art. 63 StGB) bleibt deren Wirkung bei sofortiger Haftentlassung angesichts einer schwer therapierbaren Persönlichkeitsstörung mit ausgeprägten psychopathischen Zügen höchst ungewiss; Gleiches gilt für eine Suchtbegleitung («Drop-in») und Bewährungshilfe. Ein opferbezogenes Kontaktverbot zugunsten einer einzelnen Privatklägerin ist untauglich, weil es andere potenzielle Opfer nicht schützt (E. 4.3 f.).
+- **Ergebnis**: Abweisung der Beschwerde, soweit darauf eingetreten wird (Bestätigung der Sicherheitshaft; Dauer der Haft unbestritten, E. 5); Gutheissung der unentgeltlichen Rechtspflege (Entschädigung Fr. 1'500.– an Me Gabriele Beffa; E. 6).
+- **Einschlägig für**: Abs. 1bis lit. b (Abgrenzung zu Abs. 1 lit. c), Art. 237 StPO und Art. 29 Abs. 2 BV
+
 ### [BGer 1B_135/2022 vom 30.03.2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-135-2022_2022-03-30.html) E. 3
 - **Thema**: Dringender Tatverdacht bei 22 Jahre zurückliegendem Tötungsdelikt (Fall Biel)
 - **Kernaussage**: Auch nach über zwei Jahrzehnten rechtfertigt eine am Tatort gesicherte DNA-Mischspur auf dem Fesselungsmaterial den dringenden Tatverdacht für Mord. Das Haftgericht hat weder ein umfassendes Beweisverfahren durchzuführen noch die Verwertbarkeit von Beweismitteln abschliessend zu prüfen, es sei denn, ein Beweisverwertungsverbot sei offensichtlich.
@@ -269,4 +284,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-17*
+*Letzte Aktualisierung: 2026-12-25*

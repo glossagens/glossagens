@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 99 BGG"
 weight: 99
 date: 2026-06-13
-lastmod: 2026-10-26
+lastmod: 2026-12-25
 description: "Übersicht der Entscheide zu Art. 99 BGG – Novenrecht vor Bundesgericht"
 tags: ["Rechtsprechung", "BGG", "Noven", "Beweismittel", "Kognition"]
 revisions:
+  - date: 2026-12-25
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 5A_1203/2026 vom 15. Dezember 2026 (publiziert am 24.12.2026, fr.) unter «V. Weitere Entscheide» (bestehende Gliederung I–IV unverändert erhalten). Volltext via swiss-caselaw (get_decision) und entscheidsuche.ch (CH_BGer_005_5A-1203-2026_2026-12-15) geprüft."
   - date: 2026-10-26
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -82,4 +86,14 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-07-17*
+## V. Weitere Entscheide
+
+### [BGer 5A_1203/2026 vom 15. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-1203-2026_2026-12-15.html) (Präsidialentscheid ohne nummerierte Erwägungen)
+- **Thema**: Zulässigkeit einer nach dem angefochtenen Entscheid erstellten Zahlungsbestätigung zum Nachweis der fristgerechten Bezahlung des kantonalen Kostenvorschusses
+- **Sachverhalt**: Die Chambre civile der Cour de justice des Kantons Genf trat mit Entscheid vom 22. Oktober 2026 auf ein nachbarrechtliches Rechtsmittel der A.________ SA gegen ein erstinstanzliches Urteil vom 25. August 2026 nicht ein, weil der mit Verfügung vom 31. August 2026 verlangte Kostenvorschuss von CHF 500.– innert der am 5. Oktober 2026 (DCJC/1220/2026) bis zum 16. Oktober 2026 angesetzten Nachfrist nicht bezahlt worden sei. In ihrer Beschwerde an das Bundesgericht vom 24. November 2026 (Rügen: Art. 143 Abs. 3 ZPO, Art. 9 und Art. 29 Abs. 1 BV) reichte die Beschwerdeführerin eine erst nach dem angefochtenen Entscheid erstellte Zahlungsbestätigung ein, die belegte, dass CHF 500.– bereits am 8. Oktober 2026 vom PostFinance-Konto ihres Direktors überwiesen worden waren (unter Angabe der Verfahrensnummer C/24978/2025 sowie — ohne Jahreszahl — der Nummer der Verfügung vom 5. Oktober 2026 [DCJC/1220/2026], jeweils mit dem Vermerk «Frais»).
+- **Kernaussage**: Eine erst nach dem angefochtenen Entscheid entstandene Urkunde (*«pièce nouvelle, postérieure à l'arrêt entrepris»*) darf vom Bundesgericht berücksichtigt werden, wenn sie die Zulässigkeit des kantonalen Rechtsmittels betrifft (*«dès lors qu'elle a trait à la recevabilité du recours cantonal»*). Das Bundesgericht stützt sich hierfür auf Art. 99 BGG (Verweis auf Bovey, Commentaire de la LTF, 3. Aufl. 2022, N 23 zu Art. 99 BGG, sowie auf [BGer 5A_582/2026 vom 18. August 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-582-2026_2026-08-18.html) E. 2.3 und [BGer 5A_794/2025 vom 5. Dezember 2025](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-794-2025_2025-12-05.html) E. 2.3, die beide die Ausnahme von Art. 99 Abs. 1 BGG für die Ordnungsmässigkeit des vorinstanzlichen Verfahrens umschreiben). Da die Zahlung rechtzeitig am 8. Oktober 2026 erfolgte, wurde der Nichteintretensentscheid aufgehoben und die Sache zum Eintreten an die Vorinstanz zurückgewiesen (die bundesgerichtliche Kostenvorschussverfügung vom 8. Dezember 2026 wurde aufgehoben; die Gesuche um aufschiebende Wirkung und vorsorgliche Massnahmen wurden gegenstandslos; keine Kosten nach Art. 66 Abs. 1 und 4 BGG, keine Parteientschädigung nach Art. 68 Abs. 1 BGG).
+- **Einschlägig für**: Art. 99 Abs. 1 BGG, Art. 143 Abs. 3 ZPO, Art. 9 und 29 Abs. 1 BV; Zahlungsbestätigung; Kostenvorschuss; Nichteintretensentscheid
+
+---
+
+*Letzte Aktualisierung: 2026-12-25*

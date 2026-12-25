@@ -4,8 +4,12 @@ linkTitle: "Rechtsprechung"
 description: "Ausgewählte Leitentscheide des Bundesgerichts sowie aktuelle bundesgerichtliche und kantonale Rechtsprechung zu Art. 11 USG (Grundsatz der Emissionsbegrenzung, Vorsorgeprinzip, wirtschaftliche Tragbarkeit, Verschärfung)."
 weight: 99
 date: 2026-12-22
-lastmod: 2026-12-22
+lastmod: 2026-12-25
 revisions:
+  - date: "2026-12-25"
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 1C_707/2025 vom 2. Dezember 2026 (publiziert am 24. Dezember 2026) unter «II. Weitere Entscheide» aufgenommen (nun 19 Entscheide: 11 BGE, 5 BGer, 3 kantonale Urteile). Sachverhalt, Dispositiv, Normen und Erwägungen (E. 4.2–4.6) gegen den Volltext via swiss-caselaw (get_decision) und die entscheidsuche.ch-URL (CH_BGer_001_1C-707-2025_2026-12-02.html, HTTP 200) verifiziert."
   - date: "2026-12-22"
     by: "Antigravity"
     model: "inherit"
@@ -101,6 +105,13 @@ revisions:
 
 * **Sachverhalt:** In Kaufdorf/BE bewilligten die kantonalen Behörden den Neubau eines Legehennenstalls für 2'000 Tiere trotz Unterschreitung des nach Agroscope 2018 berechneten Mindestabstands zu benachbarten Wohnbauten und stützten sich hierzu auf eine im September 2022 erstellte Geruchsausbreitungsrechnung.
 * **Kernaussage:** Der Nachweis, dass das Vorsorgeprinzip nach Art. 11 Abs. 2 USG i.V.m. Art. 3 Abs. 2 lit. a und Anhang 2 Ziff. 512 LRV eingehalten ist, bildet ein eigenständiges Bewilligungserfordernis und wird nicht durch eine blosse Immissionsprognose ersetzt, die einzig das Ausbleiben übermässiger Immissionen prüft (E. 3.2). Das Bundesgericht anerkennt die im November 2026 veröffentlichte Cercl'Air-Empfehlung Nr. 36 (inkl. Senkung des Tierartfaktors für Legehennen von 0,5 auf 0,3 und Ausschluss von Allwetterausläufen) neben Agroscope 2018 als zulässige Vollzugshilfe (E. 4.2–4.3) und präzisiert, dass ein Abweichen vom Mindestabstand mittels Ausbreitungsrechnung nach Kapitel 7 *entweder* in besonders komplexen Verhältnissen *oder* bei geringfügiger Unterschreitung zulässig ist — sofern die Rechnung der BAFU-Geruchsempfehlung (September 2026) entspricht und die Hälfte des Beurteilungswerts nach Tabelle 3 nicht überschritten wird (E. 5.1–5.5).
+
+### Geruchsbelästigung aus bestehender Schafhaltung: LRV-Mindestabstände als Hilfsmittel, Verzicht auf Immissionserhebung und Entwurf Cercl'Air Nr. 36
+
+[BGer 1C_707/2025 E. 4.2–4.6](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-707-2025_2026-12-02.html) (Urteil vom 2. Dezember 2026, publiziert am 24. Dezember 2026)
+
+* **Sachverhalt:** Nach einer Nachbaranzeige wegen Geruchs- und Lärmbelästigung stellte das Solothurner Bau- und Justizdepartement bei einem Augenschein auf den Nachbarparzellen in Hofstetten-Flüh (Landwirtschafts- und Reservezone) eine unbewilligte Haltung von ca. 55 Schafen sowie einen unbewilligten «mobilen» Pferdestall fest und verfügte die Sanierung der Schafhaltung auf die Mindestabstände gemäss Anhang 2 Ziff. 512 LRV (andernfalls Einstellung) sowie die Beseitigung des Pferdestalls. Das Verwaltungsgericht des Kantons Solothurn wies die Beschwerde ab (`VWBES.2024.312` vom 23. Oktober 2025), ebenso das Bundesgericht (soweit darauf einzutreten war).
+* **Kernaussage:** Die Tierhaltung selbst ist keine stationäre Anlage, sondern der Betrieb des Stalls (stationäre Anlage), welcher die von Art. 7 Abs. 1 USG erfassten Geruchsemissionen verursacht (E. 4.2). Obwohl die Mindestabstände gemäss Anhang 2 Ziff. 512 LRV grundsätzlich als Vorsorgemassnahmen für neue Anlagen konzipiert sind, dürfen sie bzw. die Agroscope-Empfehlungen auch als Hilfsmittel für die Beurteilung herangezogen werden, ob eine bestehende Tierhaltungsanlage übermässige Geruchsimmissionen (Art. 2 Abs. 5 lit. b LRV) verursacht und daher verschärfte Emissionsbegrenzungen nach Art. 11 Abs. 3 USG erfordert — auch in der Landwirtschaftszone (E. 4.3.1–4.3.3, 4.5.1–4.5.2). Bei dichter Bebauung und deutlicher Unterschreitung des nach Agroscope 2018 berechneten Mindestabstands (hier 37 m bzw. halber Mindestabstand 18,5 m gegenüber günstigstenfalls 12 m von der Westfassade, E. 4.6.2) darf aus Verhältnismässigkeitsgründen auf eine aufwendige Immissionserhebung nach Art. 2 Abs. 5 lit. b LRV verzichtet werden (E. 4.4.1–4.4.2). Der vom BAFU zusätzlich herangezogene Entwurf der Cercl'Air-Empfehlung Nr. 36 (mit angestrebter Anwendung ab 1. Januar 2027) blieb im vorliegenden Verfahren noch unberücksichtigt (E. 4.6.5; vgl. demgegenüber fünf Tage später [BGer 1C_477/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=07.12.2026_1C_477/2025) zur definitiven Fassung vom November 2026); für die Zukunft verweist das Gericht jedoch auf den in Agroscope 2018 Ziff. 4.3 S. 20 und im Entwurf S. 7 genannten minimalen Abstand von 20 m (E. 4.6.5).
 
 ### Vorrang von Agroscope 2018 gegenüber dem FAT-Bericht 1995 bei Tierhaltungen
 

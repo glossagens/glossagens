@@ -179,6 +179,18 @@ Aufgrund des täglichen Rechtsprechungs-Monitors (Abgleich von Leitentscheiden v
 - **Leitentscheid**: [BStGer BB.2023.160 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bstger_BB.2023.160) (erfasst am 23.12.2026 im Annex auf bger-update.ch, im Anschluss an `BGer 6B_1213/2023` und `6B_1274/2023`)
 - **Relevanz für die Praxis**: Während `Art. 118–120` und `Art. 122 StPO` kommentiert sind, fehlt `Art. 121 StPO` (Rechtsnachfolge). Das Bundesstrafgericht wendet die jüngste BGer-Rechtsprechung auf eine luxemburgische «dissolution simplifiée» an und bestätigt, dass eine auf freiwilligem Gesellschaftsbeschluss beruhende Universalsukzession keine gesetzliche Subrogation im Sinne von Art. 121 Abs. 2 StPO begründet.
 
+### 40. Art. 40 StPO — Entscheidung über interkantonale Gerichtsstandskonflikte (Strafprozessrecht)
+- **Leitentscheid**: [BStGer BG.2026.90 vom 26. November 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-90_2026-11-26.pdf) (erfasst am 23.12.2026 im Annex auf bger-update.ch, E. 1–3.6)
+- **Relevanz für die Praxis**: Während `Art. 34 StPO` (Schwerste-Tat-Prinzip) kommentiert ist, fehlt `Art. 40 StPO` als Verfahrensnorm für interkantonale Gerichtsstandskonflikte vor der Beschwerdekammer des Bundesstrafgerichts. Der Entscheid veranschaulicht anschaulich die Massgeblichkeit der aktuellen Verdachtslage unter *in dubio pro duriore* bei der Abgrenzung zwischen qualifiziertem Raub (`Art. 140 Ziff. 3 Abs. 3 StGB`) und Lebensgefahr (`Art. 140 Ziff. 4 StGB`) bzw. Tötungsversuch (`Art. 111` i.V.m. `Art. 22 Abs. 1 StGB`).
+
+### 41. Art. 28 Abs. 3 und Art. 30 MWSTG — Nachweis der Vorsteuerbezahlung und gemischte Verwendung (Mehrwertsteuerrecht)
+- **Leitentscheid**: [BGer 9C_577/2026 vom 4. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-577-2026_2026-12-04.html) (publiziert am 24.12.2026, E. 4–5)
+- **Relevanz für die Praxis**: Trotz des bestehenden Themas `mehrwertsteuer` fehlen in `content/kommentar/mwstg/` bislang sämtliche Vorsteuerabzugs- und Korrekturnormen (`Art. 28–33 MWSTG`). Das Urteil bestätigt für die Praxis, dass der Vorsteuerabzug bei fehlender Steuerüberwälzung und Bezahlung scheitert (`Art. 28 Abs. 3 MWSTG`) und dass Materialaufwand, der zugleich für steuerbare Umsätze und steuerausgenommene Integrationsleistungen eingesetzt wird, der Vorsteuerkorrektur bei gemischter Verwendung (`Art. 30 Abs. 1 MWSTG`) unterliegt.
+
+### 42. Art. 7 Abs. 1 USG (i.V.m. Anhang 2 Ziff. 512 LRV) — Anlagenbegriff und Geruchsimmissionen bei Tierhaltungsbetrieben (Umweltrecht)
+- **Leitentscheid**: [BGer 1C_707/2025 vom 2. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-707-2025_2026-12-02.html) (publiziert am 24.12.2026, E. 4.2, E. 4.3.2, E. 4.6.5)
+- **Relevanz für die Praxis**: Im `USG` sind bislang erst `Art. 11` und `Art. 32d USG` kommentiert; die zentrale Definitionsnorm `Art. 7 USG` fehlt. Der Entscheid bestätigt, dass die Tierhaltung selbst als Betrieb einer stationären Anlage (Stall) von Art. 7 Abs. 1 USG erfasst ist, dass die LRV-Mindestabstände (Anhang 2 Ziff. 512 LRV, Agroscope-Empfehlungen) als Faustregel auch für bestehende Anlagen und in der Landwirtschaftszone gelten und dass ein erst ab 1. Januar 2027 zur Anwendung vorgesehener Entwurf der Cercl'Air-Empfehlung Nr. 36 noch keine Berücksichtigung findet.
+
 ## Lücken aus bestehenden Themen
 
 Hier stehen jene Bestimmungen, die bereits von mindestens einem Thema bei Glossagens geführt werden, aber noch keinen eigenen Gesetzeskommentar besitzen:

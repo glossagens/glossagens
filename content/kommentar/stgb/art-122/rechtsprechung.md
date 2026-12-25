@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 122 StGB"
 weight: 99
 date: 2026-05-16
-lastmod: "2026-09-21"
+lastmod: 2026-12-25
 description: "Übersicht der massgeblichen Rechtsprechung zu Art. 122 StGB: Leitentscheide des Bundesgerichts und kantonale Urteile zu schwerer Körperverletzung, Versuch, Notwehr und Konkurrenzen."
 tags: ["Rechtsprechung", "StGB", "Schwere Körperverletzung", "Versuch", "Notwehr", "Notwehrexzess", "Konkurrenzen"]
 revisions:
+  - date: 2026-12-25
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_770/2025 vom 6. November 2026 (publiziert am 24.12.2026; Volltext via swiss-caselaw geprüft, Indexierung auf entscheidsuche unter CH_BGer_007_7B-770-2025_2026-11-06 bestätigt) unter «II. Weitere Bundesgerichts- und kantonale Entscheide» aufgenommen."
   - date: 2026-09-21
     by: "Antigravity Agent"
     model: "claude-3-7-sonnet"
@@ -200,3 +204,17 @@ revisions:
 **Kernaussage (E. 2):**
 - Das manuelle Würgen am Hals stellt einen gegenwärtigen, potenziell lebensbedrohlichen Angriff auf den Körper dar.
 - Die Abwehr durch einen Schlag mit dem unmittelbar zur Hand stehenden Bierglas war zur Beendigung des Würgens verhältnismässig. Freispruch von versuchter schwerer Körperverletzung zufolge rechtfertigender Notwehr (Art. 15 StGB).
+
+---
+
+### 16. BGer 7B_770/2025 vom 6. November 2026 — Lebensgefährliche Darmperforation und Eventualvorsatz bei tiefer Analpenetration
+
+**Fundstelle:** [BGer 7B_770/2025](https://mcp.opencaselaw.ch/entscheid/bger_7B_770_2025) | **Instanz:** II. strafrechtliche Abteilung des Bundesgerichts (publiziert am 24. Dezember 2026; Vorinstanz: OGer ZH SB240042 vom 27. Januar 2025)
+
+**Sachverhalt:** In der Nacht vom 11. auf den 12. Mai 2022 führte der mit «Fisting» unerfahrene Beschuldigte dem alkoholisierten und unter Kokaineinfluss stehenden, nicht aktiv mitwirkenden Geschädigten (gemäss Vorinstanz nicht mehr wahrnehmungs- und handlungsfähig; gemäss Sachverständigem bewusstlos) seine rechte Hand unter Gewaltanwendung bis mindestens 3–4 cm über das Handgelenk anal ein und bewegte die Finger mutmasslich unkoordiniert im Inneren. Als starke Blutungen einsetzten, brach er ab. Der Geschädigte begab sich am 14. Mai 2022 ins Spital und musste wegen Darmperforationen, Darminhaltsaustritt, Bauchfellentzündung (Peritonitis) und Darmlähmung notoperiert werden; gemäss Anklage erlitt er zudem eine bleibende Zerstörung des inneren Schliessmuskels. Das Bundesgericht prüfte die Verurteilung nach Art. 122 lit. a aStGB (Fassung bis 30. Juni 2023) und wies die Beschwerde ab, soweit es darauf eintrat (rechtskräftig bestätigt: Verurteilung wegen schwerer Körperverletzung und Schändung zu 42 Monaten unbedingter Freiheitsstrafe).
+
+**Kernaussage (E. 3.4, E. 3.5):**
+- Bereits die erlittene Dickdarmverletzung mit Gefahr des Darminhaltsaustritts in die Bauchhöhle stellte für sich allein eine lebensgefährliche Verletzung im Sinne von Art. 122 lit. a aStGB dar, die unbehandelt mit höchster Wahrscheinlichkeit zum Tod geführt hätte; das Zuwarten des Geschädigten mit dem Spitaleintritt ändert daran nichts (E. 3.4).
+- Aus der notorischen Empfindlichkeit von Anus und Darmbereich, fehlender Erfahrung, der zur Überwindung des Schliessmuskels bei einer nicht aktiv mitwirkenden Person erforderlichen erheblichen Kraftaufwendung, der Tiefe der Penetration sowie den mutmasslich unkoordinierten Bewegungen im Inneren durfte auf eventualvorsätzliches Handeln geschlossen werden (E. 3.5.2).
+- Ein Erschrecken über die Blutung und der sofortige Abbruch stehen der Inkaufnahme nicht per se entgegen; Kenntnis der Verletzungsmöglichkeit ist nicht mit Gleichgültigkeit gegenüber deren tatsächlichem Eintritt gleichzusetzen. Die Verwendung von Gleitmittel indiziert keine Rücksichtnahme, da das Eindringen ohne Gleitmittel laut Sachverständigem gar nicht möglich war (E. 3.5.3).
+- Für die Wissensseite genügt Begleitwissen ohne medizinisches Fachwissen; eigener Alkohol- und Kokaineinfluss betrifft allenfalls die Schuldfähigkeit (Art. 19 StGB), nicht ohne Weiteres den Vorsatz (E. 3.5.4). Ein Vertrauen auf Risikofreiheit lässt sich nicht aus pornografischen Darstellungen im Internet ableiten (E. 3.5.5).
