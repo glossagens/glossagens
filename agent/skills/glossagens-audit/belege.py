@@ -32,8 +32,9 @@ DATEIEN = ("_index.md", "rechtsprechung.md")
 LINK = re.compile(
     r"https://(?:www\.)?(?:entscheidsuche\.ch/(?:docs|view)/|mcp\.opencaselaw\.ch/entscheid/)[^)\s\"<>]+")
 AUSGANG_WORTE = re.compile(
-    r"abgewiesen|gutgeheissen|aufgehoben|nicht eingetreten|zurückgewiesen|freigesprochen|schuldig|"
-    r"rejeté|admis|irrecevable|annulé|respinto|accolto|inammissibile", re.I)
+    r"abgewiesen|weist\b.{0,80}?\bab\b|gutgeheissen|aufgehoben|nicht eingetreten|zurückgewiesen|freigesprochen|schuldig|"
+    r"Gutheissung|gutzuheissen|rejeté|admis|irrecevable|annulé|réformé|débouté|"
+    r"respinto|accolto|inammissibile", re.I)
 
 
 def flat(s):
