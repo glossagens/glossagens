@@ -6,8 +6,12 @@ weight: 11
 sachgebiete:
   - umwelt
 date: 2026-12-22
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 revisions:
+  - date: "2026-12-26"
+    by: "Antigravity"
+    model: "Gemini Helium (High)"
+    note: "Sachverhaltskorrekturen nach Volltextabgleich gegen entscheidsuche.ch: BGE 125 II 129 betrifft ein Einkaufszentrum mit Tiefgarage (145 Parkplätze, davon 108 gedeckte Kundenparkplätze) in Belp/BE — nicht die Stadt Bern mit 65/34 Parkplätzen — und grenzt BGE 119 Ib 480 / BGE 123 II 337 (Mitarbeiterparkplätze) weiterentwickelnd ab statt sie ausdrücklich zu ändern; BGE 126 II 43 betrifft ein Güllensilo in der Landwirtschaftszone in Düdingen/FR (nicht einen Schweinestall mit rund 300 Mastplätzen)."
   - date: "2026-12-25"
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -98,7 +102,7 @@ Welche Eingriffe als «Massnahmen bei der Quelle» über Art. 12 Abs. 1 USG (Emi
 
 > **Leitsatz.** Als zulässige Verkehrs- und Betriebsvorschriften an der Quelle gelten nicht nur bauliche Parkplatzzahlbeschränkungen, sondern auch indirekt wirkende finanzielle Verhaltenslenkungen wie eine Pflicht zur Erhebung von Kundenparkgebühren, sofern sie im engen sachlichen Zusammenhang mit dem anlagebedingten Ziel- und Quellverkehr stehen ([BGE 125 II 129 E. 7b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-125-II-129_1999-03-03.html#consideration_7.)).
 
-**Praxisentwicklung und Rechtsprechungsänderung:** In der früheren Judikatur zu Einkaufszentren und Wohnüberbauungen in Schwerzenbach ([BGE 119 Ib 480](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-119-IB-480_1993-12-15.html)) und Dietikon (BGE 123 II 337) hatte das Bundesgericht verneint, dass Abgaben oder Parkplatzgebühren für Kunden als Betriebsvorschriften im Sinne von Art. 12 Abs. 1 lit. c USG angeordnet werden könnten. Auf breite Kritik in der Lehre hin — insbesondere von Reto Jacobs (URP 1994, S. 360), Klaus Vallender/Theo Loretan/Reto Morell (URP 1995, S. 209) und André Schrade/Theo Loretan (Kommentar USG, Art. 12 N 9 f., Art. 11 N 17c) — vollzog das Bundesgericht in **[BGE 125 II 129 E. 7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-125-II-129_1999-03-03.html#consideration_7.)** betreffend zwei Bauvorhaben in der Stadt Bern (u. a. Coop-Einkaufszentrum mit 65 Kundenparkplätzen) eine ausdrückliche Praxisänderung: Während der Bauherr eine Reduktion der Parkplätze auf 34 anbot und Gratis-Kurzzeitparkieren für Einkaufskunden wünschte, durfte der Kanton gestützt auf den Massnahmenplan und Art. 11 Abs. 3 i.V.m. Art. 12 Abs. 1 lit. c USG **Kundenparkgebühren** als flankierende Betriebsvorschrift zur Verkehrslenkung vorschreiben, weil eine zeitlich und räumlich gezielte Gebührenpflicht am Zielort genauso an der Anlagequelle ansetzt wie eine Zufahrts- oder Öffnungszeitenbeschränkung.
+**Praxisentwicklung und Abgrenzung:** In der früheren Judikatur zu Einkaufszentren und Wohnüberbauungen in Schwerzenbach ([BGE 119 Ib 480](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-119-IB-480_1993-12-15.html) E. 7c) und Dietikon (BGE 123 II 337 E. 7b) hatte das Bundesgericht verneint, dass Abgaben oder Gebühren für **Mitarbeiterparkplätze** als Betriebsvorschriften im Sinne von Art. 12 Abs. 1 lit. c USG angeordnet werden könnten. Auf breite Kritik in der Lehre hin — insbesondere von Reto Jacobs (URP 1994, S. 360), Klaus Vallender/Theo Loretan/Reto Morell (URP 1995, S. 209) und André Schrade/Theo Loretan (Kommentar USG, Art. 12 N 9 f., Art. 11 N 17c) — entwickelte das Bundesgericht diese Rechtsprechung in **[BGE 125 II 129 E. 7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-125-II-129_1999-03-03.html#consideration_7.)** betreffend ein Coop-Einkaufszentrum mit Restaurant, **Tiefgarage (145 Parkplätze, davon 108 gedeckte Kundenparkplätze)** und Wohnungen in **Belp/BE** weiter: Nachdem die Bau-, Verkehrs- und Energiedirektion des Kantons Bern (BVE) noch die Bewirtschaftung sämtlicher Kunden- und Angestelltenparkplätze verlangt hatte, beschränkte das Verwaltungsgericht des Kantons Bern diese Pflicht auf die Kundenparkplätze. Das Bundesgericht schützte dies gestützt auf Art. 11 Abs. 3 i.V.m. Art. 12 Abs. 1 lit. c USG als zulässige Betriebsvorschrift zur Verkehrslenkung, weil eine zeitlich und räumlich gezielte Gebührenpflicht am Zielort genauso an der Anlagequelle ansetzt wie eine Zufahrts- oder Öffnungszeitenbeschränkung (ohne die Rechtsprechung zu Mitarbeiterparkplätzen aufzugeben).
 
 ---
 

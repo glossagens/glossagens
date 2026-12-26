@@ -4,8 +4,12 @@ linkTitle: "Rechtsprechung"
 description: "Ausgewählte Leitentscheide des Bundesgerichts sowie aktuelle bundesgerichtliche und kantonale Rechtsprechung zu Art. 11 USG (Grundsatz der Emissionsbegrenzung, Vorsorgeprinzip, wirtschaftliche Tragbarkeit, Verschärfung)."
 weight: 99
 date: 2026-12-22
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 revisions:
+  - date: "2026-12-26"
+    by: "Antigravity"
+    model: "Gemini Helium (High)"
+    note: "Sachverhaltskorrekturen nach Volltextabgleich gegen entscheidsuche.ch: BGE 125 II 129 betrifft ein Einkaufszentrum mit Tiefgarage (145 Parkplätze, davon 108 gedeckte Kundenparkplätze) in Belp/BE — nicht Bern mit 65/34 Parkplätzen — und ist eine Weiterentwicklung/Abgrenzung (nicht Änderung) der Rechtsprechung zu Mitarbeiterparkplätzen; BGE 126 II 43 betrifft ein Güllensilo in der Landwirtschaftszone in Düdingen/FR (nicht einen Schweinestall mit rund 300 Mastplätzen)."
   - date: "2026-12-25"
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -43,14 +47,14 @@ revisions:
 
 [BGE 125 II 129 E. 6–7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-125-II-129_1999-03-03.html#consideration_6.) (Urteil vom 3. März 1999)
 
-* **Sachverhalt:** Für die Umnutzung einer Liegenschaft in Bern zu einem Einkaufszentrum mit 65 (bzw. reduziert 34) Kundenparkplätzen verpflichtete der Kanton die Bauherrschaft trotz knapper Unterschreitung des Stickstoffdioxid-Immissionsgrenzwerts (29 µg/m³ statt 30 µg/m³) zur Erhebung von Parkgebühren bereits für Kurzzeitparkierer.
-* **Kernaussage:** Eine Verschärfung nach Art. 11 Abs. 3 USG setzt keine bereits eingetretene Grenzwertüberschreitung voraus, sondern greift schon bei knapper Ausschöpfung und absehbarem weiterem Belastungsanstieg (E. 7a). In ausdrücklicher Änderung der früheren Rechtsprechung anerkennt das Bundesgericht Kundenparkgebühren als zulässige Verkehrs- und Betriebsvorschriften an der Quelle nach Art. 11 i.V.m. Art. 12 Abs. 1 lit. c USG (E. 7b).
+* **Sachverhalt:** Für den Bau eines Coop-Einkaufszentrums mit Restaurant, Tiefgarage (145 Parkplätze, davon 108 gedeckte Kundenparkplätze) und Wohnungen in Belp/BE verpflichtete die kantonale Bau-, Verkehrs- und Energiedirektion die Bauherrschaft trotz knapper Unterschreitung des Stickstoffdioxid-Immissionsgrenzwerts (29 µg/m³ statt 30 µg/m³) zur Bewirtschaftung aller Kunden- und Angestelltenparkplätze; das Verwaltungsgericht des Kantons Bern beschränkte die Gebührenpflicht auf die Kundenparkplätze.
+* **Kernaussage:** Eine Verschärfung nach Art. 11 Abs. 3 USG setzt keine bereits eingetretene Grenzwertüberschreitung voraus, sondern greift schon bei knapper Ausschöpfung und absehbarem weiterem Belastungsanstieg (E. 7a). In Weiterentwicklung und Abgrenzung der früheren Rechtsprechung zu Mitarbeiterparkplätzen (BGE 119 Ib 480 E. 7c; BGE 123 II 337 E. 7b) anerkennt das Bundesgericht Kundenparkgebühren bei Einkaufszentren als zulässige Verkehrs- und Betriebsvorschriften an der Quelle nach Art. 11 i.V.m. Art. 12 Abs. 1 lit. c USG (E. 7b).
 
-### Geruchsemissionen einer Schweinehaltung in der Landwirtschaftszone (Mindestabstand nach LRV)
+### Geruchsemissionen eines Güllensilos in der Landwirtschaftszone (Mindestabstand nach LRV)
 
 [BGE 126 II 43 E. 3–4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-126-II-43_2000-01-17.html#consideration_3.) (Urteil vom 17. Januar 2000)
 
-* **Sachverhalt:** Auf einem landwirtschaftlichen Betrieb in der Landwirtschaftszone sollte ein Schweinestall mit rund 300 Mastplätzen nahe an bestehenden Wohnhäusern errichtet werden, die ebenfalls in der Landwirtschaftszone lagen.
+* **Sachverhalt:** Die Baudirektion des Kantons Freiburg erteilte einem Landwirt am 7. September 1998 eine Baubewilligung für die Errichtung eines Güllensilos in der Landwirtschaftszone in Düdingen/FR in der Nähe bestehender Wohnhäuser; das Verwaltungsgericht wies die Beschwerde der Nachbarn ab. Das Bundesgericht hiess die Verwaltungsgerichtsbeschwerde gut und wies die Sache zur Neubeurteilung zurück.
 * **Kernaussage:** Der über Art. 11 Abs. 2 USG und Anhang 2 Ziff. 512 Abs. 1 LRV konkretisierte vorsorgliche Mindestabstand für Tierhaltungsbetriebe gilt nicht bloss zugunsten von Wohnzonen im engeren Sinn, sondern schützt ebenso bewohnte Gebäude innerhalb derselben Landwirtschaftszone vor vermeidbaren Geruchsemissionen (E. 4b).
 
 ### Banntagsschiessen in der Altstadt: Gewehre als Geräte im Sinne von Art. 7 Abs. 7 USG
