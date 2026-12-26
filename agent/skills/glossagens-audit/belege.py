@@ -7,7 +7,9 @@ einen unabhängigen Prüfer.
 
     belege.py holen URL [URL …]      Volltext laden; der Schreibende liest diese Datei
     belege.py pruefen BUNDLE         Protokoll gegen Artikel und Volltexte prüfen
-    belege.py auftrag BUNDLE         pruefauftrag.md für den unabhängigen Prüfer
+    belege.py auftrag [--nur-offen] BUNDLE
+                                     pruefauftrag.md für den unabhängigen Prüfer
+                                     (--nur-offen: nur ungeprüfte / offene Einträge)
     belege.py freigabe BUNDLE        Exit 0 nur, wenn alles geprüft und nichts offen ist
 
 BUNDLE = content/kommentar/{gesetz}/art-{nr}. Arbeitsdateien liegen unter
@@ -32,8 +34,10 @@ DATEIEN = ("_index.md", "rechtsprechung.md")
 LINK = re.compile(
     r"https://(?:www\.)?(?:entscheidsuche\.ch/(?:docs|view)/|mcp\.opencaselaw\.ch/entscheid/)[^)\s\"<>]+")
 AUSGANG_WORTE = re.compile(
-    r"abgewiesen|weist\b.{0,80}?\bab\b|gutgeheissen|aufgehoben|nicht eingetreten|zurückgewiesen|freigesprochen|schuldig|"
-    r"Gutheissung|gutzuheissen|rejeté|admis|irrecevable|annulé|réformé|débouté|"
+    r"abgewiesen|weist\b.{0,80}?\bab\b|gutgeheissen|heisst\b.{0,80}?\bgut\b|"
+    r"aufgehoben|nicht eingetreten|tritt\b.{0,80}?\bnicht ein\b|bestätig(?:t|en)\b|"
+    r"zurückgewiesen|freigesprochen|schuldig|Gutheissung|gutzuheissen|"
+    r"rejeté|admis|irrecevable|annulé|réformé|débouté|"
     r"respinto|accolto|inammissibile", re.I)
 
 
@@ -47,7 +51,9 @@ def flat(s):
 
 def ohne_markup(md):
     md = re.sub(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\([^)]*\)", r"\1", md)
-    return re.sub(r"[*_`]|<[^>]+>", "", md)
+    md = re.sub(r"[*`]|<[^>]+>", "", md)
+    md = re.sub(r"(?<!\w)__([^_\n]+?)__(?!\w)", r"\1", md)
+    return re.sub(r"(?<!\w)_([^_\n]+?)_(?!\w)", r"\1", md)
 
 
 def klartext(roh):
@@ -59,7 +65,7 @@ def klartext(roh):
 
 
 def basis(url):
-    return url.split("#")[0].rstrip(".,;")
+    return re.sub(r"^https://www\.", "https://", url.split("#")[0].rstrip(".,;"))
 
 
 def holen(url):
@@ -121,9 +127,11 @@ def jsonl(pfad):
 
 
 def schluessel(e):
-    """Ändert sich Aussage, Träger oder Sprecher, verfällt das Prüfurteil."""
+    """Ändert sich Aussage, Träger, Erwägung, Sprecher, Ausgang oder Rechtskraft, verfällt das Prüfurteil."""
+    erw = str(e.get("erwaegung") or "").rstrip(".")
     roh = "\x1f".join([basis(e.get("url", "")), flat(e.get("aussage")), flat(e.get("traeger")),
-                       e.get("sprecher", ""), flat(e.get("ausgang"))])
+                       erw, e.get("sprecher", ""), flat(e.get("ausgang")),
+                       e.get("rechtskraft", "")])
     return hashlib.sha1(roh.encode()).hexdigest()[:12]
 
 
@@ -158,6 +166,7 @@ def pruefen(bundle):
     texte = artikel(bundle)
     eintraege = jsonl(os.path.join(ordner, "belege.jsonl"))
     fehler, warnungen = [], []
+    warn_kat = {"ausgang": 0, "sprecher": 0, "rechtskraft": 0, "ohne_ausgang": 0, "alter": 0}
     gesamt = flat(ohne_markup("\n".join(texte.values())))
     links = {basis(m) for t in texte.values() for m in LINK.findall(t)}
     belegt = {basis(e.get("url", "")) for e in eintraege}
@@ -199,6 +208,7 @@ def pruefen(bundle):
         if e.get("ausgang"):
             if not AUSGANG_WORTE.search(e["ausgang"]):
                 warnungen.append(f"{wo}: `ausgang` nennt kein Ergebnis: «{e['ausgang'][:80]}»")
+                warn_kat["ausgang"] += 1
             ausgang_je_url[u] = e["ausgang"]
         nr = str(e.get("erwaegung") or "").rstrip(".")
         if nr and roh and "consideration_" in roh:
@@ -209,11 +219,14 @@ def pruefen(bundle):
                 fehler.append(f"{wo}: Trägersatz steht nicht in E. {nr}")
         if e.get("sprecher") in ("vorinstanz", "partei", "lehre"):
             warnungen.append(f"{wo}: Träger spricht als {e['sprecher']}; der Artikel muss das so ausweisen")
+            warn_kat["sprecher"] += 1
         if re.search(r"/docs/(?!CH_)", u) and e.get("rechtskraft") != "rechtskraeftig":
             warnungen.append(f"{wo}: Rechtskraft nicht festgestellt ({u.rsplit('/', 1)[1]})")
+            warn_kat["rechtskraft"] += 1
 
     for u in sorted(belegt - set(ausgang_je_url)):
         warnungen.append(f"kein Verfahrensausgang protokolliert: {u.rsplit('/', 1)[-1]}")
+        warn_kat["ohne_ausgang"] += 1
 
     rev = letzte_revision_norm(gesetz, art)
     if rev:
@@ -222,6 +235,7 @@ def pruefen(bundle):
         if alt:
             warnungen.append(f"{len(alt)} Entscheide sind älter als die letzte Änderung der Norm ({rev}); "
                              f"prüfen, ob die Aussage noch gilt: {', '.join(alt)}")
+            warn_kat["alter"] = len(alt)
 
     # Wörtliche Zitate im Artikel gegen die geladenen Entscheide und den Wortlaut.
     quellen = flat(" ".join(g[0] for g in geladen.values()))
@@ -242,26 +256,40 @@ def pruefen(bundle):
     for w in warnungen:
         print("WARNUNG  " + w)
     print(f"{len(fehler)} Fehler, {len(warnungen)} Warnungen")
+    if warnungen:
+        teile = [f"{k}={v}" for k, v in warn_kat.items() if v]
+        print("Warnungskategorien: " + ", ".join(teile))
     return fehler, warnungen, eintraege, geladen, ordner
 
 
-def auftrag(bundle):
+def auftrag(bundle, nur_offen=False):
     fehler, warnungen, eintraege, geladen, ordner = pruefen(bundle)
-    z = [f"# Prüfauftrag {os.path.normpath(bundle)}", "",
+    urteile = {v.get("id"): v for v in jsonl(os.path.join(ordner, "pruefung.jsonl"))} if nur_offen else {}
+    auswahl = [(i, e) for i, e in enumerate(eintraege, 1)
+               if not nur_offen or urteile.get(schluessel(e), {}).get("urteil") != "haelt"]
+    offene_frei = [v for k, v in urteile.items()
+                   if str(k).startswith("frei") and v.get("urteil") != "haelt"] if nur_offen else []
+    titel = f"# Prüfauftrag {os.path.normpath(bundle)}" + (" (nur offen)" if nur_offen else "")
+    z = [titel, "",
          "Du hast den Artikel NICHT geschrieben. Versuche jede Aussage zu **widerlegen**.",
          "Prüfe je Eintrag: Trägt der Träger die Aussage in ihrer ganzen Reichweite (Qualifikatoren)?",
          "Stimmt der angegebene Sprecher, oder referiert das Gericht Vorinstanz/Partei? Stimmt der Ausgang",
          "mit dem Schluss des Entscheids? Gilt das Recht noch, auch bei anderen Normen als der kommentierten? Reicht der Ausschnitt nicht, lies die Volltextdatei.",
          "Lies danach beide Dateien des Artikels ganz und prüfe auch Sätze, Tabellenzeilen und Leitsätze",
          "OHNE eigenen Protokolleintrag (Verallgemeinerungen, Zusammenfassungen, Gesetzeswiedergaben).",
+         "Typische Fehlerquellen: Geschlecht, Empfänger von Parteientschädigungen, Zahlen/Daten in Tabellen, Widersprüche zwischen `_index.md` und `rechtsprechung.md`.",
          "", "Urteile nach `pruefung.jsonl` im selben Ordner, eine Zeile je Eintrag:",
          '`{"id":"…","urteil":"haelt|haelt_nicht|unklar","grund":"…","vorschlag":"alt → neu"}`',
          'Befunde ausserhalb des Protokolls: `{"id":"frei-1","urteil":"haelt_nicht",…}`.', ""]
+    if offene_frei:
+        z += ["## Offene freie Befunde", ""] + [
+            f"- `{v.get('id')}` ({v.get('urteil')}): {v.get('grund', '')}" for v in offene_frei
+        ] + [""]
     if fehler or warnungen:
         z += ["## Mechanische Befunde", ""] + [f"- FEHLER {f}" for f in fehler] + \
              [f"- WARNUNG {w}" for w in warnungen] + [""]
     gezeigt = set()
-    for i, e in enumerate(eintraege, 1):
+    for i, e in auswahl:
         u = basis(e.get("url", ""))
         z += [f"## Eintrag {i} · id `{schluessel(e)}`", f"- Aussage: {e.get('aussage')}",
               f"- Entscheid: {u} E. {e.get('erwaegung') or '—'}",
@@ -312,15 +340,24 @@ def main(argv):
             anker = re.findall(r'id="consideration_([^"]+)"', roh or "")
             print(f"{datei}  ({len(text)} Zeichen; Erwägungen: {', '.join(anker) or '—'})")
         return 0
-    if len(argv) == 2 and argv[0] in ("pruefen", "auftrag", "freigabe"):
+    if len(argv) >= 2 and argv[0] == "auftrag":
+        rest = argv[1:]
+        nur_offen = False
+        if "--nur-offen" in rest:
+            nur_offen = True
+            rest = [a for a in rest if a != "--nur-offen"]
+        if len(rest) == 1:
+            if not os.path.isfile(os.path.join(rest[0], "_index.md")):
+                print("Kein Artikel-Bundle:", rest[0])
+                return 2
+            auftrag(rest[0], nur_offen=nur_offen)
+            return 0
+    if len(argv) == 2 and argv[0] in ("pruefen", "freigabe"):
         if not os.path.isfile(os.path.join(argv[1], "_index.md")):
             print("Kein Artikel-Bundle:", argv[1])
             return 2
         if argv[0] == "freigabe":
             return freigabe(argv[1])
-        if argv[0] == "auftrag":
-            auftrag(argv[1])
-            return 0
         return 1 if pruefen(argv[1])[0] else 0
     print(__doc__)
     return 2
