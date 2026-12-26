@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 59 StGB"
 weight: 99
 date: 2026-09-05
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 description: "Übersicht der Rechtsprechung zu Art. 59 StGB — Anordnungsvoraussetzungen, Erfolgsprognose, Vollzugsregime, Dauer und Verlängerung, Aufhebung wegen Aussichtslosigkeit, Umwandlung in Verwahrung (BGer 7B_1244/2025), Sicherheitshaft und Überhaft (BGer 7B_1432/2026), Sicherheitshaft im Verlängerungs-Nachverfahren (BGer 7B_1465/2026, 7B_1487/2026) sowie Überprüfungsverfahren nach Art. 62d StGB, Kausalzusammenhang beim Massnahmenwechsel und Verletzung von Art. 5 Ziff. 4 EMRK (BGer 7B_971/2025, 7B_1151/2025)."
 tags: ["Rechtsprechung", "StGB", "Stationäre Massnahme", "Therapeutische Massnahme", "Massnahmenvollzug", "Verwahrung", "Allgemeiner Teil", "Sicherheitshaft", "Nachverfahren", "EMRK"]
 revisions:
+  - date: 2026-12-26
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "EGMR B.M. gegen Schweiz vom 12.5.2026 (Nr. 50227/21) aufgenommen. Links auf BGer 7B_971/2025, 7B_1151/2025 von relevancy.bger.ch auf entscheidsuche.ch umgestellt. Neue Aussagen am Volltext auf entscheidsuche.ch geprüft; übriger Kommentar nicht erneut geprüft."
   - date: 2026-12-24
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -152,7 +156,7 @@ revisions:
 
 ---
 
-### [BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=20.10.2026_7B_971/2025) E. 2.4, 3.3, 4.6 — Überprüfung der Fortführung bzw. Aufhebung einer stationären Massnahme; Kausalzusammenhang nach Massnahmenwechsel; Verletzung von Art. 5 Ziff. 4 EMRK bei überlanger Verfahrensdauer im zweistufigen bernischen Verwaltungsverfahren
+### [BGer 7B_971/2025, 7B_1151/2025 vom 20. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-971-2025_2026-10-20.html) E. 2.4, 3.3, 4.6 — Überprüfung der Fortführung bzw. Aufhebung einer stationären Massnahme; Kausalzusammenhang nach Massnahmenwechsel; Verletzung von Art. 5 Ziff. 4 EMRK bei überlanger Verfahrensdauer im zweistufigen bernischen Verwaltungsverfahren
 
 - **Thema**: Fortführung und Aufhebung einer nach vorgängiger Verwahrung angeordneten stationären therapeutischen Massnahme nach Art. 59 StGB (Überprüfungsverfahren nach Art. 62d StGB); Kausalzusammenhang (Art. 5 Ziff. 1 lit. a EMRK); Aktualität des Gutachtens und vorübergehende Unterbringung im Regionalgefängnis (Art. 5 Ziff. 1 lit. e EMRK); gerichtliche Überprüfung innert kurzer Frist (Art. 5 Ziff. 4 EMRK) beim zweistufigen verwaltungsinternen Verfahren im Kanton Bern.
 - **Sachverhalt**: A., im Jahr 2000 zu 24 Monaten Gefängnis unter Aufschub zugunsten einer stationären Massnahme verurteilt und ab 2002 verwahrt, wurde am 23. Juni 2023 durch das Regionalgericht Bern-Mittelland unter Aufhebung der Verwahrung in eine stationäre therapeutische Massnahme nach Art. 59 StGB versetzt. Nach einem Emotionsausbruch mit Sachbeschädigung während einer Psychotherapiesitzung am 5. November 2024 sowie einem abgebrochenen Explorationsgespräch wurde er ab November 2024 für etwas mehr als zehn Monate in das Regionalgefängnis Burgdorf verlegt. Am 17. Dezember 2024 beantragte er die Aufhebung der Massnahme und Entlassung. Die Bewährungs- und Vollzugsdienste (BVD) verweigerten am 31. Dezember 2024 im Rahmen der jährlichen Prüfung nach Art. 62d StGB die bedingte Entlassung; die Sicherheitsdirektion des Kantons Bern wies die Beschwerde am 3. April 2025 ab. Während das Beschwerdeverfahren vor dem Obergericht des Kantons Bern lief, hoben die BVD die Massnahme am 19. September 2025 wegen Aussichtslosigkeit (Art. 62c Abs. 1 lit. a StGB) auf (rechtskräftig geworden am 22. Oktober 2025). Am 22. September 2025 wies das Obergericht die Beschwerde im Wesentlichen ab. Das Bundesgericht vereinigte die Rechtsverzögerungsbeschwerde (7B_971/2025) und die Beschwerde gegen den obergerichtlichen Beschluss (7B_1151/2025), trat auf letztere wegen geltend gemachter EMRK-Verletzungen (*grief défendable*) ein, wies die Rügen zu Art. 3, Art. 5 Ziff. 1 lit. a und e, Art. 6 Ziff. 1 sowie Art. 7 EMRK ab und stellte im Dispositiv eine Verletzung von Art. 5 Ziff. 4 EMRK fest.
@@ -162,6 +166,15 @@ revisions:
   3. *Kognition und Anhörung (E. 3.3.1 f.)*: Art. 5 Ziff. 4 EMRK ist *lex specialis* zu Art. 6 Ziff. 1 EMRK; die volle Kognition des Obergerichts als letzte kantonale Gerichtsinstanz genügt Art. 6 Ziff. 1 EMRK. Wurde der Betroffene im Verfahren nach Art. 62d StGB durch die Vollzugsbehörde persönlich angehört, besteht ohne Antrag kein Anspruch auf eine nochmalige gerichtliche Verhandlung.
   4. *Verletzung von Art. 5 Ziff. 4 EMRK und Kritik am zweistufigen verwaltungsinternen Verfahren (E. 4.6.1–4.6.3)*: Eine Verfahrensdauer von **gut neun Monaten** vom Entlassungsgesuch (17. Dezember 2024) bis zum ersten gerichtlichen Entscheid (22. September 2025) ist nicht mehr «innert kurzer Frist» (*à bref délai*), auch wenn kein einzelner Abschnitt krasse Untätigkeit aufwies und kein neues Gutachten einzuholen war. Die überlange Gesamtdauer liegt wesentlich im **zweistufigen verwaltungsinternen Verfahren im Kanton Bern** (BVD → Sicherheitsdirektion → Obergericht) begründet, welches eine übermässige Verzögerung bis zur richterlichen Kontrolle nicht zu rechtfertigen vermag (E. 4.6.2).
 - **Einschlägig für**: Art. 59 Abs. 1–3, Art. 62c Abs. 1 lit. a, Art. 62d Abs. 1 StGB, Art. 5 Ziff. 1 lit. a und e, Art. 5 Ziff. 4, Art. 6 Ziff. 1 EMRK.
+
+---
+
+### [EGMR B.M. gegen Schweiz vom 12. Mai 2026, Nr. 50227/21](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_012_20260512-50227-21_2026-05-12.html) §§ 98–107 — Mündliche Verhandlung vor Gericht (Art. 5 Ziff. 4 EMRK)
+
+- **Thema**: Verhandlungspflicht bei der gerichtlichen Überprüfung eines fortdauernden Freiheitsentzugs.
+- **Sachverhalt**: Ein seit 2005 verwahrter Mann verlangte die bedingte Entlassung. Die Vollzugsbehörde hörte ihn an; das Verwaltungsgericht des Kantons Zürich entschied am 11. Dezember 2020 ohne Verhandlung.
+- **Kernaussage**: Keine Verletzung von Art. 5 Ziff. 1 EMRK (§ 96), aber Verletzung von Art. 5 Ziff. 4 EMRK, weil das Verwaltungsgericht keine Verhandlung durchführte (§ 107). Eine Verhandlung ist nicht in jedem Fall nötig, namentlich nicht, wenn sie keine zusätzliche Klärung verspricht (§ 102). Der Gerichtshof sprach 10 000 Euro Genugtuung zu (§ 112).
+- **Einschlägig für**: Art. 5 Ziff. 4 EMRK, Art. 62d Abs. 1 StGB; das Urteil betrifft die Verwahrung.
 
 ---
 

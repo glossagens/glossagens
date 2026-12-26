@@ -2,10 +2,14 @@
 title: "Art. 62c StGB — Aufhebung der Massnahme"
 weight: 62
 date: 2026-07-16
-lastmod: "2026-08-31"
+lastmod: "2026-12-26"
 description: "Kommentar zu Art. 62c StGB: Aufhebung therapeutischer Massnahmen — Aussichtslosigkeit (Abs. 1 lit. a), Höchstdauer (lit. b), Fehlen einer Einrichtung (lit. c), Reststrafvollzug, Ersatzmassnahme und nachträgliche Verwahrung."
 tags: ["StGB", "Massnahmenrecht", "Aufhebung", "Aussichtslosigkeit", "Reststrafe", "Nachträgliche Verwahrung", "Allgemeiner Teil"]
 revisions:
+  - date: 2026-12-26
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "Korrektur: Zuständigkeit für die Aufhebung liegt bei der nach kantonalem Recht zuständigen Behörde, nicht im Nachverfahren nach Art. 363 ff. StPO (Rz. 14); Rechtsmittel im Nachverfahren seit 1.1.2024 Berufung (Art. 365 Abs. 3 StPO; Rz. 15); Gutachten nur bei Anlasstaten nach Art. 64 Abs. 1 StGB zwingend (Rz. 2); lit. c neu mit BGer 6B_1438/2020 und 6B_1001/2015 statt BGE 142 IV 1 belegt (Rz. 7 f.). Beim Nachlesen der übrigen Entscheide zudem berichtigt: BGer 6B_242/2012 entfernt (Nichteintreten zur bedingten Entlassung, trug die Aussage nicht), BGE 135 IV 139, 136 IV 156 und 140 IV 1 auf ihren tatsächlichen Gegenstand zurückgeführt, BGer 6B_1203/2017, 6B_215/2015 und 6B_473/2014 ergänzt; Wortlaut auf Shortcode umgestellt. Alle verlinkten Entscheide an den zitierten Stellen auf entscheidsuche.ch gelesen, Belegprotokoll mit 26 Einträgen, unabhängig gegengeprüft (0 Fehler, 6 Warnungen: Verfahrensausgang nicht protokolliert, Entscheide vor 2013); Literaturverzeichnis nicht überprüft."
   - date: 2026-08-31
     by: "Claude Code"
     model: "glm-5.1"
@@ -20,26 +24,9 @@ revisions:
     note: "Audit KW33"
 ---
 
-## Wortlaut
+## Gesetzeswortlaut
 
-> **Art. 62c StGB — Aufhebung der Massnahme**
->
-> 1 Die Massnahme wird aufgehoben, wenn:
-> a. deren Durch- oder Fortführung als aussichtslos erscheint;
-> b. die Höchstdauer nach den Artikeln 60 und 61 erreicht wurde und die Voraussetzungen für die bedingte Entlassung nicht eingetreten sind; oder
-> c. eine geeignete Einrichtung nicht oder nicht mehr existiert.
->
-> 2 Ist der mit der Massnahme verbundene Freiheitsentzug kürzer als die aufgeschobene Freiheitsstrafe, so wird die Reststrafe vollzogen. Liegen in Bezug auf die Reststrafe die Voraussetzungen der bedingten Entlassung oder der bedingten Freiheitsstrafe vor, so ist der Vollzug aufzuschieben.
->
-> 3 An Stelle des Strafvollzugs kann das Gericht eine andere Massnahme anordnen, wenn zu erwarten ist, dadurch lasse sich der Gefahr weiterer mit dem Zustand des Täters in Zusammenhang stehender Verbrechen und Vergehen begegnen.
->
-> 4 Ist bei Aufhebung einer Massnahme, die auf Grund einer Straftat nach Artikel 64 Absatz 1 angeordnet wurde, ernsthaft zu erwarten, dass der Täter weitere Taten dieser Art begeht, so kann das Gericht auf Antrag der Vollzugsbehörde die Verwahrung anordnen.
->
-> 5 Hält die zuständige Behörde bei Aufhebung der Massnahme eine Massnahme des Erwachsenenschutzes für angezeigt, so teilt sie dies der Erwachsenenschutzbehörde mit.
->
-> 6 Das Gericht kann ferner eine stationäre therapeutische Massnahme vor oder während ihres Vollzugs aufheben und an deren Stelle eine andere stationäre therapeutische Massnahme anordnen, wenn zu erwarten ist, mit der neuen Massnahme lasse sich der Gefahr weiterer mit dem Zustand des Täters in Zusammenhang stehender Verbrechen und Vergehen offensichtlich besser begegnen.
-
-*Quelle: Fedlex (SR 311.0), Stand 12.06.2026*
+{{< wortlaut >}}
 
 ---
 
@@ -55,23 +42,23 @@ revisions:
 
 ### 1. Aussichtslosigkeit der Behandlung (lit. a)
 
-**2** Eine Massnahme ist aufzuheben, wenn ihre Durch- oder Fortführung als aussichtslos erscheint («Scheitern» der Massnahme). Dies setzt eine fundierte psychiatrische Begutachtung voraus, die belegt, dass die Massnahme keine massgebliche Senkung des Rückfallrisikos mehr bewirken kann ([BGE 134 IV 315](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-315_2008.html) E. 3; [BGE 140 IV 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-1_2014.html) E. 3).
+**2** Eine Massnahme ist aufzuheben, wenn ihre Durch- oder Fortführung als aussichtslos erscheint. Die Behandlung muss sich definitiv als undurchführbar erweisen; das ist nur anzunehmen, wenn sie nach der Lage der Dinge keinen Erfolg mehr verspricht ([BGE 141 IV 49 E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-49_2015.html#consideration_2.3)). Eine vorübergehende Krise allein genügt nicht ([BGer 6B_473/2014 vom 20. November 2014 E. 1.5.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-473-2014_2014-11-20.html)). Ein unabhängiges Gutachten und die Anhörung einer Fachkommission schreibt [Art. 62d Abs. 2 StGB](/kommentar/stgb/art-062d/) nur vor, wenn der Täter eine Tat nach Art. 64 Abs. 1 StGB begangen hat ([BGer 6B_785/2020 vom 11. November 2020 E. 2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-785-2020_2020-11-11.html)). Fehlt eine solche Tat, verlangt das Bundesrecht für die jährliche Prüfung kein unabhängiges Gutachten ([BGer 7B_473/2025 vom 9. September 2025 E. 2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-473-2025_2025-09-09.html)); es bleiben die Anhörung des Täters und der Bericht der Einrichtung nach Art. 62d Abs. 1 StGB.
 
-**3** *Sachverhalt BGE 134 IV 315 — Altrechtliche Verwahrung und Therapiemöglichkeit:* Gegenüber einem altrechtlich verwahrten, psychisch schwer gestörten gefährlichen Straftäter hatte das BGer zu beurteilen, ob anstelle der Weiterführung der Verwahrung eine stationäre therapeutische Massnahme anzuordnen war. Das BGer hielt fest, dass eine stationäre therapeutische Massnahme anzuordnen ist, wenn die hinreichende Wahrscheinlichkeit besteht, dass durch eine solche Massnahme über die Dauer von fünf Jahren die Gefahr von mit der psychischen Störung in Zusammenhang stehenden Straftaten deutlich verringert wird. Nicht erforderlich ist, dass bereits nach fünf Jahren die Voraussetzungen für eine bedingte Entlassung erfüllt sind (E. 3–5).
+**3** *BGE 134 IV 315 — Verwahrung oder stationäre Massnahme:* Das Bundesgericht hatte zu beurteilen, ob gegenüber einer altrechtlich verwahrten Täterin eine stationäre therapeutische Massnahme anzuordnen war. Zeigt sich im Vollzug, dass die Gefahr weiterer Taten nicht deutlich vermindert werden kann, ist die Massnahme nach Art. 62c Abs. 1 lit. a StGB aufzuheben ([BGE 134 IV 315 E. 3.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-134-IV-315_2008.html#consideration_3.7)).
 
-**4** *Sachverhalt BGE 140 IV 1 — Lebenslängliche Verwahrung und dauerhafte Nichttherapierbarkeit:* Das BGer präzisierte, dass lebenslänglich verwahrt werden darf, wer tatsächlich auf Lebzeiten keiner Behandlung zugänglich ist. Der Begriff der «dauerhaften Nichttherapierbarkeit» im Sinne von Art. 64 Abs. 1bis lit. c StGB erfordert eine strenge Einzelfallprüfung und darf nicht vorschnell bejaht werden (E. 1–4).
+**4** *Abgrenzung zur lebenslänglichen Verwahrung:* Aussichtslosigkeit nach lit. a ist nicht dasselbe wie dauerhafte Nichttherapierbarkeit nach Art. 64 Abs. 1bis lit. c StGB. Letztere setzt einen mit der Person des Täters verbundenen, unveränderbaren Zustand auf Lebzeiten voraus ([BGE 140 IV 1 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-1_2014.html#consideration_3.3)).
 
 ### 2. Erreichen der Höchstdauer (lit. b)
 
-**5** Bei Erreichen der Höchstdauer gemäss Art. 60 oder Art. 61 StGB ist die Massnahme aufzuheben, sofern keine Voraussetzungen für eine bedingte Entlassung vorliegen ([BGE 135 IV 139](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-139_2009.html) E. 2).
+**5** Lit. b betrifft nur die Suchtbehandlung (Art. 60 StGB) und die Massnahme für junge Erwachsene (Art. 61 StGB). Ist die Höchstdauer erreicht und sind die Voraussetzungen der bedingten Entlassung nicht eingetreten, ist die Massnahme aufzuheben. Im Fall einer Suchtbehandlung, deren vierjährige Höchstdauer abgelaufen war, hielt das Bundesgericht fest, die Massnahme sei *ex lege* aufzuheben; es wies die Sache an die Vollzugsbehörde zurück, die zu prüfen hatte, ob sie die Verwahrung beantragt oder die Erwachsenenschutzbehörde benachrichtigt ([BGer 6B_1203/2017 vom 1. November 2017 E. 4.2.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1203-2017_2017-11-01.html)).
 
-**6** *Sachverhalt BGE 135 IV 139 — Verlängerung der stationären therapeutischen Massnahme:* Das BGer hielt fest, dass die stationäre therapeutische Massnahme bei gegebenen Voraussetzungen um jeweils höchstens fünf Jahre verlängert werden kann, dass eine Verlängerung aber auch von weniger als fünf Jahren angeordnet werden kann («Kann-Vorschrift») (E. 2.4).
+**6** Die stationäre Behandlung psychischer Störungen kennt keine solche absolute Höchstdauer. Sie kann nach Art. 59 Abs. 4 StGB um jeweils höchstens fünf Jahre verlängert werden, im Einzelfall auch um weniger ([BGE 135 IV 139 E. 2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-135-IV-139_2009.html#consideration_2.4)). Die Frage der Aussichtslosigkeit fällt mit dem Ablauf der fünf Jahre nicht dahin ([BGE 141 IV 49 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-49_2015.html#consideration_3.2)).
 
 ### 3. Fehlen einer geeigneten Einrichtung (lit. c)
 
-**7** Kann die therapeutische Massnahme mangels eines geeigneten Therapieplatzes nicht durchgeführt werden, greift der Aufhebungstatbestand nach lit. c ([BGE 142 IV 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-142-IV-1_2016.html) E. 2).
+**7** Lit. c greift nicht nur, wenn überhaupt keine geeignete Einrichtung besteht, sondern auch dann, wenn für den Betroffenen über einen längeren Zeitraum kein Platz in einer geeigneten Einrichtung frei ist. Die Bestimmung ist restriktiv auszulegen und darf nicht dazu einladen, den Auftrag zum Vollzug der Massnahme leichthin aus der Hand zu geben ([BGer 6B_1438/2020 vom 18. November 2021 E. 6.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1438-2020_2021-11-18.html)). Die Unterbringung in einer geschlossenen Einrichtung oder Strafanstalt nach Art. 59 Abs. 3 StGB ist davon zu unterscheiden; sie ist eine Vollzugsfrage ([BGE 142 IV 1 E. 2.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-142-IV-1_2016.html#consideration_2.5)).
 
-**8** *Sachverhalt BGE 142 IV 1 — Stationäre therapeutische Behandlung in geschlossener Einrichtung oder Strafanstalt:* Das BGer entschied, dass die Frage, ob ein Täter gemäss Art. 59 Abs. 3 StGB in einer geschlossenen Einrichtung oder Strafanstalt unterzubringen ist, eine Vollzugsfrage ist, die von den Vollzugsbehörden zu beurteilen ist (E. 2). Fehlt ein geeigneter Therapieplatz, ist die Massnahme aufzuheben.
+**8** *Anwendungsfall BGer 6B_1001/2015:* Nach Einschätzung der Vollzugsbehörde kam für den Betroffenen wohl nur die Klinik Rheinau in Frage, die ihn aufnehmen wollte, aber keinen freien Platz hatte. Die Vorinstanz hob die Massnahme nicht sofort auf, sondern auf den 29. Februar 2016 für den Fall, dass er bis dahin nicht in diese oder eine andere geeignete Institution eintreten kann. Das Bundesgericht sah darin keine Verletzung von Bundesrecht ([BGer 6B_1001/2015, 6B_1147/2015 vom 29. Dezember 2015 E. 3.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1001-2015_2015-12-29.html)).
 
 ---
 
@@ -79,27 +66,31 @@ revisions:
 
 ### 1. Vollzug der Reststrafe (Abs. 2)
 
-**9** Wurde die Freiheitsstrafe zugunsten der Massnahme aufgeschoben, wird nach deren Aufhebung die Reststrafe vollzogen. Der bisherige Freiheitsentzug ist dabei vollumfänglich anzurechnen ([BGE 141 IV 236](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-236_2015.html) E. 3.4). Liegen die Voraussetzungen für den bedingten Strafaufschub oder die bedingte Entlassung vor, ist der Reststrafvollzug aufzuschieben ([BGer 6B_242/2012](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-242-2012_2012-05-03.html) E. 1).
+**9** Ist der mit der Massnahme verbundene Freiheitsentzug kürzer als die aufgeschobene Freiheitsstrafe, wird die Reststrafe vollzogen. Liegen für sie die Voraussetzungen der bedingten Entlassung oder der bedingten Freiheitsstrafe vor, ist der Vollzug aufzuschieben. Verlangt ist eine Gesamtwürdigung aller prognoserelevanten Umstände. Der Abbruch wegen Aussichtslosigkeit darf dabei grundsätzlich gegen eine günstige Prognose sprechen ([BGer 6B_215/2015 vom 7. April 2015 E. 1.2 und 1.4](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-215-2015_2015-04-07.html)).
 
-**10** *Sachverhalt BGE 141 IV 236 — Anrechnung von Untersuchungshaft auf Massnahme:* Untersuchungs- bzw. Sicherheitshaft ist an freiheitsentziehende Massnahmen gemäss Art. 56 ff. StGB, konkret an stationäre therapeutische Massnahmen im Sinne von Art. 59 StGB, grundsätzlich anzurechnen (E. 3).
+**10** *Anrechnung:* Der mit der Massnahme verbundene Freiheitsentzug ist auf die Strafe anzurechnen (Art. 57 Abs. 3 StGB; [BGE 141 IV 236 E. 3.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-236_2015.html#consideration_3.5)).
 
 ### 2. Anordnung einer Ersatzmassnahme (Abs. 3 und 6)
 
-**11** Das Gericht kann anstelle des Strafvollzugs eine andere Massnahme anordnen, wenn dadurch der Rückfallgefahr besser begegnet werden kann ([BGE 136 IV 156](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-156_2010.html) E. 2).
+**11** Abs. 3 und Abs. 6 haben verschiedene Voraussetzungen. Ist die ursprüngliche Massnahme gescheitert, stützt sich die neue Massnahme auf Abs. 3. Abs. 6 setzt kein Scheitern voraus: Danach kann auch eine weniger geeignete durch eine besser geeignete stationäre Massnahme ersetzt werden ([BGer 6B_473/2014 vom 20. November 2014 E. 1.6.1](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-473-2014_2014-11-20.html)). Nur Abs. 6 verlangt, dass sich der Gefahr «offensichtlich besser» begegnen lässt.
 
-**12** *Sachverhalt BGE 136 IV 156 — Umwandlung einer ambulanten in eine stationäre Massnahme nach Strafverbüssung:* Das BGer bestätigte, dass die Umwandlung einer ambulanten in eine stationäre Massnahme nach vollständiger Verbüssung der Freiheitsstrafe in klaren Ausnahmefällen und unter strenger Berücksichtigung des Verhältnismässigkeitsgebotes zulässig bleibt (E. 2–4). Die Ersatzmassnahme darf nur angeordnet werden, wenn sie offensichtlich besser geeignet ist, der Gefahr weiterer Straftaten zu begegnen.
+**12** *Nach vollständiger Verbüssung der Strafe:* Eine stationäre Massnahme kann in klaren Ausnahmefällen und unter strenger Berücksichtigung des Verhältnismässigkeitsgebots auch dann noch angeordnet werden, wenn die Strafe verbüsst ist (BGer 6B_473/2014 E. 1.6.1). Grundlage ist die Rechtsprechung zur Umwandlung einer ambulanten in eine stationäre Massnahme nach Art. 63b Abs. 5 StGB ([BGE 136 IV 156 E. 3.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-136-IV-156_2010.html#consideration_3.5) und 4.1).
 
 ### 3. Nachträgliche Verwahrung (Abs. 4)
 
-**13** Wurde die Massnahme wegen einer Katalogtat nach [Art. 64 Abs. 1 StGB](https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de#art_64) angeordnet und ist bei deren Scheitern ernsthaft zu erwarten, dass der Täter erneut schwere Verbrechen begeht, kann das Gericht auf Antrag der Vollzugsbehörde die Verwahrung anordnen. Dies gilt nur für die in Art. 64 Abs. 1 StGB genannten Katalogtaten.
+**13** Wurde die Massnahme auf Grund einer Straftat nach [Art. 64 Abs. 1 StGB](/kommentar/stgb/art-064/) angeordnet und ist bei ihrer Aufhebung ernsthaft zu erwarten, dass der Täter weitere Taten dieser Art begeht, kann das Gericht auf Antrag der Vollzugsbehörde die Verwahrung anordnen. Art. 64 Abs. 1 StGB erfasst neben den ausdrücklich genannten Delikten auch andere mit einer Höchststrafe von fünf oder mehr Jahren bedrohte Taten, durch die der Täter die physische, psychische oder sexuelle Integrität einer andern Person schwer beeinträchtigt hat oder beeinträchtigen wollte.
 
 ---
 
 ## IV. Verfahren
 
-### 1. Nachträgliches richterliches Verfahren
+### 1. Aufhebung: zuständige Behörde nach kantonalem Recht
 
-**14** Die Aufhebung und die Festlegung der Folgeanordnungen erfolgen im selbstständigen nachträglichen richterlichen Verfahren gemäss Art. 363 ff. StPO ([BGE 141 IV 396](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-396_2015.html) E. 3, 4).
+**14** Über die Aufhebung und über ihre Folgen wird grundsätzlich getrennt entschieden. Die Aufhebung wegen Aussichtslosigkeit trifft die Vollzugsbehörde nach Art. 62d Abs. 1 StGB; es handelt sich um eine typische Vollzugsentscheidung ([BGE 141 IV 49 E. 2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-49_2015.html#consideration_2.4)). Welche Behörde zuständig ist, bestimmen die Kantone. Sie dürfen auch ein Gericht einsetzen, das über Aufhebung und Rechtsfolgen in einem einzigen Entscheid befindet ([BGE 145 IV 167 E. 1.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-145-IV-167_2019.html#consideration_1.5)). Beim Wechsel nach Abs. 6 hebt von Bundesrechts wegen das Gericht die Massnahme auf und ordnet zugleich die andere an. Das Verfahren zur Prüfung der Aufhebung regelt die StPO nicht; es bleibt Sache der Kantone, soweit StPO und StGB nichts anderes vorsehen ([BGer 7B_473/2025 vom 9. September 2025 E. 2.1.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-473-2025_2025-09-09.html)). Ergeht ein kombinierter Entscheid über Aufhebung und Umwandlung, richtet sich das Verfahren dagegen einzig nach der StPO ([BGE 145 IV 167 E. 1.6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-145-IV-167_2019.html#consideration_1.6)). Einzelheiten bei [Art. 62d StGB](/kommentar/stgb/art-062d/).
+
+### 2. Rechtsfolgen: Nachverfahren vor Gericht
+
+**15** Nach rechtskräftiger Aufhebung entscheidet das Gericht auf Antrag der Vollzugsbehörde über Reststrafe, andere Massnahme oder Verwahrung; an den Antrag ist es nicht gebunden ([BGE 141 IV 49 E. 2.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-49_2015.html#consideration_2.5)). Dafür gelten Art. 363 ff. StPO ([BGE 145 IV 167 E. 1.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-145-IV-167_2019.html#consideration_1.5)). Der Entscheid des Gerichts kann seit dem 1. Januar 2024 mit Berufung angefochten werden (Art. 365 Abs. 3 StPO). Die frühere Rechtsprechung, wonach die Beschwerde zulässig war ([BGE 141 IV 396 E. 4.7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-396_2015.html#consideration_4.7)), ist insoweit überholt.
 
 ---
 
