@@ -127,9 +127,9 @@ Aufgrund des täglichen Rechtsprechungs-Monitors (Abgleich von Leitentscheiden v
 - **Leitentscheid**: [BStGer BB.2023.160 vom 16. November 2026](https://mcp.opencaselaw.ch/entscheid/bstger_BB.2023.160) (erfasst am 23.12.2026 im Annex auf bger-update.ch, im Anschluss an `BGer 6B_1213/2023` und `6B_1274/2023`)
 - **Relevanz für die Praxis**: Während `Art. 118–120` und `Art. 122 StPO` kommentiert sind, fehlt `Art. 121 StPO` (Rechtsnachfolge). Das Bundesstrafgericht wendet die jüngste BGer-Rechtsprechung auf eine luxemburgische «dissolution simplifiée» an und bestätigt, dass eine auf freiwilligem Gesellschaftsbeschluss beruhende Universalsukzession keine gesetzliche Subrogation im Sinne von Art. 121 Abs. 2 StPO begründet.
 
-### 27. Art. 28 Abs. 3 und Art. 30 MWSTG — Nachweis der Vorsteuerbezahlung und gemischte Verwendung (Mehrwertsteuerrecht)
-- **Leitentscheid**: [BGer 9C_577/2026 vom 4. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-577-2026_2026-12-04.html) (publiziert am 24.12.2026, E. 4–5)
-- **Relevanz für die Praxis**: Trotz des bestehenden Themas `mehrwertsteuer` fehlen in `content/kommentar/mwstg/` bislang sämtliche Vorsteuerabzugs- und Korrekturnormen (`Art. 28–33 MWSTG`). Das Urteil bestätigt für die Praxis, dass der Vorsteuerabzug bei fehlender Steuerüberwälzung und Bezahlung scheitert (`Art. 28 Abs. 3 MWSTG`) und dass Materialaufwand, der zugleich für steuerbare Umsätze und steuerausgenommene Integrationsleistungen eingesetzt wird, der Vorsteuerkorrektur bei gemischter Verwendung (`Art. 30 Abs. 1 MWSTG`) unterliegt.
+### 27. Art. 30 MWSTG — Vorsteuerkorrektur bei gemischter Verwendung (Mehrwertsteuerrecht)
+- **Leitentscheid**: [BGer 9C_577/2026 vom 4. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-577-2026_2026-12-04.html) (publiziert am 24.12.2026, E. 5)
+- **Relevanz für die Praxis**: Nachdem `Art. 28 MWSTG` (Grundsatz und Nachweis der Vorsteuerbezahlung) inzwischen kommentiert ist, fehlen in `content/kommentar/mwstg/` weiterhin die Korrekturnormen (`Art. 29–33 MWSTG`). Das Urteil bestätigt für die Praxis, dass Materialaufwand, der zugleich für steuerbare Umsätze und steuerausgenommene Integrationsleistungen eingesetzt wird, der Vorsteuerkorrektur bei gemischter Verwendung (`Art. 30 Abs. 1 MWSTG`) unterliegt.
 
 ## Lücken aus bestehenden Themen
 
