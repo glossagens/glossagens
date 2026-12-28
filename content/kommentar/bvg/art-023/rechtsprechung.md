@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 23 BVG"
 weight: 99
 date: 2026-12-16
-lastmod: 2026-12-16
+lastmod: 2026-12-28
 description: "Übersicht der Leitentscheide und weiteren bundesgerichtlichen sowie kantonalen Entscheide zu Art. 23 BVG (Leistungsanspruch bei Invalidität, 20-%-Schwelle, zeitlicher und sachlicher Konnex, Geburtsgebrechen, Frühinvalidität und IV-Bindungswirkung)."
 tags: ["Rechtsprechung", "BVG", "Berufliche Vorsorge", "Invalidität", "Arbeitsunfähigkeit", "Konnexität"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 9C_602/2025 vom 14. Dezember 2026 unter II. Weitere Entscheide aufgenommen (amtlicher Volltext via relevancy.bger.ch, iso-8859-1, inkl. E. 2.1.3 und 4.3–4.7 sowie Dispositiv)."
   - date: 2026-12-16
     by: "Antigravity Agent"
     model: "antigravity"
@@ -123,6 +127,14 @@ Ausführliche Einordnung entlang des Prüfschemas und der Tatbestandsmerkmale: �
 ---
 
 ## II. Weitere Entscheide
+
+### Bipolare Störung: kein Konnex-Unterbruch trotz Erwerbstätigkeit; fehlende Bindung an IV-Wartezeiteröffnung
+[BGer 9C_602/2025 vom 14. Dezember 2026, E. 2.1.3 und E. 4.3–4.7](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=14.12.2026_9C_602/2025)
+
+* **Sachverhalt:** Ein 1981 geborener, an einer bipolaren affektiven Störung leidender Versicherter wurde während des Vorsorgeverhältnisses mit der ersten Kasse (C.________ Pensionskasse) im Mai 2016 wegen einer manischen Episode stationär behandelt (teils fürsorgerische Unterbringung); das Arbeitsverhältnis wurde aus gesundheitlichen Gründen auf Ende September bzw. Dezember 2016 aufgelöst. Nach rund neun Monaten Bezug von Arbeitslosenentschädigung (inkl. befristetem 60-%-Pensum von Ende März bis Juli 2017) trat er am 9. Januar 2018 eine Vollzeitstelle bei einer zweiten Kasse (Pensionskasse A.________) an, musste im März 2018 erneut stationär behandelt werden, arbeitete vom 30. März bis 8. Oktober 2018 mit nur zwei Tagen Absenz und wurde am 11. Oktober 2018 wiederum stationär eingewiesen. Die IV-Stelle eröffnete das Wartejahr erst am 11. Oktober 2018 und sprach eine ganze Rente ab 1. Oktober 2019 zu. Das Sozialversicherungsgericht des Kantons Zürich (BV.2023.00074 vom 28. August 2025) bejahte eine Bindung an die IV-Wartezeiteröffnung und verpflichtete die zweite Kasse.
+* **Kernaussage:** Die invalidenversicherungsrechtliche Wartezeiteröffnung (Art. 28 Abs. 1 lit. b IVG) deckt nur die unmittelbar vorangehenden 30 Tage implizit ab und bindet die vorsorgerechtliche Prüfung des zeitlichen Konnexes für die Zeit davor nicht; das Berufsvorsorgegericht muss diese Frage frei prüfen (E. 4.3). Aufgrund der Art, Dauer und des Verlaufs der bipolaren Störung gilt ein gelockerter Massstab wie bei Schubkrankheiten (E. 2.1.3, 4.5). Mangels ärztlicher Bestätigung einer vollen Erholung nach Mai 2016 und mangels realistischer Perspektive auf eine dauerhafte Berufsausübung von über 80 % unterbrachen weder der Arbeitslosenentschädigungsbezug mit 60-%-Anstellung noch die rund sechsmonatige unauffällige Vollzeittätigkeit bis Oktober 2018 den zeitlichen Konnex (E. 4.5–4.6). Das Bundesgericht hiess die Beschwerde teilweise gut, wies die Klage gegen die zweite Kasse ab und wies die Sache betreffend die erste Kasse zur Einholung des per 1. Oktober 2019 gültigen Vorsorgereglements (Überobligatorium und Verzugszins) an die Vorinstanz zurück (E. 4.7–4.8, Dispositiv Ziff. 1).
+
+---
 
 ### Getrennte Prüfung bei Polyarthritis (Kasse 1) und Depression (Kasse 2)
 [BGer 9C_454/2025 vom 26. November 2026, E. 4 und E. 5.2–5.4](https://mcp.opencaselaw.ch/entscheid/bger_9C_454_2025)

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 147 StPO"
 weight: 147
 date: "2026-05-24"
-lastmod: "2026-12-09"
+lastmod: "2026-12-28"
 description: "Systematische Rechtsprechungsübersicht zu Art. 147 StPO (Teilnahmerechte, Konfrontationsanspruch, Verwertungsverbote, kritische Lehre, materieller Beschuldigtenstatus und Wiederholungsverlangen)."
 tags: ["Rechtsprechung", "StPO", "Teilnahmerecht", "Konfrontationsrecht", "Verwertungsverbot", "Parteiöffentlichkeit", "materieller Beschuldigtenstatus", "Lehrmeinungen", "Art. 154 StPO"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_665/2025 vom 2. Dezember 2026 (keine Anwendung von Art. 147 Abs. 4 StPO / BGE 150 IV 345 auf Aussagen aus getrennt geführten Verfahren; Massgeblichkeit von Art. 6 Ziff. 3 lit. d EMRK, Vorhalteverbot auch gegenüber dem Beschuldigten selbst und kein Erfordernis divergierender Aussagen) sowie BGer 6B_337/2026 vom 12. November 2026 (Unverwertbarkeit auf Vorhalt erfolgter Aussagen unabhängig von deren Ausführlichkeit, aber keine Gesamtkontamination der Wiederholungseinvernahme) unter II. Weitere Bundesgerichtsentscheide und IV. Top-Entscheide im Überblick. Prüfweg: Abruf der amtlichen Volltexte ab relevancy.bger.ch (ISO-8859-1; 7B_665/2025 französisch, 6B_337/2026 deutsch); Linkziel auf relevancy.bger.ch gesetzt (auf entscheidsuche.ch noch nicht geführt); Sachverhalt, Kernaussage und Pinpoints (7B_665/2025 E. 3.2.3–3.5; 6B_337/2026 E. 4.4.1–4.4.2, 5.3.1, 6.3.2) gegen den Volltext geprüft."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -93,6 +97,22 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 7B_665/2025](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_7B_665/2025) — 2. Dezember 2026
+**Keine Anwendung von Art. 147 Abs. 4 StPO auf Aussagen aus getrennten Verfahren; Konfrontationsrecht gilt unabhängig von Widersprüchen und verbietet Vorhalte an den Beschuldigten**
+- **Sachverhalt**: Nach Eröffnung einer Walliser Strafuntersuchung wegen qualifizierten Betäubungsmittelhandels (Marihuana und Haschisch, Gesamtgewinn Fr. 28'652.–) am 18. Januar 2022 stützte die Cour pénale I des Kantonsgerichts Wallis den Schuldspruch (22 Monate Freiheitsstrafe, davon 12 Monate bedingt, Fr. 1'000.– Busse, fünf Jahre Landesverweisung) auf polizeiliche Einvernahmeprotokolle von fünf Drittpersonen aus einem getrennt geführten Strafverfahren, die ohne Anwesenheit des Beschuldigten aufgenommen worden waren. Trotz wiederholter Anträge konnte der Beschuldigte diese Personen nie befragen; die Vorinstanz hielt ein Kreuzverhör für entbehrlich, weil er zu Auszügen aus den Protokollen habe Stellung nehmen können, die Drittaussagen im Wesentlichen mit seinen eigenen übereinstimmten und der Sachverhalt auf seinen eigenen Aussagen im Zusammenhang mit diesen Protokollen beruhe.
+- **Kernaussage**: Die Rechtsprechung nach BGE 150 IV 345 E. 1.6.7.4 zu Art. 147 Abs. 4 StPO findet auf Aussagen aus **getrennt geführten Verfahren** keine Anwendung — analog zu polizeilichen Einvernahmen vor Untersuchungseröffnung (BGer 6B_801/2024 E. 1.3.2); neben der publizierten Rechtsprechung (BGE 147 IV 188 E. 1.3.4) verweist das Bundesgericht darauf, dass der Gesetzgeber bei der StPO-Revision vom 17. Juni 2022 Art. 147 StPO nicht auf Parallelverfahren desselben Sachverhaltskomplexes ausgedehnt hat (E. 3.2.5). Gleichwohl hiess das Bundesgericht die Beschwerde gut: Mangels Ausnahmekonstellation (E. 3.2.2) sind die unkonfrontierten Drittprotokolle unter Art. 6 Ziff. 3 lit. d EMRK unverwertbar, solange keine Gelegenheit zum Kreuzverhör gewährt wird. Weil darauf nicht Bezug genommen werden durfte, sind auch die entsprechenden Passagen der **eigenen Aussagen des Beschuldigten unverwertbar**; zudem setzt das Recht auf Kreuzverhör entgegen der Vorinstanz **nicht** voraus, dass die Drittaussagen von jenen des Beschuldigten abweichen (E. 3.4–3.5).
+- **Einschlägig für**: Art. 147 Abs. 1 und 4 StPO, Art. 30 StPO, Art. 6 Ziff. 3 lit. d EMRK, Art. 32 Abs. 2 BV.
+
+---
+
+### [BGer 6B_337/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=12.11.2026_6B_337/2026) — 12. November 2026
+**Vorhalt unverwertbarer Voreinvernahmen führt unabhängig von der Ausführlichkeit zur Unverwertbarkeit der neuen Aussage; keine Gesamtkontamination der Wiederholungseinvernahme**
+- **Sachverhalt**: In einem umfangreichen Basler Strafverfahren u.a. wegen banden- und gewerbsmässiger Geldwäscherei, Bestechung von Gefängnisaufsehern und Anstiftung zu Amtsmissbrauch war der Zeuge Q1.________ am 3. und 24. November 2022 trotz hinreichenden Tatverdachts ohne Teilnahme des Beschuldigten einvernommen worden. An einer dritten, parteiöffentlichen Einvernahme vom 20. Dezember 2022 wurden ihm punktuell Zitate aus diesen unverwertbaren Voreinvernahmen vorgehalten. Das Appellationsgericht Basel-Stadt verwertete auch Aussagen nach solchen Vorhalten, soweit sich Q1.________ überwiegend frei geäussert und über die Zitate hinausgehende Angaben gemacht habe.
+- **Kernaussage**: Wie ausführlich sich ein Zeuge äussert, ist nur für die Wirksamkeit der Konfrontation unter Art. 6 Ziff. 3 lit. d EMRK relevant. Der Vorhalt einer nach Art. 147 Abs. 4 StPO unverwertbaren Aussage aus einer früheren Einvernahme ist jedoch in keinem Fall zulässig und führt **unabhängig von der Ausführlichkeit** der Antwort zur Unverwertbarkeit auch der neuen Aussage (E. 4.4.1, 5.3.1, 6.3.2). Umgekehrt ergibt sich aus BGE 150 IV 345 **nicht**, dass ein teilweiser Vorhalt unverwertbarer Aussagen die gesamte neue Einvernahme unverwertbar macht; freie Angaben zur Sache ohne Bezugnahme auf die Voreinvernahmen — oder gestützt auf ein zulässiges Ausgangsdokument (hier ein vorgängiges Schreiben des Zeugen) — bleiben verwertbar (E. 4.4.2). Teilweise Gutheissung und Rückweisung.
+- **Einschlägig für**: Art. 147 Abs. 1 und 4 StPO, Art. 6 Ziff. 3 lit. d EMRK, Art. 32 Abs. 2 BV.
+
+---
 
 ### [BGer 6B_409/2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_409_2026) — 12. November 2026
 **Vorrang von Art. 154 StPO vor Art. 147 StPO bei Kindesaussagen; konkludenter Verzicht auf das Konfrontationsrecht durch prozessuales Schweigen**
@@ -243,7 +263,9 @@ revisions:
 | 15 | **VD CREP 652** | 2026 | Eröffnung «gegen unbekannt» umgeht Teilnahmerecht nicht; absolute Unverwertbarkeit (BGE 150 IV 345). |
 | 16 | **VD CREP 736** | 2026 | Vor Eröffnung erstellter Administrativbericht fällt nicht unter Art. 147 StPO; kein Verwertungsverbot. |
 | 17 | **BGer 6B_409/2026** | 2026 | Art. 154 StPO schliesst Art. 147 StPO aus; Schweigen in kantonalen Instanzen gilt als konkludenter Verzicht. |
+| 18 | **BGer 7B_665/2025** | 2026 | Art. 147 Abs. 4 StPO / BGE 150 IV 345 gilt nicht für getrennte Verfahren; Art. 6 Ziff. 3 lit. d EMRK greift aber auch bei übereinstimmenden Drittaussagen und verbietet Vorhalte an den Beschuldigten. |
+| 19 | **BGer 6B_337/2026** | 2026 | Vorhalt unverwertbarer Voreinvernahmen macht die neue Aussage unabhängig von ihrer Ausführlichkeit unverwertbar; keine Gesamtkontamination freier Passagen. |
 
 ---
 
-*Zuletzt aktualisiert: 9. Dezember 2026*
+*Zuletzt aktualisiert: 28. Dezember 2026*

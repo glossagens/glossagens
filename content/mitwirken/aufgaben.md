@@ -111,6 +111,30 @@ Aufgrund des täglichen Rechtsprechungs-Monitors (Abgleich von Leitentscheiden v
 - **Leitentscheid**: [BGer 7B_1465/2026, 7B_1487/2026 vom 10. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.12.2026_7B_1465/2026) (publiziert am 24.12.2026, teilweise Gutheissung, E. 4–5)
 - **Relevanz für die Praxis**: Präzisiert bei der Verlängerung einer stationären Massnahme (`Art. 59 Abs. 4 StGB`), dass die Berufungsinstanz gemäss Art. 364b Abs. 2 StPO für die Sicherheitshaft im Nachverfahren unzuständig ist und die Beschwerdeinstanz unter Art. 5 Ziff. 4 EMRK auch gerügte Haftbedingungen (`Art. 3 EMRK`) prüfen muss. Schliesst im stark nachgefragten Haft- und Massnahmenrecht die Lücke zwischen `Art. 221 StPO` und `Art. 59 StGB`.
 
+### 23. Art. 80 Abs. 2 StPO — Handschriftliche Unterschrift auch auf dem Parteiexemplar einer Einstellungsverfügung (Strafprozessrecht)
+- **Leitentscheid**: [BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) (publiziert am 28.12.2026, Fünferbesetzung, teilweise Gutheissung, E. 1.4, E. 2.3–2.8)
+- **Relevanz für die Praxis**: In Fünferbesetzung stellt das Bundesgericht klar, dass auch das den Parteien zugestellte Exemplar einer Einstellungsverfügung (`Art. 320 Abs. 1 StPO`) handschriftlich unterzeichnet sein muss; eine blosse Faksimile-Unterschrift genügt selbst bei handschriftlich unterzeichnetem Aktenexemplar nicht. Die zentrale Formvorschrift von `Art. 80 StPO` besitzt bei Glossagens bislang noch keinen eigenen Artikelkommentar.
+
+### 24. Art. 56 Abs. 6 KVG — Wirtschaftlichkeitskontrolle (Polypragmasie) und zweistufige Screening-Methode (Krankenversicherungsrecht)
+- **Leitentscheid**: [BGer 9C_707/2024 vom 4. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=04.12.2026_9C_707/2024) (publiziert am 28.12.2026, Rückforderung von CHF 388'929.–)
+- **Relevanz für die Praxis**: Wendet die in `BGE 150 V 129` bestätigte zweistufige Screening-Methode (Regressionsanalyse und individuelle Prüfung von Praxisbesonderheiten) nach Art. 56 Abs. 6 KVG auf einen Pathologen an und bestätigt eine Rückforderung von CHF 388'929.– über drei Statistikjahre. `Art. 56 KVG` ist die zentrale Norm der Wirtschaftlichkeitskontrolle und bei Glossagens noch nicht kommentiert.
+
+### 25. Art. 20a und Art. 86b BVG — Lebenspartnerrente dank Vertrauensschutz bei unterlassener Zustellung einer Reglementsverschärfung (Berufliche Vorsorge)
+- **Leitentscheid**: [BGer 9C_330/2025 vom 4. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=04.12.2026_9C_330/2025) (publiziert am 28.12.2026, Gutheissung, E. 4.1, E. 5.2.3)
+- **Relevanz für die Praxis**: Präzisiert die Informationspflicht der Vorsorgeeinrichtung nach Art. 86b BVG im Zusammenspiel mit dem öffentlichen Vertrauensschutz bei Begünstigtenklauseln (`Art. 20a Abs. 1 lit. a BVG`): Kann die Pensionskasse die Zustellung eines verschärfenden Reglements nicht beweisen, wird die hinterbliebene Person geschützt und das frühere, günstigere Reglement angewendet. Beide Bestimmungen fehlen im `BVG`-Bestand von Glossagens bislang.
+
+### 26. Art. 49 und Art. 52 Abs. 2 DSG — Kein Verfügungsanspruch bei Nichteröffnung einer EDÖB-Untersuchung (Datenschutzrecht / Verwaltungsverfahrensrecht)
+- **Leitentscheid**: [BVGer A-9433/2025 vom 9. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/bvger_A-9433_2025) (erfasst am 28.12.2026 im Annex auf bger-update.ch)
+- **Relevanz für die Praxis**: Klärt die prozessuale Rolle von Anzeigeerstatterinnen und Anzeigeerstattern im Aufsichtsverfahren des EDÖB nach dem revidierten DSG: Weder Eröffnung noch Nichteröffnung einer Untersuchung nach Art. 49 DSG sind in Verfügungsform zu kleiden; es besteht bloss ein Informationsrecht (Art. 49 Abs. 4 DSG) ohne Parteistellung (Art. 52 Abs. 2 DSG). Ergänzt die bestehenden Kommentare zu `Art. 25` und `Art. 70 DSG` um das behördliche Untersuchungsrecht.
+
+### 27. Art. 530 Abs. 1 OR — Einfache Gesellschaft und Abgrenzung vom Gesamthandkonto / UND-Sperrkonto (Gesellschafts- und Vertragsrecht)
+- **Leitentscheid**: [BGer 4A_220/2026 vom 28. Oktober 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=28.10.2026_4A_220/2026) (publiziert am 28.12.2026, E. 4.3.1–4.3.2)
+- **Relevanz für die Praxis**: Hält fest, dass aus der blossen Eröffnung eines Gesamthandkontos (UND-Sperrkonto) keine Rückschlüsse auf das Innenverhältnis als einfache Gesellschaft gezogen werden können, da die blosse Sicherung einer eigenen Forderung keinen gemeinsamen Zweck mit gemeinsamen Kräften oder Mitteln begründet. `Art. 530 OR` wird bereits vom Thema `gesellschaftsformen-im-ueberblick` geführt, besitzt aber noch keinen eigenen Kommentar.
+
+### 28. Art. 47 Abs. 1 ParlG (i.V.m. Art. 4 lit. b BGÖ) — Beratungsgeheimnis von Parlamentskommissionen nur bei unmittelbarem Kommissionsauftrag (Öffentlichkeitsprinzip)
+- **Leitentscheid**: [EDÖB-Empfehlung vom 17. Dezember 2026](https://mcp.opencaselaw.ch/entscheid/edoeb_empfehlung-vom-17-dezember-2026-bj-pruefung-plagiatsvorwuerfevorbehalt-spezialbe-2026-12-17) (erfasst am 28.12.2026 im Annex auf bger-update.ch, BJ / Prüfung Plagiatsvorwürfe)
+- **Relevanz für die Praxis**: Konkretisiert im Anschluss an `BGer 1C_222/2018` die Schnittstelle zwischen parlamentarischem Kommissionsgeheimnis und Öffentlichkeitsprinzip der Verwaltung: Verwaltungsinterne Prüfungen, die eine Parlamentskommission bloss informell anstiess, fallen nicht unter Art. 47 Abs. 1 ParlG und bleiben dem `BGÖ` unterstellt. Weder `ParlG` noch `Art. 4 BGÖ` sind bei Glossagens bislang kommentiert.
+
 ## Lücken aus bestehenden Themen
 
 Hier stehen jene Bestimmungen, die bereits von mindestens einem Thema bei Glossagens geführt werden, aber noch keinen eigenen Gesetzeskommentar besitzen:

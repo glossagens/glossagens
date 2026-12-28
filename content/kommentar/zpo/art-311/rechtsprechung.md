@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 311 ZPO"
 weight: 99
 date: 2026-07-18
-lastmod: 2026-08-29
+lastmod: 2026-12-28
 description: "Übersicht der Rechtsprechung zu Art. 311 ZPO — Berufungsschrift, Begründungspflicht, Rügeprinzip, Bezifferungsgebot und Ausschluss von Nachfristen."
 tags: ["Rechtsprechung", "ZPO", "Berufungsschrift", "Berufungsbegründung", "Rügeprinzip", "Kasuistik"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 4A_321/2026 vom 28. Oktober 2026 unter II. Weitere Entscheide des Bundesgerichts ergänzt (blosser Aufhebungsantrag, fehlender materieller Antrag, geänderte Klagebegehren, Auslegung nach Treu und Glauben, Kostenanfechtung). Prüfweg: Amtlichen Volltext direkt von relevancy.bger.ch (ISO-8859-1) geladen; Sachverhalt, Dispositiv, Vorinstanz, Urteilsdatum und Erwägungen (E. 2.2–2.6, 3.1–3.2, 4.1–4.2, 6) wörtlich geprüft."
   - date: 2026-08-29
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -72,6 +76,14 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ## II. Weitere Entscheide des Bundesgerichts
 
+### [BGer 4A_321/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=28.10.2026_4A_321/2026) (28. Oktober 2026)
+- **Thema**: Berufungsanträge — blosser Aufhebungsantrag bei reformatorischer Entscheidmöglichkeit und Unklarheiten nach Klageänderung
+- **Kernaussage**: Fehlt in der Berufung ein materielles Rechtsbegehren, obwohl die Rechtsmittelinstanz bei Gutheissung reformatorisch entscheiden könnte, macht dies die Berufung grundsätzlich unzulässig; mangels Antrags besteht keine Auslegungspflicht, und eine Nachfrist nach Art. 132 ZPO ist ausgeschlossen (E. 2.2–2.4, 3.1, 4.1). Ein blosser Aufhebungsantrag (mit lediglich eventualiter beantragter Rückweisung) wird nicht durch ein Rückweisungsbegehren kompensiert; wer statt eines Sachentscheids die Rückweisung verlangt, hat darzulegen, weshalb die Berufungsinstanz nicht selbst reformatorisch entscheiden könnte (E. 2.3, 4.1). Auch beim erstinstanzlich zur Zahlung verurteilten Beklagten genügt ein kassatorischer Antrag nur, wenn sich aus der Rechtsmittelschrift klar ergibt, dass er die Klageabweisung verlangt; liegen im Laufe des Verfahrens geänderte Klagebegehren vor und bleibt anhand der Berufungsbegründung unklar, ob ein Nichteintreten oder eine materielle Abweisung angestrebt wird, geht diese Unsicherheit zulasten der (anwaltlich vertretenen) Partei, ohne gegen das Verbot des überspitzten Formalismus (Art. 29 Abs. 1 BV) zu verstossen (E. 2.5–2.6, 3.1, 4.2). Bleibt der angestrebte Ausgang in der Hauptsache unklar, scheitert mangels eigenständiger Begründung auch die Anfechtung der akzessorischen Kostenfolgen (E. 6).
+- **Konkreter Sachverhalt**: Nach einer Klageänderung in der Replik (Hauptbegehren Fr. 2'441'039.33 zzgl. Zins aus einfacher Gesellschaft; neues Eventualbegehren Fr. 1'700'000.– zzgl. Zins aus Delikt) verurteilte das Bezirksgericht Meilen den anwaltlich vertretenen Beklagten zur Zahlung von Fr. 2'401'162.55 zzgl. Zins. Ohne festgestellte Anpassung seines erstinstanzlichen Rechtsbegehrens in der Duplik (Hauptbegehren: Nichteintreten; Eventualbegehren: Abweisung «der Klage vom 5. Juli 2023 mit den Rechtsbegehren 1, 2 und 3») beantragte der Beklagte vor dem Obergericht des Kantons Zürich (Beschluss vom 7. Mai 2026, LB250058-O/U) im Hauptantrag einzig die vollumfängliche Aufhebung des Urteils sowie eventualiter die Rückweisung. Das Bundesgericht bestätigte das Nichteintreten auf die Berufung (Dispositivziffern 2–6) und wies die Beschwerde ab, soweit es darauf eintrat.
+- **Einschlägig für**: Art. 311 Abs. 1 ZPO i.V.m. Art. 318 Abs. 1 lit. b ZPO, Art. 132 ZPO und Art. 29 Abs. 1 BV; Berufungsanträge, Klageänderung, Kostenanfechtung
+
+---
+
 ### [BGer 5A_368/2026 vom 20. August 2026](https://bger-update.ch/zusammenfassung/33612/)
 - **Thema**: Begründungspflicht bei Berufung in Kindesschutzverfahren (Untersuchungsgrundsatz)
 - **Kernaussage**: Die Pflicht zur hinreichenden Auseinandersetzung mit den erstinstanzlichen Erwägungen nach Art. 311 Abs. 1 ZPO gilt auch in Verfahren, die der Untersuchungs- und Offizialmaxime unterliegen (Obhutsumteilung, ZGB/ZPO). Das Nichteintreten mangels Begründung ist kein überspitzter Formalismus (Art. 29 Abs. 1 BV).
@@ -111,4 +123,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+*Letzte Aktualisierung: 2026-12-28*

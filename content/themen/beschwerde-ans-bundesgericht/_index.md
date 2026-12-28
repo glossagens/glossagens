@@ -1,7 +1,7 @@
 ---
 title: "Beschwerde ans Bundesgericht: Einheitsbeschwerden, Verfassungsbeschwerde und Eintretensvoraussetzungen"
 date: 2026-12-23
-lastmod: 2026-12-23
+lastmod: 2026-12-28
 description: "Weg ans Bundesgericht: Wahl des Rechtsmittels, Anfechtungsobjekt, Vorinstanz, Legitimation, Streitwert, Frist, Begründung, Sachverhalt, Urteil und die BGG-Teilrevision vom 2. Oktober 2026."
 tags: ["Bundesgericht", "Beschwerde", "Verfassungsbeschwerde", "Prozessrecht", "BGG"]
 typ: verfahren
@@ -25,6 +25,10 @@ normen:
   - { gesetz: bgg, art: art-113 }
 stichworte: ["Einheitsbeschwerde", "subsidiäre Verfassungsbeschwerde", "Eintreten", "Rügeprinzip", "Zwischenentscheid", "Beschwerdefrist"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 7B_836/2025 vom 25. November 2026 (Fünferbesetzung) und BGer 7B_471/2026 vom 2. Dezember 2026 zur Beschwerdelegitimation der Privatklägerschaft (Art. 81 Abs. 1 lit. b Ziff. 5 BGG) und zur Star-Praxis (Abschnitte #verfassungsbeschwerde, #legitimation, #begruendung, #praxishinweise und #leitentscheide) sowie Verweis auf /kommentar/bgg/art-081/. Prüfweg: amtliche Volltexte direkt von relevancy.bger.ch (iso-8859-1) geladen; Besetzung, Sachverhalt, Dispositiv, Erwägungsnummern und wörtliche Zitate abgeglichen. Kein hugo-Build ausgeführt."
   - date: 2026-12-23
     by: "Claude Code"
     model: "claude-sonnet-5-6"
@@ -61,7 +65,7 @@ Eine falsche Bezeichnung schadet nicht, sofern die Voraussetzungen des richtigen
 
 Sie steht nur gegen Entscheide letzter kantonaler Instanzen offen, nicht gegen solche des Bundesverwaltungsgerichts. Die Legitimation ist enger als bei den ordentlichen Beschwerden: Art. 115 lit. b BGG verlangt ein rechtlich geschütztes Interesse. «Das erforderliche rechtlich geschützte Interesse ergibt sich dabei nicht bereits aus dem verfassungsrechtlichen Willkürverbot oder dem Verhältnismässigkeitsgebot» ([BGE 137 II 305](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-137-II-305_2011.html#consideration_2.) E. 2; grundlegend [BGE 133 I 185](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-133-I-185_2007.html#consideration_4.) E. 4). Wer willkürliche Rechtsanwendung rügen will, braucht eine Norm, die einen Anspruch verleiht oder den Schutz der eigenen Interessen bezweckt.
 
-Unabhängig davon kann die Verletzung von Parteirechten gerügt werden, die auf eine formelle Rechtsverweigerung hinausläuft, die sogenannte *Star-Praxis* ([BGE 133 I 185](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-133-I-185_2007.html#consideration_6.2) E. 6.2).
+Unabhängig davon kann die Verletzung von Parteirechten gerügt werden, die auf eine formelle Rechtsverweigerung hinausläuft, die sogenannte *Star-Praxis* ([BGE 133 I 185](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-133-I-185_2007.html#consideration_6.2) E. 6.2; zur Ausprägung in Strafsachen siehe [Legitimation](#legitimation)).
 
 Werden gegen denselben Entscheid eine ordentliche Beschwerde und die Verfassungsbeschwerde erhoben, gehören beide in dieselbe Rechtsschrift (Art. 119 BGG).
 
@@ -98,6 +102,10 @@ In öffentlich-rechtlichen Angelegenheiten führt [Art. 83 BGG](/kommentar/bgg/a
 
 Die Teilnahme an der Vorinstanz ist nicht verlangt, wenn keine Möglichkeit dazu bestand. In öffentlich-rechtlichen Angelegenheiten bleibt die Popularbeschwerde, von spezialgesetzlichen Fällen abgesehen, ausgeschlossen ([BGE 139 II 499](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-139-II-499_2013.html#consideration_2.2) E. 2.2). Die Privatklägerschaft ist in Strafsachen legitimiert, soweit sich der Entscheid auf die Beurteilung ihrer Zivilansprüche auswirken kann, und hat die dafür nötigen Tatsachen darzulegen ([BGE 141 IV 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-1_2015.html#consideration_1.1) E. 1.1); daneben bestehen weitere Legitimationsgründe ([Art. 81 BGG](/kommentar/bgg/art-081/)).
 
+Richtet sich die Beschwerde gegen eine Nichtanhandnahme oder Einstellung, stellt das Bundesgericht strenge Anforderungen an die Darlegung der Zivilansprüche: Die Privatklägerschaft muss «die Anspruchsvoraussetzungen und namentlich den erlittenen Schaden genau substanziieren und letzteren soweit möglich beziffern», sofern sich entsprechende Forderungen nicht bereits ohne Weiteres aus der Natur der Straftat ergeben ([BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) E. 1.2.2 f., Fünferbesetzung). Der blosse Hinweis eines Vaters, der wegen Körperverletzung und Tätlichkeiten an seiner Tochter Anzeige erstattet hatte, das Verfahren wirke sich auf seine wirtschaftliche und gesundheitliche Lage aus, genügte nicht (E. 1.3). Keine Zivilansprüche nach Art. 81 Abs. 1 lit. b Ziff. 5 BGG bestehen zudem, wenn ein Gemeinwesen ausschliesslich nach öffentlichem Recht haftet («une collectivité publique assume une responsabilité de droit public exclusive de toute action directe contre l'auteur»). Dies verneinte das Bundesgericht bei Angehörigen einer nach einer Operation im öffentlichen Spital Sitten verstorbenen Patientin, weil nach kantonalem Walliser Recht eine ausschliessliche Staatshaftung greift ([BGer 7B_471/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_7B_471/2026) E. 2.1–2.3).
+
+Unabhängig von der Sachlegitimation erlaubt die *Star-Praxis* die Rüge verletzter Parteirechte, die einer formellen Rechtsverweigerung gleichkommen, jedoch nicht mittelbar Einwände, die sich nicht von der Sachfrage trennen lassen. Zulässig war die Rüge fehlender handschriftlicher Unterschrift auf dem Parteiexemplar einer Einstellungsverfügung (blosse «Faksimile-Unterschrift» statt eigenhändiger Unterzeichnung nach Art. 320 Abs. 1 i.V.m. Art. 80 Abs. 2 StPO): Das Bundesgericht hiess die Beschwerde insoweit teilweise gut und wies die Staatsanwaltschaft an, ein handschriftlich unterzeichnetes Exemplar zu eröffnen, da der Beschwerdeführer «keine substanziierten Zweifel an der Echtheit» vorbrachte ([BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) E. 1.4, 2.5, 2.7 f., Dispositiv Ziff. 1). Unzulässig blieben demgegenüber die Rügen der Angehörigen gegen verweigerte ergänzende Gutachten und eine angeblich unvollständige Begründung zum Eventualvorsatz, da sich beide nicht von der Sachfrage trennen lassen; rügbar wäre insoweit nur eine gänzlich fehlende Begründung, nicht eine bloss unvollständige oder zu wenig differenzierte («incomplète ou trop peu nuancée»; [BGer 7B_471/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_7B_471/2026) E. 3.1, 3.3.1 f., Dispositiv Ziff. 1; vertiefend zur Privatklägerschaft und zur *Star-Praxis* siehe [Art. 81 BGG](/kommentar/bgg/art-081/)).
+
 ## Frist und Form {#frist}
 
 {{< wortlaut gesetz="bgg" art="art-100" >}}
@@ -112,7 +120,7 @@ Die Beschwerde hat in der Regel keine aufschiebende Wirkung (Art. 103 BGG, mit A
 
 Weil das Bundesgericht in der Sache selbst entscheiden kann ([Art. 107 BGG](/kommentar/bgg/art-107/)), genügt ein blosser Aufhebungs- oder Rückweisungsantrag grundsätzlich nicht. Ausnahmsweise reicht er, wenn das Gericht wegen fehlender Feststellungen nicht selbst entscheiden könnte ([BGE 133 III 489](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-133-III-489_2007.html#consideration_3.1) E. 3.1).
 
-Die Begründung muss sich wenigstens kurz mit den Erwägungen des angefochtenen Entscheids auseinandersetzen. Wer nur die kantonale Rechtsschrift wiederholt, riskiert das Nichteintreten; einen Anspruch auf eine Nachfrist zur Verbesserung der Begründung gibt es nicht ([BGE 134 II 244](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-244_2008.html#consideration_2.1) E. 2.1–2.4).
+Die Begründung muss sich wenigstens kurz mit den Erwägungen des angefochtenen Entscheids auseinandersetzen. Wer nur die kantonale Rechtsschrift wiederholt, riskiert das Nichteintreten; einen Anspruch auf eine Nachfrist zur Verbesserung der Begründung gibt es nicht ([BGE 134 II 244](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-244_2008.html#consideration_2.1) E. 2.1–2.4). Ebenso wenig genügt der pauschale Verweis auf kantonale Eingaben oder Aktenstücke (vgl. [BGer 7B_471/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_7B_471/2026) E. 3.4.3).
 
 Für Grundrechte sowie kantonales und interkantonales Recht gilt das *qualifizierte Rügeprinzip* ([Art. 106 Abs. 2 BGG](/kommentar/bgg/art-106/)). Geprüft werden nur klar und detailliert erhobene Rügen; «auf rein appellatorische Kritik am angefochtenen Entscheid tritt es nicht ein» ([BGE 134 II 244](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-244_2008.html#consideration_2.2) E. 2.2).
 
@@ -147,6 +155,7 @@ Nach dem Übergangsrecht (Art. 132c Abs. 1) gilt für Beschwerden gegen Entschei
 - Einen Antrag in der Sache stellen, bei Geldforderungen mit Betrag.
 - Sachverhaltsrügen mit Aktenstellen belegen und die Entscheiderheblichkeit aufzeigen.
 - Grundrechtsrügen einzeln benennen und begründen; die aufschiebende Wirkung gesondert beantragen.
+- Als Privatklägerschaft in Strafsachen die eigenen Zivilansprüche einleitend substanziieren und soweit möglich beziffern; bei ausschliesslicher Staatshaftung sind nur von der Sachfrage trennbare formelle Rügen zulässig ([Art. 81 BGG](/kommentar/bgg/art-081/)).
 
 ## Leitentscheide {#leitentscheide}
 
@@ -159,3 +168,5 @@ Nach dem Übergangsrecht (Art. 132c Abs. 1) gilt für Beschwerden gegen Entschei
 | [BGE 134 II 244](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-244_2008.html) | Begründung | Auseinandersetzung mit dem Entscheid |
 | [BGE 135 III 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-135-III-1_2009.html) | Streitwert | Rechtsfrage von grundsätzlicher Bedeutung |
 | [BGE 141 III 395](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-395_2015.html) | Zwischenentscheid | Nachteil rechtlicher Natur |
+| [BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) (E. 1.2–1.4, 2.5–2.8; Fünferbesetzung) | Legitimation / *Star-Praxis* | Strenge Substanziierung von Zivilansprüchen bei Einstellung; zulässige formelle Rüge fehlender handschriftlicher Unterschrift auf Parteiexemplar |
+| [BGer 7B_471/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_7B_471/2026) (E. 2.1–2.3, 3.1–3.4) | Legitimation / *Star-Praxis* | Keine Zivilansprüche bei ausschliesslicher Staatshaftung im Spitalhaftungsfall; Untrennbarkeit formeller Rügen von der Sachfrage |

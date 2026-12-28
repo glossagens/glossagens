@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 81 BGG"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-12-05
+lastmod: 2026-12-28
 description: "Umfassende Rechtsprechungsübersicht zu Art. 81 BGG: Leitentscheide des Bundesgerichts und kantonale Praxis zur Beschwerdelegitimation in Strafsachen, Haftbeschwerde der Staatsanwaltschaft, Zivilansprüchen der Privatklägerschaft und Star-Praxis."
 tags: ["Rechtsprechung", "BGG", "Legitimation", "Strafverfahren", "Privatklägerschaft", "Staatsanwaltschaft", "Star-Praxis", "Zivilansprüche", "Staatshaftung"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_836/2025 vom 25. November 2026 (Fünferbesetzung, E. 1.2–1.4, E. 2.5–2.8) und BGer 7B_471/2026 vom 2. Dezember 2026 (E. 2.1–2.3, E. 3.1–3.4) unter II. Weitere Entscheide; beide Einträge anhand der amtlichen Volltexte von relevancy.bger.ch (iso-8859-1) geprüft (Sachverhalt, Dispositiv, Vorinstanz, Urteilsdatum, Besetzung und Erwägungen)."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -122,6 +126,22 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und Kantone)
+
+### [BGer 7B_471/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_7B_471/2026)
+- **Thema**: Keine Beschwerdelegitimation der Angehörigen im Spitalhaftungsfall mangels direkter Zivilansprüche gegen Spitalärzte; Untrennbarkeit formeller Rügen von der Sachfrage
+- **Sachverhalt**: Nach dem Tod einer Patientin auf der Intensivstation des Spitals Sitten (Hôpital de Sion) infolge von Komplikationen nach einer Pankreasoperation vom 8. März 2013 reichten Ehemann und drei Kinder Strafanzeige gegen zwei Spitalchirurgen ein und konstituierten sich als Privatkläger im Strafpunkt. Die Staatsanwaltschaft des Kantons Wallis stellte das später auch auf Eventualvorsatz (Art. 111, 122 StGB), fahrlässige Körperverletzung (Art. 125 StGB) und Urkundendelikte (Art. 251, 254, 317 StGB) ausgedehnte Verfahren am 23. Oktober 2025 ein. Das Walliser Kantonsgericht (P3 25 267, Urteil vom 25. Februar 2026) hob die Einstellung einzig bezüglich der Urkundendelikte auf und bestätigte sie im Übrigen. Vor Bundesgericht (II. strafrechtliche Abteilung, Dreierbesetzung: Abrecht, Koch, Kölz) fochten die Angehörigen die bestätigte Einstellung wegen eventualvorsätzlicher Tötung (subsidiär schwerer Körperverletzung) an. Das Bundesgericht trat nicht ein (Gerichtskosten Fr. 3'000.– solidarisch).
+- **Kernaussage**: Art. 81 Abs. 1 lit. b Ziff. 5 BGG erfasst keine öffentlich-rechtlichen Ansprüche; übernimmt ein Gemeinwesen für die Handlungen seiner Amtsträger (hier kantonale Spitalärzte nach Art. 36 Abs. 1 LEIS/VS sowie Art. 4 Abs. 1 und 5 LResp/VS) eine jede direkte Klage ausschliessende Haftung, fehlt es der Privatklägerschaft an Zivilansprüchen (E. 2.1–2.3). Ein Beschwerderecht aus Art. 10 Abs. 3 BV, Art. 7 UNO-Pakt II, Art. 3 EMRK oder Art. 13 Abs. 1 UN-Antifolterkonvention machten die Beschwerdeführer nicht geltend (E. 2.2). Unter der Star-Praxis unzulässig sind Rügen, die sich nicht von der Sache trennen lassen: Dies gilt sowohl für die Rüge abgelehnter ergänzender gerichtlicher Gutachten (deren Erheblichkeit nicht ohne Prüfung der Sachfrage beurteilt werden kann, E. 3.3.1) als auch für Kritik an einer angeblich unvollständigen Begründung zum Eventualvorsatz bzw. zu *in dubio pro duriore* (E. 3.3.2); ein blosser Verweis auf die kantonale Beschwerdeschrift genügt den erhöhten Rügeanforderungen (Art. 42 Abs. 1/2, Art. 106 Abs. 2 BGG) nicht (E. 3.4.3).
+- **Einschlägig für**: Abs. 1 lit. b Ziff. 5 (Staatshaftung bei Spitalärzten) und Star-Praxis (Untrennbarkeit von Beweisantrags- und Begründungsrügen)
+
+---
+
+### [BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025)
+- **Thema**: Beschwerdelegitimation eines Vaters (Körperverletzung an Tochter), Substanziierung konkreter Zivilansprüche und Abgrenzung zur formellen Rüge nach Star-Praxis (Fünferbesetzung)
+- **Sachverhalt**: Ein Vater erstattete im eigenen Namen Strafanzeige gegen unbekannte Täterschaft wegen Körperverletzung (und Tätlichkeiten) an seiner Tochter. Die Staatsanwaltschaft des Kantons Solothurn stellte das Verfahren am 6. März 2025 mittels einer auf dem Parteiexemplar lediglich faksimiliert unterzeichneten Verfügung ein (das Aktenexemplar war handschriftlich unterzeichnet). Das Obergericht des Kantons Solothurn (Beschwerdekammer, BKBES.2025.36 vom 23. Juni 2025) wies die Beschwerde ab. Vor Bundesgericht (II. strafrechtliche Abteilung, Fünferbesetzung: Abrecht, van de Graaf, Koch, Kölz, Hofmann) führte der Vater einzig aus, das Strafverfahren wirke sich «besonders auf seine wirtschaftliche und gesundheitliche Lage» aus, und rügte im Übrigen die fehlende handschriftliche Unterschrift auf der Einstellungsverfügung. Das Bundesgericht hiess die Beschwerde teilweise gut, wies die Staatsanwaltschaft an, ein handschriftlich unterzeichnetes Exemplar zu eröffnen, und trat im Übrigen nicht ein (Gerichtskosten Fr. 600.–).
+- **Kernaussage**: In Fünferbesetzung bekräftigt das Bundesgericht die strengen Begründungsanforderungen von Art. 81 Abs. 1 lit. b Ziff. 5 BGG bei Einstellungen: Die Privatklägerschaft muss die Anspruchsvoraussetzungen und den erlittenen Schaden genau substanziieren und soweit möglich beziffern (E. 1.2.2); eine Ausnahme gilt nur, wenn die Straftat unmittelbar zu einer so starken Beeinträchtigung der körperlichen, psychischen oder sexuellen Integrität geführt hat, dass sich daraus ohne Weiteres ein Anspruch auf Schadenersatz oder Genugtuung ergibt (E. 1.2.3). Der blosse Hinweis des im eigenen Namen anzeigenden Vaters auf seine wirtschaftliche und gesundheitliche Lage genügt nicht; auch war keine unmittelbare starke Beeinträchtigung seiner *eigenen* Integrität ersichtlich (E. 1.3). Unabhängig von der Sachlegitimation zulässig war nach der Star-Praxis allein die formelle Rüge der fehlenden handschriftlichen Unterschrift (E. 1.4): Nach Art. 320 Abs. 1 i.V.m. Art. 80 Abs. 2 StPO muss grundsätzlich auch das Parteiexemplar einer Einstellungsverfügung eigenhändig unterzeichnet sein; mangels substanziierter Zweifel an der Echtheit war der Formfehler durch Nachzustellung heilbar (E. 2.5–2.8).
+- **Einschlägig für**: Abs. 1 lit. b Ziff. 5 (Substanziierung eigener Zivilansprüche bei Drittverletzung) und Star-Praxis (formelle Unterschriftsrüge)
+
+---
 
 ### [BGer 7B_882/2026 vom 19. Oktober 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)
 - **Thema**: Substanziierungs-, Bezifferungs- und Individualisierungspflicht der Privatklägerschaft bei Zivilansprüchen sowie Ausnahme bei unmittelbarer Integritätsverletzung

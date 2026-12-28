@@ -2,10 +2,14 @@
 title: "Art. 391 StPO — Entscheid (Verbot der reformatio in peius)"
 weight: 391
 date: "2026-07-04"
-lastmod: 2026-10-15
+lastmod: 2026-12-28
 description: "Kommentar zu Art. 391 StPO: Entscheid der Rechtsmittelinstanz — keine Bindung an Parteianträge, Verschlechterungsverbot (reformatio in peius) und seine Ausnahmen."
 tags: ["Rechtsmittel", "reformatio in peius", "Verschlechterungsverbot", "Berufung", "Beschwerde", "Dispositiv", "Strafzumessung", "Rechtsmittelinstanz"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_337/2026 vom 12. November 2026 (E. 10.3.2–10.4.3) zur Umqualifikation von Anstiftung auf Mittäterschaft als unzulässige reformatio in peius eingearbeitet. Prüfweg: amtlicher Volltext auf relevancy.bger.ch geprüft (iso-8859-1); entscheidsuche.ch ohne Treffer (search_by_case_number: 0 Treffer), daher Rückfall-Link auf relevancy.bger.ch."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -32,7 +36,7 @@ Das Verbot greift, wenn das Rechtsmittel **nur zu Gunsten** der beschuldigten od
 
 ### 2. Fallgruppen
 
-- **Härtere rechtliche Qualifikation**: Verletzt ist das Verbot nicht nur bei einer Verschärfung der Sanktion, sondern auch bei einer härteren rechtlichen Qualifikation — namentlich wenn der neue Straftatbestand eine höhere Strafdrohung vorsieht, bei zusätzlichen Schuldsprüchen sowie beim Schuldspruch wegen vollendeter Tat statt Versuchs oder als Mittäter statt als Gehilfe ([BGE 139 IV 282, E. 2.5](https://mcp.opencaselaw.ch/entscheid/bge_BGE_139_IV_282)).
+- **Härtere rechtliche Qualifikation**: Verletzt ist das Verbot nicht nur bei einer Verschärfung der Sanktion, sondern auch bei einer härteren rechtlichen Qualifikation — namentlich wenn der neue Straftatbestand eine höhere Strafdrohung vorsieht, bei zusätzlichen Schuldsprüchen sowie beim Schuldspruch wegen vollendeter Tat statt Versuchs oder als Mittäter statt als Gehilfe ([BGE 139 IV 282, E. 2.5](https://mcp.opencaselaw.ch/entscheid/bge_BGE_139_IV_282)). Die in BGE 139 IV 282 E. 2.5 noch offengelassene Frage zur **Anstiftung** hat das Bundesgericht inzwischen zugunsten des Verschlechterungsverbots geklärt: Wird dieselbe Person für dasselbe Delikt als **Mittäter anstatt als Anstifter** verurteilt (konkret: mehrfache Urkundenfälschung in Mittäterschaft statt mehrfacher Anstiftung zur Urkundenfälschung im Zusammenhang mit gefälschten Covid-Laborbefunden und -Zertifikaten), liegt darin trotz identischer Strafdrohung (Art. 24 Abs. 1 StGB) eine härtere rechtliche Qualifikation i.S.v. Art. 391 Abs. 2 StPO, weil dem Mittäter gegenüber dem «blossen» Anstifter eine intensivere Beteiligung an der Tat zur Last gelegt wird ([BGer 6B_337/2026 vom 12. November 2026, E. 10.3.2–10.4.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=12.11.2026_6B_337/2026)).
 - **Verweigerung des bedingten Vollzugs**: Verweigert die Rechtsmittelinstanz — anders als die erste Instanz — den bedingten Strafvollzug, ist das Verbot verletzt, **auch wenn die Strafe gesamthaft kürzer** ausfällt ([BGE 142 IV 89, E. 2.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_142_IV_89)).
 - **Erstmalige Massnahmenanordnung**: Die erstmalige Anordnung einer ambulanten Massnahme durch das Berufungsgericht verstösst gegen das Verbot, wenn die erste Instanz auf die beantragte Massnahme verzichtet und die Staatsanwaltschaft deren Anordnung nicht (anschluss-)berufungsweise erneut beantragt hat ([BGE 148 IV 89](https://mcp.opencaselaw.ch/entscheid/bge_BGE_148_IV_89), E. 4.1–4.4).
 - **Kein zusätzlicher Schuldspruch aus erweiterter Anklage**: Ein zusätzlicher Schuldspruch wegen einer erst während des Berufungsverfahrens bekannt gewordenen Straftat scheitert am Verschlechterungsverbot; Art. 333 Abs. 2 StPO ist im Berufungsverfahren generell nicht anwendbar ([BGE 147 IV 167, E. 1.5.1–1.5.3](https://mcp.opencaselaw.ch/entscheid/bge_BGE_147_IV_167)).
@@ -70,4 +74,4 @@ Spiegelbildlich darf die Rechtsmittelinstanz Entscheide **im Zivilpunkt** nicht 
 
 ---
 
-*Zuletzt aktualisiert: 4. Juli 2026 · [Diese Seite bearbeiten](https://github.com/glossagens/glossagens/edit/main/content/kommentar/stpo/art-391/_index.md) · [Anregung einreichen](/einreichung)*
+*Zuletzt aktualisiert: 28. Dezember 2026 · [Diese Seite bearbeiten](https://github.com/glossagens/glossagens/edit/main/content/kommentar/stpo/art-391/_index.md) · [Anregung einreichen](/einreichung)*

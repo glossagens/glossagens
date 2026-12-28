@@ -2,10 +2,14 @@
 title: "Art. 320 StPO — Einstellungsverfügung"
 weight: 320
 date: "2026-08-30"
-lastmod: 2026-12-05
+lastmod: 2026-12-28
 description: "Kommentar zu Art. 320 StPO – Einstellungsverfügung: Form und Inhalt (Abs. 1), Aufhebung von Zwangsmassnahmen und Einziehung (Abs. 2), Verweisung von Zivilklagen auf den Zivilweg (Abs. 3) sowie materielle Freispruchswirkung und ne bis in idem (Abs. 4)."
 tags: ["StPO", "Einstellungsverfügung", "Staatsanwaltschaft", "Freispruchswirkung", "ne bis in idem", "Zwangsmassnahmen", "Einziehung", "Zivilklage", "Vorverfahren"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 7B_836/2025 vom 25. November 2026 (Fünferbesetzung, teilweise Gutheissung) zu Art. 320 Abs. 1 i.V.m. Art. 80 Abs. 2 StPO: zwingendes Erfordernis einer handschriftlichen Unterschrift auch auf dem Parteiexemplar einer Einstellungsverfügung; Faksimile-Unterschrift begründet einen Formfehler (E. 2.3–2.8; formelle Rüge via Star-Praxis, E. 1.4). Prüfung: amtlicher Volltext via relevancy.bger.ch (iso-8859-1) vollständig abgerufen und abgeglichen; alle Aussagen, Besetzung, Vorinstanz, Dispositiv und Erwägungsnummern verifiziert; übriger Text nicht erneut geprüft."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -42,7 +46,7 @@ revisions:
 
 ## Gesetzlicher Inhalt und Nebenentscheide (Abs. 1 bis 3)
 
-**Rz. 3** **1. Form und Begründung (Abs. 1):** Die Verfügung muss den formalen Anforderungen von Art. 80 f. StPO genügen (Bezeichnung der Parteien, Sachverhaltsdarstellung, rechtliche Würdigung der Einstellungsgründe, Dispositiv und Rechtsmittelbelehrung; [BGE 140 IV 136](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-136_2014.html) E. 1.1).
+**Rz. 3** **1. Form und Begründung (Abs. 1):** Die Verfügung muss den formalen Anforderungen von Art. 80 f. StPO genügen (Bezeichnung der Parteien, Sachverhaltsdarstellung, rechtliche Würdigung der Einstellungsgründe, Dispositiv und Rechtsmittelbelehrung; [BGE 140 IV 136](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-136_2014.html) E. 1.1). Kraft des Verweises in Art. 320 Abs. 1 StPO auf Art. 80 Abs. 2 StPO bildet die eigenhändige, handschriftliche Unterschrift der fallführenden Staatsanwältin bzw. des fallführenden Staatsanwalts im Interesse der Rechtssicherheit ein zwingendes formelles Gültigkeitserfordernis; sie bestätigt die formelle Richtigkeit der Ausfertigung und deren Übereinstimmung mit dem gefällten Entscheid, wofür ein «Faksimile-Stempel» oder eine fotokopierte Unterschrift keine hinreichende Gewähr bietet ([BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) E. 2.3–2.5). Dabei müssen grundsätzlich auch die an die Parteien versandten Exemplare handschriftlich unterzeichnet sein; es genügt nicht, wenn lediglich das Aktenexemplar eigenhändig unterzeichnet ist und die Parteiexemplare nur eine Faksimile-Unterschrift tragen ([BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) E. 2.6–2.7). Die Rüge der fehlenden handschriftlichen Unterschrift steht der beschwerdeführenden Partei im Rahmen der sog. Star-Praxis als formelle Rüge unabhängig von ihrer Beschwerdelegitimation in der Sache offen ([BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) E. 1.4). Hegte der Beschwerdeführer keine substanziierten Zweifel an der Echtheit der ihm mittels faksimilierter Unterschrift eröffneten Verfügung und hatte er Kenntnis vom handschriftlich unterzeichneten Aktenexemplar, wies das Bundesgericht die Staatsanwaltschaft — analog zur Rechtsfolge im Urteil 6B_199/2024 vom 28. Mai 2024 E. 1.3 — an, ihm ein handschriftlich unterzeichnetes Exemplar der Einstellungsverfügung zu eröffnen ([BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) E. 2.8).
 
 **Rz. 4** **2. Aufhebung von Zwangsmassnahmen und Einziehung (Abs. 2):** Sämtliche Beschlagnahmen, Kontensperren, Grundbuchsperren und Ersatzmassnahmen sind von Amtes wegen aufzuheben und die Gegenstände herauszugeben ([BGE 141 IV 20](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-141-IV-20_2015.html) E. 1.2). Gefährliche Gegenstände oder unrechtmässige Vermögenswerte können jedoch trotz Einstellung selbständig eingezogen werden (Art. 69 ff. StGB; [BGE 139 IV 25](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-139-IV-25_2013.html) E. 5.3).
 

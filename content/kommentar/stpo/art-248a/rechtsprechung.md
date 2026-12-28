@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 248a StPO"
 weight: 99
 date: "2024-01-01"
-lastmod: "2026-12-22"
+lastmod: "2026-12-28"
 description: "Übersicht der massgeblichen Rechtsprechung des Bundesgerichts zu Art. 248a StPO (Zuständigkeit, Verfahren, Substanziierung, Fristen, Sachverständigenbeizug, Kosten- und Entschädigungsfolgen, Triage-Pflichten)."
-tags: ["Rechtsprechung", "StPO", "Entsiegelung", "Zwangsmassnahmengericht", "Geheimnisschutz", "Art. 248a StPO", "BGer 7B_1409/2025", "BGer 7B_815/2026", "BGer 7B_978/2025", "BGer 7B_1029/2026", "BGer 7B_930/2026"]
+tags: ["Rechtsprechung", "StPO", "Entsiegelung", "Zwangsmassnahmengericht", "Geheimnisschutz", "Art. 248a StPO", "BGer 7B_1409/2025", "BGer 7B_815/2026", "BGer 7B_978/2025", "BGer 7B_1029/2026", "BGer 7B_930/2026", "BGer 7B_137/2026"]
 revisions:
+  - date: "2026-12-28"
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_137/2026, 7B_138/2026 vom 18.11.2026 (publiziert 28.12.2026): Triage bei Massendaten (Verzicht auf manuelle Durchsicht von 144'559 als «zu klein» eingestuften Bildobjekten; Rügeobliegenheit zu Stichproben bei OCR-Triage mit AXIOM/Nuix), Entbehrlichkeit der Erstellung von Hash-Listen bei Hash-Überprüfung der Kopiervorgänge und eingereichter «Chain of Custody», relative Natur der Verhandlungsunfähigkeit (Art. 114 StPO) ohne Sistierungspflicht bei anwaltlicher Vertretung sowie Abgrenzung von Art. 90 und Art. 93 Abs. 1 lit. a BGG. Amtlichen Volltext direkt ab relevancy.bger.ch geladen (ISO-8859-1 -> UTF-8) und alle Erwägungen, Sachverhalt und Dispositiv geprüft."
   - date: "2026-12-22"
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -358,6 +362,23 @@ revisions:
 - **E. 3.2:** Anspruch der nicht beschuldigten Drittperson auf Schadenersatz und Genugtuung nach Art. 434 Abs. 1 StPO (Kausalhaftung des Staates); Verfahrens- und Anwaltskosten als möglicher Schaden; keine Prüfung von Amtes wegen, sondern Antrags-, Bezifferungs- und Belegpflicht (Art. 434 Abs. 1 Satz 2 und Art. 433 Abs. 2 StPO).
 - **E. 3.3:** Bundesrechtsverletzung durch Verneinung eines Entschädigungsanspruchs unter Verweis auf BGE 152 IV 281 ohne Prüfung von Art. 434 StPO; Abweisung des reformatorischen Begehrens, da die Vorinstanz nach Art. 421 Abs. 2 und Art. 434 StPO berechtigt, nicht aber verpflichtet ist, darüber abschliessend zu entscheiden.
 - **E. 4:** Teilweise Gutheissung, Aufhebung von Dispositiv-Ziffer 3 und Rückweisung an das ZMG Zürich; Abweisung im Übrigen; Parteientschädigung von Fr. 4'000.-- zulasten des Kantons Zürich.
+
+---
+
+### 22. [BGer 7B_137/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=18.11.2026_7B_137/2026), 7B_138/2026 vom 18.11.2026 — Massendaten-Triage (OCR, 144'559 kleine Bildobjekte), Hash-Listen / «Chain of Custody» und Verhandlungsunfähigkeit
+
+**Datum:** 18. November 2026 | **Signatur:** [BGer 7B_137/2026, 7B_138/2026 vom 18. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=18.11.2026_7B_137/2026) | **Besetzung:** II. strafrechtliche Abteilung (van de Graaf, Kölz, Hofmann; Gerichtsschreiberin Kern)
+
+**Kernsatz:** Das technische Vorgehen bei der Sichtung und Triage liegt grundsätzlich im Ermessen des Zwangsmassnahmengerichts, das die freizugebenden bzw. auszusondernden Aufzeichnungen hinlänglich bezeichnen und spätestens bei Entscheideröffnung Einsicht gewähren muss. Ist eine automatisierte Triage mittels Suchfunktion und OCR-Texterkennung (hier: AXIOM und Nuix) nicht möglich, muss das ZMG mangels genauerer Angaben grundsätzlich nicht sämtliche (hier: 144'559 als «zu klein» eingestufte) Bildobjekte manuell durchforsten; wer Mängel rügt, muss die zu entsiegelnden Daten zumindest stichprobenartig überprüfen und konkret geschützte Dateien aufzeigen. Ein Antrag, den Sachverständigen zur Erstellung von Hash-Listen zu beauftragen, geht über ein Akteneinsichtsbegehren hinaus und ist unbegründet, wenn sämtliche Kopiervorgänge unter Hashwert-Prüfung erfolgten und eine «Chain of Custody» eingereicht wurde. Da die Aussonderung von Anwaltsgeheimnissen bei anwaltlicher Vertretung keine persönliche Mitwirkung der beschuldigten Person erfordert, erzwingt eine geltend gemachte Verhandlungsunfähigkeit (Art. 114 StPO) keine Sistierung der Triageverhandlung.
+
+**Sachverhalt:** Im Strafverfahren der Staatsanwaltschaft III des Kantons Zürich wegen Verdachts auf Urkundenfälschung, ungetreue Geschäftsbesorgung und Betrug wurden am 1. Juni 2022 am Wohnort von A.________ sowie bei der B.________ Holding AG und deren Gesellschaften Datenträger sichergestellt und gesiegelt. Nach einer ersten Rückweisung (Urteil 7B_242/2024, 7B_243/2024 vom 16. Mai 2025) vereinigte das Bezirksgericht Zürich (ZMG) die Verfahren (GT250201-L), legte mit prozessleitender Verfügung vom 30. September 2025 eine Suchbegriffsliste zum Anwaltsgeheimnis fest (über 100 Anwältinnen und Anwälte) und beauftragte einen Sachverständigen mit der Aufbereitung der Daten (AXIOM/Nuix). Nach erneuter Triageverhandlung vom 20. November 2025 beantragten A.________ und die Holding die manuelle Sichtung der Bilddateien sowie die Erstellung von Hashwerten; A.________ berief sich zudem auf seine Verhandlungsunfähigkeit infolge einer Hirnblutung vom 24. November 2023. Das ZMG wies die Anträge mit Verfügung vom 18. Dezember 2025 ab und gab die Daten ausserhalb der als gesiegelt bezeichneten Treffer (Teilmengen I und II) frei. Das Bundesgericht vereinigte die Beschwerden und wies sie ab (Gerichtskosten Fr. 4'000.-- unter solidarischer Haftung).
+
+**Erwägungen:**
+- **E. 1.1–1.3:** Verfahrensvereinigung; Abgrenzung von Zwischenentscheid mit nicht wieder gutzumachendem Nachteil (Art. 93 Abs. 1 lit. a BGG) für den beschuldigten A.________ und Endentscheid (Art. 90 BGG) für die nicht am Strafverfahren beteiligte B.________ Holding AG; Mitanfechtbarkeit der prozessleitenden Verfügung vom 30. September 2025 nach Art. 93 Abs. 3 BGG.
+- **E. 3.2–3.3:** Relative Natur der Verhandlungsfähigkeit (Art. 114 StPO); Frage nach vollständiger oder beschränkter Verhandlungsunfähigkeit kann offenbleiben, da die Aussonderung von Anwaltsgeheimnissen bei anwaltlicher Vertretung keine persönliche Mitwirkung bzw. kein Spezialwissen des Beschwerdeführers erfordert; keine Gehörsverletzung durch Verzicht auf Sistierung.
+- **E. 4.2–4.4:** Definition von Hashwerten und Aktenführungs-/Dokumentationspflicht (Art. 29 Abs. 2 BV, Art. 107 Abs. 1 lit. a StPO); der Antrag auf Erstellung von Hash-Listen geht über die Akteneinsicht hinaus und ist bei Hashwert-Prüfung sämtlicher Kopiervorgänge (Stellungnahme des Sachverständigen vom 19. November 2025) sowie eingereichter «Chain of Custody» mangels substanziierter Auseinandersetzung unbegründet.
+- **E. 5.2–5.3:** Ermessen des ZMG beim technischen Triage-Vorgehen bei Wahrung von Bezeichnungspflicht und Einsichtsrecht (Hinweis auf 7B_270/2025 E. 4.6, 7B_486/2024 E. 4.2, 7B_489/2023 E. 2.2 und 3.1); keine Pflicht zur manuellen Durchsicht von 144'559 als «zu klein» eingestuften Bildobjekten mangels genauerer Angaben (Hinweis auf 7B_416/2023 E. 4.2); Darlegungslast der Beschwerdeführer zu stichprobenartiger Prüfung und konkreter Benennung geschützter Dateien statt bloss theoretischer Bedenken.
+- **E. 6:** Abweisung beider Beschwerden und Kostenauflage von Fr. 4'000.-- (Art. 66 Abs. 1 BGG).
 
 
 

@@ -2,10 +2,14 @@
 title: "Art. 151 DBG — Nachsteuer: Voraussetzungen"
 weight: 151
 date: 2026-11-14
-lastmod: 2026-11-14
+lastmod: 2026-12-28
 description: "Praxiskommentar zu Art. 151 DBG — Voraussetzungen der Nachsteuer: Rechtskraftdurchbrechung sui generis, Begriff der neuen Tatsachen und Beweismittel (Nova), behördliche Untersuchungspflicht vs. Mitwirkungspflichten, Treuhand- und Scheingeschäfte sowie Abgrenzung zu Steuerhinterziehung und Revision."
 tags: ["DBG", "Nachsteuer", "Nova", "Rechtskraftdurchbrechung", "Untersuchungsmaxime", "Steuerhinterziehung", "Beweislast", "Treuhandverhältnisse", "Sperrfristverletzung"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 9C_646/2024 vom 15. Dezember 2026 (E. 3.2, 6.1–6.3) eingearbeitet: Nachsteuer bei kapitalisierten Ehegattenalimenten (2014–2018) nach falschen schriftlichen Zahlungsbestätigungen der Ex-Ehefrau und Alimentenabgleich; keine grobe Verletzung der Untersuchungspflicht. Amtlicher Volltext über relevancy.bger.ch geprüft."
   - date: 2026-11-14
     by: "Glossagens Agent"
     model: "Gemini 3.8 Flash (Medium)"
@@ -116,7 +120,7 @@ Zum Aktenstand zählen grundsätzlich nur diejenigen Unterlagen, die der zustän
 
 Nach gefestigter bundesgerichtlicher Rechtsprechung umfasst der massgebende Aktenstand:
 - Das Formular der Steuererklärung der betroffenen Steuerperiode samt sämtlichen eingereichten Beiblättern und Belegen.
-- Frühere Steuerdossiers desselben Steuerpflichtigen oder Akten anderer Abteilungen gehören **nicht** automatisch zum Aktenstand, sofern kein konkreter Verweis oder besonderer Anlass vorliegt. Die Veranlagungsbehörde ist im Massenverfahren nicht gehalten, ohne Verdachtsmomente historische Akten beizuziehen oder Quervergleiche mit Dossiers Dritter anzustellen ([BGer 2C_458/2014 E. 2.2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-458-2014_2015-03-26.html)).
+- Frühere Steuerdossiers desselben Steuerpflichtigen oder Akten anderer Abteilungen gehören **nicht** automatisch zum Aktenstand, sofern kein konkreter Verweis oder besonderer Anlass vorliegt. Die Veranlagungsbehörde ist im Massenverfahren nicht gehalten, ohne Verdachtsmomente historische Akten beizuziehen oder Quervergleiche mit Dossiers Dritter anzustellen ([BGer 2C_458/2014 E. 2.2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-458-2014_2015-03-26.html)). Die Frage, ob ein als Dauerakte hinterlegtes Scheidungsurteil aus einer früheren Steuerperiode auch in Folgejahren als bekannt gilt, konnte das Bundesgericht zuletzt offenlassen, weil spätere schriftliche Zahlungsbestätigungen der Ex-Ehefrau ein schützenswertes Vertrauen der Behörde in monatliche Zahlungen begründeten ([BGer 9C_646/2024 vom 15. Dezember 2026, E. 6 und 6.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_9C_646/2024)).
 
 #### 2. Wissenszurechnung innerhalb der Verwaltung
 
@@ -177,6 +181,12 @@ Die Grenzziehung zwischen einem «bloss erkennbaren Mangel» (Nachsteuer zuläss
 | **Erkennbarkeit des Fehlers** | **Bloss erkennbar:** Keine konstante Zunahme, keine Bankangabe; Behörde durfte annehmen, es handle sich um nicht fällige oder unverzinsliche Ansprüche ohne laufenden Ertrag. | **Offensichtlich / in die Augen springend:** Darlehenskapital wuchs exakt um Zinsbeträge; Zinsen können steuerrechtlich nicht zum Kapital geschlagen werden, ohne als Ertrag erfasst zu werden. |
 | **Behördliche Handlung** | Veranlagung antragsgemäss verfügt; Nachfrage erst in Folgeperiode nach Entdeckung des Wertschriftendepots. | Veranlagungsbehörde übernahm Werte drei Jahre lang unbesehen ohne jede Rückfrage. |
 | **Rechtliche Würdigung** | Keine grobe Pflichtverletzung der Steuerverwaltung; Deklarationsfehler war nicht augenfällig; Nachsteuer bejaht. | Grobe Missachtung der behördlichen Untersuchungspflicht (Art. 130 DBG); Kausalzusammenhang unterbrochen; Nachsteuer mangels neuer Tatsache verneint. |
+
+> **Lebenssachverhalt: Kapitalisierte Ehegattenalimente und falsche schriftliche Zahlungsbestätigungen ([BGer 9C_646/2024](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_9C_646/2024))**  
+> Ein im Kanton Zürich wohnhafter Steuerpflichtiger deklarierte nach seiner Scheidung (Scheidungsurteil vom 4. September 2013) für die Steuerperioden 2013 bis 2019 jährlich Ehegatten- und Kinderunterhaltsbeiträge als abzugsfähig. Auf Auflage hin reichte er für die Periode 2013 auszugsweise das Scheidungsurteil ein — das einerseits von einem kapitalisierten, durch Verrechnung getilgten Unterhaltsbeitrag von Fr. 52'500.- sprach, andererseits aber eine jährliche steuerliche Deklaration festhielt — sowie eine unterzeichnete Bestätigung der früheren Ehefrau über monatlich geleistete Zahlungen; für die Jahre 2014 bis 2018 folgten im Wesentlichen gleichlautende Bestätigungen. Zudem ergab ein 2015 durchgeführter ausserkantonaler Alimentenabgleich mit U.________/BL, dass die Ex-Ehefrau Unterhaltszahlungen einkommenssteuerwirksam deklariert hatte. Erst bei der Veranlagung 2019 verlangte das Steueramt Bank- oder Postbelege, worauf der Pflichtige offenlegte, dass keine solchen vorlagen, weil die Alimente 2013 kapitalisiert worden waren. Das Verwaltungsgericht des Kantons Zürich (Urteil vom 8. Oktober 2024, SR.2024.00015, SR.2024.00016) bestätigte die Nachsteuer für teilkapitalisierte Kinderalimente (unangefochten), verneinte sie jedoch für die Ehegattenalimente, da das Scheidungsurteil als Dauerakte im System hinterlegt gewesen sei.  
+> **Die Weichenstellung des Bundesgerichts:** Das Bundesgericht hiess die Beschwerde des kantonalen Steueramts teilweise gut und hob das Urteil hinsichtlich der Ehegattenalimente für die noch strittigen Steuerperioden 2014 bis 2018 auf (das Steuerjahr 2013 hatte das Steueramt im Rechtsmittelverfahren nicht mehr beansprucht; auf den verspäteten Antrag der ESTV für 2013 war mangels Anschlussbeschwerde nicht einzugehen, E. 1.2 f.). Die Frage, ob das Scheidungsurteil als Dauerakte auch für 2014 bis 2018 als bekannt gelten musste, konnte offenbleiben ([BGer 9C_646/2024 vom 15. Dezember 2026, E. 6](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_9C_646/2024)):  
+> «Selbst wenn - mit der Vorinstanz - davon auszugehen wäre, das kantonale Steueramt hätte nicht nur im Rahmen der Veranlagung der Steuerperiode 2013, als das Scheidungsurteil eingereicht wurde, sondern auch in den (noch) strittigen Steuerperioden 2014 bis 2018 Kenntnis vom Inhalt des Scheidungsurteils und somit von der Kapitalisierung haben müssen, hätte sie dennoch auf die Richtigkeit der später durch den Pflichtigen eingereichten Bestätigungen vertrauen dürfen, wonach die Renten monatlich ausbezahlt wurden; zivilrechtlich stand es ohne Weiteres im Belieben der ehemaligen Eheleute, die Zahlungsmodalitäten der Unterhaltsbeiträge nachträglich im gegenseitigen Einvernehmen anzupassen.» ([BGer 9C_646/2024 E. 6.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_9C_646/2024)).  
+> Da auch der Alimentenabgleich 2015 diesen Eindruck stützte, durfte das Steueramt auf weitere Abklärungen verzichten. Eine grobe Missachtung der Untersuchungspflicht lag nicht vor; «[n]eu war für die Steuerbehörde somit die Tatsache, dass sich die schriftlichen Bestätigungen der früheren Ehefrau als falsch erwiesen und entgegen den Angaben des Pflichtigen in den Steuererklärungen eine Kapitalisierung der Unterhaltsbeiträge erfolgte» ([BGer 9C_646/2024 E. 6.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_9C_646/2024)).
 
 #### 4. Kritik der Lehre an der asymmetrischen Gerichtspraxis
 

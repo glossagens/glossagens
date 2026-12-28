@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 151 DBG"
 weight: 99
 date: 2026-11-14
-lastmod: 2026-11-14
+lastmod: 2026-12-28
 description: "Übersicht der massgebenden Rechtsprechung zu Art. 151 DBG — Voraussetzungen der Nachsteuer: Leitentscheide des Bundesgerichts und kantonale Rechtsprechung zu neuen Tatsachen (Nova), behördlicher Untersuchungspflicht und Beweislast."
 tags: ["Rechtsprechung", "DBG", "Nachsteuer", "Nova", "Untersuchungsmaxime", "Beweislast", "Treuhandverhältnisse"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 9C_646/2024 vom 15. Dezember 2026 (E. 3.2, 6.1–6.3) unter «II. Weitere Entscheide» aufgenommen. Amtlicher Volltext über relevancy.bger.ch geprüft."
   - date: 2026-11-14
     by: "Glossagens Agent"
     model: "Gemini 3.8 Flash (Medium)"
@@ -47,6 +51,11 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Falsche Zahlungsbestätigungen über kapitalisierte Ehegattenalimente als neue Tatsache
+**[BGer 9C_646/2024 vom 15. Dezember 2026 E. 3.2 und 6.1–6.3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_9C_646/2024)**  
+* **Sachverhalt:** Ein im Kanton Zürich wohnhafter Steuerpflichtiger deklarierte nach seiner Scheidung (Scheidungsurteil vom 4. September 2013) für die Steuerperioden 2013 bis 2019 jährlich Ehegatten- und Kinderunterhaltsbeiträge als abzugsfähig. Auf Auflage für 2013 hin reichte er auszugsweise das Scheidungsurteil ein — das neben einem kapitalisierten, durch Verrechnung getilgten Unterhaltsbeitrag von Fr. 52'500.- zugleich die jährliche steuerliche Deklaration vorsah — sowie eine schriftliche Bestätigung der früheren Ehefrau über monatlich geleistete Zahlungen; für 2014 bis 2018 folgten im Wesentlichen gleichlautende Bestätigungen. Ein 2015 durchgeführter ausserkantonaler Alimentenabgleich mit U.________/BL ergab zudem, dass die Ex-Ehefrau Unterhaltszahlungen einkommenssteuerwirksam deklariert hatte. Erst in der Veranlagung 2019 forderte das Steueramt Bank- oder Postbelege an, worauf der Pflichtige die Kapitalisierung offenlegte. Das Verwaltungsgericht des Kantons Zürich (Urteil vom 8. Oktober 2024, SR.2024.00015, SR.2024.00016) verneinte eine Nachsteuer für die Ehegattenalimente mit der Begründung, das Scheidungsurteil sei als Dauerakte im System hinterlegt gewesen. Das Bundesgericht hiess die Beschwerde des kantonalen Steueramts teilweise gut und wies die Sache zur Neuberechnung der Nachsteuern für 2014 bis 2018 zurück (die Steuerperiode 2013 war nicht mehr streitig; ein Antrag der ESTV auf Nachsteuer auch für 2013 war mangels Anschlussbeschwerde unzulässig, E. 1.2 f.).
+* **Kernaussage:** Das Bundesgericht liess offen, ob der Inhalt des Scheidungsurteils als Dauerakte auch für 2014 bis 2018 als bekannt vorausgesetzt werden durfte. Selbst bei unterstellter Kenntnis hätte die Steuerbehörde auf die Richtigkeit der später eingereichten schriftlichen Bestätigungen der früheren Ehefrau über monatliche Zahlungen vertrauen dürfen, da es ehemaligen Eheleuten zivilrechtlich freisteht, die Zahlungsmodalitäten nachträglich einvernehmlich anzupassen, und der Alimentenabgleich 2015 diesen Eindruck stützte. Neu im Sinne von Art. 151 Abs. 1 DBG war die Tatsache, dass sich die Bestätigungen als falsch erwiesen und entgegen der Deklaration eine Kapitalisierung erfolgt war; das Unterlassen weiterer Abklärungen stellte keine grobe Missachtung der Untersuchungspflicht dar.
 
 ### Strenge Beweisanforderungen an Treuhandverhältnisse bei Darlehenszinsen
 **[BGer 9C_253/2026 vom 22. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_9C_253_2026)**  

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 320 StPO"
 weight: 99
 date: "2026-08-30"
-lastmod: 2026-12-05
+lastmod: 2026-12-28
 description: "Übersicht der Rechtsprechung zu Art. 320 StPO – Einstellungsverfügung: Freispruchswirkung (ne bis in idem), Aufhebung von Zwangsmassnahmen, Einziehung und Zivilklagen."
 tags: ["Rechtsprechung", "StPO", "Einstellungsverfügung", "Staatsanwaltschaft", "Freispruchswirkung", "ne bis in idem", "Zwangsmassnahmen", "Zivilklage", "Vorverfahren"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_836/2025 vom 25. November 2026 (Fünferbesetzung, teilweise Gutheissung) zu Art. 320 Abs. 1 i.V.m. Art. 80 Abs. 2 StPO (handschriftliche Unterschrift auch auf dem Parteiexemplar einer Einstellungsverfügung; Faksimile-Unterschrift als Formfehler; Star-Praxis). Prüfung: amtlicher Volltext via relevancy.bger.ch (iso-8859-1) vollständig abgerufen und abgeglichen; Sachverhalt, Kernaussage, Besetzung, Vorinstanz, Dispositiv und Erwägungsnummern (E. 1.4, E. 2.3–2.8) verifiziert."
   - date: 2026-12-05
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -50,6 +54,12 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 7B_836/2025 vom 25.11.2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) E. 1.4, E. 2.3–2.8 (Fünferbesetzung)
+- **Thema**: Handschriftliche Unterschrift auf dem Parteiexemplar der Einstellungsverfügung (Abs. 1 i.V.m. Art. 80 Abs. 2 StPO)
+- **Sachverhalt**: Die Staatsanwaltschaft des Kantons Solothurn stellte eine durch Strafanzeige eines Vaters gegen unbekannte Täterschaft wegen Körperverletzung an seiner Tochter initiierte Strafuntersuchung mit Verfügung vom 6. März 2025 ein. Das Aktenexemplar war von der verfahrensleitenden Staatsanwältin handschriftlich unterschrieben, die Parteiexemplare trugen jedoch lediglich eine Faksimile-Unterschrift. Das Obergericht des Kantons Solothurn (Beschwerdekammer, Beschluss vom 23. Juni 2025, BKBES.2025.36) wies die Beschwerde ab und hielt ein handschriftlich unterzeichnetes Aktenexemplar für ausreichend. Das Bundesgericht (II. strafrechtliche Abteilung, Fünferbesetzung) hiess die Beschwerde teilweise gut, wies die Staatsanwaltschaft an, dem Beschwerdeführer ein handschriftlich unterzeichnetes Exemplar der Einstellungsverfügung zu eröffnen, und trat im Übrigen nicht darauf ein.
+- **Kernaussage**: Kraft Verweises in Art. 320 Abs. 1 StPO gelten die Formvorschriften von Art. 80 Abs. 2 StPO auch für Einstellungsverfügungen. Die handschriftliche Unterschrift der fallführenden Staatsanwältin bzw. des fallführenden Staatsanwalts ist im Interesse der Rechtssicherheit ein zwingendes formelles Gültigkeitserfordernis; sie bestätigt die formelle Richtigkeit der Ausfertigung und deren Übereinstimmung mit dem gefällten Entscheid (E. 2.3–2.5). Grundsätzlich müssen auch die an die Parteien versandten Exemplare handschriftlich unterzeichnet sein; eine blosse Faksimile-Unterschrift auf dem Parteiexemplar begründet einen Formfehler (E. 2.6–2.7). Diese formelle Rüge kann unabhängig von der Sachlegitimation im Rahmen der Star-Praxis erhoben werden (E. 1.4). Hegt der Beschwerdeführer keine substanziierten Zweifel an der Echtheit und hatte er Kenntnis vom handschriftlich unterzeichneten Aktenexemplar, ist die Staatsanwaltschaft analog zu BGer 6B_199/2024 vom 28. Mai 2024 E. 1.3 anzuweisen, ein handschriftlich unterzeichnetes Exemplar zu eröffnen (E. 2.8).
+- **Einschlägig für**: Abs. 1 (i.V.m. Art. 80 Abs. 2 StPO)
 
 ### [BGer 7B_882/2026 vom 19.10.2026 E. 3.4–3.5](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-882-2026_2026-10-19.html)
 - **Thema**: Sperrwirkung (*ne bis in idem*) bei rechtskräftiger Nichtanhandnahme- oder Einstellungsverfügung (Abs. 4)
@@ -128,4 +138,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-05*
+*Letzte Aktualisierung: 2026-12-28*
