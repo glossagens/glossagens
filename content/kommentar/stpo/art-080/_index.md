@@ -8,7 +8,7 @@ tags: ["StPO", "Form", "Entscheide", "Urteil", "Beschluss", "Verfügung", "Unter
 revisions:
   - date: 2026-12-28
     by: "Antigravity"
-    model: "Gemini"
+    model: "Gemini Helium (High)"
     note: "Erstausarbeitung als umfassender, praxisorientierter Gesetzeskommentar zu Art. 80 StPO (Referenzmuster Art. 110 StPO und Art. 336 OR). Amtlicher Wortlaut via scripts/wortlaut.py aus Fedlex SR 312.0 (Stand 2025-04-01) bezogen. 21 Einträge in rechtsprechung.md im Volltext geprüft (7 BGE, 10 BGer inkl. BGer 7B_836/2025 vom 25.11.2026 via swiss-caselaw, 4 kantonale Einträge bzw. 5 kantonale Entscheide aus SO, BS, ZH und BE via entscheidsuche.ch; dazu nicht publ. E. 5.1 von 6B_845/2015 bei BGE 142 IV 70). Materialien (BBl 2006 1085, BBl 2019 6697) sowie Lehre und Judikaturkritik eingearbeitet. Alle Links verbatim aus entscheidsuche.ch übernommen (Rückfall auf mcp.opencaselaw.ch nur für den am 28.12.2026 publizierten BGer 7B_836/2025)."
 ---
 

@@ -8,7 +8,7 @@ tags: ["KVG", "Wirtschaftlichkeit", "Überarztung", "Polypragmasie", "Screening-
 revisions:
   - date: 2026-12-28
     by: "Antigravity"
-    model: "inherit"
+    model: "Gemini Helium (High)"
     note: "Erstkommentierung als umfassender Praxiskommentar (Art. 56 Abs. 1–6 KVG inkl. Abs. 3bis und Neufassung Abs. 5 per 1.1.2026). Wortlaut aus Fedlex (SR 832.10, Stand 2026-07-01) via scripts/wortlaut.py in data/wortlaut/kvg/art-056.json abgelegt. Materialien über swiss-caselaw (get_article_purpose, get_article_history, get_materialien, search_botschaft) geprüft. Sämtliche 12 BGE sowie 8 weitere BGer-/kantonale Entscheide im Volltext über entscheidsuche.ch bzw. (für den am 28.12.2026 publizierten BGer 9C_707/2024 vom 4.12.2026, auf entscheidsuche noch nicht indexiert) über swiss-caselaw geprüft; sämtliche BGE-Anker (#consideration_...) gegen die Live-HTML-Dokumente abgeglichen."
 ---
 

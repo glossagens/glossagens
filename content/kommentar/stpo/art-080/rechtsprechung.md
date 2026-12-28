@@ -8,7 +8,7 @@ tags: ["Rechtsprechung", "StPO", "Form", "Entscheide", "Unterschrift", "Faksimil
 revisions:
   - date: 2026-12-28
     by: "Antigravity"
-    model: "Gemini"
+    model: "Gemini Helium (High)"
     note: "Erstausarbeitung mit 21 im Volltext geprüften Einträgen (7 BGE unter I., davon BGE 142 IV 70 inkl. Verweis auf nicht publ. E. 5.1 von 6B_845/2015; 10 BGer und 4 kantonale Einträge bzw. 5 kantonale Entscheide aus SO, BS, ZH und BE unter II.). Alle URLs verbatim aus entscheidsuche.ch (Rückfall auf mcp.opencaselaw.ch nur für den am 28.12.2026 publizierten BGer 7B_836/2025). Keine Erwägungsanker gesetzt, da HTML-Anker nicht direkt aus den API-Antworten verifiziert werden konnten."
 ---
 

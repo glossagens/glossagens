@@ -2,10 +2,14 @@
 title: "Art. 81 — Inhalt der Endentscheide"
 weight: 81
 date: 2026-07-12
-lastmod: 2026-12-02
+lastmod: 2026-12-28
 description: "Kommentar zu Art. 81 StPO – Inhalt der Endentscheide"
 tags: ["StPO", "Endentscheid", "Dispositiv", "Begründung", "Rechtsmittelbelehrung"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity"
+    model: "Gemini Helium (High)"
+    note: "Verweise auf Art. 80 StPO korrigiert (Ziff. II.1–II.2 und Fn. 3–5): Urteilsform richtet sich nach Art. 80 Abs. 1 Satz 1 StPO (nicht Abs. 2; inkl. Revision AS 2023 468 zu selbstständigen nachträglichen Entscheiden ab 1.1.2024); Art. 80 Abs. 3 StPO gilt nur für einfache verfahrensleitende Beschlüsse und Verfügungen, nicht pauschal für alle Zwischenentscheide."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -36,11 +40,11 @@ Die Vorschrift ist von erheblicher praktischer Bedeutung: Über 7'000 Entscheide
 
 #### 1. Endentscheide als Anknüpfungspunkt
 
-Art. 81 StPO gilt für «Urteile und andere verfahrenserledigende Entscheide». Der Begriff des Endentscheids ist in Art. 80 StPO (der vorangehenden Bestimmung) definiert: Endentscheide sind Entscheide, die das Verfahren ganz oder teilweise abschliessen. Urteile im Sinne von Art. 81 StPO sind erstinstanzliche oder berufungsgerichtliche Entscheide, die in formeller Hinsicht als Urteil erlassen werden (Art. 80 Abs. 2 StPO).[^3] Andere verfahrenserledigende Entscheide umfassen namentlich Einstellungsverfügungen der Staatsanwaltschaft (Art. 320 StPO), Strafbefehle (Art. 354 StPO) und nachträgliche gerichtliche Entscheide (Art. 363 ff. StPO).[^4]
+Art. 81 StPO gilt für «Urteile und andere verfahrenserledigende Entscheide». Der Begriff des Endentscheids ist in [Art. 80 StPO](../art-080/) (der vorangehenden Bestimmung) definiert: Endentscheide sind Entscheide, die das Verfahren ganz oder teilweise abschliessen. Urteile im Sinne von Art. 81 StPO sind erstinstanzliche oder berufungsgerichtliche Entscheide, die in formeller Hinsicht als Urteil erlassen werden (Art. 80 Abs. 1 Satz 1 StPO).[^3] Andere verfahrenserledigende Entscheide umfassen namentlich Einstellungsverfügungen der Staatsanwaltschaft (Art. 320 StPO) und Strafbefehle (Art. 352 f. StPO); selbstständige nachträgliche Entscheide (Art. 363 ff. StPO) und selbstständige Einziehungsentscheide (Art. 377 Abs. 4 StPO) ergehen seit dem 1. Januar 2024 ebenfalls in Urteilsform (Art. 80 Abs. 1 Satz 1 StPO, AS 2023 468; zuvor nach BGE 141 IV 396 als Beschluss oder Verfügung).[^4]
 
 #### 2. Abgrenzung zu Zwischenentscheiden und prozessleitenden Verfügungen
 
-Zwischenentscheide (Art. 80 Abs. 3 StPO) und prozessleitende Verfügungen fallen nicht unter Art. 81 StPO, da sie das Verfahren nicht erledigen. Sie unterliegen jedoch den allgemeinen Formerfordernissen nach Art. 100 ff. StPO (Aktenführung, Bekanntgabe) und können — soweit anfechtbar — mit Beschwerde angefochten werden (Art. 381 ff. StPO). Die strengeren Formvorschriften des Art. 81 StPO mit seinen vier zwingenden Bestandteilen gelten nur für Endentscheide.[^5]
+Zwischenentscheide sowie einfache verfahrensleitende Beschlüsse und Verfügungen fallen nicht unter Art. 81 StPO, da sie das Verfahren nicht erledigen. Sie unterliegen jedoch den allgemeinen Formerfordernissen nach Art. 80 Abs. 2 StPO bzw. — nur für *einfache verfahrensleitende* Beschlüsse und Verfügungen — den Erleichterungen gemäss Art. 80 Abs. 3 StPO (Protokollvermerk und Eröffnung in geeigneter Weise statt besonderer Ausfertigung und Begründung) sowie Art. 100 ff. StPO (Aktenführung) und können — soweit anfechtbar — mit Beschwerde angefochten werden (Art. 381 ff. StPO). Die strengeren Formvorschriften des Art. 81 StPO mit seinen vier zwingenden Bestandteilen gelten nur für Endentscheide.[^5]
 
 #### 3. Abgrenzung zu formlosen behördlichen Schreiben
 
@@ -163,11 +167,11 @@ Art. 91 StPO konkretisiert die Rechtsmittelbelehrung nach Art. 81 Abs. 1 lit. d 
 
 [^2]: Eigene Auswertung des OpenCaseLaw-Korpus (Stand Juli 2026), law_code=StPO, article=81: total 25 leading cases mit insgesamt 7'343 Zitationsnennungen im OCL-Korpus.
 
-[^3]: BGE 141 IV 396, E. 3; Art. 80 Abs. 2 StPO.
+[^3]: Art. 80 Abs. 1 Satz 1 StPO (Fassung gemäss BG vom 17. Juni 2022, AS 2023 468, in Kraft seit 1. Januar 2024); vgl. für das frühere Recht BGE 141 IV 396, E. 3.
 
-[^4]: BGE 141 IV 396, E. 3–4; BSK-StPO/Roggo, Art. 81 N. 3.
+[^4]: BGE 141 IV 396, E. 3–4 (Rechtslage vor dem 1. Januar 2024); Art. 80 Abs. 1 Satz 1 StPO (AS 2023 468); BSK-StPO/Roggo, Art. 81 N. 3.
 
-[^5]: Vgl. Art. 80 Abs. 3 StPO; BSK-StPO/Roggo, Art. 81 N. 2.
+[^5]: Vgl. Art. 80 Abs. 2 und Abs. 3 StPO (Abs. 3 gilt nur für einfache verfahrensleitende Beschlüsse und Verfügungen); BSK-StPO/Roggo, Art. 81 N. 2.
 
 [^6]: BSK-StPO/Roggo, Art. 81 N. 5.
 

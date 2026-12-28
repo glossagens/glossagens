@@ -2,10 +2,14 @@
 title: "Art. 353 — Inhalt und Eröffnung des Strafbefehls"
 weight: 353
 date: "2026-06-27"
-lastmod: 2026-10-15
+lastmod: 2026-12-28
 description: "Kommentar zu Art. 353 StPO — Inhaltliche Anforderungen an den Strafbefehl, Zivilforderungen im Strafbefehlsverfahren, Eröffnung und Unterschrift"
 tags: ["StPO", "Strafbefehl", "Anklagegrundsatz", "Eröffnung", "Zivilforderungen"]
 revisions:
+  - date: 2026-12-28
+    by: "Antigravity"
+    model: "Gemini Helium (High)"
+    note: "Korrektur zu BGE 148 IV 445 E. 1.4.2 und E. 1.5.1–1.5.3 (Rz. 10 und 19): Ein bloss mit Faksimile-Stempel versehener Strafbefehl ist entgegen der bisherigen Darstellung nicht nichtig, sondern leidet an einem Formmangel (Heilung nur bei versehentlichem Unterlassen, nicht bei etablierter Praxis). Link auf entscheidsuche.ch aktualisiert und Querverweis auf Art. 80 StPO gesetzt. Volltext/Regeste über entscheidsuche geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -56,7 +60,7 @@ revisions:
 
 #### 6. Ort, Datum und Unterschrift (lit. j–k)
 
-**10** **Handschriftliche Unterschrift.** Auch beim Erlass eines Strafbefehls stellt die persönliche handschriftliche Unterschrift ein formelles Gültigkeitserfordernis im Interesse der Rechtssicherheit dar. Das Anbringen eines «Faksimile-Stempels» statt der handschriftlichen Unterschrift bietet keine ausreichende Gewähr dafür, dass der ausgefertigte Strafbefehl inhaltlich und formal korrekt ist ([BGE 148 IV 445](https://mcp.opencaselaw.ch/entscheid/bge_BGE_148_IV_445) — Art. 353 Abs. 1 lit. k und Art. 80 Abs. 2 StPO; handschriftliche Unterschrift als Gültigkeitserfordernis). Ein mit Faksimile-Stempel unterzeichneter Strafbefehl ist nichtig.
+**10** **Handschriftliche Unterschrift.** Auch beim Erlass eines Strafbefehls stellt die persönliche handschriftliche Unterschrift ein formelles Gültigkeitserfordernis im Interesse der Rechtssicherheit dar. Das Anbringen eines «Faksimile-Stempels» statt der handschriftlichen Unterschrift bietet keine ausreichende Gewähr dafür, dass der ausgefertigte Strafbefehl inhaltlich und formal mit dem von der Staatsanwaltschaft gefassten Entscheid übereinstimmt ([BGE 148 IV 445](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-148-IV-445_2022.html) E. 1.3.1–1.4.1 — Art. 353 Abs. 1 lit. k und [Art. 80 Abs. 2 StPO](../art-080/)). Ein bloss mit einem Faksimile-Stempel versehener Strafbefehl ist jedoch **nicht nichtig**, sondern leidet an einem Formmangel (E. 1.4.2). Beruht das Fehlen der eigenhändigen Unterschrift auf einer eigentlichen Praxis, vermag eine eigenhändig unterzeichnete Überweisungsverfügung diesen Mangel nicht zu heilen; eine Heilung kommt namentlich nur in Betracht, wenn die handschriftliche Unterzeichnung versehentlich unterblieben ist (E. 1.5.1–1.5.3).
 
 ### II. Zivilforderungen (Abs. 2)
 
@@ -82,7 +86,7 @@ revisions:
 
 **18** **Strafbefehl vs. Anklageschrift.** Der Strafbefehl unterscheidet sich von der Anklageschrift (Art. 325 StPO) durch seine doppelte Funktion: Er ist Verfügung und potentielles Anklageersatz zugleich. Bei Einsprache wird der Strafbefehl zur Anklageschrift und das Verfahren geht an das Gericht über. Die inhaltlichen Anforderungen an die Sachverhaltsdarstellung (lit. c) sind aber dieselben wie bei der Anklageschrift ([BGE 140 IV 188](https://mcp.opencaselaw.ch/entscheid/bge_BGE_140_IV_188)).
 
-**19** **Nichtigkeit bei Formmängeln.** Ein Mangel der Unterschrift (lit. k) führt zur Nichtigkeit des Strafbefehls. Andere Formmängel (z.B. fehlender Hinweis auf Einsprache, lit. i) führen dazu, dass die Einsprachefrist nicht zu laufen beginnt und der Strafbefehl nicht rechtskräftig werden kann. Die Folgen unterscheiden sich also je nach Art des Mangels.
+**19** **Rechtsfolgen von Formmängeln.** Ein bloss mit Faksimile-Stempel versehener Strafbefehl (lit. k) führt nicht zur Nichtigkeit, sondern begründet einen Formmangel bzw. die Ungültigkeit; bei einer etablierten Praxis ist er nicht durch eine nachträglich handschriftlich unterzeichnete Überweisungsverfügung heilbar, wohl aber bei bloss versehentlichem Unterlassen ([BGE 148 IV 445](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-148-IV-445_2022.html) E. 1.4.2, E. 1.5.1–1.5.3). Andere Formmängel (z.B. fehlender Hinweis auf Einsprache, lit. i) führen dazu, dass die Einsprachefrist nicht zu laufen beginnt und der Strafbefehl nicht rechtskräftig werden kann. Die Folgen unterscheiden sich also je nach Art und Schwere des Mangels.
 
 ## Querverweise
 

@@ -8,7 +8,7 @@ tags: ["Rechtsprechung", "KVG", "Wirtschaftlichkeit", "Überarztung", "Polypragm
 revisions:
   - date: 2026-12-28
     by: "Antigravity"
-    model: "inherit"
+    model: "Gemini Helium (High)"
     note: "Erstanlage der Rechtsprechungsübersicht zu Art. 56 KVG mit 12 Leitentscheiden (BGE) unter I. und 9 weiteren Entscheiden (BGer und kantonale Schiedsgerichte, inkl. BGer 9C_707/2024 vom 4.12.2026) unter II. Sämtliche Entscheide im Volltext über entscheidsuche.ch bzw. (für den auf entscheidsuche noch nicht indexierten BGer 9C_707/2024) über swiss-caselaw geprüft; Erwägungsanker nur für BGE-HTML-Dokumente und nach Prüfung gegen die Live-Anker-IDs gesetzt."
 ---
 

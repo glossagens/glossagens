@@ -8,7 +8,7 @@ tags: ["Rechtsprechung", "OR", "Gesellschaftsrecht", "einfache Gesellschaft", "A
 revisions:
   - date: 2026-12-28
     by: "Antigravity"
-    model: "inherit"
+    model: "Gemini Helium (High)"
     note: "Erstfassung mit 21 Einträgen (22 im Volltext geprüfte Urteile: 11 BGE unter I., 5 weitere BGer-Urteile und 6 kantonale Entscheide inkl. Vorinstanz BL KG 400 25 226 unter II.). Links auf entscheidsuche.ch verbatim aus document_url; Erwägungsanker ausschliesslich für BGE-HTML-Dokumente und live verifiziert. BGer 4A_220/2026 auf entscheidsuche.ch noch nicht indexiert, daher Volltext über relevancy.bger.ch und opencaselaw.ch geprüft und auf mcp.opencaselaw.ch verlinkt. Alle Sachverhalte und Kernaussagen gegen den jeweiligen Entscheidtext geprüft."
 ---
 

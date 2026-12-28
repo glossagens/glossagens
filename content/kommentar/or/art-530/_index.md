@@ -8,7 +8,7 @@ tags: ["OR", "Gesellschaftsrecht", "einfache Gesellschaft", "Art. 530 OR", "Gesa
 revisions:
   - date: 2026-12-28
     by: "Antigravity"
-    model: "inherit"
+    model: "Gemini Helium (High)"
     note: "Erstfassung als umfassender Praxiskommentar zu Art. 530 OR (Abs. 1 und Abs. 2). Gesetzeswortlaut via scripts/wortlaut.py aus Fedlex (SR 220, Stand 2026-10-01) in data/wortlaut/or/art-530.json aktualisiert. 26 Gerichtsentscheide im Volltext geprüft (13 BGE, 7 weitere BGer-Urteile, 6 kantonale Entscheide inkl. Vorinstanz BL KG 400 25 226) plus BGE 106 II 226 (Regeste über entscheidsuche.ch). Links auf entscheidsuche.ch verbatim aus document_url; 32 verschiedene Erwägungsanker bei BGE-HTML-Dokumenten live verifiziert; PDFs und BGer-Urteile ohne Anker. BGer 4A_220/2026 auf entscheidsuche.ch noch nicht indexiert, daher Volltext über relevancy.bger.ch und opencaselaw.ch geprüft und auf mcp.opencaselaw.ch verlinkt. Keine historischen Botschaften zum OR 1881/1911 im Korpus verfügbar; neuere BBl-Bezüge (FusG, ZollG, HReg, Konkubinat, RaumfahrtG) via search_botschaft/get_article_purpose geprüft. Klassische Kommentarliteratur (BSK, BK, ZK, CR) soweit in den Entscheidtexten zitiert übernommen und als nicht am Original verifiziert gekennzeichnet; OA-Publikationen via find_scholarship_citing_statute/search_scholarship bibliografisch erfasst. Audit-Lauf aufgabengemäss nicht durchgeführt."
 ---
 
