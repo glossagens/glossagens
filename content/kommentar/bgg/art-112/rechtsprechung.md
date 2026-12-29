@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 112 BGG"
 weight: 99
 date: 2026-09-18
-lastmod: 2026-12-10
+lastmod: 2026-12-29
 description: "Übersicht der Leitentscheide und Bundesgerichtsurteile zu Art. 112 BGG (Eröffnung der Entscheide, Mindestinhalt, Begründungspflicht und Streitwertangabe)."
 tags: ["Rechtsprechung", "BGG", "Eröffnung", "Begründungspflicht", "Dispositiv", "Streitwert"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity"
+    model: "inherit"
+    note: "Neuaufnahme von BGer 5A_1210/2026 vom 16. Dezember 2026 unter II. Weitere Entscheide (BGer). Auf entscheidsuche.ch noch nicht indexiert (nur beiläufige Erwähnung in BGer 5A_1237/2026); mcp.opencaselaw.ch lieferte HTTP 404. Volltext von relevancy.bger.ch abgerufen (HTTP 302→301→200) und Sachverhalt, Kernaussage, Pinpoints (E. 2.1, 2.2, 3) sowie wörtliche Belegstellen gegen das Original geprüft; Verlinkung auf die funktionierende JumpCGI-Rückfall-URL."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -148,4 +152,13 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-12-10*
+### [BGer 5A_1210/2026 vom 16. Dezember 2026, E. 2.1–2.2 & 3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026)
+- **Thema**: Aufhebung von Amtes wegen mangels Begründung und Rechtsmittelbelehrung bei Verfügung über aufschiebende Wirkung; Unanwendbarkeit von Art. 112 Abs. 2 BGG im SchKG-Beschwerdeverfahren
+- **Sachverhalt**: In einem Beschwerdeverfahren nach Art. 17 SchKG betreffend «Rückerstattung Mietzinsanteil» (Aufsichtsbehörde für Schuldbetreibung und Konkurs des Kantons Solothurn, Verfahren SCBES.2026.160) setzte der Präsident der Aufsichtsbehörde mit Verfügung vom 16. November 2026 dem Betreibungsamt Grenchen-Bettlach Frist zur Akteneinsendung und Vernehmlassung (Ziff. 1) und wies das Gesuch um aufschiebende Wirkung ab (Ziff. 2). Die Verfügung enthielt weder eine Begründung noch eine Rechtsmittelbelehrung. Das Bundesgericht (II. zivilrechtliche Abteilung: Bovey, Hartmann, De Rossa; Gerichtsschreiber Zingg) hob Ziff. 2 der Verfügung auf und wies die Sache an die Aufsichtsbehörde zurück; es verzichtete auf Gerichtskosten (Art. 66 Abs. 4 BGG) und sprach mangels Vertretung keine Parteientschädigung zu (Art. 68 Abs. 1 BGG).
+- **Kernaussage**: Das Bundesgericht prüft die verfahrensrechtlichen Folgen von Art. 112 Abs. 3 BGG von Amtes wegen, unabhängig von einem Parteiantrag (E. 2.1). Fehlt einer Verfügung über die aufschiebende Wirkung sowohl die Rechtsmittelbelehrung als auch jede Begründung sowie die Angabe der angefochtenen Verfügung und der konkreten vorsorglichen Anträge, kann das Bundesgericht weder die Eintretensfrage (Art. 93 Abs. 1 lit. a BGG) noch eine Verletzung verfassungsmässiger Rechte (Art. 98 BGG) prüfen. Art. 112 Abs. 2 BGG (vorgängiges Verlangen einer vollständigen Ausfertigung bei unbegründeter Eröffnung) greift im Beschwerdeverfahren nach Art. 17 SchKG nicht, da Art. 20a Abs. 2 Ziff. 4 SchKG die Begründung, Rechtsmittelbelehrung und schriftliche Eröffnung zwingend vorschreibt (E. 2.2). Bei einer Rückweisung nach Art. 112 Abs. 3 BGG werden die Kosten nach dem Verursacherprinzip verlegt (Art. 66 Abs. 3 BGG) und wären grundsätzlich dem Kanton aufzuerlegen; hier rechtfertigte sich jedoch ein Verzicht auf Gerichtskosten (Art. 66 Abs. 4 BGG; E. 3).
+- **Einschlägig für**: Art. 112 Abs. 1 lit. a, b und d, Abs. 2 und Abs. 3 BGG (i.V.m. Art. 17 und Art. 20a Abs. 2 Ziff. 4 SchKG)
+- **Belegstelle**: «Das Bundesgericht prüft die verfahrensrechtlichen Folgen von Art. 112 Abs. 3 BGG von Amtes wegen. Es wird somit unabhängig von einem Antrag einer Prozesspartei tätig, denn nur so kann es seine Aufgabe wahrnehmen […]» (E. 2.1). «Sofern das Bundesrecht oder kantonales Recht es vorsieht, kann eine Behörde ihren Entscheid ohne Begründung eröffnen. Die Partei hat diesfalls zuerst eine vollständige Ausfertigung zu verlangen, bevor sie an das Bundesgericht gelangen kann (Art. 112 Abs. 2 BGG). Solches ist jedoch im Beschwerdeverfahren nach Art. 17 SchKG nicht der Fall (Art. 20a Abs. 2 Ziff. 4 SchKG).» (E. 2.2).
+
+---
+
+*Letzte Aktualisierung: 2026-12-29*

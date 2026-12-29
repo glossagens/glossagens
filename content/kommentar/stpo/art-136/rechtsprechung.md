@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 136 StPO"
 weight: 99
 date: 2026-06-20
-lastmod: 2026-08-21
-description: "Übersicht der via opencaselaw-MCP verifizierten Entscheide zu Art. 136 StPO – unentgeltliche Rechtspflege für Privatklägerschaft und Opfer"
+lastmod: 2026-12-29
+description: "Übersicht der verifizierten Entscheide zu Art. 136 StPO – unentgeltliche Rechtspflege für Privatklägerschaft und Opfer"
 tags: ["Rechtsprechung", "StPO", "unentgeltliche Rechtspflege", "Privatklägerschaft", "Opfer", "Opferhilfegesetz"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_386/2025 vom 2. Dezember 2026 (Gutheissung und Rückweisung an das Obergericht des Kantons Aargau) unter «II. Weitere Entscheide». Bei entscheidsuche.ch noch nicht indexiert (total: 0); vollständiger amtlicher Originaltext über relevancy.bger.ch (iso-8859-1) abgerufen, sämtliche Erwägungen, Zahlen, Besetzung und Kernaussagen verbatim geprüft; Verlinkung auf http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_6B_386/2025 (HTTP 200 nach Weiterleitung). Bestehende Einträge nicht erneut geprüft."
   - date: 2026-08-21
     by: "Claude Code"
     model: "claude-opus-5"
@@ -22,7 +26,7 @@ revisions:
 
 ← [Zurück zu Art. 136 StPO](../)
 
-Alle nachstehenden Entscheide sind über die opencaselaw-MCP verifiziert (Existenz, Zitierform und Erwägungsnummer).
+Die nachstehenden älteren Entscheide sind über die opencaselaw-MCP verifiziert (Existenz, Zitierform und Erwägungsnummer). Neuere, dort und auf entscheidsuche.ch noch nicht indexierte Entscheide werden anhand des amtlichen Volltexts auf relevancy.bger.ch geprüft und direkt verlinkt.
 
 ## Zur Rechtslage
 
@@ -68,6 +72,16 @@ Die folgenden Entscheide betreffen **nicht** Art. 136 StPO, sondern die notwendi
 - **Kernaussage** (Regeste): Art. 6 Ziff. 3 lit. c EMRK; Art. 113 Abs. 1, Art. 130, Art. 132 Abs. 1 lit. a und Art. 133 Abs. 2 StPO; amtliche und notwendige Verteidigung; Vorschlagsrecht des Beschuldigten betreffend die Person des amtlichen Verteidigers; Verbot des Selbstbelastungszwangs.
 - **Tatsächlich einschlägig für**: Art. 133 Abs. 2 StPO (Vorschlagsrecht des Beschuldigten)
 
+## II. Weitere Entscheide
+
+### Willkürliche Honorarkürzung der unentgeltlichen Rechtsbeiständin der Privatklägerin
+
+[BGer 6B_386/2025 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_6B_386/2025) — E. 1, E. 2.1–2.4, E. 3.1–3.7, E. 4, E. 5 (I. strafrechtliche Abteilung; Bundesrichter von Felten [Präsidium], Bundesrichterin Heine, Bundesrichter Glassey; Gerichtsschreiberin Bögli; Vorinstanz: Obergericht des Kantons Aargau, Strafgericht, 1. Kammer, Urteil SST.2023.309 vom 20. September 2024)
+
+- **Sachverhalt:** In einem Berufungsverfahren, in dem der Beschuldigte wegen mehrfacher Vergewaltigung, mehrfacher Freiheitsberaubung, mehrfacher Drohung, mehrfacher einfacher Körperverletzung, mehrfacher Beschimpfung und mehrfachen Ungehorsams gegen eine amtliche Verfügung u.a. zu fünf Jahren unbedingter Freiheitsstrafe sowie einer Genugtuung von Fr. 20'000.-- zuzüglich Zins an die Privatklägerin verurteilt wurde (teilweise Freisprüche), sprach das Obergericht des Kantons Aargau dem amtlichen Verteidiger Fr. 6'000.-- und der unentgeltlichen Rechtsbeiständin der Privatklägerin statt der beantragten Fr. 4'248.60 (inkl. Auslagen und MwSt) für 17,3 geltend gemachte Stunden lediglich eine Entschädigung für 8 Stunden zu (gerundet Fr. 2'160.-- inkl. Auslagen von Fr. 53.20, MwSt, Dolmetscherkosten von Fr. 178.50 und Fahrspesen von Fr. 17.20; Regelstundenansatz § 9 Abs. 3bis AnwT/AG: Fr. 220.--). Im Einzelnen kürzte es den Klientenkontakt über rund neun Monate von 2,5 auf 1 Stunde, strich Kontakte mit weiteren Personen und Institutionen (Psychologin, Kantonsspital, Sozialhilfe) vollständig, kürzte die Berufungsantwort (inkl. Lektüre der 40-seitigen Berufungsbegründung) auf 15 Minuten, anerkannte für die Vorbereitung der Berufungsverhandlung inklusive Parteivortrag lediglich 45 Minuten und setzte die Verhandlungsteilnahme (4,25 Stunden gemäss Protokoll zuzüglich 1 Stunde Wegzeit) auf 5,25 Stunden fest. Zur Begründung verwies es u.a. darauf, die unentgeltliche Rechtspflege werde «in erster Linie zur Durchsetzung der Zivilansprüche und nicht zur Vertretung der Anklage gewährt».
+- **Kernaussage:** Das Bundesgericht heisst die Beschwerde in Strafsachen gut (Zulässigkeit neu nach BGG, Art. 138 Abs. 1 i.V.m. Art. 135 Abs. 3 StPO; E. 1). Soweit die Vorinstanz mit Verweis auf Art. 136 Abs. 1 StPO ausführt, die unentgeltliche Rechtspflege werde in erster Linie zur Durchsetzung der Zivilansprüche gewährt, bezieht sie sich ausschliesslich auf lit. a und lässt lit. b ausser Acht, wonach dem Opfer die unentgeltliche Rechtspflege auch zur Durchsetzung der Strafklage gewährt wird (E. 3.2). Zwar ist die Vorinstanz nicht verpflichtet, jede einzelne Aufwandposition gesondert zu bewerten (E. 3.3, mit Hinweis auf BGer 6B_619/2024 vom 16. April 2026 E. 4.3 f.). Doch erweisen sich die vorgenommenen Kürzungen bei den Kernaufgaben als unhaltbar bzw. willkürlich: Die Kürzung des Klientenkontakts von 2,5 auf 1 Stunde innert rund neun Monaten und die vollständige Streichung der Kontakte zu Psychologin, Kantonsspital und Sozialhilfe sind angesichts der Traumatisierung der Klientin und der Aussagevorbereitung «schlicht unverständlich» und «nicht vertretbar» (E. 3.4); die Kürzung der Berufungsantwort samt Lektüre der 40-seitigen Berufungsbegründung auf 15 Minuten ist «[g]eradezu willkürlich», und 45 Minuten für die Verhandlungsvorbereitung inkl. Parteivortrag sind «keineswegs ausreichend», da eine sorgfältige Vorbereitung von Verhandlung und Plädoyer «offensichtlich zur Kernaufgabe einer Rechtsbeiständin» gehört (E. 3.5, mit Hinweis auf BGer 6B_981/2025 vom 29. September 2026 E. 1.4.5); die Kürzung der Teilnahme an der Berufungsverhandlung auf 5,25 Stunden lässt unberücksichtigt, dass die Privatklägerin früher erscheinen musste, um ein Zusammentreffen mit dem Beschuldigten zu vermeiden, und nimmt keine Rücksicht auf den SBB-Fahrplan (E. 3.6). In der Gesamtschau stand die Entschädigung von Fr. 2'160.-- «ausserhalb jedes vernünftigen Verhältnisses zu dem von der Beschwerdeführerin geleisteten notwendigen Aufwand», wobei Bemühungen unhonoriert blieben, die «zweifelsfrei zu den Obliegenheiten einer unentgeltlichen Rechtsbeiständin gehören» (E. 3.7). Trotz übereinstimmender Anträge der Beschwerdeführerin und des Obergerichts auf reformatorische Festsetzung weist das Bundesgericht die Sache zur Neubeurteilung zurück, da es nicht sein eigenes Ermessen an die Stelle des weiten kantonalen Ermessensspielraums setzen kann (E. 4, Dispositiv Ziff. 1). Keine Gerichtskosten (Art. 66 Abs. 4 BGG); Parteientschädigung von Fr. 3'000.-- zu Lasten des Kantons Aargau (E. 5, Dispositiv Ziff. 2 f.).
+- **Einschlägig für:** Art. 136 Abs. 1 lit. b StPO (Strafklage des Opfers); Art. 138 Abs. 1 i.V.m. Art. 135 Abs. 1 und 3 StPO; Art. 29 Abs. 3 BV (Entschädigungsmassstab und Willkürgrenze bei Honorarkürzungen)
+
 ## Entfernte Einträge
 
 | Entscheid | Tatsächlicher Gegenstand |
@@ -76,4 +90,4 @@ Die folgenden Entscheide betreffen **nicht** Art. 136 StPO, sondern die notwendi
 
 Drei weitere Referenzen (BGE 137 I 189, BGE 137 IV 81, BGE 140 III 653) existieren nicht und wurden bereits am 21.08.2026 entfernt. Ebenfalls entfallen ist die Rubrik «Alt-Art. 136 StPO (Widerruf der amtlichen Verteidigung) — nun Art. 134 StPO»: Art. 134 StPO trug seinen Inhalt («Widerruf und Wechsel der amtlichen Verteidigung») von Anfang an; Art. 136 StPO betraf nie den Widerruf der amtlichen Verteidigung.
 
-*Letzte Aktualisierung: 2026-08-21*
+*Letzte Aktualisierung: 2026-12-29*

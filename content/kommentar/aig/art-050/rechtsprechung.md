@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 AIG"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-12-23
+lastmod: 2026-12-29
 description: "Übersicht der massgebenden Leitentscheide des Bundesgerichts und kantonaler Urteile zu Art. 50 AIG (Nachaufenthaltsrecht, Dreijahresfrist, häusliche Gewalt und nachehelicher Härtefall)."
 tags: ["Rechtsprechung", "Aufenthaltsbewilligung", "AIG", "Nachaufenthaltsrecht", "häusliche Gewalt", "Härtefall"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 2C_322/2026 vom 11. Dezember 2026 (Gutheissung und Rückweisung an VGer ZH, VB.2025.00149): nachehelicher Härtefall nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. a AIG wegen häuslicher Gewalt — Abgrenzung zwischen nicht willkürlich verneinter körperlicher Gewalt (E. 4.2–4.3) und willkürlich widersprüchlicher Beweiswürdigung bei psychischer Gewalt inkl. unzulässigem Verzicht auf Feststellungen mangels Dilemmasituation (E. 3.5, 4.4.1–4.4.3), Zusammenspiel von Art. 90 AIG und Untersuchungsmaxime (E. 3.6), offengelassene intertemporale Frage (E. 3.2) sowie Einordnung von Rachedrohungen als Härtefall-Teilaspekt (E. 1.3). entscheidsuche search_by_case_number ohne Treffer für 2C_322/2026 (total: 0), daher Rückfall-URL auf relevancy.bger.ch (HTTP 302 -> 301 -> 200 OK); deutscher Originalvolltext vollständig geladen sowie Sachverhalt, Dispositiv und Erwägungen wörtlich geprüft (D.1)."
   - date: 2026-12-23
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -206,6 +210,13 @@ revisions:
 - **Einschlägig für**: Abs. 1 lit. b i.V.m. Abs. 2 lit. a Ziff. 1–6 (Glaubhaftmachen häuslicher Gewalt unter Fassung 2025 bei kurzer Ehedauer), Abs. 2 lit. c (soziale Wiedereingliederung), Art. 8 EMRK und Art. 99 Abs. 1 BGG.
 - **Link**: [BGer 2C_235/2026 vom 3. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=03.11.2026_2C_235/2026)
 
+### [BGer 2C_322/2026 vom 11. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.12.2026_2C_322/2026) E. 1.3, 3.2, 3.4–3.6 und 4.2–4.5
+- **Thema**: Nachehelicher Härtefall nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. a AIG wegen häuslicher Gewalt — willkürlich widersprüchliche Beweiswürdigung bei psychischer Gewalt (Gutheissung und Rückweisung an VGer ZH, VB.2025.00149), Abgrenzung zur körperlichen Gewalt sowie Zusammenspiel mit Art. 90 AIG.
+- **Sachverhalt**: Eine 1985 geborene serbische Staatsangehörige reiste im März 2020 in die Schweiz ein und heiratete im Juni 2020 einen 1978 geborenen Schweizer Bürger (Aufenthaltsbewilligung ab 3. Juli 2020, zuletzt befristet bis 2. Juni 2023). Mit Schreiben vom 30. Mai 2023 meldete der Ehemann dem Migrationsamt des Kantons Zürich, sein Ehewille sei am 20. Dezember 2021 erloschen und die Ehefrau wohne seither an einer anderen Adresse; die Ehe wurde am 22. März 2024 geschieden. Das Migrationsamt verweigerte am 25. Juli 2024 die Bewilligungsverlängerung und wies sie weg; Sicherheitsdirektion (28. Januar 2025) und Verwaltungsgericht des Kantons Zürich (16. April 2026, VB.2025.00149) bestätigten dies. Die Beschwerdeführerin machte körperliche Übergriffe sowie systematische psychische Gewalt geltend (Demütigungen, Schuldzuweisungen, penible Buchführung angeblicher Unterhaltsschulden, Verweigerung des Toilettengangs nach Spitalaufenthalt wegen Nierenproblemen, mehrfache Drohungen, sie umzubringen bzw. «abzuschlachten», soziale Isolation und Herabsetzung) und legte u.a. Schreiben einer Psychologin (vier Gespräche ab Februar 2022; Schreiben vom Mai 2023 und Januar 2024), eines Gewaltopfervereins (Juni 2023), des Hausarzts und des Arbeitgebers sowie ein Schreiben des Ehemanns der Cousine vom Februar 2025 (blaue Flecken und Würgemale) vor.
+- **Kernaussage**: Die Rüge willkürlicher Sachverhaltsfeststellung ist bezüglich der *körperlichen* Gewalt unbegründet, weil die Beschwerdeführerin im Jahr 2023 weder ihrem Hausarzt noch dem Gewaltopferverein von den erst im Februar 2025 durch einen Angehörigen erwähnten blauen Flecken und Würgemalen berichtet hatte (E. 4.2–4.3). Hinsichtlich der *psychischen* Gewalt erweist sich die Beweiswürdigung der Vorinstanz hingegen als willkürlich widersprüchlich: Sie zweifelte einerseits den Beweiswert der nach der Trennungsanfrage vom Mai 2023 erstellten Belege an, hielt aber andererseits fest, die Glaubhaftigkeit der Schilderungen werde «mindestens mit Bezug auf die psychische Gewalt» nicht grundsätzlich in Abrede gestellt (E. 4.4.1–4.4.2). Zudem durfte die Vorinstanz Art und Intensität der psychischen Gewalt nicht unter Verweis auf eine fehlende Dilemmasituation offenlassen, da ein Opfer häuslicher Gewalt nicht in der Ehe ausharren muss und ein enger Zusammenhang zur Trennung nicht bereits verneint wird, wenn die Trennungsinitiative nicht vom Opfer ausging (E. 3.5, 4.4.3). Macht die betroffene Person häusliche Gewalt im Rahmen ihrer Mitwirkungspflicht (Art. 90 AIG) glaubhaft, trifft die Bewilligungs- bzw. Beschwerdeinstanz im Rahmen der Untersuchungsmaxime eine eigenständige Abklärungspflicht (E. 3.6). Offen liess das Bundesgericht, ob kantonale Rechtsmittelinstanzen die seit 1. Januar 2025 geltende Fassung von Art. 50 AIG anwenden müssen, wenn die Verfügung vor und das Urteil nach dem Inkrafttreten ergingen (E. 3.2). Zudem bilden behauptete Rachedrohungen im Herkunftsland als Wegweisungsvollzugshindernisse einen Teilaspekt des Härtefalls nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 AIG (E. 1.3; kein Eintreten zu Art. 30 Abs. 1 lit. b AIG, E. 1.2). Aufhebung und Rückweisung an das Verwaltungsgericht (E. 4.5, 5; Parteientschädigung Fr. 2'500.--).
+- **Einschlägig für**: Abs. 1 lit. b i.V.m. Abs. 2 lit. a (psychische vs. körperliche Gewalt, widersprüchliche Beweiswürdigung, Dilemmasituation), Art. 90 AIG (Mitwirkungspflicht und Untersuchungsmaxime), intertemporales Recht (Revision 2025) und Wegweisungsvollzugshindernisse im Härtefallverfahren.
+- **Link**: [BGer 2C_322/2026 vom 11. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.12.2026_2C_322/2026)
+
 ---
 
-*Stand der Rechtsprechung: 23. Dezember 2026*
+*Stand der Rechtsprechung: 29. Dezember 2026*

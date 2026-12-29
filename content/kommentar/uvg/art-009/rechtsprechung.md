@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 9 UVG — Berufskrankheiten"
 weight: 99
 date: 2026-10-14
-lastmod: 2026-10-14
+lastmod: 2026-12-29
 description: "Übersicht der Rechtsprechung zu Art. 9 UVG (Berufskrankheiten): Leitentscheide zu Listenstoffen, Generalklausel, Kausalitätsstufen und Ausbruchszeitpunkt."
 tags: ["Rechtsprechung", "UVG", "Berufskrankheiten", "Kausalität", "Suva"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity"
+    model: "inherit"
+    note: "Aufnahme von BGer 8C_329/2026 vom 9. Dezember 2026 (IV. öffentlich-rechtliche Abteilung, Vorinstanz Sozialversicherungsgericht Basel-Stadt UV.2024.37 vom 28. Oktober 2025) unter «II. Weitere Bundesgerichts- und kantonale Entscheide»: Long Covid einer Intensivstationsärztin als Berufskrankheit nach Art. 9 Abs. 1 UVG i.V.m. Anhang 1 Ziff. 2 lit. b UVV; Infektionsnachweis mittels positiver Anti-SARS-CoV-2-Spike-Serologie bei ungeimpfter Person und passender klinischer Anamnese trotz zeitnah negativer PCR-Tests und fehlender Nukleokapsid-Antikörper (E. 3.2 f., E. 5.1–5.3; SIM-Empfehlungen Version 2.0, Ziff. 4.2/S. 7 und Ziff. 2/S. 3/Fn. 2; Abgrenzung zu BGE 150 V 460 E. 4). entscheidsuche.ch ohne Treffer für 8C_329/2026 (404), daher Rückfall-URL auf relevancy.bger.ch; deutscher Originalvolltext vollständig geprüft."
   - date: 2026-10-14
     by: "Glossagens Agent"
     model: "gemini-3.8-flash"
@@ -72,6 +76,15 @@ revisions:
 
 ## II. Weitere Bundesgerichts- und kantonale Entscheide
 
+### Long Covid als Berufskrankheit: Positive Spike-Serologie und passende Anamnese genügen trotz negativer PCR-Tests
+[BGer 8C_329/2026 vom 9. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=09.12.2026_8C_329/2026) (Vorinstanz: Sozialversicherungsgericht Basel-Stadt, UV.2024.37 vom 28. Oktober 2025)
+- **Thema**: Art. 9 Abs. 1 UVG i.V.m. Anhang 1 Ziff. 2 lit. b UVV (Doppelliste), Covid-19 / Long Covid, Intensivstationsärztin, Infektionsnachweis bei negativen PCR-Tests, Anti-SARS-CoV-2-Spike- vs. Nukleokapsid-Antikörper, Empfehlungen der Swiss Insurance Medicine (SIM), natürliche Kausalitätsvermutung.
+- **Sachverhalt**: Eine 1986 geborene, ungeimpfte Internistin betreute am 29. April 2020 auf der Intensivstation (lediglich mit einer mit der Zeit durchnässten chirurgischen Maske ohne Schutzkleidung/FFP2) eng einen schwerkranken, nach ihrem Dienstschluss positiv auf SARS-CoV-2 getesteten Patienten. Anfang Mai 2020 traten Ageusie, Anosmie, Fieber, Husten und Gliederschmerzen auf, gefolgt von einer schweren Long-Covid-Symptomatik (Fatigue, *Post Exercise Malaise*, subakute Myoperikarditis im Kardio-MRT, POTS) und anhaltender Arbeitsunfähigkeit. Die SWICA lehnte Leistungen ab, da zeitnahe PCR-Tests (laut Beschwerde vom 6. und 12. Mai sowie 2. Juni 2020) und eine Antikörperbestimmung vom 3. Dezember 2021 negativ ausgefallen seien. Das Sozialversicherungsgericht Basel-Stadt hiess die Beschwerde gut; das Bundesgericht wies die Beschwerde der SWICA ab.
+- **Kernaussage**: Anders als in BGE 150 V 460 E. 4 bestand auf der Intensivstation unstreitig das spezifische Ansteckungsrisiko nach Anhang 1 Ziff. 2 lit. b UVV (E. 3.3 und 5.1). Zeitnah negative PCR-Tests schliessen die Annahme einer beruflichen SARS-CoV-2-Infektion nicht aus. Bei einer nicht geimpften Person genügt gemäss den SIM-Empfehlungen zur Abklärung von Post-Covid-19-Erkrankungen (Version 2.0, Stand 31. Juli 2023, Ziff. 4.2/S. 7) eine positive Anti-SARS-CoV-2-Spike-Serologie in Kombination mit einer passenden klinischen Anamnese im Beweisgrad der überwiegenden Wahrscheinlichkeit (Ziff. 2/S. 3/Fn. 2). Das Fehlen von Nukleokapsid-Antikörpern entlastet den Versicherer nicht, da diese nur im ersten Jahr nach Krankheitsbeginn sehr zuverlässig und nach zwei Jahren nur noch bei ca. 50 % der Getesteten positiv sind; die Warnung der SIM bei negativer PCR und negativen Nukleokapsid-Antikörpern betrifft nur den Zeitraum der letzten sechs bis zwölf Monate (E. 5.2.2). Mangels schlüssigen Gegenbeweises greift die natürliche Vermutung nach Anhang 1 Ziff. 2 lit. b UVV (E. 5.3, mit Verweis auf SVR 2025 UV Nr. 17 S. 62, 8C_442/2024 E. 5; zur Unverbindlichkeit der Ad-hoc-Kommissions-Empfehlung Nr. 1/2003 vgl. E. 3.2 mit Verweis auf SVR 2025 UV Nr. 10 S. 33, 8C_378/2024 E. 3). Prozessual gilt der Rückweisungsentscheid ohne Entscheidungsspielraum als Endentscheid nach Art. 90 BGG (E. 1.3); letztinstanzlich erstmals eingereichte Belege bleiben nach Art. 99 Abs. 1 BGG unberücksichtigt (E. 5.2.3).
+- **Einschlägig für**: Art. 9 Abs. 1 UVG.
+
+---
+
 ### Keine Vorwirkung der Unfallversicherung bei ausländischen Expositionszeiten ohne UVG-Deckung
 [BGer 8C_71/2022 vom 17. August 2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_008_8C-71-2022_2022-08-17.html)
 - **Thema**: Art. 9 Abs. 2 und Abs. 3 UVG, Knie-Gonarthrose bei Fliesenleger, Expositionszeiten in Kanada, Nachwirkung vs. Vorwirkung der obligatorischen Unfallversicherung.
@@ -133,4 +146,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 14. Oktober 2026*
+*Letzte Aktualisierung: 29. Dezember 2026*

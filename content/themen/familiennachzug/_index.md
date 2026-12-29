@@ -1,7 +1,7 @@
 ---
 title: "Familiennachzug im schweizerischen Ausländerrecht (AIG)"
 date: 2026-10-27
-lastmod: 2026-12-16
+lastmod: 2026-12-29
 description: "Systematische Darstellung des Familiennachzugs nach dem Ausländer- und Integrationsgesetz (AIG): Gesetzliche Ansprüche, Voraussetzungen (Zusammenwohnen, bedarfsgerechte Wohnung, keine Sozialhilfe/EL, Sprachkompetenzen), Nachzugsfristen (Art. 47 AIG), Erlöschensgründe, umgekehrter Familiennachzug und Rechtsschutz."
 tags: ["Ausländerrecht", "Familiennachzug", "AIG", "Aufenthaltsbewilligung", "Niederlassungsbewilligung", "Integrationskriterien", "Kindeswohl", "EMRK", "BV", "BGG"]
 typ: grundlage
@@ -23,6 +23,10 @@ normen:
   - { gesetz: bgg, art: art-083 }
 stichworte: ["Familiennachzug", "AIG", "Rechtsanspruch", "Aufenthaltsbewilligung", "Niederlassungsbewilligung", "Ehegattennachzug", "Kindernachzug", "Zusammenwohnen", "Bedarfsgerechte Wohnung", "Sozialhilfeabhängigkeit", "Ergänzungsleistungen", "Sprachnachweis", "Nachzugsfristen", "Nachträglicher Familiennachzug", "wichtige familiäre Gründe", "Art. 47 AIG", "Rechtsmissbrauch", "Scheinehe", "Art. 51 AIG", "Umgekehrter Familiennachzug", "Inländerdiskriminierung", "Art. 8 EMRK", "Art. 13 BV"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity (Subagent)"
+    model: "inherit"
+    note: "BGer 2C_322/2026 vom 11. Dezember 2026 (Gutheissung und Rückweisung; nachehelicher Härtefall nach Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. a AIG wegen häuslicher Gewalt: widersprüchliche Beweiswürdigung bei psychischer Gewalt als Willkür, Zusammenspiel mit Art. 90 AIG) in #trennung-haertefall, #praxishinweise und #leitentscheide verdichtet eingearbeitet samt Verweis auf /kommentar/aig/art-050/. Amtlicher Volltext über relevancy.bger.ch (HTTP 200) geladen und geprüft, da auf entscheidsuche.ch noch nicht indexiert."
   - date: 2026-12-16
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -207,6 +211,8 @@ In [BGE 136 II 113 E. 3.3.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BG
 
 Im Ausland verbrachte Ehezeiten werden für diese Dreijahresfrist nicht angerechnet.
 
+Zum nachehelichen Härtefall wegen häuslicher Gewalt ([Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. a AIG](/kommentar/aig/art-050/)) stellte das Bundesgericht im Rückweisungsentscheid [BGer 2C_322/2026 vom 11. Dezember 2026](https://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.12.2026_2C_322/2026) (E. 3.3–3.6, E. 4.3–4.5; Dispositiv Ziff. 1) klar, dass neben körperlicher auch psychische und sozioökonomische Druckausübung von gewisser Konstanz und Intensität einen wichtigen persönlichen Grund begründen kann (E. 3.4; die intertemporalrechtliche Frage zur Revision von Art. 50 AIG per 1. Januar 2025 liess es offen, da nicht entscheiderheblich, E. 3.2). Die betroffene Person trifft nach Art. 90 AIG eine weitreichende Mitwirkungspflicht: Sie muss die systematische Misshandlung, deren Andauern und die subjektive Belastung in geeigneter Weise glaubhaft machen; gelingt dies, greift im Rahmen der Untersuchungsmaxime eine eigenständige behördliche Abklärungspflicht (E. 3.6). Während die Vorinstanz erst spät nachgetragene Vorbringen zu physischer Gewalt willkürfrei anzweifeln durfte (E. 4.3), erwies sich ihre Beweiswürdigung zur psychischen Gewalt als widersprüchlich und damit willkürlich: Sie konnte nicht einerseits den Beweiswert erst nach der Trennungsanfrage des Migrationsamts erstellter Berichte (Psychologin, Gewaltopferverein, Hausarzt, Arbeitgeber) anzweifeln und andererseits die Glaubhaftigkeit der Schilderungen mindestens betreffend psychische Gewalt nicht grundsätzlich in Abrede stellen (E. 4.4.1 f.). Ebenso wenig durfte sie Art und Intensität der psychischen Gewalt unter Verweis auf ein angeblich fehlendes Dilemma oder mangelnde Trennungsinitiative des Opfers offenlassen, da ein Opfer häuslicher Gewalt nicht in der Ehe ausharren muss (E. 3.5, E. 4.4.3).
+
 ---
 
 ## Besondere Konstellationen {#besondere-konstellationen}
@@ -277,11 +283,13 @@ Für den Weiterzug an das Bundesgericht via Beschwerde in öffentlich-rechtliche
 - **Sprachzertifikate vorab erwerben**: Um Verzögerungen zu vermeiden, sollte der nachzuziehende Ehegatte bereits im Herkunftsland ein anerkanntes A1-Sprachzertifikat (z. B. Goethe, telc, fide) erwerben oder sich nachweisbar für einen zertifizierten Kurs in der Schweiz anmelden.
 - **Zivilrechtliche Sorgeverhältnisse klären**: Bei Kindern aus früheren Beziehungen muss die schriftliche Zustimmung des anderen Elternteils oder ein rechtskräftiges Urteil über das alleinige Sorge- und Aufenthaltsbestimmungsrecht vorliegen.
 - **Kein *fait accompli* nach rechtskräftiger Abweisung**: Ein eigenmächtiger Familiennachzug (etwa der unbewilligte Verbleib nach Ablauf eines Visums) begründet kein Aufenthaltsrecht. Eine dadurch herbeigeführte schulische Integration der Kinder bleibt im Wiedererwägungsverfahren unter Art. 47 Abs. 4 AIG unbeachtlich ([BGer 2C_454/2026](https://mcp.opencaselaw.ch/entscheid/bger_2C_454_2026) E. 5.5); erforderlich sind vielmehr wesentlich veränderte, belegte Umstände seit dem rechtskräftigen Erstentscheid (E. 4.2).
+- **Häusliche Gewalt frühzeitig dokumentieren (Art. 90 AIG)**: Wer einen nachehelichen Härtefall nach [Art. 50 Abs. 1 lit. b i.V.m. Abs. 2 lit. a AIG](/kommentar/aig/art-050/) geltend macht, unterliegt einer weitreichenden Mitwirkungspflicht und muss Systematik, Dauer und subjektive Belastung – namentlich auch bei psychischer Gewalt – objektiv nachvollziehbar glaubhaft machen ([BGer 2C_322/2026](https://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.12.2026_2C_322/2026) E. 3.6). Vorbringen zu physischer Gewalt sollten bereits bei den ersten Arzt- oder Beratungskontakten angesprochen werden; erst deutlich später nachgetragene Angaben zu äusseren Verletzungsspuren dürfen willkürfrei in Zweifel gezogen werden (E. 4.3).
 
 ### Für Migrationsbehörden {#hinweise-behoerden}
 
 - **Verhältnismässigkeitsprüfung bei Härtefällen**: Bei Gesuchen ausserhalb der Nachzugsfristen (Art. 47 Abs. 4 AIG) darf nicht schematisch abgewiesen werden; das Kindeswohl (Art. 3 KRK) und veränderte Lebensumstände sind zwingend im Einzelfall zu prüfen.
 - **Rechtsmissbrauch beweisen**: Die Beweislast für eine Scheinehe liegt bei den Migrationsbehörden. Das blosse Scheitern der Ehe oder das Bestehen von Altersunterschieden genügt für sich allein nicht; erforderlich sind schlüssige und überprüfbare Sachverhaltsindizien.
+- **Widerspruchsfreie Sachverhaltsfeststellung bei psychischer Gewalt (Art. 50 Abs. 2 lit. a AIG)**: Wird häusliche Gewalt im Rahmen der Mitwirkungspflicht (Art. 90 AIG) glaubhaft gemacht, trifft Behörden und Gerichte im Rahmen der Untersuchungsmaxime eine eigenständige Abklärungspflicht ([BGer 2C_322/2026](https://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.12.2026_2C_322/2026) E. 3.6). Sie dürfen Berichte zur psychischen Gewalt nicht einerseits wegen später Erstellung abwerten und die Schilderungen andererseits als nicht grundsätzlich unglaubhaft bezeichnen, ebenso wenig Feststellungen zu Art und Intensität unter Verweis auf ein fehlendes Dilemma umgehen (E. 4.4.2 f.).
 
 ---
 
@@ -301,6 +309,7 @@ Für den Weiterzug an das Bundesgericht via Beschwerde in öffentlich-rechtliche
 | **BGE 146 I 185** | [BGE 146 I 185 E. 6.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-146-I-185_2020.html#consideration_6.1) | Nachträglicher Nachzug bei Invalidität | Wesentliche Änderung der Umstände (schwere Pflegebedürftigkeit) als wichtiger Grund nach Art. 47 Abs. 4 AIG; keine Prüfung der Ausreisemöglichkeit ins Herkunftsland. |
 | **BGE 149 II 1** | [BGE 149 II 1 E. 4.5](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-149-II-1_2023.html#consideration_4.5) | Ergänzungsleistungen als Hindernis | Der Gesetzgeber hat den Bezug von Ergänzungsleistungen per 1. Januar 2019 spezifisch als Hinderungsgrund für den Familiennachzug normiert. |
 | **BGer 2C_454/2026** | [BGer 2C_454/2026 vom 10.11.2026 E. 4.2, 5.4–5.5](https://mcp.opencaselaw.ch/entscheid/bger_2C_454_2026) | Wiedererwägung und *fait accompli* (Art. 47 Abs. 4 AIG) | Wiedererwägung verlangt wesentlich veränderte Umstände; bereits gewürdigte psychische Vulnerabilität der Kinder genügt nicht; schulische Integration nach eigenmächtiger Einreise bleibt als *fait accompli* unbeachtlich. |
+| **BGer 2C_322/2026** | [BGer 2C_322/2026 vom 11.12.2026 E. 3.4–3.6, 4.3–4.4](https://relevancy.bger.ch/cgi-bin/JumpCGI?id=11.12.2026_2C_322/2026) | Nachehelicher Härtefall bei psychischer Gewalt (Art. 50 Abs. 2 lit. a / Art. 90 AIG) | Rückweisung wegen willkürlicher, widersprüchlicher Beweiswürdigung zur psychischen Gewalt; Mitwirkungspflicht (Art. 90 AIG) und behördliche Abklärungspflicht; keine Umgehung der Intensitätsprüfung durch Verweis auf fehlendes Dilemma oder fehlende Trennungsinitiative. |
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Art. 112 BGG — Eröffnung der Entscheide"
 weight: 112
 date: 2026-09-18
-lastmod: 2026-12-10
+lastmod: 2026-12-29
 description: "Praxiskommentar zu Art. 112 BGG: Formelle Mindestanforderungen an kantonale Entscheide (Parteivorbringen, Begründung, Dispositiv, Rechtsmittelbelehrung und Streitwert), Eröffnung ohne Begründung samt Vollstreckbarkeitshemmung (Revision 2025) sowie Kassation vs. Rückweisung zur Verbesserung."
 tags: ["BGG", "Eröffnung", "Begründungspflicht", "Dispositiv", "Rechtsmittelbelehrung", "Streitwert", "Vollstreckbarkeit", "Rückweisung", "Kassation"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity"
+    model: "inherit"
+    note: "Einarbeitung von BGer 5A_1210/2026 vom 16. Dezember 2026 (Aufhebung von Amtes wegen nach Art. 112 Abs. 3 BGG mangels Begründung und Rechtsmittelbelehrung bei Verfügung über aufschiebende Wirkung; Unanwendbarkeit von Art. 112 Abs. 2 BGG im Beschwerdeverfahren nach Art. 17 SchKG wegen Art. 20a Abs. 2 Ziff. 4 SchKG; Kostenverlegung nach dem Verursacherprinzip gemäss Art. 66 Abs. 3 BGG). Auf entscheidsuche.ch noch nicht indexiert (nur beiläufige Erwähnung in BGer 5A_1237/2026); mcp.opencaselaw.ch lieferte HTTP 404. Volltext von relevancy.bger.ch abgerufen (HTTP 302→301→200) und alle Erwägungen (E. 1, 2.1, 2.2, 3), Zitate sowie Art. 20a Abs. 2 Ziff. 4 SchKG (via Fedlex MCP) gegen das Original geprüft; Verlinkung auf die funktionierende JumpCGI-Rückfall-URL."
   - date: 2026-12-10
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -128,6 +132,14 @@ Das Bundesgericht hob den Beschluss gestützt auf Art. 112 Abs. 3 i.V.m. Abs. 1 
 
 ([BGer 7B_1206/2025 vom 26. November 2026, E. 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-4-3-3)). Will die Vorinstanz nach der Rückweisung die Fortführung der Verwahrung auf Art. 64 Abs. 1 lit. a StGB stützen, muss sie dies nicht nur anhand konkreter Befundtatsachen und Faktoren nachvollziehbar begründen, sondern dem Beschwerdeführer ausserdem gemäss Art. 29 Abs. 2 BV Gelegenheit zur Äusserung zu dieser Grundlage einräumen.
 
+**Völliges Fehlen von Begründung und Rechtsmittelbelehrung bei Verfügung über aufschiebende Wirkung (SchKG):**  
+Im Beschwerdeverfahren nach Art. 17 SchKG (Betreffnis «Rückerstattung Mietzinsanteil», Verfahren SCBES.2026.160) setzte der Präsident der Aufsichtsbehörde für Schuldbetreibung und Konkurs des Kantons Solothurn mit Verfügung vom 16. November 2026 dem Betreibungsamt Grenchen-Bettlach Frist zur Akteneinsendung und Vernehmlassung (Ziff. 1) und wies den Antrag des Beschwerdeführers auf aufschiebende Wirkung ab (Ziff. 2). Die Verfügung enthielt weder eine Begründung noch eine Rechtsmittelbelehrung; einzig die Bezeichnung «Rückerstattung Mietzinsanteil» und der Name des Betreibungsamts liessen sich ihr entnehmen ([BGer 5A_1210/2026 vom 16. Dezember 2026, E. 1 und 2.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026)).  
+Das Bundesgericht hob Ziff. 2 der Verfügung von Amtes wegen nach Art. 112 Abs. 3 BGG auf und wies die Sache zu neuer Entscheidung zurück: Es war weder erkennbar, welche konkrete Verfügung angefochten und welche vorsorglichen Anträge (neben dem Aufschub etwa das Zurückbehalten und die Prüfung der vorläufigen Freigabe) genau gestellt worden waren, noch aus welchen Gründen die Aufsichtsbehörde das Gesuch abgewiesen hatte.
+
+> «Weder kann es prüfen, ob die Aufsichtsbehörde durch die Abweisung des Gesuchs verfassungsmässige Rechte verletzt hat (Art. 98 BGG), noch kann es die vorgelagerte Frage prüfen, ob gegen Ziff. 2 der Verfügung vom 16. November 2026 die Beschwerde in Zivilsachen überhaupt zur Verfügung steht (Art. 93 Abs. 1 lit. a BGG).»
+
+([BGer 5A_1210/2026 vom 16. Dezember 2026, E. 2.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026)).
+
 #### Kasuistiktabelle: Begründungspflicht nach Art. 112 Abs. 1 lit. b BGG
 
 | Konstellation / Rüge | Beurteilung durch das BGer | Entscheid |
@@ -136,6 +148,7 @@ Das Bundesgericht hob den Beschluss gestützt auf Art. 112 Abs. 3 i.V.m. Abs. 1 
 | Fehlende Tatsachenfeststellung über anrechenbares Einkommen bei Unterhaltsbemessung | **Verletzung von lit. b**: Aufhebung; Subsumtion ohne tatsächliches Zahlenfundament unmöglich | [BGer 5A_34/2015 E. 7.3.5](https://mcp.opencaselaw.ch/entscheid/bger_5A_34_2015#e-7-3-5) |
 | Triage bei Siegelung: 17 von 18 Treffern pauschal ohne Begründung als irrelevant erklärt | **Verletzung von lit. b**: Aufhebung; fehlende Begründung für Entfallen des Anwaltsgeheimnisses | [BGer 7B_450/2025 E. 2.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_450_2025#e-2-3) |
 | Fortführung einer Verwahrung lässt offen, ob sie sich auf Art. 64 Abs. 1 lit. a oder lit. b StGB stützt, und nennt keine konkreten Befundtatsachen für lit. a | **Verletzung von lit. b**: Aufhebung nach Abs. 3; Rechtsgrundlage und tragende Faktoren müssen zweifelsfrei feststehen | [BGer 7B_1206/2025 E. 4.3.3](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-4-3-3) |
+| Verfügung über aufschiebende Wirkung im SchKG-Beschwerdeverfahren ohne Begründung und ohne Rechtsmittelbelehrung | **Verletzung von lit. a, b und d**: Aufhebung von Amtes wegen nach Abs. 3; weder Eintretensfrage (Art. 93 Abs. 1 lit. a BGG) noch Rügen (Art. 98 BGG) prüfbar | [BGer 5A_1210/2026 E. 2.1–2.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026) |
 | Ablehnung unentgeltlicher Rechtspflege ohne Prüfung der Bedürftigkeit bei bejahter Erfolgsaussicht | **Verletzung von lit. b**: Aufhebung; Fehlen tragender tatsächlicher Entscheidungselemente | [BGer 8C_204/2018 E. 3.4](https://mcp.opencaselaw.ch/entscheid/bger_8C_204_2018#e-3-4) |
 | Kürzere Erwägungen der Rechtsmittelinstanz bei Bestätigung vollumfänglich geteilter Argumente | **Keine Verletzung**: Zulässig, sofern Begründung der Erstinstanz die Kritik der Partei abdeckt | [BGer 6B_9/2018 E. 1.1](https://mcp.opencaselaw.ch/entscheid/bger_6B_9_2018#e-1-1) |
 
@@ -228,6 +241,9 @@ Das Bundesgericht trat nicht ein:
 
 ([BGer 5A_127/2026 vom 10. Februar 2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_127_2026); ebenso bereits [BGer 5A_882/2021 vom 26. Oktober 2021](https://mcp.opencaselaw.ch/entscheid/bger_5A_882_2021) und [BGer 5A_228/2019 vom 28. März 2019](https://mcp.opencaselaw.ch/entscheid/bger_5A_228_2019)). Die Partei muss zwingend innert 30 Tagen bei der Vorinstanz eine vollständige schriftliche Ausfertigung verlangen.
 
+**Ausnahme im SchKG-Beschwerdeverfahren (Art. 20a Abs. 2 Ziff. 4 SchKG):**  
+Die Befugnis zur Eröffnung ohne Begründung gilt nur, «sofern es das Bundesrecht oder das kantonale Recht vorsieht» (Art. 112 Abs. 2 Satz 1 BGG). Im betreibungsrechtlichen Beschwerdeverfahren nach Art. 17 SchKG ist dies **nicht** der Fall: Art. 20a Abs. 2 Ziff. 4 SchKG schreibt zwingend vor, dass der Beschwerdeentscheid begründet, mit einer Rechtsmittelbelehrung versehen und den Parteien, dem betroffenen Amt und allfälligen weiteren Beteiligten schriftlich eröffnet wird. Die beschwerdeführende Partei muss bei einer unbegründeten Verfügung über die aufschiebende Wirkung daher nicht zunächst eine vollständige Ausfertigung verlangen, bevor sie an das Bundesgericht gelangt ([BGer 5A_1210/2026 vom 16. Dezember 2026, E. 2.2](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026)).
+
 #### 2. Die Gesetzesänderung per 1. Januar 2025: Hemmung der Vollstreckbarkeit
 
 Mit der ZPO-Revision vom 17. März 2023 (in Kraft seit 1. Januar 2025; AS 2023 491, BBl 2020 2697) wurde Art. 112 Abs. 2 BGG um Satz 3 ergänzt:
@@ -262,15 +278,18 @@ Fehlt es hingegen an wesentlichen Sachverhaltselementen oder an der rechtlichen 
 **Der dogmatische Grund:**  
 Würde die Vorinstanz materielle Gründe nachschieben, ohne dass ihr Urteil aufgehoben ist, würde den Parteien das rechtliche Gehör zu den neuen Erwägungen abgeschnitten und der Instanzenzug verkürzt. Das Bundesgericht darf sich nicht an die Stelle der säumigen Vorinstanz setzen. Erfolgt die Aufhebung und Rückweisung mangels hinreichender Begründung im Sinne von Art. 112 Abs. 1 lit. b i.V.m. Abs. 3 BGG, wird die Sache damit nicht präjudiziert, sodass das Bundesgericht auf eine Einladung zu Vernehmlassungen verzichten kann ([BGer 7B_1206/2025 vom 26. November 2026, E. 5](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-5)).
 
+**Prüfung von Amtes wegen und Kostenfolgen:**  
+Das Bundesgericht prüft die verfahrensrechtlichen Folgen von Art. 112 Abs. 3 BGG **von Amtes wegen**, also unabhängig von einem entsprechenden Antrag der Prozessparteien ([BGer 5A_1210/2026 vom 16. Dezember 2026, E. 2.1](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026); vgl. bereits [BGE 141 IV 244 E. 1.2.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_IV_244#e-1-2-1)). Die Gerichtskosten werden bei einer Rückweisung nach Art. 112 Abs. 3 BGG nicht nach dem Verfahrensausgang, sondern nach dem **Verursacherprinzip** verlegt (Art. 66 Abs. 3 BGG); sie wären daher grundsätzlich dem Kanton aufzuerlegen, wobei das Bundesgericht in der Praxis häufig auf die Erhebung von Gerichtskosten verzichtet (Art. 66 Abs. 4 BGG; [BGer 5A_1210/2026 vom 16. Dezember 2026, E. 3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026)).
+
 #### Vergleichstabelle: Kassation vs. Verbesserung nach Art. 112 Abs. 3 BGG
 
 | Dimension | Blosse Rückweisung zur Verbesserung | Aufhebung (Kassation) des Entscheids |
 |---|---|---|
 | **Voraussetzung** | Behebung tangiert Ausgang sicher nicht; rein kanzleimässiges Versehen | Tragende tatsächliche oder rechtliche Erwägungen fehlen oder sind widersprüchlich |
 | **Verfahrensstand BGer** | Sache bleibt beim Bundesgericht hängig | Bundesgerichtliches Verfahren wird durch Urteil formell abgeschlossen |
-| **Kostenfolgen** | Vorbehalt des Endentscheids; Gerichtskosten zulasten des Kantons möglich | Regelmässig keine Gerichtskosten (Art. 66 Abs. 4 BGG); Parteientschädigung zulasten Kanton |
-| **Typische Fälle** | Kanzleiversehen, Schreibfehler im Rubrum, fehlendes Aktenverzeichnis | Widersprüchliche Strafzumessung, fehlendes Tatsachenfundament für Unterhalt, unklare Rechtsgrundlage bei Verwahrung |
-| **Leitentscheide** | [BGer 8C_742/2016 E. 2.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_742_2016#e-2-2); [BGer 6B_1438/2017 E. 2.3.1](https://mcp.opencaselaw.ch/entscheid/bger_6B_1438_2017#e-2-3-1) | [BGE 141 IV 244 E. 1.2.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_IV_244#e-1-2-1); [BGer 2C_354/2023 E. 5.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_354_2023#e-5-2); [BGer 7B_1206/2025 E. 5](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-5) |
+| **Kostenfolgen** | Vorbehalt des Endentscheids; Gerichtskosten zulasten des Kantons möglich | Verursacherprinzip (Art. 66 Abs. 3 BGG), grundsätzlich zulasten des Kantons; regelmässig Verzicht auf Gerichtskosten (Art. 66 Abs. 4 BGG); Parteientschädigung zulasten Kanton bei anwaltlicher Vertretung |
+| **Typische Fälle** | Kanzleiversehen, Schreibfehler im Rubrum, fehlendes Aktenverzeichnis | Widersprüchliche Strafzumessung, fehlendes Tatsachenfundament für Unterhalt, unklare Rechtsgrundlage bei Verwahrung, unbegründete SchKG-Verfügung über aufschiebende Wirkung |
+| **Leitentscheide** | [BGer 8C_742/2016 E. 2.2](https://mcp.opencaselaw.ch/entscheid/bger_8C_742_2016#e-2-2); [BGer 6B_1438/2017 E. 2.3.1](https://mcp.opencaselaw.ch/entscheid/bger_6B_1438_2017#e-2-3-1) | [BGE 141 IV 244 E. 1.2.1](https://mcp.opencaselaw.ch/entscheid/bge_BGE_141_IV_244#e-1-2-1); [BGer 2C_354/2023 E. 5.2](https://mcp.opencaselaw.ch/entscheid/bger_2C_354_2023#e-5-2); [BGer 7B_1206/2025 E. 5](https://mcp.opencaselaw.ch/entscheid/bger_7B_1206_2025#e-5); [BGer 5A_1210/2026 E. 2.1–2.2, 3](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026) |
 
 > **Leitsatz.** Eine Rückweisung zur Verbesserung ohne Aufhebung des Entscheids ist auf reine Kanzleiversehen beschränkt; sobald eine Nachbesserung von Tatsachen oder Rechtsgründen den Verfahrensausgang beeinflussen könnte, muss der Entscheid nach Art. 112 Abs. 3 BGG aufgehoben werden.
 

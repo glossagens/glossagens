@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 34 BV — Politische Rechte"
 weight: 99
 date: 2026-07-17
-lastmod: 2026-12-05
+lastmod: 2026-12-29
 description: "Übersicht der massgebenden Leit- und Praxisentscheide zu Art. 34 BV — Garantie der politischen Rechte, behördliche Informations- und Neutralitätspflicht, Interventionen im Abstimmungskampf, Wahlrechtsgleichheit, Nachzählung und Stimmrechtsbeschwerde."
 tags: ["Rechtsprechung", "BV", "politische Rechte", "Abstimmungsfreiheit", "Stimmabgabe", "behördliche Intervention", "Stimmrechtsbeschwerde", "Doppelproporz", "Kasuistik"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity Subagent"
+    model: "inherit"
+    note: "BGer 1C_341/2026 vom 15. Dezember 2026 unter II. aufgenommen (E. 3.1–3.5.4, E. 4; Sportanlage Im Moos, Affoltern am Albis). Volltext via relevancy.bger.ch geprüft (bei entscheidsuche.ch noch nicht indexiert, HTTP 404; Rückfall-URL ohne Erwägungsanker); Vorinstanz ZH VG VB.2025.00758 via entscheidsuche.ch verifiziert."
   - date: 2026-12-05
     by: "Claude Code (Commentary Editor)"
     model: "claude-opus-5-5"
@@ -104,6 +108,17 @@ Zurück zum Kommentar: [Art. 34 BV — Politische Rechte](./)
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Gerichte)
 
+### [BGer 1C_341/2026 vom 15. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_1C_341/2026) — Offenlegung erkennbarer Bewilligungsvorbehalte bei kommunalem Objektkredit (Sportanlage Im Moos, Affoltern am Albis)
+- **Thema**: Behördliche Informationspflicht im Beleuchtenden Bericht / Objektkredit / Grundwasserschutzzone S2 / Abgrenzung zur nachträglichen Projektänderung / Kausalität
+- **Sachverhalt**: An der Urnenabstimmung vom 28. September 2025 genehmigten die Stimmberechtigten der Stadt Affoltern am Albis mit 2'159 Ja- zu 1'551 Nein-Stimmen (rund 58,2 % zu 41,8 %; Differenz: 608 Stimmen bzw. 16,4 %) einen Objektkredit über Fr. 18'620'000.– sowie eine Entnahme aus dem kommunalen Mehrwertausgleichfonds von Fr. 600'000.– für ein neues Infrastrukturgebäude und die Sanierung, Erneuerung und Erweiterung der Sportanlage Im Moos. Der Beleuchtende Bericht stellte das (Vor-)Projekt detailliert und mit farbigen Plänen vor, ohne auf mögliche Abweichungen oder Bewilligungshindernisse hinzuweisen. Das bestehende Naturrasenspielfeld 2 (vorgesehen als zweiter Kunstrasenplatz mit ca. 2'000 statt 800 Nutzungsstunden pro Jahr) lag indessen vollständig, die geplante Pumptrackanlage teilweise und der Bike-Technik-Bereich ebenfalls in der Grundwasserschutzzone S2. Auf Stimmrechtsrekurs hin stellte der Bezirksrat Affoltern nach Abklärung beim Amt für Abfall, Wasser, Energie und Luft des Kantons Zürich (AWEL) fest, dass weder Pumptrack noch zweiter Kunstrasenplatz so bewilligungsfähig waren (die Gemeinde hatte sich bezüglich des Kunstrasens auf die Auskunft eines privaten Planungsbüros verlassen), und hob die Abstimmung am 11. November 2025 auf. Das Verwaltungsgericht des Kantons Zürich hiess die Beschwerde der Stadt gut ([ZH VG VB.2025.00758 vom 7. Mai 2026](https://www.entscheidsuche.ch/docs/ZH_Verwaltungsgericht/ZH_VG_001_-VB-2025-00758_2026-05-07.html)), weil bloss ein Objektkredit und noch kein definitives Bauprojekt genehmigt worden sei und zudem ein relativ grosser Stimmenunterschied vorliege.
+- **Kernaussage**:
+  > «Die Illustration und Begründung eines Objektkredits mit Aspekten, von denen die Behörden wissen oder wissen müssten, dass sie so nicht umgesetzt werden können, bedeutet eine unzulässige Beeinflussung der Stimmberechtigten.» ([BGer 1C_341/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_1C_341/2026) E. 3.5.4).
+  Wenn Behörden im Beleuchtenden Bericht ein ausgearbeitetes (Vor-)Projekt detailliert und mit farbigen Plänen wie definitiv präsentieren, muss vor der Kreditabstimmung abgeklärt sein, ob die dargestellten Elemente realisierbar sind; absehbare Bewilligungshindernisse dürfen nicht verschwiegen werden. Der Massstab der Kreditidentität bei nachträglichen Projektänderungen (mit Hinweis auf Urteil 1C_419/2018 vom 21. Mai 2019 E. 4, ZBl 122/2021 S. 343) lässt sich auf die Frage der vorab geschuldeten Abstimmungsinformation nicht ohne Weiteres übertragen (E. 3.5.3). Pumptrack, Bike-Technik-Bereich und zweiter Kunstrasenplatz richteten sich an breitere Nutzergruppen und waren für die Vorlage wesentlich; zudem blieb unklar, ob sie sich anderswo auf dem Areal realisieren liessen. Auch angesichts des relativ klaren Stimmenunterschieds (608 Stimmen) lag es im Bereich des Möglichen, dass die Abstimmung ohne den schweren Mangel anders ausgefallen wäre (E. 3.5.4; Massstab E. 3.2; Übereinstimmung von § 27b VRG/ZH mit Bundesrecht). Auf unsubstanziierte Rügen (u.a. Submissionsrecht) und unzulässige Noven (u.a. Parkplatzsituation, Art. 99 BGG) trat das Gericht nicht ein (E. 3.5.1 f.).
+- **Ausgang**: Gutheissung der Beschwerde, soweit darauf einzutreten ist; Aufhebung des Urteils des Verwaltungsgerichts des Kantons Zürich vom 7. Mai 2026 (`VB.2025.00758`) (I. öffentlich-rechtliche Abteilung; Besetzung: Müller [Präsident], Knebühler, Scherrer Reber; Gerichtsschreiber Bisaz; keine Gerichtskosten nach Art. 66 Abs. 4 BGG, keine Parteientschädigung an den nicht anwaltlich vertretenen Beschwerdeführer nach Art. 68 Abs. 1 und 2 BGG). Damit bleibt der die Abstimmung aufhebende Beschluss des Bezirksrats Affoltern vom 11. November 2025 bestehen.
+- **Einschlägig für**: Art. 34 Abs. 2 BV, kommunaler Beleuchtender Bericht, Objektkredit, Bewilligungsvorbehalte (Grundwasserschutzzone S2), Kausalität, § 64 GPR/ZH, § 27b VRG/ZH.
+
+---
+
 ### [BGer 1C_337/2026 vom 9. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-337-2026_2026-11-09.html) — Interview einer Regierungsrätin und KKJPD-Präsidentin im eidgenössischen Abstimmungskampf
 - **Thema**: Abgrenzung behördliche Intervention / private Meinungsäusserung eines Behördenmitglieds / Fachdirektorenkonferenz
 - **Sachverhalt**: Vor der eidgenössischen Volksabstimmung vom 14. Juni 2026 über die Volksinitiative «Keine 10-Millionen-Schweiz! (Nachhaltigkeitsinitiative)» erschien im Blick ein Interview mit einer Nidwaldner Regierungsrätin, die zugleich die KKJPD präsidiert. Ein Stimmberechtigter rügte eine unzulässige Intervention des Kantons bzw. der KKJPD; der Regierungsrat des Kantons Zürich trat auf seine Abstimmungsbeschwerde mangels Zuständigkeit nicht ein.
@@ -178,4 +193,4 @@ Zurück zum Kommentar: [Art. 34 BV — Politische Rechte](./)
 
 ---
 
-*Letzte Aktualisierung: 15. November 2026*
+*Letzte Aktualisierung: 29. Dezember 2026*

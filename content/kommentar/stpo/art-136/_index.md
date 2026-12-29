@@ -2,10 +2,14 @@
 title: "Art. 136 StPO — Voraussetzungen"
 weight: 136
 date: "2026-06-20"
-lastmod: 2026-10-15
-description: "Kommentar zu Art. 136 StPO: unentgeltliche Rechtspflege für die Privatklägerschaft und — seit der Revision 2024 — für das Opfer zur Durchsetzung der Strafklage; Mittellosigkeit, Nichtaussichtslosigkeit, Umfang und Neuantrag im Rechtsmittelverfahren."
+lastmod: 2026-12-29
+description: "Kommentar zu Art. 136 StPO: unentgeltliche Rechtspflege für die Privatklägerschaft und — seit der Revision 2024 — für das Opfer zur Durchsetzung der Strafklage; Mittellosigkeit, Nichtaussichtslosigkeit, Umfang, Neuantrag im Rechtsmittelverfahren und Entschädigung der unentgeltlichen Rechtsbeiständin."
 tags: ["StPO", "unentgeltliche Rechtspflege", "Privatklägerschaft", "Opfer", "Strafklage", "Aussichtslosigkeit", "Rechtsbeistand"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity"
+    model: "inherit"
+    note: "Einarbeitung des Urteils BGer 6B_386/2025 vom 2. Dezember 2026 (Gutheissung und Rückweisung an das Obergericht des Kantons Aargau): Berücksichtigung von Art. 136 Abs. 1 lit. b StPO (Strafklage des Opfers) in Abschnitt C sowie neuer Abschnitt H zur Entschädigung der unentgeltlichen Rechtsbeiständin (willkürliche Kürzung von 17,3 auf 8 Stunden; Klientenkontakt, Drittkontakte, Berufungsantwort, Verhandlungsvorbereitung und -teilnahme; Rückweisung statt reformatorischer Entscheid). Bei entscheidsuche.ch noch nicht indexiert (total: 0); vollständiger amtlicher Originaltext über relevancy.bger.ch (iso-8859-1) abgerufen, sämtliche Erwägungen, Zahlen und Zitate verbatim geprüft; Verlinkung auf http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_6B_386/2025 (HTTP 200 nach Weiterleitung). Bestehender Kommentartext und frühere Belege nicht erneut auditiert."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -60,6 +64,8 @@ Diese Voraussetzungen gelten sinngemäss auch für die Strafklage (a.a.O., S. 39
 
 Zum **Opferbegriff** ist die Schwelle niedrig: Um im Strafverfahren als geschädigte Person nach Art. 115 Abs. 1 StPO bzw. als Opfer nach Art. 116 Abs. 1 StPO anerkannt zu werden, genügt es, «wenn eine Schädigung im Sinne dieser Bestimmungen glaubhaft gemacht wird» ([BGE 143 IV 154](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_IV_154), Regeste, E. 2.3.3).
 
+Die eigenständige Bedeutung von lit. b wirkt sich auch auf die **Entschädigung der unentgeltlichen Rechtsbeiständin** aus: In [BGer 6B_386/2025 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_6B_386/2025) E. 3.1 f. hielt das Bundesgericht fest, dass eine kantonale Vorinstanz (Obergericht des Kantons Aargau), die unter Verweis auf Art. 136 Abs. 1 StPO ausführt, die unentgeltliche Rechtspflege werde «in erster Linie zur Durchsetzung der Zivilansprüche und nicht zur Vertretung der Anklage gewährt», sich damit ausschliesslich auf lit. a bezieht und lit. b ausser Acht lässt, wonach dem Opfer die unentgeltliche Rechtspflege auch zur Durchsetzung der Strafklage gewährt wird (vgl. näher Abschnitt H).
+
 ### D. Umfang (Abs. 2)
 
 Die unentgeltliche Rechtspflege umfasst die Befreiung von Vorschuss- und Sicherheitsleistungen (lit. a), die Befreiung von den Verfahrenskosten (lit. b) und die Bestellung eines Rechtsbeistands, soweit dies zur Wahrung der Rechte notwendig ist (lit. c).
@@ -89,6 +95,24 @@ Von der Privatklägerschaft kann der Staat die Entschädigung der **amtlichen Ve
 ### G. Abgrenzung zur Verteidigung der beschuldigten Person
 
 Art. 136 StPO ist nicht die Grundlage für die Verteidigung der beschuldigten Person. Deren Anspruch richtet sich nach Art. 130 StPO (notwendige Verteidigung) und Art. 132 StPO (amtliche Verteidigung). Die dazu ergangene Rechtsprechung — etwa [BGE 143 I 164](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_I_164) und [BGE 131 I 350](https://mcp.opencaselaw.ch/entscheid/bge_BGE_131_I_350), wonach sich ein Anspruch auf notwendige Verteidigung weder aus Art. 29 Abs. 3 BV noch aus Art. 6 Ziff. 3 lit. c EMRK ergibt, die Fairnessgarantie aber gebieten kann, von Amtes wegen für eine Verteidigung zu sorgen — betrifft einen anderen Regelungskreis und lässt sich nicht unbesehen auf Art. 136 StPO übertragen.
+
+### H. Entschädigung der unentgeltlichen Rechtsbeiständin (Art. 138 Abs. 1 i.V.m. Art. 135 StPO)
+
+Die Entschädigung der unentgeltlichen Vertretung der Privatklägerschaft richtet sich gemäss Art. 138 Abs. 1 StPO sinngemäss nach Art. 135 StPO und damit nach dem Anwaltstarif des Bundes oder desjenigen Kantons, in dem das Strafverfahren geführt wurde ([BGer 6B_386/2025 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_6B_386/2025) E. 2.2). Verfassungsrechtlich begründet Art. 29 Abs. 3 BV einen Anspruch auf Entschädigung und Auslagenersatz allerdings nur, «soweit es zur Wahrung der Rechte notwendig ist»; entschädigungspflichtig sind die Bemühungen, die in kausalem Zusammenhang mit der Wahrung der Rechte im Strafverfahren stehen, notwendig und verhältnismässig sind. Dabei muss der unentgeltlichen Rechtsvertretung jedoch ein Handlungsspielraum verbleiben, damit sie das Mandat wirksam ausüben kann (a.a.O., E. 2.1, mit Hinweis auf BGE 141 I 124 E. 3.1).
+
+Das Bundesgericht überprüft die Anwendung kantonaler Anwaltstarife nur auf Willkür und Vereinbarkeit mit anderen verfassungsmässigen Rechten (Art. 95 und Art. 106 Abs. 2 BGG) und übt bei Honorarkürzungen grosse Zurückhaltung (a.a.O., E. 2.3 f.). Eine willkürliche Unterschreitung dieser Grenze nahm es in [BGer 6B_386/2025 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_6B_386/2025) an: Das Obergericht des Kantons Aargau hatte im Berufungsverfahren (Verurteilung des Beschuldigten wegen mehrfacher Vergewaltigung und weiterer Delikte zu fünf Jahren unbedingter Freiheitsstrafe und Fr. 20'000.-- Genugtuung) den geltend gemachten Aufwand der unentgeltlichen Rechtsbeiständin der Privatklägerin von **17,3 Stunden** (beantragt: Fr. 4'248.60 inkl. Auslagen und MwSt) auf **8 Stunden** gekürzt (gerundet Fr. 2'160.-- inkl. Auslagen von Fr. 53.20, MwSt, Dolmetscherkosten von Fr. 178.50 und Fahrspesen von Fr. 17.20; Regelstundenansatz § 9 Abs. 3bis AnwT/AG: Fr. 220.--), während der amtliche Verteidiger Fr. 6'000.-- erhielt (a.a.O., Sachverhalt A f., E. 2.2, E. 3.1).
+
+| Aufwandsposition | Vorinstanzlicher Ansatz (OGer AG) | Würdigung des Bundesgerichts |
+|---|---|---|
+| **Klientenkontakt** | Kürzung von **2,5 auf 1 Stunde** (über rund neun Monate) | «schlicht unverständlich» und «nicht vertretbar», insbesondere angesichts der traumatisierten Mandantin und der Aussagevorbereitung (E. 3.4) |
+| **Kontakte mit Dritten / Institutionen** (Psychologin, Kantonsspital, Sozialhilfe) | **Gar nicht entschädigt** (vollständige Streichung) | Notwendigkeit plausibel mit Traumatisierung der Klientin und Vorbereitung auf die Aussage begründet (E. 3.4) |
+| **Berufungsantwort** (inkl. Lektüre der 40-seitigen Berufungsbegründung) | Kürzung auf **15 Minuten** | «[g]eradezu willkürlich» (E. 3.5) |
+| **Vorbereitung der Berufungsverhandlung** (inkl. Parteivortrag) | Lediglich **45 Minuten** anerkannt | «keineswegs ausreichend»; sorgfältige Vorbereitung von Verhandlung und Plädoyer gehört «offensichtlich zur Kernaufgabe einer Rechtsbeiständin» (E. 3.5, mit Hinweis auf BGer 6B_981/2025 vom 29. September 2026 E. 1.4.5) |
+| **Teilnahme an der Berufungsverhandlung** | Kürzung auf **5,25 Stunden** (Verhandlungsdauer laut Protokoll: 4,25 Stunden; Wegzeit hin und zurück: 1 Stunde) | Willkürlich, da weder das frühere Erscheinen zur Vermeidung eines Zusammentreffens mit dem Beschuldigten noch der SBB-Fahrplan berücksichtigt wurden (E. 3.6) |
+
+Die kantonale Behörde ist zwar **nicht verpflichtet**, jede einzelne geltend gemachte Aufwandposition gesondert als gerechtfertigt oder ungerechtfertigt zu bewerten (E. 3.3, mit Hinweis auf BGer 6B_619/2024 vom 16. April 2026 E. 4.3 f.). In der Gesamtschau lagen den Kürzungen aber unzutreffende Überlegungen zugrunde und fielen sie quantitativ zu rigoros aus: Die Entschädigung von Fr. 2'160.-- stand «ausserhalb jedes vernünftigen Verhältnisses zu dem von der Beschwerdeführerin geleisteten notwendigen Aufwand», und Bemühungen, die «zweifelsfrei zu den Obliegenheiten einer unentgeltlichen Rechtsbeiständin gehören», blieben unhonoriert (E. 3.7).
+
+**Rechtsmittelweg und Rückweisung:** Die Anfechtung der Entschädigung für das Berufungsverfahren durch die unentgeltliche Rechtsbeiständin richtet sich neu nach dem BGG (Beschwerde in Strafsachen; Art. 138 Abs. 1 i.V.m. Art. 135 Abs. 3 StPO; a.a.O., E. 1). Trotz übereinstimmender Anträge der Beschwerdeführerin und des Obergerichts auf einen reformatorischen Entscheid wies das Bundesgericht die Sache zur Neubeurteilung zurück, weil es sein Ermessen nicht an die Stelle des weiten kantonalen Ermessensspielraums setzen kann (a.a.O., E. 4, Dispositiv Ziff. 1). Für das bundesgerichtliche Verfahren sprach es der Beschwerdeführerin eine Parteientschädigung von Fr. 3'000.-- zu Lasten des Kantons Aargau zu (E. 5, Dispositiv Ziff. 3).
 
 ## Rechtsprechung
 

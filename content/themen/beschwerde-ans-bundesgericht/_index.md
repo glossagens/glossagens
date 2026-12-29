@@ -1,7 +1,7 @@
 ---
 title: "Beschwerde ans Bundesgericht: Einheitsbeschwerden, Verfassungsbeschwerde und Eintretensvoraussetzungen"
 date: 2026-12-23
-lastmod: 2026-12-28
+lastmod: 2026-12-29
 description: "Weg ans Bundesgericht: Wahl des Rechtsmittels, Anfechtungsobjekt, Vorinstanz, Legitimation, Streitwert, Frist, Begründung, Sachverhalt, Urteil und die BGG-Teilrevision vom 2. Oktober 2026."
 tags: ["Bundesgericht", "Beschwerde", "Verfassungsbeschwerde", "Prozessrecht", "BGG"]
 typ: verfahren
@@ -22,9 +22,14 @@ normen:
   - { gesetz: bgg, art: art-100 }
   - { gesetz: bgg, art: art-106 }
   - { gesetz: bgg, art: art-107 }
+  - { gesetz: bgg, art: art-112 }
   - { gesetz: bgg, art: art-113 }
 stichworte: ["Einheitsbeschwerde", "subsidiäre Verfassungsbeschwerde", "Eintreten", "Rügeprinzip", "Zwischenentscheid", "Beschwerdefrist"]
 revisions:
+  - date: 2026-12-29
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 9C_449/2026 vom 15. Dezember 2026 (Nichteintreten mangels nicht wieder gutzumachenden Nachteils nach Art. 93 Abs. 1 lit. a BGG bei vorsorglich aufrechterhaltener Rückerstattungspflicht in der Spezialitätenliste [ELZONRIS] an solvente Krankenversicherer bzw. Gemeinsame Einrichtung KVG; Abgrenzung zu Preissenkungsfällen 9C_986/2012 ff.) und BGer 5A_1210/2026 vom 16. Dezember 2026 (Aufhebung von Amtes wegen nach Art. 112 Abs. 3 BGG mangels Begründung und Rechtsmittelbelehrung bei Verfügung über aufschiebende Wirkung; keine Anwendung von Art. 112 Abs. 2 BGG im Beschwerdeverfahren nach Art. 17 SchKG wegen Art. 20a Abs. 2 Ziff. 4 SchKG) in den Abschnitten #anfechtungsobjekt, #entscheid, #praxishinweise und #leitentscheide sowie Verweise auf /kommentar/bgg/art-093/ und /kommentar/bgg/art-112/. Prüfweg: amtliche Volltexte direkt von relevancy.bger.ch (iso-8859-1) geladen; Besetzung, Sachverhalt, Dispositiv und Erwägungsnummern abgeglichen; Link-Header per curl -sIL geprüft (beide 302→301→200). Kein hugo-Build ausgeführt."
   - date: 2026-12-28
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -83,6 +88,8 @@ Anfechtbar sind Endentscheide (Art. 90 BGG) und Teilentscheide (Art. 91 BGG). Se
 
 Der nicht wieder gutzumachende Nachteil «muss rechtlicher Natur sein»; es «reichen rein tatsächliche Nachteile wie die Verfahrensverlängerung oder -verteuerung nicht aus» ([BGE 141 III 395](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-395_2015.html#consideration_2.5) E. 2.5). Die beschwerdeführende Partei hat die Voraussetzung darzutun, wenn sie nicht geradezu in die Augen springt (ebenda).
 
+Eine rein wirtschaftliche Erschwernis erfüllt Art. 93 Abs. 1 lit. a BGG in der Regel nicht ([Art. 93 BGG](/kommentar/bgg/art-093/)). So trat das Bundesgericht auf eine Beschwerde gegen eine vorsorglich aufrechterhaltene Rückerstattungspflicht bei der befristeten Aufnahme des Arzneimittels ELZONRIS in die Spezialitätenliste (SL) nicht ein: Anders als bei eigentlichen Preissenkungen, die sich auch zugunsten der einzelnen Versicherten als Käufer auswirken und eine spätere Nachforderung faktisch verunmöglichen (abgegrenzt wurden die Urteile 9C_986/2012, 9C_987/2012 und 9C_988/2012 vom 20. Dezember 2012 E. 3.2.2), gehen die Rückerstattungen hier ausschliesslich an den jeweiligen Krankenversicherer bzw. die Gemeinsame Einrichtung KVG; die Beträge lassen sich nachträglich beziffern, und ihre Einbringlichkeit erscheint angesichts dieser ohne Weiteres als solvent einzustufenden Adressaten nicht gefährdet ([BGer 9C_449/2026 vom 15. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_9C_449/2026) E. 2.2.1, 4.1 f., Dispositiv Ziff. 1).
+
 Auch Rückweisungsentscheide sind grundsätzlich Zwischenentscheide, selbst wenn sie eine Grundsatzfrage beantworten ([BGE 133 V 477](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-133-V-477_2007.html#consideration_4.2) E. 4.2). Anders verhält es sich, wenn der unteren Instanz kein Entscheidungsspielraum bleibt und die Rückweisung nur noch der rechnerischen Umsetzung dient: Dann liegt in Wirklichkeit ein Endentscheid vor ([BGE 134 II 124](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-II-124_2008.html#consideration_1.3) E. 1.3).
 
 ## Streitwert und Ausnahmen {#ausnahmen}
@@ -136,6 +143,8 @@ Neue Tatsachen und Beweismittel sind nur zulässig, soweit erst der angefochtene
 
 Das Gericht darf nicht über die Begehren hinausgehen. Heisst es die Beschwerde gut, entscheidet es selbst oder weist die Sache zu neuer Beurteilung zurück ([Art. 107 BGG](/kommentar/bgg/art-107/)). Für offensichtlich unzulässige oder ungenügend begründete Eingaben besteht ein vereinfachtes Verfahren ([Art. 108 BGG](/kommentar/bgg/art-108/)). Gegen das Urteil selbst steht die Revision aus den gesetzlichen Gründen offen (Art. 121 ff. BGG).
 
+Genügt ein kantonaler Entscheid den inhaltlichen Mindestanforderungen von [Art. 112 Abs. 1 BGG](/kommentar/bgg/art-112/) nicht — fehlen etwa Parteivorbringen, massgebende tatsächliche und rechtliche Gründe oder die Rechtsmittelbelehrung —, kann ihn das Bundesgericht von Amtes wegen zur Verbesserung zurückweisen oder aufheben (Art. 112 Abs. 3 BGG), ohne sich an die Stelle der Vorinstanz zu setzen. So hob es die unbegründete und ohne Rechtsmittelbelehrung eröffnete Abweisung eines Gesuchs um aufschiebende Wirkung durch eine kantonale SchKG-Aufsichtsbehörde auf und wies die Sache zu neuer Entscheidung zurück, weil mangels Begründung weder die Eintretensfrage ([Art. 93 Abs. 1 lit. a BGG](/kommentar/bgg/art-093/)) noch allfällige Verfassungsrügen (Art. 98 BGG) geprüft werden konnten; die Obliegenheit nach Art. 112 Abs. 2 BGG, vorab eine vollständige Ausfertigung zu verlangen, greift im Beschwerdeverfahren nach Art. 17 SchKG wegen Art. 20a Abs. 2 Ziff. 4 SchKG nicht ([BGer 5A_1210/2026 vom 16. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026) E. 2.1 f., Dispositiv Ziff. 1).
+
 ## Stand der Gesetzgebung {#stand-der-gesetzgebung}
 
 *Stichtag 23. Dezember 2026.* Die Bundesversammlung hat am 2. Oktober 2026 eine Teilrevision des BGG verabschiedet (Geschäft [25.088](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250088); Referendumsvorlage [BBl 2026 2721](https://www.fedlex.admin.ch/eli/fga/2026/2721/de)). Die Referendumsfrist läuft bis zum 21. Januar 2027; das Inkrafttreten bestimmt der Bundesrat. Die Darstellung oben gibt das **geltende** Recht wieder. Für das Thema bedeutsam sind namentlich:
@@ -156,6 +165,8 @@ Nach dem Übergangsrecht (Art. 132c Abs. 1) gilt für Beschwerden gegen Entschei
 - Sachverhaltsrügen mit Aktenstellen belegen und die Entscheiderheblichkeit aufzeigen.
 - Grundrechtsrügen einzeln benennen und begründen; die aufschiebende Wirkung gesondert beantragen.
 - Als Privatklägerschaft in Strafsachen die eigenen Zivilansprüche einleitend substanziieren und soweit möglich beziffern; bei ausschliesslicher Staatshaftung sind nur von der Sachfrage trennbare formelle Rügen zulässig ([Art. 81 BGG](/kommentar/bgg/art-081/)).
+- Bei bloss finanziellen Zwischenbelastungen gegenüber solventen Krankenversicherern oder vergleichbaren Stellen eine allfällige faktische Uneinbringlichkeit konkret substanziieren ([Art. 93 BGG](/kommentar/bgg/art-093/)).
+- Ergeht ein Entscheid ohne Begründung oder Rechtsmittelbelehrung, prüfen, ob vorab eine vollständige Ausfertigung zu verlangen ist (Art. 112 Abs. 2 BGG) oder — wie im Beschwerdeverfahren nach Art. 17 SchKG — direkt mit Rüge von [Art. 112 BGG](/kommentar/bgg/art-112/) Beschwerde erhoben werden kann.
 
 ## Leitentscheide {#leitentscheide}
 
@@ -170,3 +181,5 @@ Nach dem Übergangsrecht (Art. 132c Abs. 1) gilt für Beschwerden gegen Entschei
 | [BGE 141 III 395](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-395_2015.html) | Zwischenentscheid | Nachteil rechtlicher Natur |
 | [BGer 7B_836/2025 vom 25. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=25.11.2026_7B_836/2025) (E. 1.2–1.4, 2.5–2.8; Fünferbesetzung) | Legitimation / *Star-Praxis* | Strenge Substanziierung von Zivilansprüchen bei Einstellung; zulässige formelle Rüge fehlender handschriftlicher Unterschrift auf Parteiexemplar |
 | [BGer 7B_471/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_7B_471/2026) (E. 2.1–2.3, 3.1–3.4) | Legitimation / *Star-Praxis* | Keine Zivilansprüche bei ausschliesslicher Staatshaftung im Spitalhaftungsfall; Untrennbarkeit formeller Rügen von der Sachfrage |
+| [BGer 9C_449/2026 vom 15. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=15.12.2026_9C_449/2026) (E. 2.2.1, 4.1 f.) | Zwischenentscheid / Art. 93 BGG | Kein nicht wieder gutzumachender Nachteil bei vorsorglich aufrechterhaltener Rückerstattungspflicht in der Spezialitätenliste (ELZONRIS) an solvente Krankenversicherer bzw. Gemeinsame Einrichtung KVG; Abgrenzung zu Preissenkungsfällen |
+| [BGer 5A_1210/2026 vom 16. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=16.12.2026_5A_1210/2026) (E. 2.1 f.) | Begründung / Art. 112 BGG | Aufhebung von Amtes wegen mangels Begründung und Rechtsmittelbelehrung bei aufschiebender Wirkung; Art. 112 Abs. 2 BGG greift im Verfahren nach Art. 17 SchKG wegen Art. 20a Abs. 2 Ziff. 4 SchKG nicht |
