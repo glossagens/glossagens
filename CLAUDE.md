@@ -301,39 +301,54 @@ git diff --stat data/wortlaut/                                   # was hat sich 
   Artikels, gehört ein `revisions`-Eintrag in dessen `_index.md`.
 - `audit.py` Stufe 1 erkennt den Shortcode und meldet `aus_quelle` statt eines Textvergleichs.
 
-### Verlinkung von Entscheiden: entscheidsuche.ch zuerst, opencaselaw nur als Rückfall
+### Verlinkung von Entscheiden: bger.ch für Bundesgericht, entscheidsuche.ch für übrige Gerichte
 
-Jeder im Text zitierte Entscheid wird **auf entscheidsuche.ch verlinkt**, soweit dort ein Dokument
-vorliegt. `mcp.opencaselaw.ch/entscheid/...` ist nur noch **Rückfallebene** — zulässig, wenn
-entscheidsuche den Entscheid nicht führt (kommt bei älteren kantonalen Entscheiden und bei
-EGMR-Urteilen vor).
+Für die Verlinkung im Text gilt folgende Prioritätenfolge:
 
-Grund: entscheidsuche.ch ist die etablierte, offen zugängliche Publikationsplattform der Schweizer
-Gerichte; ihre Dokument-URLs sind stabil und für Leserinnen und Leser ohne Umweg über einen
-MCP-Server erreichbar. opencaselaw bleibt als Rechercheinstrument massgebend — nur das *Linkziel*
-wechselt.
+1. **Entscheide des Bundesgerichts (BGE und BGer ab 2000) → `relevancy.bger.ch` (direkte Dokument-URL):**
+   Bundesgerichtsentscheide werden primär direkt auf der amtlichen Publikationsplattform des
+   Bundesgerichts (`relevancy.bger.ch`) verlinkt — über die direkte `php/clir`- bzw. `php/aza`-URL
+   (nicht `search.bger.ch` oder `www.bger.ch`, da dort eine Incapsula-WAF automatische Link-,
+   Anker- und Zitatprüfungen blockiert):
 
-**Die URL wird nie von Hand konstruiert.** Sie enthält eine nicht ableitbare Sammlungsnummer
-(`CH_BGE_005_…`) und wird deshalb **verbatim** aus dem Feld `document_url` einer Antwort von
-`mcp__entscheidsuche__search_by_case_number` bzw. `mcp__entscheidsuche__search` übernommen:
+   ```
+   BGE  → http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-III-519%3Ade&lang=de&type=show_document
+   BGer → http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-02-2021-4A_466-2020&lang=de&type=show_document
+   ```
 
-```
-BGE  → https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-519_2018.html
-BGer → https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-466-2020_2021-02-10.html
-```
+   Die URL wird aus den geprüften Urteilsdaten gebildet (BGE: Band-Teil-Seite + Sprache `de`/`fr`/`it`;
+   BGer: Urteilsdatum `TT-MM-JJJJ` + Geschäftsnummer mit Bindestrich statt Schrägstrich) und **vor
+   Verwendung per HTTP-Abruf (Status 200) verifiziert** — `relevancy.bger.ch` liefert bei
+   ungültigen Nummern ein echtes HTTP 404.
+
+2. **Alle übrigen Gerichte (BVGer, BStGer, BPatGer, kantonale Gerichte) sowie Rückfall für BGE/BGer → `entscheidsuche.ch`:**
+   Die URL wird **nie von Hand konstruiert** (sie enthält eine nicht ableitbare Sammlungsnummer),
+   sondern **verbatim** aus dem Feld `document_url` einer Antwort von
+   `mcp__entscheidsuche__search_by_case_number` bzw. `mcp__entscheidsuche__search` übernommen:
+
+   ```
+   Beispiel → https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_BVGE-2020-VI-1_2020-01-15.pdf
+   ```
+
+3. **Letzter Rückfall → `mcp.opencaselaw.ch`:**
+   Führen weder `relevancy.bger.ch` noch `entscheidsuche.ch` den Entscheid (kommt bei älteren
+   kantonalen Entscheiden und bei EGMR-Urteilen vor), gilt der Rückfall auf
+   `https://mcp.opencaselaw.ch/entscheid/{decision_id}`.
+
+Am Rechercheweg ändert das nichts: `entscheidsuche`, `opencaselaw` und `bger-update` bleiben für
+Suche und Volltextprüfung massgebend — nur das *Linkziel* folgt dieser Priorität.
 
 Regeln:
-- **Pinpoint als Anker**: HTML-Dokumente tragen `id="consideration_{E-Nr}"`. Der Link auf eine
-  Erwägung lautet also `…_2018.html#consideration_5.2.1`. Den Anker nur anhängen, wenn die
-  Erwägungsnummer im Dokument tatsächlich vorkommt — sonst ohne Anker verlinken.
-- **PDF-Dokumente** (`is_pdf: true`, viele kantonale Entscheide) haben keine Anker: ohne `#`
-  verlinken, der Pinpoint steht dann nur im Zitattext.
-- Findet `search_by_case_number` den Entscheid nicht, gilt der Rückfall auf
-  `https://mcp.opencaselaw.ch/entscheid/{decision_id}`. Kein Vermerk nötig; die inhaltliche
-  Verifikation des Entscheids bleibt davon unberührt.
-- Die Entscheidung gilt **nur für die Zukunft**: neue und überarbeitete Kommentare. Bestehende
-  opencaselaw-Links werden nicht migriert — sie funktionieren weiter. Wer ohnehin einen Abschnitt
-  überarbeitet, darf die dortigen Links mitziehen, muss aber nicht.
+- **Pinpoint als Anker**: HTML-Dokumente auf `relevancy.bger.ch` und `entscheidsuche.ch` tragen
+  `id="consideration_{E-Nr}"`. Der Link auf eine Erwägung lautet also `…#consideration_5.2.1`
+  (bei ganzzahligen Erwägungen oft mit Punkt: `#consideration_5.`). Den Anker nur anhängen, wenn
+  er im abgerufenen Dokument tatsächlich vorkommt — sonst ohne Anker verlinken.
+- **PDF-Dokumente** (`is_pdf: true`, z. B. BVGE und viele kantonale Entscheide) haben keine Anker:
+  ohne `#` verlinken, der Pinpoint steht dann nur im Zitattext.
+- **Bestandsschutz**: Die Regel gilt **nur für die Zukunft** (neue und überarbeitete Inhalte).
+  Bestehende `entscheidsuche.ch`- und `opencaselaw`-Links werden nicht rückwirkend migriert — sie
+  funktionieren weiter. Wer ohnehin einen Abschnitt überarbeitet, darf die dortigen BGE-/BGer-Links
+  mitziehen, muss aber nicht.
 
 ### Pflicht: Revisions-Vermerk bei jeder Änderung
 
@@ -387,7 +402,7 @@ Regeln:
   Nur diese Anker kommen in den Index; der Build warnt bei Überschriften ohne Anker.
 - Ein Thema, das mehr als ein Hauptgebiet berührt, gilt automatisch als **Querschnittsthema**.
 - Quellen wie beim Kommentar: Normtext nur über Fedlex bzw. `{{< wortlaut gesetz="…" art="…" >}}`,
-  Entscheide über entscheidsuche verlinken, nichts aus dem Gedächtnis zitieren.
+  Bundesgerichtsentscheide auf `relevancy.bger.ch` und übrige Gerichte auf `entscheidsuche.ch` verlinken, nichts aus dem Gedächtnis zitieren.
 - Bei Kantonsvergleichen je Kanton Quelle und Stand; ohne verifizierte Quelle «nicht erhoben».
 - **Stand der Gesetzgebung**: Vor dem Schreiben eines neuen Themas in Curia Vista (parlament.ch)
   prüfen, ob es Gegenstand einer hängigen Vorlage oder eines Vorstosses ist. Befund →

@@ -318,7 +318,7 @@ revisions:
 {1-3 Sätze abstrakte Dogmatik: Was das Merkmal verlangt.}
 
 #### 1. Plastische Lebenssachverhalte aus der Praxis
-{Ausführlicher Sachverhalt mit Akteuren, Konflikt, Daten und Entscheidgründen des Gerichts: [BGE 144 IV 202 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-202_2018.html#consideration_2)}
+{Ausführlicher Sachverhalt mit Akteuren, Konflikt, Daten und Entscheidgründen des Gerichts: [BGE 144 IV 202 E. 2](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-IV-202%3Ade&lang=de&type=show_document#consideration_2)}
 
 #### 2. Grenzkasuistik: Angewandt vs. Verworfen
 - **Tatbestand bejaht**: {Sachverhalt, in dem das Gericht das Merkmal schützte: [Entscheid](URL)}
@@ -373,7 +373,7 @@ revisions:
 ## I. Leitentscheide (BGE)
 
 ### **Thema des Leitentscheids**
-[BGE 144 IV 202 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-144-IV-202_2018.html#consideration_2)
+[BGE 144 IV 202 E. 2](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-IV-202%3Ade&lang=de&type=show_document#consideration_2)
 * **Sachverhalt:** {kurz}
 * **Kernaussage:** {2–4 Sätze; der Satz, den der Entscheid trägt}
 
@@ -382,7 +382,7 @@ revisions:
 ## II. Weitere Entscheide
 
 ### **Thema des Entscheids**
-[BGer 6B_1040/2019 vom 17.10.2019 E. 2.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1040-2019_2019-10-17.html)
+[BGer 6B_1040/2019 vom 17.10.2019 E. 2.1](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-10-2019-6B_1040-2019&lang=de&type=show_document)
 * **Sachverhalt:** {kurz}
 * **Kernaussage:** {2–4 Sätze}
 ```
@@ -396,7 +396,7 @@ Umfang: mindestens **10 Entscheide**, davon mindestens 5 Leitentscheide (BGE) un
 1. **Keine erfundenen Zitate**: Alle Fundstellen müssen über `cite` verifiziert sein.
 2. **Gesetzeswortlaut per Shortcode**: Nur `{{< wortlaut >}}` plus Daten-Datei aus `scripts/wortlaut.py` — nie Text von Hand.
 3. **Reine Markdown-Tabellen**: Niemals Tabellen in ` ```markdown ` Codeblöcke packen.
-4. **Verlinkung auf entscheidsuche.ch**: Links verbatim aus `document_url` der MCP-Antwort übernehmen. `#consideration_{E-Nr}` nur bei HTML-Dokumenten und vorhandener Erwägung.
+4. **Verlinkung von Entscheiden**: Bundesgerichtsentscheide (BGE/BGer ab 2000) primär auf `relevancy.bger.ch` (direkte `php/clir`-/`php/aza`-URL, per HTTP 200 geprüft; nicht `search.bger.ch`/`www.bger.ch`). Alle übrigen Gerichte (und Rückfall für BGE/BGer) auf `entscheidsuche.ch` (`document_url` verbatim aus der MCP-Antwort). `#consideration_{E-Nr}` nur bei HTML-Dokumenten und vorhandener Erwägung.
 5. **Keine Prüfflags**: `agent_verified` und `mcp_verified` gibt es nicht mehr. Wie die Belege geprüft wurden, steht als Klartext in der `note` der Revision — wahrheitsgemäss, auch was nicht geprüft werden konnte.
 6. **Keine Scheindubletten (BGE = BGer)**: BGE-Nummer und Geschäftsnummer desselben Entscheids nicht doppelt zitieren.
 7. **Schweizer Rechtschreibung**: Durchgehend kein Eszett («ss»).

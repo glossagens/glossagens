@@ -104,8 +104,10 @@ Glossagens nutzt folgende Quellen (alle öffentlich):
   am Entscheid selbst geprüft
 - Kantonale Entscheide: Kantonale Gerichte, via entscheidsuche.ch / opencaselaw MCP
 
-Verlinkt werden Entscheide auf entscheidsuche.ch; mcp.opencaselaw.ch dient als Rückfall,
-wenn entscheidsuche einen Entscheid nicht führt (gilt für Beiträge ab dem 29.08.2026).
+Verlinkt werden Bundesgerichtsentscheide (BGE und BGer ab 2000) primär auf relevancy.bger.ch
+(direkte php/clir- bzw. php/aza-URL), alle übrigen Gerichte (sowie Rückfall für BGE/BGer) auf
+entscheidsuche.ch; mcp.opencaselaw.ch dient als letzter Rückfall (gilt für neue und überarbeitete
+Beiträge; bestehende Links bleiben gültig).
 
 ## Lizenzen
 

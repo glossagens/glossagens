@@ -61,10 +61,16 @@ der Person.
   Jede Aussage, die du einem Urteil zuschreibst, muss dort stehen; jedes wörtliche Zitat
   muss wörtlich dort stehen. Prüfe auch das Dispositiv: Wurde die Beschwerde gutgeheissen
   oder abgewiesen?
-- **Links** auf Entscheide: die URL **unverändert** aus dem Feld `document_url` von
-  entscheidsuche übernehmen, nie selbst zusammensetzen. Pinpoint als Anker
-  `#consideration_{E-Nr}` nur bei HTML-Dokumenten und nur, wenn die Erwägung dort vorkommt.
-  opencaselaw-Links nur, wenn entscheidsuche den Entscheid nicht führt.
+- **Links** auf Entscheide:
+  - **Bundesgericht (BGE und BGer ab 2000):** primär auf `relevancy.bger.ch` über die direkte
+    Dokument-URL (`http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F{Band}-{Teil}-{Seite}%3A{Sprache}&lang=de&type=show_document`
+    bzw. `http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F{TT-MM-JJJJ}-{Geschäftsnummer-mit-Bindestrich}&lang=de&type=show_document`),
+    nicht `search.bger.ch`/`www.bger.ch`.
+  - **Alle übrigen Gerichte (BVGer, BStGer, kantonale Gerichte) sowie Rückfall für BGE/BGer:**
+    die URL **unverändert** aus dem Feld `document_url` von entscheidsuche übernehmen, nie selbst
+    zusammensetzen.
+  - **Pinpoint als Anker** `#consideration_{E-Nr}` nur bei HTML-Dokumenten und nur, wenn die
+    Erwägung dort vorkommt. `opencaselaw`-Links nur als letzter Rückfall.
 - **BGE = BGer**: Ein publizierter BGE und das zugrunde liegende Urteil sind derselbe
   Entscheid. Nicht beide als einander bestätigend zitieren; den BGE zitieren.
 - opencaselaw: `check_claim_support`, `attest_response` und `reflect` **nicht** verwenden.
@@ -161,11 +167,11 @@ tags: ["Rechtsprechung", "{Kürzel}", "{Stichwort}"]
 
 ## Leitentscheide
 
-- [BGE … E. …](https://entscheidsuche.ch/docs/…) — Sachverhalt in einem Satz. Kernaussage.
+- [BGE … E. …](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F…&lang=de&type=show_document) — Sachverhalt in einem Satz. Kernaussage.
 
 ## Weitere Entscheide
 
-- [BGer …](https://entscheidsuche.ch/docs/…) — Sachverhalt. Kernaussage.
+- [BGer …](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F…&lang=de&type=show_document) — Sachverhalt. Kernaussage.
 ```
 
 - **Neuer Kommentar**: Die Übersicht ist Pflicht — `rechtsprechung: { datei: "…" }`. Ohne sie

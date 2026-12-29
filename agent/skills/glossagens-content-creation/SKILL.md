@@ -241,7 +241,7 @@ Continuously research which topics and decisions are still **missing** from the 
 > liefert. Grund: opencaselaw sperrt den Glossagens-Client seit dem 23.08.2026 per IP
 > (HTTP 403); Fedlex war nie betroffen. Wird der Rückfall benutzt, im Revisionsvermerk
 > festhalten. Für **Entscheide** bleibt opencaselaw bzw. entscheidsuche massgebend.
-> **Linkziel für Entscheide ist entscheidsuche.ch** (siehe D.2a), opencaselaw nur als Rückfall.
+> **Linkziel für Entscheide:** Bundesgericht (BGE/BGer) auf `relevancy.bger.ch`, übrige Gerichte (und Rückfall für BGer) auf `entscheidsuche.ch`, `opencaselaw` nur als letzter Rückfall (siehe D.2a).
 
 ```
 mcp__fedlex-connector__get_article: { "rs_number": "{SRNR}", "article": "{N}", "language": "de" }
@@ -798,30 +798,42 @@ Vor dem Schreiben ebenfalls:
 
 ---
 
-## D.2a — Linkziel: entscheidsuche.ch, opencaselaw nur als Rückfall
+## D.2a — Linkziel: bger.ch für Bundesgericht, entscheidsuche.ch für übrige Gerichte
 
-Jeder zitierte Entscheid wird **auf entscheidsuche.ch verlinkt**, soweit dort ein
-Dokument vorliegt. `mcp.opencaselaw.ch/entscheid/...` ist nur noch **Rückfallebene** —
-für Entscheide, die entscheidsuche nicht führt (ältere kantonale Entscheide, EGMR).
-Am Rechercheweg ändert das nichts: opencaselaw bleibt für `cite`, `get_erwaegung` und
-`get_regeste` massgebend; nur das *Linkziel* wechselt.
+Für das *Linkziel* zitierter Entscheide gilt folgende Priorität (am Rechercheweg ändert
+das nichts — `entscheidsuche` und `opencaselaw` bleiben für Suche, `cite`, `get_erwaegung`
+und `get_regeste` massgebend):
 
-**Die URL nie konstruieren.** Sie enthält eine nicht ableitbare Sammlungsnummer
-(`CH_BGE_005_...`). Verbatim aus dem Feld `document_url` übernehmen:
+1. **Bundesgericht (BGE und BGer ab 2000) → `relevancy.bger.ch` (direkte Dokument-URL):**
+   Direkte `php/clir`- bzw. `php/aza`-URL verwenden (nicht `search.bger.ch` oder
+   `www.bger.ch`, wegen Incapsula-WAF) und vor Verwendung per HTTP-200-Abruf verifizieren:
 
-```
-mcp__entscheidsuche__search_by_case_number: { "case_number": "BGE 144 III 519", "size": 3 }
-→ document_url: https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-519_2018.html
-```
+   ```
+   BGE  → http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-III-519%3Ade&lang=de&type=show_document
+   BGer → http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-02-2021-4A_466-2020&lang=de&type=show_document
+   ```
 
-- **Pinpoint als Anker**: HTML-Dokumente tragen `id="consideration_{E-Nr}"` —
-  `[BGE 144 III 519 E. 5.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-519_2018.html#consideration_5.2)`.
+2. **Übrige Gerichte (BVGer, BStGer, BPatGer, kantonale Gerichte) sowie Rückfall für BGE/BGer → `entscheidsuche.ch`:**
+   **Die URL nie konstruieren.** Sie enthält eine nicht ableitbare Sammlungsnummer.
+   Verbatim aus dem Feld `document_url` übernehmen:
+
+   ```
+   mcp__entscheidsuche__search_by_case_number: { "case_number": "BVGE 2020 VI/1", "size": 3 }
+   → document_url: https://entscheidsuche.ch/docs/...
+   ```
+
+3. **Letzter Rückfall → `https://mcp.opencaselaw.ch/entscheid/{decision_id}`** (wenn weder
+   `relevancy.bger.ch` noch `entscheidsuche.ch` das Dokument führt, z. B. ältere kantonale
+   Entscheide oder EGMR).
+
+- **Pinpoint als Anker**: HTML-Dokumente auf `relevancy.bger.ch` und `entscheidsuche.ch`
+  tragen `id="consideration_{E-Nr}"` —
+  `[BGE 144 III 519 E. 5.2](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-III-519%3Ade&lang=de&type=show_document#consideration_5.2)`.
   Anker nur setzen, wenn die Erwägungsnummer im Dokument wirklich vorkommt.
-- **PDF-Dokumente** (`is_pdf: true`, viele kantonale Entscheide) haben keine Anker:
+- **PDF-Dokumente** (`is_pdf: true`, viele kantonale Entscheide und BVGE) haben keine Anker:
   ohne `#` verlinken.
-- Kein Treffer bei entscheidsuche → Rückfall `https://mcp.opencaselaw.ch/entscheid/{decision_id}`.
-- Die Regel gilt **nur für die Zukunft**: bestehende opencaselaw-Links werden nicht
-  migriert.
+- Die Regel gilt **nur für die Zukunft**: bestehende `entscheidsuche.ch`- und
+  `opencaselaw`-Links werden nicht rückwirkend migriert.
 
 ---
 
@@ -1075,7 +1087,7 @@ Rerank sind kleine LLM-Aufrufe).
 - **`agent_verified` / `mcp_verified`**: abgeschafft — nicht mehr setzen, auch nicht aus alten Vorlagen übernehmen
 - **Revisions-Vermerk vergessen**: Bei **jeder** Änderung (auch Neuanlage) muss oben in `revisions:` ein Eintrag mit `by` / `model` / `note` ergänzt werden — sonst ist nicht nachvollziehbar, wer mit welchem Modell und mit welchem Prüfweg gearbeitet hat
 - **Citation strings**: Nie selbst konstruieren — immer aus `citation_string_de` des MCP-Tools
-- **Linkziel**: Entscheide auf entscheidsuche.ch verlinken (`document_url` verbatim), opencaselaw nur als Rückfall — siehe D.2a
+- **Linkziel**: Bundesgericht (BGE/BGer) auf `relevancy.bger.ch` (direkte `php/clir`-/`php/aza`-URL, HTTP 200 geprüft), übrige Gerichte auf `entscheidsuche.ch` (`document_url` verbatim), `opencaselaw` nur als letzter Rückfall — siehe D.2a
 - **«Thematisch passend» statt geprüft**: Der häufigste und teuerste Fehler. Ein Entscheid,
   der Stufe «existiert» besteht, kann trotzdem etwas ganz anderes entscheiden — im Bestand
   gab es Artikel, deren sämtliche Belege existierten und **keiner** die Aussage trug.

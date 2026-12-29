@@ -25,7 +25,7 @@ const CALLOUT_TYPEN = ["default", "info", "warning", "error", "important"];
 // Nur diese Hosts ruft die Link-Prüfung ab — kein beliebiger Abruf fremder URLs.
 // Fedlex fehlt bewusst: Die Seite ist eine Single-Page-App und antwortet auf
 // jeden Pfad mit 200.
-export const GEPRUEFTE_HOSTS = ["entscheidsuche.ch", "www.bger.ch", "bger.ch", "mcp.opencaselaw.ch"];
+export const GEPRUEFTE_HOSTS = ["relevancy.bger.ch", "entscheidsuche.ch", "www.bger.ch", "bger.ch", "mcp.opencaselaw.ch"];
 
 // --- Frontmatter --------------------------------------------------------------
 
@@ -285,33 +285,51 @@ function datumImText(text) {
   return `${m[3]}-${String(monat).padStart(2, "0")}-${m[1].padStart(2, "0")}`;
 }
 
-// Linktext und Ziel eines entscheidsuche-Links gegeneinander: Nennt der Text
+// Linktext und Ziel eines Entscheid-Links gegeneinander: Nennt der Text
 // eine BGE- bzw. BGer-Nummer oder ein Datum, muss es zum Dokument passen. So
 // fielen erfundene Zitate auf, die auf ein echtes, aber anderes Urteil zeigten.
 export function linkAbgleich(text, url) {
+  const normBge = (band, teil, seite) => `${parseInt(band, 10)} ${teil.toUpperCase()} ${parseInt(seite, 10)}`;
+  const pruefeBge = (band, teil, seite) => {
+    const genannt = [...text.matchAll(/\bBGE\s+(\d{2,3})\s+([IV]+[ab]?)\s+(\d+)/gi)].map((x) => normBge(x[1], x[2], x[3]));
+    const z = normBge(band, teil, seite);
+    return genannt.length && !genannt.includes(z) ? `Linktext nennt BGE ${genannt.join(", BGE ")}, der Link führt zu BGE ${z}.` : null;
+  };
+  const pruefeBger = (nr, jahr, anzeige, datumIso) => {
+    const genannt = [...text.matchAll(/\b(\d{1,2}[A-Z]{1,2})_(\d+)\/(\d{4})\b/g)];
+    if (genannt.length && !genannt.some((x) => parseInt(x[2], 10) === parseInt(nr, 10) && x[3] === jahr)) {
+      return `Linktext nennt ${genannt.map((x) => x[0]).join(", ")}, der Link führt zu ${anzeige}.`;
+    }
+    const d = datumImText(text);
+    if (d && datumIso && d !== datumIso) return `Linktext nennt das Datum ${d}, das verlinkte Urteil stammt vom ${datumIso}.`;
+    return null;
+  };
+
+  // relevancy.bger.ch (clir / aza / JumpCGI)
+  if (/relevancy\.bger\.ch\//i.test(url)) {
+    let dec = url;
+    try { dec = decodeURIComponent(url); } catch { /* roh lassen */ }
+    const bge = dec.match(/(?:atf:\/\/|JumpCGI\?id=BGE-)(\d+)-([IVab]+)-(\d+)/i);
+    if (bge) return pruefeBge(bge[1], bge[2], bge[3]);
+    const aza = dec.match(/aza:\/\/(\d{2})-(\d{2})-(\d{4})-([A-Za-z0-9]+)_(\d+)-(\d{4})/i);
+    if (aza) return pruefeBger(aza[5], aza[6], `${aza[4]}_${aza[5]}/${aza[6]}`, `${aza[3]}-${aza[2]}-${aza[1]}`);
+    const jump = dec.match(/JumpCGI\?id=(\d{2})\.(\d{2})\.(\d{4})_([A-Za-z0-9]+)_(\d+)\/(\d{4})/i);
+    if (jump) return pruefeBger(jump[5], jump[6], `${jump[4]}_${jump[5]}/${jump[6]}`, `${jump[3]}-${jump[2]}-${jump[1]}`);
+    return null;
+  }
+
   const m = url.match(/entscheidsuche\.ch\/docs\/(CH_BGE|CH_BGer)\/[A-Za-z]+_[A-Za-z]+_\d+_([^_]+)_(\d{4}(?:-\d{2}-\d{2})?)\.(?:html|pdf)/);
   if (!m) return null;
   const [, sammlung, nummer, datum] = m;
   if (sammlung === "CH_BGE") {
     // URL: BGE-098-IV-293, Text: BGE 98 IV 293
-    const norm = (band, teil, seite) => `${parseInt(band, 10)} ${teil.toUpperCase()} ${parseInt(seite, 10)}`;
     const ziel = nummer.match(/^BGE-(\d+)-([IVab]+)-(\d+)$/i);
-    if (!ziel) return null;
-    const genannt = [...text.matchAll(/\bBGE\s+(\d{2,3})\s+([IV]+[ab]?)\s+(\d+)/gi)].map((x) => norm(x[1], x[2], x[3]));
-    const z = norm(ziel[1], ziel[2], ziel[3]);
-    if (genannt.length && !genannt.includes(z)) return `Linktext nennt BGE ${genannt.join(", BGE ")}, der Link führt zu BGE ${z}.`;
-    return null;
+    return ziel ? pruefeBge(ziel[1], ziel[2], ziel[3]) : null;
   }
   // URL: 6B-770-2025 (ältere Sammlungen auch C-169-2006 oder 462-2025) —
   // verglichen werden Nummer und Jahr.
   const ziel = nummer.match(/(\d+)-(\d{4})$/);
-  const genannt = [...text.matchAll(/\b(\d{1,2}[A-Z]{1,2})_(\d+)\/(\d{4})\b/g)];
-  if (ziel && genannt.length && !genannt.some((x) => parseInt(x[2], 10) === parseInt(ziel[1], 10) && x[3] === ziel[2])) {
-    return `Linktext nennt ${genannt.map((x) => x[0]).join(", ")}, der Link führt zu ${nummer.replace(/-(\d+)-(\d{4})$/, "_$1/$2")}.`;
-  }
-  const d = datumImText(text);
-  if (d && datum.length === 10 && d !== datum) return `Linktext nennt das Datum ${d}, das verlinkte Urteil stammt vom ${datum}.`;
-  return null;
+  return ziel ? pruefeBger(ziel[1], ziel[2], nummer.replace(/-(\d+)-(\d{4})$/, "_$1/$2"), datum.length === 10 ? datum : null) : null;
 }
 
 // --- Prüfauftrag und Belegprotokoll ---------------------------------------------

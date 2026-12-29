@@ -5,8 +5,8 @@
     python3 agent/skills/glossagens-themen/pruefen.py content/themen/{slug}/_index.md
 
 Prüft:
-  1. Jeder Link auf entscheidsuche.ch ist erreichbar (HTTP 200), und ein
-     angehängter Anker (#consideration_7.1) kommt im Dokument tatsächlich vor.
+  1. Jeder Link auf relevancy.bger.ch oder entscheidsuche.ch ist erreichbar (HTTP 200),
+     und ein angehängter Anker (#consideration_7.1) kommt im Dokument tatsächlich vor.
      PDF-Dokumente (BVGE, viele kantonale Entscheide) werden mit pdftotext
      gelesen; sie haben keine Anker.
   2. Jedes «…»-Zitat steht wörtlich in einem der verlinkten Entscheide.
@@ -37,10 +37,20 @@ import urllib.request
 from pathlib import Path
 
 CACHE = Path(tempfile.gettempdir()) / "glossagens-entscheide"
-LINK = re.compile(r"\((https://entscheidsuche\.ch/docs/[^)\s#]+)(?:#([^)\s]+))?\)")
+LINK = re.compile(
+    r"\(((?:https?://relevancy\.bger\.ch/(?:php|cgi-bin)/|https://(?:www\.)?entscheidsuche\.ch/docs/)[^)\s#]+)(?:#([^)\s]+))?\)"
+)
 INTERN = re.compile(r"\]\((/kommentar/[^)\s#]+?)/?(?:#([^)\s]+))?\)")
 PUBLIC = Path(__file__).resolve().parents[3] / "public"
 SEITE = re.compile(r"BGE \d+ [IVab]+ \d+ S\. \d+")
+
+
+def kurzlabel(url):
+    if "relevancy.bger.ch/" in url:
+        q = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+        docid = (q.get("highlight_docid") or q.get("id") or [url])[0]
+        return f"bger.ch:{docid}"
+    return url.rsplit("/", 1)[-1]
 
 
 def norm(t):
@@ -104,7 +114,7 @@ def main():
         ok = status == 200 and a_ok
         fehler += not ok
         hinweis = "" if a_ok else f"  ANKER FEHLT: #{anker}"
-        print(f"  {'ok ' if ok else 'XX '} {status} {url.rsplit('/', 1)[-1]}{('#' + anker) if anker else ''}{hinweis}")
+        print(f"  {'ok ' if ok else 'XX '} {status} {kurzlabel(url)}{('#' + anker) if anker else ''}{hinweis}")
 
     print("\n== Zitate «…»")
     for z in re.findall(r"«([^»]+)»", body):
@@ -117,7 +127,7 @@ def main():
                 fehler += 1
                 continue
         if treffer:
-            print(f"  ok  «{z[:80]}» → {treffer[0].rsplit('/', 1)[-1]}")
+            print(f"  ok  «{z[:80]}» → {kurzlabel(treffer[0])}")
         else:
             fehler += 1
             print(f"  XX  nicht wörtlich in den verlinkten Entscheiden: «{z[:100]}»")

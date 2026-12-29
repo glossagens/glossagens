@@ -144,10 +144,16 @@ Für jeden Beleg:
    mitprüfen, wenn das Ergebnis eine Rolle spielt (Glossagens hat Kommentare mit
    invertierten Urteilsergebnissen bereinigt).
 
-Die **URL** wird nie konstruiert, sondern aus `document_url` der entscheidsuche-Antwort übernommen
-(Muster `https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-121-III-219_1995-04-25.html`).
-opencaselaw ist nur Rückfall, falls entscheidsuche den Entscheid nicht führt (seit 23.08.2026 ist
-der Glossagens-Zugang zu opencaselaw gesperrt).
+**Linkziel:**
+- **Bundesgericht (BGE und BGer ab 2000):** primär auf `relevancy.bger.ch` über die direkte
+  Dokument-URL verlinken (nicht `search.bger.ch`/`www.bger.ch` wegen Incapsula-WAF) und per
+  HTTP 200 verifizieren:
+  - BGE: `http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F121-III-219%3Ade&lang=de&type=show_document`
+  - BGer: `http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-02-2021-4A_466-2020&lang=de&type=show_document`
+- **Übrige Gerichte (BVGer, BStGer, BPatGer, kantonale Gerichte) sowie Rückfall für BGE/BGer:**
+  URL nie konstruieren, sondern verbatim aus `document_url` der entscheidsuche-Antwort übernehmen.
+- **Letzter Rückfall:** `mcp.opencaselaw.ch/entscheid/{decision_id}`, wenn weder `relevancy.bger.ch`
+  noch `entscheidsuche.ch` den Entscheid führt.
 
 ### 2.3 Normtexte
 

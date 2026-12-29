@@ -583,6 +583,13 @@ await pruefe("linkAbgleich", () => {
   assert.match(linkAbgleich("BGer 7B_1312/2025 E. 3.3", "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-1312-2026_2026-05-01.html"), /7B_1312\/2026/);
   assert.match(linkAbgleich("BGer 6B_1/2020 vom 3. März 2020", "https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1-2020_2020-03-04.html"), /Datum 2020-03-03/);
   assert.equal(linkAbgleich("E. 3.1", BGE_URL), null);
+  // relevancy.bger.ch
+  assert.equal(linkAbgleich("BGE 144 III 519 E. 5.2", "http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-III-519%3Ade&lang=de&type=show_document#consideration_5.2"), null);
+  assert.match(linkAbgleich("BGE 140 IV 57", "http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-III-519%3Ade&lang=de&type=show_document"), /BGE 144 III 519/);
+  assert.equal(linkAbgleich("BGer 4A_466/2020 vom 10. Februar 2021", "http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-02-2021-4A_466-2020&lang=de&type=show_document"), null);
+  assert.match(linkAbgleich("BGer 4A_466/2020 vom 11. Februar 2021", "http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-02-2021-4A_466-2020&lang=de&type=show_document"), /Datum 2021-02-11/);
+  assert.match(linkAbgleich("BGer 4A_999/2020", "http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-02-2021-4A_466-2020&lang=de&type=show_document"), /4A_466\/2020/);
+  assert.equal(linkAbgleich("BGer 4A_466/2020 vom 10.02.2021", "http://relevancy.bger.ch/cgi-bin/JumpCGI?id=10.02.2021_4A_466/2020"), null);
 });
 
 await pruefe("inhaltPruefen: Code-Blöcke und Autolinks", () => {

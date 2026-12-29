@@ -55,10 +55,10 @@ Fehler mehr kommen.
   Entscheid-Links mit HTTP 404.
 - **Warnungen**: Linktext und Ziel passen nicht zusammen (BGE-/BGer-Nummer, Datum),
   fehlende Wortlaut-Daten, Links auf nicht vorhandene Kommentare/Themen, «ß»,
-  opencaselaw statt entscheidsuche, Themen-Überschriften ohne Anker.
+  opencaselaw statt relevancy.bger.ch/entscheidsuche.ch, Themen-Überschriften ohne Anker.
 - Bei Änderungen zählt nur, was die Änderung mitbringt; Befunde, die schon im
   bisherigen Text standen, werden weggelassen (und gezählt).
-- **Links** abgerufen werden nur auf entscheidsuche.ch, bger.ch und opencaselaw
+- **Links** abgerufen werden nur auf relevancy.bger.ch, entscheidsuche.ch, bger.ch und opencaselaw
   (HEAD, höchstens 30). Fedlex nicht: Die Seite antwortet auf jeden Pfad mit 200.
 
 Jeder gelieferte Text trägt den festen Hinweis, dass er KI-erstellt ist und Zitate an
