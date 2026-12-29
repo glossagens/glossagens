@@ -339,10 +339,15 @@ Am Rechercheweg ändert das nichts: `entscheidsuche`, `opencaselaw` und `bger-up
 Suche und Volltextprüfung massgebend — nur das *Linkziel* folgt dieser Priorität.
 
 Regeln:
-- **Pinpoint als Anker**: HTML-Dokumente auf `relevancy.bger.ch` und `entscheidsuche.ch` tragen
-  `id="consideration_{E-Nr}"`. Der Link auf eine Erwägung lautet also `…#consideration_5.2.1`
-  (bei ganzzahligen Erwägungen oft mit Punkt: `#consideration_5.`). Den Anker nur anhängen, wenn
-  er im abgerufenen Dokument tatsächlich vorkommt — sonst ohne Anker verlinken.
+- **Pinpoint als Anker**:
+  - **BGE (`relevancy.bger.ch/php/clir`) und HTML-Dokumente auf `entscheidsuche.ch`** tragen
+    `id="consideration_{E-Nr}"`. Der Link auf eine Erwägung lautet also `…#consideration_5.2.1`
+    (bei ganzzahligen Erwägungen oft mit Punkt: `#consideration_5.`). Den Anker nur anhängen, wenn
+    er im abgerufenen Dokument tatsächlich vorkommt — sonst ohne Anker verlinken.
+  - **BGer-Urteile (`relevancy.bger.ch/php/aza`)** tragen keine `id`-Anker. Um dennoch direkt zur
+    zitierten Erwägung zu springen, kann ein **Text-Fragment** `#:~:text={E-Nr}.%20{ErstesWort}`
+    angehängt werden (z. B. `…#:~:text=1.1.2.%20L%27escroquerie`, aus dem gelesenen Volltext
+    übernommen) — oder ohne Anker verlinken.
 - **PDF-Dokumente** (`is_pdf: true`, z. B. BVGE und viele kantonale Entscheide) haben keine Anker:
   ohne `#` verlinken, der Pinpoint steht dann nur im Zitattext.
 - **Bestandsschutz**: Die Regel gilt **nur für die Zukunft** (neue und überarbeitete Inhalte).

@@ -826,10 +826,14 @@ und `get_regeste` massgebend):
    `relevancy.bger.ch` noch `entscheidsuche.ch` das Dokument führt, z. B. ältere kantonale
    Entscheide oder EGMR).
 
-- **Pinpoint als Anker**: HTML-Dokumente auf `relevancy.bger.ch` und `entscheidsuche.ch`
-  tragen `id="consideration_{E-Nr}"` —
-  `[BGE 144 III 519 E. 5.2](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-III-519%3Ade&lang=de&type=show_document#consideration_5.2)`.
-  Anker nur setzen, wenn die Erwägungsnummer im Dokument wirklich vorkommt.
+- **Pinpoint als Anker**:
+  - **BGE (`relevancy.bger.ch/php/clir`)** und **HTML-Dokumente auf `entscheidsuche.ch`**
+    tragen `id="consideration_{E-Nr}"` —
+    `[BGE 144 III 519 E. 5.2](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F144-III-519%3Ade&lang=de&type=show_document#consideration_5.2)`.
+    Anker nur setzen, wenn die Erwägungsnummer im Dokument wirklich vorkommt.
+  - **BGer-Urteile (`relevancy.bger.ch/php/aza`)** haben keine `id`-Anker. Für den
+    Direktsprung zur Erwägung ein Text-Fragment `#:~:text={E-Nr}.%20{ErstesWort}` aus dem
+    Volltext anhängen (z. B. `…#:~:text=1.1.2.%20L%27escroquerie`) — sonst ohne Anker verlinken.
 - **PDF-Dokumente** (`is_pdf: true`, viele kantonale Entscheide und BVGE) haben keine Anker:
   ohne `#` verlinken.
 - Die Regel gilt **nur für die Zukunft**: bestehende `entscheidsuche.ch`- und

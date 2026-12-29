@@ -136,9 +136,12 @@ Für jeden Beleg:
 1. Die Erwägung im Volltext lesen, nicht nur den Treffer-Satz. Prüfen, ob die Aussage dort
    tragend ist oder nur referiert wird.
 2. **Erwägungsnummer** aus dem Text übernehmen (`E. 7.1`, `E. 1d/aa`).
-3. **Anker** nur, wenn genau diese Nummer als `id="consideration_…"` existiert. Achtung:
-   Ganzzahlige Erwägungen tragen einen Punkt (`#consideration_5.`). Ältere Entscheide haben nur
-   Anker auf oberster Ebene — für `E. 1d/aa` oder `E. 5c` dann **ohne** Anker verlinken.
+3. **Anker** bei BGE (`php/clir`) und HTML-Dokumenten auf entscheidsuche nur, wenn genau diese
+   Nummer als `id="consideration_…"` existiert. Achtung: Ganzzahlige Erwägungen tragen einen Punkt
+   (`#consideration_5.`). Ältere Entscheide haben nur Anker auf oberster Ebene — für `E. 1d/aa`
+   oder `E. 5c` dann **ohne** Anker verlinken. BGer-Urteile (`php/aza`) haben keine `id`-Anker;
+   für den Direktsprung zur Erwägung kann ein Text-Fragment `#:~:text={E-Nr}.%20{ErstesWort}`
+   (aus dem Volltext kopiert) angehängt werden, sonst ohne Anker verlinken.
 4. **Zitat** aus dem Volltext kopieren, nie abtippen oder glätten.
 5. Sachverhalt und Ergebnis aus Regeste und Erwägung festhalten — und das **Dispositiv**
    mitprüfen, wenn das Ergebnis eine Rolle spielt (Glossagens hat Kommentare mit

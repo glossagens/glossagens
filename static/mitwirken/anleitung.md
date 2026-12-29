@@ -69,8 +69,11 @@ der Person.
   - **Alle übrigen Gerichte (BVGer, BStGer, kantonale Gerichte) sowie Rückfall für BGE/BGer:**
     die URL **unverändert** aus dem Feld `document_url` von entscheidsuche übernehmen, nie selbst
     zusammensetzen.
-  - **Pinpoint als Anker** `#consideration_{E-Nr}` nur bei HTML-Dokumenten und nur, wenn die
-    Erwägung dort vorkommt. `opencaselaw`-Links nur als letzter Rückfall.
+  - **Pinpoint als Anker:** `#consideration_{E-Nr}` bei BGE (`php/clir`) und HTML-Dokumenten auf
+    entscheidsuche (nur wenn die Erwägung dort vorkommt). BGer-Urteile (`php/aza`) haben keine
+    `id`-Anker — dort für den Direktsprung zur Erwägung ein Text-Fragment
+    `#:~:text={E-Nr}.%20{ErstesWort}` aus dem Volltext anhängen oder ohne Anker verlinken.
+    `opencaselaw`-Links nur als letzter Rückfall.
 - **BGE = BGer**: Ein publizierter BGE und das zugrunde liegende Urteil sind derselbe
   Entscheid. Nicht beide als einander bestätigend zitieren; den BGE zitieren.
 - opencaselaw: `check_claim_support`, `attest_response` und `reflect` **nicht** verwenden.

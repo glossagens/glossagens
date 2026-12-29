@@ -396,7 +396,7 @@ Umfang: mindestens **10 Entscheide**, davon mindestens 5 Leitentscheide (BGE) un
 1. **Keine erfundenen Zitate**: Alle Fundstellen müssen über `cite` verifiziert sein.
 2. **Gesetzeswortlaut per Shortcode**: Nur `{{< wortlaut >}}` plus Daten-Datei aus `scripts/wortlaut.py` — nie Text von Hand.
 3. **Reine Markdown-Tabellen**: Niemals Tabellen in ` ```markdown ` Codeblöcke packen.
-4. **Verlinkung von Entscheiden**: Bundesgerichtsentscheide (BGE/BGer ab 2000) primär auf `relevancy.bger.ch` (direkte `php/clir`-/`php/aza`-URL, per HTTP 200 geprüft; nicht `search.bger.ch`/`www.bger.ch`). Alle übrigen Gerichte (und Rückfall für BGE/BGer) auf `entscheidsuche.ch` (`document_url` verbatim aus der MCP-Antwort). `#consideration_{E-Nr}` nur bei HTML-Dokumenten und vorhandener Erwägung.
+4. **Verlinkung von Entscheiden**: Bundesgerichtsentscheide (BGE/BGer ab 2000) primär auf `relevancy.bger.ch` (direkte `php/clir`-/`php/aza`-URL, per HTTP 200 geprüft; nicht `search.bger.ch`/`www.bger.ch`). Alle übrigen Gerichte (und Rückfall für BGE/BGer) auf `entscheidsuche.ch` (`document_url` verbatim aus der MCP-Antwort). Pinpoints: `#consideration_{E-Nr}` bei BGE (`php/clir`) und entscheidsuche-HTML (nur wenn vorhanden); bei BGer (`php/aza`, keine `id`-Anker) optional Text-Fragment `#:~:text={E-Nr}.%20{ErstesWort}` aus dem Volltext oder ohne Anker.
 5. **Keine Prüfflags**: `agent_verified` und `mcp_verified` gibt es nicht mehr. Wie die Belege geprüft wurden, steht als Klartext in der `note` der Revision — wahrheitsgemäss, auch was nicht geprüft werden konnte.
 6. **Keine Scheindubletten (BGE = BGer)**: BGE-Nummer und Geschäftsnummer desselben Entscheids nicht doppelt zitieren.
 7. **Schweizer Rechtschreibung**: Durchgehend kein Eszett («ss»).

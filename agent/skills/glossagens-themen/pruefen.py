@@ -6,7 +6,8 @@
 
 Prüft:
   1. Jeder Link auf relevancy.bger.ch oder entscheidsuche.ch ist erreichbar (HTTP 200),
-     und ein angehängter Anker (#consideration_7.1) kommt im Dokument tatsächlich vor.
+     und ein angehängter Anker (#consideration_7.1) bzw. ein Text-Fragment
+     (#:~:text=1.1.2.%20…) kommt im Dokument tatsächlich vor.
      PDF-Dokumente (BVGE, viele kantonale Entscheide) werden mit pdftotext
      gelesen; sie haben keine Anker.
   2. Jedes «…»-Zitat steht wörtlich in einem der verlinkten Entscheide.
@@ -67,9 +68,12 @@ def laden(url):
         with urllib.request.urlopen(url, timeout=40) as r:
             daten = r.read()
             status = r.status
+            charset = (r.headers.get_content_charset() or "utf-8").lower()
     except Exception as e:  # noqa: BLE001 — jeder Fehler ist ein Befund
         return str(e), ""
-    roh = pdf_text(daten) if url.endswith(".pdf") else daten.decode("utf-8", "replace")
+    if charset in ("iso-8859-1", "latin-1", "latin1"):
+        charset = "cp1252"
+    roh = pdf_text(daten) if url.endswith(".pdf") else daten.decode(charset, "replace")
     if status == 200 and roh:
         f.write_text(roh, encoding="utf-8")
     return status, roh
@@ -110,7 +114,13 @@ def main():
         status, roh = laden(url)
         if url not in dokumente and roh:
             dokumente[url] = klartext(roh)
-        a_ok = not anker or f'id="{anker}"' in roh
+        if not anker:
+            a_ok = True
+        elif anker.startswith(":~:text="):
+            frag = norm(urllib.parse.unquote(anker[len(":~:text="):].split(",", 1)[0]))
+            a_ok = bool(frag) and frag in dokumente.get(url, "")
+        else:
+            a_ok = f'id="{anker}"' in roh
         ok = status == 200 and a_ok
         fehler += not ok
         hinweis = "" if a_ok else f"  ANKER FEHLT: #{anker}"
