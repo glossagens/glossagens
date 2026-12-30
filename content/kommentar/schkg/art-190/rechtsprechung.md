@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 190 SchKG"
 weight: 99
 date: 2026-07-18
-lastmod: 2026-12-07
+lastmod: 2026-12-30
 description: "Übersicht der Rechtsprechung zu Art. 190 SchKG — Konkurs ohne vorgängige Betreibung, Gläubigerqualität, Zahlungseinstellung, Flucht, unbekannter Aufenthalt, Vermögensverheimlichung, Novenrecht, Gehörsanspruch und Grenzkasuistik."
 tags: ["Rechtsprechung", "SchKG", "Konkurs", "Zahlungseinstellung", "Gläubigerantrag", "Flucht", "Verheimlichung", "Novenrecht", "Kasuistik", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 5A_559/2026 vom 3. Dezember 2026 (E. 4.2, 5.2, 5.3, 6): Zahlungseinstellung (massgeblicher Zeitpunkt erstinstanzliches Urteil, Zahlungsumsätze vs. Schuldenaufbau) und Glaubhaftmachung der Gläubigerstellung aus hinfällig gewordenem Geschäftsübertragungsvertrag. Vollständiger französischer Originaltext direkt von relevancy.bger.ch/php/aza (HTTP 200) abgerufen und gegen die Kernaussagen abgeglichen."
   - date: 2026-12-07
     by: "Antigravity"
     model: "Antigravity"
@@ -59,6 +63,18 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts (2021–2026)
+
+### [BGer 5A_559/2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F03-12-2026-5A_559-2026&lang=fr&type=show_document) (3. Dezember 2026)
+- **Thema**: Zahlungseinstellung (massgeblicher Zeitpunkt: erstinstanzliches Urteil; Zahlungsumsätze bei weiter steigender Verschuldung) und Glaubhaftmachung der Gläubigerstellung aus hinfällig gewordenem Geschäftsübertragungsvertrag (FR, Abweisung)
+- **Kernaussage**:
+  1. Die Gläubigerstellung ist für einen Rückerstattungsanspruch über eine Ausführungsgarantie (Fr. 150'000.–) glaubhaft gemacht, wenn ein bedingter Geschäftsübertragungsvertrag mangels Eintritts der aufschiebenden Bedingungen hinfällig wird; wer den Annullierungsgrund (Art. 24 ff. OR) bestreitet, kann sich nicht zugleich darauf berufen, die Annullierungserklärung habe ihn befreit oder belege eine treuwidrige Bedingungsvereitelung nach Art. 156 OR (E. 4.2, mit Verweis auf BGE 128 III 70 E. 2).
+  2. Die Zahlungseinstellung (Art. 190 Abs. 1 Ziff. 2 SchKG) ist ein unbestimmter Rechtsbegriff mit weitem richterlichem Ermessen und muss **im Zeitpunkt des erstinstanzlichen Urteils** vorliegen — weder sind erst danach eingetretene Tatsachen (hier ein späterer Betreibungsregisterauszug und fehlende Folgemonatsbelege) zu berücksichtigen noch ist allein auf den Zeitpunkt der Einreichung des Konkursbegehrens abzustellen (E. 5.2 f., mit Verweis auf BGE 137 III 460 E. 3.4.1, BGer 5A_198/2025 E. 3.1 und BGer 5A_57/2026 E. 4.2).
+  3. Der blosse Nachweis geleisteter Zahlungen (hier Fr. 772'478.17 zwischen Januar und Oktober 2025) ohne Offenlegung von Einzahlungen und Kontosaldo schliesst die Zahlungseinstellung nicht aus, wenn die Schulden weiter steigen, gegen sämtliche Zahlungsbefehle Rechtsvorschlag erhoben wird und geringfügige sowie ältere Forderungen unbezahlt bleiben (E. 5.3).
+  4. Nach Gewährung der aufschiebenden Wirkung bloss für die Vollstreckungsmassnahmen des Konkurserkenntnisses (unter Fortbestand vorsorglicher Massnahmen) setzt das Bundesgericht bei Abweisung kein neues Konkursdatum fest (E. 6, mit Verweis auf BGer 5A_146/2024 E. 7).
+- **Konkreter Sachverhalt**: Eine Genfer Aktiengesellschaft in Liquidation schloss am 20. Juni 2024 einen bedingten Geschäftsübertragungsvertrag (Preis Fr. 365'000.–; Ausführungsgarantie Fr. 150'000.–). Nachdem der Vermieter auf den bevorstehenden Eigentümerwechsel verwiesen hatte, erklärte eine der beiden Übernehmerinnen am 21. und 24. Juni 2024 die Annullierung; beide Bedingungen (Mietübertragung und Franchisevertrag innert 60 Tagen) traten nicht ein. Auf Konkursbegehren vom 2. Oktober 2025 eröffnete das Tribunal de première instance de Genève am 19. Januar 2026 den Konkurs ohne vorgängige Betreibung; die Cour de justice bestätigte dies am 13. Mai 2026 (Anstieg der Betreibungen von Fr. 211'945.16 auf Fr. 436'182.– bis 31. Oktober 2025, 12 Rechtsvorschläge, Kleinstforderung Fr. 605.29, fünf unbezahlte ältere Betreibungen über Fr. 86'219.50, verspätete Mietzinszahlungen). Das Bundesgericht klammerte den nach dem erstinstanzlichen Urteil datierenden Betreibungsregisterauszug vom 4. Februar 2026 und das Fehlen von Februar-Belegen aus, wies die Beschwerde aber im Ergebnis ab.
+- **Einschlägig für**: Art. 190 Abs. 1 Ziff. 2 SchKG; Art. 24 ff., Art. 156 OR
+
+---
 
 ### [BGer 5A_640/2026](https://mcp.opencaselaw.ch/entscheid/bger_5A_640_2026) (19. Oktober 2026)
 - **Thema**: Abgrenzung von Art. 190 Abs. 2 SchKG zum amtsweisen Konkurs nach Art. 192 SchKG (Überschuldungsanzeige); Verzicht auf mündliche Verhandlung nach Art. 256 Abs. 1 ZPO und Art. 6 § 1 EMRK (5er-Besetzung, zur amtlichen Publikation vorgesehen)
@@ -244,4 +260,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-12-07*
+*Letzte Aktualisierung: 2026-12-30*

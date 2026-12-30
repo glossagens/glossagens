@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 132 StPO — Amtliche Verteidigung"
 weight: 99
 date: 2026-06-12
-lastmod: 2026-12-22
+lastmod: 2026-12-30
 description: "Praxisrelevante Leitentscheide des Bundesgerichts und kantonale Rechtsprechung zu Art. 132 StPO: Notwendige und gebotene amtliche Verteidigung, Bagatellgrenze, Aussage gegen Aussage und Subsidiarität."
 tags: ["Rechtsprechung", "StPO", "Amtliche Verteidigung", "Offizialverteidiger", "Notwendige Verteidigung", "Bedürftigkeit", "Strafprozessrecht"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_741/2026 vom 10. Dezember 2026 in Abschnitt II und in die Übersichtstabelle aufgenommen. Prüfweg: direkter Abruf und wörtliche Prüfung am französischen Original-Volltext über relevancy.bger.ch/php/aza (HTTP 200, ISO-8859-1)."
   - date: 2026-12-22
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -81,6 +85,15 @@ revisions:
 ---
 
 ## II. Weitere Entscheide des Bundesgerichts und kantonale Rechtsprechung
+
+### BGer 7B_741/2026 vom 10. Dezember 2026 — Subsidiarität, Mittel Nahestehender und Risikoübernahme des Wahlverteidigers
+
+* **Thema**: Verweigerung der amtlichen Bestellung des bisherigen Wahlverteidigers trotz notwendiger Verteidigung; Nachweis der Erschöpfung familiärer Mittel und Grenzen der Nachfragepflicht; Risikoübernahme des Anwalts (Art. 132 Abs. 1 lit. a und b, Art. 133 Abs. 2 und Art. 134 Abs. 2 StPO)
+* **Fundstelle**: [BGer 7B_741/2026 vom 10.12.2026 E. 2.3.2–2.3.5 und E. 2.6.1–2.6.3](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-12-2026-7B_741-2026&lang=fr&type=show_document)
+* **Sachverhalt**: Ein in Genf wegen bandenmässigen SMS-Phishing-Betrugs (anfänglich 114 Strafanzeigen, Schaden Fr. 1'229'591.15 und EUR 108'829.49, im Verlauf 10 Beschuldigte), Missbrauchs einer Fernmeldeanlage und Fahrens ohne Berechtigung beschuldigter Logistiker befand sich seit Ende Juli 2025 in Untersuchungshaft (notwendige Verteidigung nach Art. 130 lit. a und b StPO). Das zunächst bestellte amtliche Mandat wurde am 5. August 2025 widerrufen, nachdem ein von «Nahestehenden» kontaktierter Rechtsanwalt sich als privater Wahlverteidiger mit der Erklärung konstituiert hatte, sein Honorar werde übernommen. Nach sechs bzw. acht Monaten und über hundert Arbeitsstunden ersuchte der Wahlverteidiger um seine eigene Bestellung als amtlicher Verteidiger, da die Mittel der Nahestehenden infolge der angeblich unvorhersehbaren Verfahrensgrösse und -dauer erschöpft seien; die Staatsanwaltschaft bestellte jedoch den früheren amtlichen Verteidiger neu und widerrief dieses Mandat wieder, nachdem der Wahlverteidiger erklärte, sein Mandat nicht niederzulegen. Das Bundesgericht wies die Beschwerde ab.
+* **Kernaussage**: Bei bestehender Wahlverteidigung scheidet Art. 132 Abs. 1 lit. a StPO auch im Fall notwendiger Verteidigung aus; ein Gesuch um Umwandlung beurteilt sich nach Art. 132 Abs. 1 lit. b StPO (namentlich bei nachträglicher Verschlechterung der finanziellen Lage). Die beschuldigte Person darf nicht zweigleisig verfahren (*«jouer sur les deux tableaux»*) und damit die Regeln über den Wechsel des amtlichen Verteidigers (Art. 134 Abs. 2 StPO) umgehen; vor dem Widerruf eines bestehenden amtlichen Mandats zugunsten eines Wahlverteidigers hat die Behörde die gesicherte Honorierung zumindest bis zum Abschluss der ersten Instanz zu prüfen (Art. 134 Abs. 1 StPO). Eine Nachfragepflicht zur Mittellosigkeit besteht nicht, wenn bereits die Vorinstanz das Fehlen von Belegen (hier zur Erschöpfung der Mittel Nahestehender) gerügt hat und die anwaltlich vertretene Person im Beschwerdeverfahren (Art. 393 Abs. 2 StPO) dennoch keine Bestätigungen oder Bankbelege einreicht. War die erhebliche Dimension des Verfahrens bereits bei Mandatsübernahme erkennbar, trägt der Anwalt die — insbesondere finanziellen — Risiken eines in Kenntnis der Mittellosigkeit und Komplexität übernommenen Mandats selbst; auch bisherige Einarbeitung und Dossierkenntnis begründen keinen Anspruch auf seine Bestellung als amtlicher Verteidiger.
+
+---
 
 ### BGer 7B_1096/2026 vom 23. November 2026 — Bagatellfall, Strafregistereintrag und Fremdsprachigkeit
 
@@ -183,6 +196,7 @@ revisions:
 | [BGer 7B_633/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-633-2023_2024-08-12.html) | BGer (12.08.2024) | Ablehnung der Umwandlung von Wahl- in amtliche Verteidigung ohne Bedürftigkeitsnachweis | Art. 132 Abs. 1 lit. b, Art. 130 StPO |
 | [BGer 1B_205/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-205-2019_2019-06-14.html) | BGer (14.06.2019) | Aussage gegen Aussage als tatsächliche Schwierigkeit; Ex-nunc-Wirkung der Beiordnung | Art. 132 Abs. 1 lit. b und Abs. 2 StPO |
 | [BGer 7B_935/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-935-2023_2024-08-28.html) | BGer (28.08.2024) | Keine automatische Beiordnung über 120 Tagessätzen bei einfachem Sachverhalt | Art. 132 Abs. 2 und 3 StPO |
+| [BGer 7B_741/2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-12-2026-7B_741-2026&lang=fr&type=show_document) | BGer (10.12.2026) | Subsidiarität; Erschöpfung familiärer Mittel und Risikoübernahme des Anwalts | Art. 132 Abs. 1 lit. a und b, Art. 134 Abs. 2 StPO |
 | [BGer 7B_1096/2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=23.11.2026_7B_1096/2026) | BGer (23.11.2026) | Bagatellfall bei 30 TS; Strafregistereintrag und Dolmetscher | Art. 132 Abs. 1 lit. b, Abs. 2 und 3 StPO |
 | [BGer 1B_332/2015](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-332-2015_2015-11-24.html) | BGer (24.11.2015) | Waffengleichheit bei anwaltlich vertretener Privatklägerschaft bei häuslicher Gewalt | Art. 132 Abs. 2 StPO, Art. 3 Abs. 2 lit. c StPO |
 | [BGer 1B_170/2013](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-170-2013_2013-05-30.html) | BGer (30.05.2013) | Widerlegung der Bagatellvermutung bei drohendem Sorgerechtsentzug / KESB-Massnahmen | Art. 132 Abs. 2 und 3 StPO |

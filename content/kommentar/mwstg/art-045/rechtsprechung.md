@@ -2,7 +2,7 @@
 title: "Rechtsprechung zu Art. 45 MWSTG"
 weight: 99
 date: 2026-11-11
-lastmod: 2026-11-11
+lastmod: 2026-12-30
 description: "Übersicht der Rechtsprechung zu Art. 45 MWSTG."
 tags:
   - Rechtsprechung
@@ -10,6 +10,10 @@ tags:
   - Bezugsteuer
   - Reverse Charge
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 9C_700/2026 vom 17. Dezember 2026 unter II. Weitere Entscheide ergänzt; Volltext (FR) direkt über relevancy.bger.ch (HTTP 200) abgerufen und Sachverhalt, Besetzung, Dispositiv sowie E. 3.1–6.4 wörtlich geprüft."
   - date: 2026-11-11
     by: "Antigravity Agent"
     model: "Gemini 3.8 Flash (Medium)"
@@ -53,6 +57,12 @@ Eine ab dem 1. April 2019 registrierte Aktiengesellschaft ([BGer 9C_154/2023 E. 
 Entgegen der ab 1. Juli 2010 geänderten Verwaltungspraxis der ESTV ([BGer 2C_488/2017 E. 2.3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-488-2017_2019-04-09.html)) entschied das Bundesgericht, dass Emissionsminderungszertifikate (CER und VER) keine Forderung gegen den Bund verkörpern, keine Wertrechte im Sinne von Art. 21 Abs. 2 Ziff. 19 lit. e MWSTG i.V.m. Art. 973c OR darstellen ([BGer 2C_488/2017 E. 2.4.5](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-488-2017_2019-04-09.html)) und ihre Übertragung somit eine steuerbare Dienstleistung bildet — während Forwards und Optionen vor Bundesgericht nicht mehr streitig waren ([BGer 2C_488/2017 E. 2.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-488-2017_2019-04-09.html), [BGer 2C_488/2017 E. 2.4.6](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-488-2017_2019-04-09.html)). Zur Verhinderung von Karussellbetrügereien führte der Gesetzgeber per 1. Januar 2025 die generelle Bezugsteuerpflicht auf Übertragungen von Emissionsrechten in Art. 45 Abs. 1 lit. e MWSTG ein ([BBl 2021 2363, S. 52](https://fedlex.data.admin.ch/eli/fga/2021/2363)).
 
 ## II. Weitere Entscheide
+
+**Bezugsteuer auf Kundenzuführungs-Leistungen (*Finder's Fees*) ausländischer «Business Introducers» — Abgrenzung zur Vermittlung nach Art. 21 Abs. 2 Ziff. 19 lit. e MWSTG** — [BGer 9C_700/2026 E. 3.2](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document) vom 17. Dezember 2026
+
+**Sachverhalt:** Eine in der Schweiz für die Mehrwertsteuer registrierte Finanzberatungs- und Vermögensverwaltungsgesellschaft vertrieb über ausländische Unterauftragnehmer strukturierte Produkte mit eigener ISIN und leitete diesen bei Produktkauf vertraglich festgelegte Provisionsanteile weiter ([BGer 9C_700/2026 E. 4.1](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document)). Für die Steuerperioden 2016–2019 forderte die ESTV Bezugsteuer nach; das Bundesverwaltungsgericht (A-7073/2025 vom 22. September 2026) setzte den nachzuzahlenden Betrag auf CHF 72'881 zuzüglich Verzugszins ab 1. September 2018 fest. Während das BVGer für eine Partnerin (F.________ Ltd) eine steuerausgenommene Vermittlung bejahte, verneinte es die Ausnahme für drei *«business Introducers»* (B.________, C.________ und D.________) sowie die Gesellschaft E.________ Ltd. Das Bundesgericht wies die Beschwerde ab (Gerichtskosten CHF 5'000).
+
+**Kernaussage:** Allgemeine *«finder's fees»* für das Herstellen von Kundenbeziehungen ohne Bezug zu einem konkreten Geschäft fallen nicht unter den Vermittlungsbegriff (*«négociation»*) von Art. 21 Abs. 2 Ziff. 19 lit. a–e i.V.m. Art. 45a MWSTG und unterliegen der Bezugsteuer ([BGer 9C_700/2026 E. 3.2](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document), [E. 6.4](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document)). Weil die ausländischen Unterauftragnehmer nichts verhandelten oder unterzeichneten, keine Vertretungsmacht besassen, nur neue Kunden samt Geldwäscherei-Unterlagen vermittelten bzw. vorgelagert berieten und die Gesellschaft volle Kontrolle behielt ([E. 4.2](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document), [E. 4.3](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document)), fehlte eine über blosse Kundenakquise hinausgehende, bis zum Vertragsabschluss geführte aktive Vermittlung wie in BGer 2C_996/2019 E. 5.5 ([E. 6.2](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document)) oder im Gegenfall F.________ Ltd mit transaktionsbezogener Vergütung ([E. 6.3.1](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document), [E. 6.3.2](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document)).
 
 **Bemessung der Bezugsteuer bei konzerninternen Verrechnungspreisanpassungen (`BAPA`) und Ermessenseinschätzung** — [BGer 9C_492/2025 E. 3.2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-492-2025_2026-08-05.html) vom 5. August 2026
 

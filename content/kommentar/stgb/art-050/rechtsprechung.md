@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 50 StGB"
 weight: 99
 date: 2026-09-11
-lastmod: 2026-12-21
+lastmod: 2026-12-30
 description: "Übersicht der Entscheide zur Begründungspflicht der Strafzumessung (Art. 50 StGB) — BGE, Bundesgerichtsentscheide und kantonale Praxis inkl. Kurzfassungen der tragenden Erwägungen."
 tags: ["Rechtsprechung", "Strafzumessung", "Begründungspflicht", "Art. 50 StGB"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_958/2025 v. 10.12.2026 (publiziert 30.12.2026): Begründungspflicht nach Art. 47/50 StGB bei unveränderter Busse trotz Teilfreispruchs für sechs statt sieben SVG-Übertretungen (Art. 391 Abs. 2 StPO, Art. 112 Abs. 1 lit. b und Abs. 3 BGG). Volltext direkt ab relevancy.bger.ch/php/aza (HTTP 200) geprüft."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -80,6 +84,16 @@ Grundlage der Kommentierung: Entscheide des Bundesgerichts (publiziert und nicht
 ---
 
 ## Bundesgerichtsentscheide (nicht publiziert)
+
+### BGer, 6B_958/2025 v. 10.12.2026, E. 3.1–3.3
+- **Thema**: Begründungspflicht bei unveränderter Busse trotz Teilfreispruchs im Berufungsverfahren (Art. 47 und 50 StGB, Art. 391 Abs. 2 StPO, Art. 112 Abs. 1 lit. b und Abs. 3 BGG)
+- **Sachverhalt**: A. wurde mit Strafbefehl des Stadtrichteramts der Stadt Zürich vom 1. Februar 2024 aufgrund von acht Parkvorfällen wegen mehrfacher fahrlässiger Verletzung der Verkehrsregeln (Überschreiten der zulässigen Parkzeit und Falschparkieren) mit einer Busse von Fr. 380.-- bestraft (Ersatzfreiheitsstrafe von 4 Tagen). Das Bezirksgericht Zürich (10. Abteilung, Einzelgericht) sprach sie bezüglich eines Vorfalls frei, bestätigte die übrigen sieben Schuldsprüche und verhängte eine Busse von Fr. 340.-- (Ersatzfreiheitsstrafe von 3 Tagen). Auf ihre Berufung hin sprach das Obergericht des Kantons Zürich (I. Strafkammer; Urteil vom 21. Oktober 2025, SU250020-O/U/cwo) sie bezüglich eines weiteren Parkvorfalls frei, verwies im Übrigen aber auf die erstinstanzliche Strafzumessung und bestätigte dieselbe Busse von Fr. 340.-- (Ersatzfreiheitsstrafe von 3 Tagen).
+- **Kernaussage**: Teilweise Gutheissung, Aufhebung des angefochtenen Urteils und Rückweisung an die Vorinstanz zur neuen Entscheidung; im Übrigen Abweisung, soweit Eintreten (I. strafrechtliche Abteilung, 3er-Besetzung: Bundesrichter von Felten [präsidierendes Mitglied], Bundesrichter Glassey, nebenamtliche Bundesrichterin Lötscher; Gerichtsschreiber Ranzoni; Gerichtskosten Fr. 1'500.-- für die Beschwerdeführerin, Parteientschädigung Fr. 1'500.-- zulasten des Kantons Zürich). Während die Rügen zu Verbotsirrtum (Art. 21 StGB), Diskriminierungsverbot und Opportunitätsgrundsatz (Art. 52 StGB) erfolglos blieben (E. 1 und 2), griff die Strafzumessungsrüge durch:
+  1. *Grundsätze (Art. 47 und 50 StGB)*: Das Bundesgericht bestätigt die ständige Praxis zur zurückhaltenden Kognition, zur Begründungspflicht in den Grundzügen ohne Zahlen- oder Prozentzwang sowie zur Reparatur-Regel (E. 3.2.1; u. a. mit Hinweis auf BGE 149 IV 217 E. 1.1; 144 IV 313 E. 1.2; 136 IV 55 E. 5.6; 134 IV 17 E. 2.1; 127 IV 101 E. 2c).
+  2. *Teilfreispruch und Verschlechterungsverbot (Art. 391 Abs. 2 StPO)*: Massgeblich für die *reformatio in peius* ist das Dispositiv. Ein teilweiser Freispruch im Rechtsmittelverfahren muss gestützt auf das Verschlechterungsverbot zwar «nicht automatisch eine mildere Bestrafung als vor erster Instanz» nach sich ziehen; «[g]elangt die Berufungsinstanz trotz zusätzlicher Freisprüche zur gleichen Strafe wie die erste Instanz, hat sie dies jedoch zu begründen» (E. 3.2.2; mit Verweis auf die Urteile 6B_322/2024 v. 17.11.2025 E. 4.1, 6B_46/2024 v. 16.7.2025 E. 1.1 und 6B_461/2018 v. 24.1.2019 E. 11.2).
+  3. *Verletzungsfolge (Art. 112 Abs. 1 lit. b und Abs. 3 BGG)*: Weil die Vorinstanz für sechs Übertretungen zur selben Busse gelangte wie das Bezirksgericht für sieben Übertretungen und den Teilfreispruch nicht explizit berücksichtigte bzw. nicht begründete, ist die Strafzumessung durch das Bundesgericht nicht überprüfbar. Das Urteil erweist sich als unvollständig und ist aufzuheben und zurückzuweisen (E. 3.3; Verzicht auf Vernehmlassungen nach Art. 102 Abs. 1 BGG).
+- **Einschlägig für**: Abs. A (Anwendbarkeit / kein blosser Verweis), E (Rückweisung), F (Berufungs-/Beschwerdeverfahren)
+- [Urteil auf relevancy.bger.ch](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-12-2026-6B_958-2025&lang=de&type=show_document)
 
 ### BGer, 6B_655/2026 v. 11.11.2026, E. 2.2.4–2.2.6, 2.8.2 und 2.9
 - **Thema**: Verzicht auf bezifferte Asperation unter dem Verschlechterungsverbot (Art. 391 Abs. 2 StPO); Begründungspflicht der Berufungsinstanz (Art. 50 StGB, Art. 112 Abs. 1 lit. b BGG)
@@ -218,4 +232,4 @@ Grundlage der Kommentierung: Entscheide des Bundesgerichts (publiziert und nicht
 
 ---
 
-*Letzte Aktualisierung: 2026-12-21. Alle Zitate maschinell geprüft: BGE/BGer via entscheidsuche.ch (inkl. 6B_655/2026, Volltext zudem lokal verifiziert); die zum jeweiligen Zeitpunkt noch nicht indexierten Entscheide 6B_814/2025 und 6B_710/2025 via swiss-caselaw/opencaselaw (Volltext), verlinkt über die opencaselaw-Rückfallebene. Gesetzestext: Fedlex SR 311.0 (Konsolidierung 1. Oktober 2026).*
+*Letzte Aktualisierung: 2026-12-30. Alle Zitate maschinell geprüft: BGer 6B_958/2025 v. 10.12.2026 direkt ab relevancy.bger.ch/php/aza (HTTP 200, Volltext geprüft); übrige BGE/BGer via entscheidsuche.ch (inkl. 6B_655/2026, Volltext zudem lokal verifiziert); die zum jeweiligen Zeitpunkt noch nicht indexierten Entscheide 6B_814/2025 und 6B_710/2025 via swiss-caselaw/opencaselaw (Volltext), verlinkt über die opencaselaw-Rückfallebene. Gesetzestext: Fedlex SR 311.0 (Konsolidierung 1. Oktober 2026).*

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 278 StPO"
 weight: 99
 date: 2026-11-20
-lastmod: 2026-12-17
+lastmod: 2026-12-30
 description: "Übersicht der Leitentscheide und weiteren Gerichtsentscheide zu Art. 278 StPO — Zufallsfunde bei geheimen Überwachungsmassnahmen: Genehmigungsvoraussetzungen, Katalogtaten nach Art. 269 StPO, nachträgliche Herabstufung im Sachurteil, Fristen und Vorverwendungsverbot, absolute Beweisverwertungsverbote nach Art. 141 Abs. 1 i.V.m. Art. 277 Abs. 2 StPO, Kaskaden-Überwachung und internationale Rechtshilfe."
 tags: ["Rechtsprechung", "StPO", "Zwangsmassnahmen", "Geheime Überwachungsmassnahmen", "Zufallsfunde", "Genehmigungsverfahren", "Beweisverwertungsverbot", "Katalogtaten"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme des Fünferbesetzungs-Entscheids BGer 7B_54/2026 vom 10. Dezember 2026 (DE, teilweise Gutheissung) unter «Weitere Entscheide»: Kaskaden-Zufallsfund, Präzisierung zu BGE 140 IV 40 E. 4.2–4.3 (aktenkundige und überprüfbare richterliche Genehmigung der Primärüberwachung als Minimalgarantie; blosse Parteibehauptung im Genehmigungsgesuch genügt nicht; Rückweisung zur Aktenvervollständigung und Akteneinsicht) sowie dringender Tatverdacht bei qualifizierter Geldwäscherei im frühen Untersuchungsstadium (E. 2.4–2.5, 3). Volltext, Besetzung und Dispositiv direkt auf relevancy.bger.ch (HTTP 200) verifiziert und dorthin verlinkt."
   - date: 2026-12-17
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -18,7 +22,7 @@ revisions:
 
 ← [Zurück zu Art. 278 StPO](../)
 
-Die Rechtsprechung zu Art. 278 StPO betrifft die Voraussetzungen, das gerichtliche Genehmigungsverfahren und die Rechtsfolgen von Zufallsfunden bei geheimen Überwachungsmassnahmen (Art. 269 ff., Art. 280 ff. StPO). Kernfragen der Judikatur sind das Erfordernis einer Katalogtat (Art. 269 Abs. 2 StPO) samt deren Fortbestand bei nachträglicher sachrichterlicher Herabstufung (BGer 6B_461/2024), die Rechtsnatur der Frist zur Einleitung des Genehmigungsverfahrens («unverzüglich», Abs. 3), die absolute Unverwertbarkeit nicht genehmigter Zufallsfunde (Art. 277 Abs. 2 i.V.m. Art. 141 Abs. 1 StPO), die Zulässigkeit sogenannter Kaskaden-Überwachungen sowie die Abgrenzung zu ausländischen Massenüberwachungen (BGE 150 IV 139).
+Die Rechtsprechung zu Art. 278 StPO betrifft die Voraussetzungen, das gerichtliche Genehmigungsverfahren und die Rechtsfolgen von Zufallsfunden bei geheimen Überwachungsmassnahmen (Art. 269 ff., Art. 280 ff. StPO). Kernfragen der Judikatur sind das Erfordernis einer Katalogtat (Art. 269 Abs. 2 StPO) samt deren Fortbestand bei nachträglicher sachrichterlicher Herabstufung (BGer 6B_461/2024), die Rechtsnatur der Frist zur Einleitung des Genehmigungsverfahrens («unverzüglich», Abs. 3), die absolute Unverwertbarkeit nicht genehmigter Zufallsfunde (Art. 277 Abs. 2 i.V.m. Art. 141 Abs. 1 StPO), die Zulässigkeit sowie Aktenkundigkeit der Primärgenehmigung bei sogenannten Kaskaden-Überwachungen (BGE 140 IV 40, BGer 7B_54/2026) sowie die Abgrenzung zu ausländischen Massenüberwachungen (BGE 150 IV 139).
 
 ## Leitentscheide (BGE und zur Publikation vorgesehene Urteile)
 
@@ -89,6 +93,14 @@ Die Rechtsprechung zu Art. 278 StPO betrifft die Voraussetzungen, das gerichtlic
 ---
 
 ## Weitere Entscheide (BGer, BStGer, kantonal)
+
+### [BGer 7B_54/2026 vom 10. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-12-2026-7B_54-2026&lang=de&type=show_document) (II. strafrechtliche Abteilung, Fünferbesetzung) — E. 2.4.1–2.4.4, 2.5.3–2.5.7, 3
+
+- **Thema**: Kaskaden-Zufallsfund (Art. 278 Abs. 2 und 3 StPO); Präzisierung zu BGE 140 IV 40 E. 4.2–4.3 (aktenkundige und überprüfbare richterliche Genehmigung der Primärüberwachung als Minimalgarantie); dringender Tatverdacht wegen qualifizierter Geldwäscherei (Art. 305bis Ziff. 2 StGB) im frühen Untersuchungsstadium.
+- **Sachverhalt**: Seit 2017 ermittelte die Staatsanwaltschaft II des Kantons Zürich in der Aktion «HADAD» u.a. wegen banden- und gewerbsmässiger Geldwäscherei und führte dabei eine Telefonüberwachung gegen B.________ («Apollo») durch, der verdächtigt wurde, grössere Bargeldbeträge von Personen aus Ostafrika entgegenzunehmen und ins Ausland weiterzuleiten. Im weiteren Verlauf gerieten zunehmend «Hercules» (später identifiziert als A.________) und ein mutmasslich von ihm aufgebautes «Hawala-System» in den Fokus. Gestützt auf Zufallsfunde verfügte die Staatsanwaltschaft am 28. März 2019 die rückwirkende Überwachung sowie die Echtzeitüberwachung der Mobiltelefonanschlüsse von A.________; das ZMG Zürich genehmigte die Verwendung der Zufallsfunde und die Überwachungen am 29. März 2019. Es folgten eine GPS-Überwachung eines Personenwagens (ZMG-Genehmigung vom 13. Mai 2019) sowie eine Videoüberwachung des Eingangsbereichs der C.________ SA (ZMG-Genehmigung vom 13. August 2019); sämtliche Massnahmen wurden mehrfach verlängert. Nach Mitteilung vom 10. September 2024 focht A.________ die Verfügungen an und rügte insbesondere, die Genehmigungsverfügungen zur Primärüberwachung gegen B.________ seien nicht aktenkundig und ein dringender Tatverdacht wegen qualifizierter Geldwäscherei fehle mangels Darlegung einer verbrecherischen Vortat. Das Obergericht des Kantons Zürich wies die Beschwerde am 26. November 2025 ab, soweit es darauf eintrat.
+- **Kernaussage**: In Präzisierung von BGE 140 IV 40 E. 4.2–4.3 bestätigt das Bundesgericht zwar, dass die vom Zufallsfund betroffene Person die materielle Rechtmässigkeit der konnexen Primärüberwachung nicht anfechten kann und keinen Anspruch auf vollständige Einsicht in deren Akten hat. Es muss jedoch **überprüfbar sein, dass die konnexen Überwachungen richterlich bewilligt wurden** — insbesondere ob die Bewilligung im Zeitpunkt der Zufallsfundgenehmigung bereits vorlag (E. 2.4.2 und 2.4.4). Weder eine spätere Verlängerungsverfügung mit pauschalem Verweis auf «bisher in der Sache ergangenen Verfügungen» noch die Zufallsfundgenehmigung selbst gaben darüber Aufschluss; die blosse Angabe im Genehmigungsantrag der Staatsanwaltschaft, die Telefonüberwachung von «Apollo» sei am 27. Juni 2018 genehmigt worden, bleibt eine **unbelegte Parteibehauptung** (E. 2.4.3). Weil die Verfahrensrechte der vom Zufallsfund betroffenen Person verhältnismässig stark eingeschränkt sind, verlangt sie im Sinne einer **Minimalgarantie** zu Recht, dass die Genehmigungsverfügungen der Primärüberwachung sowie ihrer Verlängerungen aktenkundig gemacht und ihr zur Einsicht offengelegt werden (E. 2.4.4 und 3). Hingegen wies das Bundesgericht die Rüge fehlenden dringenden Tatverdachts (Art. 269 Abs. 1 lit. a StPO) ab: Im frühen Stadium der Strafuntersuchung genügen wenig genaue, objektiv plausibel in einem Polizeibericht dargestellte Verdachtsmomente (hier regelmässige Bargeldtransfers von mehreren Fr. 10'000.-- in den Nahen Osten ohne erkennbare legale Erwerbstätigkeit der Geldlieferanten), ohne dass die einzelnen Tatbestands- und Qualifikationsmerkmale oder die konkreten Vortaten der Geldwäscherei bereits genauer bezeichnet werden müssten; massgebend ist allein die Verdachtslage im Zeitpunkt des Genehmigungsentscheids (E. 2.5.3–2.5.7).
+- **Ausgang**: Teilweise Gutheissung der Beschwerde; Aufhebung des Beschlusses des Obergerichts des Kantons Zürich vom 26. November 2025 und Rückweisung zur Vervollständigung der Akten und anschliessenden Gewährung von Akteneinsicht; im Übrigen Abweisung (Gerichtskosten Fr. 1'500.--, Parteientschädigung Fr. 1'500.--).
+- **Einschlägig für**: Art. 278 Abs. 2 und 3 StPO; Art. 269 Abs. 1 lit. a und Abs. 2 lit. a StPO; Art. 305bis Ziff. 2 StGB; Kaskaden-Überwachung; Akteneinsicht und Aktenführungspflicht.
 
 ### [BGer 7B_726/2024 vom 3. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_726_2024) — E. 2.1, 3.2, 3.3.1–3.3.4
 

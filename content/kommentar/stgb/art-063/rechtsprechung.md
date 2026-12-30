@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 63 StGB"
 weight: 99
 date: 2025-06-12
-lastmod: "2026-09-11"
-description: "Übersicht der Rechtsprechung zu Art. 63 StGB — Ambulante Behandlung, Abgrenzung zur stationären Massnahme (Art. 59 StGB), Strafaufschub, Fristberechnung, Verlängerung und Aufhebung."
-tags: ["Rechtsprechung", "StGB", "Ambulante Behandlung", "Massnahme", "Strafaufschub", "Fristberechnung", "Verlängerung", "Allgemeiner Teil"]
+lastmod: 2026-12-30
+description: "Übersicht der Rechtsprechung zu Art. 63 StGB — Ambulante Behandlung, Abgrenzung zur stationären Massnahme (Art. 59 StGB), Strafaufschub, Weisungen, Fristberechnung, Verlängerung und Aufhebung."
+tags: ["Rechtsprechung", "StGB", "Ambulante Behandlung", "Massnahme", "Strafaufschub", "Weisungen", "Fristberechnung", "Verlängerung", "Allgemeiner Teil"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_751/2025 vom 19. November 2026 (publiziert am 30.12.2026) ergänzt: Strafaufschub (Art. 63 Abs. 2 StGB), Verhältnismässigkeit einer Alkoholabstinenz-Weisung (Art. 63 Abs. 2 Satz 2 StGB) und Anrechnung von Ersatzmassnahmen analog Art. 51 StGB. Direkt ab relevancy.bger.ch/php/aza im Volltext abgerufen und verlinkt (HTTP 200, ISO-8859-1); übrige Entscheide nicht erneut geprüft."
   - date: 2026-09-11
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -54,6 +58,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und kantonale Obergerichte)
+
+### [BGer 7B_751/2025 vom 19. November 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F19-11-2026-7B_751-2025&lang=de&type=show_document) E. 3–5 — **Verweigerung des Strafaufschubs, Alkoholabstinenz-Weisung und Anrechnung von Ersatzmassnahmen**
+- **Thema**: Ausnahmecharakter des Strafaufschubs nach Art. 63 Abs. 2 StGB (Abgrenzung zwischen Gutachter und Bewährungshilfe); Verhältnismässigkeit einer Alkoholabstinenz-Weisung (Art. 63 Abs. 2 Satz 2 StGB); Anrechnung von Ersatzmassnahmen analog Art. 51 StGB.
+- **Sachverhalt**: A. wurde vom Kantonsgericht St. Gallen wegen mehrfacher sexueller Handlungen mit einem Kind, versuchter sexueller Handlungen mit einem Kind sowie mehrfacher Pornografie zu 24 Monaten Freiheitsstrafe verurteilt (unter Anrechnung von 92 Tagen Untersuchungshaft und 100 Tagen Ersatzmassnahmen sowie Feststellung einer Verletzung des Beschleunigungsgebots). Zugleich ordnete das Kantonsgericht eine ambulante Behandlung nach Art. 63 StGB ohne Strafaufschub sowie Bewährungshilfe und die Weisung vollständiger Alkoholabstinenz samt Suchtmittelkontrollen an. Vor Bundesgericht verlangte A. den Strafaufschub, die Lockerung der Weisung auf «sozialen Konsum» sowie die Anrechnung von 321 statt 100 Tagen Ersatzmassnahmen (darunter rund 155 Tage Wohnsitzauflage ausserhalb der Wohngemeinde). Das Bundesgericht wies die Beschwerde ab.
+- **Kernaussage**: Schliesst sich ein Sachverständiger in einer ergänzenden Stellungnahme den Verlaufsberichten «vollumfänglich» an, ohne die dortige Empfehlung der Bewährungshilfe zum Strafaufschub in seine eigene Schlussfolgerung aufzunehmen, muss das Gericht dies nicht als gutachterliche Aufschubempfehlung verstehen; ein günstiges bisheriges Umfeld, Schutzfaktoren und ein drohender Therapeutenwechsel begründen für sich allein keine erhebliche Beeinträchtigung des Behandlungserfolgs durch den Strafvollzug (E. 3.4). Fehlt es bereits an der Vordringlichkeit, kann die Ungefährlichkeit offenbleiben (E. 3.5). Eine vollständige Alkoholabstinenz-Weisung bleibt bei Alkoholbezug der Tat, noch laufender Deliktbearbeitung und geringer subjektiver Belastung auch dann verhältnismässig, wenn der Gutachter eine Lockerung zu «sozialem Konsum» bloss als möglich («könnte»), nicht aber als erforderlich bezeichnet (E. 4.3). Bei der Anrechnung von Ersatzmassnahmen analog Art. 51 StGB kommt dem Gericht ein erheblicher Ermessensspielraum zu: Eine 155-tägige Wohnsitzauflage ohne Einschliessungspflicht ausserhalb der Arbeitszeit entspricht keiner Halbgefangenschaft; es besteht weder eine Pflicht zur gesonderten Umrechnung einzelner Auflagen noch eine Bindung an eine schematische Prozentquote, und eine Verletzung des Beschleunigungsgebots rechtfertigt für sich allein keine zusätzliche Anrechnung (E. 5.2–5.5).
+- **Einschlägig für**: Art. 63 Abs. 2 StGB, Art. 51 StGB, Art. 237 StPO, Art. 189 StPO.
+
+---
 
 ### [BGer 6B_247/2026 vom 24. Juli 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-247-2026_2026-07-24.html) E. 1.5 — Abgrenzung zu Art. 59 StGB und Kompetenzordnung bei Art. 63 Abs. 3 StGB
 - **Thema**: Abgrenzung ambulante vs. stationäre Behandlung; Zeitliche Schranke und behördliche Kompetenz bei vorübergehender stationärer Einleitung.

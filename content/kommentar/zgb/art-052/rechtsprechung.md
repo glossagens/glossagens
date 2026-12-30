@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 52 ZGB"
 weight: 99
 date: 2026-12-02
-lastmod: 2026-12-02
+lastmod: 2026-12-30
 description: "Übersicht der Entscheide zu Art. 52 ZGB: Eintragungsanspruch und Registerkognition, Zweckabgrenzung beim Verein, Familien- und kirchliche Stiftungen nach 2016, unzulässiger Zweck und Rechtsfolgen, Durchgriff."
 tags: ["Rechtsprechung", "ZGB", "Juristische Personen", "Handelsregister", "Rechtspersönlichkeit", "Stiftung", "Verein"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 5A_513/2026 vom 18.11.2026 (FR, publiziert 30.12.2026). Volltext direkt von relevancy.bger.ch (php/aza, HTTP 200, ISO-8859-1) geprüft (Sachverhalt, Dispositiv, E. 5.1–5.2). Kein Audit-Lauf."
   - date: 2026-12-02
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -30,6 +34,7 @@ revisions:
 
 | Entscheid | Thema | Kernaussage |
 |---|---|---|
+| [BGer 5A_513/2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F18-11-2026-5A_513-2026&lang=fr&type=show_document) vom 18.11.2026 | Stiftung; angeblich widerrechtlicher Zweck; vorfrageweise Prüfung im SchKG-Verfahren; Treuwidrigkeit (Art. 2 ZGB) | *Sachverhalt:* Mitgründer und ehemalige Organe einer gemeinnützigen Stiftung (wegen qualifizierter ungetreuer Geschäftsbesorgung verurteilt) bestreiten erst im Zwangsvollstreckungsverfahren deren Rechtspersönlichkeit nach Art. 52 Abs. 3 ZGB. *Kernaussage:* Die SchKG-Aufsichtsbehörde besitzt eine weitergehende Kognition als das Betreibungsamt und ist an frühere vorfrageweise Erwägungen nicht gebunden (Korrektur der Vorinstanz, E. 5.1–5.2); die Frage einer Schwelle analog BGE 140 II 255 E. 5.4 bleibt offen. Sachwaltereinsetzung und Verurteilung wegen ungetreuer Geschäftsbesorgung zum Nachteil der Stiftung sprechen gegen Nichtigkeit *ab initio*. Zudem verstösst die erstmalige Rüge erst in der Zwangsvollstreckung gegen Treu und Glauben (Art. 2 ZGB); Beschwerde abgewiesen (E. 5.2, Dispositiv). |
 | [BGer 5A_368/2022](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-368-2022_2023-08-24.html) vom 24.08.2023 | Kirchliche Stiftung; Aufsicht; Registerkognition | Das Handelsregister lehnt die Eintragung nur ab, wenn sie offensichtlich und unzweideutig dem Recht widerspricht (E. 3.4.2); das EHRA hat seine Prüfungskompetenz überschritten (E. 3.8); Rückweisung zur Suspendierung und Unterbreitung der Aufsichtsfrage. |
 | [BGer 5A_669/2022](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-669-2022_2024-02-02.html) vom 02.02.2024 | Altrechtliche Familienstiftung mit Unterhaltszweck | Nur seit dem 1.1.2016 errichtete Stiftungen brauchen die Eintragung zur Persönlichkeit (E. 4.6.2); Zweck nach Art. 335 ZGB unzulässig, Eintragung durfte verweigert werden (E. 4.7.1.1); Teilnichtigkeit ist Sache des Zivilgerichts (E. 4.7.2). |
 | [BGer 5A_20/2022](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-20-2022_2022-07-07.html) vom 07.07.2022 | Familienstiftung; Übergangsrecht | Nichteintreten (Streitwert); obiter: Familienstiftungen verlieren die Rechtspersönlichkeit bei fehlender Eintragung nicht, es droht Eintragung von Amtes wegen (E. 1.2.2). |
@@ -49,4 +54,4 @@ revisions:
 1. **Eintragungsanspruch und Kognition:** BGE 120 II 374 (Anspruch) und BGer 5A_368/2022 (offensichtlicher Rechtsverstoss als Ablehnungsschwelle).
 2. **Vereinszweck:** BGE 88 II 209 → BGE 90 II 333 → BGer 1C_497/2021 und 4A_216/2021 (eigenes kaufmännisches Gewerbe als Kriterium).
 3. **Übergangsrecht 2016:** 5A_20/2022, 5A_669/2022 und B-951/2020: Eintragungspflicht ohne Verlust der Rechtspersönlichkeit.
-4. **Unzulässiger Zweck:** BGE 112 II 1, 115 II 401, 133 III 593 (gelebter Zweck, Mittel); Rechtsfolgen nach Rechtsform (ex nunc bei AG, ex tunc bei Verein und Stiftung).
+4. **Unzulässiger Zweck:** BGE 112 II 1, 115 II 401, 133 III 593 (gelebter Zweck, Mittel); Rechtsfolgen nach Rechtsform (ex nunc bei AG, ex tunc bei Verein und Stiftung); Abgrenzung zur ungetreuen Geschäftsbesorgung durch Organe, vorfrageweise Kognition im SchKG-Verfahren und Schranke von Art. 2 ZGB bei erstmaliger Rüge in der Zwangsvollstreckung (BGer 5A_513/2026).

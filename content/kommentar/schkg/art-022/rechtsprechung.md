@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 22 SchKG"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-09-13
+lastmod: 2026-12-30
 description: "Übersicht der Rechtsprechung zu Art. 22 SchKG — Nichte Verfügungen, Rechtsmissbrauch, amtswegige Feststellung, Freihandverkauf, Verlustschein, Arrestbefehl, Grenzkasuistik."
 tags: ["Rechtsprechung", "SchKG", "Nichtigkeit", "Rechtsmissbrauch", "Aufsichtsbeschwerde", "Grenzkasuistik"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung: BGer 5A_513/2026 vom 18.11.2026 (publiziert am 30.12.2026; Nichtigkeit von Betreibungen einer angeblich nichtigen Stiftung, Kognition der Aufsichtsbehörde nach Art. 20a Abs. 2 Ziff. 2 SchKG, fehlende Bindung an präjudizielle Feststellungen, Treuwidrigkeit nach Art. 2 ZGB). Volltext und Link auf relevancy.bger.ch (HTTP 200, FR) wörtlich geprüft."
   - date: 2026-09-13
     by: "Claude Code"
     model: "glm-5.1"
@@ -168,6 +172,18 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
+### [BGer 5A_513/2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F18-11-2026-5A_513-2026&lang=fr&type=show_document) (18. November 2026)
+- **Thema**: Nichtigkeit von Betreibungen einer angeblich nichtigen Stiftung (Art. 52 Abs. 3 ZGB); Kognition der Aufsichtsbehörde (Art. 20a Abs. 2 Ziff. 2 SchKG); keine Bindung an präjudizielle Feststellungen früherer Urteile; Treuwidrigkeit der Nichtigkeitsrüge (Art. 2 ZGB)
+- **Sachverhalt**: Eine 2010 im Handelsregister eingetragene Genfer Stiftung wurde nach Absetzung der früheren Stiftungsräte durch die kantonale Stiftungsaufsicht (ASFIP, 2016) im Rahmen eines Strafverfahrens wegen qualifizierter ungetreuer Geschäftsbesorgung (nicht aber wegen Betrugs) rechtskräftig mit Schadenersatzansprüchen aus Art. 41 OR sowie einer Prozessentschädigung (Art. 433 Abs. 1 StPO) begünstigt (bestätigt durch BGer 6B_20/2024 und 6B_34/2024 vom 17. Dezember 2024; Revisionsgesuche erledigt mit BGer 6F_6/2025 und 6F_7/2025 vom 14. März 2025). Als die Stiftung 2025 neun Betreibungen gegen ihre ehemaligen Organe und eine mit diesen verflochtene Vereinigung einleitete, verlangten die Betriebenen per Aufsichtsbeschwerde die Aufhebung bzw. Feststellung der Nichtigkeit: Die Stiftung sei wegen widerrechtlichen Anfangszwecks nach Art. 52 Abs. 3 ZGB *ex tunc* nichtig und nicht betreibungsfähig. Die Genfer Aufsichtsbehörde wies die Beschwerden ab; das Bundesgericht wies die Beschwerde in Zivilsachen (unter Präzisierung der Begründung) ab.
+- **Kernaussage**:
+  1. Eine im Namen einer nicht existierenden Person ohne Rechtspersönlichkeit eingeleitete Betreibung ist nach Art. 22 Abs. 1 SchKG nichtig (E. 5.1, m.H. auf BGE 140 III 175 E. 4.1 und 4.3).
+  2. Während das Betreibungsamt als Verwaltungsbehörde die Rechtsfähigkeit grundsätzlich vermuten darf und erst bei ernsthaften Zweifeln anhand der Akten abklären muss, verfügt die Aufsichtsbehörde im kontradiktorischen Verfahren unter dem Untersuchungsgrundsatz (Art. 20a Abs. 2 Ziff. 2 SchKG, gemildert durch die Mitwirkungspflicht der Parteien) über eine weitergehende Kognition; sie darf ihre Prüfung nicht pauschal dem Prüfmassstab des Betreibungsamts angleichen (E. 5.1 und 5.2).
+  3. Bloss präjudizielle Feststellungen früherer Behörden oder Strafgerichte über die Existenz der Stiftung nehmen nicht an der materiellen Rechtskraft teil und binden die Aufsichtsbehörde nicht (E. 5.2, m.H. auf BGE 148 III 371 E. 5.3.2 und 139 III 126 E. 3.1). Offenbleiben konnte, ob eine Stiftungsnichtigkeit im präjudiziellen Prüfungsverfahren analog zum Steuerrecht nur bei offensichtlichen und schweren Mängeln bejaht werden darf (E. 5.2, m.H. auf BGE 140 II 255 E. 5.4).
+  4. In der Sache war die Annahme einer von Anfang an fehlenden Existenz nicht gerechtfertigt (Kommissärseinsetzung durch die ASFIP; strafrechtliche Verurteilung wegen ungetreuer Geschäftsbesorgung zum Nachteil der Stiftung). Überdies handelten die Beschwerdeführer treuwidrig (Art. 2 ZGB), indem sie die anfängliche Nichtigkeit erst im Vollstreckungsstadium geltend machten, ohne diesen Einwand gegen die Zivilforderungen im Strafverfahren vorzubringen oder die zuständige Behörde anzurufen (E. 5.2).
+- **Einschlägig für**: Art. 22 Abs. 1 SchKG; Art. 20a Abs. 2 Ziff. 2 SchKG; Art. 52 Abs. 3 ZGB; Art. 2 ZGB
+
+---
+
 ## III. Kantonale Rechtsprechung
 
 ### [ZH Obergericht, PS250384](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_PS250384_2026-05-13.pdf) (13. Mai 2026)
@@ -212,4 +228,4 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-09-13*
+*Letzte Aktualisierung: 2026-12-30*

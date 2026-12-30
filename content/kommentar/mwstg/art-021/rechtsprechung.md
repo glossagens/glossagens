@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 21 MWSTG"
 weight: 99
 date: 2026-12-06
-lastmod: 2026-12-06
+lastmod: 2026-12-30
 description: "Übersicht der Entscheide zu Art. 21 MWSTG – von der Steuer ausgenommene Leistungen: Option, Vorsteuerausschluss, Heilbehandlung, Bildung, Sport, Mitgliederbeiträge, Versicherungen, Finanzumsätze und Grundstücke."
 tags: ["Rechtsprechung", "MWSTG", "Steuerausnahmen", "Option", "Vorsteuerabzug", "Bildungsleistungen", "Heilbehandlung"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 9C_296/2026 vom 14.12.2026 und BGer 9C_700/2026 vom 17.12.2026 zur Finanzvermittlung (Art. 21 Abs. 2 Ziff. 19 lit. a und e MWSTG). Beide Entscheide im Volltext direkt auf relevancy.bger.ch (HTTP 200) abgerufen und gegen Sachverhalt, Besetzung, Dispositiv und Erwägungen geprüft."
   - date: 2026-12-06
     by: "Claude Code (Commentary Editor)"
     model: "claude-opus-5-5"
@@ -77,6 +81,16 @@ revisions:
 [BGer 2C_769/2018 vom 11. Januar 2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-769-2018_2019-01-11.html) – E. 2.2–2.4
 * **Sachverhalt:** Ein Osteopath im Kanton Zürich verfügte über die Bewilligung zur Titelführung bei selbständiger Tätigkeit.
 * **Kernaussage:** Entscheidend ist, dass eine kantonal geregelte Zulassung zur selbständigen Berufsausübung besteht; die Bewilligung erfüllt Art. 35 Abs. 1 lit. b MWSTV, die Leistungen sind ab ihrer Erteilung ausgenommen (E. 2.3.2, 2.4). Beschwerde gutgeheissen, Rückweisung.
+
+### Eigenständige Vermittlung von Hypothekarkrediten und Anleihensobligationen
+[BGer 9C_296/2026 vom 14. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F14-12-2026-9C_296-2026&lang=de&type=show_document) – E. 3.1–6
+* **Sachverhalt:** Eine im Bereich der Finanz- und Vermögensplanung tätige AG vermittelte gegen Provision Hypothekarkredite und Anleihensobligationen an Banken und andere Gesellschaften. Die ESTV nahm für die Steuerperioden 2015–2019 eine Steuerkorrektur von Fr. 171'156.- vor und qualifizierte die Provisionen als Entgelt für umfassende Beratungs- bzw. Vermögensverwaltungsleistungen. Das Bundesverwaltungsgericht (A-7215/2025) stellte für 2015 die Verjährung fest und bejahte im Übrigen ausgenommene Vermittlungsleistungen; die ESTV erhob Beschwerde für 2016–2019.
+* **Kernaussage:** Das zulässige Interesse des Vermittlers an einer erfolgreichen Vermittlung und am Vertragsabschluss ist vom unzulässigen Eigeninteresse am spezifischen Vertragsinhalt zu unterscheiden; eine volumenabhängige Provision begründet für sich allein kein Eigeninteresse (E. 4.3, 5.3). Welche Schlüsse aus einer Verletzung der Auskunftspflicht (Art. 68 Abs. 1 MWSTG) zu ziehen sind, unterliegt ausserhalb von Art. 79 MWSTG der freien Beweiswürdigung (Art. 81 Abs. 3 MWSTG) und damit der Willkürprüfung (E. 4.2.1, 4.2.3). Eine Vermittlung von Anleihensobligationen an Vermögensverwaltungskunden ist nur dann Nebenleistung zur steuerbaren Vermögensverwaltung, wenn sie als Ausführungshandlung zu deren Umsetzung erfolgt (E. 5.2.3). Beide Tätigkeiten gelten als eigenständige, nach Art. 21 Abs. 2 Ziff. 19 lit. a bzw. lit. e MWSTG ausgenommene Leistungen, unabhängig davon, ob die Provision dem Kunden zugerechnet werden kann (E. 4.3, 5.3). Mit dem rechtskräftigen Rückweisungsurteil des Bundesgerichts kann die Verjährung für die Steuerperiode 2016 nicht mehr eintreten (E. 6). Beschwerde der ESTV abgewiesen.
+
+### Kundenzufuhr («Business Introducers») und Bezugsteuer bei strukturierten Produkten
+[BGer 9C_700/2026 vom 17. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-9C_700-2026&lang=fr&type=show_document) – E. 3.1–6.4
+* **Sachverhalt:** Eine Gesellschaft für Finanzberatung und Vermögensverwaltung liess durch ausländische Banken massgeschneiderte strukturierte Produkte (eigene ISIN) emittieren und leitete bei Zeichnung einen Teil ihrer Provision an ausländische Unterbeauftragte («Business Introducers» bzw. Prospektionspartner) weiter. Das Bundesverwaltungsgericht (A-7073/2025) bestätigte für die Steuerperioden 2016–2019 die Bezugsteuer auf den Zahlungen an mehrere dieser Partner im Umfang von Fr. 72'881.- zzgl. Verzugszins, während es für eine andere Partnerin (F.________ Ltd) eine ausgenommene Vermittlung bejahte.
+* **Kernaussage:** Zahlungen («finder's fees») für blosse Kundenzufuhr (*démarchage commercial*), Vorstellung vermögender Investoren, Weiterleitung von Unterlagen zur Geldwäschereibekämpfung und vorgelagerte Prospektion fallen mangels kausaler Mitwirkung am Abschluss konkreter Verträge nicht unter den Vermittlungsbegriff von Art. 21 Abs. 2 Ziff. 19 lit. e MWSTG, selbst wenn die Entschädigung nur bei effektivem Produktkauf geschuldet ist (E. 3.2, 4.2 f., 6.2, 6.4). Anders als in BGer 2C_996/2019 E. 5.5 oder bei der gezielt und transaktionsbezogen entschädigten Partnerin F.________ Ltd fehlte eine über die blosse Anbahnung hinausgehende aktive Mittlerrolle (E. 6.2, 6.3.1 f.). Die bezogenen Dienstleistungen unterliegen mangels Steuerausnahme nach Art. 21 Abs. 2 Ziff. 19 lit. e i.V.m. Art. 45a MWSTG der Bezugsteuer (Art. 45 Abs. 1 lit. a MWSTG; im Urteil: Art. 45 ff. MWSTG; E. 3.1 f., 6.4). Beschwerde abgewiesen.
 
 ### Vermittlung als Nebenleistung zur Vermögensverwaltung
 [BGer 9C_62/2026 vom 16. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_009_9C-62-2026_2026-11-16.html) – E. 3.1–3.4.3

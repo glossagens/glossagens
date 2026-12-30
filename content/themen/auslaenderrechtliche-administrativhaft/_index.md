@@ -1,7 +1,7 @@
 ---
 title: "Ausländerrechtliche Administrativhaft"
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-30
 description: "Vorbereitungs-, Ausschaffungs-, Durchsetzungs- und Dublin-Haft nach Art. 73–81 AIG: Haftarten und Voraussetzungen, Untertauchensgefahr, Absehbarkeit des Vollzugs, Beschleunigungsgebot, Höchstdauer, Haftprüfung, Rechtsbeistand und Haftbedingungen."
 tags: ["Ausländerrecht", "Administrativhaft", "Ausschaffungshaft", "Durchsetzungshaft", "Vorbereitungshaft", "Dublin-Haft", "Untertauchensgefahr", "Beschleunigungsgebot", "Haftprüfung", "Zwangsmassnahmen"]
 typ: verfahren
@@ -22,6 +22,10 @@ normen:
   - { gesetz: emrk, art: art-005 }
 stichworte: ["Ausschaffungshaft", "Durchsetzungshaft", "Vorbereitungshaft", "Dublin-Haft", "Administrativhaft", "ausländerrechtliche Haft", "Untertauchensgefahr", "Beschleunigungsgebot", "Haftentlassungsgesuch", "Haftdauer", "Landesverweisung", "Haftbedingungen"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_688/2026 vom 15. Dezember 2026 (publiziert 30.12.2026; Rechtsverweigerungsbeschwerde nach Art. 94 BGG gegen verzögertes zweitinstanzliches Haftprüfungsverfahren in der Ausschaffungshaft nach Nichteintretensentscheid infolge subsidiären Schutzes in Griechenland; 36 Tage Gesamtdauer als Grenzfall). Volltext (FR) direkt von relevancy.bger.ch (HTTP 200) abgerufen; Sachverhalt, Besetzung, Dispositiv und Erwägungen wörtlich geprüft."
   - date: 2026-10-24
     by: "Claude Code"
     model: "claude-sonnet-5-5"
@@ -108,6 +112,8 @@ Nach Art. 76 Abs. 4 AIG sind die Vorkehren für den Vollzug umgehend zu treffen.
 
 Im entschiedenen Fall hatten die Behörden erst einen Monat nach der Inhaftierung ein Ausreisegespräch geführt und das Gesuch um Vollzugsunterstützung gestellt; die Identitätsabklärung bei der Botschaft kam erst nach drei Monaten in Gang. Fehlende Mitwirkung des Betroffenen entlastet die Behörden nicht, wenn sie selbst untätig blieben: Die Ausschaffungshaft verlangt «ein ernsthaft und mit Nachdruck vorangetriebenes hängiges Wegweisungsverfahren» (E. 2.3). Welche Behörde, Bund oder Kanton, die Verzögerung zu verantworten hat, ist unerheblich. Die Beschwerde wurde gutgeheissen.
 
+Vom behördlichen Beschleunigungsgebot bei der Vollzugsvorbereitung (Art. 76 Abs. 4 AIG) zu unterscheiden ist das strenge Beschleunigungsgebot im gerichtlichen Haftprüfungsverfahren nach Art. 31 Abs. 4 BV und Art. 5 Ziff. 4 EMRK (siehe [Gerichtliche Überprüfung](#haftpruefung)).
+
 ---
 
 ## Durchsetzungshaft {#durchsetzungshaft}
@@ -170,6 +176,8 @@ Die Haft wird von der Behörde des für den Vollzug zuständigen Kantons angeord
 
 Verfassung und EMRK gehen darüber hinaus: Wer in Haft ist, kann jederzeit ein Gericht anrufen (Art. 31 Abs. 4 BV, Art. 5 Ziff. 4 EMRK). Der Haftrichter muss ein selbständiges Überprüfungsgesuch entgegennehmen und das Verfahren in die Wege leiten ([BGE 137 I 23](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-137-I-23_2011.html#consideration_2.4.3) E. 2.4.3, E. 2.5); er darf nicht zuwarten, bis die Angelegenheit gegenstandslos wird.
 
+Dieses aus Art. 31 Abs. 4 BV (Spezialnorm zu Art. 29 Abs. 1 BV) und Art. 5 Ziff. 4 EMRK fliessende strenge Beschleunigungsgebot («un principe de célérité strict, qui va au-delà du principe général de célérité») gilt auch vor kantonalen Rechtsmittelinstanzen ([BGer 2C_688/2026 vom 15. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F15-12-2026-2C_688-2026&lang=fr&type=show_document) E. 3.2, mit Verweis auf BGE 122 I 18 E. 2d). Im entschiedenen Fall (Ausschaffungshaft nach Nichteintretensentscheid des SEM infolge subsidiären Schutzes in Griechenland, also nicht im Dublin-Verfahren) rügte der Betroffene eine Verzögerung von 13 Tagen; tatsächlich dauerte das Beschwerdeverfahren vor dem Kantonsgericht Freiburg 29 Tage bis zur Bundesgerichtsbeschwerde, 30 Tage bis zur Wegweisung nach Athen und 36 Tage bis zum kantonalen Urteil (E. 3.3–3.5). Das Bundesgericht wies die Beschwerde ab: Zwar wäre ein kürzeres Verfahren mit knapperen Stellungnahmefristen wünschenswert gewesen, doch könne die Gesamtdauer von 36 Tagen als Grenzfall («même s'il s'agit d'un cas limite») noch als mit Art. 29 Abs. 1 BV und Art. 5 Ziff. 4 EMRK vereinbar gelten (E. 3.6, E. 3.8). Massgeblich war, dass die erstinstanzliche Haftprüfung durch das Zwangsmassnahmengericht von Amtes wegen innert 96 Stunden erfolgt war (Art. 80 Abs. 2 AIG), mehrere vorsorgliche Massnahmengesuche und Eingaben die Verfahrensdauer mitprägten, das Urteil vor Ablauf der bewilligten Haftdauer erging und sich die Dringlichkeit nach Vollzug der Wegweisung spürbar verringert («l'urgence à statuer est sensiblement réduite à la suite de l'exécution du renvoi»; E. 3.6). Ein bewusstes Zuwarten auf den Rückflug liess sich nicht feststellen, zumal das Kantonsgericht materiell entschied und die Beschwerde nicht als gegenstandslos abschrieb (E. 3.7). Der Entscheid ist französisch abgefasst.
+
 ### Rechtsbeistand {#rechtsbeistand}
 
 Die inhaftierte Person hat Anspruch, mit der von ihr bezeichneten Rechtsvertretung mündlich und schriftlich zu verkehren (Art. 81 Abs. 1 AIG). Wird sie im Haftverfahren nicht vertreten, weil die Behörden den Kontakt nicht ermöglicht haben, verletzt das ihren Anspruch auf rechtliches Gehör; die Rechtsvertretung muss die Verhandlung vorbereiten können, wozu rechtzeitige Akteneinsicht gehört ([BGE 139 I 206](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-206_2013.html#consideration_3.1) E. 3.1 f.). Der Anspruch auf unentgeltliche Verbeiständung darf bedürftigen Personen bei der Haftverlängerung nach drei Monaten in der Regel nicht verweigert werden; schliesst sich eine Durchsetzungshaft an eine längere Ausschaffungshaft an, ist ihr Gesuch bereits im erstmaligen mündlichen Verfahren zu bewilligen ([BGE 134 I 92](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-134-I-92_2008.html#consideration_4.1) E. 3 f.; [BGE 139 I 206](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-206_2013.html#consideration_3.3.1) E. 3.3.1).
@@ -177,6 +185,8 @@ Die inhaftierte Person hat Anspruch, mit der von ihr bezeichneten Rechtsvertretu
 ### Weiterzug an das Bundesgericht {#bundesgericht}
 
 Gegen den letztinstanzlichen kantonalen Entscheid über eine Zwangsmassnahme im Ausländerrecht steht die Beschwerde in öffentlich-rechtlichen Angelegenheiten offen. Der Ausschlussgrund von [Art. 83 lit. c Ziff. 4 BGG](/kommentar/bgg/art-083/) steht nicht entgegen, weil die Haft wegen des schweren Eingriffs in die persönliche Freiheit eigenständige Bedeutung hat ([BGE 147 II 49](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-147-II-49_2021.html#consideration_1.1) E. 1.1). Das Bundesgericht tritt trotz zwischenzeitlicher Haftentlassung oder Verlängerung auf die Beschwerde ein, wenn ein Interesse an der Beurteilung der Konventionskonformität fortbesteht (E. 1.2). Neue Tatsachen sind grundsätzlich unzulässig; zugunsten der inhaftierten Person berücksichtigt das Gericht aber Entwicklungen, die ein Haftentlassungsgesuch ausserhalb der Sperrfristen begründen würden ([BGE 147 II 49](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-147-II-49_2021.html#consideration_3.3) E. 3.3; [BGer 2C_66/2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-66-2026_2026-03-03.html) E. 2.3).
+
+Für eine Rechtsverweigerungs- oder Rechtsverzögerungsbeschwerde nach [Art. 94 BGG](/kommentar/bgg/art-094/) richtet sich der Rechtsmittelweg nach dem Grundsatz der Einheit der Verfahren nach der Hauptsache (BGer 2C_688/2026 E. 1.2 f.). Das aktuelle Rechtsschutzinteresse fällt zwar grundsätzlich dahin, sobald die Vorinstanz zwischenzeitlich entschieden hat; das Bundesgericht prüft die Rüge aber dennoch, wenn die beschwerdeführende Person eine Verletzung der EMRK – etwa von Art. 5 Ziff. 4 EMRK i.V.m. Art. 29 Abs. 1 BV im Hinblick auf ein Staatshaftungsverfahren – substantiiert und vertretbar darlegt (*grief défendable*, E. 1.4.1 f. mit Verweis auf BGE 137 I 296 E. 4).
 
 ---
 
@@ -199,6 +209,7 @@ Eine Erkrankung führt nicht ohne Weiteres zur Haftentlassung; erst wenn die Haf
 - **Durchsetzungshaft: Zweck und Asylgesuch beachten.** Ein während der Haft gestelltes Asylgesuch lässt den Haftzweck entfallen ([BGE 140 II 409](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-140-II-409_2014.html#consideration_2.3) E. 2.3); gleichzeitig ist die Haft für lange Dauern besonders begründungsbedürftig.
 - **Rechtsbeistand früh beantragen.** Spätestens bei der Haftverlängerung nach drei Monaten besteht in der Regel ein Anspruch auf unentgeltliche Verbeiständung.
 - **Haftbedingungen frühzeitig rügen.** Wo die Haft nicht in einer spezialisierten Einrichtung vollzogen wird, muss die Behörde die Ausnahme begründen; fehlt die Begründung, ist der Vollzug anfechtbar ([BGE 146 II 201](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-146-II-201_2020.html) E. 8).
+- **Verzögerte Haftprüfung rügen.** Das strenge Beschleunigungsgebot gilt auch vor zweiter Instanz. Bei einer Gesamtdauer von über einem Monat im Beschwerdeverfahren bewegt sich das Gericht im Grenzbereich; eine Rechtsverzögerungsbeschwerde nach [Art. 94 BGG](/kommentar/bgg/art-094/) bleibt bei vertretbarer EMRK-Rüge (*grief défendable*) selbst nach Ergehen des kantonalen Urteils zulässig ([BGer 2C_688/2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F15-12-2026-2C_688-2026&lang=fr&type=show_document) E. 1.4.1 f., 3.2, 3.6).
 - **Dublin-Fälle gesondert behandeln.** Fristen, Höchstdauer und Rechtsschutz richten sich nach Art. 76a und 80a AIG und dem Dublin-Recht, nicht nach den Regeln der Ausschaffungshaft.
 
 ---
@@ -225,6 +236,7 @@ Eine Erkrankung führt nicht ohne Weiteres zur Haftentlassung; erst wenn die Haf
 | [BGE 150 II 57](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-150-II-57_2024.html#consideration_3.3.7) E. 3.3.7 | Polizeigewahrsam im Dublin-Verfahren | Kein Polizeigewahrsam nach kantonalem Recht statt Dublin-Haft. |
 | [BGer 2C_442/2020 vom 24.06.2020](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-442-2020_2020-06-24.html) E. 3.1, 5 | Untertauchensgefahr; Absehbarkeit | Formel zur Untertauchensgefahr; konkrete Hinweise auf realisierbaren Vollzug nötig. |
 | [BGer 2C_66/2026 vom 03.03.2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_2C-66-2026_2026-03-03.html) E. 3.1, 6–7 | Ausschaffungshaft: Prüfraster | Aktuelle Darstellung der Voraussetzungen; Haftfähigkeit und Haftbedingungen. |
+| [BGer 2C_688/2026 vom 15.12.2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F15-12-2026-2C_688-2026&lang=fr&type=show_document) E. 1.2–1.4, 3.2–3.7 | Rechtsverzögerung im Haftprüfungsverfahren ([Art. 94 BGG](/kommentar/bgg/art-094/)) | Eintreten bei *grief défendable* trotz nachträglichen Entscheids; 36 Tage in zweiter Instanz als Grenzfall noch mit Art. 29 Abs. 1 BV und Art. 5 Ziff. 4 EMRK vereinbar. |
 
 ---
 

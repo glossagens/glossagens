@@ -1,7 +1,7 @@
 ---
 title: "Stockwerkeigentum im schweizerischen Sachenrecht: Rechtsnatur, Begründung, Organisation und Streitfragen"
 date: 2026-10-26
-lastmod: 2026-10-26
+lastmod: 2026-12-30
 description: "Umfassender systematischer Überblick über das schweizerische Stockwerkeigentum (Art. 712a–712t ZGB): Rechtsnatur als qualifiziertes Miteigentum, Begründung und Wertquoten, Abgrenzung von Sonderrecht, gemeinschaftlichen Teilen und Sondernutzungsrechten, Organisation der Gemeinschaft, Beschlussfassung, Verwalter, Kostenverteilung, Gemeinschaftspfandrecht und Beschlussanfechtung."
 tags: ["Sachenrecht", "Stockwerkeigentum", "Miteigentum", "Sonderrecht", "gemeinschaftliche Teile", "Sondernutzungsrecht", "Stockwerkeigentümerversammlung", "Wertquote", "Gemeinschaftspfandrecht", "Erneuerungsfonds", "Verwalter"]
 typ: grundlage
@@ -11,6 +11,7 @@ normen:
   - { gesetz: zgb, art: art-646 }
   - { gesetz: zgb, art: art-647a }
   - { gesetz: zgb, art: art-647d }
+  - { gesetz: zgb, art: art-647e }
   - { gesetz: zgb, art: art-648 }
   - { gesetz: zgb, art: art-649b }
   - { gesetz: zgb, art: art-712a }
@@ -26,6 +27,10 @@ normen:
   - { gesetz: zgb, art: art-712r }
 stichworte: ["Stockwerkeigentum", "Miteigentum", "Sonderrecht", "gemeinschaftliche Teile", "Sondernutzungsrechte", "Wertquote", "Stockwerkeigentümergemeinschaft", "Stockwerkeigentümerversammlung", "Beschlussfassung", "doppelte Mehrheit", "Verwalter", "Gemeinschaftspfandrecht", "Erneuerungsfonds", "Beschlussanfechtung", "Ausschluss", "Reglement"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung des zur Publikation vorgesehenen Fünferbesetzungs-Entscheids BGer 5A_243/2026 vom 12. November 2026 (E. 5.3–5.4, E. 6.3–6.4; de-minimis-Regel und objektive Intensitätsschwelle bei Art. 647e Abs. 2 ZGB, Gesamtbetrachtung von Gartenumgestaltungen) sowie Ergänzung von art-647e im Feld normen. Volltext, Besetzung, Dispositiv und Publikationsvermerk direkt auf relevancy.bger.ch (HTTP 200) geprüft; Zitate, Links und Build via pruefen.py und hugo abgeglichen."
   - date: 2026-10-26
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -53,7 +58,7 @@ Dieses rechtliche Spannungsverhältnis zwischen der individuellen Herrschaftsbef
 | **Gemeinschaftliche Teile** | Art. 712b Abs. 2 ZGB | Boden, Tragwerk, Dach, Fassade, zentrale Anlagen zwingend gemeinschaftlich | Gesamtheit der Stockwerkeigentümer |
 | **Gewöhnliche Verwaltung** | Art. 647a ZGB | Laufende Reparaturen, Instandhaltung, administrative Routine | Einfaches Mehr der Köpfe |
 | **Nützliche Bauten / Reglement** | Art. 647d, 712g Abs. 3 ZGB | Werterhöhung, Wirtschaftlichkeit, Erlass/Änderung des Reglements | Qualifiziertes Mehr (Köpfe und Wertquoten) |
-| **Luxuriöse Bauten / Zweck** | Art. 647e, 648 Abs. 2 ZGB | Verschönerung, Bequemlichkeit, Nutzungsänderung der Gesamtanlage | Einstimmigkeit aller Stockwerkeigentümer |
+| **Luxuriöse Bauten / Zweck** | Art. 647e, 648 Abs. 2 ZGB | Verschönerung, Bequemlichkeit, Nutzungsänderung der Gesamtanlage | Einstimmigkeit (Ausnahme: Art. 647e Abs. 2 ZGB ohne dauernde Beeinträchtigung) |
 | **Gemeinschaftspfandrecht** | Art. 712i ZGB | Mittelbares gesetzliches Pfandrecht für Beiträge der letzten 3 Jahre | Anspruch der Gemeinschaft (Realobligation) |
 | **Beschlussanfechtung** | Art. 712m Abs. 2, Art. 75 ZGB | Klage an das Zivilgericht binnen Monatsfrist ab Kenntnisnahme | Einzelner Stockwerkeigentümer gegen Gemeinschaft |
 
@@ -143,6 +148,7 @@ Weil offene Aussenflächen (wie Gartenanteile, Dachterrassen, Balkone oder unged
 * **Rechtsnatur:** Ein Sondernutzungsrecht räumt einem bestimmten Stockwerkeigentümer die Befugnis ein, einen gemeinschaftlichen Teil der Liegenschaft unter Ausschluss aller übrigen Eigentümer exklusiv zu benützen. Der Gegenstand bleibt zwingend im Miteigentum aller.
 * **Entstehung:** Ein Sondernutzungsrecht bedarf einer statutarischen oder vertraglichen Grundlage. In [BGE 136 III 261](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-136-III-261_2010.html#consideration_4.) (E. 4) stellte das Bundesgericht klar: «Ein ausschliessliches Nutzungs- und Gebrauchsrecht an gemeinschaftlichen Teilen bedarf der Grundlage im Reglement oder in einem Beschluss der Stockwerkeigentümergemeinschaft und kann nicht formlos begründet werden». Das blosse langjährige Dulden einer Nutzung begründet kein Recht.
 * **Unterhaltspflichten:** Sofern das Reglement keine abweichende Regelung trifft, obliegt der gewöhnliche Unterhalt (Reinigung, Gartenpflege, Schneeräumung) dem Sondernutzungsberechtigten. Umfassende Erneuerungen und konstruktive Reparaturen (z. B. Flachdachsanierung unter einer Dachterrasse) fallen demgegenüber unter die gemeinschaftlichen Kosten aller Eigentümer nach Wertquoten.
+* **Bauliche Massnahmen:** Die bauliche Verwaltungsbefugnis an gemeinschaftlichen Teilen verbleibt trotz Sondernutzungsrechts grundsätzlich bei der Gemeinschaft; Art. 647 ff. ZGB bleiben anwendbar ([BGer 5A_243/2026 vom 12. November 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F12-11-2026-5A_243-2026&lang=de&type=show_document#:~:text=5.4.%20Vorliegend) E. 5.3, zur Publikation vorgesehen, mit Hinweis auf BGE 141 III 357 E. 3.2). Die Frage, ob dem Berechtigten im Begründungsakt explizite bauliche Ausgestaltungsbefugnisse eingeräumt werden können, ist in der Lehre umstritten und blieb offen; eng zusammenhängende Vorbereitungshandlungen — wie die Rodung der bestehenden Bepflanzung im Vorfeld einer Gartenumgestaltung — dürfen jedenfalls nicht isoliert als blosse Verwaltungshandlung abgetrennt werden, sondern sind mit den Folgemassnahmen «als einheitliche Gesamthandlung zu würdigen» (E. 5.4).
 
 ## Die Stockwerkeigentümergemeinschaft {#gemeinschaft}
 
@@ -199,11 +205,13 @@ Für Beschlüsse über gemeinschaftliche Angelegenheiten verweist Art. 712g Abs.
 | **Notwendige bauliche Massnahmen** | Art. 647c ZGB | Einfaches Mehr der anwesenden Köpfe | Reparatur eines lecken Dachs, Behebung von Heizungsausfällen zur Werterhaltung |
 | **Nützliche bauliche Massnahmen** | Art. 647d Abs. 1 ZGB | **Qualifiziertes Mehr:** Mehrheit aller Stockwerkeigentümer (Köpfe), die zugleich den grösseren Teil der Sache (Wertquoten) vertritt | Fassadenisolation, Einbau einer Photovoltaikanlage, Liftnachrüstung, energetische Sanierung |
 | **Erlass / Änderung des Reglements** | Art. 712g Abs. 3 ZGB | **Qualifiziertes Mehr:** Mehrheit der Köpfe und Wertquoten | Änderung der Hausordnung im Reglement, Anpassung der Kostenverteilschlüssel |
-| **Luxuriöse bauliche Massnahmen** | Art. 647e Abs. 1 ZGB | **Einstimmigkeit** aller Stockwerkeigentümer | Aufwendige Verschönerungen, Errichtung eines Hallenbads oder Luxusgartens |
+| **Luxuriöse bauliche Massnahmen** | Art. 647e Abs. 1 und 2 ZGB | **Einstimmigkeit**; ohne dauernde Beeinträchtigung Nichtzustimmender **qualifiziertes Mehr** (Art. 647e Abs. 2 ZGB) | Aufwendige Verschönerungen, Errichtung eines Hallenbads oder Luxusgartens |
 | **Zweckänderung der Liegenschaft** | Art. 648 Abs. 2 ZGB | **Einstimmigkeit** aller Stockwerkeigentümer | Umwandlung eines reinen Wohnhauses in eine Gewerbe- oder Hotelanlage ([BGE 130 III 441](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-130-III-441_2004.html#consideration_2.)) |
 | **Änderung der Wertquoten** | Art. 712e Abs. 2 ZGB | **Einstimmigkeit** aller Stockwerkeigentümer | Neufestsetzung der Tausendstel nach baulicher Vergrösserung einer Einheit |
 
 In [BGE 144 III 510](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-510_2018.html#consideration_2.2.4) (E. 2.2.4) entschied das Bundesgericht, dass die doppelte Mehrheit bei nützlichen baulichen Massnahmen unter Vorbehalt anderslautender statutarischer Bestimmungen auf die anwesenden bzw. vertretenen Eigentümer abstellt.
+
+Zur Intensitätsschwelle beim Vetorecht gegen luxuriöse bauliche Massnahmen nach Art. 647e Abs. 2 ZGB äusserte sich das Bundesgericht in Fünferbesetzung erstmals in [BGer 5A_243/2026 vom 12. November 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F12-11-2026-5A_243-2026&lang=de&type=show_document#:~:text=6.3.4.%20Dennoch) (zur Publikation vorgesehen; Abweisung, soweit darauf eingetreten wurde). Im Unterschied zu nützlichen Massnahmen nach Art. 647d Abs. 2 ZGB (*erheblich* und dauernd erschwert) verzichtet das Gesetz bei Art. 647e Abs. 2 ZGB auf das Merkmal der Erheblichkeit, sodass «eben nicht nur erhebliche oder unzumutbare, sondern auch leichte Beeinträchtigungen eine Zustimmung der betroffenen Mit- oder Stockwerkeigentümer erfordern» (E. 6.3.3). Eine blosse Betroffenheit genügt indes nicht, damit das Vetorecht nicht zur schikanösen Rechtsausübung nach Art. 2 Abs. 2 ZGB verkommt: «Es ist daher im Zusammenhang mit luxuriösen baulichen Massnahmen an einer im Miteigentum stehenden Sache gemäss Art. 647e ZGB im Sinne einer de minimis Regel von einer minimalen Duldungspflicht auszugehen, weshalb die Beeinträchtigung des Nutzungs- und Gebrauchsrechts für einen Durchschnittsmenschen zumindest eine gewisse Intensität aufweisen und nicht von bloss nebensächlicher Natur sein muss» (E. 6.3.4). Ob die Schwelle überschritten ist, beurteilt sich nach objektiven Kriterien (E. 6.3.4 f.). Im konkreten Fall — nachträgliche Genehmigung einer als luxuriöse Gesamthandlung qualifizierten Gartenumgestaltung mit Rodung, zurückversetzter ein Meter hoher Trockenmauer und Kiesbett (E. 5.4) — verneinte das Bundesgericht eine rechtserhebliche Beeinträchtigung: Allein aus der öffentlich-rechtlichen Baubewilligungspflicht darf «nicht ohne Weiteres auf eine Beeinträchtigung der Nutzungs- und Gebrauchsrechte der Beschwerdeführer im Sinne von Art. 647e Abs. 2 ZGB geschlossen werden» (E. 6.4.1), und hinsichtlich der gerügten Einsehbarkeit hätte dargetan werden müssen, weshalb erst die vollständige Rodung und nicht bereits ein als gewöhnliche Verwaltungshandlung zulässiger Rückschnitt (Art. 647a Abs. 1 ZGB) bzw. eine reglementskonforme Bepflanzung (bis 1,5 m) die Sicht freigegeben hätte (E. 6.4.2). Die Genehmigung mit qualifiziertem Mehr ohne Zustimmung der Beschwerdeführer verstiess daher nicht gegen Bundesrecht (E. 6.4.3).
 
 ### Der Verwalter (Art. 712q–712t ZGB) {#verwalter}
 
@@ -270,12 +278,14 @@ Verletzt ein Stockwerkeigentümer beharrlich seine Pflichten gegenüber der Geme
 * **Haftungsfalle für Beitragsrückstände meiden**: Zwar haftet der Neuerwerber nicht persönlich für Beitragsrückstände des Verkäufers; jedoch haftet seine erworbene Stockwerkeinheit dinglich über das gesetzliche Gemeinschaftspfandrecht (Art. 712i ZGB; BGE 106 II 183). Beim Kaufvertrag sollte stets eine Bestätigung der Verwaltung über die Schuldenfreiheit des Anteils verlangt oder ein Kaufpreisrückbehalt vereinbart werden.
 * **Sondernutzungsrechte sauber verankern**: Aussenparkplätze, Gartenanteile und Terrassen sollten im Reglement exakt vermessen, bezeichnet und bezüglich der Unterhaltslasten geregelt sein. Eine blosse faktische Nutzung ohne statutarische Grundlage vermittelt nach BGE 136 III 261 keinen Rechtsschutz.
 * **Fristen bei Beschlussanfechtungen überwachen**: Die Monatsfrist von Art. 75 ZGB zur gerichtlichen Anfechtung von Versammlungsbeschlüssen ist eine Verwirkungsfrist. Sie beginnt mit Kenntnisnahme des Beschlusses zu laufen. Die Klage muss zwingend gegen die Stockwerkeigentümergemeinschaft erhoben werden (BGE 119 II 404).
+* **Vetorecht gegen luxuriöse Umgestaltungen substanziieren**: Wer sich gegen eine luxuriöse bauliche Massnahme an gemeinschaftlichen Teilen (z. B. eine Gartenumgestaltung) wehrt, muss nachweisen, dass die Massnahme in ihrer Gesamtheit nach objektiven Kriterien eine nicht bloss nebensächliche dauernde Beeinträchtigung bewirkt (*de-minimis*-Schwelle). Der blosse Verweis auf eine Baubewilligungspflicht genügt nicht; bei Rodungen ist aufzuzeigen, weshalb die geltend gemachte Beeinträchtigung (z. B. Einsehbarkeit) nicht bereits durch einen zulässigen Rückschnitt nach Art. 647a Abs. 1 ZGB eingetreten wäre (BGer 5A_243/2026 E. 6.3.4, E. 6.4.1 f.).
 * **Gemeinschaftspfandrecht rechtzeitig anhängig machen**: Um Beitragsforderungen der letzten drei Jahre dinglich zu sichern, muss die Verwaltung unverzüglich vor Ablauf der Dreijahresfrist das gerichtliche Gesuch um Eintragung stellen (BGE 150 III 113).
 
 ## Leitentscheide {#leitentscheide}
 
 | Entscheid | Fundstelle | Gegenstand | Bedeutung für die Praxis |
 |---|---|---|---|
+| BGer 5A_243/2026 (zur Publ. vorg.) | [BGer 5A_243/2026 vom 12.11.2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F12-11-2026-5A_243-2026&lang=de&type=show_document) | Luxuriöse Gartenumgestaltung / Art. 647e Abs. 2 ZGB | Erstmalige Klärung der Intensitätsschwelle beim Vetorecht (E. 6.3.1–6.3.5): auch leichte dauernde Beeinträchtigungen relevant, aber *de-minimis*-Regel und objektiver Durchschnittsmassstab; einheitliche Gesamtbetrachtung von Rodung und Folgemassnahmen (E. 5.4); Beschwerde abgewiesen, soweit eingetreten. |
 | BGE 145 III 121 | [BGE 145 III 121](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-145-III-121_2019.html#consideration_4.3.3) | Rechtsnatur der Gemeinschaft | Unterscheidung zwischen Gesamtheit der Miteigentümer und der Verwaltungsgemeinschaft; Passivlegitimation bei Störungen aus gemeinschaftlichen Bauteilen. |
 | BGE 144 III 510 | [BGE 144 III 510](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-510_2018.html#consideration_2.2.4) | Doppelte Mehrheit | Berechnung der doppelten Mehrheit bei nützlichen baulichen Massnahmen (Art. 647d ZGB); Abstellen auf anwesende/vertretene Eigentümer unter Vorbehalt des Reglements. |
 | BGE 150 III 113 | [BGE 150 III 113](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-150-III-113_2024.html#consideration_6.2.1) | Gemeinschaftspfandrecht | Die Dreijahresfrist nach Art. 712i Abs. 1 ZGB wird durch Rückrechnung ab Stellung des Begehrens um Eintragung des Gemeinschaftspfandrechts berechnet. |

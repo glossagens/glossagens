@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 94 BGG"
 weight: 99
 date: 2026-07-03
-lastmod: 2026-12-17
+lastmod: 2026-12-30
 description: "Übersicht der Entscheide zu Art. 94 BGG (Rechtsverweigerungs- und Rechtsverzögerungsbeschwerde, Fristlosigkeit, Säumnis und Rechtsschutzinteresse)."
 tags: ["Rechtsprechung", "BGG", "Rechtsverweigerung", "Rechtsverzögerung", "Säumnis", "Fristlosigkeit"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 2C_688/2026 vom 15. Dezember 2026 (publiziert am 30.12.2026): Rechtsverzögerungsbeschwerde in ausländerrechtlicher Ausschaffungshaft (subsidiärer Schutz in Griechenland); Eintreten trotz nachträglichen kantonalen Entscheids wegen vertretbarer EMRK-Rüge; 36 Tage Gesamtdauer als Grenzfall noch zulässig. Französischer Originalvolltext direkt von relevancy.bger.ch/php/aza abgerufen (HTTP 200, ISO-8859-1) und wörtlich abgeglichen."
   - date: 2026-12-17
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -51,6 +55,14 @@ revisions:
 ---
 
 ## Weitere Bundesgerichtsentscheide
+
+### [BGer 2C_688/2026 vom 15. Dezember 2026 E. 1.2–1.4.2 und E. 3.1–3.8](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F15-12-2026-2C_688-2026&lang=fr&type=show_document)
+- **Thema**: Rechtsverzögerungsbeschwerde im ausländerrechtlichen Haftprüfungsverfahren; Eintreten bei vertretbarer EMRK-Rüge; 36 Tage Gesamtdauer als Grenzfall
+- **Sachverhalt**: Nach einem Nichteintretensentscheid des SEM (subsidiärer Schutz in Griechenland; bestätigt durch BVGer E-5076/2025 vom 10. Juli 2026) wurde der Beschwerdeführer am 2. Oktober 2026 erneut in Ausschaffungshaft versetzt. Das Freiburger Zwangsmassnahmengericht bestätigte die Haft am 6. Oktober 2026 (innert 96 Stunden, Art. 80 Abs. 2 AIG) bis längstens 1. Dezember 2026. Gegen diesen Entscheid erhob der Betroffene am 7. Oktober 2026 Beschwerde ans Kantonsgericht Freiburg (zwei vorsorgliche Massnahmengesuche wurden am 9. bzw. 14. Oktober 2026 abgewiesen; behördliche Vernehmlassungen vom 21. Oktober 2026). Am 5. November 2026 erhob er Rechtsverzögerungsbeschwerde ans Bundesgericht; am 6. November 2026 (30. Tag) wurde die Wegweisung nach Athen vollzogen, am 12. November 2026 (36. Tag) wies das Kantonsgericht die Beschwerde materiell ab.
+- **Kernaussage**: Auf eine Rechtsverzögerungsbeschwerde nach Art. 94 BGG tritt das Bundesgericht trotz nachträglichen kantonalen Entscheids ausnahmsweise ein, wenn die beschwerdeführende Partei eine Verletzung der EMRK (hier Art. 5 Ziff. 4 EMRK i.V.m. Art. 29 Abs. 1 BV im Hinblick auf eine Staatshaftungsklage) hinreichend begründet und vertretbar geltend macht (*«de manière suffisamment étayée et défendable»*). Materiell gilt im Haftprüfungsverfahren ein strenges Beschleunigungsgebot (Art. 5 Ziff. 4 EMRK, Art. 31 Abs. 4 BV) auch vor der Rechtsmittelinstanz; eine Gesamtdauer von 36 Tagen vor dem Kantonsgericht ist jedoch als Grenzfall (*«cas limite»*) noch vereinbar mit Art. 29 Abs. 1 BV und Art. 5 Ziff. 4 EMRK, wenn die erstinstanzliche Haftkontrolle innert 96 Stunden erfolgte, mehrere Massnahmengesuche und ungesicherte E-Mails eingingen, das Urteil vor Ablauf der Haftdauer erging und die Dringlichkeit nach vollzogener Wegweisung (30. Tag) deutlich reduziert war (Abweisung ohne Gerichtskosten nach Art. 66 Abs. 1 BGG).
+- **Einschlägig für**: Aktuelles Rechtsschutzinteresse (EMRK-Ausnahme), Beschleunigungsgebot, Ausschaffungshaft, Einheit des Verfahrens
+
+---
 
 ### [BGer 5A_1000/2026 vom 7. Dezember 2026 E. 1.1 und E. 5–7](https://mcp.opencaselaw.ch/entscheid/bger_5A_1000_2026)
 - **Thema**: Rechtsverzögerung bei Suspensiveffektentscheiden im Erwachsenenschutz

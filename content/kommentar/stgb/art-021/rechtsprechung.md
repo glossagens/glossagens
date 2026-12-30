@@ -2,9 +2,14 @@
 title: "Rechtsprechung zu Art. 21 StGB"
 weight: 99
 date: 2026-09-07
-lastmod: 2026-09-07
+lastmod: 2026-12-30
 description: "Übersicht der massgebenden Rechtsprechung zu Art. 21 StGB (Rechtsirrtum): Unrechtsbewusstsein, Unvermeidbarkeit, behördliche Auskünfte, anwaltlicher Rat und obligatorische Strafmilderung."
 tags: ["Rechtsprechung", "StGB", "Rechtsirrtum", "Schuld", "Strafmilderung", "Allgemeiner Teil"]
+revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 6B_958/2025 vom 10.12.2026 (publiziert am 30.12.2026) unter «II. Weitere Entscheide» ergänzt. Volltext direkt über relevancy.bger.ch (HTTP 200, ISO-8859-1) abgerufen und wörtlich geprüft; übriger Bestand unverändert."
 ---
 
 ## I. Leitentscheide
@@ -47,6 +52,11 @@ tags: ["Rechtsprechung", "StGB", "Rechtsirrtum", "Schuld", "Strafmilderung", "Al
 ---
 
 ## II. Weitere Entscheide
+
+### Kein Verbotsirrtum trotz ausländischem Behindertenausweis nach behördlicher E-Mail-Aufklärung; Abgrenzung Tat- und Rechtsfrage
+* [BGer 6B_958/2025 vom 10. Dezember 2026 E. 1.2–1.4 und 3.3](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F10-12-2026-6B_958-2025&lang=de&type=show_document)
+* **Sachverhalt:** Eine seit zehn Jahren chronisch erkrankte, in ihrer Mobilität erheblich eingeschränkte Frau begründete im Sommer 2023 Wohnsitz im Kanton Zürich und legte beim Parkieren ihren deutschen Schwerbehindertenausweis sowie ein ärztliches Attest aus dem Jahr 2014 hinter die Windschutzscheibe, ohne eine schweizerische Parkkarte für behinderte Personen (Art. 20a Abs. 1 VRV i.V.m. Anhang 3 Ziff. 2 SSV) zu besitzen. Bereits vor August 2023 hatte sie Schritte zur Erlangung der Parkkarte eingeleitet (Ausstellung am 15. Oktober 2023). Mit E-Mail vom 24. August 2023 an die von ihr ausdrücklich als ausschliesslichen Kommunikationskanal gewählte Adresse klärte die Stadtpolizei Zürich sie unmissverständlich darüber auf, dass der deutsche Ausweis nicht genügt. Sie wurde vom Obergericht Zürich wegen sechs (von ursprünglich acht) Parkverstössen zu einer Busse von Fr. 340.-- verurteilt. Vor Bundesgericht berief sie sich auf Art. 21 StGB, bestritt den E-Mail-Erhalt und rügte u.a. die unveränderte Bussenhöhe trotz Teilfreispruchs.
+* **Kernaussage:** Ob die betroffene Person weiss, dass ihr Verhalten der Rechtsordnung widerspricht, bzw. das unbestimmte Empfinden hat, etwas Unrechtes zu tun, ist eine Sachverhaltsfrage (vor Bundesgericht verbindlich, sofern nicht substanziiert Willkür gerügt wird); Rechtsfrage ist, ob der Irrtum vermeidbar war. Hat eine Person ausdrücklich die ausschliessliche Kommunikation per E-Mail verlangt, trägt sie die Verantwortung für den Zugriff auf ihre elektronische Post. Da ihr spätestens ab der behördlichen Aufklärung vom 24. August 2023 bewusst war, dass sie ohne schweizerische Behindertenparkkarte keine Parkierungserleichterungen nach Art. 20a VRV in Anspruch nehmen durfte, schied ein Verbotsirrtum nach Art. 21 StGB aus. Die teilweise Gutheissung und Rückweisung erfolgte ausschliesslich wegen fehlender Begründung der gleich gebliebenen Bussenhöhe trotz Teilfreispruchs (Art. 112 Abs. 1 lit. b und Abs. 3 BGG, Art. 50 StGB, Art. 391 StPO).
 
 ### Strenge Anforderungen an die Erkundigungspflicht bei Behördenauskünften
 * [BGE 121 IV 109 E. 5b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-121-IV-109_1995.html#consideration_5b)

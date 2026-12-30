@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 124b ZGB"
 weight: 99
 date: 2026-11-09
-lastmod: 2026-11-09
+lastmod: 2026-12-30
 description: "Übersicht der Leitentscheide und kantonalen Rechtsprechung zu Art. 124b ZGB (Ausnahmen vom Vorsorgeausgleich: Verzicht, wichtige Gründe und überhälftige Teilung)."
 tags: ["Rechtsprechung", "ZGB", "Vorsorgeausgleich", "Berufliche Vorsorge", "Scheidungsrecht"]
 revisions:
+  - date: 2026-12-30
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um den Fünferbesetzungs-Entscheid BGer 5A_649/2024 vom 13. November 2026 (nicht genehmigte Trennungskonvention, internationale Scheidungsergänzung, Art. 7d SchlT ZGB, Art. 124b Abs. 1 und 2 ZGB). Volltext direkt von relevancy.bger.ch/php/aza (HTTP 200) abgerufen und wörtlich geprüft."
   - date: 2026-11-09
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -43,6 +47,11 @@ revisions:
 **[BGE 145 III 169 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-145-III-169_2019.html#consideration_3.2)**
 * **Sachverhalt**: Im Rahmen von Eheschutzmassnahmen verlangte die kinderbetreuende Ehefrau vorsorgliche Beiträge für den Aufbau ihrer beruflichen Vorsorge (sog. Vorsorgeunterhalt).
 * **Kernaussage**: Das Bundesgericht stellt klar, dass während der Dauer der Ehe und des Eheschutzverfahrens kein selbständiger Anspruch auf Vorsorgeunterhalt besteht. Die Absicherung von Erwerbsnachteilen infolge Kinderbetreuung erfolgt bei Scheidung primär durch den Vorsorgeausgleich und — für die Zeit nach der Scheidung — gegebenenfalls über eine überhälftige Zuteilung nach Art. 124b Abs. 3 ZGB oder über den nachehelichen Unterhalt (Art. 125 ZGB). Art. 124b Abs. 3 ZGB fängt künftige Vorsorgelücken auf, setzt aber voraus, dass der Pflichtige nicht selbst in die Altersarmut gedrängt wird.
+
+### Keine Umgehung von Art. 124b Abs. 1 ZGB durch nicht genehmigte Trennungskonvention (internationale Scheidungsergänzung)
+**[BGer 5A_649/2024 vom 13. November 2026 E. 4, 5.1, 5.3 und 10.1–10.6](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F13-11-2026-5A_649-2024&lang=fr&type=show_document)** (II. zivilrechtliche Abteilung, Fünferbesetzung, FR)
+* **Sachverhalt**: Die 1977 in Frankreich getrauten Ehegatten (geb. 1952 und 1946; Gütertrennung nach schweizerischem Recht) trennten sich 2004. In einer nicht gerichtlich genehmigten Trennungskonvention von 2007 — zu einem Zeitpunkt, als keiner der beiden über eine 2. Säule verfügte — wurde der Ehefrau u. a. ein Haus in Frankreich zur künftigen Unterhaltssicherung zugewiesen (Verkauf 2017 für EUR 1,625 Mio. zuzüglich SCI-Guthaben von EUR 61'755.--). Erst ab November 2010 schloss sich der selbständig tätige Ehemann aus steuerlichen Gründen freiwillig einer Pensionskasse an und tätigte bis 2012 Einkäufe (CHF 800'000.--, CHF 850'000.-- und CHF 700'000.--). Bei Einleitung des französischen Scheidungsverfahrens am 10. Februar 2014 betrug seine Austrittsleistung CHF 2'591'452.-- (seit 1. Januar 2017 bezog er eine BVG-Rente). Die Cour d'appel de Nîmes erklärte sich 2021 für den Vorsorgeausgleich unzuständig und verweigerte die Genehmigung der Trennungskonvention von 2007. Im schweizerischen Ergänzungsverfahren wies die Cour de justice de Genève die Klage der Ehefrau gestützt auf Art. 124b Abs. 2 ZGB ab, weil die Konvention von 2007 als Indiz einer Vorsorgekompensation zu werten sei, die Ehefrau in Marokko geringere Lebenshaltungskosten habe und der Ehemann älter sei.
+* **Kernaussage**: Das Bundesgericht heisst die Beschwerde der Ehefrau gut und ordnet die hälftige Teilung an (Überweisung von CHF 1'294'617.-- gemäss Dispositiv Ziff. 1). Übergangsrechtlich gilt nach Art. 7d Abs. 1 und 2 SchlT ZGB das neue Recht unabhängig vom Datum der Trennungskonvention (E. 4). Nach Art. 124b Abs. 1 ZGB erlaubt einzig eine gerichtlich genehmigte Scheidungskonvention (Art. 280 Abs. 1 ZPO) eine Abweichung oder einen Verzicht; ein antizipierter Verzicht ausserhalb eines konkreten Scheidungsverfahrens ist ausgeschlossen (Bestätigung von BGer 5A_176/2014 E. 3.3). Die gegenteilige Lehrmeinung unter Berufung auf BGE 145 III 474 wird ausdrücklich verworfen, da dieser Entscheid nur den nachehelichen Unterhalt betrifft, nicht aber den vom Untersuchungs- und Offizialgrundsatz beherrschten Vorsorgeausgleich im öffentlichen Interesse (E. 10.1). Eine nicht genehmigte Trennungskonvention darf auch nicht mittelbar als Indiz oder wichtiger Grund über Art. 124b Abs. 2 ZGB einbezogen werden (E. 10.1). Ebenso wenig begründen der Auslandswohnsitz mit tieferen Lebenshaltungskosten (E. 10.3), ein Altersunterschied von sechs Jahren bei einseitiger Beitragsleistung und bereits erreichtem Rentenalter (E. 10.4), vergleichbare Vermögenslagen bzw. frühere Zuweisungen (E. 10.5) oder die zehnjährige Trennungsdauer vor Einleitung der Scheidungsklage (E. 10.6) einen wichtigen Grund.
 
 ---
 
