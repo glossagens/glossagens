@@ -32,7 +32,8 @@ CACHE = os.path.expanduser("~/.cache/glossagens-belege")
 SPRECHER = ("gericht", "regeste", "vorinstanz", "partei", "lehre")
 DATEIEN = ("_index.md", "rechtsprechung.md")
 LINK = re.compile(
-    r"https://(?:www\.)?(?:entscheidsuche\.ch/(?:docs|view)/|mcp\.opencaselaw\.ch/entscheid/)[^)\s\"<>]+")
+    r"https://(?:www\.)?(?:entscheidsuche\.ch/(?:docs|view)/|mcp\.opencaselaw\.ch/entscheid/)[^)\s\"<>]+"
+    r"|https?://relevancy\.bger\.ch/(?:php/(?:clir|aza)/|cgi-bin/JumpCGI\?id=)[^)\s\"<>]+")
 AUSGANG_WORTE = re.compile(
     r"abgewiesen|weist\b.{0,80}?\bab\b|gutgeheissen|heisst\b.{0,80}?\bgut\b|"
     r"aufgehoben|nicht eingetreten|tritt\b.{0,80}?\bnicht ein\b|bestätig(?:t|en)\b|"
@@ -68,12 +69,44 @@ def basis(url):
     return re.sub(r"^https://www\.", "https://", url.split("#")[0].rstrip(".,;"))
 
 
+def dekodieren(daten):
+    """Bytes einer HTML-Seite als Text. relevancy.bger.ch liefert ISO-8859-1, entscheidsuche UTF-8."""
+    try:
+        return daten.decode("utf-8")
+    except UnicodeDecodeError:
+        m = re.search(rb"charset=[\"']?([\w-]+)", daten[:4000], re.I)
+        name = m[1].decode("ascii").lower() if m else "cp1252"
+        if name in ("iso-8859-1", "latin-1", "latin1"):
+            name = "cp1252"  # wie Browser: enthält auch typografische Anführungszeichen
+        try:
+            return daten.decode(name, errors="replace")
+        except LookupError:
+            return daten.decode("cp1252", errors="replace")
+
+
+def cache_defekt(ziel):
+    """Vor der Zeichensatz-Korrektur gespeicherte HTML-Seiten enthalten Ersatzzeichen statt Umlauten."""
+    if not os.path.exists(ziel + ".html"):
+        return False
+    with open(ziel + ".html", encoding="utf-8") as f:
+        return "\ufffd" in f.read()
+
+
+def kurzname(url):
+    """Lesbarer Name für Meldungen: Dateiname bzw. Dokument-ID bei relevancy.bger.ch."""
+    u = basis(url)
+    m = re.search(r"highlight_docid=(?:atf|aza)%3A%2F%2F([^&]+)", u, re.I)
+    if m:
+        return m[1].replace("%3A", ":")
+    return u.split("JumpCGI?id=", 1)[1] if "JumpCGI?id=" in u else u.rsplit("/", 1)[-1]
+
+
 def holen(url):
     """Liefert (Klartext, HTML oder None) des Entscheids, mit Cache."""
     url = basis(url)
     os.makedirs(CACHE, exist_ok=True)
     ziel = os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest()[:16])
-    if not os.path.exists(ziel + ".txt"):
+    if not os.path.exists(ziel + ".txt") or ("relevancy.bger.ch" in url and cache_defekt(ziel)):
         req = urllib.request.Request(url, headers={"User-Agent": "glossagens-belege/1.0"})
         with urllib.request.urlopen(req, timeout=60) as r:
             daten = r.read()
@@ -87,7 +120,7 @@ def holen(url):
                 text = f.read()
             text = re.sub(r"(\w)-\n\s*(\w)", r"\1\2", text)
         else:
-            roh = daten.decode("utf-8", errors="replace")
+            roh = dekodieren(daten)
             with open(ziel + ".html", "w", encoding="utf-8") as f:
                 f.write(roh)
             text = klartext(roh)
@@ -157,8 +190,18 @@ def letzte_revision_norm(gesetz, art):
 
 
 def urteilsjahr(url):
-    m = re.search(r"_(\d{4})(?:-\d\d-\d\d)?\.(?:html|pdf)$", basis(url))
-    return int(m[1]) if m else None
+    u = basis(url)
+    m = re.search(r"_(\d{4})(?:-\d\d-\d\d)?\.(?:html|pdf)$", u)
+    if m:
+        return int(m[1])
+    m = re.search(r"aza%3A%2F%2F\d\d-\d\d-(\d{4})-", u, re.I)
+    if m:
+        return int(m[1])
+    m = re.search(r"JumpCGI\?id=\d\d\.\d\d\.(\d{4})_", u)
+    if m:
+        return int(m[1])
+    m = re.search(r"atf%3A%2F%2F(\d+)-", u, re.I)
+    return 1874 + int(m[1]) if m else None  # BGE-Band 150 = 2024
 
 
 def pruefen(bundle):
@@ -185,7 +228,7 @@ def pruefen(bundle):
             u, _, anker = m[0].rstrip(".,;").partition("#") if "#" in m[0] else (basis(m[0]), "", "")
             anker = m[0].split("#", 1)[1] if "#" in m[0] else ""
             roh = geladen.get(basis(m[0]), (None, None, None))[1]
-            if anker and roh and f'id="{anker}"' not in roh:
+            if anker and not anker.startswith(":~:") and roh and f'id="{anker}"' not in roh:
                 fehler.append(f"{name}: Anker fehlt im Entscheid: {m[0]}")
 
     ausgang_je_url = {}
@@ -221,16 +264,16 @@ def pruefen(bundle):
             warnungen.append(f"{wo}: Träger spricht als {e['sprecher']}; der Artikel muss das so ausweisen")
             warn_kat["sprecher"] += 1
         if re.search(r"/docs/(?!CH_)", u) and e.get("rechtskraft") != "rechtskraeftig":
-            warnungen.append(f"{wo}: Rechtskraft nicht festgestellt ({u.rsplit('/', 1)[1]})")
+            warnungen.append(f"{wo}: Rechtskraft nicht festgestellt ({kurzname(u)})")
             warn_kat["rechtskraft"] += 1
 
     for u in sorted(belegt - set(ausgang_je_url)):
-        warnungen.append(f"kein Verfahrensausgang protokolliert: {u.rsplit('/', 1)[-1]}")
+        warnungen.append(f"kein Verfahrensausgang protokolliert: {kurzname(u)}")
         warn_kat["ohne_ausgang"] += 1
 
     rev = letzte_revision_norm(gesetz, art)
     if rev:
-        alt = [f"{u.rsplit('/', 1)[1]} ({urteilsjahr(u)})" for u in sorted(links)
+        alt = [f"{kurzname(u)} ({urteilsjahr(u)})" for u in sorted(links)
                if (urteilsjahr(u) or rev) < rev]
         if alt:
             warnungen.append(f"{len(alt)} Entscheide sind älter als die letzte Änderung der Norm ({rev}); "
