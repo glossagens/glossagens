@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 321 StGB"
 weight: 99
 date: 2026-10-28
-lastmod: 2026-11-09
+lastmod: 2026-12-31
 description: "Übersicht der Leitentscheide und Gerichtsentscheide zu Art. 321 StGB (Verletzung des Berufsgeheimnisses): Vertrauensarzt, Anwaltsgeheimnis, Entbindung, Hilfspersonen und Strafantrag."
 tags: ["Rechtsprechung", "StGB", "Berufsgeheimnis", "Anwaltsgeheimnis", "Arztgeheimnis", "Hilfspersonen", "Entbindung"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7B_347/2026 vom 26. November 2026 (FR, Fünferbesetzung, II. strafrechtliche Abteilung, Nichteintreten): Entsiegelung von Kreditkartenabrechnungen im Steuerverwaltungsstrafverfahren nach Art. 50 Abs. 2 VStrR; blosse Zahldaten (Name, Adresse, Betrag) bei Apothekenzahlungen fallen nicht unter das Apotheker-/Arztgeheimnis nach Art. 321 StGB. Volltext direkt auf relevancy.bger.ch (HTTP 200) abgerufen und wörtlich geprüft."
   - date: 2026-11-09
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -66,6 +70,11 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Blosse Zahldaten auf Kreditkartenabrechnungen fallen nicht unter das Apothekergeheimnis (Art. 50 Abs. 2 VStrR)
+**[BGer 7B_347/2026 vom 26. November 2026 E. 3.2 und 4.3](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F26-11-2026-7B_347-2026&lang=fr&type=show_document#:~:text=4.3.3.%20S%27agissant)** (FR, Fünferbesetzung, II. strafrechtliche Abteilung; Nichteintreten)  
+*Sachverhalt:* Im Rahmen einer besonderen Steueruntersuchung wegen Verdachts schwerer Steuerwiderhandlungen (Art. 190 ff. i.V.m. Art. 175 und 176 DBG) liess die Eidgenössische Steuerverwaltung (ESTV) mittels Editionsverfügungen monatliche Kreditkartenabrechnungen bei den Kartenherausgebern F. SA und E. Sàrl beiziehen. Der betroffene Steuerpflichtige verlangte deren Siegelung. Die Beschwerdekammer des Bundesstrafgerichts hiess das Entsiegelungsgesuch der ESTV am 9. Februar 2026 gut (BE.2025.7). Vor Bundesgericht berief sich der Beschwerdeführer einzig noch auf das Apothekergeheimnis nach [Art. 50 Abs. 2 VStrR](https://www.fedlex.admin.ch/eli/cc/1974/1857_1857_1857/de#art_50), da die Abrechnungen von E. Sàrl für die Jahre 2021 und 2022 über 130 Zahlungen an namentlich bezeichnete Apotheken auswiesen.  
+*Kernaussage:* Das Bundesgericht trat auf die Beschwerde mangels hinreichend dargetanem Risiko eines nicht wieder gutzumachenden Nachteils (Art. 93 Abs. 1 lit. a und Art. 42 Abs. 2 BGG) nicht ein. Die Regeln des Arztgeheimnisses gelten zwar grundsätzlich *mutatis mutandis* für Apotheker und schützen an sich auch die Existenz einer Konsultation bzw. des Vertragsverhältnisses ([E. 3.2.1](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F26-11-2026-7B_347-2026&lang=fr&type=show_document#:~:text=3.2.1.%20Les) und E. 3.2.3). Im Unterschied zu eigentlichen medizinischen Unterlagen und ärztlichen Honorarrechnungen, aus denen bereits Feststellungen zu Anamnese, Diagnose oder Therapieverlauf hervorgehen können, begründet die blosse Natur von Kreditkartenabrechnungen jedoch keinen Anschein geschützter Gesundheitsdaten ([E. 4.3.3](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F26-11-2026-7B_347-2026&lang=fr&type=show_document#:~:text=4.3.3.%20S%27agissant)). Apotheken führen neben medizinischen Artikeln auch Kosmetika sowie Körper- und Mundhygieneprodukte; reine Zahldaten — namentlich Name, Adresse und Betrag der Transaktionen — lassen ohne nähere Substanziierung keinen Rückschluss auf die Art der Käufe oder auf den Gesundheitszustand zu (E. 4.3.3–4.3.4; unter Bezugnahme auf TPF 2022 115 E. 3.2.4, [E. 3.2.4](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F26-11-2026-7B_347-2026&lang=fr&type=show_document#:~:text=3.2.4.%20Quant)). Zudem setzte sich die Beschwerde nicht rechtsgenüglich mit der selbständigen vorinstanzlichen Begründung auseinander, wonach der Beschwerdeführer seine Mitwirkungsobliegenheit verletzt hatte ([E. 4.3.1–4.3.2](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F26-11-2026-7B_347-2026&lang=fr&type=show_document#:~:text=4.3.1.%20S%27agissant)).
 
 ### Strafbarkeit des Anwalts bei vorzeitiger Massnahmeeingabe zur Honorarsicherung
 **[BGer 6B_545/2016 vom 6. Februar 2017 E. 2.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-545-2016_2017-02-06.html)**  

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 318 StPO"
 weight: 99
 date: "2026-08-30"
-lastmod: "2026-08-30"
+lastmod: 2026-12-31
 description: "Übersicht der Rechtsprechung zu Art. 318 StPO – Abschluss der Untersuchung, Ankündigung der Schlusserledigung, Beweisanträge und Ablehnungsgründe."
 tags: ["Rechtsprechung", "StPO", "Abschluss der Untersuchung", "Beweisanträge", "Staatsanwaltschaft", "Anklage", "Einstellung", "Vorverfahren"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_997/2026 vom 2. Dezember 2026 in Abschnitt II aufgenommen (Ankündigung der Abschlussmitteilung nach Art. 318 Abs. 1 StPO im Haftverfahren vor Eingang eines Telefonie-Analyseberichts; in dubio pro duriore bei schweren «Vier-Augen»-Sexualdelikten; kein Ausstandsgrund nach Art. 56 lit. f StPO). Prüfweg: direkter Abruf und wörtliche Prüfung am französischen Original-Volltext über relevancy.bger.ch/php/aza (HTTP 200, ISO-8859-1)."
   - date: "2026-08-30"
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -42,6 +46,12 @@ revisions:
 ---
 
 ## II. Weitere Bundesgerichtsentscheide
+
+### [BGer 7B_997/2026 vom 02.12.2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F02-12-2026-7B_997-2026&lang=fr&type=show_document) E. 3.3.1–3.3.2
+- **Thema**: Ankündigung der Anklageabsicht nach Art. 318 Abs. 1 StPO im Haftverfahren; kein Ausstandsgrund (Art. 56 lit. f StPO)
+- **Sachverhalt**: In einer Genfer Strafuntersuchung wegen mutmasslicher schwerer Sexualdelikte zulasten zweier Frauen («Vier-Augen»-Konstellation) und unbefugten Waffenbesitzes stellte der Beschuldigte am 8. Juni 2026 ein Haftentlassungsgesuch. In ihrer begründeten Stellungnahme an das Zwangsmassnahmengericht vom 12. Juni 2026 teilte die Staatsanwältin mit, sie beabsichtige, nach Eingang eines ausstehenden Telefonie-Analyseberichts des Beschuldigten eine Abschlussmitteilung im Hinblick auf die Anklageerhebung (*«avis de prochaine clôture en vue du renvoi en jugement»*) zu erlassen und über die Beweisanträge der Parteien zu befinden. Der Beschuldigte verlangte daraufhin ihren Ausstand wegen Befangenheit; das Bundesgericht wies die Beschwerde ab (Dreierbesetzung, französischer Entscheid).
+- **Kernaussage**: Die in Art. 318 Abs. 1 StPO vorgesehene Pflicht zur schriftlichen Mitteilung der beabsichtigten Schlusserledigung (Einstellung, Strafbefehl oder Anklage) begründet ebenso wenig wie die entsprechende vorläufige Ankündigung im Haftverfahren einen objektiven Anschein der Befangenheit. Die Aussage lässt nicht auf eine endgültige Vorverurteilung schliessen, sondern zeigt bloss an, dass die bisherigen Beweise nach vorläufiger Sicht nicht zu einer Einstellung mangels genügenden Verdachts führen sollen — zumal ausdrücklich der Eingang des Telefonie-Analyseberichts abgewartet wird. Dies gilt umso mehr, als der Grundsatz *in dubio pro duriore* bei Zweifeln namentlich bei schweren «Vier-Augen»-Delikten (*«entre quatre yeux»*) eine Anklageerhebung rechtfertigen kann (E. 3.3.1). Auch die weiteren gerügten Ermittlungsentscheide stellten keine besonders schweren oder wiederholten Fehler dar (E. 3.3.2).
+- **Einschlägig für**: Abs. 1
 
 ### [BGer 1B_585/2021 vom 16.02.2022](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-585-2021_2022-02-16.html) E. 2.1
 - **Thema**: Benachrichtigung geschädigter Personen (Abs. 1bis n.F. 2024)
@@ -115,4 +125,4 @@ revisions:
 
 ---
 
-*Letzte Aktualisierung: 2026-08-30*
+*Letzte Aktualisierung: 2026-12-31*

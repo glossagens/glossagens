@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 317 ZPO"
 weight: 99
 date: 2026-07-18
-lastmod: 2026-08-29
+lastmod: 2026-12-31
 description: "Übersicht der Rechtsprechung zu Art. 317 ZPO — Novenrecht in der Berufung, Unverzüglichkeit, zumutbare Sorgfalt, Offizialmaxime und Klageänderung."
 tags: ["Rechtsprechung", "ZPO", "Berufung", "Noven", "Klageänderung", "Kasuistik"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Obergericht des Kantons Solothurn ZKBER.2026.79 vom 17. Dezember 2026 (E. II.4–II.5) unter III. Kantonale Rechtsprechung ergänzt. Volltext über entscheidsuche.ch geprüft."
   - date: 2026-08-29
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -98,4 +102,13 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-*Letzte Aktualisierung: 2026-08-29*
+### [Obergericht des Kantons Solothurn, ZKBER.2026.79](https://www.entscheidsuche.ch/docs/SO_Omni/SO_OG_004_ZKBER-2026-79_2026-12-17.html) (17. Dezember 2026)
+- **Thema**: Handelsregistereintragung einer neuen Revisionsstelle als echtes Novum im Organisationsmängelverfahren ([Art. 731b OR](/kommentar/or/art-731b/))
+- **Kernaussage**: Wird eine im Berufungsverfahren eingetragene neue Revisionsstelle mit Noveneingabe und Handelsregisterauszug belegt, ist die Eingabe als echtes Novum zum Beweis zuzulassen (Art. 317 ZPO, E. II.4). Ist der gesetzmässige Zustand damit wiederhergestellt, wird das Auflösungsurteil aufgehoben; die Kosten beider Instanzen trägt jedoch die durch ihre Säumnis verfahrensauslösende Gesellschaft (E. II.5).
+- **Konkreter Sachverhalt**: Nachdem die A.___ GmbH auf Aufforderungen des Handelsregisteramts und Fristen bzw. Nachfristen der Amtsgerichtspräsidentin von Solothurn-Lebern nicht reagiert hatte, löste die Vorinstanz die Gesellschaft am 12. Oktober 2026 wegen fehlender Revisionsstelle auf und ordnete ihre Liquidation nach den Vorschriften über den Konkurs an (Verfahren SLZPR.2026.1128-ASLGER). Während des Berufungsverfahrens meldete die Gesellschaft eine neue Revisionsstelle an, die am 1. Dezember 2026 ins Handelsregister eingetragen wurde; mit Noveneingabe vom 7. Dezember 2026 reichte sie den Handelsregisterauszug vom 4. Dezember 2026 ein. Das Obergericht hiess die Berufung gut, hob das erstinstanzliche Urteil auf und auferlegte der Gesellschaft wegen ihrer Säumnis sowohl die erstinstanzlichen Gerichtskosten (CHF 500.00) als auch die obergerichtlichen Kosten (CHF 1'000.00) ohne Zusprechung einer Parteientschädigung.
+- **Einschlägig für**: Art. 317 Abs. 1 ZPO (echte Noven), [Art. 731b OR](/kommentar/or/art-731b/)
+- **Kanton**: Solothurn (SO)
+
+---
+
+*Letzte Aktualisierung: 2026-12-31*

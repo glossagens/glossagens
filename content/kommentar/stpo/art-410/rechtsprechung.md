@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 410 StPO"
 weight: 99
 date: 2026-06-07
-lastmod: 2026-12-14
+lastmod: 2026-12-31
 description: "Übersicht der Entscheide zu Art. 410 StPO — Zulässigkeit und Revisionsgründe"
 tags: ["Rechtsprechung", "StPO", "Revision", "Rechtskraft", "EMRK", "Rückweisungsverfahren", "Bindungswirkung"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 6B_548/2026 vom 9. Dezember 2026 (FR, Dreierbesetzung, Abweisung) unter «XI. Neuere Entscheide (Dezember 2026)»: Abgrenzung von neuem Beweismittel/neuer Tatsache und blosser Neubewertung eines bekannten Fingerabdruckberichts sowie Massgeblichkeit der Gerichtskenntnis (Art. 410 Abs. 1 lit. a StPO). Sachverhalt, Dispositiv und Erwägungen (E. 1.2–1.3, 2.1.2–2.1.4, 2.3–2.7, 3) direkt anhand des französischen Volltexts auf relevancy.bger.ch (HTTP 200, ISO-8859-1) geprüft und direkt dorthin verlinkt."
   - date: 2026-12-14
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -95,6 +99,17 @@ Bestätigung der Rechtsprechung: Ein neues Gutachten mit abweichender Diagnose a
 
 ## XI. Neuere Entscheide (Dezember 2026)
 
+### [BGer 6B_548/2026 vom 9. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F09-12-2026-6B_548-2026&lang=fr&type=show_document) E. 2.1.2–2.1.3, E. 2.5.1–2.5.2 und E. 2.6 (Dreierbesetzung, FR)
+
+- **Thema**: Abgrenzung von neuem Beweismittel/neuer Tatsache und blosser Neubewertung bekannter Beweismittel (Art. 410 Abs. 1 lit. a StPO); Massgeblichkeit der Kenntnis des urteilenden Gerichts; ergänzende Fingerabdruckexpertise; Replikrecht (Randbefund)
+- **Sachverhalt**: Die Chambre pénale d'appel et de révision der Cour de justice des Kantons Genf verurteilte A.________ am 23. September 2022 wegen Mordes zu 13 Jahren Freiheitsstrafe, weil er seine Lebensgefährtin mit einem Messerstich in den Thorax getötet hatte (Beschwerde abgewiesen, soweit darauf einzutreten war, mit BGer 6B_1501/2022 vom 14. Juni 2023). Mit Urteil vom 23. Juli 2026 trat die Vorinstanz auf sein Revisionsgesuch nicht ein (*irrecevable*). A.________ machte eine «problématique scientifique» geltend: Anhand des bereits bekannten Fingerabdruckberichts vom 3. Februar 2020 (der keine Fotografie des Messers *in situ* enthielt) seien die Bedingungen zur Kontrolle der Tragweite des negativen Papillarspurenbefunds auf dem Tatmesser nicht nachvollziehbar, weshalb eine ergänzende technische Expertise einzuholen sei. Das Bundesgericht wies die Beschwerde ab (Dispositiv Ziff. 1).
+- **Kernaussage**:
+  1. *Massgeblichkeit der Gerichtskenntnis (E. 2.1.3, E. 2.5.1)*: Neu im Sinne von Art. 410 Abs. 1 lit. a StPO ist eine Tatsache oder ein Beweismittel, das **dem urteilenden Gericht** im Entscheidzeitpunkt nicht bekannt war und ihm nicht in irgendeiner Form vorgelegt wurde — nicht entscheidend ist, ob eine nicht spezialisierte Partei die Bedeutung oder fehlende methodische Angaben eines im Recht liegenden Berichts zu erkennen vermochte.
+  2. *Keine Revision bei blosser Neubewertung (E. 2.1.2, E. 2.5.2)*: Eine neue Meinung, persönliche Würdigung oder Rechtsauffassung rechtfertigt keine Revision. Da die Vorinstanz im Berufungsverfahren sowohl den Fingerabdruckbericht als auch den Autopsiebericht samt Ergänzung und die Aussagen der Rechtsmediziner gewürdigt hatte und der Beschwerdeführer keine neuen Umstände oder neuen wissenschaftlichen Erkenntnisse anführte, liefen sein Vorbringen und die Forderung nach einer ergänzenden Expertise auf eine blosse Neubewertung bekannter Beweismittel hinaus. Ein Beweismittel wird nicht dadurch neu, dass das Gericht nach seiner Prüfung nicht die gebotenen Schlüsse gezogen, dessen Bedeutung unterschätzt oder dessen Tragweite verkannt hat; solche Rügen betreffen die Beweiswürdigung und sind in den ordentlichen Rechtsmitteln (namentlich der Berufung) vorzubringen.
+  3. *Eventualerwägung zur Erheblichkeit (E. 2.6)*: Ohnehin erwies sich die vorinstanzliche Einschätzung nicht als willkürlich, wonach eine ergänzende Expertise zum negativen Papillarspurenbefund nicht zu einem günstigeren Entscheid führen würde: Das Fehlen von Spuren schliesst die Tatbegehung («le geste») im Licht der übrigen Indizien nicht aus (zudem hatte der Beschwerdeführer eingeräumt, das Messer berührt zu haben, E. 2.4).
+  4. *Replikrecht und Entscheidbegründung (E. 1.2–1.3, E. 3)*: Zwar verletzte die Vorinstanz das verfassungsrechtliche Replikrecht (Art. 29 Abs. 2 BV), indem sie die Duplik der Gegenparteien zusammen mit der Mitteilung zustellte, die Sache sei spruchreif, und ein Fristgesuch abwies; da der Beschwerdeführer jedoch nicht darlegte, welche konkreten und entscheidrelevanten Argumente er vorgebracht hätte, rechtfertigte dies keine Aufhebung. Auch die Rüge einer ungenügenden Entscheidbegründung griff nicht durch.
+- **Einschlägig für**: Art. 410 Abs. 1 lit. a StPO (Neuheit, Erheblichkeit, Abgrenzung Novum vs. Beweiswürdigung); Art. 412 StPO; Art. 29 Abs. 2 BV (Replikrecht im Revisionsverfahren)
+
 ### [BGer 6B_1019/2025 vom 13. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_1019_2025) E. 3.2.1–3.2.2, E. 3.4 und E. 4.3 (Fünferbesetzung)
 
 - **Thema**: Noven im zweiten Berufungsverfahren nach Rückweisung (Art. 107 Abs. 2 BGG) nur unter den Voraussetzungen der prozessualen Revision (Art. 410 Abs. 1 lit. a StPO); Sonderfall des Art. 410 Abs. 1 lit. b StPO
@@ -109,4 +124,4 @@ Bestätigung der Rechtsprechung: Ein neues Gutachten mit abweichender Diagnose a
   - [BGer 6B_1020/2025 vom 13. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_6B_1020_2025) (Motorradlenker, 84 km/h am 4. April 2021; Rückweisungsentscheid `6B_13/2024`; identische Grundsätze zu Bindungswirkung und Art. 410 Abs. 1 lit. a/b StPO in E. 3.2.1–3.2.2 und E. 3.4; Willkür der Beweiswürdigung in E. 4.2.1–4.3).
 - **Einschlägig für**: Art. 410 Abs. 1 lit. a und lit. b StPO; Bindungswirkung von Rückweisungsentscheiden (Art. 107 Abs. 2 BGG); Verhältnis zwischen ordentlichem Rechtsmittelverfahren nach Rückweisung und prozessualer Revision
 
-*Letzte Aktualisierung: 2026-12-14*
+*Letzte Aktualisierung: 2026-12-31*

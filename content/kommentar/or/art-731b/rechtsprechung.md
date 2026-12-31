@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 731b OR"
 weight: 99
 date: 2026-11-01
-lastmod: 2026-12-01
+lastmod: 2026-12-31
 description: "Rechtsprechungsübersicht zu Art. 731b OR: Leitentscheide des Bundesgerichts sowie ergänzende Entscheide und kantonale Praxis zu Organisationsmängeln, Pattsituationen, Sachwaltereinsetzung, Verhältnismässigkeit und Konkursliquidation."
 tags: ["Rechtsprechung", "OR", "Aktienrecht", "Organisationsmangel", "Art. 731b OR"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um OGer SO ZKBER.2026.79 vom 17. Dezember 2026 unter II. Weitere Entscheide (GmbH ohne Revisionsstelle nach unwirksam gewordenem Opting-out infolge Steueramtsmeldung nach Art. 112 Abs. 4 DBG; Eintragung der Revisionsstelle im Berufungsverfahren als echtes Novum nach Art. 317 ZPO hebt erstinstanzliche Auflösung auf; Kosten beider Instanzen zulasten der säumigen Gesellschaft). Volltext via entscheidsuche__search_by_case_number und entscheidsuche__fetch (SO_OG_004_ZKBER-2026-79_2026-12-17) bezogen und wörtlich geprüft."
   - date: 2026-12-01
     by: "Antigravity"
     model: "inherit"
@@ -91,6 +95,11 @@ revisions:
 [OG AR ERZ 21 6 vom 16.03.2021 E. 2.2 (AR GVP 33/2021 Nr. 3822)](https://entscheidsuche.ch/docs/AR_Gerichte/AR_KG_005_OG-ERZ-21-6-ARGVP-20_2021-03-16.pdf)
 * **Sachverhalt**: Das Erstgericht setzte der Gesellschaft eine Nachfrist zur Wahl eines Verwaltungsrats unter Auflösungsandrohung. Die Gesellschaft wählte zwei Wochen vor Urteilsfällung neue Organe und meldete sie beim Handelsregister an, informierte das Gericht jedoch nicht. Das Erstgericht ordnete die Liquidation an; die Gesellschaft focht dies mit Berufung an.
 * **Kernaussage**: Die Behauptungs- und Nachweislast für die rechtzeitige Mängelbehebung obliegt der Gesellschaft. Das Gericht trifft keine Verpflichtung, sich beim Handelsregisteramt über allfällige Anmeldungen von Amtes wegen zu erkundigen. Ein erst in der Berufung vorgelegter Nachweis ist als unechtes Novum nach Art. 317 Abs. 1 ZPO verspätet und unbeachtlich; die Auflösung bleibt geschützt.
+
+### Nachträgliche Eintragung einer Revisionsstelle im Berufungsverfahren als echtes Novum und Kostenfolge
+[OGer SO ZKBER.2026.79 vom 17. Dezember 2026 E. II.1, II.4–II.5](https://www.entscheidsuche.ch/docs/SO_Omni/SO_OG_004_ZKBER-2026-79_2026-12-17.html)
+* **Sachverhalt**: Nach einer Meldung des kantonalen Steueramts gestützt auf Art. 112 Abs. 4 DBG, wonach eine GmbH keine Jahresrechnung gemäss Art. 125 Abs. 2 lit. a DBG eingereicht hatte, forderte das Handelsregisteramt die Gesellschaft am 23. Februar 2026 auf, ihr Opting-out zu erneuern oder eine Revisionsstelle zu bezeichnen. Die Gesellschaft liess diese Frist ebenso ungenutzt verstreichen wie die Aufforderung vom 18. Mai 2026 zur Anmeldung einer neuen Revisionsstelle sowie die gerichtliche Frist (10. Juli 2026) und Nachfrist (25. August 2026; nicht abgeholt) des Richteramts Solothurn-Lebern. Am 12. Oktober 2026 wurde die Auflösung und Konkursliquidation der Gesellschaft angeordnet (Gerichtskosten CHF 500.–). Während des Berufungsverfahrens meldete die Gesellschaft eine neue Revisionsstelle an, welche am 1. Dezember 2026 ins Handelsregister eingetragen wurde; den Handelsregisterauszug vom 4. Dezember 2026 reichte sie mit Noveneingabe vom 7. Dezember 2026 ein.
+* **Kernaussage**: Reicht eine Gesellschaft (hier eine GmbH, Art. 818 i.V.m. Art. 730 OR, Art. 727a Abs. 2 OR) keine Jahresrechnung ein und lässt die nach einer Steueramtsmeldung (Art. 112 Abs. 4 DBG) angesetzte Frist des Handelsregisteramts verstreichen, verliert ihr eingetragenes Opting-out seine Gültigkeit (E. II.1, mit Hinweis auf Praxismitteilung EHRA 2/2024, Ziff. 3). Die erst während des Berufungsverfahrens erfolgte Eintragung der neuen Revisionsstelle im Handelsregister samt eingereichtem Auszug ist als echtes Novum zum Beweis zuzulassen (Art. 317 ZPO); damit ist der gesetzmässige Zustand wiederhergestellt, weshalb die Berufung gutzuheissen und die erstinstanzliche Auflösung aufzuheben ist (E. II.4). Weil die Gesellschaft aufgrund ihrer Säumnis beide Verfahren veranlasst hat, trägt sie dennoch die Gerichtskosten beider Instanzen (CHF 500.– und CHF 1'000.–), und es wird keine Parteientschädigung zugesprochen (E. II.5).
 
 ### Standard zur Streitwertbemessung im kantonalen Verfahren
 [OGer ZH LF200049 vom 11.12.2020 E. IV/2–4](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_001_LF200049_2020-12-11.pdf)

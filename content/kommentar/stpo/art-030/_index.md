@@ -2,10 +2,14 @@
 title: "Art. 30 StPO — Ausnahmen"
 weight: 30
 date: 2026-07-12
-lastmod: 2026-11-03
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 30 StPO – Trennung und Vereinigung von Strafverfahren aus sachlichen Gründen; Verhältnis zum Grundsatz der Verfahrenseinheit (Art. 29 StPO)."
 tags: ["StPO", "Verfahrenseinheit", "Verfahrenstrennung", "Verfahrensvereinigung", "Prozessökonomie", "Gerichtsstand"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aktualisierung mit BStGer BG.2026.89 vom 2. Dezember 2026 (interkantonaler Gerichtsstandskonflikt Zürich–Bern): Verfahrenstrennung ratione personae bei Mittäterschaft (Art. 33 Abs. 2 i.V.m. Art. 34 Abs. 1 StPO) wegen länger dauernder Unerreichbarkeit ausländischer Mitbeschuldigter und Beschleunigungsgebot in Haftsachen; Verweis auf /themen/strafrechtlicher-gerichtsstand/. Volltext über entscheidsuche.ch (CH_BSTG_001_BG-2026-89_2026-12-02) geprüft."
   - date: 2026-11-03
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -59,7 +63,7 @@ In der Rechtsprechung und Literatur werden folgende sachliche Trennungsgründe a
 
 | Trennungsgrund | Erläuterung |
 |----------------|-------------|
-| **Länger dauernde Unerreichbarkeit** eines Mitbeschuldigten | Wenn ein Mitbeschuldigter über längere Zeit unauffindbar ist und das Verfahren dadurch unzumutbar verzögert würde |
+| **Länger dauernde Unerreichbarkeit** eines Mitbeschuldigten | Wenn ein Mitbeschuldigter über längere Zeit unauffindbar ist (oder eine Auslieferung aus dem Heimatstaat unwahrscheinlich erscheint) und das Verfahren dadurch unzumutbar verzögert würde ([BStGer BG.2026.89 E. 2.3.2](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-89_2026-12-02.pdf)) |
 | **Bevorstehende Verjährung** einzelner Straftaten | Wenn bei gemeinsamer Verfolgung die Verjährung einzelner Straftaten droht |
 | **Verfahrensbeschleunigung** | Wenn die getrennte Verfahrensführung eine unnötige Verzögerung vermeiden hilft |
 | **Auslieferung an Drittstaat bei inhaftierten Mitbeschuldigten** | Wenn ein Mitbeschuldigter an das Ausland ausgeliefert wurde und das Beschleunigungsgebot (Art. 5 Abs. 2 StPO) gegenüber den in der Schweiz inhaftierten Mitbeschuldigten einen zügigen Verfahrensabschluss verlangt ([BGer 7B_406/2026 E. 4.2 ff.](https://mcp.opencaselaw.ch/entscheid/bger_7B_406_2026)) |
@@ -67,9 +71,11 @@ In der Rechtsprechung und Literatur werden folgende sachliche Trennungsgründe a
 
 Die Einleitung eines langwierigen Auslieferungsverfahrens im Ausland oder die Auslieferung eines Beschuldigten an einen Drittstaat stellt einen anerkannten sachlichen Trennungsgrund dar ([BGer 7B_406/2026 vom 13. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_406_2026) E. 4.2; BGer 1B_428/2018 vom 7. November 2018 E. 3.2; BGer 6B_1026/2017 vom 1. Juni 2018 E. 1.1). Dies gilt in verstärktem Masse, wenn sich die übrigen Mitbeschuldigten in der Schweiz bereits in Untersuchungshaft oder im vorzeitigen Strafvollzug befinden: Hier verlangt das besondere Beschleunigungsgebot in Haftsachen (Art. 5 Abs. 2 StPO), dass ihr Verfahren nach Klärung der Positionen unverzüglich abgeschlossen wird und nicht durch das Fernbleiben des im Ausland befindlichen Beschuldigten blockiert wird. Eine solche Trennung setzt jedoch voraus, dass keine konkrete Gefahr sich widersprechender Urteile besteht, namentlich weil die Mitbeschuldigten die eigene Schuld nicht einseitig auf den Abwesenden abwälzen ([BGer 7B_406/2026 E. 4.4](https://mcp.opencaselaw.ch/entscheid/bger_7B_406_2026)).
 
+Dieselben Grundsätze greifen im interkantonalen Gerichtsstandskonflikt ([Art. 40 Abs. 2 StPO](art-040); vgl. das Thema [Strafrechtlicher Gerichtsstand](/themen/strafrechtlicher-gerichtsstand/)): Die Beschwerdekammer des Bundesstrafgerichts liess im Streit zwischen Zürich und Bern bei unbestrittener Mittäterschaft (Art. 33 Abs. 2 i.V.m. Art. 34 Abs. 1 StPO) eine Trennung *ratione personae* und damit getrennte Gerichtsstände zu, weil zwei bulgarische Mitbeschuldigte unbekannten Aufenthalts waren (und eine Auslieferung aus Bulgarien wegen des Prinzips der Nichtauslieferung eigener Staatsangehöriger «wohl unwahrscheinlich» wäre), während der dritte Mitbeschuldigte im Kanton Bern in Untersuchungshaft sass und sein Verfahren kurz vor Anklage im abgekürzten Verfahren stand ([BStGer BG.2026.89 vom 2. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-89_2026-12-02.pdf) E. 2.2.2, E. 2.3.1–2.4).
+
 ### 3. Ermittlungstaktische Gründe genügen nicht
 
-Blosse "ermittlungstaktische Gründe" oder die Anordnung von Überwachungen zur Verifizierung, ob tatsächlich Mittäterschaft bzw. Bandenmässigkeit vorliegt, **rechtfertigen es nicht**, vom Grundsatz der Verfahrenseinheit abzuweichen.[^10] Ebenso wenig vermag der blosse Umstand, dass die Staatsanwaltschaft gegen einen Mitbeschuldigten ein **abgekürztes Verfahren** (Art. 358 StPO) durchführen möchte, für sich alleine eine sachliche Ausnahme vom Grundsatz der Verfahrenseinheit zu begründen.[^11]
+Blosse "ermittlungstaktische Gründe" oder die Anordnung von Überwachungen zur Verifizierung, ob tatsächlich Mittäterschaft bzw. Bandenmässigkeit vorliegt, **rechtfertigen es nicht**, vom Grundsatz der Verfahrenseinheit abzuweichen.[^10] Ebenso wenig vermag der blosse Umstand, dass die Staatsanwaltschaft gegen einen Mitbeschuldigten ein **abgekürztes Verfahren** (Art. 358 StPO) durchführen möchte, für sich alleine eine sachliche Ausnahme vom Grundsatz der Verfahrenseinheit zu begründen.[^11] Tritt jedoch die bevorstehende Anklage im abgekürzten Verfahren kumulativ zu Untersuchungshaft des greifbaren Beschuldigten und länger dauernder Unerreichbarkeit ausländischer Mitbeschuldigter hinzu, kann das Beschleunigungsgebot in Haftsachen eine Verfahrenstrennung tragen ([BStGer BG.2026.89 vom 2. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-89_2026-12-02.pdf) E. 2.3.2).
 
 ### 4. Konsequenzen unbegründeter Trennung
 
@@ -127,7 +133,7 @@ Bei getrennten Verfahren ist die **Akteneinsicht an Dritte** nur zu gewähren, w
 
 Das Beschleunigungsgebot steht in einem **Spannungsverhältnis** zum Grundsatz der Verfahrenseinheit. Einerseits dient die Verfahrensvereinigung der Prozessökonomie und damit dem Beschleunigungsgebot. Andererseits kann die Trennung von Verfahren erforderlich sein, um eine unnötige Verzögerung durch die Unerreichbarkeit oder die Auslandabwesenheit eines Mitbeschuldigten zu vermeiden.[^23]
 
-Besonderes Gewicht erlangt das Beschleunigungsgebot in Haftsachen gemäss **Art. 5 Abs. 2 StPO**: Befinden sich Mitbeschuldigte in Untersuchungshaft oder im vorzeitigen Strafvollzug, gebietet das Freiheitsgrundrecht eine vorrangige und beförderliche Erledigung. Das Warten auf die ungewisse Auslieferung oder Einvernahme eines im Ausland inhaftierten Mitbeschuldigten darf nicht dazu führen, dass das Verfahren der in der Schweiz Inhaftierten paralysiert wird ([BGer 7B_406/2026 vom 13. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_406_2026) E. 4.2 f.).
+Besonderes Gewicht erlangt das Beschleunigungsgebot in Haftsachen gemäss **Art. 5 Abs. 2 StPO**: Befinden sich Mitbeschuldigte in Untersuchungshaft oder im vorzeitigen Strafvollzug, gebietet das Freiheitsgrundrecht eine vorrangige und beförderliche Erledigung. Das Warten auf die ungewisse Auslieferung oder Einvernahme eines im Ausland inhaftierten Mitbeschuldigten darf nicht dazu führen, dass das Verfahren der in der Schweiz Inhaftierten paralysiert wird ([BGer 7B_406/2026 vom 13. Oktober 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_406_2026) E. 4.2 f.). Entsprechendes gilt umgekehrt im interkantonalen Gerichtsstandskonflikt, wenn sich ein Mittäter im Kanton der schwersten Tat in Untersuchungshaft befindet, während die übrigen ausländischen Mitbeschuldigten unbekannten Aufenthalts und länger dauernd unerreichbar sind ([BStGer BG.2026.89 vom 2. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-89_2026-12-02.pdf) E. 2.3.2).
 
 ### 2. Gleichbehandlungsgebot (Art. 8 BV, Art. 3 Abs. 2 lit. c StPO)
 
@@ -145,7 +151,7 @@ Art. 29 StPO enthält den **Grundsatz**, dass Straftaten gemeinsam verfolgt und 
 
 ### 2. Art. 33 StPO (Gerichtsstand bei Beteiligung)
 
-Art. 33 StPO regelt die **gerichtsstandmässige Entsprechung** zum Grundsatz der Verfahrenseinheit. Er stellt sicher, dass die an einer Straftat Beteiligten durch dieselbe Behörde verfolgt und beurteilt werden können. Erforderlich ist **objektive Konnexität**, die auch hinsichtlich Vorgesetzter gilt, die sich strafbar gemacht haben können, weil sie die Tat eines Untergebenen nicht verhindert oder gar veranlasst haben.[^26]
+Art. 33 StPO regelt die **gerichtsstandmässige Entsprechung** zum Grundsatz der Verfahrenseinheit. Er stellt sicher, dass die an einer Straftat Beteiligten durch dieselbe Behörde verfolgt und beurteilt werden können. Erforderlich ist **objektive Konnexität**, die auch hinsichtlich Vorgesetzter gilt, die sich strafbar gemacht haben können, weil sie die Tat eines Untergebenen nicht verhindert oder gar veranlasst haben.[^26] Liegen sachliche Gründe im Sinne von Art. 30 StPO vor, kann jedoch im interkantonalen Gerichtsstandskonflikt ausnahmsweise eine Trennung *ratione personae* (nach Beschuldigten) oder *ratione delicti* (nach Delikten) erfolgen und damit ausnahmsweise ein gespaltener Gerichtsstand begründet werden ([BStGer BG.2026.89 vom 2. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-89_2026-12-02.pdf) E. 2.2.2, E. 2.3.1–2.4; vgl. allgemein das Thema [Strafrechtlicher Gerichtsstand und interkantonale Gerichtsstandskonflikte](/themen/strafrechtlicher-gerichtsstand/)).
 
 ### 3. Art. 358 StPO (Abgekürztes Verfahren)
 
@@ -177,6 +183,15 @@ Die Tessiner Staatsanwaltschaft verfügte die Abtrennung des Verfahrens gegen de
 1. **Beschleunigungsgebot (Art. 5 Abs. 2 StPO)**: Die Strafuntersuchung gegen die übrigen elf in der Schweiz befindlichen Mitbeschuldigten war abschlussreif; mehrere von ihnen befanden sich im vorzeitigen Strafvollzug. Ein Zuwarten auf eine spätere Überstellung aus Italien oder eine Rechtshilfe-Einvernahme hätte zu einem ungerechtfertigten Stillstand des gesamten Verfahrens geführt.
 2. **Keine konkrete Gefahr sich widersprechender Urteile**: Keiner der Mitbeschuldigten hatte versucht, die eigene Schuld durch Aussagen auf den ausgelieferten Beschuldigten abzuwälzen. Mangels gegenseitiger Schuldzuweisungen bestand keine reale Gefahr voneinander abweichender Sachverhalts- oder Beweiswürdigungen (E. 4.4).
 3. **Konventions- und Verfassungskonformität**: Das verfassungs- und konventionsrechtliche Gebot eines fairen Verfahrens (Art. 29 Abs. 1 BV; Art. 6 Ziff. 1 EMRK) schliesst eine Verfahrenstrennung bei Mittäterschaft nicht schlechthin aus, sofern die Trennung sachlich geboten ist und keine unlösbaren Widersprüche drohen.
+
+### 5. Interkantonaler Gerichtsstandskonflikt bei unerreichbaren ausländischen Mittätern (Zürich–Bern)
+
+Im Beschluss [BStGer BG.2026.89 vom 2. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-89_2026-12-02.pdf) hatte die Beschwerdekammer des Bundesstrafgerichts einen interkantonalen Gerichtsstandskonflikt (Art. 40 Abs. 2 StPO; vgl. [Strafrechtlicher Gerichtsstand](/themen/strafrechtlicher-gerichtsstand/)) zwischen den Kantonen Zürich und Bern zu beurteilen. Die drei bulgarischen Staatsangehörigen B., C. und D. waren am 14. Juli 2026 bei einem mittäterschaftlich begangenen Taschendiebstahl in Z./ZH verhaftet und am Folgetag gestützt auf ein Rücklieferungsgesuch des kantonalen Migrationsamts aus der Haft entlassen worden. Gegen B. lief im Kanton Bern seit dem 9. Januar 2025 eine Untersuchung unter anderem wegen gewerbs- und bandenmässigen Diebstahls; er wurde der Staatsanwaltschaft Berner Jura Seeland zugeführt und in Untersuchungshaft versetzt. Während Bern das Verfahren gegen B. übernahm, lehnte es die Übernahme für die inzwischen unbekannten Aufenthalts befindlichen C. und D. ab.
+
+Die Beschwerdekammer wies das Gesuch der Oberstaatsanwaltschaft des Kantons Zürich ab und erklärte den Kanton Zürich für die Verfolgung von C. und D. zuständig (Dispositiv Ziff. 1; keine Gerichtsgebühr, E. 3):
+1. **Ausgangspunkt (Einheit des Gerichtsstands)**: Nach der Kombination von Art. 33 Abs. 2 und Art. 34 Abs. 1 StPO wäre grundsätzlich der Kanton Bern als Ort der schwersten Tat eines Mittäters für sämtliche drei Beteiligten zuständig gewesen (E. 2.2.1, E. 2.3.1).
+2. **Länger dauernde Unerreichbarkeit**: C. und D. waren unbekannten Aufenthalts mit Heimatadressen in Bulgarien; bei einem allfälligen Aufenthalt dort wäre eine Auslieferung wegen des Prinzips der Nichtauslieferung eigener Staatsangehöriger «wohl unwahrscheinlich», weshalb von einer länger dauernden Unerreichbarkeit auszugehen war (E. 2.3.2).
+3. **Beschleunigungsgebot in Haftsachen**: Da B. sich im Kanton Bern in Untersuchungshaft befand und das gegen ihn geführte Verfahren kurz vor Anklage im abgekürzten Verfahren stand, war eine gemeinsame Verfolgung in absehbarer Zeit nicht möglich. Das Beschleunigungsgebot in Haftfällen rechtfertigte die Verfahrenstrennung *ratione personae* nach Art. 30 StPO (E. 2.3.2, E. 2.4).
 
 ## X. Literatur und Fundstellen
 

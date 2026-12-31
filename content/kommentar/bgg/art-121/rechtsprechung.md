@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 121 BGG"
 weight: 99
 date: 2026-11-23
-lastmod: 2026-12-23
+lastmod: 2026-12-31
 description: "Übersicht der massgebenden Leit- und Praxisentscheide zu Art. 121 BGG — Verletzung von Verfahrensvorschriften: Besetzung (inkl. Unvereinbarkeit nach Art. 8 BGG), Ausstand, Ultra petita, unbeurteilte Anträge und Aktenversehen mit dem Erfordernis der Dispositiv-Kausalität."
 tags: ["Rechtsprechung", "BGG", "Revision", "Verfahrensvorschriften", "Besetzung", "Unvereinbarkeit", "Ausstand", "Ultra petita", "Unbeurteilte Anträge", "Aktenversehen", "Erheblichkeit", "Dispositiv-Kausalität"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um das am 31.12.2026 veröffentlichte Urteil BGer 7F_18/2026 vom 17. Dezember 2026 unter II. Weitere Entscheide (Gutheissung nach Art. 121 lit. a i.V.m. Art. 8 Abs. 1 lit. a BGG; Aufhebung von 7B_822/2025 und erneutes Nichteintreten im iudicium rescissorium nach Art. 81 Abs. 1 lit. b Ziff. 5 BGG; keine Gerichtskosten im Revisionsverfahren). Sachverhalt, Erwägungen (E. 1–7) und Dispositiv wörtlich gegen den offiziellen deutschen Volltext auf relevancy.bger.ch (HTTP 200) geprüft."
   - date: 2026-12-23
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -97,6 +101,20 @@ Die Rechtsprechung zu Art. 121 BGG ist geprägt vom strengen Ausnahmecharakter d
 ---
 
 ## II. Weitere Entscheide (BGer)
+
+### [BGer 7F_18/2026 vom 17. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-7F_18-2026&lang=de&type=show_document) — E. 1.1–1.3, 3.1–3.3, 4.1–4.3, 5.1–5.2, 6–7
+
+- **Thema**: Art. 121 lit. a i.V.m. Art. 8 Abs. 1 lit. a BGG; Gutheissung der Revision bei Urteilsfällung während dauernder Lebensgemeinschaft (Folgeentscheid zu 7F_68/2026, Gegenstück zu 7F_75/2026); gesetzgeberisches Versehen in Art. 124 Abs. 1 lit. a BGG; erneutes Nichteintreten im *iudicium rescissorium* mangels Beschwerdelegitimation nach Art. 81 Abs. 1 lit. b Ziff. 5 BGG; Kostenverzicht im Revisionsverfahren
+- **Sachverhalt**: Nach einer Strafanzeige wegen Betrugs und weiterer Delikte gegen einen Vorgesetzten und eine HR-Mitarbeiterin seiner ehemaligen Arbeitgeberin (B.________ AG) nahm die Staatsanwaltschaft Limmattal/Albis am 17. April 2025 eine Strafuntersuchung nicht an die Hand; das Obergericht des Kantons Zürich (III. Strafkammer) wies die Beschwerde am 16. Juli 2025 ab (Sachverhalt Bst. A.a). Auf die Beschwerde in Strafsachen trat die II. strafrechtliche Abteilung mit Urteil `7B_822/2025` vom 23. Februar 2026 (zugestellt am 13. März 2026) unter Mitwirkung von Bundesrichterin Beatrice van de Graaf mangels Beschwerdelegitimation nicht ein (Sachverhalt Bst. A.b). Nachdem der nicht anwaltlich vertretene Gesuchsteller bereits am 14. März 2026 Revision verlangt hatte, beanstandete er nach der Medienberichterstattung vom 30. April 2026 mit Eingaben vom 4. und 18. Mai 2026 die Mitwirkung von Bundesrichterin van de Graaf; eine weitere Eingabe datierte vom 15. Juni 2026 (Sachverhalt Bst. B.a, B.d–e). Nach Gesamtausstand der II. strafrechtlichen Abteilung vom 4. September 2026 überwies der Bundesgerichtspräsident das Verfahren der II. zivilrechtlichen Abteilung (als II. strafrechtliche Abteilung; Sachverhalt Bst. B.i–j; E. 1.1). Bundesrichter Yves Donzallaz verzichtete am 9. November 2026 schriftlich auf die weitere Teilnahme am Verfahren (Sachverhalt Bst. B.u).
+- **Kernaussage**:
+  1. **Gesamtausstand, Fristwahrung und Auslegung:** Bei Gesamtausstand einer Abteilung bestimmt der Bundesgerichtspräsident den Ersatzspruchkörper (E. 1.1). Für Art. 121 lit. a BGG waren die Eingaben vom 4. und 18. Mai 2026 innert 30 Tagen ab Entdeckung rechtzeitig; die Eingabe vom 15. Juni 2026 blieb als verspätet unbeachtlich (E. 1.3). Dass der Gesuchsteller im Titel den «Ausstand» anrief, schadete nicht, da auch [Art. 124 Abs. 1 lit. a BGG](https://www.fedlex.admin.ch/eli/cc/2006/218#art_124) «aufgrund eines gesetzgeberischen Versehens - lediglich die Verletzung von Ausstandsvorschriften erfasst» (E. 3.1).
+  2. **Gutheissung im *iudicium rescindens*:** Weil `7B_822/2025` am 23. Februar 2026 und damit während der bis Ostern 2026 bestehenden dauernden Lebensgemeinschaft mit Bundesrichter Donzallaz erging, lag eine Verletzung von Art. 121 lit. a i.V.m. Art. 8 Abs. 1 lit. a BGG vor. Das Urteil wurde aufgehoben und das Beschwerdeverfahren wieder aufgenommen, «wie wenn das in diesem Verfahren ergangene Urteil vom 23. Februar 2026 nie existiert hätte» (E. 3.3).
+  3. **Erneutes Nichteintreten im *iudicium rescissorium*:** In der Neubeurteilung trat das Bundesgericht erneut mangels Beschwerdelegitimation nach [Art. 81 Abs. 1 lit. b Ziff. 5 BGG](https://www.fedlex.admin.ch/eli/cc/2006/218#art_81) nicht ein: Vertragliche Ansprüche aus dem Arbeitsverhältnis mit der ehemaligen Arbeitgeberin sind im Strafverfahren nicht adhäsionsfähig (E. 4.3 unter Hinweis auf BGE 148 IV 432 E. 3.2 f.), und die geltend gemachten Verfahrensrügen fielen nicht unter die «Star-Praxis» (E. 5.1–5.2.2).
+  4. **Kostenfolgen:** «Unter den gegebenen Umständen verzichtet das Bundesgericht darauf, Gerichtskosten zu erheben (Art. 66 Abs. 1 Satz 2 BGG).» Mangels anwaltlicher Vertretung und Antrags auf Umtriebsentschädigung wurde keine Parteientschädigung zugesprochen (E. 7).
+- **Ausgang**: Gutheissung des Revisionsgesuchs und Aufhebung von `7B_822/2025`; im *iudicium rescissorium* erneut Nichteintreten auf die Beschwerde mit Gerichtskosten von Fr. 1'200.-- zulasten des Beschwerdeführers (Dispositiv Ziff. 1–2). Im Revisionsverfahren keine Gerichtskosten und keine Parteientschädigungen; Gesuch um unentgeltliche Rechtspflege als gegenstandslos abgeschrieben (Dispositiv Ziff. 3–4).
+- **Einschlägig für**: Art. 121 lit. a BGG; Art. 8 Abs. 1 lit. a BGG; Art. 66 Abs. 1 Satz 2 BGG; Art. 68 Abs. 1–2 BGG; Art. 81 Abs. 1 lit. b Ziff. 5 BGG; Art. 124 Abs. 1 lit. a und b BGG; Art. 127 BGG; Art. 128 Abs. 1 BGG.
+
+---
 
 ### [BGer 7F_75/2026 vom 4. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=04.12.2026_7F_75/2026) *(zur Publikation vorgesehen, 5er-Besetzung)* — E. 1.1–1.2, 2, 4–5, 6.1–6.4, 7.1–7.3, 8
 

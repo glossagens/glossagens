@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 38 StPO"
 weight: 99
 date: 2026-12-27
-lastmod: 2026-12-27
+lastmod: 2026-12-31
 description: "Übersicht der Entscheide zu Art. 38 StPO – Bestimmung eines abweichenden Gerichtsstands"
 tags: ["Rechtsprechung", "StPO", "Gerichtsstand", "Abweichender Gerichtsstand"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BStGer BG.2026.83 vom 19. November 2026 (IT; interkantonaler Gerichtsstandskonflikt TI–AR, Dauerdelikt nach Art. 183 Ziff. 1 StGB, keine Abweichung nach Art. 38 Abs. 1 StPO aus Sprach- und Wohnsitzgründen). Volltext über entscheidsuche.ch (CH_BSTG_001_BG-2026-83_2026-11-19) geprüft."
   - date: 2026-12-27
     by: "Antigravity (Subagent)"
     model: "Gemini Helium (High)"
@@ -98,6 +102,11 @@ revisions:
 [BGer 6B_1208/2015 vom 14. März 2016](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1208-2015_2016-03-14.html)
 * **Sachverhalt:** Die Staatsanwaltschaft Basel-Stadt erliess am 23. Juli 2012 einen Strafbefehl wegen Umetikettierung von 42,475 Tonnen Harnstoff, obwohl Beilage 4 zur Anzeige als Lagerort «Muttenz-Auhafen» (BL) nannte. Nach Hinweis der Verfahrensleiterin vom 4. September 2013 (ein Tag vor der Hauptverhandlung) und Rückweisungsverfügung des Strafgerichts vom 5. September 2013 sowie Nichteintreten des Bundesstrafgerichts drohte der Privatklägerin Rechtsverweigerung.
 * **Kernaussage:** Die eingehende Verfahrensführung unter Ausblendung von Beilage 4 bis zur Ansetzung der Hauptverhandlung begründet eine implizite Anerkennung des Gerichtsstands nach Art. 38 Abs. 1 StPO, sofern am Ort ein örtlicher Anknüpfungspunkt besteht; dafür genügten Abschluss und Gerichtsstandsklausel einer Kooperationsvereinbarung in Basel (E. 3.1–3.2).
+
+### Keine Abweichung aus Sprach- und Wohnsitzgründen bei kantonsübergreifender Entführung (TI–AR)
+[BStGer BG.2026.83 vom 19. November 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-83_2026-11-19.pdf)
+* **Sachverhalt:** Am 29. September 2026 fuhr A. (wohnhaft in Stein/AR) seine Lebensgefährtin B. (wohnhaft in Schübelbach/SZ) im Auto von Stein/AR ins Tessin, wo die Kantonspolizei Tessin abends beim Campingplatz Molinazzo in Agno eingriff und A. anhielt (vorläufige Festnahme am 30. September 2026). Die Tessiner Staatsanwaltschaft (MP-TI) verlangte vom Kanton Appenzell Ausserrhoden die Übernahme wegen Entführung (Art. 183 Ziff. 1 StGB) sowie weiterer Delikte und berief sich für Art. 38 Abs. 1 StPO darauf, dass weder der Beschuldigte noch das Opfer Italienisch sprachen, Zeugen deutschsprachig in AR und SZ wohnten und B. eine deutschsprachige Opferhilfestelle wünschte.
+* **Kernaussage:** Die Entführung nach Art. 183 Ziff. 1 StGB ist in der Regel ein Dauerdelikt, weshalb die örtliche Anknüpfung nach Art. 31 Abs. 1–2 StPO bis zur Befreiung des Opfers fortdauert; zuständig blieb daher nach Art. 31 Abs. 2 StPO der Kanton Tessin als Ort der ersten Verfolgungshandlungen (E. 2.2.4–2.2.5). Blosse Sprach- und Wohnsitzgründe rechtfertigen angesichts der restriktiven Auslegung von Art. 38 StPO kein Abweichen vom gesetzlichen Gerichtsstand, zumal das Opfer nicht in AR wohnte und nach Art. 15 Abs. 3 OHG (vorbehalten Art. 26 Abs. 1 OHG) frei eine Opferhilfe-Beratungsstelle wählen kann (E. 2.1.2 und 2.2.5).
 
 ### Voreingenommenheit einer Staatsanwaltschaft kein Abweichungsgrund nach Art. 38 Abs. 1 StPO
 [BStGer BG.2026.38 vom 23. Juli 2026](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-38_2026-07-23.pdf)

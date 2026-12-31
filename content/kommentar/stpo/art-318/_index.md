@@ -2,10 +2,14 @@
 title: "Art. 318 StPO — Abschluss der Untersuchung"
 weight: 318
 date: "2026-08-30"
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 318 StPO – Abschluss der Untersuchung: Ankündigung des bevorstehenden Abschlusses (Abs. 1), Rechte geschädigter Personen (Abs. 1bis n.F.), Beweisanträge und Ablehnungsgründe (Abs. 2) sowie Unanfechtbarkeit (Abs. 3)."
 tags: ["StPO", "Abschluss der Untersuchung", "Beweisanträge", "Staatsanwaltschaft", "Anklage", "Einstellung", "Strafbefehl", "Vorverfahren"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "BGer 7B_997/2026 vom 2. Dezember 2026 (E. 3.3.1) in Rz. 4a ergänzt (Ankündigung der Abschlussmitteilung nach Art. 318 Abs. 1 StPO im Haftverfahren vor Eingang eines Telefonie-Analyseberichts; in dubio pro duriore bei schweren «Vier-Augen»-Sexualdelikten; kein Ausstandsgrund nach Art. 56 lit. f StPO). Prüfweg: direkter Abruf und wörtliche Prüfung am französischen Original-Volltext über relevancy.bger.ch/php/aza (HTTP 200, ISO-8859-1)."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -40,6 +44,8 @@ revisions:
 3. **Verfahrenseinstellung (Art. 319 ff. StPO):** Mitteilung der beabsichtigten Einstellung ([BGE 143 IV 214](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-143-IV-214_2017.html) E. 2.2).
 
 **Rz. 4** **Voraussetzung der vollständigen Akteneinsicht:** Die Frist nach Abs. 1 darf erst angesetzt werden, wenn alle Einvernahmeprotokolle, Gutachten und Sachbeweise in den Akten liegen und den Parteien zur Einsicht offenstehen ([BGE 140 IV 136](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-140-IV-136_2014.html) E. 1.2).
+
+**Rz. 4a** **Abgrenzung zum Ausstand (Art. 56 lit. f StPO) bei angekündigter Anklageabsicht im Haftverfahren:** Dass die Staatsanwaltschaft nach Art. 318 Abs. 1 StPO den Parteien mitteilt, ob sie eine Einstellung, einen Strafbefehl oder eine Anklageerhebung beabsichtigt, begründet keinen objektiven Anschein der Befangenheit. Auch wenn sie im Rahmen einer begründeten Stellungnahme zum Haftentlassungsgesuch vor Eingang eines noch ausstehenden Telefonie-Analyseberichts schriftlich in Aussicht stellt, nach dessen Erhalt eine Abschlussmitteilung im Hinblick auf eine Anklageerhebung (*«avis de prochaine clôture en vue du renvoi en jugement»*) zu erlassen und über Beweisanträge zu befinden, liegt darin kein vorab endgültig festgelegtes Schuldurteil: Die Aussage drückt lediglich aus, dass die bisherigen Beweise nach vorläufiger Einschätzung nicht zu einer Einstellung mangels genügenden Verdachts führen sollen. Dies gilt umso mehr, als der Grundsatz *in dubio pro duriore* im Zweifel eine Anklageerhebung rechtfertigen kann — namentlich bei schweren «Vier-Augen»-Delikten (*«entre quatre yeux»*, hier vorgeworfene schwere Sexualdelikte) ([BGer 7B_997/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F02-12-2026-7B_997-2026&lang=fr&type=show_document) E. 3.3.1).
 
 ---
 

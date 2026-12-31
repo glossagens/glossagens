@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 107 BGG"
 weight: 99
 date: 2026-12-08
-lastmod: 2026-12-14
+lastmod: 2026-12-31
 description: "Übersicht der Leitentscheide und weiteren Bundesgerichts- sowie kantonalen Entscheide zu Art. 107 BGG – Entscheid."
 tags: ["Rechtsprechung", "BGG", "Bundesgericht", "Rückweisung", "Bindungswirkung", "Dispositionsmaxime"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 6B_267/2026 vom 1. Dezember 2026 (FR, Fünferbesetzung; dritte Rückweisung der Cour d'appel pénale VD wegen Missachtung der Bindungswirkung nach Art. 107 Abs. 2 BGG, Feststellung des erwiesenen Übergriffs, aussergewöhnliche Kostenauflage und Androhung von Gerichtskosten zulasten des Kantons Waadt); Sachverhalt, Dispositiv und Erwägungen wörtlich gegen den offiziellen französischen Volltext auf relevancy.bger.ch (HTTP 200) geprüft."
   - date: 2026-12-14
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -105,6 +109,12 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Dritte Rückweisung in derselben Sache: Missachtung der Bindungswirkung, Feststellung des erwiesenen Übergriffs und Kostenandrohung an den Kanton
+[BGer 6B_267/2026 vom 1. Dezember 2026 E. 2.1.2, 3–7 und 10](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F01-12-2026-6B_267-2026&lang=fr&type=show_document)
+
+* **Sachverhalt:** Das Bezirksgericht Lausanne (Tribunal de police) verurteilte B. am 12. November 2020 wegen sexueller Handlungen mit Kindern (Art. 187 StGB) zu fünf Monaten bedingter Freiheitsstrafe (Zusatzstrafe) und sprach der Privatklägerin A.A. eine Genugtuung von Fr. 8'000.– zu, nachdem die Schwester D.A. 2019 als direkte Augenzeugin des Übergriffs vom Sommer 2003 ausgesagt hatte. Die Cour d'appel pénale des waadtländischen Kantonsgerichts sprach B. jedoch dreimal in Folge frei: Auf ihren ersten Freispruch (17. Mai 2021) hob das Bundesgericht das Urteil mit 6B_1045/2021 vom 16. September 2022 zu rechtmässiger Beweiserhebung auf; auf ihren zweiten Freispruch (20. März 2023) wies es die Sache mit 6B_1078/2023 vom 17. Dezember 2024 zu rechtmässiger Beweiswürdigung zurück. Mit Urteil vom 6. Januar 2026 sprach die Berufungskammer B. nach formeller Ergänzung des Sachverhalts erneut wegen angeblich unüberwindlicher Zweifel (*in dubio pro reo*) frei und verwies A.A. mit ihrer Genugtuungsforderung auf den Zivilweg.
+* **Kernaussage:** Die Begründung eines Rückweisungsentscheids bindet die Vorinstanz sowohl beim neuen Sachverhalt als auch bei der neuen rechtlichen Begründung (ungeschriebenes Bundesrecht, E. 2.1.2). Die Berufungskammer missachtete die verbindlichen Vorgaben aus 6B_1078/2023 in zahlreichen Punkten und würdigte die Beweise willkürlich, indem sie festgestellte Widersprüche des Beschuldigten pauschal mit Zeitablauf entschuldigte, die Diskrepanz zu festgestelltem Gewaltverhalten sowie aktenkundigen Widerlegungen überging («peiner à comprendre»), traumatisch bedingte Erinnerungslücken der Privatklägerin erneut als glaubhaftigkeitsmindernd gewichtete, den Tagebucheintrag vom 9. Oktober 2005 abtat, die Augenzeugenaussage der Schwester unbegründet verwarf und beim Widerruf der Mutter quasi wörtlich ihre aufgehobene Begründung wiederholte (E. 3–6). Das Bundesgericht stellte den sexuellen Übergriff verbindlich als erstellt fest (E. 7), hob das Urteil – mangels eigenständiger rechtlicher Rüge zu Art. 187 StGB ohne reformatorischen Schuldspruch (E. 8) – ein drittes Mal auf, verpflichtete den Kanton Waadt neben der Parteientschädigung an die Beschwerdeführerin (Fr. 3'000.–) ausnahmsweise auch zur Übernahme der notwendigen Verteidigungskosten des Beschuldigten (Fr. 711.20; Art. 68 Abs. 4 i.V.m. Art. 66 Abs. 3 BGG) und drohte ihm bei einem vierten schweren Mangel ausdrücklich die Auferlegung von Gerichtskosten an (E. 10 und Dispositiv Ziff. 3).
 
 ### Verbot des Nachschiebens bekannter anamnestischer Angaben nach Rückweisung
 [BGer 6B_502/2026 vom 18. November 2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-502-2026_2026-11-18.html)

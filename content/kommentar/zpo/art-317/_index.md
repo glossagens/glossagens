@@ -2,10 +2,14 @@
 title: "Art. 317 ZPO — Neue Tatsachen, neue Beweismittel und Klageänderung"
 weight: 317
 date: 2026-07-18
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 317 ZPO: Das Novenrecht in der Berufung — Echte und unechte Noven, Unverzüglichkeit, zumutbare Sorgfalt, Abs. 1bis (Revision 2025) und Klageänderung."
 tags: ["ZPO", "Berufung", "Noven", "Klageänderung", "Revision 2025", "Zumutbare Sorgfalt", "Kasuistik"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "OGer SO ZKBER.2026.79 vom 17. Dezember 2026 (E. II.4–II.5) eingearbeitet: Handelsregistereintragung einer neuen Revisionsstelle als echtes Novum im Organisationsmängelverfahren nach Art. 731b OR (mit Verweis auf Art. 731b OR) und Kostenfolge bei Säumnis. Volltext über entscheidsuche.ch geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -77,10 +81,13 @@ Verändert sich das Einkommen eines Ehegatten oder fallen Wohnkosten nach Fällu
 **Rz. 12** **Fallgruppe 3: Klageerhöhung wegen neu aufgetretenen Schadens**
 Erleidet der Kläger nach dem erstinstanzlichen Urteil einen weiteren Schadensposten (z.B. weitere Heilungskosten aus einem Unfall), kann er die Klageforderung gestützt auf Art. 317 Abs. 2 ZPO im Berufungsverfahren beziffermässig erhöhen, da der neue Schaden auf echten Noven beruht ([BGer 4A_289/2022 E. 3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-289-2022_2022-10-18.html)).
 
+**Rz. 13** **Fallgruppe 4: Behebung eines Organisationsmangels im Berufungsverfahren (Handelsregistereintragung als echtes Novum)**
+Wird eine Gesellschaft erstinstanzlich wegen eines Organisationsmangels nach [Art. 731b OR](/kommentar/or/art-731b/) aufgelöst (hier: fehlende Revisionsstelle einer GmbH nach Art. 818 i.V.m. Art. 730 OR, Art. 731b Abs. 1bis OR), kann sie den Mangel noch während des Berufungsverfahrens beheben. Im [Urteil des Obergerichts des Kantons Solothurn ZKBER.2026.79 vom 17. Dezember 2026 E. II.4](https://www.entscheidsuche.ch/docs/SO_Omni/SO_OG_004_ZKBER-2026-79_2026-12-17.html) meldete die Berufungsklägerin nach Einreichung der Berufung eine neue Revisionsstelle an, die am 1. Dezember 2026 im Handelsregister eingetragen wurde; mit Noveneingabe vom 7. Dezember 2026 reichte sie den Handelsregisterauszug vom 4. Dezember 2026 nach. Die Zivilkammer liess diese Eingabe als echtes Novum zum Beweis zu (Art. 317 ZPO), bejahte die Wiederherstellung des gesetzmässigen Zustands, hiess die Berufung gut und hob das Auflösungsurteil auf. Da die Gesellschaft beide Verfahren durch ihre Säumnis veranlasst hatte, auferlegte ihr das Obergericht dennoch sowohl die erstinstanzlichen als auch die obergerichtlichen Gerichtskosten (E. II.5).
+
 ## Kantonale Praxisfragen
 
-**Rz. 13** **Praxisfrage 1: Wechsel des Rechtsanwalts vor Einreichung der Berufung**
+**Rz. 14** **Praxisfrage 1: Wechsel des Rechtsanwalts vor Einreichung der Berufung**
 Macht der neu mandatierte Berufungsanwalt geltend, der erstinstanzliche Anwalt habe wesentliche Tatsachen und Urkunden pflichtwidrig nicht eingereicht, begründet dies keinen Zulassungsgrund nach Art. 317 Abs. 1 lit. b ZPO. Versäumnisse der vormaligen Vertretung werden der Partei vollumfänglich zugerechnet.
 
-**Rz. 14** **Praxisfrage 2: Abgrenzung zwischen neuen Tatsachen (Noven) und neuen Rechtsargumenten**
+**Rz. 15** **Praxisfrage 2: Abgrenzung zwischen neuen Tatsachen (Noven) und neuen Rechtsargumenten**
 Das Novenverbot von Art. 317 Abs. 1 ZPO bezieht sich ausschliesslich auf Tatsachen und Beweismittel. Neue rechtliche Begründungen oder veränderte rechtliche Subsumtionen sind im Berufungsverfahren gestützt auf den Grundsatz der Rechtsanwendung von Amtes wegen (Art. 57 ZPO) jederzeit und unbeschränkt zulässig, sofern sie sich auf das rechtzeitig behauptete Tatsachenfundament stützen.

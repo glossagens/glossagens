@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 81 BGG"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-12-28
+lastmod: 2026-12-31
 description: "Umfassende Rechtsprechungsübersicht zu Art. 81 BGG: Leitentscheide des Bundesgerichts und kantonale Praxis zur Beschwerdelegitimation in Strafsachen, Haftbeschwerde der Staatsanwaltschaft, Zivilansprüchen der Privatklägerschaft und Star-Praxis."
 tags: ["Rechtsprechung", "BGG", "Legitimation", "Strafverfahren", "Privatklägerschaft", "Staatsanwaltschaft", "Star-Praxis", "Zivilansprüche", "Staatshaftung"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Aufnahme von BGer 7F_18/2026 vom 17. Dezember 2026 (E. 4.1–4.3 und E. 5.2; wiederaufgenommenes Verfahren 7B_822/2025 nach Gutheissung der Revision) unter II. Weitere Entscheide; anhand des amtlichen Volltexts von relevancy.bger.ch (iso-8859-1, HTTP 200) geprüft (Sachverhalt, Dispositiv, Vorinstanz, Urteilsdatum, Besetzung und Erwägungen)."
   - date: 2026-12-28
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -126,6 +130,14 @@ revisions:
 ---
 
 ## II. Weitere Entscheide (Bundesgericht und Kantone)
+
+### [BGer 7F_18/2026 vom 17. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F17-12-2026-7F_18-2026&lang=de&type=show_document)
+- **Thema**: Ausschluss arbeitsvertraglicher Ansprüche gegen die Arbeitgeberin mangels Adhäsionsfähigkeit (Art. 81 Abs. 1 lit. b Ziff. 5 BGG i.V.m. Art. 115 Abs. 1 StPO) und Grenzen der Star-Praxis im wiederaufgenommenen Verfahren `7B_822/2025`
+- **Sachverhalt**: A. erstattete am 24. März 2025 gegen einen Vorgesetzten und eine HR-Mitarbeiterin seiner ehemaligen Arbeitgeberin (B. AG) Strafanzeige wegen Betrugs und weiterer Delikte. Die Staatsanwaltschaft Limmattal/Albis nahm die Strafuntersuchungen mit Verfügungen vom 17. April 2025 nicht an die Hand; das Obergericht des Kantons Zürich, III. Strafkammer, wies die Beschwerde ab (Verfügung und Beschluss vom 16. Juli 2025). Auf die Beschwerde in Strafsachen trat das Bundesgericht mit Urteil `7B_822/2025` vom 23. Februar 2026 mangels Legitimation nicht ein. Im Revisionsverfahren `7F_18/2026` (II. zivilrechtliche Abteilung als II. strafrechtliche Abteilung; Dreierbesetzung: Bovey, Hartmann, De Rossa; Gerichtsschreiber Monn) hiess das Bundesgericht das Revisionsgesuch gestützt auf Art. 121 lit. a i.V.m. Art. 8 Abs. 1 lit. a BGG gut (unter Verweis auf `7F_68/2026` vom 5. November 2026), hob das Urteil `7B_822/2025` auf und nahm das Beschwerdeverfahren wieder auf. In der rechtzeitigen Beschwerdeergänzung vom 15. September 2025 berief sich A. auf vor dem Friedensrichteramt Dietikon geltend gemachte arbeitsvertragliche Ansprüche gegen die B. AG (Nichtigkeit bzw. Missbräuchlichkeit der Kündigung, Ferienguthaben). Das Bundesgericht trat im Verfahren `7B_822/2025` erneut nicht ein (Gerichtskosten Fr. 1'200.–; für das Revisionsverfahren keine Kosten und keine Parteientschädigungen).
+- **Kernaussage**: Zivilansprüche, die auf einem Vertrag – hier dem Arbeitsvertrag mit der Arbeitgeberin – beruhen, können von vornherein nicht Gegenstand einer adhäsionsweise erhobenen Zivilklage im Strafverfahren sein: Soweit jemand einen vertraglichen Anspruch besitzt, ist er nicht geschädigte Person im Sinn von Art. 115 Abs. 1 StPO, weil sich die Forderung nicht auf eine unmittelbar durch die Straftat verursachte Verletzung von Rechten stützt (E. 4.3, mit Hinweis auf BGE 148 IV 432 E. 3.2 und 3.3 sowie BGE 127 IV 185 E. 1a). Ob ein paralleles Zivilverfahren noch hängig oder bereits erledigt war (vgl. Art. 122 Abs. 3 StPO und BGE 145 IV 351 E. 4.3 in E. 4.1), blieb daher offen; weitere Zivilansprüche gegen die beiden Beschuldigten persönlich machte der Beschwerdeführer nicht geltend (E. 4.3). Auch unter der Star-Praxis waren weder die aus inhaltlichen Gründen erhobene Gehörsrüge gegen die Ablehnung einer mündlichen Beschwerdeverhandlung (Art. 390 Abs. 5 StPO; unechte antizipierte Beweiswürdigung, E. 5.2.1) noch die Kritik an der unterlassenen Einholung einer Stellungnahme des Europäischen Patentamts (E. 5.2.2) zulässig.
+- **Einschlägig für**: Abs. 1 lit. b Ziff. 5 (keine Adhäsionsfähigkeit vertraglicher bzw. arbeitsvertraglicher Ansprüche gegen die Arbeitgeberin) und Star-Praxis (antizipierte Beweiswürdigung / Sachfrage)
+
+---
 
 ### [BGer 7B_471/2026 vom 2. Dezember 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=02.12.2026_7B_471/2026)
 - **Thema**: Keine Beschwerdelegitimation der Angehörigen im Spitalhaftungsfall mangels direkter Zivilansprüche gegen Spitalärzte; Untrennbarkeit formeller Rügen von der Sachfrage

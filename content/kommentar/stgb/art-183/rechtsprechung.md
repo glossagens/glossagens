@@ -2,7 +2,7 @@
 title: "Rechtsprechung zu Art. 183 StGB"
 weight: 99
 date: 2026-12-02
-lastmod: 2026-12-02
+lastmod: 2026-12-31
 description: "Systematische Übersicht über die Leitentscheide und die weiterführende bundesgerichtliche und kantonale Rechtsprechung zu Art. 183 StGB (Freiheitsberaubung und Entführung)."
 tags:
   - StGB
@@ -12,6 +12,10 @@ tags:
   - Häusliche Gewalt
   - Rechtsprechung
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BStGer BG.2026.83 vom 19.11.2026 (E. 2.2.4–2.2.5) unter «II. Weitere Entscheide» (Entführung als Dauerdelikt im interkantonalen Gerichtsstandskonflikt TI–AR, Art. 31 Abs. 2 StPO). Volltext via entscheidsuche.ch geprüft."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Gemini 4 Neon"
@@ -53,6 +57,12 @@ revisions:
 ---
 
 ## II. Weitere Entscheide
+
+### Entführung als Dauerdelikt im interkantonalen Gerichtsstandskonflikt (Art. 31 Abs. 2 StPO)
+[BStGer BG.2026.83 vom 19.11.2026 E. 2.2.4–2.2.5](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-83_2026-11-19.pdf)
+
+- **Sachverhalt**: Am 29. September 2026 soll der in Stein/AR wohnhafte Beschuldigte seine in Schübelbach/SZ wohnhafte Lebensgefährtin gegen ihren Willen mit dem Auto von Stein/AR ins Tessin verbracht und bei einem Campingplatz in Agno/TI gegen ihren Willen festgehalten haben; nach einer Alarmierung durch die Kantonspolizei Schwyz traf die Kantonspolizei Tessin das Opfer verängstigt auf dem Parkplatz an und nahm den Beschuldigten fest. Im anschliessenden Gerichtsstandskonflikt verlangte die Staatsanwaltschaft des Kantons Tessin die Verfahrensübernahme durch Appenzell Ausserrhoden, da die Entführung in AR begonnen habe, die weiteren Vorwürfe (u.a. einfache Körperverletzung, Tätlichkeiten, Drohung und Nachstellung nach Art. 181b StGB) dort situiert seien und weder Beschuldigter noch Opfer Italienisch sprächen.
+- **Kernaussage**: Die Entführung nach Art. 183 Ziff. 1 Abs. 2 StGB ist in der Regel ein Dauerdelikt und endet erst, wenn das Opfer seine Freiheit wiedererlangt, das heisst frühestens mit dem Ende des Herrschaftsverhältnisses zwischen Täter und Opfer (E. 2.2.4, mit Verweis auf BGE 119 IV 216 E. 2f). Gerichtsständisch dauert die örtliche Anknüpfung nach Art. 31 Abs. 1–2 StPO bis zur Befreiung fort; setzt sich die Fahrt über Kantonsgrenzen hinweg bis in den Kanton Tessin fort, ist die Tat an mehreren Orten begangen, sodass nach Art. 31 Abs. 2 StPO die Tessiner Behörden als Ort der ersten Verfolgungshandlungen zuständig sind (E. 2.2.4–2.2.5). Sprache und Wohnort der Beteiligten sowie der Wunsch des ausserkantonal wohnhaften Opfers nach einer deutschsprachigen Opferhilfestelle (vgl. Art. 15 Abs. 3 OHG) bilden keinen triftigen Grund für einen abweichenden Gerichtsstand nach Art. 38 StPO (E. 2.2.5).
 
 ### Freiheitsberaubung ohne Abschliessen von Türen im Kontext häuslicher Gewalt
 [BGer 6B_688/2026 vom 11.11.2026 E. 4.1–4.7](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-688-2026_2026-11-11.html)

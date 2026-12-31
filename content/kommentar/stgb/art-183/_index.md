@@ -2,7 +2,7 @@
 title: "Art. 183 — Freiheitsberaubung und Entführung"
 weight: 183
 date: 2026-12-02
-lastmod: 2026-12-02
+lastmod: 2026-12-31
 description: "Praxisorientierter Kommentar zu Art. 183 StGB (Freiheitsberaubung und Entführung): Schutzgut, Erheblichkeitsschwelle, psychischer Zwang ohne Verschlüsselung bei häuslicher Gewalt (BGer 6B_688/2026), Kindsentführung, privates Festnahmerecht (Art. 218 StPO) und Konkurrenzen."
 tags:
   - StGB
@@ -13,6 +13,10 @@ tags:
   - Festnahmerecht
   - Kindsentführung
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BStGer BG.2026.83 vom 19.11.2026 (E. 2.2.4–2.2.5): Entführung als Dauerdelikt im interkantonalen Gerichtsstandskonflikt TI–AR (Art. 31 Abs. 2 StPO) sowie Verweis auf das Thema strafrechtlicher Gerichtsstand. Volltext via entscheidsuche.ch geprüft."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Gemini 4 Neon"
@@ -102,6 +106,8 @@ Eine Entführung nach Art. 183 Ziff. 1 Abs. 2 StGB begeht, wer jemanden durch **
 - **Drohung**: In-Aussicht-Stellen eines ernstlichen Nachteils, dessen Eintritt vom Willen des Täters abhängig erscheint.
 
 Wie die Freiheitsberaubung ist auch die Entführung ein **Dauerdelikt**: Sie ist erst beendet, wenn das Opfer seine Freiheit wieder erlangt hat, das heisst frühestens dann, wenn das Herrschaftsverhältnis zwischen Täter und Opfer endet ([BGE 119 IV 216 E. 2f](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-119-IV-216_1993-09-03.html)). Dauert dieser Zustand länger als zehn Tage, greift der Qualifikationstatbestand von Art. 184 Abs. 4 StGB (Mindeststrafe ein Jahr Freiheitsstrafe; [BGE 119 IV 216 E. 2c–e](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-119-IV-216_1993-09-03.html)).
+
+Der Dauerdeliktscharakter wirkt sich auch auf den [strafrechtlichen Gerichtsstand](/themen/strafrechtlicher-gerichtsstand/) aus: Bei einer kantonsübergreifenden Entführung setzt sich der Begehungsort nach Art. 31 Abs. 1–2 StPO bis zur Wiedererlangung der Freiheit fort. Im interkantonalen Gerichtsstandskonflikt zwischen den Kantonen Tessin und Appenzell Ausserrhoden stellte die Beschwerdekammer des Bundesstrafgerichts klar, dass eine in Stein/AR begonnene Autofahrt, die erst mit dem polizeilichen Einschreiten in Agno/TI endete, an mehreren Orten verübt wurde; nach **Art. 31 Abs. 2 StPO** waren daher die Tessiner Behörden zuständig, weil sie die ersten Verfolgungshandlungen vorgenommen hatten ([BStGer BG.2026.83 vom 19.11.2026 E. 2.2.4–2.2.5](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-83_2026-11-19.pdf)). Weder die deutsche Sprache der Beteiligten und Zeugen noch der Wunsch des in Schübelbach/SZ wohnhaften Opfers nach deutschsprachiger Opferhilfe (vgl. Art. 15 Abs. 3 OHG) begründeten einen triftigen Grund für einen abweichenden Gerichtsstand nach Art. 38 StPO (E. 2.2.5).
 
 ### 4. Entführung besonders schutzbedürftiger Personen (Ziff. 2)
 

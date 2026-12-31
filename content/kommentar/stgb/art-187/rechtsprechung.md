@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 187 StGB"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-09-01
+lastmod: 2026-12-31
 description: "Übersicht der Leitentscheide und kantonalen Rechtsprechung zu Art. 187 StGB (Sexuelle Handlungen mit Kindern)."
 tags: ["Rechtsprechung", "StGB", "Sexualstrafrecht", "Kindesschutz", "Sexuelle Integrität"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BGer 6B_267/2026 vom 1. Dezember 2026 (dritte Rückweisung bei Art. 187 StGB a.F.: willkürlicher Freispruch trotz Augenzeugin und konvergierender Indizien, Traumafolgenforschung, Bindungswirkung von Rückweisungsentscheiden). Französischer Volltext direkt über relevancy.bger.ch (HTTP 200) geprüft."
   - date: 2026-09-01
     by: "Antigravity"
     model: "gemini-3.7-flash"
@@ -69,6 +73,14 @@ revisions:
 - **Thema**: Beweiswürdigung bei Aussagen von Kindern und Verfahrenseinstellung («in dubio pro duriore»)
 - **Kernaussage**: Stehen Vorwürfe wegen Art. 187 Abs. 1 und Art. 219 Abs. 1 StGB im Raum, darf eine Strafuntersuchung gestützt auf Art. 319 Abs. 1 lit. a StPO eingestellt werden, wenn konkrete Anhaltspunkte dafür vorliegen, dass die kindlichen Zeugenaussagen durch Suggestion oder Beeinflussung im familiären Umfeld entstanden sind und keine Verurteilungswahrscheinlichkeit besteht.
 - **Einschlägig für**: Verfahrensrechtliche Durchsetzung von Art. 187 StGB
+
+---
+
+### [BGer 6B_267/2026 vom 1. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F01-12-2026-6B_267-2026&lang=fr&type=show_document)
+- **Thema**: Willkür eines wiederholten Freispruchs, Traumafolgenforschung bei Opferaussagen, Würdigung von Augenzeugenaussagen und Bindungswirkung von Rückweisungsentscheiden (dritte Rückweisung, Fünferbesetzung)
+- **Sachverhalt**: Eine 1994 geborene Frau warf dem ehemaligen Lebenspartner ihrer Mutter vor, ihr im Sommer 2003 während Familienferien auf dem Sofa von hinten in die Unterhose gegriffen und sie am Geschlechtsteil berührt zu haben (Art. 187 StGB a.F.). Nach einer Einstellung 2009 erstattete die Geschädigte am 12. April 2019 eine neue Strafanzeige, nachdem ihre Schwester angab, den Vorfall unmittelbar beobachtet zu haben. Erstinstanzlich erfolgte eine Verurteilung (5 Monate Freiheitsstrafe bedingt, CHF 8'000.– Genugtuung), doch sprach das Kantonsgericht Waadt den Beschuldigten nach zwei früheren Rückweisungen (`6B_1045/2021` und `6B_1078/2023`) am 6. Januar 2026 zum dritten Mal frei.
+- **Kernaussage**: Bei der Würdigung von Aussagen mutmasslicher Opfer sexueller Gewalt sind die wissenschaftlichen Erkenntnisse zu traumatischen Ereignissen einzubeziehen; verspätete Anzeigeerstattung, wenig detaillierte Angaben und Erinnerungslücken (wie das Nichterwähnen der Anwesenheit einer Augenzeugin) dürfen für sich allein nicht zur Verwerfung der Opferdarstellung führen (E. 2.1.1, 4.3.1). Das Kantonsgericht verletzte sowohl die Bindungswirkung früherer Rückweisungsentscheide (E. 2.1.2) als auch das Willkürverbot, indem es unüberwindbare Zweifel annahm, obschon erhebliche Widersprüche des Beschuldigten (E. 3), eine unmittelbare Augenzeugenaussage (E. 5.3), ein offensichtlicher Loyalitätskonflikt der später abrückenden Mutter (E. 6.2) sowie konvergierende Indizien (sexuell konnotierte Grenzüberschreitungen, zeitnahe Tagebucheinträge, Tagebuchbesitz, Verurteilung wegen Telefonbelästigung) vorlagen; das Bundesgericht stellte den Tathergang positiv fest (E. 7). Mangels entsprechender Rüge blieben die Tatbestandsmerkmale von Art. 187 StGB offen (E. 8); wegen wiederholter schwerer Mängel wurden dem Kanton Waadt auch die notwendigen Verteidigungskosten des Beschuldigten (CHF 711.20) auferlegt, verbunden mit einer ausdrücklichen Verwarnung (E. 10).
+- **Einschlägig für**: Beweis- und Aussagewürdigung bei Art. 187 StGB (auch a.F.), Grenzen des Grundsatzes *in dubio pro reo* und Bindungswirkung von Rückweisungsentscheiden
 
 ---
 

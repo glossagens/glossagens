@@ -2,10 +2,14 @@
 title: "Art. 38 — Bestimmung eines abweichenden Gerichtsstands"
 weight: 38
 date: 2026-12-27
-lastmod: 2026-12-27
+lastmod: 2026-12-31
 description: "Praxisorientierter Kommentar zu Art. 38 StPO: Gerichtsstandsvereinbarung und konkludente Anerkennung, örtlicher Anknüpfungspunkt, Schwerpunkt der deliktischen Tätigkeit, persönliche Verhältnisse, andere triftige Gründe, innerkantonale Überweisung nach Anklageerhebung sowie Abgrenzung zu Ausstandsrecht und kantonaler Gerichtsorganisation."
 tags: ["StPO", "Gerichtsstand", "Abweichender Gerichtsstand", "Gerichtsstandsvereinbarung", "Konkludente Anerkennung", "Verfahrenseinheit", "Ausstand", "Zuständigkeit", "Rechtsmittel"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Ergänzung um BStGer BG.2026.83 vom 19. November 2026 (IT; interkantonaler Gerichtsstandskonflikt TI–AR, Dauerdelikt nach Art. 183 Ziff. 1 StGB, Sprach- und Wohnsitzgründe genügen nicht für Art. 38 Abs. 1 StPO) sowie Verweis auf /themen/strafrechtlicher-gerichtsstand/. Volltext über entscheidsuche.ch (CH_BSTG_001_BG-2026-83_2026-11-19) geprüft."
   - date: 2026-12-27
     by: "Antigravity (Subagent)"
     model: "Gemini Helium (High)"
@@ -187,6 +191,9 @@ Am 14. Dezember 2017 hielt das Grenzwachtkorps am Grenzübergang Z./SG den Besch
 #### 2. Persönliche Verhältnisse der beschuldigten Person
 
 Die persönlichen Verhältnisse (Wohnsitz, gewöhnlicher Aufenthalt, Sprache, jugendliches Alter, gesundheitliche Betreuungsbedürftigkeit) rechtfertigen nur in **besonders gelagerten Fällen** ein Abweichen vom gesetzlichen Gerichtsstand ([BGE 129 IV 202 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-129-IV-202_2003.html#consideration_2.)). Im Einzelfall verstärken sie andere triftige Gründe: In [BGE 117 IV 90 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-117-IV-90_1991-01-30.html#consideration_4.) stützte die Anklagekammer die Ablehnung des Kantons Waadt zusätzlich auf den Lebensmittelpunkt des jungen, deutschsprachigen Beschuldigten in Zürich sowie die drohende Übersetzungslast. Für sich allein bildet jedoch weder der blosse Wohnsitz ([BGE 119 IV 102 E. 5b](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-119-IV-102_1993-01-26.html#consideration_5.); [BStGer BG.2024.6 E. 2.3.2](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2024-6_2024-02-29.pdf)) noch eine rein allgemeine Kombination von Faktoren wie Distanz, Sprache, Logistik oder Kosten einen ausreichenden Abweichungsgrund ([BStGer BG.2022.51 E. 4.4](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2022-51_2023-06-22.pdf)).
+
+**Sprach- und Wohnsitzgründe bei kantonsübergreifender Entführung (BStGer BG.2026.83 — verneint)**  
+In einem interkantonalen Gerichtsstandskonflikt zwischen den Kantonen Tessin und Appenzell Ausserrhoden ([BStGer BG.2026.83 vom 19. November 2026 E. 2.2.4–2.2.5](https://www.entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BG-2026-83_2026-11-19.pdf); vgl. zum Verfahrensablauf das Thema [Strafrechtlicher Gerichtsstand und interkantonale Gerichtsstandskonflikte](/themen/strafrechtlicher-gerichtsstand/)) begann die mutmassliche Entführung (Art. 183 Ziff. 1 StGB) am 29. September 2026 in Stein/AR und endete abends durch Eingreifen der Kantonspolizei in Agno/TI. Da die Entführung in der Regel ein **Dauerdelikt** darstellt, dauert der örtliche Anknüpfungspunkt nach Art. 31 Abs. 1–2 StPO bis zur Befreiung des Opfers fort; nach Art. 31 Abs. 2 StPO war daher der Kanton Tessin als Ort der ersten Verfolgungshandlungen zuständig (E. 2.2.4–2.2.5). Das Begehren der Tessiner Staatsanwaltschaft, nach Art. 38 Abs. 1 StPO abzuweichen — weil weder der in AR wohnhafte Beschuldigte noch das in SZ wohnhafte Opfer Italienisch sprachen, Angehörige und Freunde als deutschsprachige Zeugen jenseits des Gotthards wohnten und das Opfer eine deutschsprachige Opferhilfestelle wünschte —, wies die Beschwerdekammer ab: Sprach- und Wohnsitzargumente genügen angesichts der restriktiven Auslegung von Art. 38 StPO nicht für ein Abweichen vom ordentlichen Gerichtsstand (E. 2.1.2 und 2.2.5). Zudem wohnte das Opfer nicht in Appenzell Ausserrhoden und kann sich nach Art. 15 Abs. 3 OHG (vorbehalten Art. 26 Abs. 1 OHG für Entschädigung und Genugtuung) ohnehin an eine Beratungsstelle seiner Wahl wenden (E. 2.2.5).
 
 #### 3. Andere triftige Gründe (Prozessökonomie, Massenprozesse, Gefährdungslage)
 

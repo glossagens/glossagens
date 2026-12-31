@@ -2,10 +2,14 @@
 title: "Art. 187 StGB — Sexuelle Handlungen mit Kindern"
 weight: 187
 date: 2026-09-01
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 187 StGB: Sexuelle Handlungen mit Kindern unter 16 Jahren, Qualifikation unter 12 Jahren, Altersdifferenz-Klausel (3 Jahre), Irrtumsregelung und Konkurrenzen."
 tags: ["StGB", "Sexualstrafrecht", "Kindesschutz", "Sexuelle Integrität", "Schutzalter"]
 revisions:
+  - date: 2026-12-31
+    by: "Antigravity (Commentary Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BGer 6B_267/2026 vom 1. Dezember 2026 (dritte Rückweisung bei Art. 187 StGB a.F.: Willkür eines erneuten Freispruchs, Berücksichtigung wissenschaftlicher Erkenntnisse zu traumatischen Ereignissen bei Opferaussagen, Bindungswirkung von Rückweisungsentscheiden). Französischer Volltext direkt über relevancy.bger.ch (HTTP 200) geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -91,7 +95,14 @@ Irrte der Täter über das Alter des Opfers und hielt er es für mindestens 16 J
 ### 1. Beweiswürdigung bei Kindesaussagen und Verfahrenseinstellung nach Art. 319 Abs. 1 StPO
 In der kantonalen Strafverfolgungspraxis stellen Aussagen von Kleinkindern und Vorwürfe im Kontext strittiger Scheidungsverfahren besondere Herausforderungen dar. Nach der aktuellen bundesgerichtlichen Rechtsprechung ([BGer 7B_316/2026 vom 14. Juli 2026 / 1. September 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=14.07.2026_7B_316/2026)) steht der Grundsatz «in dubio pro duriore» einer Verfahrenseinstellung nicht entgegen, wenn konkrete Anhaltspunkte dafür vorliegen, dass die Aussagen des Kindes durch Suggestion, Befragungsfehler oder Beeinflussung im familiären Nahraum kontaminiert wurden und eine Verurteilungswahrscheinlichkeit vor Gericht ausgeschlossen erscheint.
 
-### 2. Ausschluss von Art. 53 StGB (Wiedergutmachung)
+### 2. Beweis- und Aussagewürdigung im Sachgericht: Traumafolgenforschung, Grenzen willkürlicher Zweifel und Bindungswirkung von Rückweisungsentscheiden
+Während bei konkreten Anhaltspunkten für suggerierte oder kontaminierte Aussagen eine Einstellung nach Art. 319 Abs. 1 StPO in Betracht kommt (oben Ziff. 1), zog das Bundesgericht in Fünferbesetzung mit [BGer 6B_267/2026 vom 1. Dezember 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F01-12-2026-6B_267-2026&lang=fr&type=show_document) (dritte Rückweisung bei einem Vorwurf nach Art. 187 StGB a.F. aus dem Sommer 2003) klare Schranken gegen willkürliche Freisprüche im Berufungsverfahren. Die Vorinstanz (Kantonsgericht Waadt) hatte den Stiefvater nach vorangegangenen Rückweisungen (`6B_1045/2021` vom 16. September 2022 und `6B_1078/2023` vom 17. Dezember 2024) zum dritten Mal unter Berufung auf angeblich unüberwindbare Zweifel (*in dubio pro reo*) freigesprochen. Das Bundesgericht präzisierte dabei drei prozessuale Leitplanken, die auch unter geltendem Recht über Art. 10 Abs. 2 StPO massgeblich sind:
+
+- **Traumafolgenforschung bei Opferaussagen (E. 2.1.1 und 4.3.1):** Unter Verweis auf sein früheres Rückweisungsurteil hielt das Bundesgericht fest, dass bei der Würdigung von Aussagen mutmasslicher Opfer sexueller Gewalt die wissenschaftlichen Erkenntnisse zu traumatischen Ereignissen einzubeziehen sind — namentlich bezüglich des Zeitpunkts der Anzeigeerstattung sowie möglicher Gedächtnisverzerrungen und Erinnerungslücken. Dass eine kindliche Geschädigte in einer früheren Videoeinvernahme die Anwesenheit ihrer Schwester unerwähnt liess oder den Vorgang nur wenig detailliert schilderte, darf daher für sich allein nicht als entscheidendes Argument gegen ihre Glaubhaftigkeit gewertet werden.
+- **Gesamtwürdigung und Grenzen willkürlicher Zweifel (E. 3, 4.3.2–4.3.4, 5.3, 6.2 und 7):** Eine Gesamtwürdigung darf weder verbindlich festgestellte Widersprüche des Beschuldigten ausblenden (darunter Widersprüche innerhalb ein und derselben Einvernahme zu Aufenthaltsdauer und Alkoholkonsum, die sich nicht mit Zeitablauf erklären lassen, sowie den Gegensatz zwischen behaupteter guter Beziehung und festgestellten Konflikten bzw. mutmasslicher Gewalt) noch das spätere Abrücken der Mutter ohne Rücksicht auf deren offensichtlichen Loyalitätskonflikt nach Wiederaufnahme des Zusammenlebens mit dem Beschuldigten übernehmen. Die Aussage einer unmittelbaren Augenzeugin (der Schwester des Opfers) darf nicht allein wegen eines konflikthaften Verhältnisses oder wegen einer Nebenabweichung (eine statt zwei Hände) ohne Erklärung für eine bewusste Falschaussage oder einen Irrtum als unglaubhaft verworfen werden. Angesichts dieser Aussagen und zahlreicher konvergierender Indizien (frühere sexuell konnotierte Grenzüberschreitungen gegenüber den Stieftöchtern, zeitnahe Tagebucheinträge, ambivalenter Besitz des Tagebuchs durch den Beschuldigten, Verurteilung wegen telefonischer Belästigung) qualifizierte das Bundesgericht die Annahme unüberwindbarer Zweifel als willkürlich und stellte den vorgeworfenen Berührungssachverhalt positiv als erwiesen fest (E. 7; eine rechtliche Prüfung von Art. 187 StGB entfiel mangels entsprechender Rüge, E. 8).
+- **Bindungswirkung von Rückweisungsentscheiden (E. 2.1.2 und 10):** Die Vorinstanz verstiess mehrfach gegen die aus ungeschriebenem Bundesrecht fliessende Bindungswirkung des Rückweisungsentscheids (*autorité de l'arrêt de renvoi*). Aufgrund dieser schwerwiegenden und wiederholten Mängel auferlegte das Bundesgericht dem Kanton Waadt gestützt auf Art. 68 Abs. 4 und Art. 66 Abs. 3 BGG ausnahmsweise auch die notwendigen Verteidigungskosten des Beschuldigten (CHF 711.20) und verwarnte die Vorinstanz ausdrücklich, dass ein vierter schwerwiegender Verstoss die Auferlegung von Gerichtskosten an den Kanton nach sich ziehen würde.
+
+### 3. Ausschluss von Art. 53 StGB (Wiedergutmachung)
 In der kantonalen Gerichtspraxis (vgl. [Kantonsgericht Wallis, P1 10 29](https://entscheidsuche.ch/docs/VS_Gerichte/VS_BZG_999_P1-10-29_2010-11-12.pdf)) ist anerkannt, dass bei Art. 187 StGB ein Absehen von Strafe wegen Wiedergutmachung nach Art. 53 StGB regelmässig am überwiegenden öffentlichen Verfolgungsinteresse zum Schutz von Minderjährigen scheitert, selbst wenn materielle Entschädigungen geleistet wurden.
 
 ---
