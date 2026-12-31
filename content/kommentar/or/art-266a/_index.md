@@ -8,6 +8,9 @@ tags: ["OR", "Mietrecht", "Kündigung", "Mietvertrag", "Kündigungsfrist", "Kün
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
+    note: "Abschnitte zu den gesetzlichen Fristen und zu Parteivereinbarungen (II.2 und II.3) am Fedlex-Wortlaut (Art. 253b, 266a–266f, 269d OR) neu gefasst: Fristen waren falschen Artikeln zugeordnet, nicht bestehende Fristverlängerungen und ein unzutreffender Verweis auf Art. 261 OR entfernt. Der übrige Text und die Entscheide wurden nicht geprüft."
+  - date: 2026-12-31
+    by: "Claude Code"
     note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-10-15
     by: "Claude Code"
@@ -41,18 +44,19 @@ Die Kündigung ist ein **gestaltendes Recht**, das durch einseitige empfangsbed�
 
 #### 2. Gesetzliche Fristen und Termine
 
-Die gesetzlichen Fristen und Termine ergeben sich aus den Art. 266c–266l OR (je nach Art der Mietsache, Dauer des Mietverhältnisses und Kündigungsgrund):
+Die gesetzlichen Fristen und Termine richten sich nach der Art der Mietsache (Art. 266b–266f OR):
 
-- **Wohnungen**: 3 Monate auf einen ortsüblichen Kündigungstermin (Art. 266c OR), bei mehr als 5 Jahren Mietdauer 6 Monate (Art. 266d OR)
-- **Geschäftsräume**: 6 Monate auf jeden Tagesersten (Art. 266g OR), bei mehr als 10 Jahren Mietdauer 12 Monate (Art. 266h OR)
-- **Garagen und Einstellplätze**: wie die Hauptsache (Art. 266k OR)
-- **Möblierte Zimmer**: 2 Wochen auf einen beliebigen Tag (Art. 266l OR)
+- **Unbewegliche Sachen und Fahrnisbauten**: 3 Monate auf einen ortsüblichen Termin oder, ohne Ortsgebrauch, auf Ende einer sechsmonatigen Mietdauer (Art. 266b OR)
+- **Wohnungen**: 3 Monate auf einen ortsüblichen Termin oder, ohne Ortsgebrauch, auf Ende einer dreimonatigen Mietdauer (Art. 266c OR)
+- **Geschäftsräume**: 6 Monate auf einen ortsüblichen Termin oder, ohne Ortsgebrauch, auf Ende einer dreimonatigen Mietdauer (Art. 266d OR)
+- **Möblierte Zimmer und gesondert vermietete Einstellplätze oder ähnliche Einrichtungen**: 2 Wochen auf Ende einer einmonatigen Mietdauer (Art. 266e OR)
+- **Bewegliche Sachen**: 3 Tage auf einen beliebigen Zeitpunkt (Art. 266f OR)
 
 #### 3. Parteivereinbarungen
 
-Parteivereinbarungen können **längere** Fristen oder **andere** Termine vorsehen — dies ist der Regelfall in Mietverträgen. Weder der Vermieter noch der Mieter können einseitig die Fristen verkürzen; eine einseitige Verkürzung wäre nichtig als Verletzung des zwingenden Mietrechtsschutzes.
+Nach Art. 266a Abs. 1 OR gelten die gesetzlichen Fristen und Termine, sofern die Parteien keine längere Frist oder keinen anderen Termin vereinbart haben. Eine Verkürzung der gesetzlichen Fristen lässt die Bestimmung nicht zu.
 
-Wurde die Frist im Mietvertrag verlängert (z.B. 4 statt 3 Monate), gilt diese für beide Vertragsteile. Eine einseitige Verlängerung zu Lasten des Mieters verstösst gegen Art. 261 OR und ist nichtig; eine einseitige Verkürzung zu Gunsten des Mieters ist zulässig, aber nicht zwingend.
+Eine vertraglich verlängerte Frist (z.B. vier statt drei Monate) ist bei der Kündigung einzuhalten; andernfalls gilt die Kündigung für den nächstmöglichen Termin (Abs. 2). Will der Vermieter von Wohn- oder Geschäftsräumen den Mietvertrag einseitig zu Lasten des Mieters ändern, kann er dies auf den nächstmöglichen Kündigungstermin tun; er muss die Änderung mindestens zehn Tage vor Beginn der Kündigungsfrist auf einem vom Kanton genehmigten Formular mitteilen und begründen. Sie ist nichtig, wenn er das Formular nicht verwendet, sie nicht begründet oder mit der Mitteilung die Kündigung androht oder ausspricht (Art. 269d Abs. 1–3 OR; zu den Ausnahmen Art. 253b Abs. 2 OR).
 
 #### 4. Kündigung wegen Umbau- oder Renovationsarbeiten
 
