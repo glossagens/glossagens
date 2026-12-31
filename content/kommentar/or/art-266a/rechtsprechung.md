@@ -2,10 +2,13 @@
 title: "Rechtsprechung zu Art. 266a OR"
 weight: 99
 date: 2026-05-23
-lastmod: 2026-08-18
+lastmod: 2027-01-01
 description: "Übersicht der Entscheide zu Art. 266a OR – Kündigungsfristen und Termine bei unbefristeten Mietverhältnissen"
 tags: ["Rechtsprechung", "OR", "Mietrecht", "Kündigung", "Kündigungsfrist", "Kündigungstermin"]
 revisions:
+  - date: 2027-01-01
+    by: "Claude Code"
+    note: "Übersicht an den Volltexten neu gefasst. BGE 136 III 345 (Sportschiedsverfahren) und BGE 134 III 297 (Verjährung) als nicht einschlägig entfernt, BGE 123 III 124 nicht mehr geführt; BGE 121 III 156, BGE 139 III 7 und vier Urteile des Bundesgerichts ergänzt."
   - date: 2026-08-18
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -14,98 +17,70 @@ revisions:
 
 Zurück zum Kommentar: [Art. 266a OR — Kündigungsfristen](./)
 
-## I. Kündigungsfreiheit und Fristenwahrung (Abs. 1)
+## I. Fristen und Kündigungsfreiheit (Abs. 1)
 
-### [BGE 151 III 481](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=151_III_481), E. 3.1 ff.
-- **Thema**: Ordentliche Kündigung, Kündigungsschutz, Sanierungskündigung vs. Abbruchkündigung
-- **Kernaussage**: Die ordentliche Kündigung eines Mietvertrags setzt keine besonderen Kündigungsgründe voraus. Die Vertragsparteien sind grundsätzlich frei, das unbefristete Mietverhältnis unter Einhaltung der gesetzlichen Fristen und Termine zu kündigen (Art. 266a Abs. 1 OR). Einzige Schranke: Art. 271 Abs. 1 OR (Treu und Glauben). Der Umstand, dass die Kündigung für den Mieter eine Härte darstellt, genügt nicht; eine solche ist nur im Hinblick auf eine Erstreckung nach Art. 272 OR relevant. Differenziert wird zwischen Sanierungskündigung (E. 3.5) und Abbruchkündigung (E. 3.6).
-- **Einschlägig für**: Art. 266a Abs. 1 OR, Art. 271 OR
+### [BGE 151 III 481](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F151-III-481%3Ade&lang=de&type=show_document), E. 3.1, 3.5 und 3.6
+- **Thema**: Ordentliche Kündigung, Sanierungs- und Abbruchkündigung
+- **Kernaussage**: Die ordentliche Kündigung setzt keine besonderen Gründe voraus; Schranke ist Treu und Glauben. Bei der Abbruchkündigung braucht es weder ein ausgereiftes Sanierungsprojekt noch ein ausgereiftes Neubauprojekt.
 
----
+### [BGer 4D_87/2017 vom 20.3.2018](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4D-87-2017_2018-03-20.html), E. 5
+- **Thema**: Frist im erstreckten Mietverhältnis
+- **Kernaussage**: Die in einem Erstreckungsvergleich vereinbarte Frist von einem Monat für die Kündigung durch den Mieter war bundesrechtskonform (subsidiäre Verfassungsbeschwerde).
 
-### [BGE 142 III 91](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=142_III_91), E. 3
-- **Thema**: Umbau-/Renovationskündigung, Begründungsanforderungen
-- **Kernaussage**: Eine Kündigung im Hinblick auf Umbau- oder Renovationsarbeiten ist nur gültig, wenn die Vermieterschaft über ein genügend ausgereiftes und ausgearbeitetes Projekt verfügt und die Kündigung ausreichend begründet wird.
-- **Einschlägig für**: Art. 266a OR i.V.m. Art. 271 OR
+## II. Nicht eingehaltene Frist oder Termin (Abs. 2)
 
----
+### [BGer 4A_27/2017 vom 30.8.2017](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-27-2017_2017-08-30.html), E. 2
+- **Thema**: Verzicht auf die Verschiebung
+- **Kernaussage**: Aus den Umständen durfte geschlossen werden, dass die Mieterin eines Lastwagens auf die Verschiebung verzichtet und der sofortigen Beendigung zugestimmt hatte.
 
-### [BGE 140 III 496](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=140_III_496), E. 4
-- **Thema**: Missbräuchliche Umbau-/Renovationskündigung
-- **Kernaussage**: Die Kündigung im Hinblick auf Umbau- oder Renovationsarbeiten ist missbräuchlich, wenn das Projekt des Vermieters mit dem öffentlichen Recht offensichtlich unvereinbar ist, sodass die notwendigen Bewilligungen mit Sicherheit nicht erlangt werden können.
-- **Einschlägig für**: Art. 266a OR i.V.m. Art. 271 Abs. 1 OR
+### [BGE 121 III 156](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F121-III-156%3Ade&lang=de&type=show_document), E. 1
+- **Thema**: Unwirksame Kündigung und Anfechtungsfrist
+- **Kernaussage**: Unwirksame Kündigungen, darunter solche auf ein nicht dem Termin entsprechendes Datum, müssen nicht innert 30 Tagen angefochten werden; wer die Frist verstreichen lässt, verliert aber die Rüge der Treuwidrigkeit.
 
----
+### [BGE 119 II 147](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F119-II-147%3Ade&lang=de&type=show_document), E. 4
+- **Thema**: Kündigung während laufender Zahlungsfrist (teilweise überholt)
+- **Kernaussage**: Das Bundesgericht verlangte die Anfechtung innert 30 Tagen; diese Rechtsprechung ist mit BGE 121 III 156 aufgegeben worden.
 
-### [BGE 145 III 143](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=145_III_143), E. 2
-- **Thema**: Rechtskraft der Kündigungsanfechtung
-- **Kernaussage**: Wurde im Rahmen der Anfechtung nach Art. 271 f. OR rechtskräftig festgestellt, dass die Kündigung nicht missbräuchlich ist, darf dieselbe Frage nicht neu beurteilt werden. Dies gilt auch für nieuw aufgestellte Behauptungen, die hätten schon im ersten Verfahren vorgebracht werden können.
-- **Einschlägig für**: Art. 266a Abs. 1 OR, Art. 271 f. OR
+### [BGer 4A_347/2016 vom 10.11.2016](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-347-2016_2016-11-10.html), E. 3.1.2
+- **Thema**: Art. 257f Abs. 3 OR
+- **Kernaussage**: Sind nur Frist oder Termin nicht eingehalten, werden die Wirkungen verschoben; fehlen andere Voraussetzungen, ist keine Umdeutung in eine ordentliche Kündigung möglich.
 
----
+### [BGer 4A_561/2025 vom 27.4.2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F27-04-2026-4A_561-2025&lang=de&type=show_document), E. 1.2.2 und 3.2
+- **Thema**: Fristlos erklärte Kündigung nach Art. 257f Abs. 3 OR
+- **Kernaussage**: Die Wirkungen waren in analoger Anwendung von Art. 266a Abs. 2 OR zu verschieben. Die Beschwerde der Vermieterin wurde gutgeheissen.
 
-## II. Heilung verfrühter Kündigung (Abs. 2)
+### [BGer 4A_271/2024 vom 28.5.2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-271-2024_2024-05-28.html), E. 3.4
+- **Thema**: Nicht eingehaltene Frist
+- **Kernaussage**: Eine Kündigung mit zu kurzer Frist ist nicht unwirksam, sondern gilt für den nächstmöglichen Termin.
 
-### [BGE 119 II 147](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=119_II_147), E. 4 (~500 Zit.)
-- **Thema**: Zahlungsrückstand, verfrühte Kündigung, keine Analogie
-- **Kernaussage**: Der Vermieter hat den Ablauf der dreissigtägigen Zahlungsfrist (Art. 257d Abs. 1 OR) abzuwarten, bevor er die Kündigung aussprechen darf. Eine während laufender Zahlungsfrist erfolgte Kündigung ist nicht nichtig, sondern lediglich nach Art. 273 Abs. 1 OR anfechtbar. **Keine analoge Anwendung** von Art. 266a Abs. 2 OR auf die Berechnung des Fristbeginns bei verfrühter Kündigung nach Art. 257d OR.
-- **Einschlägig für**: Art. 266a Abs. 2 OR (analog), Art. 257d OR, Art. 273 OR
+## III. Adressaten und Familienwohnung
 
----
+### [BGE 140 III 491](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F140-III-491%3Ade&lang=de&type=show_document), E. 4
+- **Thema**: Gemeinsame Miete, Rechtsmissbrauch
+- **Kernaussage**: Die Kündigung muss von allen und gegenüber allen erfolgen. Eine Familienwohnung lag nicht mehr vor; die Berufung auf die fehlende Zustellung an die Mitmieterin war rechtsmissbräuchlich.
 
-### [BGer 4A_561/2025](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=4A_561_2025) vom 27.04.2026
-- **Thema**: Fristlose Kündigung, Streitwertberechnung, Verhältnis zu Art. 266a OR
-- **Kernaussage**: Die fristlose Kündigung nach Art. 257f OR wird parallel zur ordentlichen Kündigung ausgesprochen; für die Streitwertberechnung gilt Art. 271a Abs. 1 lit. e OR jedoch nicht (Art. 271a Abs. 3 lit. c OR). Bestätigt die getrennte Beurteilung von ordentlicher und fristloser Kündigung.
-- **Einschlägig für**: Art. 266a Abs. 1 und 2 OR i.V.m. Art. 257f Abs. 3 OR
+### [BGE 137 III 208](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F137-III-208%3Ade&lang=de&type=show_document), E. 2 und 3
+- **Thema**: Geschäftsräume mit Familienwohnung
+- **Kernaussage**: Solche Räume sind nach Art. 266m–266n OR geschützt; ein nachträglicher Einzug ist anzuzeigen. Für die Zustellung der Kündigung gilt die uneingeschränkte Empfangstheorie.
 
----
+### [BGE 139 III 7](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F139-III-7%3Ade&lang=de&type=show_document), E. 2.3.2
+- **Thema**: Familienwohnung, Rechtsmissbrauch
+- **Kernaussage**: Wer sich auf die fehlende Zustellung an den Ehegatten beruft, handelt rechtsmissbräuchlich, wenn dieser die Wohnung verlassen hat und sich für die Kündigung nicht interessiert. Die Beschwerde wurde abgewiesen.
 
-## III. Zustellung und Mitmieter
+## IV. Kündigungsschutz und Verfahren
 
-### [BGE 140 III 491](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=140_III_491), E. 4.1
-- **Thema**: Familienwohnung, Zustellung der Kündigung
-- **Kernaussage**: Anfechtung der Kündigung mit der Begründung, die Kündigung sei der Ehefrau und Mitmieterin nicht separat zugestellt worden. Art. 266n OR verneint, da es sich um Geschäftsräume handelte, die auch der Unterkunft dienten.
-- **Einschlägig für**: Art. 266n OR (Zustellung an Mitmieter), Art. 266a OR
+### [BGE 142 III 91](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F142-III-91%3Ade&lang=de&type=show_document), E. 3.2
+- **Thema**: Umbaukündigung
+- **Kernaussage**: Gültig nur mit einem im Kündigungszeitpunkt genügend ausgereiften Projekt. Die Kündigung wurde als treuwidrig aufgehoben.
 
----
+### [BGE 140 III 496](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F140-III-496%3Ade&lang=de&type=show_document), E. 4
+- **Thema**: Umbaukündigung und öffentliches Recht
+- **Kernaussage**: Missbräuchlich, wenn die nötigen Bewilligungen mit Sicherheit nicht erlangt werden können oder das Projekt nicht genügend ausgearbeitet ist.
 
-### [BGE 137 III 208](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=137_III_208), E. 3
-- **Thema**: Kündigung Familienwohnung, Geschäftsräume mit Wohnzweck
-- **Kernaussage**: Geschäftsräume, die auch der Unterkunft von Ehegatten dienen, geniessen den Schutz der Art. 266m bis 266n OR. Den Mieter trifft die Nebenpflicht, diese Situation dem Vermieter anzuzeigen.
-- **Einschlägig für**: Art. 266m–266n OR im Zusammenhang mit Art. 266a OR
+### [BGE 145 III 143](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F145-III-143%3Ade&lang=de&type=show_document), E. 3–5
+- **Thema**: Rechtskraft
+- **Kernaussage**: Die im Anfechtungsverfahren verneinte Missbräuchlichkeit darf im späteren Schadenersatzprozess nicht neu beurteilt werden; vorbehalten bleibt die Revision.
 
----
-
-## IV. Streitwert und Verfahren
-
-### [BGE 137 III 389](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=137_III_389), E. 2
-- **Thema**: Streitwert bei Kündigungsanfechtung
-- **Kernaussage**: Bei der Kündigungsanfechtung eines unbefristeten Mietverhältnisses entspricht der Streitwert dem Mietzins, der bis zum Zeitpunkt geschuldet ist, auf den frühestens eine neue Kündigung ausgesprochen werden könnte. Dabei ist die dreijährige Frist nach Art. 271a Abs. 1 lit. e OR zu berücksichtigen.
-- **Einschlägig für**: Art. 266a Abs. 1 OR (Streitwertberechnung), Art. 271a OR
-
----
-
-### [BGE 123 III 124](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=123_III_124)
-- **Thema**: Ausserordentliche Kündigung, Bauhandwerkerpfandrecht
-- **Kernaussage**: Eine Verpflichtung des Mieters, Bauhandwerkerpfandrechte abzulösen, fällt nicht unter Art. 257f OR. Gerät der Mieter in Schuldnerverzug, rechtfertigt dies die fristlose Kündigung. Bei der Streitwertberechnung ist Art. 271a Abs. 1 lit. e OR nicht anwendbar.
-- **Einschlägig für**: Art. 257f Abs. 3 OR, Art. 266a OR (analoge Fristenfrage)
-
----
-
-## V. Eigentumswechsel und vertragsbezogene Fragen
-
-### [BGE 136 III 345](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=136_III_345)
-- **Thema**: Eigentumswechsel, Kündigung durch Erwerber
-- **Kernaussage**: Bei Eigentumswechsel an der Mietsache geht das Mietverhältnis auf den Erwerber über (Art. 261 OR). Der Erwerber kann das Mietverhältnis unter Einhaltung der ordentlichen Kündigungsfristen kündigen, sofern die Voraussetzungen von Art. 271 OR gewahrt sind.
-- **Einschlägig für**: Art. 266a OR i.V.m. Art. 261 OR
-
----
-
-### [BGE 134 III 297](https://www.bger.ch/ext/eurospider/live/de/php/cla/index.php?lang=de&type=show_document&highlight_reqid=&id=134_III_297)
-- **Thema**: Parteiwechsel infolge Eigentumsübertragung
-- **Kernaussage**: Bei Eigentumswechsel geht die Vermieterstellung auf den Erwerber über. Eine bereits ausgesprochene Kündigung bleibt wirksam, wenn sie vor dem Eigentumsübertrag erging; der Erwerber kann die Kündigung jedoch nicht mehr anfechten oder zurücknehmen, wenn er die Stellung des Vermieters nicht übernimmt.
-- **Einschlägig für**: Art. 266a OR i.V.m. Art. 261 OR
-
----
-
-*Letzte Aktualisierung: 2026-06-06*
+### [BGE 137 III 389](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F137-III-389%3Ade&lang=de&type=show_document), E. 1.1 und 8.4
+- **Thema**: Streitwert, subsidiäre Kündigung
+- **Kernaussage**: Berechnung des Streitwerts mit der dreijährigen Sperrfrist; eine subsidiäre ordentliche Kündigung ist zulässig, der Wille dazu muss klar sein.
