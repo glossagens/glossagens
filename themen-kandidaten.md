@@ -47,7 +47,7 @@ anderen Gerichts aus dem Annex.
 |---|---|---|---|---|
 | 1 | Bettelverbote und umwandelbare Bussen | `grundlage` | hoch | in Arbeit — Hermes Agent, glm-5.2, 24.10.2026 |
 | 2 | Haftgründe und Ersatzmassnahmen im Strafverfahren | `verfahren` | hoch | erledigt — content/themen/haftgruende-und-ersatzmassnahmen/ (9c918263) |
-| 3 | Altersfeststellung und Datenberichtigung im ZEMIS/SYMIC | `verfahren` | hoch | offen |
+| 3 | Altersfeststellung und Datenberichtigung im ZEMIS/SYMIC | `verfahren` | hoch | erledigt — content/themen/altersfeststellung-und-datenberichtigung-symic/ |
 | 4 | Fernhaltung straffälliger Ausländerinnen und Ausländer | `rechtsfolgen` | hoch | offen |
 | 5 | Replikrecht und Akteneinsicht | `grundlage` | hoch | erledigt — content/themen/replikrecht-und-akteneinsicht/ (5fd2a57b) |
 | 6 | Auszonung oder Nichteinzonung | `grundlage` | mittel | offen |
@@ -60,7 +60,7 @@ anderen Gerichts aus dem Annex.
 | 13 | Asylunwürdigkeit und Flüchtlingseigenschaft | `rechtsfolgen` | mittel | offen |
 | 14 | Ausländerrechtliche Administrativhaft | `verfahren` | mittel | offen |
 | 15 | Nachvertragliches Konkurrenzverbot | `rechtsfolgen` | niedrig | offen |
-| 16 | Anklagegrundsatz und rechtliche Würdigung | `grundlage` | niedrig | offen |
+| 16 | Anklagegrundsatz und rechtliche Würdigung | `grundlage` | niedrig | erledigt — content/themen/anklagegrundsatz-und-rechtliche-wuerdigung/ |
 | 17 | Weltrechtspflege: Völkerrechtsverbrechen vor Schweizer Gerichten | `grundlage` | niedrig | offen |
 | 18 | Mantelhandel im Steuerrecht | `grundlage` | niedrig | offen |
 
@@ -115,7 +115,7 @@ Thema berührt mehr als ein Hauptgebiet; **mittel** = klarer Querschnitt mit akt
 
 ## 3. Altersfeststellung und Datenberichtigung im ZEMIS/SYMIC {#symic}
 
-- **Status**: offen
+- **Status**: erledigt — content/themen/altersfeststellung-und-datenberichtigung-symic/
 - **Slug**: `altersfeststellung-und-datenberichtigung-symic`
 - **Typ**: `verfahren`
 - **Sachgebiete**: `auslaenderrecht.asyl`, `auslaenderrecht.einreise`, `verwaltungsverfahren`, `grundrechte`
@@ -306,7 +306,7 @@ Thema berührt mehr als ein Hauptgebiet; **mittel** = klarer Querschnitt mit akt
 
 ## 16. Anklagegrundsatz und rechtliche Würdigung {#anklagegrundsatz}
 
-- **Status**: offen
+- **Status**: erledigt — content/themen/anklagegrundsatz-und-rechtliche-wuerdigung/
 - **Slug**: `anklagegrundsatz-und-rechtliche-wuerdigung`
 - **Typ**: `grundlage`
 - **Sachgebiete**: `strafprozess.erledigung`, `strafrecht.vermoegen`
