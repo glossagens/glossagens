@@ -2,10 +2,14 @@
 title: "Art. 447 ZGB — Persönliche Anhörung"
 weight: 447
 date: 2026-08-19
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 447 ZGB: Persönliche mündliche Anhörung der betroffenen Person im Erwachsenenschutzverfahren, Kollegialanhörung bei fürsorgerischer Unterbringung, Ausnahmen und kantonale Praxis."
 tags: ["ZGB", "Erwachsenenschutz", "Persönliche Anhörung", "Fürsorgerische Unterbringung", "KESB", "Verfahrensrecht"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "Datum des Urteils VGer ZG F 2025 6 am Volltext berichtigt (28. März 2025; der 14. März 2025 ist das Datum des angefochtenen KESB-Entscheids), dazu ein Linkanker; N 15 und die Lösung des Praxisfalls zur Kollegialanhörung um «in der Regel» ergänzt. Übriger Text nicht erneut geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -41,7 +45,7 @@ revisions:
 
 **4** **Mündlichkeit als gesetzliche Pflicht** Art. 447 Abs. 1 ZGB begründet eine gesetzliche Pflicht zur mündlichen Anhörung vor der Erwachsenenschutzbehörde, die über den verfassungsmässigen Gehörsanspruch hinausgeht ([BGer 5A_902/2018 vom 14. August 2019, E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_902_2018#e-4-2)). Deshalb genügt es nicht, der betroffenen Person lediglich Gelegenheit zur schriftlichen Stellungnahme zu geben ([BGer 5A_611/2017 vom 31. Januar 2018, E. 7.1](https://mcp.opencaselaw.ch/entscheid/bger_5A_611_2017#e-7-1)).
 
-**5** **Umfang und nonverbale Kommunikation** Schwierigkeiten in der sprachlichen Artikulation entbinden die Behörde nicht davon, die betroffene Person überhaupt anzuhören oder wenigstens in Augenschein zu nehmen, da auch nonverbale Kommunikation wertvolle Entscheidungsgrundlagen liefert ([Verwaltungsgericht ZG F 2025 6 vom 14. März 2025, E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1-2)).
+**5** **Umfang und nonverbale Kommunikation** Schwierigkeiten in der sprachlichen Artikulation entbinden die Behörde nicht davon, die betroffene Person überhaupt anzuhören oder wenigstens in Augenschein zu nehmen, da auch nonverbale Kommunikation wertvolle Entscheidungsgrundlagen liefert ([Verwaltungsgericht ZG F 2025 6 vom 28. März 2025, E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1-2)).
 
 ### II. Kreis der anzuhörenden Personen
 
@@ -67,7 +71,7 @@ revisions:
 
 **14** **Kollegiale Anhörung** Ordnet die KESB eine fürsorgerische Unterbringung an, ist dazu die Kollegialbehörde sachlich zuständig und nicht ein Einzelmitglied ([Gericht SG V-2013/167 vom 13. Juni 2013](https://mcp.opencaselaw.ch/entscheid/sg_gerichte_V-2013_167)).
 
-**15** **Entscheid durch den anhörenden Spruchkörper** Den vorinstanzlichen Entscheid über eine fürsorgerische Unterbringung haben diejenigen Behördenmitglieder zu fällen, die sich vor Fällen des Entscheids von der Betroffenen ein persönliches Bild verschafft haben ([Verwaltungsgericht ZG F 2025 6 vom 14. März 2025, E. 3.1](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1)).
+**15** **Entscheid durch den anhörenden Spruchkörper** Den vorinstanzlichen Entscheid über eine fürsorgerische Unterbringung haben in der Regel diejenigen Behördenmitglieder zu fällen, die sich vor Fällen des Entscheids von der Betroffenen ein persönliches Bild verschafft haben ([Verwaltungsgericht ZG F 2025 6 vom 28. März 2025, E. 3.1](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1)).
 
 **16** **Keine Ersetzung durch nachträgliche Stellungnahme** Die Möglichkeit zur nachträglichen Stellungnahme stellt grundsätzlich keine den Anforderungen von Art. 447 Abs. 2 ZGB genügende Anhörung dar ([Verwaltungsgericht AG WBE.2015.338 vom 25. August 2015](https://mcp.opencaselaw.ch/entscheid/ag_verwaltungsgericht_WBE.2015.338)).
 
@@ -88,7 +92,7 @@ revisions:
 ### Frage 1: Kollegialitätsprinzip und unzulässige Delegation bei der fürsorgerischen Unterbringung
 *Problemstellung*: Darf die KESB bei der Anordnung einer fürsorgerischen Unterbringung die persönliche Anhörung an ein einzelnes Mitglied delegieren oder das Kollegium erst nach Anhörung durch Dritte entscheiden lassen?
 
-*Lösung*: **Nein.** Ordnet die KESB eine fürsorgerische Unterbringung an, ist die betroffene Person vorgängig in der Regel durch die Kollegialbehörde anzuhören ([Gericht SG V-2013/323 vom 7. Januar 2014](https://mcp.opencaselaw.ch/entscheid/sg_gerichte_V-2013_323)). Für die Anordnung ist die Kollegialbehörde sachlich zuständig und nicht ein Einzelmitglied ([Gericht SG V-2013/167 vom 13. Juni 2013](https://mcp.opencaselaw.ch/entscheid/sg_gerichte_V-2013_167)). Die entscheidenden Behördenmitglieder haben sich vor Fällen des Entscheids von der Betroffenen ein persönliches Bild zu verschaffen ([Verwaltungsgericht ZG F 2025 6 vom 14. März 2025, E. 3.1](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1)).
+*Lösung*: **Nein.** Ordnet die KESB eine fürsorgerische Unterbringung an, ist die betroffene Person vorgängig in der Regel durch die Kollegialbehörde anzuhören ([Gericht SG V-2013/323 vom 7. Januar 2014](https://mcp.opencaselaw.ch/entscheid/sg_gerichte_V-2013_323)). Für die Anordnung ist die Kollegialbehörde sachlich zuständig und nicht ein Einzelmitglied ([Gericht SG V-2013/167 vom 13. Juni 2013](https://mcp.opencaselaw.ch/entscheid/sg_gerichte_V-2013_167)). Die entscheidenden Behördenmitglieder haben sich in der Regel vor Fällen des Entscheids von der Betroffenen ein persönliches Bild zu verschaffen ([Verwaltungsgericht ZG F 2025 6 vom 28. März 2025, E. 3.1](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1)).
 
 ### Frage 2: Ersetzung der Anhörung durch nachträgliche schriftliche Stellungnahme
 *Problemstellung*: Genügt es den gesetzlichen Vorgaben von Art. 447 Abs. 2 ZGB, wenn der betroffenen Person im Rahmen eines Hausbesuchs der bereits gefällte Unterbringungsentscheid eröffnet wird und ihr lediglich Gelegenheit zu einer nachträglichen Stellungnahme gegeben wird?
@@ -98,7 +102,7 @@ revisions:
 ### Frage 3: Voraussetzungen und Grenzen des Anhörungsverzichts bei Demenz und Heimaufenthalt
 *Problemstellung*: Unter welchen Bedingungen darf bei dementen oder betagten Personen in Heimen auf eine persönliche Anhörung verzichtet werden?
 
-*Lösung*: Schwierigkeiten in der sprachlichen Artikulation entbinden die Behörde nicht davon, die betroffene Person überhaupt anzuhören oder wenigstens in Augenschein zu nehmen ([Verwaltungsgericht ZG F 2025 6 vom 14. März 2025, E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1.2)). 
+*Lösung*: Schwierigkeiten in der sprachlichen Artikulation entbinden die Behörde nicht davon, die betroffene Person überhaupt anzuhören oder wenigstens in Augenschein zu nehmen ([Verwaltungsgericht ZG F 2025 6 vom 28. März 2025, E. 3.1.2](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1-2)). 
 - Ist die betroffene Person gar nicht in der Lage, sich selbst zu äussern, so mutiert die persönliche Anhörung von der förmlichen Einvernahme zu einem Augenschein zur Sachverhaltserhebung ([Gericht OW OGVE 2018/19 Nr. 19 vom 10. Mai 2016, E. 2.3.1](https://mcp.opencaselaw.ch/entscheid/ow_gerichte_OGVE%202018_19%20Nr.%2019#e-2-3-1)).
 - Ein Verzicht auf die persönliche Anhörung aus gesundheitlichen Gründen setzt den Nachweis anhand ärztlicher Unterlagen voraus, wonach eine persönliche Anhörung die Beschwerdeführerin psychisch oder physisch belasten würde ([Gericht OW OGVE 2018/19 Nr. 19 vom 10. Mai 2016, E. 2.4.2](https://mcp.opencaselaw.ch/entscheid/ow_gerichte_OGVE%202018_19%20Nr.%2019#e-2-4-2)).
 - Liegt ein Vorsorgeauftrag vor, ist dieser vorrangig zu prüfen, da die entsprechenden Instrumente den behördlichen Massnahmen vorgelagert sind ([Gericht OW OGVE 2018/19 Nr. 19 vom 10. Mai 2016, E. 3.1](https://mcp.opencaselaw.ch/entscheid/ow_gerichte_OGVE%202018_19%20Nr.%2019#e-3-1)).

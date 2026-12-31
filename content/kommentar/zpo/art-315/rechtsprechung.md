@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 315 ZPO"
 weight: 99
 date: 2026-09-02
-lastmod: 2026-11-06
+lastmod: 2026-12-31
 description: "Übersicht der Entscheide zu Art. 315 ZPO — Aufschiebende Wirkung der Berufung, Ausnahmen bei vorsorglichen Massnahmen, Kindeswohl bei Obhutswechsel und Ausschluss des Replikrechts bei Dringlichkeit."
 tags: ["Rechtsprechung", "ZPO", "Aufschiebende Wirkung", "Vorsorgliche Massnahmen", "Kindeswohl", "Replikrecht"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "Alle zwölf Einträge an den Volltexten geprüft und neu gefasst. Bei den fünf Leitentscheiden waren Datum und Verfahrensnummer falsch, bei BGE 144 III 469, 143 III 193, 138 III 378, 137 III 475 und BGer 1C_137/2019 auch der Inhalt; tote Links ersetzt. BGer 5A_763/2026 und 5A_820/2026 im Volltext über opencaselaw gelesen, Link auf entscheidsuche.ch."
   - date: 2026-11-06
     by: "Antigravity Agent"
     model: "Gemini 3.8 Flash"
@@ -20,90 +24,101 @@ revisions:
 
 ## I. Leitentscheide (BGE)
 
-### 1. [BGE 144 III 469](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-144-III-469_2018.html) — Aufschiebende Wirkung bei vorsorglichen Massnahmen und Vorrang des Kindeswohls
+### 1. [BGE 144 III 469](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-469_2018.html) — Aufschiebende Wirkung beim Wegzug des Kindes
 
-**Datum:** 21. November 2018 | **Signatur:** [BGE 144 III 469](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-144-III-469_2018.html) (Urteil 5A_648/2018)
+**Datum:** 18. September 2018 | **Verfahrensnummer:** 5A_665/2018
 
-**Kernsatz:** Die Berufung gegen Entscheide über vorsorgliche Massnahmen hat von Gesetzes wegen keine aufschiebende Wirkung (Art. 315 Abs. 2 lit. b ZPO). Bei kindesrechtlichen Massnahmen hat das Kindeswohl absoluten Vorrang. Ist ein Zuwarten mit dem Obhutswechsel nicht mit dem Kindesinteresse vereinbar, ist die aufschiebende Wirkung zwingend zu verweigern bzw. zu entziehen (E. 4.2.2).
+**Kernsatz:** Die Interessen sind im Einzelfall abzuwägen; die Hauptsachenprognose spielt eine zentrale Rolle (E. 4.2). Bei bisheriger Alleinobhut ist der Wegzug in der Regel schon während des Rechtsmittelverfahrens zu ermöglichen, bei alternierender Obhut bleibt es tendenziell beim bisherigen Zustand (E. 4.2.1). Bei der Auswanderung ist generell Zurückhaltung geboten; bei wirklicher Dringlichkeit ist der Entzug bzw. die Nichterteilung der aufschiebenden Wirkung aber Pflicht (E. 4.2.2). Massgebend ist das Kindeswohl, nicht erst dessen Gefährdung (E. 4.3).
 
-**Sachverhalt:** Streit über die aufschiebende Wirkung der Berufung gegen die vorläufige Umteilung der Obhut über zwei minderjährige Kinder. Das Bundesgericht bestätigte die Verweigerung der aufschiebenden Wirkung.
-
----
-
-### 2. [BGE 143 III 193](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-143-III-193_2017.html) — Interessenabwägung und Hauptsachenprognose bei Art. 315 Abs. 4 ZPO
-
-**Datum:** 27. Februar 2017 | **Signatur:** [BGE 143 III 193](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-143-III-193_2017.html) (Urteil 5A_941/2016)
-
-**Kernsatz:** Bei der Beurteilung eines Gesuchs um aufschiebende Wirkung bzw. vorzeitige Vollstreckbarkeit nach Art. 315 Abs. 4 ZPO hat die Rechtsmittelinstanz eine Abwägung der gegenseitigen Interessen vorzunehmen. Dabei ist die Prognose über den Ausgang des Hauptverfahrens (Hauptsachenprognose) als massgebliches Element einzubeziehen (E. 3 und 4).
+**Sachverhalt:** Die Eltern betreuten zwei Kinder alternierend im Oberwallis. Das Bezirksgericht übertrug der Mutter die Obhut und erlaubte den Umzug nach Thun; das Kantonsgericht verweigerte der Berufung des Vaters die aufschiebende Wirkung. Das Bundesgericht hielt dies für willkürlich.
 
 ---
 
-### 3. [BGE 139 I 189](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-189_2013.html) — Ausschluss des Replikrechts bei Entscheiden über die aufschiebende Wirkung
+### 2. [BGE 143 III 193](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-193_2017.html) — Entzug der aufschiebenden Wirkung bei Auswanderung (Art. 450c ZGB)
 
-**Datum:** 23. Mai 2013 | **Signatur:** [BGE 139 I 189](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-189_2013.html) (Urteil 2C_1158/2012)
+**Datum:** 23. März 2017 | **Verfahrensnummer:** 5A_619/2016
 
-**Kernsatz:** Bei Zwischenentscheiden über die aufschiebende Wirkung besteht im Regelfall kein Anspruch auf Replik. Das Verfahren über die aufschiebende Wirkung ist auf rasche Erledigung angelegt; der Anspruch auf rechtliches Gehör wird durch die Einreichung des Gesuchs bzw. die Stellungnahme gewahrt (E. 3.3).
+**Kernsatz:** Der Entscheid erging im Kindesschutzverfahren zu Art. 314 Abs. 1 i.V.m. Art. 450c ZGB; das Bundesgericht zieht ihn auch bei Art. 315 ZPO heran. Duldet der Fall keinen Aufschub, ist der Entzug der aufschiebenden Wirkung Pflicht. Er setzt Dringlichkeit und eine Interessenabwägung voraus, bei der stets auch die Hauptsachenprognose eine Rolle spielt (E. 4). Mit dem Wegzug in einen anderen Vertragsstaat des Haager Kindesschutzübereinkommens (HKsÜ) und der Begründung gewöhnlichen Aufenthalts entfällt die schweizerische Zuständigkeit (E. 2).
 
----
-
-### 4. [BGE 138 III 378](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-III-378_2012.html) — Grundsatz des Suspensiveffekts der Berufung
-
-**Datum:** 3. Mai 2012 | **Signatur:** [BGE 138 III 378](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-138-III-378_2012.html) (Urteil 5A_829/2011)
-
-**Kernsatz:** Art. 315 Abs. 1 ZPO ordnet für die Berufung den Suspensiveffekt an. Sowohl der Eintritt der formellen und materiellen Rechtskraft als auch die Vollstreckbarkeit werden im Umfang der Anträge gehemmt (E. 6.2).
+**Sachverhalt:** Die KESB Bern bewilligte den Wegzug eines Kindes mit der Mutter nach Bonn und entzog einer Beschwerde die aufschiebende Wirkung. Nach dem Wegzug trat das Obergericht auf die Beschwerde des Vaters nicht ein. Das Bundesgericht schützte dies. Der EGMR stellte in derselben Sache eine Verletzung von Art. 6 Ziff. 1 EMRK fest ([EGMR Roth gegen Schweiz, Nr. 69444/17, vom 8. Februar 2022, §§ 76–78](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_012_20220208-69444-17_2022-02-08.html)).
 
 ---
 
-### 5. [BGE 137 III 475](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-137-III-475_2011.html) — Begriff des nicht leicht wiedergutzumachenden Nachteils
+### 3. [BGE 139 I 189](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-139-I-189_2013.html) — Replikrecht beim Entscheid über die aufschiebende Wirkung
 
-**Datum:** 21. September 2011 | **Signatur:** [BGE 137 III 475](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-137-III-475_2011.html) (Urteil 4A_427/2011)
+**Datum:** 21. Juni 2013 | **Verfahrensnummer:** 2C_293/2013
 
-**Kernsatz:** Der Begriff des nicht leicht wiedergutzumachenden Nachteils im Sinne von Art. 315 Abs. 4 ZPO ist weiter gefasst als der nicht wieder gutzumachende Nachteil nach Art. 93 Abs. 1 lit. a BGG. Es genügt ein erheblicher wirtschaftlicher oder ideeller Nachteil (E. 1).
+**Kernsatz:** Über die aufschiebende Wirkung ist naturgemäss rasch und ohne lange Abklärungen zu entscheiden; Art. 29 Abs. 2 BV hat hier nicht die gleiche Tragweite wie im Hauptverfahren (E. 3.3). Der Entscheid erging zu Art. 55 Abs. 3 VwVG.
+
+**Sachverhalt:** Das Bundesamt für Zivilluftfahrt entzog einem Piloten Fluglehrerberechtigungen. Das Bundesverwaltungsgericht wies sein Gesuch um aufschiebende Wirkung ab, ohne ihm die Stellungnahme des Amts zuzustellen. Das Bundesgericht verneinte eine Gehörsverletzung (E. 3.5 und 3.6).
+
+---
+
+### 4. [BGE 138 III 378](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-378_2012.html) — Aufschub von Leistungsmassnahmen mit endgültiger Wirkung
+
+**Datum:** 30. März 2012 | **Verfahrensnummer:** 5D_211/2011
+
+**Kernsatz:** Der nicht leicht wiedergutzumachende Nachteil ist vorwiegend tatsächlicher Natur und umfasst jeden vermögensrechtlichen oder immateriellen Nachteil (E. 6.3). Kann eine vorsorgliche Leistungsmassnahme endgültig wirken, darf der Aufschub nur verweigert werden, wenn die Berufung von vornherein offensichtlich unbegründet oder unzulässig erscheint (E. 6.4). Der Entscheid erging zum früheren Art. 315 Abs. 5 ZPO.
+
+**Sachverhalt:** Vorsorglich angeordnet war, das Dach eines alten Gebäudes abzubrechen und den Bau zu stabilisieren. Das Waadtländer Kantonsgericht verweigerte den Aufschub, ohne die Erfolgsaussichten der Berufung zu prüfen. Das Bundesgericht hielt dies für willkürlich (E. 6.5).
+
+---
+
+### 5. [BGE 137 III 475](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-137-III-475_2011.html) — Zurückhaltung beim Aufschub von Eheschutzmassnahmen
+
+**Datum:** 30. September 2011 | **Verfahrensnummer:** 5A_478/2011
+
+**Kernsatz:** Eheschutzmassnahmen und vorsorgliche Massnahmen im Scheidungsverfahren sind vorsorgliche Massnahmen im Sinn von Art. 315 ZPO; die Berufung hat keine aufschiebende Wirkung. Die Rechtsmittelinstanz schiebt die Vollstreckung nur in Ausnahmefällen auf, hat aber einen grossen Ermessensspielraum (E. 4.1). Der Entscheid erging zum früheren Art. 315 Abs. 4 lit. b und Abs. 5 ZPO.
+
+**Sachverhalt:** Im Eheschutz ordnete das Freiburger Gericht die alternierende Obhut an. Das Kantonsgericht gewährte der Berufung der Mutter die aufschiebende Wirkung, um den Kindern häufige Wechsel zu ersparen. Das Bundesgericht hielt dies nicht für willkürlich (E. 4.4).
 
 ---
 
 ## II. Weitere Entscheide (BGer)
 
-### 6. [BGer 5A_763/2026](https://mcp.opencaselaw.ch/entscheid/5A_763/2026) vom 14. August 2026 — Replikrecht bei aufschiebender Wirkung und Dringlichkeit bei Obhutswechsel
+### 6. [BGer 5A_763/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-763-2026_2026-08-14.html) vom 14. August 2026 — Replikrecht und Dringlichkeit vor der Einschulung
 
-- **Thema:** Kein Replikrecht bei Entscheid über die aufschiebende Wirkung im vorsorglichen Massnahmeverfahren (Art. 315 Abs. 2 lit. b und Abs. 4 lit. b ZPO; Art. 29 Abs. 2 BV); Vorrang des Kindeswohls bei bevorstehender Einschulung.
-- **Sachverhalt:** In einem Abänderungsverfahren betreffend Kinderbelange ordnete das Bezirksgericht vorsorglich die alternierende Obhut und den Wohnsitzwechsel zum Vater an. Das Obergericht wies das Gesuch der Mutter um aufschiebende Wirkung ab, ohne ihr die Stellungnahme der Kindesvertreterin zur Replik zuzustellen. Die Mutter rügte eine Gehörsverletzung.
-- **Kernaussage:** Der Verzicht auf das Replikrecht bei der aufschiebenden Wirkung verletzt Art. 29 Abs. 2 BV nicht. Das Verfahren ist von Natur aus rasch zu entscheiden. Bei Dringlichkeit (bevorstehender Schulbeginn) gilt der Gehörsanspruch mit dem Gesuch als gewahrt. Bei Gefährdung des Kindeswohls ist der sofortige Obhutswechsel geboten (E. 3–5).
-
----
-
-### 7. [BGer 5A_747/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-747-2025_2025-09-12.html) vom 12. September 2025 — Entzugspflicht bei Kindeswohlgefährdung
-
-- **Kernaussage:** Wenn das Zuwarten mit dem Obhutswechsel bis zum Endentscheid das Kindeswohl gefährdet, ist die Entziehung der aufschiebenden Wirkung zwingend geboten (E. 3).
+- **Sachverhalt:** Das Bezirksgericht ordnete vorsorglich die alternierende Obhut und den Wohnsitz des Kindes beim Vater an. Das Obergericht Zürich wies das Gesuch der Mutter um Aufschub ab und stellte ihr die Stellungnahmen der Gegenseite erst mit dem Entscheid zu.
+- **Kernaussage:** Das Replikrecht gilt beim Entscheid über die aufschiebende Wirkung in der Regel nicht; bei grosser Dringlichkeit, typischerweise vor einer Einschulung, auch nicht bei neuen erheblichen Elementen (E. 3.2). Liegt ein Zuwarten mit dem Obhutswechsel nicht im Kindesinteresse, ist das Absehen vom Aufschub Pflicht (E. 5.1). Die Beschwerde wurde abgewiesen, soweit darauf einzutreten war.
 
 ---
 
-### 8. [BGer 5A_501/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-501-2024_2024-09-03.html) vom 3. September 2024 — Kindeswohl als oberste Maxime
+### 7. [BGer 5A_747/2025](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-747-2025_2025-09-12.html) vom 12. September 2025 — Wegzug nach Mexiko
 
-- **Kernaussage:** Bei vorsorglichen Massnahmen über Kinderbelange haben die Wünsche der Eltern hinter dem objektiven Wohl des Kindes zurückzustehen (E. 5).
-
----
-
-### 9. [BGer 5A_373/2020](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-373-2020_2020-05-19.html) vom 19. Mai 2020 — Einschulung als typischer Dringlichkeitsfall
-
-- **Kernaussage:** Der bevorstehende Eintritt in den Kindergarten oder die Schule begründet eine besondere Dringlichkeit, die einen sofortigen Entscheid über die Vollstreckbarkeit ohne zweiten Schriftenwechsel rechtfertigt (E. 2).
+- **Sachverhalt:** Das Obergericht Zürich verweigerte den Aufschub der Bewilligung, mit dem Kind nach Mexiko zu ziehen. Die wegziehende Mutter konnte dort eine Stelle antreten.
+- **Kernaussage:** Bestehen Ausnahmegründe, namentlich Dringlichkeit, ist das Abweichen von den Grundsätzen aus BGE 144 III 469 Pflicht. Der Entscheid ist sofort umzusetzen, wenn Dringlichkeit besteht und das Kindeswohl dies erfordert (E. 3). Die Beschwerde wurde abgewiesen, soweit darauf einzutreten war.
 
 ---
 
-### 10. [BGer 5A_173/2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-173-2026_2026-08-05.html) vom 5. August 2026 — Gehörswahrung im Massnahmeverfahren
+### 8. [BGer 5A_501/2024](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-501-2024_2024-09-03.html) vom 3. September 2024 — Sofortiger Vollzug einer Obhutsumteilung
 
-- **Kernaussage:** Bestätigung, dass die Einreichung des Gesuchs um aufschiebende Wirkung den Gehörsanspruch nach Art. 29 Abs. 2 BV im Zwischenentscheidverfahren grundsätzlich konsumiert (E. 4).
-
----
-
-### 11. [BGer 1C_137/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-137-2019_2019-07-05.html) vom 5. Juli 2019 — Beschleunigungsgebot und Replikverzicht
-
-- **Kernaussage:** Das verfassungsrechtliche Beschleunigungsgebot im vorsorglichen Rechtsschutz überwiegt bei zeitlicher Dringlichkeit das Interesse an einer förmlichen Replik (E. 3.4).
+- **Sachverhalt:** Die Obhut über ein viereinhalbjähriges Kind wurde auf den Vater umgeteilt, weil die Mutter den Kontakt zu ihm behinderte. Das Obergericht Zürich erteilte der Berufung keine aufschiebende Wirkung.
+- **Kernaussage:** Die bisherige Obhutslage ist während des Rechtsmittelverfahrens in der Regel aufrechtzuerhalten. Bei Dringlichkeit und wenn das Kindeswohl es erfordert, ist der Obhutswechsel aber sofort zu vollziehen (E. 5). Die Beschwerde wurde abgewiesen, soweit darauf einzutreten war.
 
 ---
 
-### 12. [BGer 5A_820/2026](https://mcp.opencaselaw.ch/entscheid/5A_820/2026) vom 15. Oktober 2026 — Suspensiveffekt bei Kindeswegzug in einen Drittstaat (VAE)
+### 9. [BGer 5A_373/2020](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-373-2020_2020-05-19.html) vom 19. Mai 2020 — Verzicht auf die Replik vor der Einschulung
 
-- **Thema:** Interessenabwägung bei der Verweigerung der aufschiebenden Wirkung gegen vorsorgliche Massnahmen bei Kindesumzug in einen Nichtvertragsstaat der CLaH96 (Art. 315 Abs. 4 lit. b ZPO); Fortbestand der internationalen Zuständigkeit (*perpetuatio fori*); kein zweiter Schriftenwechsel im Suspensiveffektverfahren nach Art. 53 Abs. 3 ZPO nF.
-- **Sachverhalt:** Die geschiedene Mutter von drei Kindern beabsichtigte, diese im Rahmen vorsorglicher Massnahmen in die Vereinigten Arabischen Emirate (VAE) mitzunehmen, wo sie eine Arbeitsstelle angetreten hatte. Der Vater verlangte die Wiederherstellung der aufschiebenden Wirkung gegen die erstinstanzliche Bewilligung. Die kantonale Instanz wies das Gesuch ohne zweiten Schriftenwechsel ab.
-- **Kernaussage:** Zieht der betreuende Elternteil mit den Kindern in einen Drittstaat, der nicht der CLaH96 angehört, behalten die Schweizer Gerichte ihre internationale Zuständigkeit (*perpetuatio fori*). Da die durch das Übereinkommen induzierte Gefahr eines sofortigen Jurisdiktionsverlusts mit Grenzübertritt entfällt, ist die Zurückhaltung bei der Verweigerung der aufschiebenden Wirkung gelockert. Bei überwiegendem Kindesinteresse am Verbleib bei der Hauptbetreuungsperson ist die Verweigerung des Suspensiveffekts nicht willkürlich. Zudem schliesst Art. 53 Abs. 3 ZPO nF ein Replikrecht im summarischen Suspensiveffektverfahren weiterhin im Regelfall aus (E. 3.2, 4.2).
+- **Sachverhalt:** Die Mutter rügte, sie habe sich zur Stellungnahme des Vaters, welche die unmittelbar bevorstehende Einschulung erwähnte, nicht äussern können.
+- **Kernaussage:** Das Bundesgericht trat auf die Beschwerde nicht ein. Es hielt der Vollständigkeit halber fest, dass das Replikrecht hier in der Regel nicht gilt und bei grosser Dringlichkeit selbst bei neuen erheblichen Elementen entfallen kann (E. 2).
+
+---
+
+### 10. [BGer 5A_173/2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-173-2026_2026-08-05.html) vom 5. August 2026 — Replikrecht und Begründungspflicht
+
+- **Sachverhalt:** Die Genfer Kindesschutzbehörde schränkte das Besuchsrecht des Vaters vorsorglich stark ein. Die Rechtsmittelinstanz verweigerte dafür die aufschiebende Wirkung.
+- **Kernaussage:** Die Rüge des verletzten Replikrechts wies das Bundesgericht ab; ob Art. 53 Abs. 3 ZPO anwendbar ist, liess es offen (E. 4). Es hob den Entscheid teilweise auf, weil nicht begründet war, weshalb beim Besuchsrecht kein nicht leicht wiedergutzumachender Nachteil drohe (E. 5.3).
+
+---
+
+### 11. [BGer 1C_137/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-137-2019_2019-07-05.html) vom 5. Juli 2019 — Replikrecht verletzt trotz dringlichem Verfahren
+
+- **Sachverhalt:** Im Verfahren um eine vorzeitige Besitzeinweisung setzte das Verwaltungsgericht Bern eine Frist zur Stellungnahme, entschied aber vor deren Ablauf.
+- **Kernaussage:** In Verfahren über die aufschiebende Wirkung oder vorsorgliche Massnahmen findet in der Regel kein zweiter Schriftenwechsel statt. Das Replikrecht ist aber zu gewähren, wenn die Antwort neue, erhebliche Elemente enthält, auf die sich das Gericht stützen will, sofern nicht grosse Dringlichkeit den Verzicht rechtfertigt (E. 3.4). Hier war es verletzt, weil das Gericht die selbst angesetzte Frist nicht abwartete (E. 3.5).
+
+---
+
+### 12. [BGer 5A_820/2026](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-820-2026_2026-10-15.html) vom 15. Oktober 2026 — Wegzug in einen Drittstaat (VAE)
+
+- **Sachverhalt:** Die Mutter mit alleiniger Obhut durfte mit drei Kindern vorsorglich in die Vereinigten Arabischen Emirate ziehen, wo sie eine Stelle hatte. Die Genfer Cour de justice wies das Gesuch des Vaters um aufschiebende Wirkung ab.
+- **Kernaussage:** Beim Wegzug in einen Staat, der nicht Vertragsstaat des HKsÜ ist, bleiben die Schweizer Gerichte zunächst zuständig (*perpetuatio fori*; E. 4.1.2). Die Verweigerung der aufschiebenden Wirkung war nicht willkürlich (E. 4.2.2). Wer die fehlende Replikmöglichkeit rügt, muss darlegen, weshalb eine Stellungnahme nötig gewesen wäre (E. 3.1.2).

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 301a ZGB — Aufenthaltsort des Kindes"
 weight: 99
 date: 2026-08-19
-lastmod: 2026-08-19
+lastmod: 2026-12-31
 description: "Übersicht der Rechtsprechung zu Art. 301a ZGB: Grundsatzurteile des Bundesgerichts zu Ausland- und Inlandumzügen, aufschiebender Wirkung, Sanktionslosigkeit und kantonale Praxis."
 tags: ["Rechtsprechung", "ZGB", "Aufenthaltsbestimmungsrecht", "Elterliche Sorge", "Auslandumzug", "Inlandumzug"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "Eintrag zu BGE 143 III 193 am Volltext berichtigt (Voraussetzungen des Entzugs, Erwägungen 5 und 6) und um das Urteil EGMR Roth gegen Schweiz in derselben Sache ergänzt; ELI des HKsÜ berichtigt. Übrige Einträge nicht erneut geprüft."
   - date: 2026-08-19
     by: "Glossagens Agent"
     model: "gemini-3.7-flash"
@@ -49,9 +53,10 @@ revisions:
 
 ---
 
-### [BGE 143 III 193](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_III_193), E. 2–4
+### [BGE 143 III 193](https://mcp.opencaselaw.ch/entscheid/bge_BGE_143_III_193), E. 2–6
 - **Thema**: Auswanderung des Kindes; Entzug der aufschiebenden Wirkung; Verlust der internationalen Zuständigkeit
-- **Kernaussage**: Mit der Begründung des gewöhnlichen Aufenthaltes des Kindes in einem andern HKsÜ-Vertragsstaat entfällt die internationale Entscheidzuständigkeit der schweizerischen Gerichte ([Art. 5 Abs. 2 HKsÜ](https://www.fedlex.admin.ch/eli/cc/2009/447/de#art_5)). In Fällen, welche keinen Aufschub dulden, ist der Entzug der aufschiebenden Wirkung einer allfälligen Beschwerde gegen den Wegzugsentscheid keine blosse Möglichkeit, sondern Pflicht ([Art. 450c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_450c)). Dies verletzt weder die Rechtsweggarantie ([Art. 29a BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_29a)) noch den Anspruch auf eine wirksame Beschwerde ([Art. 13 EMRK](https://www.fedlex.admin.ch/eli/cc/1974/2151_2151_2151/de#art_13) i.V.m. [Art. 8 EMRK](https://www.fedlex.admin.ch/eli/cc/1974/2151_2151_2151/de#art_8)).
+- **Kernaussage**: Mit der Begründung des gewöhnlichen Aufenthaltes des Kindes in einem andern HKsÜ-Vertragsstaat entfällt die internationale Entscheidzuständigkeit der schweizerischen Gerichte ([Art. 5 Abs. 2 HKsÜ](https://www.fedlex.admin.ch/eli/cc/2009/380/de#art_5)). In Fällen, welche keinen Aufschub dulden, ist der Entzug der aufschiebenden Wirkung einer allfälligen Beschwerde gegen den Wegzugsentscheid keine blosse Möglichkeit, sondern Pflicht ([Art. 450c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_450c)); vorausgesetzt sind Dringlichkeit und eine Interessenabwägung im Einzelfall (E. 4). Das Bundesgericht verneinte im konkreten Fall eine Verletzung der Rechtsweggarantie ([Art. 29a BV](https://www.fedlex.admin.ch/eli/cc/1999/404/de#art_29a)) und des Anspruchs auf eine wirksame Beschwerde ([Art. 13 EMRK](https://www.fedlex.admin.ch/eli/cc/1974/2151_2151_2151/de#art_13) i.V.m. [Art. 8 EMRK](https://www.fedlex.admin.ch/eli/cc/1974/2151_2151_2151/de#art_8); E. 5 und 6).
+- **Nachgang**: Der EGMR stellte in derselben Sache eine Verletzung von Art. 6 Ziff. 1 EMRK fest, weil der Vater vor dem Wegzug des Kindes keinen Zugang zu einem schweizerischen Gericht hatte ([EGMR Roth gegen Schweiz, Nr. 69444/17, vom 8. Februar 2022, §§ 76–78](https://www.entscheidsuche.ch/docs/CH_BGE/CH_BGE_012_20220208-69444-17_2022-02-08.html)).
 - **Einschlägig für**: [Art. 301a Abs. 2 lit. a ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_301a), [Art. 450c ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de#art_450c)
 
 ---

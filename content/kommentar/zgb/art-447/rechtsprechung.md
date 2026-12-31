@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 447 ZGB"
 weight: 99
 date: 2026-08-19
-lastmod: 2026-08-19
+lastmod: 2026-12-31
 description: "Übersicht der Rechtsprechung zu Art. 447 ZGB: Grundsatzentscheide des Bundesgerichts zur persönlichen Anhörung, Kollegiumsprinzip bei fürsorgerischer Unterbringung und kantonale Praxis."
 tags: ["Rechtsprechung", "ZGB", "Erwachsenenschutz", "Persönliche Anhörung", "Fürsorgerische Unterbringung", "KESB"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "Datum des Urteils VGer ZG F 2025 6 am Volltext ergänzt. Übrige Einträge nicht erneut geprüft."
   - date: 2026-08-19
     by: "Glossagens Agent"
     model: "Gemini 3.7 Flash"
@@ -81,7 +85,7 @@ revisions:
 
 ---
 
-### [Verwaltungsgericht ZG F 2025 6](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1-2), E. 3.1.2
+### [Verwaltungsgericht ZG F 2025 6](https://mcp.opencaselaw.ch/entscheid/zg_verwaltungsgericht_F_2025_6#e-3-1-2) vom 28. März 2025, E. 3.1.2
 - **Thema**: Kollegialitätsprinzip bei fürsorgerischer Unterbringung und Würdigung nonverbaler Äusserungen
 - **Kernaussage**: Schwierigkeiten in der Verbalisierung entbinden jedenfalls die Behörde oder das Gericht in keinster Weise davon, die betroffene Person überhaupt anzuhören bzw. im Extremfall wenigstens in Augenschein zu nehmen.
 - **Einschlägig für**: Art. 447 Abs. 2 ZGB

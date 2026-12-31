@@ -1,7 +1,7 @@
 ---
 title: "Das schweizerische Erwachsenenschutzrecht: Systematik, Institute, behördliche Massnahmen und Rechtsschutz"
 date: 2026-10-26
-lastmod: 2026-12-17
+lastmod: 2026-12-31
 description: "Umfassende systematische Darstellung des schweizerischen Erwachsenenschutzrechts (Art. 360–456 ZGB): Prinzipien der Subsidiarität und Verhältnismässigkeit, die drei Pfeiler (eigene Vorsorge, gesetzliche Vertretungsrechte, behördliche Massnahmen), die massgeschneiderten Beistandschaften, die fürsorgerische Unterbringung (FU), Organisation und Verfahren vor der KESB sowie der gerichtliche Rechtsschutz."
 tags: ["Erwachsenenschutzrecht", "KESB", "Subsidiarität", "Verhältnismässigkeit", "Beistandschaft", "Vorsorgeauftrag", "Patientenverfügung", "Fürsorgerische Unterbringung", "FU", "Rechtsschutz", "ZGB"]
 typ: grundlage
@@ -32,6 +32,10 @@ normen:
   - { gesetz: zgb, art: art-450 }
 stichworte: ["Erwachsenenschutzrecht", "Kindes- und Erwachsenenschutzbehörde", "KESB", "Subsidiarität", "Verhältnismässigkeit", "Massanzug", "Vorsorgeauftrag", "Patientenverfügung", "Gesetzliche Vertretungsrechte", "Begleitbeistandschaft", "Vertretungsbeistandschaft", "Mitwirkungsbeistandschaft", "Umfassende Beistandschaft", "Fürsorgerische Unterbringung", "FU", "Zwangsbehandlung", "Untersuchungsgrundsatz", "Superprovisorische Massnahmen"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "Abschnitt zur KESB (Art. 440 ZGB) berichtigt: BGE 148 I 251 E. 3.4.1 und BGE 139 III 98 E. 3.2.2 trugen die Aussagen zur Ausbildung der Mitglieder und zur Verbreitung der Behördenmodelle nicht; ersetzt durch BGE 148 I 251 E. 3.6.4.1, BGE 143 III 193 E. 5.2 und die Botschaft. Übriger Text nicht erneut geprüft."
   - date: 2026-12-17
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -331,9 +335,9 @@ Das Erwachsenenschutzverfahren verbindet zivilprozessuale Schutzmechanismen mit 
 
 ### Die interdisziplinäre Fachbehörde KESB (Art. 440 ZGB) {#kesb}
 
-Die Kindes- und Erwachsenenschutzbehörde (KESB) ist eine Fachbehörde ([Art. 440 Abs. 1 ZGB](#rechtsgrundlagen)). Sie entscheidet als Kollegialbehörde mit mindestens drei Mitgliedern ([Art. 440 Abs. 2 ZGB](#rechtsgrundlagen)). Der Bundesgesetzgeber überliess den Kantonen die Wahl, ob sie die KESB als Verwaltungsbehörde oder als Fachgericht ausgestalten; die Mehrheit der Kantone wählte das Modell einer spezialisierten Verwaltungsbehörde, einzelne Kantone (wie die Waadt mit den *Justices de paix*) wählten Gerichtsmodelle ([BGE 139 III 98](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-139-III-98_2013.html#consideration_3.2.2) E. 3.2.2).
+Die Kindes- und Erwachsenenschutzbehörde (KESB) ist eine Fachbehörde ([Art. 440 Abs. 1 ZGB](#rechtsgrundlagen)). Sie entscheidet als Kollegialbehörde mit mindestens drei Mitgliedern ([Art. 440 Abs. 2 ZGB](#rechtsgrundlagen)). Der Bundesgesetzgeber überliess den Kantonen die Wahl, ob sie die KESB als Verwaltungseinheit oder als unabhängiges Gericht ausgestalten ([BGE 143 III 193](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-193_2017.html#consideration_5.2) E. 5.2).
 
-Kennzeichnend für die KESB ist ihre **Interdisziplinarität**: Die Behördenmitglieder müssen über Fachkompetenzen in den Bereichen Recht, Sozialarbeit, Psychologie oder Pädagogik verfügen, um komplexe Schutzbedürfnisse ganzheitlich zu beurteilen ([BGE 148 I 251](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-148-I-251_2022.html#consideration_3.4.1) E. 3.4.1).
+Kennzeichnend für die KESB ist ihre **Interdisziplinarität**; sie war eines der Hauptziele der Revision und wird durch den Kollegialentscheid umgesetzt ([BGE 148 I 251](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-148-I-251_2022.html#consideration_3.6.4.1) E. 3.6.4.1). Das Gesetz schreibt den einzelnen Mitgliedern keine bestimmte Ausbildung vor. Nach der Botschaft muss eine Juristin oder ein Jurist für die korrekte Rechtsanwendung verantwortlich sein; je nach Fall sollen Personen mit psychologischer, sozialer, pädagogischer, treuhänderischer, versicherungsrechtlicher oder medizinischer Ausbildung mitwirken ([Botschaft vom 28. Juni 2006, BBl 2006 7001, S. 7073](https://www.fedlex.admin.ch/eli/fga/2006/899/de)). Einzelheiten und kantonale Vorschriften bei [Art. 440 ZGB](/kommentar/zgb/art-440/).
 
 ### Verfahrensgrundsätze: Offizial- und Untersuchungsgrundsatz (Art. 446 ZGB) {#verfahrensgrundsaetze}
 
