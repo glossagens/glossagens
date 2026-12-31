@@ -2,10 +2,14 @@
 title: "Art. 744 OR — Sicherung der Gläubiger in der Liquidation"
 weight: 744
 date: 2026-09-03
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 744 OR: Hinterlegungspflichten für nicht angemeldete, nicht fällige und streitige Verbindlichkeiten in der Liquidation der Aktiengesellschaft sowie Rechtsfolgen von Pflichtverletzungen (Verantwortlichkeit statt Nichtigkeit)."
 tags: ["OR", "Aktienrecht", "Liquidation", "Gläubigerschutz", "Hinterlegung", "Sicherstellung", "Schuldenruf", "Verantwortlichkeit"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links (III. Teil) auf die richtige Adresse bei entscheidsuche.ch umgestellt (3 Stellen); Text unverändert."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -59,8 +63,8 @@ In dem zur amtlichen Publikation vorgesehenen Grundsatzurteil **BGer 4A_46/2026 
 Eine AG in Liquidation trat während des laufenden Schuldenrufs ihre Honorarforderungen gegen eine Kundin an ihren ehemaligen Verwaltungsrat und Liquidator ab. Die Kundin hatte Gegenforderungen im Schuldenruf angemeldet, für welche kein Betrag hinterlegt worden war. Im Forderungsprozess des Zessionars berief sich die Kundin auf die Nichtigkeit der Abtretung (Art. 20 Abs. 1 OR) wegen Verletzung von Art. 744 Abs. 2 und Art. 745 Abs. 2 OR.
 
 #### 2. Die Kernaussagen des Bundesgerichts
-- **Keine automatische Nichtigkeit**: Die Verletzung von Art. 744 Abs. 2 OR führt nicht zur Nichtigkeit der Forderungsabtretung ([BGer 4A_46/2026 E. 4.3](https://bger-update.ch/zusammenfassung/33591/)). Art. 20 Abs. 1 OR greift nur, wenn das Gesetz die Nichtigkeit ausdrücklich anordnet oder der Schutzzweck der verletzten Norm dies zwingend gebietet ([BGE 143 III 600 E. 2.8.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-143-III-600_2017.html); [BGE 134 III 438 E. 2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-III-438_2008.html)).
-- **Vorrang spezialgesetzlicher Rechtsbehelfe**: Der Gesetzgeber stellt den Gläubigern mit der **Verantwortlichkeitsklage gegen den Liquidator (Art. 754 Abs. 1 OR)** und dem Institut der **Wiedereintragung der Gesellschaft (Art. 935 OR)** wirksame, weniger einschneidende Rechtsbehelfe zur Verfügung ([BGer 4A_46/2026 E. 4.4](https://bger-update.ch/zusammenfassung/33591/), in Analogie zu [BGE 134 III 52 E. 1.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-III-52_2008.html) zu Art. 164 StGB).
+- **Keine automatische Nichtigkeit**: Die Verletzung von Art. 744 Abs. 2 OR führt nicht zur Nichtigkeit der Forderungsabtretung ([BGer 4A_46/2026 E. 4.3](https://bger-update.ch/zusammenfassung/33591/)). Art. 20 Abs. 1 OR greift nur, wenn das Gesetz die Nichtigkeit ausdrücklich anordnet oder der Schutzzweck der verletzten Norm dies zwingend gebietet ([BGE 143 III 600 E. 2.8.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-600_2017.html); [BGE 134 III 438 E. 2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-438_2008.html)).
+- **Vorrang spezialgesetzlicher Rechtsbehelfe**: Der Gesetzgeber stellt den Gläubigern mit der **Verantwortlichkeitsklage gegen den Liquidator (Art. 754 Abs. 1 OR)** und dem Institut der **Wiedereintragung der Gesellschaft (Art. 935 OR)** wirksame, weniger einschneidende Rechtsbehelfe zur Verfügung ([BGer 4A_46/2026 E. 4.4](https://bger-update.ch/zusammenfassung/33591/), in Analogie zu [BGE 134 III 52 E. 1.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-52_2008.html) zu Art. 164 StGB).
 - **Geltungserhaltende Reduktion**: Die Nichtigkeit bildet die *ultima ratio* und bleibt ausserordentlichen Ausnahmefällen vorbehalten.
 
 ## Praxisfragen

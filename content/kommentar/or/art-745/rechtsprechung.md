@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 745 OR"
 weight: 99
 date: 2026-09-03
-lastmod: 2026-09-03
+lastmod: 2026-12-31
 description: "Übersicht der Rechtsprechung zu Art. 745 OR — Verteilung des Liquidationserlöses und Sperrfristen."
 tags: ["Rechtsprechung", "OR", "Aktienrecht", "Liquidation", "Vermögensverteilung", "Sperrfrist", "Verantwortlichkeit"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links umgestellt und die betroffenen Stellen an den Volltexten geprüft: Kernaussage zu BGE 134 III 52 E. 1.3 auf den entschiedenen Fall beschränkt. Übriger Text nicht geprüft."
   - date: 2026-09-03
     by: "Glossagens Agent"
     model: "gemini-3.7-flash"
@@ -14,14 +18,14 @@ revisions:
 
 ## Leitentscheide (BGE)
 
-### [BGE 143 III 600](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-143-III-600_2017.html), E. 2.8.1
+### [BGE 143 III 600](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-600_2017.html), E. 2.8.1
 - **Thema**: Gesetzliche Schutznormen und Vertragsnichtigkeit
 - **Kernaussage**: Ein Verstoss gegen gesetzliche Schutznormen führt nur dann zur Nichtigkeit eines Rechtsgeschäfts nach Art. 20 Abs. 1 OR, wenn das Gesetz diese Rechtsfolge ausdrücklich vorsieht oder Sinn und Zweck der Norm dies verlangen.
 - **Einschlägig für**: Abs. 2 und 3 (Rechtsfolgen von Verstössen gegen Sperrfristen)
 
-### [BGE 134 III 52](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-III-52_2008.html), E. 1.3
+### [BGE 134 III 52](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-52_2008.html), E. 1.3
 - **Thema**: Spezialgesetzlicher Gläubigerschutz und Nichtigkeit
-- **Kernaussage**: Bestehen spezialgesetzliche Rechtsbehelfe (z.B. Verantwortlichkeitsansprüche oder Anfechtungsklagen), scheidet die zivilrechtliche Nichtigkeit als Sanktion regelmässig aus.
+- **Kernaussage**: Ein Verstoss gegen Art. 164 StGB macht die Zession nicht nichtig, weil das SchKG mit der paulianischen Anfechtung (Art. 285 ff. SchKG) ein eigenes Schutzsystem für die Gläubiger kennt.
 - **Einschlägig für**: Abs. 1 und 2
 
 ### [BGE 117 II 620](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-117-II-620_1991-12-19.html), E. 3

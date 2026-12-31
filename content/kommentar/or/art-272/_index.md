@@ -2,10 +2,14 @@
 title: "Art. 272 OR — Erstreckung des Mietverhältnisses"
 weight: 272
 date: 2026-09-14
-lastmod: 2026-09-14
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 272 OR mit systematischer Prüfung, detaillierter Grenzkasuistik zur Härte, Interessenabwägung, Suchbemühungen und kantonalen Praxisfragen."
 tags: ["OR", "Mietrecht", "Kündigungsschutz", "Erstreckung", "Härtefall"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare Links ersetzt und die betroffenen Stellen an den Volltexten geprüft: BGE 125 III 226, 116 II 446 und 136 III 190, BGer 4A_292/2021 und 4A_552/2019 (Erwägungen, zwei Tabellenfälle, Novenrecht). Übriger Text nicht geprüft; weitere Links im Artikel sind nicht abrufbar."
   - date: 2026-09-14
     agent: "Antigravity Agent (gemini-3.8-flash)"
     comment: "Umfassender Praxiskommentar nach dem Standard praxisorientierter-kommentar mit Prüfschema, zweiseitiger Grenzkasuistik, Urteilsvergleichen und kantonaler Judikaturdivergenz."
@@ -46,10 +50,10 @@ revisions:
 
 ## Überblick und dogmatische Bedeutung
 
-Art. 272 OR bildet das Kernstück des mietrechtlichen Kündigungsschutzes. Die Bestimmung gewährt dem Mieter von Wohn- und Geschäftsräumen keinen unbegrenzten Bestandesschutz, sondern verschafft ihm einen **zeitlichen Aufschub** zur Abwendung der mit der Beendigung des Mietverhältnisses verbundenen Härte ([BGE 142 III 336 E. 5.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-III-336_2016.html#consideration_5.3)). Der Zweck der Erstreckung besteht darin, dem Mieter mehr Zeit für die Suche nach einer zumutbaren Ersatzunterkunft bzw. einem angemessenen Ersatzgeschäftslokal einzuräumen ([BGE 125 III 226 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-125-III-226_1999.html#consideration_4b); [BGE 116 II 446 E. 3b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-116-II-446_1990.html#consideration_3b)).
+Art. 272 OR bildet das Kernstück des mietrechtlichen Kündigungsschutzes. Die Bestimmung gewährt dem Mieter von Wohn- und Geschäftsräumen keinen unbegrenzten Bestandesschutz, sondern verschafft ihm einen **zeitlichen Aufschub** zur Abwendung der mit der Beendigung des Mietverhältnisses verbundenen Härte ([BGE 142 III 336 E. 5.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-336_2016.html#consideration_5.3)). Der Zweck der Erstreckung besteht darin, dem Mieter mehr Zeit für die Suche nach einer zumutbaren Ersatzunterkunft bzw. einem angemessenen Ersatzgeschäftslokal einzuräumen ([BGE 125 III 226 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-226_1999.html#consideration_4.); [BGE 116 II 446 E. 3b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-116-II-446_1990.html#consideration_3.)).
 
 ### Das zwingende zweistufige Prüfungsmodell
-Nach ständiger Rechtsprechung des Bundesgerichts ([BGer 4A_292/2021 vom 31.08.2021 E. 2.1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_4A-292-2021_2021-08-31.html#consideration_2.1.1); [BGer 4A_552/2019 vom 21.04.2020 E. 4.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_4A-552-2019_2020-04-21.html#consideration_4.1)) vollzieht sich die gerichtliche Erstreckungsprüfung strikt in zwei aufeinanderfolgenden Stufen:
+Nach ständiger Rechtsprechung des Bundesgerichts ([BGer 4A_292/2021 vom 31.08.2021 E. 4.3.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-292-2021_2021-08-31.html); [BGer 4A_552/2019 vom 21.04.2020 E. 5.2.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-552-2019_2020-04-21.html)) vollzieht sich die gerichtliche Erstreckungsprüfung strikt in zwei aufeinanderfolgenden Stufen:
 
 ```
 [1. Stufe: Härteprüfung (K.o.-Kriterium)]
@@ -133,7 +137,7 @@ Die Einhaltung der 30-tägigen Frist von Art. 273 Abs. 2 lit. a OR ist eine von 
 ### B. Das Tatbestandsmerkmal der Härte (Abs. 1)
 
 #### 1. Begriff der Härte und Abgrenzung zu inhärenten Umzugsnachteilen
-Eine Härte im Sinne von Art. 272 Abs. 1 OR liegt nicht schon dann vor, wenn der Mieter infolge der Kündigung die mit jedem Umzug untrennbar verbundenen Lasten tragen muss. Der Gesetzgeber hat mit der Kündbarkeit des Mietvertrages bewusst in Kauf genommen, dass der Mieter umziehen, Aufwendungen für Zügelleute tätigen, ein neues Domizil suchen und sich an eine veränderte Umgebung gewöhnen muss ([BGE 116 II 446 E. 3b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-116-II-446_1990.html#consideration_3b); [BGer 4A_292/2021 E. 2.1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_4A-292-2021_2021-08-31.html#consideration_2.1.1)).
+Eine Härte im Sinne von Art. 272 Abs. 1 OR liegt nicht schon dann vor, wenn der Mieter infolge der Kündigung die mit jedem Umzug untrennbar verbundenen Lasten tragen muss. Der Gesetzgeber hat mit der Kündbarkeit des Mietvertrages bewusst in Kauf genommen, dass der Mieter umziehen, Aufwendungen für Zügelleute tätigen, ein neues Domizil suchen und sich an eine veränderte Umgebung gewöhnen muss ([BGE 116 II 446 E. 3b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-116-II-446_1990.html#consideration_3.); [BGer 4A_292/2021 E. 4.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-292-2021_2021-08-31.html)).
 
 > **Leitsatz**: Eine Härte ist nur gegeben, wenn die Beendigung des Mietverhältnisses für den Mieter oder seine Familie Nachteile von solchem Gewicht bewirkt, die über die typischen, jeder Kündigung immanenten Erschwernisse deutlich hinausgehen.
 
@@ -149,7 +153,7 @@ Die Erstreckung bezweckt nicht die Verewigung des Mietverhältnisses, sondern de
 Kann der Mieter darlegen, dass er nach Ablauf einer Erstreckungsfrist (z.B. nach Erreichen des Pensionsalters, Abschluss eines Schuljahres der Kinder oder Vollendung einer baulichen Ersatzlösung) ausziehen kann, ist die Härte typischerweise milderbar.
 
 #### 3. Aussichtslosigkeit der Suche und Ausnahmen vom Erfordernis der Suchbemühungen
-Grundsätzlich setzt die Feststellung einer Härte voraus, dass der Mieter ernsthafte Suchbemühungen nachweist. Ein Mieter, der sich überhaupt nicht um Ersatzraum bemüht, kann sich in der Regel nicht auf die Unerreichbarkeit von Ersatzobjekten berufen ([BGE 125 III 226 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-125-III-226_1999.html#consideration_4b)).
+Grundsätzlich setzt die Feststellung einer Härte voraus, dass der Mieter ernsthafte Suchbemühungen nachweist. Ein Mieter, der sich überhaupt nicht um Ersatzraum bemüht, kann sich in der Regel nicht auf die Unerreichbarkeit von Ersatzobjekten berufen ([BGE 125 III 226 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-226_1999.html#consideration_4.)).
 
 Von diesem Erfordernis bestehen nach der Bundesgerichtspraxis jedoch zwei eng begrenzte Ausnahmen:
 1. **Subjektive Unfähigkeit / Hilflosigkeit**: Wenn der Mieter infolge schweren Alters, fortgeschrittener Demenz, akuter Bettlägerigkeit oder psychischer Ausnahmezustände aus eigener Kraft keine Suchbemühungen entfalten kann und über keine Unterstützung verfügt ([BGer 4C.155/2003 E. 4.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_4C.155-2003_2003-11-03.html#consideration_4.3)).
@@ -162,8 +166,8 @@ Von diesem Erfordernis bestehen nach der Bundesgerichtspraxis jedoch zwei eng be
 | **Geschäftsraum (1'150 m² Bahnhofstrasse Zürich)** | Grossmodehaus an Spitzenpassantenlage; Kündigung per 2014. Suche nach identischer Fläche im Prime-Segment objektiv aussichtslos. Erstreckung dient Umstellung des Geschäftsmodells auf Filialnetze und Abverkauf des Lagers. | [BGer 4A_699/2014 vom 07.04.2015 E. 4.3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_4A-699-2014_2015-04-07.html#consideration_4.3) | **Härte bejaht**<br>(3 Jahre Erstreckung gewährt) |
 | **Familienwohnung (3-Zimmer, Zürich)** | Alleinerziehende Mutter mit 2 schulpflichtigen Kindern. Budget restriktiv, aber Vermögen von CHF 324'000 vorhanden. Kündigung mitten im laufenden Primarschuljahr. | [ZH BK MJ220074-L vom 18.05.2022 E. 4.2](https://entscheidsuche.ch/docs/CH_ZH_Gerichte/CH_ZH_Gerichte_002_MJ220074-L_2022-05-18.html#consideration_4.2) | **Härte bejaht**<br>(Erstreckung bis Schuljahresende) |
 | **Wohnung (Basel-Stadt)** | 70-jährige Sozialhilfeempfängerin in 3-Zimmer-Wohnung; sucht nur im gleichen Quartier nach 3 Zimmern, obwohl Sozialhilfe nur 1- bis 1.5-Zimmer finanziert. Keine Hilflosigkeit nachgewiesen. | [BS APG ZB.2023.63 vom 22.03.2024 E. 3.4](https://entscheidsuche.ch/docs/CH_BS_Gerichte/CH_BS_Gerichte_002_ZB-2023-63_2024-03-22.html#consideration_3.4) | **Härte verneint**<br>(Erstreckung vollständig verweigert) |
-| **6-Zimmer-Einfamilienhaus (Kanton Waadt)** | Mietzins CHF 3'700/Mt. Kündigung per 2019. Mieter suchten während 14 Monaten Vorlaufzeit nur sporadisch nach vergleichbaren Luxusobjekten. Nur 8 Bewerbungen dokumentiert. | [BGer 4A_292/2021 vom 31.08.2021 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_4A-292-2021_2021-08-31.html#consideration_2.2) | **Härte verneint**<br>(Keine Erstreckung wegen Suchunwilligkeit) |
-| **Wohnhaus (Kanton Zürich)** | Vermieter gewährt 8.5 Jahre Kündigungsvorlaufzeit. Mieter kaufte zwischenzeitlich Bauland, behauptet Härte wegen Doppelbelastung durch Mietzins und Baukreditzinsen. | [BGer 4A_552/2019 vom 21.04.2020 E. 4.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_4A-552-2019_2020-04-21.html#consideration_4.2) | **Härte verneint**<br>(Finanzielle Doppelbelastung ist keine Härte) |
+| **6-Zimmer-Einfamilienhaus (Kanton Zürich)** | Mietzins Fr. 3'300.–; Kündigung vom 11. Juni 2019 per 30. Juni 2020 wegen Eigenbedarfs. Nachgewiesen: eine Anmeldung auf einer Plattform, drei Bewerbungen, eine Anfrage. | [BGer 4A_292/2021 vom 31.08.2021 E. 4.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-292-2021_2021-08-31.html) | **Härte verneint**<br>(Keine Erstreckung wegen Suchunwilligkeit) |
+| **Modegeschäft (Kanton Zürich)** | Kündigung im Juni 2016 per 31. Dezember 2024. Die Mieterin macht Doppelbelastung und Standortgebundenheit geltend. | [BGer 4A_552/2019 vom 21.04.2020 E. 5.2.3 und 5.2.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-552-2019_2020-04-21.html) | **Härte verneint** |
 | **Wohnung (Stadt Zürich)** | Mieter wohnt tatsächlich im Ausland; Wohnung wurde ohne Zustimmung über Airbnb untervermietet (Scheinwohnsitz). | [ZH BK MJ240024-L vom 11.12.2024 E. 3.2](https://entscheidsuche.ch/docs/CH_ZH_Gerichte/CH_ZH_Gerichte_002_MJ240024-L_2024-12-11.html#consideration_3.2) | **Härte verneint**<br>(Vollständiger Rechtsmissbrauch) |
 
 ---
@@ -186,7 +190,7 @@ Wurde ein Mietverhältnis ursprünglich fest befristet oder mit einer echten Ver
 
 Die Dauer des Mietverhältnisses ist ein gewichtiges Kriterium bei der Interessenabwägung:
 - **Langjährige Mietdauer (> 15 bis 20 Jahre)**: Führt bei Wohnungsmieten zu einer tiefen Verwurzelung im Quartier, im nachbarschaftlichen Beziehungsnetz und im örtlichen Versorgungsbereich. Bei älteren Mietern begründet eine jahrzehntelange Mietdauer eine erhöhte Schutzbedürftigkeit, die eine grosszügigere Erstreckungsdauer rechtfertigt ([ZH BK MJ220074-L E. 4.1](https://entscheidsuche.ch/docs/CH_ZH_Gerichte/CH_ZH_Gerichte_002_MJ220074-L_2022-05-18.html#consideration_4.1)).
-- **Kurze Mietdauer (< 2 bis 3 Jahre)**: Begründet in der Regel keine intensive Schutzwürdigkeit. Wer erst kürzlich eingezogen ist, hat noch keine tiefgreifende Bindung zum Objekt aufgebaut; die Belastung durch einen erneuten Umzug wiegt dogmatisch weniger schwer ([BGer 4A_292/2021 E. 2.1.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_4A-292-2021_2021-08-31.html#consideration_2.1.2)).
+- **Kurze Mietdauer (< 2 bis 3 Jahre)**: Begründet in der Regel keine intensive Schutzwürdigkeit. Wer erst kürzlich eingezogen ist, hat noch keine tiefgreifende Bindung zum Objekt aufgebaut; die Belastung durch einen erneuten Umzug wiegt dogmatisch weniger schwer.
 
 ---
 
@@ -225,8 +229,8 @@ Verletzt der Mieter seine Vertragspflichten gravierend, ohne dass der Schwellenw
 
 #### 2. Die Vorlaufzeit (Gewährte Frist zwischen Kündigung und Beendigung)
 Gewährt der Vermieter dem Mieter freiwillig eine Frist, die weit über die gesetzliche oder vertragliche Kündigungsfrist hinausgeht, wirkt sich diese **Vorlaufzeit** direkt auf das Erstreckungsbedürfnis aus:
-- Der Mieter hat die Pflicht, die Vorlaufzeit vollumfänglich als Suchzeit zu nutzen ([BGE 125 III 226 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-125-III-226_1999.html#consideration_4b)).
-- Wurde eine Vorlaufzeit von mehreren Jahren gewährt (z.B. Kündigung auf 3 bis 8 Jahre im Voraus), ist die Härte regelmässig bereits durch die Vorlaufzeit absorbiert worden. Eine gerichtliche Erstreckung fällt ausser Betracht ([BGer 4A_552/2019 E. 4.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_4A-552-2019_2020-04-21.html#consideration_4.2)).
+- Der Mieter hat die Pflicht, die Vorlaufzeit vollumfänglich als Suchzeit zu nutzen ([BGE 125 III 226 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-226_1999.html#consideration_4.)).
+- Wurde eine Vorlaufzeit von mehreren Jahren gewährt (z.B. Kündigung auf 3 bis 8 Jahre im Voraus), ist die Härte regelmässig bereits durch die Vorlaufzeit absorbiert worden. Eine gerichtliche Erstreckung fällt ausser Betracht ([BGer 4A_552/2019 E. 5.2.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-552-2019_2020-04-21.html)).
 
 ---
 
@@ -263,7 +267,7 @@ Dient die Kündigung der Verwirklichung eines Bau-, Sanierungs- oder Abbruchproj
 | **Grossprojekt / Baubewilligung** | Abbruch und Neubau; Baubewilligung im Kündigungszeitpunkt noch nicht erteilt, aber Verfahren weit fortgeschritten. Erstreckung wird zeitlich an den voraussichtlichen Baustart gekoppelt. | [BGE 135 III 121 E. 2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-135-III-121_2008.html#consideration_2.4) | **Erstreckung befristet**<br>(Präventive Kündigung zulässig, Erstreckung bis Baustart) |
 | **Dringender Eigenbedarf Wohnen** | Vermieter benötigt 4.5-Zimmer-Wohnung für seine Familie wegen beengter Wohnverhältnisse am bisherigen Wohnort. Dringlichkeit bejaht, da Verbleib am Altort unzumutbar. | [BGE 118 II 50 E. 3d](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-118-II-50_1992.html#consideration_3d) | **Erstreckung verkürzt**<br>(Nur kurze Auszugsfrist gewährt) |
 | **Konzern-Eigenbedarf** | Vermieterin kündigt Büroräume zur Weitervermietung an verbundene Konzerngesellschaft. Kein Eigenbedarf nach lit. d, aber beachtliches Vermieterinteresse im Rahmen der Gesamtabwägung. | [BGer 4A_368/2017 E. 5.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_4A-368-2017_2018-02-19.html#consideration_5.1) | **Interessenabwägung modifiziert**<br>(Keine Privilegierung wie echter Eigenbedarf) |
-| **Gewerbeumnutzung** | Vermieter will Restaurant in anderes Gewerbe umnutzen; Baubewilligung vorhanden. Pächter erhält 6 Jahre Maximalerstreckung zur Amortisation und Nachfolgersuche. | [BGE 136 III 190 E. 6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-136-III-190_2010.html#consideration_6) | **Maximalerstreckung gewährt**<br>(Schutz des Gewerbebetriebs bei langer Pachtdauer) |
+| **Gewerbeumnutzung** | Vermieterin will die Räume eines Restaurants anders nutzen, hat aber noch kein konkretes Projekt. Die Mieterin suchte erfolglos Ersatzräume und müsste den Betrieb einstellen; die Umnutzung ist nicht dringlich. | [BGE 136 III 190 E. 6](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-136-III-190_2010.html#consideration_6.) | **Maximalerstreckung gewährt**<br>(6 Jahre, zur weiteren Suche nach Ersatzräumen) |
 
 ---
 
@@ -285,7 +289,7 @@ In Grossstädten wie Zürich, Basel oder Genf herrscht chronischer Mangel an gü
 
 #### 1. Zeitlicher Beginn und Intensität der Suchbemühungen
 Art. 272 Abs. 3 OR normiert für die **Zweiterstreckung** die Pflicht des Mieters, darzutun, dass er alles ihm Zumutbare unternommen hat, um die Härte abzuwenden.
-- **Suchbeginn**: Die Suchbemühungen müssen unverzüglich nach Erhalt der Kündigung beginnen und während der gesamten Dauer der Ersterstreckung lückenlos fortgeführt werden ([BGE 125 III 226 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-125-III-226_1999.html#consideration_4b)). Wer die Hände in den Schoss legt und erst wenige Wochen vor Ablauf der Ersterstreckung mit der Suche beginnt, verliert jeden Anspruch auf Zweiterstreckung.
+- **Suchbeginn**: Die Suchbemühungen müssen unverzüglich nach Erhalt der Kündigung beginnen und während der gesamten Dauer der Ersterstreckung lückenlos fortgeführt werden ([BGE 125 III 226 E. 4b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-125-III-226_1999.html#consideration_4.)). Wer die Hände in den Schoss legt und erst wenige Wochen vor Ablauf der Ersterstreckung mit der Suche beginnt, verliert jeden Anspruch auf Zweiterstreckung.
 - **Quantität und Qualität**: In Ballungsräumen verlangt die Praxis in der Regel mindestens 3 bis 5 substanziierte Suchbemühungen pro Monat, inklusive Registrierung auf den gängigen Online-Portalen und Einschaltung des Bekanntenkreises.
 
 #### 2. Echte Judikaturdivergenz: Die dogmatische Natur von Art. 272 Abs. 3 OR
@@ -331,11 +335,11 @@ Das Gericht entscheidet im Rahmen seines Ermessens nach Art. 4 ZGB über die Art
 #### 1. Beweislast und soziale Untersuchungsmaxime
 Gemäss Art. 8 ZGB trägt der Mieter die Beweislast für das Vorliegen einer Härte sowie für die Ernsthaftigkeit seiner Suchbemühungen. Der Vermieter trägt die Beweislast für seinen Eigenbedarf sowie für Ausschlussgründe oder ein gravierendes Fehlverhalten des Mieters.
 - **Eingeschränkte Untersuchungsmaxime (Art. 247 Abs. 2 lit. a ZPO)**: Das Gericht wirkt durch entsprechende Fragen auf die Vervollständigung der Sachverhaltsdarstellung hin. 
-- **Keine Entbindung von Substantiierung**: Die soziale Untersuchungsmaxime entbindet die Parteien jedoch nicht davon, ihre Behauptungen substantiiert vorzutragen und Beweismittel einzureichen ([BGer 4A_292/2021 E. 2.1.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_4A-292-2021_2021-08-31.html#consideration_2.1.2)). Ein pauschaler Verweis auf die Marktlage ersetzt keine Belege über getätigte Bewerbungen.
+- **Keine Entbindung von Substantiierung**: Die soziale Untersuchungsmaxime entbindet die Parteien jedoch nicht davon, ihre Behauptungen substantiiert vorzutragen und Beweismittel einzureichen ([BGer 4A_292/2021 E. 2.1.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-292-2021_2021-08-31.html)). Ein pauschaler Verweis auf die Marktlage ersetzt keine Belege über getätigte Bewerbungen.
 
 #### 2. Strenge Schranken des Novenrechts im Berufungsverfahren (Art. 317 ZPO)
 Im Rechtsmittelverfahren vor den oberen kantonalen Gerichten gilt die strenge Novenschranke von Art. 317 Abs. 1 ZPO:
-- **Potestativ-Noven**: Suchbemühungen, die der Mieter bereits vor der erstinstanzlichen Hauptverhandlung hätte tätigen und einreichen können, sind sogenannte «unechte Noven» und im Berufungsverfahren unzulässig ([BGer 4A_292/2021 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_4A-292-2021_2021-08-31.html#consideration_2.2)). Wer vor der Schlichtungsbehörde oder dem erstinstanzlichen Gericht mit unvollständigen Suchlisten antritt, kann diese Versäumnisse vor der zweiten Instanz nicht mehr heilen.
+- **Potestativ-Noven**: Ob Suchbemühungen, die erst nach dem erstinstanzlichen Entscheid getätigt wurden, im Berufungsverfahren berücksichtigt werden, richtet sich danach, ob sie trotz zumutbarer Sorgfalt nicht früher vorgebracht werden konnten (Art. 317 Abs. 1 lit. b ZPO; [BGer 4A_292/2021 E. 4.3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-292-2021_2021-08-31.html)). Wer dies nicht darlegt, wird damit nicht gehört.
 
 ---
 
@@ -358,11 +362,11 @@ Die nachfolgenden taktischen Empfehlungen richten sich an die beteiligten Partei
 #### 1. Für die Mieterschaft
 - **Suchdossier ab Tag 1 führen**: Beginnen Sie mit den Suchbemühungen am Tag nach Zustellung der Kündigung — nicht erst nach Abschluss des Schlichtungsverfahrens. Führen Sie eine tabellarische Suchliste (Datum, Objektadresse, Zimmerzahl, Mietzins, Inseratequelle, Bewerbungsdatum, Absagebeleg).
 - **Suchprofil erweitern**: Beharren Sie nicht auf dem bisherigen Quartier oder Zins. Weiten Sie das Suchgebiet auf Nachbargemeinden und Agglomerationen aus. Akzeptieren Sie Mietzinse bis zu einem Drittel Ihres Nettoeinkommens.
-- **Novenfalle vermeiden**: Reichen Sie das vollständige Suchdossier bereits vor der ersten Instanz (Mietgericht / Bezirksgericht) ein. Verspätet im Berufungsverfahren nachgereichte Suchlisten sind gemäss Art. 317 ZPO unzulässig ([BGer 4A_292/2021](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_4A-292-2021_2021-08-31.html)).
+- **Novenfalle vermeiden**: Reichen Sie das vollständige Suchdossier bereits vor der ersten Instanz (Mietgericht / Bezirksgericht) ein. Verspätet im Berufungsverfahren nachgereichte Suchlisten bleiben unberücksichtigt, wenn die Voraussetzungen von Art. 317 ZPO nicht dargelegt sind ([BGer 4A_292/2021 E. 4.3.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-292-2021_2021-08-31.html)).
 - **Schuljahresende anvisieren**: Machen Sie bei Familien mit schulpflichtigen Kindern gezielt geltend, dass eine Erstreckung bis zum regulären Schuljahresende (Juli) die Härte eines abrupten Klassenwechsels mildert.
 
 #### 2. Für die Vermieterschaft
-- **Lange Vorlaufzeit gewähren**: Kündigen Sie bei Sanierungs- oder Neubauprojekten mit einer überobligatorischen Vorlaufzeit (z.B. 1 bis 2 Jahre). Diese Vorlaufzeit absorbiert die Härte und führt vor Gericht zur Verkürzung oder Verweigerung der Erstreckung ([BGer 4A_552/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_002_4A-552-2019_2020-04-21.html)).
+- **Lange Vorlaufzeit gewähren**: Kündigen Sie bei Sanierungs- oder Neubauprojekten mit einer überobligatorischen Vorlaufzeit (z.B. 1 bis 2 Jahre). Diese Vorlaufzeit absorbiert die Härte und führt vor Gericht zur Verkürzung oder Verweigerung der Erstreckung ([BGer 4A_552/2019](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-552-2019_2020-04-21.html)).
 - **Baureife und Bewilligung vorlegen**: Reichen Sie bei Bauprojekten die Baubewilligung bzw. den Nachweis des fortgeschrittenen Bewilligungsverfahrens ein, um den Vorwurf der Vorratskündigung zu entkräften ([BGE 135 III 121](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_003_BGE-135-III-121_2008.html)).
 - **Suchlisten im Detail angreifen**: Rügen Sie unvollständige Suchlisten, fehlende Absagen, unzulässige Einschränkungen des Suchprofils (z.B. nur Neubauten oder Luxusobjekte) und veraltete Zinsvorstellungen.
 - **Definitive Erstreckung anstreben**: Schlagen Sie bei Vergleichsverhandlungen oder vor Gericht eine angemessene, aber definitive Erstreckung vor, um ein Zweiterstreckungsverfahren nach Art. 273 Abs. 3 OR von vornherein auszuschliessen.

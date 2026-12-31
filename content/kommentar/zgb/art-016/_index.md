@@ -2,10 +2,14 @@
 title: "Art. 16 ZGB — Urteilsfähigkeit"
 weight: 16
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 16 ZGB: Voraussetzungen der Urteilsfähigkeit (intellektuelles und voluntatives Element), Schwächezustände, Relativität (zeitlich und sachlich), Vermutung und Beweislastumkehr bei Demenz sowie gesellschaftsrechtliche Stimmrechtsausübung (AG HSU.2026.22)."
 tags: ["ZGB", "Urteilsfähigkeit", "Handlungsfähigkeit", "Personenrecht", "Erwachsenenschutz", "Demenz", "Beweislast", "Stimmrecht"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links umgestellt und die betroffenen Stellen an den Volltexten geprüft: BGE 124 III 5: Erwägungen (N 10, Beurkundung) und Beweismass (N 11) berichtigt. Übriger Text nicht geprüft."
   - date: 2026-10-24
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -50,7 +54,7 @@ Der Gesetzgeber hielt dabei ausdrücklich an der bewährten Grundkonzeption fest
 
 ### I. Die zwei Komponenten der Urteilsfähigkeit
 
-Die Fähigkeit, vernunftgemäss zu handeln, setzt nach ständiger bundesgerichtlicher Rechtsprechung zwei kumulative Elemente voraus ([BGE 124 III 5 E. 1a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-124-III-5_1997.html); [BGE 144 III 264 E. 6.1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-264_2018.html)):
+Die Fähigkeit, vernunftgemäss zu handeln, setzt nach ständiger bundesgerichtlicher Rechtsprechung zwei kumulative Elemente voraus ([BGE 124 III 5 E. 1a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-124-III-5_1997.html); [BGE 144 III 264 E. 6.1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-264_2018.html)):
 
 **3** **Intellektuelles (kognitives) Element**: Die betroffene Person muss in der Lage sein, die Tragweite, den Sinn, die Motive und die Risiken ihres Tuns oder Unterlassens im Wesentlichen zutreffend zu erfassen und die Vor- und Nachteile rational gegeneinander abzuwägen. Ein vertieftes juristisches oder ökonomisches Detailverständnis ist nicht erforderlich; massgebend ist das laienhafte Verständnis der Grundzüge des Rechtsgeschäfts.
 
@@ -72,11 +76,11 @@ Das Gesetz knüpft den Mangel vernunftgemässen Handelns an einen Katalog von Sc
 
 **9** **Sachliche Relativität**: Eine Person kann durchaus fähig sein, alltägliche Einkäufe (Brot, Milch, Zeitungen) selbstständig zu tätigen, während ihr dieselbe Fähigkeit für komplexe Vermögensdispositionen, Erbverträge, Gesellschaftsgründungen oder die Ausübung stimmrechtlicher Kontrollbefugnisse fehlt.
 
-**10** **Zeitliche Relativität**: Die Urteilsfähigkeit muss im Zeitpunkt des Handelns vorliegen. Bei schwankenden Geisteszuständen (etwa im Frühstadium von Demenzerkrankungen oder bei manisch-depressiven Phasen) sind lichte Zwischenräume (*lucida intervalla*) rechtlich beachtlich; Handlungen während eines solchen Intervalls sind vollwirksam ([BGE 124 III 5 E. 1a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-124-III-5_1997.html)).
+**10** **Zeitliche Relativität**: Die Urteilsfähigkeit muss im Zeitpunkt des Handelns vorliegen. Bei schwankenden Geisteszuständen (etwa im Frühstadium von Demenzerkrankungen oder bei manisch-depressiven Phasen) sind lichte Zwischenräume (*lucida intervalla*) rechtlich beachtlich; Handlungen während eines solchen Intervalls sind vollwirksam ([BGE 124 III 5 E. 1b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-124-III-5_1997.html)).
 
 ### IV. Gesetzliche Vermutung, Beweislast und Beweislastumkehr
 
-**11** **Regelvermutung**: Gemäss allgemeiner Lebenserfahrung und Art. 16 ZGB wird die Urteilsfähigkeit bei erwachsenen Personen vermutet ([BGE 124 III 5 E. 1b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-124-III-5_1997.html)). Wer die Urteilsunfähigkeit behauptet, trägt dafür nach Art. 8 ZGB die Behauptungs- und Beweislast. Der Beweis hat mit dem Regelbeweismass der überwiegenden Wahrscheinlichkeit bzw. des vollen Beweises zu erfolgen.
+**11** **Regelvermutung**: Gemäss allgemeiner Lebenserfahrung und Art. 16 ZGB wird die Urteilsfähigkeit bei erwachsenen Personen vermutet ([BGE 124 III 5 E. 1b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-124-III-5_1997.html)). Wer die Urteilsunfähigkeit behauptet, trägt dafür nach Art. 8 ZGB die Behauptungs- und Beweislast. Eine sehr grosse Wahrscheinlichkeit, die jeden ernsthaften Zweifel ausschliesst, genügt, insbesondere bei Verstorbenen. Bei altersschwachen oder bestimmten geisteskranken Personen kann die Vermutung umgekehrt sein; dann steht der Gegenbeweis eines luziden Intervalls offen (E. 1b).
 
 **12** **Tatsächliche Vermutung bei dauerhaftem Schwächezustand (Demenz)**: Befindet sich eine Person nachweislich in einem dauerhaften Zustand alters- oder krankheitsbedingten geistigen Abbaus (insbesondere bei ärztlich oder gerichtlich attestierter fortgeschrittener Demenz), greift die Rechtsprechung zu einer tatsächlichen Vermutung:
 - In diesen Fällen wird vermutet, dass die Person im fraglichen Zeitpunkt urteilsunfähig war ([BGE 144 III 264 E. 6.1.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-264_2018.html)).
@@ -99,7 +103,7 @@ Das Handelsgericht des Kantons Aargau bejahte im Leitentscheid [AG Handelsgerich
 
 **14** Schliesst die Mitwirkung einer Notarin oder eines Urkundsbeamten Zweifel an der Urteilsfähigkeit aus?
 
-Das Bundesgericht verneint dies: Die öffentliche Beurkundung (etwa eines Testaments nach Art. 499 ff. ZGB oder eines Erbvertrags) schafft keine unwiderlegbare Vermutung für das Vorliegen der Urteilsfähigkeit ([BGE 124 III 5 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-124-III-5_1997.html)). Der Urkundsperson kommt keine psychiatrische Sachverständigenfunktion zu. Ihre Feststellung im Urkundenkopf belegt lediglich den äusseren Anschein im Beurkundungszeitpunkt. Liegen substanziierte ärztliche Befunde über eine bestehende Demenz vor, vermag die notarielle Beurkundung die tatsächliche Vermutung der Urteilsunfähigkeit nicht zu entkräften.
+Das Bundesgericht verneint dies: Die öffentliche Beurkundung (etwa eines Testaments nach Art. 499 ff. ZGB oder eines Erbvertrags) schafft keine unwiderlegbare Vermutung für das Vorliegen der Urteilsfähigkeit ([BGE 124 III 5 E. 1c](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-124-III-5_1997.html)). Der Urkundsperson kommt keine psychiatrische Sachverständigenfunktion zu. Ihre Feststellung im Urkundenkopf belegt lediglich den äusseren Anschein im Beurkundungszeitpunkt. Liegen substanziierte ärztliche Befunde über eine bestehende Demenz vor, vermag die notarielle Beurkundung die tatsächliche Vermutung der Urteilsunfähigkeit nicht zu entkräften.
 
 ---
 

@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 41 OR — Haftpflicht aus unerlaubter Handlung"
 weight: 99
 date: 2026-05-15
-lastmod: 2026-09-24
+lastmod: 2026-12-31
 description: "Wegweisende Entscheide des Bundesgerichts und der kantonalen Gerichte zu Art. 41 OR: Differenzhypothese, Verhaltens- und Erfolgsunrecht, Kausalität, Verschulden, Sittenwidrigkeitshaftung und kantonale Praxisfragen."
 tags: ["Rechtsprechung", "OR", "Haftpflichtrecht", "Deliktshaftung"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links umgestellt und die betroffenen Stellen an den Volltexten geprüft: BGE 123 III 110 (Sachverhalt und Kernaussage neu gefasst). Übriger Text nicht geprüft."
   - date: 2026-09-24
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -46,10 +50,10 @@ Zurück zum Kommentar: [Art. 41 OR — Haftpflicht aus unerlaubter Handlung](./)
 * **Sachverhalt:** Ein Familienvater unterzog sich zur endgültigen Familienplanung einer operativen Vasektomie. Infolge unzureichender ärztlicher Aufklärung über die Notwendigkeit von Spermiogramm-Kontrollen wurde seine Ehefrau erneut schwanger und gebar ein gesundes Kind. Die Eltern klagten auf Ersatz des Barunterhalts.
 * **Kernaussage:** Nicht die Existenz des Kindes, sondern die durch dessen Unterhalt ausgelöste wirtschaftliche Mehrbelastung im elterlichen Vermögen stellt nach der Differenzhypothese einen ersatzfähigen Vermögensschaden dar. Die Verletzung der ärztlichen Aufklärungs- und Beratungspflicht begründet die deliktische bzw. vertragliche Haftung für die gesamten Unterhaltskosten bis zur Volljährigkeit.
 
-### Adäquanzurteil bei Schleudertrauma und HWS-Distorsion
-* **Entscheid:** [BGE 123 III 110 E. 3a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-123-III-110_1997.html#consideration_3.a)
-* **Sachverhalt:** Nach einer verkehrsbedingten Auffahrkollision entwickelte das Unfallopfer ein chronifiziertes zervikozephales Syndrom mit anhaltender Arbeitsunfähigkeit und psychosomatischen Beschwerden. Die Haftpflichtversicherung bestritt die adäquate Kausalität für die dauerhafte Invalidität.
-* **Kernaussage:** Das Bundesgericht grenzt die haftpflichtrechtliche Adäquanz als richterliches Wertungsurteil (Art. 4 ZGB) über die rechtliche Zurechnung vom sozialversicherungsrechtlichen Kausalitätsbegriff ab. Da die Deliktshaftung dem vollen Schadensausgleich dient, darf das Adäquanzurteil bei HWS-Distorsionen nicht schematisch verengt werden; auch psychische Begleit- und Fehlverarbeitungen unterbrechen den Kausalzusammenhang im Zivilrecht nicht ohne Weiteres.
+### Adäquanzurteil im Haftpflichtrecht bei geltend gemachtem Schleudertrauma
+* **Entscheid:** [BGE 123 III 110 E. 3a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-123-III-110_1997.html#consideration_3.)
+* **Sachverhalt:** Der Beifahrer eines Autolenkers, der ein Rotlicht missachtet hatte und mit einem Motorroller kollidierte, machte ein Schleudertrauma mit voller Arbeitsunfähigkeit geltend. Die Haftpflichtversicherung bestritt die adäquate Kausalität.
+* **Kernaussage:** Die Adäquanz ist ein Werturteil nach Art. 4 ZGB. Die Umschreibung ist im Haftpflicht- und im Sozialversicherungsrecht dieselbe, doch sind die unterschiedlichen Zielsetzungen zu berücksichtigen; sozialversicherungsrechtliche Kriterien sind nicht schematisch zu übernehmen (E. 3a). Eine konstitutionelle Prädisposition unterbricht den adäquaten Kausalzusammenhang in der Regel nicht (E. 3c).
 
 ### Kausalitätsunterbrechung durch grobes Dritt- oder Selbstverschulden
 * **Entscheid:** [BGE 116 II 519 E. 4a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-116-II-519_1990-10-23.html#consideration_4.a)

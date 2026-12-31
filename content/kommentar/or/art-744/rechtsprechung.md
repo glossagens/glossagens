@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 744 OR"
 weight: 99
 date: 2026-09-03
-lastmod: 2026-09-03
+lastmod: 2026-12-31
 description: "Übersicht der Rechtsprechung zu Art. 744 OR — Sicherung der Gläubiger und Hinterlegungspflichten in der Liquidation."
 tags: ["Rechtsprechung", "OR", "Aktienrecht", "Liquidation", "Gläubigerschutz", "Hinterlegung", "Verantwortlichkeit"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links (III. Teil) auf die richtige Adresse bei entscheidsuche.ch umgestellt (3 Stellen); Text unverändert."
   - date: 2026-09-03
     by: "Glossagens Agent"
     model: "gemini-3.7-flash"
@@ -14,17 +18,17 @@ revisions:
 
 ## Leitentscheide (BGE)
 
-### [BGE 143 III 600](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-143-III-600_2017.html), E. 2.8.1
+### [BGE 143 III 600](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-600_2017.html), E. 2.8.1
 - **Thema**: Voraussetzungen der Vertragsnichtigkeit nach Art. 20 Abs. 1 OR
 - **Kernaussage**: Ein Verstoss gegen gesetzliche Schutznormen führt nur dann zur Nichtigkeit eines Rechtsgeschäfts, wenn das Gesetz diese Rechtsfolge ausdrücklich vorsieht oder Sinn und Zweck der verletzten Bestimmung dies zwingend erfordern.
 - **Einschlägig für**: Abs. 2 (Rechtsfolgen von Normverstössen)
 
-### [BGE 134 III 52](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-III-52_2008.html), E. 1.3
+### [BGE 134 III 52](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-52_2008.html), E. 1.3
 - **Thema**: Vorrang spezialgesetzlicher Schutzsysteme vor der Nichtigkeit
 - **Kernaussage**: Ein Verstoss gegen Gläubigerschutznormen (hier: Art. 164 StGB) bewirkt nicht die Nichtigkeit einer Zession, wenn das Zivil- und Schuldbetreibungsrecht andere wirksame Rechtsbehelfe (wie die Pauliana nach Art. 285 ff. SchKG) bereitstellt.
 - **Einschlägig für**: Abs. 2 (Gläubigerschutzmechanismen)
 
-### [BGE 134 III 438](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-134-III-438_2008.html), E. 2.3
+### [BGE 134 III 438](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-III-438_2008.html), E. 2.3
 - **Thema**: Grundsatz der geltungserhaltenden Reduktion
 - **Kernaussage**: Die Nichtigkeitsfolge soll nach dem Prinzip der geltungserhaltenden Reduktion nur so weit reichen, als es der Schutzzweck der verletzten Norm unerlässlich verlangt.
 - **Einschlägig für**: Abs. 2 (Verhältnismässigkeit der Sanktion)

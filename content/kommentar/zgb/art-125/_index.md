@@ -2,10 +2,14 @@
 title: "Art. 125 — Nachehelicher Unterhalt"
 weight: 125
 date: "2026-05-24"
-lastmod: 2026-12-09
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 125 ZGB – Nachehelicher Unterhalt: Voraussetzungen, zweistufig-konkrete Berechnungsmethode, Lebensprägung, Bemessungskriterien, Befristung und kantonale Praxisfragen."
 tags: ["ZGB", "Familienrecht", "Unterhalt", "Nachehelicher Unterhalt", "Scheidung", "Lebensprägung", "Zweistufige Methode"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links (III. Teil) auf die richtige Adresse bei entscheidsuche.ch umgestellt (1 Stelle); Text unverändert."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -56,7 +60,7 @@ Mit [BGE 147 III 308 E. 5.5](https://mcp.opencaselaw.ch/entscheid/bge_BGE_147_II
 - Gegebenenfalls sind der berechtigten Person angemessene **Übergangsfristen** für die Vorbereitung, Weiterbildung oder den Stellensuchprozess einzuräumen ([BGE 147 III 308 E. 5.4](https://mcp.opencaselaw.ch/entscheid/bge_BGE_147_III_308)).
 
 #### 3. Schulstufenmodell bei Kinderbetreuung und richterliche Flexibilität
-Für Ehegatten mit Betreuungspflichten gilt das bundesgerichtliche Schulstufenmodell ([BGE 144 III 481](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-144-III-481_2018.html)):
+Für Ehegatten mit Betreuungspflichten gilt das bundesgerichtliche Schulstufenmodell ([BGE 144 III 481](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-481_2018.html)):
 - Ab **obligatorischer Einschulung** des jüngsten Kindes (Kindergarten / Primarschule): Aufnahme bzw. Erhöhung der Erwerbstätigkeit auf mindestens **50 %**;
 - Ab **Eintritt in die Sekundarstufe I** (ca. 12. Altersjahr): Erhöhung auf mindestens **80 %**;
 - Ab **Vollendung des 16. Altersjahrs**: Vollerwerb (**100 %**).

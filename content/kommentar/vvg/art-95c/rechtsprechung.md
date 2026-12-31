@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 95c VVG"
 weight: 954
 date: 2026-11-27
-lastmod: 2026-11-27
+lastmod: 2026-12-31
 description: "Übersicht der Leitentscheide und weiteren Gerichtsentscheide zu Art. 95c VVG (ehemals Art. 72 Abs. 3 aVVG): Regressprivileg der Hilfsperson, enge Beziehung, Verschuldensgrad (leichte vs. grobe Fahrlässigkeit) und zwingender Schutzcharakter."
 tags: ["VVG", "Versicherungsvertragsrecht", "Regress", "Subrogation", "Regressprivileg", "Hilfsperson", "Leichte Fahrlässigkeit", "Grobe Fahrlässigkeit", "Rechtsprechung"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "BGE 137 III 352 und 144 III 209 ergänzt. Übrige Einträge nicht geprüft."
   - date: 2026-11-27
     by: "Antigravity"
     model: "antigravity"
@@ -89,6 +93,20 @@ Die Rechtsprechung zu Art. 95c VVG (bzw. zu dessen Vorgängerbestimmung Art. 72 
 - **Kernaussage**: Das gesetzliche Regressprivileg entfaltet materielle Reflexwirkungen: Auch ein aussenstehender Mitverursacher kann sich gegenüber dem regressierenden Versicherer darauf berufen, dass die interne Haftungsquote der privilegierten Hilfsperson oder des Arbeitgebers nicht auf dem Regressweg liquidiert werden darf. Der Versicherer darf das Regressprivileg nicht über Drittregresse umgehen.
 - **Ausgang**: Schutz der Regressordnung gemäss Art. 51 Abs. 2 OR.
 - **Einschlägig für**: Regressordnung bei Mittäterschaft und Hilfspersonenbeteiligung.
+
+---
+
+### [BGE 137 III 352](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-137-III-352_2011.html) — E. 4
+
+- **Thema**: Rückgriff des Schadenversicherers nach altem Recht (Art. 72 Abs. 1 aVVG).
+- **Kernaussage**: Kein Rückgriff auf ohne Verschulden kausal haftende Dritte; diese Praxis wurde 2018 aufgegeben (BGE 144 III 209).
+
+---
+
+### [BGE 144 III 209](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-209_2018.html) — E. 2.6
+
+- **Thema**: Änderung der Rechtsprechung zum Rückgriff des Schadenversicherers.
+- **Kernaussage**: Das Bundesgericht gab die bisherige Praxis zum Ausschluss des Rückgriffs auf kausal Haftende auf.
 
 ---
 

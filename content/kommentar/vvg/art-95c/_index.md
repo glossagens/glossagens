@@ -2,10 +2,14 @@
 title: "Art. 95c — Regressprivileg der Hilfsperson"
 weight: 953
 date: 2026-11-27
-lastmod: 2026-11-27
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 95c VVG: Gesetzliche Subrogation des Schadenversicherers, Überentschädigungsverbot sowie das zwingende Regressprivileg der Hilfsperson und nahestehender Personen (Arbeitnehmer, Piloten, Chauffeure, Hausgenossen, Sachnutzer) bei leichter Fahrlässigkeit — mit umfassender Kasuistik zur Grenzziehung zwischen leichter und grober Fahrlässigkeit, Beweislastregeln und Praxishinweisen für Versicherer, Unternehmen und Arbeitnehmer."
 tags: ["VVG", "Art. 95c VVG", "Regressprivileg", "Hilfsperson", "Subrogation", "Schadenversicherung", "Arbeitsverhältnis", "Pilot", "Chauffeur", "Leichte Fahrlässigkeit", "Grobe Fahrlässigkeit", "Beweislast"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links umgestellt und die betroffenen Stellen an den Volltexten geprüft: Fallbeispiel zu BGE 120 II 58 berichtigt, BGE 125 III 339 gestrichen; Rechtsprechung zum Rückgriff nach altem Recht berichtigt (BGE 137 III 352, 144 III 209). Übriger Text nicht geprüft."
   - date: 2026-11-27
     by: "Antigravity"
     model: "antigravity"
@@ -41,7 +45,7 @@ Das Regressprivileg verfolgt einen zweifachen Schutzzweck ([BGer 4A_574/2025 vom
 - **Wahrung des Betriebsfriedens und der Privatsphäre**: Innerhalb von Unternehmen sowie im häuslichen Zusammenleben sollen alltägliche, leicht fahrlässige Fehler nicht zu zerrüttenden Regressprozessen führen. Die Versicherung wird gerade dafür bezahlt, die typischen Betriebs- und Lebensrisiken aufzufangen.
 
 ### 2. Entstehungsgeschichte und Gesetzgebungsmaterialien
-In der bis zum 31. Dezember 2021 geltenden Fassung war das Regressrecht in Art. 72 aVVG normiert. Gemäss Art. 72 Abs. 1 aVVG gingen nur Ansprüche aus unerlaubter Handlung (Deliktsansprüche nach Art. 41 ff. OR) auf den Sachversicherer über. Dies führte im Zusammenspiel mit der Kaskadenordnung von Art. 51 Abs. 2 OR dazu, dass der Versicherer als aus Vertrag Ersatzpflichtiger keinen Rückgriff auf vertraglich oder kausal haftende Dritte nehmen konnte — eine Regelung, die in Rechtsprechung und Doktrin über Jahrzehnte hinweg als stossend kritisiert worden war ([BGE 137 III 353](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-146-III-362_2020.html) E. 4).
+In der bis zum 31. Dezember 2021 geltenden Fassung war das Regressrecht in Art. 72 aVVG normiert. Gemäss Art. 72 Abs. 1 aVVG gingen nur Ansprüche aus unerlaubter Handlung (Deliktsansprüche nach Art. 41 ff. OR) auf den Sachversicherer über. Dies führte im Zusammenspiel mit der Kaskadenordnung von Art. 51 Abs. 2 OR dazu, dass der Versicherer als aus Vertrag Ersatzpflichtiger keinen Rückgriff auf ohne Verschulden kausal haftende Dritte nehmen konnte, was in der Lehre seit Jahrzehnten kritisiert wurde ([BGE 137 III 352](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-137-III-352_2011.html#consideration_4.) E. 4). 2018 gab das Bundesgericht diese Praxis auf ([BGE 144 III 209](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-209_2018.html#consideration_2.6) E. 2.6).
 
 Mit der Teilrevision des VVG vom 19. Juni 2020 (in Kraft seit 1. Januar 2022) hat der Gesetzgeber das Regressrecht grundlegend modernisiert und in den neu geschaffenen 5. Abschnitt («Koordination») als Art. 95c VVG überführt.
 - **Erweiterung der Subrogation auf sämtliche Haftungsgründe**: Gemäss der Botschaft des Bundesrates tritt das Versicherungsunternehmen nunmehr für gleichartige Schadensposten in die Rechte des Versicherten ein, unabhängig davon, ob die Ersatzpflicht des Dritten auf unerlaubter Handlung, Vertragsverletzung oder einer Kausalhaftung beruht; privatrechtliche Schadenversicherer wurden damit den Sozialversicherern nach Art. 72 Abs. 1 ATSG gleichgestellt ([BBl 2017 5089, S. 5132](https://fedlex.data.admin.ch/eli/fga/2017/1303)).
@@ -138,7 +142,7 @@ Die Praxis beurteilt den Fahrlässigkeitsgrad strikt nach den konkreten Umständ
   * *Bremsen auf überraschendem Glatteis*: Ein angestellter Chauffeur bremst bei winterlichen Verhältnissen auf einer Brücke leicht ab, das Fahrzeug gerät auf einer überraschenden Glatteisstelle ins Schleudern und kollidiert mit der Leitplanke. Eine ungeschickte oder fehlerhafte Reaktion auf plötzlich auftretende Strassenglätte stellt bei einem nicht hochspezialisierten Fahrer blosse leichte Fahrlässigkeit dar ([BGE 85 II 337](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-85-II-337_1959-10-15.html) E. 2).
   * *Kurze Unaufmerksamkeit beim Rückwärtsmanövrieren*: Ein Chauffeur touchiert beim langsamen Zurücksetzen an einer engen Laderampe einen Pfosten, weil er kurz durch Rufe abgelenkt war.
 - **Grobe Fahrlässigkeit bejaht (Regress zulässig)**:
-  * *Fahren in angetrunkenem Zustand / massiver Geschwindigkeitsüberschuss*: Ein Organ oder angestellter Lenker steuert ein Geschäftsfahrzeug mit qualifizierter Angetrunkenheit (über 0.8 Promille) oder überschreitet innerorts die Höchstgeschwindigkeit um mehr als 30 km/h ([BGE 120 II 58](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-120-II-58_1994-01-13.html) E. 3; [BGE 125 III 339](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-125-III-339_1999-08-25.html)).
+  * *Fahren in angetrunkenem Zustand mit übersetzter Geschwindigkeit*: Der Verwaltungsratspräsident der Versicherungsnehmerin verunfallt angetrunken und mit übersetzter Geschwindigkeit mit dem geleasten Geschäftswagen ([BGE 120 II 58](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-120-II-58_1994-01-13.html) E. 2).
   * *Missachtung von Rotlicht oder Vortritt*: Einfahren in eine Kreuzung bei seit mehreren Sekunden leuchtendem Rotlicht.
 
 #### Fallgruppe 3: Haushalt, Gewerbe und Brandschäden

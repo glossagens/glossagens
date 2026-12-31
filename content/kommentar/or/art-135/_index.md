@@ -2,10 +2,14 @@
 title: "Art. 135 OR — Unterbrechung der Verjährung"
 weight: 135
 date: 2026-11-09
-lastmod: 2026-11-09
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 135 OR: Verjährungsunterbrechung durch Schuldanerkennung (Akonto- vs. Schlusszahlung) und behördliche Rechtsverfolgung (Betreibung, Schlichtungsgesuch, Klage, Konkurseingabe) mit ausführlicher Kasuistik und kantonalen Praxisfragen."
 tags: ["OR", "Verjährung", "Verjährungsunterbrechung", "Schuldanerkennung", "Schuldbetreibung", "Klage", "Schlichtungsgesuch", "ZPO", "SchKG"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links umgestellt und die betroffenen Stellen an den Volltexten geprüft: Aussage zum Rechtsmissbrauch bei der Betreibung berichtigt (BGer 5A_250/2015 E. 4.2; BGE 115 III 18; BGE 140 III 481). Übriger Text nicht geprüft."
   - date: 2026-11-09
     by: "Antigravity"
     model: "Gemini 3.8 Flash"
@@ -107,7 +111,7 @@ Das Bundesgericht wies diesen Ansatz ab und schützte die Verjährungseinrede be
 #### 3. Betreibung ausschliesslich zur Verjährungsunterbrechung und Rechtsmissbrauch
 In der Praxis stellt sich regelmässig die Frage, ob eine Betreibung rechtsmissbräuchlich (Art. 2 Abs. 2 ZGB) ist, wenn der Gläubiger gar keine Zwangsvollstreckung beabsichtigt, sondern ausschliesslich die Verjährung unterbrechen will.
 
-Das Bundesgericht hält fest, dass das Einleiten einer Betreibung zur Verjährungsunterbrechung vom Gesetz in Art. 135 Ziff. 2 OR ausdrücklich vorgesehen ist und für sich allein **niemals einen Rechtsmissbrauch** begründet ([BGer 5A_250/2015 vom 10. September 2015 E. 2.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_250_2015#e-2-2); [BGE 115 III 18 E. 3b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-115-III-18_1989-02-14.html)). Rechtsmissbrauch liegt erst vor, wenn der Gläubiger die Betreibung mit schikanöser Zweckentfremdung verbindet, etwa indem er einen offensichtlich haltlosen Phantasiebetrag in Millionenhöhe betreibt, um den Schuldner im Geschäftsverkehr zu diskreditieren, oder wenn er die Betreibung unmittelbar vor fest vereinbarten Vergleichsverhandlungen hinterhältig anhebt ([BGE 140 III 481 E. 2.3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-481_2014.html#consideration_2.3.1)).
+Das Bundesgericht hält fest, dass das Einleiten einer Betreibung zur Verjährungsunterbrechung vom Gesetz in Art. 135 Ziff. 2 OR ausdrücklich vorgesehen ist und für sich allein **keinen Rechtsmissbrauch** begründet ([BGer 5A_250/2015 vom 10. September 2015 E. 4.2](https://mcp.opencaselaw.ch/entscheid/bger_5A_250_2015#e-4-2)). Rechtsmissbrauch liegt nur ausnahmsweise vor, etwa wenn der Gläubiger bloss die Kreditwürdigkeit schädigen will oder schikanös einen völlig übersetzten Betrag betreibt ([BGE 115 III 18 E. 3b](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-115-III-18_1989-03-17.html); [BGE 140 III 481 E. 2.3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-481_2014.html#consideration_2.3.1)), oder wenn er kurz vor selbst angestrengten Vergleichsverhandlungen über den Rückzug einer früheren Betreibung erneut betreibt ([BGE 140 III 481 E. 2.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-481_2014.html#consideration_2.3.3)).
 
 ---
 
@@ -205,7 +209,7 @@ Das Obergericht des Kantons Bern entschied als Aufsichtsbehörde in Schuldbetrei
 
 #### Die Zuger Gegenpraxis: Unwirksamkeit gemäss Art. 9 OR
 Demgegenüber verwarf das Obergericht des Kantons Zug dieselbe Praxis kategorisch ([Obergericht Zug BA 2016 15 vom 4. Mai 2016 E. 1–2](https://mcp.opencaselaw.ch/entscheid/zg_obergericht_BA%202016%2015)):
-- Treffen Betreibungsbegehren und Rückzugserklärung gleichzeitig beim Betreibungsamt ein, gilt nach allgemeiner zivilrechtlicher Regel (Art. 9 OR analog; vgl. [BGE 83 III 7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-83-III-7_1957-04-12.html)) das Begehren als nicht gestellt.
+- Treffen Betreibungsbegehren und Rückzugserklärung gleichzeitig beim Betreibungsamt ein, gilt nach allgemeiner zivilrechtlicher Regel (Art. 9 OR analog; vgl. [BGE 83 III 7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-83-III-7_1957-03-08.html)) das Begehren als nicht gestellt.
 - Das Betreibungsamt hat ein solches Begehren zurückzuweisen. Folglich tritt **keine Verjährungsunterbrechung** nach Art. 135 Ziff. 2 OR ein.
 
 > **Taktische Konsequenz für die Praxis:** Wegen dieser diametralen Divergenz ist Gläubigern dringend davon abzuraten, ein Betreibungsbegehren und dessen Rückzug in derselben Sendung einzureichen. Um das Risiko eines Verjährungsverlusts vor Zivilgerichten nach Zuger Auffassung auszuschliessen, muss das Betreibungsbegehren abgesandt und der Rückzug erst nach Erhalt der amtlichen Eingangsbestätigung (Art. 67 Abs. 3 SchKG) in einem separaten Schritt erklärt werden.

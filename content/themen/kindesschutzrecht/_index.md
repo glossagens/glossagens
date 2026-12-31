@@ -1,7 +1,7 @@
 ---
 title: "Kindesschutzrecht: Grundlagen, Massnahmensystem und Verfahren"
 date: 2026-10-26
-lastmod: 2026-10-26
+lastmod: 2026-12-31
 description: "Umfassende systematische Darstellung des schweizerischen Kindesschutzrechts (ZGB): Verfassungs- und völkerrechtliche Grundlagen, Leitprinzipien (Kindeswohl, Subsidiarität, Verhältnismässigkeit), Gefährdungstatbestand, Massnahmensystem (Art. 307–312 ZGB), Behördenorganisation (KESB), Verfahrensgrundsätze sowie das Verhältnis zum Zivilgericht."
 tags: ["Kindesschutz", "Kindesschutzrecht", "Kindeswohl", "KESB", "Familienrecht", "ZGB", "Beistandschaft", "Obhutsentzug", "Fremdplatzierung", "elterliche Sorge", "Kindesanhörung", "Gefährdungsmeldung"]
 typ: grundlage
@@ -24,6 +24,10 @@ normen:
   - { gesetz: zgb, art: art-450 }
 stichworte: ["Kindesschutz", "Kindeswohl", "bonum infantis", "KESB", "Kindesschutzbehörde", "Subsidiarität", "Verhältnismässigkeit", "Erziehungsbeistandschaft", "Besuchsbeistandschaft", "Obhutsentzug", "Aufenthaltsbestimmungsrecht", "Fremdplatzierung", "Sorgerechtsentzug", "elterliche Sorge", "Kindesanhörung", "Kindesvertretung", "Gefährdungsmeldung", "Meldepflicht", "Melderecht", "Offizialmaxime", "Untersuchungsmaxime", "vorsorgliche Massnahmen", "Superprovisorium", "Pflegefamilie", "Heimunterbringung"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Aussage zur Zusammensetzung der KESB belegt und berichtigt: Das Gesetz verlangt keine bestimmten Ausbildungen (Botschaft BBl 2006 7001, S. 7073; BGE 148 I 251 E. 3.6.4.1). Übriger Text nicht geprüft."
   - date: 2026-10-26
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -180,7 +184,7 @@ Verwalten die Eltern ein Kindesvermögen (z. B. aus Erbschaften oder Schenkungen
 
 {{< wortlaut gesetz="zgb" art="art-440" >}}
 
-Mit dem Inkrafttreten des revidierten Kindes- und Erwachsenenschutzrechts am 1. Januar 2013 wurden die früheren vormundschaftlichen Laienbehörden durch professionelle, interdisziplinäre Fachbehörden abgelöst. Die KESB ist eine behördliche Fachinstanz, die zwingend aus mindestens drei Mitgliedern besteht (Art. 440 Abs. 2 ZGB). Das Gremium vereinigt juristische, sozialarbeiterische, psychologische und pädagogische Fachkompetenzen.
+Mit dem Inkrafttreten des revidierten Kindes- und Erwachsenenschutzrechts am 1. Januar 2013 wurden die früheren vormundschaftlichen Laienbehörden durch professionelle, interdisziplinäre Fachbehörden abgelöst. Die KESB ist eine behördliche Fachinstanz, die zwingend aus mindestens drei Mitgliedern besteht (Art. 440 Abs. 2 ZGB). Die Interdisziplinarität war eines der Hauptziele der Revision ([BGE 148 I 251](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-148-I-251_2022.html#consideration_3.6.4.1) E. 3.6.4.1). Das Gesetz schreibt den einzelnen Mitgliedern keine bestimmte Ausbildung vor; nach der Botschaft muss eine Juristin oder ein Jurist für die korrekte Rechtsanwendung verantwortlich sein, und je nach Fall sollen Personen mit psychologischer, sozialer, pädagogischer, treuhänderischer, versicherungsrechtlicher oder medizinischer Ausbildung mitwirken ([Botschaft vom 28. Juni 2006, BBl 2006 7001, S. 7073](https://www.fedlex.admin.ch/eli/fga/2006/899/de)).
 
 Entscheide über gravierende Eingriffe — wie der vorsorgliche oder definitive Entzug des Aufenthaltsbestimmungsrechts (Art. 310 ZGB) — müssen zwingend von der **Kollegialbehörde** gefällt werden; kantonale Einzelrichterkompetenzen für solche Massnahmen verletzen den Grundsatz der derogatorischen Kraft des Bundesrechts ([Art. 49 BV](/kommentar/bv/art-011/); [BGE 148 I 251](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-148-I-251_2022.html#consideration_3.8) E. 3.8).
 

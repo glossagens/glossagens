@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 16 ZGB"
 weight: 99
 date: 2026-10-24
-lastmod: 2026-10-24
+lastmod: 2026-12-31
 description: "Übersicht der Leitentscheide und kantonalen Praxis zu Art. 16 ZGB — Begriff der Urteilsfähigkeit, kognitives und voluntatives Element, Relativität, Beweislastumkehr bei Demenz und Stimmrechtsausübung."
 tags: ["Rechtsprechung", "ZGB", "Urteilsfähigkeit", "Handlungsfähigkeit", "Demenz", "Beweislast", "Stimmrecht"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-sonnet-5-6"
+    note: "Nicht abrufbare BGE-Links (III. Teil) auf die richtige Adresse bei entscheidsuche.ch umgestellt (1 Stelle); Text unverändert."
   - date: 2026-10-24
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -25,7 +29,7 @@ revisions:
 * **Kernaussage**: Die Urteilsfähigkeit von Minderjährigen im Sinne von Art. 16 ZGB reift schrittweise heran. Bei höchstpersönlichen Entscheiden — namentlich bei der Einwilligung in oder Verweigerung von medizinischen Behandlungen — ist der Wille einer urteilsfähigen minderjährigen Person strikt zu respektieren. Die Vertretungsmacht der Eltern entfällt insoweit.
 
 ### Testierfähigkeit, zwei Elemente und öffentliche Beurkundung
-[BGE 124 III 5 E. 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-124-III-5_1997.html)
+[BGE 124 III 5 E. 1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-124-III-5_1997.html)
 * **Sachverhalt**: Anfechtung eines öffentlich beurkundeten Testaments einer Erblasserin wegen behaupteter Urteilsunfähigkeit.
 * **Kernaussage**: Urteilsfähigkeit setzt kumulativ das intellektuelle Element (Einsicht in die Tragweite der Anordnungen) und das voluntative Element (Fähigkeit, gemäss dieser Einsicht frei von Beeinflussung zu handeln) voraus. Die Mitwirkung einer Urkundsperson schafft keine unwiderlegbare Vermutung für die Testierfähigkeit, da der Notar keine gutachterliche Sachverständigenrolle einnimmt.
 
