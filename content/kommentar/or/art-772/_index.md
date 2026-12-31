@@ -2,10 +2,13 @@
 title: "Art. 772 OR — Begriff, Rechtsnatur und Haftung der GmbH"
 weight: 772
 date: 2026-11-04
-lastmod: 2026-11-04
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 772 OR: Die Rechtsnatur der GmbH als personenbezogene Kapitalgesellschaft, Trennungsprinzip und Haftungsausschluss der Gesellschafter, Voraussetzungen des Durchgriffs, Einpersonen-GmbH sowie statutarische Nachschuss- und Nebenleistungspflichten — mit der Kasuistik der Gerichte."
 tags: ["OR", "GmbH-Recht", "Gesellschaftsrecht", "Kapitalgesellschaft", "Trennungsprinzip", "Haftungsausschluss", "Durchgriff", "Einpersonen-GmbH", "Stammkapital", "Stammanteil", "Nachschusspflicht", "Nebenleistungspflicht"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Nach einer Stichprobe einzelne falsche oder ungenaue Entscheidreferate an den Volltexten korrigiert oder entfernt. Der übrige Text und die übrigen Belege wurden nicht geprüft."
   - date: 2026-11-04
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -138,7 +141,7 @@ Das Stammkapital ist der feste haftungsrechtliche Nennbetrag der GmbH. Es muss z
 3. **Rechtsnatur des Stammanteils**: Der Stammanteil ist kein Wertpapier im sachenrechtlichen Sinn, sondern ein unverbrieftes mitgliedschaftliches Rechtsbündel:
 
 > **Der strafrechtliche Status von Stammanteilen ([GL OG OG.2024.00023 vom 14. März 2025](https://entscheidsuche.ch/docs/GL_Omni/GL_OG_001_OG-2024-00023_2025-03-14.html)):**  
-> In einem Strafverfahren wegen angeblicher Veruntreuung von Geschäftsanteilen an einer GmbH hielt das Obergericht Glarus fest: Stammanteile an einer Handelsgesellschaft sind keine körperlichen Sachen im Sinne von Art. 713 ZGB, an denen sachenrechtliches Eigentum erworben werden kann. Sie verkörpern ein Bündel von Mitgliedschafts- und Vermögensrechten (Art. 772 ff. OR). Werden unverbriefte Geschäftsanteile übertragen oder verwertet, handelt es sich um Rechtsübertragungen, die der sachenrechtlichen Vindikation nach Art. 641 Abs. 2 ZGB nicht zugänglich sind.
+> Im Strafverfahren wegen Veruntreuung und ungetreuer Geschäftsbesorgung ging es um den Verkauf von Anteilen am Stammkapital einer GmbH nach deutschem Recht. Das Obergericht Glarus bezeichnete es sowohl nach schweizerischem als auch nach deutschem Recht als fraglich, ob an solchen Anteilen sachenrechtliches Eigentum oder dingliche Ansprüche bestehen können; der Randtitel «Gemeinschaftliches Eigentum» von Art. 792 OR lasse darauf noch nicht schliessen. Der Beschuldigte wurde nicht bestraft, weil die Voraussetzung der (wirtschaftlichen) Fremdheit nicht erfüllt war und auch der Vorsatz fehlte.
 
 ---
 
@@ -208,17 +211,14 @@ Nach ständiger bundesgerichtlicher Rechtsprechung setzt jeder Durchgriff zwei E
 |---|---|---|
 | Einziger Gesellschafter überträgt Liegenschaften an seine überschuldete GmbH, um sie dem Gläubigerzugriff zu entziehen, und steuert Gesellschaft als sein Alter Ego | **Umgekehrter Durchgriff bejaht**: Gläubiger des Gesellschafters darf im Zwangsvollstreckungsverfahren in GmbH-Aktiven pfänden | [BGE 144 III 541 E. 8.3–8.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-541_2018.html#consideration_8.3) |
 | Gesellschafter beherrscht GmbH vollständig, wickelt aber geschäftliche und private Konten getrennt ab; GmbH gerät in reguläre Zahlungsunfähigkeit | **Durchgriff verneint**: Blosse Personenidentität genügt nicht; redliche Ausnutzung des Haftungsprivilegs ist legal | [BGE 132 III 489 E. 3.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-132-III-489_2006.html#consideration_3.2) |
-| Gläubiger verlangt im Arrestverfahren Pfändung von GmbH-Vermögen für Privatschulden des Geschäftsführers, ohne qualifizierte Machenschaften zu belegen | **Umgekehrter Durchgriff verneint**: Keine Umgehung der paulianischen Anfechtung (Art. 285 ff. SchKG) via Durchgriff | [BGer 5A_797/2023 E. 4.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-797-2023_2024-06-07.html) |
+| Gläubigerin verlangt den Arrest auf einer Liegenschaft, die einer AG gehört, für eine Garantieschuld der Person, die diese AG ins Handelsregister eintragen liess | **Umgekehrter Durchgriff nicht glaubhaft gemacht:** Die Identität der wirtschaftlichen Interessen genügt nicht; es braucht ein rechtsmissbräuchliches Element. Beschwerde abgewiesen (Fall zur AG) | [BGer 5A_797/2023 E. 4.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-797-2023_2024-06-07.html) |
 | Aktionär/Gesellschafter verlangt Erstreckung gesellschaftsrechtlicher Vinkulierungsvorschriften auf Dritte unter Berufung auf Durchgriff | **Durchgriff verneint**: Der Gesellschafter selbst kann sich nicht auf Durchgriff berufen; Rechtsinstitut steht nur benachteiligten Dritten zu | [BGE 145 III 351 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-145-III-351_2019.html#consideration_4) |
 
-#### 3. Judikaturwiderspruch: Subsidiarität des Durchgriffs vs. paulianische Anfechtung
+#### 3. Zurückhaltung beim umgekehrten Durchgriff
 
-In der Praxis besteht eine offene dogmatische Spannung zwischen dem Institut des umgekehrten Durchgriffs und der Gläubigeranfechtung nach Art. 285 ff. SchKG:
+Beim umgekehrten Durchgriff haftet die Gesellschaft für Verpflichtungen der beherrschenden Person. Weil das Gesellschaftsvermögen grundsätzlich nur den Gesellschaftsgläubigern als Haftungsmasse dienen soll, ist dabei besondere Zurückhaltung geboten. Zu denken ist vor allem an den Fall, dass ein Schuldner Vermögenswerte missbräuchlich auf eine von ihm beherrschte Gesellschaft überträgt, um sie dem Zugriff der Gläubiger zu entziehen ([BGer 5A_797/2023 E. 4.4.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-797-2023_2024-06-07.html), zur AG). Im Arrestverfahren genügt Glaubhaftmachen (E. 4.4.2).
 
-- **Linie der Zivilabteilungen (strikte Subsidiarität)**: Das Bundesgericht betont, dass der Durchgriff eine absolute Ausnahme darstellt und nicht dazu dienen darf, die strengen Voraussetzungen und kurzen Verwirkungsfristen der paulianischen Anfechtung (Art. 292 SchKG) auszuhebeln ([BGer 5A_797/2023 vom 7. Juni 2024, E. 4.4.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-797-2023_2024-06-07.html)). Wurden Vermögenswerte auf die GmbH übertragen, müssen Gläubiger primär die Schenkungs- oder Absichtsanfechtung nach Art. 286 f. SchKG ergreifen.
-- **Linie der Vollstreckungspraxis (Pragmatischer Durchgriff im Arrest)**: Im summarischen Arrestverfahren (Art. 271 f. SchKG) lassen kantonale Gerichte den Durchgriff bereits zu, wenn glaubhaft gemacht wird, dass die GmbH als reine Strohmann- oder Schutzgesellschaft zur Verschleierung von Schuldnervermögen fungiert, da ein Zuwarten auf den Anfechtungsprozess den Gläubigerzugriff vereiteln würde.
-
-> **Leitsatz.** Der Durchgriff setzt kumulativ wirtschaftliche Alleinherrschaft und qualifizierten Rechtsmissbrauch voraus. Er ist für den Gesellschafter selbst ausgeschlossen und darf im Vollstreckungsrecht nicht als bequemer Ersatz für versäumte Anfechtungsklagen (Art. 285 ff. SchKG) eingesetzt werden.
+> **Leitsatz.** Der Durchgriff setzt kumulativ wirtschaftliche Alleinherrschaft und qualifizierten Rechtsmissbrauch voraus. Er ist für den Gesellschafter selbst ausgeschlossen und ist beim umgekehrten Durchgriff nur mit besonderer Zurückhaltung anzunehmen.
 
 ---
 
@@ -235,14 +235,6 @@ Art. 772 Abs. 2 Satz 2 OR enthält die Ermächtigungsgrundlage für statutarisch
 2. **Nebenleistungspflichten (Art. 796–797 OR)**:
    - Pflichten zu Lieferungen, Arbeitseinsätzen, Dienstleistungen oder Unterlassungen.
    - Sie dienen der Absicherung der unternehmerischen Zweckverfolgung in personenbezogenen KMU (z.B. Pflicht des Gesellschafters, als Arzt in der Praxis-GmbH mitzuarbeiten).
-
-#### Nachschusspflicht und unentgeltliche Rechtspflege der GmbH
-
-Dass Gesellschafter ohne statutarische Verankerung zu keinen finanziellen Nachschüssen gezwungen werden können, schlägt auch auf das Prozessrecht durch:
-
-> **Der Fall der prozessierenden GmbH ([BGer 4A_140/2015 vom 1. April 2015](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-140-2015_2015-04-01.html)):**  
-> Eine mittellose GmbH verlangte im Berufungsverfahren den Erlass bzw. die Reduktion eines gerichtlichen Kostenvorschusses von CHF 75'000. Die Vorinstanz verlangte von der GmbH den Nachweis, dass nicht nur die Gesellschaft selbst, sondern auch ihre wirtschaftlich beteiligten Gesellschafter mittellos seien. Die GmbH rügte vor Bundesgericht, dieses Erfordernis zwinge die Gesellschafter zu einer offenen Interzession und statuiere faktisch eine im Gesetz nicht vorgesehene Nachschusspflicht.  
-> Das Bundesgericht stellte klar: Die Pflicht der wirtschaftlich Berechtigten, einen Prozess der eigenen Gesellschaft zu finanzieren, beruht auf dem Rechtsmissbrauchsverbot (kein Prozessieren auf Staatskosten via unentgeltliche Rechtspflege, wenn die dahinterstehenden Personen über Mittel verfügen), schafft jedoch keine materielle Nachschusspflicht im Sinne von Art. 772 Abs. 2 Satz 2 OR ([BGer 4A_140/2015 E. 2.2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-140-2015_2015-04-01.html)).
 
 > **Leitsatz.** Eine Nachschusspflicht trifft den Gesellschafter nur, wenn sie ausdrücklich in den Statuten verankert ist; sie ist von Gesetzes wegen auf das Doppelte des Stammanteilnennwerts begrenzt und fällt im Konkurs in die Konkursmasse.
 
@@ -283,7 +275,7 @@ Vor den Handelsgerichten (insb. Zürich, St. Gallen, Bern, Aargau) versuchen ver
 ### Für Gläubiger und Vertragspartner:
 
 1. **Nicht auf Gesellschaftervermögen vertrauen**: Bei Verträgen mit einer GmbH haftet ausschliesslich das Gesellschaftsvermögen (Art. 772 Abs. 1 Satz 3 OR). Reicht das Stammkapital von CHF 20'000 als Haftungssubstrat nicht aus, müssen persönliche Solidarbürgschaften (Art. 492 ff. OR) oder Garantien des Inhabers eingeholt werden.
-2. **Hürden für den Durchgriff nicht unterschätzen**: Die Berufung auf den Durchgriff scheitert vor Gericht regelmässig, wenn lediglich eine beherrschende Stellung dargetan wird. Gläubiger müssen qualifizierte Machenschaften oder eine gezielte Entleerung der Gesellschaft beweisen ([BGer 5A_797/2023 E. 4.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-797-2023_2024-06-07.html)); im Zweifel ist die paulianische Anfechtung nach Art. 285 ff. SchKG fristgerecht einzuleiten.
+2. **Hürden für den Durchgriff nicht unterschätzen**: Die blosse Beherrschung der Gesellschaft genügt nicht. Verlangt wird eine Massierung unterschiedlicher und ausserordentlicher Verhaltensweisen im Sinne eigentlicher Machenschaften und eine qualifizierte Schädigung Dritter ([BGer 5A_797/2023 E. 4.4.4](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-797-2023_2024-06-07.html)). Ob zusätzlich eine paulianische Anfechtung (Art. 285 ff. SchKG) in Betracht fällt, ist rechtzeitig zu prüfen.
 
 ---
 

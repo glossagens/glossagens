@@ -96,16 +96,8 @@ revisions:
 
 ---
 
-### 11. Keine Pflicht zur Prozessfinanzierung ohne statutarische Nachschusspflicht
-**[BGer 4A_140/2015](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_004_4A-140-2015_2015-04-01.html)** (01.04.2015)
-
-* **Sachverhalt**: Eine klagende GmbH verlangte im Prozess um Flusskreuzfahrtschiffe wegen Mittellosigkeit die Herabsetzung eines Kostenvorschusses von CHF 75'000. Das Obergericht verlangte von der GmbH den Nachweis, dass auch ihre wirtschaftlich beteiligten Gesellschafter mittellos seien, worauf die GmbH eine unzulässige faktische Nachschusspflicht rügte.
-* **Kernaussage**: Das Bundesgericht hielt fest, dass juristische Personen nur ausnahmsweise Anspruch auf unentgeltliche Rechtspflege haben, wenn auch die wirtschaftlich Berechtigten bedürftig sind (Rechtsmissbrauchsverbot). Dies begründet jedoch keine gesellschaftsrechtliche Nachschusspflicht im Sinne von Art. 772 Abs. 2 Satz 2 OR: Fehlt eine statutarische Nachschusspflicht, haftet der Gesellschafter materiell nicht über seine Einlage hinaus.
-
----
-
-### 12. Strenge Grenzen des umgekehrten Durchgriffs im Arrestverfahren
+### 11. Strenge Grenzen des umgekehrten Durchgriffs im Arrestverfahren
 **[BGer 5A_797/2023](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_005_5A-797-2023_2024-06-07.html)** (07.06.2024)
 
-* **Sachverhalt**: Ein Gläubiger erwirkte einen Arrest gegen eine Gesellschaft für Schulden ihres wirtschaftlich Berechtigten unter Berufung auf die Transparenztheorie.
-* **Kernaussage**: Das Bundesgericht betont den Ausnahmecharakter des umgekehrten Durchgriffs. Die blosse gesellschaftsrechtliche Beherrschung genügt keineswegs; es bedarf des qualifizierten Nachweises einer rechtsmissbräuchlichen Verschiebung von Vermögen. Der Durchgriff darf im Vollstreckungsrecht nicht als Ersatz für die ordentlichen Regeln der Gläubigeranfechtung (Art. 285 ff. SchKG) missbraucht werden.
+* **Sachverhalt**: Eine Gläubigerin verlangte für eine Garantieschuld den Arrest auf einer Liegenschaft in Zürich, die einer vom Schuldner ins Handelsregister eingetragenen AG gehörte. Das Obergericht hiess die Einsprache der AG gegen den Arrest gut.
+* **Kernaussage**: Das Bundesgericht wies die Beschwerde ab. Beim umgekehrten Durchgriff ist besondere Zurückhaltung geboten; die Identität der wirtschaftlichen Interessen allein genügt nicht, es braucht zusätzlich ein rechtsmissbräuchliches Element (E. 4.4.4 und 4.4.6).

@@ -43,7 +43,7 @@ Die Parteien stritten über die Frage, ob ein Mietvertrag durch Befristungsablau
 
 ### Stichtag der Streitwertbestimmung im Zeitpunkt der Klageeinreichung
 [BGE 141 III 137 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-137_2015.html#consideration_2.)  
-In einer Klage auf Feststellung der Ungültigkeit einer Kündigung im Arbeitsverhältnis bemisst sich der für die Verfahrensart nach Art. 243 Abs. 1 ZPO massgebliche Streitwert nach den Verhältnissen im Zeitpunkt der Klageeinreichung (Art. 4 Abs. 2 ZPO). Er entspricht dem Lohnanspruch für die Dauer der Kündigungsfrist. Übersteigt dieser Betrag CHF 30'000.–, ist zwingend das ordentliche Verfahren anzuwenden.
+In einer Klage auf Feststellung der Nichtigkeit einer Kündigung bemisst sich der Streitwert für die sachliche Zuständigkeit nach den Verhältnissen im Zeitpunkt der Klageeinreichung (E. 2.2). Eine Pauschalierung ohne Rücksicht auf die Umstände gibt es nicht (E. 2.4.3). Ob nur die Zeit bis zum nächstmöglichen ordentlichen Kündigungstermin zählt, blieb offen; der Streitwert von über CHF 30'000.– wurde (bei zusätzlich eingeklagtem Lohn von CHF 8'443.70) bestätigt, weil das Arbeitsverhältnis noch eine gewisse Zeit weitergedauert hätte (E. 2.4.4).
 
 ### Streitwertberechnung bei Ausweisungsklagen: Rechtsschutz in klaren Fällen vs. vereinfachtes Verfahren
 [BGE 144 III 346 E. 1.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-144-III-346_2018.html#consideration_1.2)  

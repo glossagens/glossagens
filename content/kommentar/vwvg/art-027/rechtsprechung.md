@@ -60,8 +60,8 @@ revisions:
 
 **Konkrete Gefährdungsprognose und Verhältnis zum Öffentlichkeitsprinzip (BGÖ)**
 [BGE 142 II 324 vom 13. Juli 2016, E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-324_2016.html#consideration_3.3) und [E. 3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-142-II-324_2016.html#consideration_3.4)
-**Sachverhalt:** Gestützt auf das Öffentlichkeitsgesetz (BGÖ) verlangte ein Gesuchsteller Zugang zu Unterlagen im Umfeld bundesrätlicher Entscheide; die Behörde wendete allgemeine Vertraulichkeitsbedenken ein.
-**Kernaussage:** Ausserhalb hängiger Verwaltungsverfahren greift das BGÖ mit seinem Paradigmenwechsel zugunsten der Transparenz; sowohl unter dem BGÖ als auch bei Art. 27 VwVG darf eine Geheimhaltung nicht auf abstrakte Mutmassungen oder generische Vertraulichkeitserklärungen gestützt werden, sondern setzt ein konkretes und ernsthaftes Gefährdungspotenzial voraus.
+**Sachverhalt:** Gestützt auf das Öffentlichkeitsgesetz (BGÖ) verlangte ein Gesuchsteller Einsicht in die Outlook-Agenda des ehemaligen Rüstungschefs.
+**Kernaussage:** Das BGÖ begründet eine Vermutung des freien Zugangs; die Behörde muss Ausnahmen darlegen. Ein abstraktes Gefährdungsrisiko genügt nicht; die Beeinträchtigung darf nicht bloss denkbar oder entfernt möglich erscheinen (E. 3.4). Der Entscheid betrifft Art. 7 BGÖ, nicht Art. 27 VwVG.
 
 **Umfassende Einsicht im Steuerstrafverfahren und Schutz des Steuergeheimnisses Dritter**
 [BGE 144 II 427 vom 31. August 2018, E. 3.1.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-144-II-427_2018.html#consideration_3.1.1) und [E. 3.3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-144-II-427_2018.html#consideration_3.3.1)
@@ -94,8 +94,8 @@ revisions:
 
 **Unzulässige pauschale Rückweisung als «interne Akten» im Verfahren polizeilicher Massnahmen (PMT)**
 [BGer 1C_347/2024 vom 14. Oktober 2024, E. 2.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-347-2024_2024-10-14.html#consideration_2.2) und [E. 2.3](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-347-2024_2024-10-14.html#consideration_2.3) (dazu Folgeentscheid [BVGer F-3243/2024 vom 16. Oktober 2025](https://entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_F-3243-2024_2025-10-16.pdf))
-**Sachverhalt:** Gegenüber einem Betroffenen polizeilicher Massnahmen zur Bekämpfung von Terrorismus (PMT) hielt fedpol 23 Aktenstücke von Sozialdiensten und Strafverfolgungsbehörden pauschal als «verwaltungsintern» zurück; das BVGer wies im Folgeentscheid eine nachträgliche gezielte Abdeckung nach Art. 27 VwVG an.
-**Kernaussage:** Berichte anderer Behörden (Sozialdienste, Bezirksgerichte, fedpol-Stellungnahmen), auf welche eine belastende Verfügung abgestützt wird, dürfen nicht pauschal als verwaltungsintern vom Akteneinsichtsrecht ausgenommen werden, sondern erfordern eine eingehende Prüfung am Massstab von Art. 27 und Art. 28 VwVG.
+**Sachverhalt:** Gegenüber einem Betroffenen polizeilicher Massnahmen zur Bekämpfung von Terrorismus (PMT) hielt fedpol 23 Beilagen zum Bericht eines Sozialamts pauschal als «verwaltungsintern» zurück; im Folgeverfahren gewährte fedpol das rechtliche Gehör zu den Akten mit teilweisen Schwärzungen, worauf das BVGer die Gehörsverletzung als geheilt erachtete.
+**Kernaussage:** Berichte anderer Behörden samt Beilagen, auf welche eine belastende Verfügung abgestützt wird, dürfen nicht pauschal als verwaltungsintern vom Akteneinsichtsrecht ausgenommen werden, sondern erfordern eine eingehende Prüfung am Massstab von Art. 27 und Art. 28 VwVG.
 
 **Keine generelle Anonymisierung von Nachbarschaftsbefragungen bei erleichterter Einbürgerung**
 [BGer 1C_562/2023 vom 9. Juli 2024, E. 2.2](https://www.entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1C-562-2023_2024-07-09.html#consideration_2.2)

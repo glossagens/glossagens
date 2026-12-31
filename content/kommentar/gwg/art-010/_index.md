@@ -2,10 +2,13 @@
 title: "Art. 10 GwG — Vermögenssperre"
 weight: 10
 date: 2026-10-16
-lastmod: 2026-10-16
+lastmod: 2026-12-31
 description: "Praxisorientierter Gesetzeskommentar zu Art. 10 GwG: Die Vermögenssperre des Finanzintermediärs, zweistufiges Melde- und Sperrsystem (Art. 9a vs. Art. 10 Abs. 1), Sofortsperre bei Terror- und Sanktionslisten (Abs. 1bis), 5-tägige Höchstdauer (Abs. 2), Fristenberechnung (Werktage), Abgrenzung zur strafprozessualen Kontosperre (Art. 266 StPO), zivilrechtlicher Haftungsausschluss (Art. 11 GwG, BGE 143 III 653), Schutznormcharakter (BGE 134 III 529), Kasuistik und kantonale Praxis."
 tags: ["GwG", "Vermögenssperre", "Meldepflicht", "MROS", "Kontosperre", "Strafprozessrecht", "Haftungsausschluss", "Bankenrecht", "Compliance"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Nach einer Stichprobe einzelne falsche oder ungenaue Entscheidreferate an den Volltexten korrigiert oder entfernt. Der übrige Text und die übrigen Belege wurden nicht geprüft."
   - date: 2026-10-16
     by: "Glossagens Agent"
     model: "gemini-3.8-flash"
@@ -39,11 +42,11 @@ Die folgende Tabelle bildet das verbindliche Raster für die rechtliche Prüfung
 | **II. Bezugsobjekt: Anvertraute Vermögenswerte und sachliche Konnexität** | Abs. 1, Abs. 1bis | In der Gewahrsame des Intermediärs befindliche Vermögenswerte, die mit der Meldung im Zusammenhang stehen | Objektiver Nachweis der Kontenbeziehung und Konnexität zum Verdachtssachverhalt |
 | **III. Auslöser der versetzten Sperre: MROS-Mitteilung über Übermittlung** | Abs. 1 i.V.m. Art. 23 Abs. 4/5 GwG | Eingang der förmlichen Mitteilung der MROS beim Finanzintermediär über Weiterleitung an die Strafverfolgungsbehörde | Zugangsnachweis der behördlichen Mitteilung beim Intermediär |
 | **IV. Sofortsperre bei Terror- und Sanktionslisten** | Abs. 1bis i.V.m. Art. 9 Abs. 1 lit. c GwG | Unverzügliche Sperre unmittelbar bei Meldung infolge Namensübereinstimmung mit Sanktions-/Terrorlisten | Nachweis des Listenabgleichs und des Meldungszeitpunkts |
-| **V. Dauer und Beendigung: Die Höchstfrist von fünf Werktagen** | Abs. 2 | Max. 5 Werktage ab MROS-Mitteilung (Abs. 1) bzw. Meldung (Abs. 1bis); Samstage/Sonntage/Feiertage zählen nicht | Exakter Nachweis des Fristenlaufs; ex lege Dahinfallen bei Fristablauf |
+| **V. Dauer und Beendigung: Die Höchstfrist von fünf Werktagen** | Abs. 2 | Max. 5 Werktage ab MROS-Mitteilung (Abs. 1) bzw. Meldung (Abs. 1bis) | Exakter Nachweis des Fristenlaufs; ex lege Dahinfallen bei Fristablauf |
 | **VI. Abgrenzung zur strafprozessualen Kontosperre und Rechtsschutz** | Art. 10 GwG vs. Art. 263 / 266 StPO | Gesetzliche Pflicht des Instituts (GwG) vs. hoheitliche Beschlagnahmeverfügung der Staatsanwaltschaft (StPO) | Differenzierung der Anfechtbarkeit: Zivilrechtsweg vs. Art. 393 StPO |
 | **VII. Zivilrechtliche Wirkungen, Haftungsausschluss und Schutznormcharakter** | Art. 11 GwG, Art. 41 OR, Art. 398 OR | Befreiung von Vertrags- und Geheimnishaltungshaftung bei gutem Glauben (Art. 3 ZGB); keine Haftung gegenüber Drittgeschädigten | Gesetzliche Vermutung des guten Glaubens; Beweislast für bösen Glauben beim Kunden |
 | **VIII. Verhalten nach Fristablauf: AGB-Sperren, Nötigungsvorwurf und Grundversorgungsauftrag** | Art. 10 Abs. 2 GwG, Art. 181 StGB, Art. 45 VPG | Pflicht zur Transaktionsausführung nach GwG vs. private Pfand-/Sicherungsrechte der Bank; Ausnahmen vom Kontrahierungszwang | Zivilrechtlicher Nachweis berechtigter Gegenansprüche / AGB-Rechte |
-| **IX. Kantonale Praxisfragen** | Kantonale Rechtsprechung | Divergenzen bei der Weiterführung von Kontensperren nach Fristablauf und Berechnung lokaler Feiertage | Praxis der kantonalen Beschwerde- und Handelsgerichte |
+| **IX. Kantonale Praxisfragen** | Kantonale Rechtsprechung | Weiterführung von Kontensperren nach Fristablauf; Fristberechnung an kantonalen Feiertagen | Praxis der kantonalen Beschwerde- und Handelsgerichte |
 | **X. Praxishinweise** | Praxiskommentar-Standard | Handlungspflichten für Institute, betroffene Kunden und Strafverfolgungsbehörden | Rollenbezogene Handlungsanweisungen |
 
 ---
@@ -76,16 +79,15 @@ Gegenstand der Sperre sind die dem Finanzintermediär «anvertrauten Vermögensw
 #### 2. Grenzkasuistik: Erstreckung auf Privatkonten vs. Trennungsprinzip
 In der Praxis stellt sich regelmässig die Frage, ob bei einem Verdacht gegen eine juristische Person auch die Privatkonten des wirtschaftlich Berechtigten oder Organs gesperrt werden dürfen.
 
-- **Angewandt (Erstreckung geschützt)**: Im Entscheid [OGer BE BK 2021 210 vom 12.10.2021](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf) hatte eine Bank im Zuge von Unregelmässigkeiten bei einem Covid-19-Kredit über CHF 200'000 nicht nur das Geschäftskonto der Darlehensnehmerin gesperrt, sondern auch das Privatkonto des alleinigen Geschäftsführers suspendiert. Das Obergericht hielt fest, dass wegen monatlicher Lohnüberweisungen eine Vermischung der Gelder stattgefunden habe. Die Bank durfte wegen des Verdachts auf Vermögensdelikte auch das Privatkonto blockieren, ohne sich der Nötigung (Art. 181 StGB) schuldig zu machen ([E. 6.2](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)).
+- **Strafrechtliche Beurteilung der Sperre eines Privatkontos**: Im Entscheid [OGer BE BK 2021 210 vom 12.10.2021](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf) hatte eine Bank wegen Zweifeln am deklarierten Umsatz die Limite eines Covid-19-Kredits über CHF 200'000 gesperrt; später konnte der Geschäftsführer auch über sein Privatkonto nicht mehr verfügen. Die Beschwerdekammer verneinte eine Nötigung (Art. 181 StGB) und wies die Beschwerde gegen die Nichtanhandnahme ab: Die Bank habe die Kontosperre nicht mit Forderungen verknüpft und damit nicht gedroht. Ein Zusammenhang zwischen den beiden Konten könne sich allenfalls aus dem *paper trail* eines Teils des Kredits ergeben, der als Lohn auf das Privatkonto geflossen war; die Bank habe sich allerdings selbst nicht in diese Richtung geäussert ([E. 6.2](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)).
 - **Verworfen (Unverhältnismässige Gesamtsperre)**: Das Bundesstrafgericht betonte in [BStGer BB.2010.17 vom 18.5.2010](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2010-17_2010-05-18.pdf), dass eine Kontosperre verhältnismässig sein muss. Bei betraglich limitierten Verdachtsmomenten ist eine Kontosperre insoweit aufzuheben oder einzuschränken, als dies zur Begleichung fälliger Steuerforderungen oder unaufschiebbarer Lebenshaltungskosten erforderlich ist ([E. 2](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2010-17_2010-05-18.pdf)).
 
 | Merkmal | Vollständige Kontensperre | Teilweise Freigabe / Beschränkung | Entscheid |
 |---|---|---|---|
-| Konnexität Firmenkredit & Privatkonto | Bejaht bei Lohnzahlungen und Durchmischung (*paper trail*) | Nicht geboten; Gesamtsperre zulässig | [OGer BE BK 2021 210 E. 6.2](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf) |
 | Deliktshöhe vs. Gesamtsaldo | Bejaht, wenn Deliktsbetrag den Saldo übersteigt | Geboten, wenn Vermögenswerte den mutmasslichen Deliktserlös massiv übersteigen | [BStGer BB.2020.285 E. 4.2](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2020-285_2021-03-24.pdf) |
 | Existenz- und Steuerbedarf | Verneint | Freigabe für nachgewiesene Steuer- und Lebenshaltungsaufwände | [BStGer BB.2010.17 E. 2](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2010-17_2010-05-18.pdf) |
 
-> **Leitsatz.** Die Konnexität erstreckt sich auf alle Vermögenswerte, die nach dem «paper trail» als Surrogat oder Transitstation deliktischer Zuflüsse in Betracht fallen. Eine formale Trennung zwischen Privat- und Geschäftsvermögen greift nicht, wenn Anhaltspunkte für eine Vermögensvermischung vorliegen.
+> **Leitsatz.** Die Konnexität erstreckt sich auf alle Vermögenswerte, die nach dem «paper trail» als Surrogat oder Transitstation deliktischer Zuflüsse in Betracht fallen. Ob eine Vermischung von Privat- und Geschäftsvermögen die Sperre eines Privatkontos trägt, ist mit dem Entscheid BK 2021 210 nicht geklärt.
 
 ---
 
@@ -141,16 +143,13 @@ Fristenlauf:
 #### 2. Fristenberechnung: Werktage vs. Kalendertage
 Das Gesetz spricht ausdrücklich von «Werktagen» (*jours ouvrables*, *giorni lavorativi*), nicht von Kalendertagen. 
 
-> **Kasuistik zu KG GR SB 2003 63:**  
-> Das Kantonsgericht Graubünden hielt im Urteil [SB 2003 63 vom 9.6.2004](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_004_SB-2003-63_2004-06-09.pdf) fest, dass Samstage, Sonntage und am Sitz des Finanzintermediärs anerkannte Feiertage bei der Berechnung der Frist von Art. 10 Abs. 2 GwG nicht mitgezählt werden dürfen. Fällt die MROS-Mitteilung auf einen Freitag, laufen die fünf Werktage erst mit dem darauffolgenden Freitag ab ([E. 3](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_004_SB-2003-63_2004-06-09.pdf)).
-
 #### 3. Rechtslage nach Fristablauf
 Ergeht innert fünf Werktagen keine Verfügung der Staatsanwaltschaft, hat der Finanzintermediär gestützt auf Art. 10 GwG **weder die Pflicht noch die Berechtigung**, die Vermögenssperre weiter aufrechtzuerhalten ([OGer ZH UE140091 vom 2.2.2015 E. 5.2](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_UE140091_2015-02-02.pdf)).
 
 > **Wörtliche Erwägung aus OGer ZH UE140091 E. 5.2:**  
 > «Ergeht innerhalb der fünftägigen Frist seitens der Strafverfolgungsbehörde keine Verfügung, welche die Vermögenssperre aufrechterhält, kann der Finanzintermediär nach eigenem Ermessen entscheiden, ob und in welchem Rahmen er die Geschäftsbeziehung weiterführen will [...]. Treten keine neuen Sachverhaltselemente hinzu, hat der Finanzintermediär in diesem Fall weder die Pflicht noch die Berechtigung, die Vermögenssperre aufrechtzuerhalten, sondern hat die vom Kunden verlangte Transaktion auszuführen. Dabei ist er aber an die Sorgfaltspflicht, insbesondere an die Dokumentationspflicht (paper trail) nach Art. 7 GwG gebunden.»
 
-> **Leitsatz.** Die Fünftagefrist bemisst sich nach Werktagen am Sitz des Finanzinstituts. Bleibt die Strafverfolgungsbehörde innert dieser Frist untätig, entfällt die öffentlich-rechtliche Sperrwirkung des GwG vollständig; eine weitere Blockierung der Kundengelder lässt sich nicht mehr auf Art. 10 GwG stützen.
+> **Leitsatz.** Die Fünftagefrist bemisst sich nach Werktagen. Bleibt die Strafverfolgungsbehörde innert dieser Frist untätig, entfällt die öffentlich-rechtliche Sperrwirkung des GwG vollständig; eine weitere Blockierung der Kundengelder lässt sich nicht mehr auf Art. 10 GwG stützen.
 
 ---
 
@@ -196,8 +195,6 @@ In [BGE 134 III 529](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-134-II
 > **Wörtliche Erwägung aus BGE 134 III 529 E. 4.3:**  
 > «Visant à protéger l'intégrité de la place financière suisse, les dispositions de la LBA ne sont pas des normes de comportement qui servent à protéger des valeurs patrimoniales individuelles et, partant, ne sont pas susceptibles de fonder une responsabilité civile délictuelle au sens de l'art. 41 CO. Les infractions seront susceptibles d'être réprimées par le juge pénal si les conditions objectives d'un délit pénal sont réalisées [...].»
 
-Auch das Handelsgericht Zürich bestätigte im Entscheid [HG160258 vom 8.5.2019 E. 3.1](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_HG_001_HG160258_2019-05-08.pdf), dass die Bestimmungen des GwG dem Schutz des Gemeinwesens und der Integrität des Finanzplatzes dienen und geschädigten Dritten keinen zivilrechtlichen Anspruch auf Vornahme einer Kontosperre verleihen.
-
 > **Leitsatz.** Art. 10 GwG ist keine Schutznorm zugunsten von Drittgeschädigten im Sinne von Art. 41 Abs. 1 OR. Bei Streitigkeiten zwischen Bank und Kontoinhaber greift die gesetzliche Vermutung des guten Glaubens gemäss Art. 11 GwG i.V.m. Art. 3 Abs. 1 ZGB; blosse Fehlbeurteilungen begründen keine Haftung.
 
 ---
@@ -207,17 +204,17 @@ Auch das Handelsgericht Zürich bestätigte im Entscheid [HG160258 vom 8.5.2019 
 #### 1. Die Kollision zwischen GwG-Fristablauf und privatem Pfandrecht
 Läuft die fünftägige Frist von Art. 10 Abs. 2 GwG ohne staatsanwaltschaftliche Verfügung ab, befindet sich die Bank in einem Dilemma: Führt sie den Auftrag aus, riskiert sie den Vorwurf der Geldwäscherei (Art. 305bis StGB), falls die Gelder deliktisch sind. Verweigert sie die Auszahlung, rügt der Kunde eine Vertragsverletzung (Art. 398 OR) oder erstattet Strafanzeige wegen Nötigung (Art. 181 StGB).
 
-Die kantonale Praxis löst dieses Spannungsverhältnis über die **Allgemeinen Geschäftsbedingungen (AGB)** der Banken:
+Die beiden folgenden kantonalen Entscheide verneinten eine Nötigung mit unterschiedlicher Begründung; im Zürcher Fall spielten die **Allgemeinen Geschäftsbedingungen (AGB)** der Bank eine Rolle:
 - Banken bedingen sich in ihren AGB regelmässig ein umfassendes Pfand- und Verrechnungsrecht für sämtliche bestehenden oder künftigen Schadenersatzansprüche aus der Geschäftsbeziehung aus (z.B. drohende Bussen oder Kosten infolge Falschangaben des Kunden).
 - Das Obergericht Zürich erkannte in [UE140091 vom 2.2.2015 E. 6.2](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_UE140091_2015-02-02.pdf), dass sich die Bank nach Ablauf der Frist von Art. 10 Abs. 2 GwG zwar nicht mehr auf das GwG berufen kann, eine Weiterführung der Kontoblockierung gestützt auf das vertragliche AGB-Pfandrecht jedoch die Rechtswidrigkeit einer Nötigung (Art. 181 StGB) entfallen lässt.
-- Dasselbe bestätigte das Obergericht Bern in [BK 2021 210 E. 6.3](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf): Die Verweigerung von Auszahlungen stellt keine Nötigung dar, da der Kontosaldo bloss einen obligatorischen Rückforderungsanspruch bildet, den der Kunde auf dem ordentlichen Zivilweg durchzusetzen hat.
+- Das Obergericht Bern verneinte eine Nötigung auch für die verweigerte Auszahlung ([BK 2021 210 E. 6.3](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)): Der Kontosaldo ist zivilrechtlich lediglich ein obligatorischer Anspruch des Kunden gegenüber der Bank; dessen Nichterfüllung berührt die geschützte Handlungsfreiheit nicht.
 
 #### 2. Echter Judikatur- und Wertungswiderspruch: GwG vs. Zivilrecht
 Es besteht eine offene Divergenz zwischen dem öffentlich-rechtlichen Zweck des GwG und der zivilrechtlichen Praxis:
 - **Aufsichts- und strafrechtlicher Zweck**: Der Gesetzgeber wollte mit der strikten Begrenzung auf fünf Werktage in Art. 10 Abs. 2 GwG verhindern, dass Banken ohne richterlichen Beschluss monatelang Konten einfrieren. Die Botschaft ([BBl 2014 605, S. 637](https://www.fedlex.admin.ch/eli/fga/2014/100/de)) betont, dass die Vermögenssperre nach Fristablauf ohne richterliche Beschlagnahme zwingend endet.
-- **Kantonale Gerichtspraxis**: Die Obergerichte (ZH, BE) hebeln diesen gesetzlichen Schutz faktisch aus, indem sie den Banken zubilligen, dieselbe Kontosperre nahtlos als «zivilrechtliches Pfandrecht» oder «interne Compliance-Sperre» auf unbestimmte Zeit weiterzuführen, ohne dass Strafgerichte wegen Nötigung einschreiten. Der Kunde wird auf den langwierigen Zivilprozessweg (z.B. Gesuch um vorsorgliche Massnahmen nach Art. 261 ZPO) verwiesen.
+- **Kantonale Gerichtspraxis**: Das Obergericht Zürich liess im Entscheid UE140091 die Weiterführung der Blockierung gestützt auf ein vertragliches Pfandrecht strafrechtlich unbeanstandet; das Obergericht Bern verneinte im Entscheid BK 2021 210 eine Nötigung mangels Nötigungshandlung. Über die zivilrechtliche Zulässigkeit ist damit nicht entschieden. Der Kunde ist insoweit auf den Zivilweg verwiesen (z.B. Gesuch um vorsorgliche Massnahmen nach Art. 261 ZPO).
 
-> **Leitsatz.** Führt ein Finanzinstitut die Kontensperre nach Ablauf der Frist von Art. 10 Abs. 2 GwG gestützt auf seine AGB weiter, entfällt der öffentlich-rechtliche Schutz von Art. 10 GwG. Strafrechtlich liegt darin zwar regelmässig keine Nötigung (Art. 181 StGB); zivilrechtlich haftet das Institut jedoch nach Art. 97 ff. OR, wenn es das Bestehen einer echten Pfand- oder Gegenforderung nicht substanziieren kann.
+> **Leitsatz.** Führt ein Finanzinstitut die Kontensperre nach Ablauf der Frist von Art. 10 Abs. 2 GwG gestützt auf seine AGB weiter, entfällt der öffentlich-rechtliche Schutz von Art. 10 GwG. Strafrechtlich liegt darin zwar regelmässig keine Nötigung (Art. 181 StGB); über die zivilrechtliche Zulässigkeit ist im Zivilverfahren zu befinden.
 
 ---
 
@@ -225,13 +222,12 @@ Es besteht eine offene Divergenz zwischen dem öffentlich-rechtlichen Zweck des 
 
 #### 1. Praxisfrage 1: Strafanzeige wegen Nötigung (Art. 181 StGB) bei eigenmächtiger Kontosperrung
 In der Praxis reagieren Kunden auf Kontoblockierungen häufig mit einer Strafanzeige wegen Nötigung gegen die involvierten Bankmitarbeiter.
-- **Kantonale Praxis (ZH, BE)**: Die Staatsanwaltschaften und Obergerichte treten auf solche Anzeigen regelmässig mit Nichtanhandnahmeverfügungen gemäss Art. 310 Abs. 1 lit. a StPO ein ([OGer ZH UE140091 E. 2](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_UE140091_2015-02-02.pdf); [OGer BE BK 2021 210 E. 4](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)). Da Bankguthaben im Eigentum der Bank stehen und der Kunde lediglich einen schuldrechtlichen Forderungsanspruch besitzt, erfüllt das Nichthonorieren einer Zahlungsanweisung mangels physischer Zwangseinwirkung grundsätzlich keinen Nötigungstatbestand.
+- **Kantonale Praxis (ZH, BE)**: In den beiden zitierten Fällen blieb die Strafanzeige ohne Erfolg ([OGer ZH UE140091 E. 6](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_UE140091_2015-02-02.pdf); [OGer BE BK 2021 210 E. 6](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)). Die blosse Verweigerung einer Auszahlung erfüllt den Nötigungstatbestand grundsätzlich nicht, weil der Kunde nur eine Forderung gegen die Bank hat ([BK 2021 210 E. 6.3](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)).
 - **Prozessuale Konsequenz**: Betroffene Kunden können Kontensperren nicht über den Strafweg aufbrechen, sondern müssen zivilrechtliche Rechtsschutzgesuche (Art. 261 ZPO) beim zuständigen Zivil- oder Handelsgericht einreichen.
 
 #### 2. Praxisfrage 2: Bestimmung des Fristenlaufs bei kantonalen Feiertagen
-Die Frist von Art. 10 Abs. 2 GwG bemisst sich nach Werktagen. Da die Feiertagsgesetzgebung kantonal geregelt ist (Art. 20a ArG), variiert die Anzahl der Werktage je nach Standort der Buchungsfiliale.
-- Nach der Bündner Rechtsprechung ([KG GR SB 2003 63 E. 3](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_004_SB-2003-63_2004-06-09.pdf)) sind kantonale Feiertage am Sitz der Geschäftsstelle, bei welcher die Kundenbeziehung geführt wird, fristverlängernd zu berücksichtigen.
-- Fällt ein Feiertag in die fünftägige Frist, verlängert sich die Sperrpflicht der Bank exakt um diese Tage. Dies erfordert von Compliance-Diensten eine präzise Erfassung der Feiertagskalender der jeweiligen Niederlassung.
+Die Frist von Art. 10 Abs. 2 GwG bemisst sich nach Werktagen. Da das Feiertagsrecht kantonal geregelt ist, variiert die Anzahl der Werktage je nach Standort der Buchungsfiliale.
+- Welcher Ort für die Feiertage massgebend ist, weist dieser Kommentar nicht durch Rechtsprechung nach. Compliance-Dienste sollten die Feiertagskalender der betroffenen Niederlassungen erfassen und im Zweifel die für die Bank vorsichtigere Berechnung dokumentieren.
 
 ---
 
@@ -241,13 +237,13 @@ Die Frist von Art. 10 Abs. 2 GwG bemisst sich nach Werktagen. Da die Feiertagsge
 
 1. **Keine verfrühte Kontensperre:** Bei Meldungen nach Art. 9 Abs. 1 lit. a GwG und Art. 305ter Abs. 2 StGB vor Zugang der MROS-Übermittlungsmitteilung keine Vermögenssperre nach Art. 10 Abs. 1 GwG verhängen. Transaktionen nach Art. 9a GwG unter Wahrung des *paper trail* ausführen ([BGE 143 III 653 E. 4.3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-653_2017.html)).
 2. **Sofortiger Transaktionsstopp bei MROS-Mitteilung:** Sobald die Mitteilung über die Weiterleitung an die Strafverfolgungsbehörde eintrifft, das Konto unverzüglich mit einer technischen Sperre belegen. Den genauen Zeitpunkt (Datum und Uhrzeit) des Eingangs manipulationssicher im System protokollieren.
-3. **Fristenüberwachung der 5 Werktage:** Den Fristablauf taggenau nach Werktagen des Standorts der Niederlassung berechnen ([KG GR SB 2003 63 E. 3](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_004_SB-2003-63_2004-06-09.pdf)). Samstage, Sonntage und Feiertage ausklammern.
+3. **Fristenüberwachung der 5 Werktage:** Den Fristablauf taggenau nach Werktagen berechnen und die Feiertagsregelung am Ort der Geschäftsstelle prüfen.
 4. **Vorgehen bei Fristablauf:** Trifft am fünften Werktag bis Geschäftsschluss keine Verfügung der Staatsanwaltschaft ein, entfällt die Sperre nach Art. 10 GwG automatisch ([OGer ZH UE140091 E. 5.2](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_UE140091_2015-02-02.pdf)). Soll das Konto weiter blockiert werden, muss dies unverzüglich auf zivilrechtliche AGB-Klauseln (Pfand- und Verrechnungsrechte) umgestellt und gegenüber der Geschäftsleitung begründet werden.
 5. **Strikes Tipping-off-Verbot:** Unter keinen Umständen dem Kunden oder Dritten mitteilen, dass eine MROS-Mitteilung vorliegt oder eine GwG-Sperre verhängt wurde (Art. 10a GwG). Auf Kundenanfragen ausschliesslich auf interne Prüfungen oder AGB-Bestimmungen verweisen.
 
 **Für betroffene Kundinnen, Kunden und deren Rechtsvertretung:**
 
-1. **Kein Strafantrag wegen Nötigung:** Keine Strafanzeigen wegen Art. 181 StGB gegen Bankmitarbeiter einreichen. Solche Verfahren werden von den kantonalen Staatsanwaltschaften mangels Rechtswidrigkeit ausnahmslos nicht an die Hand genommen ([OGer ZH UE140091 E. 2](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_UE140091_2015-02-02.pdf); [OGer BE BK 2021 210 E. 6.3](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)).
+1. **Strafanzeige wegen Nötigung mit Zurückhaltung:** In den zitierten Fällen drangen die betroffenen Kunden damit nicht durch ([OGer ZH UE140091 E. 6](https://entscheidsuche.ch/docs/ZH_Obergericht/ZH_OG_002_UE140091_2015-02-02.pdf); [OGer BE BK 2021 210 E. 6.3](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)).
 2. **Schriftliche Leistungsaufforderung mit Fristansetzung:** Die Bank schriftlich unter Fristansetzung zur Ausführung des Zahlungsauftrags auffordern und für den Verzugsfall Schadenersatz androhen. Damit wird der gute Glaube der Bank nach Art. 11 GwG für die Zeit nach Fristablauf erschüttert ([BGE 143 III 653 E. 4.3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-653_2017.html)).
 3. **Zivilrechtliche Massnahme beantragen:** Bei fortdauernder Blockade nach Ablauf von fünf Werktagen unverzüglich ein Gesuch um Erlass vorsorglicher Massnahmen (Art. 261 ZPO) auf Freigabe des Guthabens beim Handels- oder Zivilgericht einreichen.
 4. **Strafprozessuale Beschwerde nach Art. 393 StPO:** Sobald eine Beschlagnahmeverfügung der Staatsanwaltschaft eintrifft, innert 10 Tagen Beschwerde an die kantonale Beschwerdekammer erheben ([BGer 1B_195/2018 E. 1.1](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_001_1B-195-2018_2018-06-07.html)). Bei Existenzgefährdung unverzüglich ein Gesuch um Teilfreigabe für Lebenshaltungs- und Steuerkosten stellen ([BStGer BB.2010.17 E. 2](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2010-17_2010-05-18.pdf)).

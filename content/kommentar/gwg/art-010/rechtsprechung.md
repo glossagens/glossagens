@@ -53,17 +53,10 @@ tags: ["Rechtsprechung", "GwG", "Vermögenssperre", "Meldepflicht", "Haftungsaus
 
 ---
 
-### Rechtmässigkeit von AGB-Compliance-Sperren auf Privatkonten bei Verdacht auf Covid-19-Kreditbetrug
-* **Entscheid:** [OGer BE BK 2021 210 vom 12.10.2021 E. 5 f.](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)
-* **Sachverhalt:** Eine Bank kündigte einer GmbH einen Covid-19-Kredit über CHF 200'000 wegen massiver Umsatzdiskrepanzen. Gleichzeitig sperrte sie das Privatkonto des alleinigen Geschäftsführers, auf welches zuvor monatliche Salärzahlungen geflossen waren. Der Geschäftsführer reichte Strafanzeige wegen Nötigung gegen die Compliance-Mitarbeiter ein, da sein Privatkonto suspendiert worden sei, um Druck auf die Einreichung von Firmenunterlagen auszuüben.
-* **Kernaussage:** Das Berner Obergericht schützte die Nichtanhandnahme. Bankguthaben stehen im Eigentum der Bank; der Kunde hat lediglich einen schuldrechtlichen Anspruch. Die Verweigerung der Transaktionsausführung stellt mangels physischen Zwangs oder unerlaubter Drohung keine Nötigung dar. Aufgrund von Art. 14 der Bank-AGB durfte das Institut das Privatkonto sperren, weil deliktische Gelder aus dem Kredit auf das Privatkonto abgeflossen waren und die Bank nach GwG zur lückenlosen Dokumentation verpflichtet ist.
-
----
-
-### Fristenberechnung der Fünftagefrist nach Art. 10 Abs. 2 GwG: Ausschluss von Samstagen, Sonntagen und Feiertagen
-* **Entscheid:** [KG GR SB 2003 63 vom 9.6.2004 E. 3](https://entscheidsuche.ch/docs/GR_Gerichte/GR_KG_004_SB-2003-63_2004-06-09.pdf)
-* **Sachverhalt:** In einem Strafverfahren wegen Geldwäscherei und Verstosses gegen Sorgfaltspflichten war strittig, ob ein Finanzintermediär die Vermögenssperre fristgerecht aufrechterhalten und abgewickelt hatte, nachdem zwischen Meldung und Transaktionen ein Wochenende und kantonale Feiertage lagen.
-* **Kernaussage:** Das Kantonsgericht Graubünden stellte klar, dass sich die fünftägige Frist von Art. 10 Abs. 2 GwG nach «Werktagen» berechnet. Samstage, Sonntage sowie am Ort der Geschäftsstelle staatlich anerkannte Feiertage zählen bei der Fristberechnung nicht mit.
+### Keine Nötigung durch Sperre eines Privatkontos bei Zweifeln an einem Covid-19-Kredit
+* **Entscheid:** [OGer BE BK 2021 210 vom 12.10.2021 E. 6](https://entscheidsuche.ch/docs/BE_ZivilStraf/BE_OG_008_BK-2021-210_2021-10-12.pdf)
+* **Sachverhalt:** Eine Bank zweifelte am Umsatz, der im Antrag einer GmbH für einen Covid-19-Kredit über CHF 200'000 deklariert war, und sperrte die Kreditlimite. Später konnte der Geschäftsführer auch über sein Privatkonto nicht mehr verfügen. Er erstattete Strafanzeige wegen Nötigung; die Staatsanwaltschaft nahm das Verfahren nicht an die Hand.
+* **Kernaussage:** Die Beschwerdekammer wies die Beschwerde ab. Eine Drohung lag nicht vor, weil die Bank die Sperre nicht mit Forderungen verknüpft hatte (E. 6.2). Auch der Abbruch der Geschäftsbeziehung und die verweigerte Auszahlung erfüllen den Tatbestand nicht, da der Kontosaldo nur ein obligatorischer Anspruch ist; ein Kontrahierungszwang wäre auf dem Zivilweg geltend zu machen (E. 6.3).
 
 ---
 

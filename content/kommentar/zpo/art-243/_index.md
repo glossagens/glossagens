@@ -2,10 +2,13 @@
 title: "Art. 243 ZPO — Geltungsbereich"
 weight: 243
 date: 2026-10-27
-lastmod: 2026-10-27
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 243 ZPO: Geltungsbereich des vereinfachten Verfahrens (Streitwertgrenze CHF 30'000.–, sachbezogener Schutz in Miete, Arbeitsrecht, Gleichstellung, Gewaltschutz und DSG sowie Ausschluss vor Handelsgerichten) — mit Prüfschema, Grenzkasuistik und Verfahrensregeln."
 tags: ["ZPO", "vereinfachtes Verfahren", "Geltungsbereich", "Streitwert", "Kündigungsschutz", "Handelsgericht", "soziale Untersuchungsmaxime", "Teilklage", "Widerklage"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Nach einer Stichprobe einzelne falsche oder ungenaue Entscheidreferate an den Volltexten korrigiert oder entfernt. Der übrige Text und die übrigen Belege wurden nicht geprüft."
   - date: 2026-10-27
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -55,7 +58,7 @@ Für die Anwendbarkeit von Art. 243 Abs. 1 ZPO ist der Streitwert massgebend, wi
 > **Leitsatz.** Der für die Verfahrensart nach Art. 243 Abs. 1 ZPO massgebliche Streitwert wird durch das Rechtsbegehren bei Einreichung der Klage fixiert. Zinsen, Betreibungskosten und Parteientschädigungen werden nicht hinzugerechnet.
 
 * **Rechtsfall: Streitwert bei Feststellung der Ungültigkeit einer Entlassung**  
-  Ein Arbeitnehmer verlangte gerichtlich die Feststellung, dass eine durch die Arbeitgeberin ausgesprochene ordentliche Kündigung ungültig sei. Strittig war die Berechnung des Streitwerts: Ist auf den vollen Jahreslohn, den Lohn während der Kündigungsfrist oder einen Pauschalwert abzustellen? Das Bundesgericht entschied, dass sich der Streitwert bei Feststellungsklagen über das Fortbestehen eines Arbeitsverhältnisses nach dem Lohnanspruch für die Dauer der ordentlichen Kündigungsfrist bzw. bis zum nächstmöglichen Beendigungszeitpunkt bemisst. Beträgt dieser Anspruch mehr als CHF 30'000.–, ist zwingend das ordentliche Verfahren anwendbar ([BGE 141 III 137 E. 2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-137_2015.html#consideration_2.4)).
+  Ein Arbeitnehmer verlangte die Feststellung, dass die ordentliche Kündigung nichtig sei, weil sie gegen Art. 336c OR verstosse. Daneben klagte er ausstehenden Lohn von CHF 8'443.70 ein. Strittig war der Streitwert. Eine Pauschalierung, die von den Umständen absieht, lehnte das Bundesgericht ab (E. 2.4.3). Ob die Rechtsprechung zu den mietrechtlichen Sperrfristen analog gilt, liess es offen (E. 2.4.4). Die Vorinstanz durfte den Streitwert auf über CHF 30'000.– ansetzen, weil das Arbeitsverhältnis mangels gültiger Kündigung noch eine gewisse Zeit weitergedauert hätte: Bei Klageeinreichung waren seit dem Kündigungstermin mehr als sieben Monate verstrichen, in denen ein Anspruch auf 80 % des Lohnes (Monatslohn CHF 5'830.–) bestand ([BGE 141 III 137 E. 2.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-137_2015.html#consideration_2.4)).
 
 #### 3. Grenzkasuistik: Vermögensrechtlicher Schwellenwert (Angewandt vs. Verworfen)
 
