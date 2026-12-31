@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 119 ZPO"
 weight: 99
 date: 2026-07-18
-lastmod: 2026-08-29
+lastmod: 2026-12-31
 description: "Übersicht der Rechtsprechung zu Art. 119 ZPO — Gesuch um unentgeltliche Rechtspflege, Kostenlosigkeit, Mitwirkungsobliegenheit, Gegenparteistellung und Notbedarf."
 tags: ["Rechtsprechung", "ZPO", "Unentgeltliche Rechtspflege", "Verfahren", "Kostenlosigkeit", "Kasuistik"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "BGE 140 III 12 als durch Art. 118 Abs. 2 Satz 2 ZPO (in Kraft seit 1. Januar 2025) überholt gekennzeichnet; Datum berichtigt (16. Januar 2014); übrige Einträge nicht erneut geprüft."
   - date: 2026-08-29
     by: "Antigravity Agent"
     model: "gemini-3.7-flash"
@@ -54,9 +58,10 @@ Systematische Übersicht der bundesgerichtlichen Leitentscheide sowie der kanton
 
 ---
 
-### [BGE 140 III 12](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html) (10. Dezember 2013)
-- **Thema**: Ausschluss der unentgeltlichen Rechtspflege bei vorsorglicher Beweisführung
-- **Kernaussage**: In einem Verfahren der vorsorglichen Beweisführung (Art. 158 ZPO), das einzig der Abklärung künftiger Prozessaussichten dient, besteht kein Anspruch auf unentgeltliche Rechtspflege nach Art. 119 ZPO.
+### [BGE 140 III 12](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html) (16. Januar 2014)
+- **Überholt seit 1. Januar 2025**: Nach Art. 118 Abs. 2 Satz 2 ZPO kann die unentgeltliche Rechtspflege auch für die vorsorgliche Beweisführung gewährt werden (→ [Art. 118 ZPO](/kommentar/zpo/art-118/)).
+- **Thema**: Unentgeltliche Rechtspflege bei vorsorglicher Beweisführung (altes Recht)
+- **Kernaussage (altes Recht)**: In einem Verfahren der vorsorglichen Beweisführung zwecks Abklärung der Prozessaussichten (Art. 158 Abs. 1 lit. b ZPO) besteht kein Anspruch auf unentgeltliche Rechtspflege.
 - **Konkreter Sachverhalt**: Gesuch um unentgeltliche Rechtspflege für ein vorsorgliches Gutachten vor Klageerhebung.
 - **Einschlägig für**: Art. 119 ZPO i.V.m. Art. 158 ZPO
 

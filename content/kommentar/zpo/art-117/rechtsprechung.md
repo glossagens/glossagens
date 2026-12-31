@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 117 ZPO"
 weight: 99
 date: 2026-08-28
-lastmod: 2026-12-02
+lastmod: 2026-12-31
 description: "Übersicht der Entscheide zu Art. 117 ZPO — Mittellosigkeit, Nichtaussichtslosigkeit, Notgroschen, Mitwirkungsobliegenheit, Subsidiarität gegenüber dem Prozesskostenvorschuss."
 tags: ["Rechtsprechung", "ZPO", "Unentgeltliche Rechtspflege", "Mittellosigkeit", "Aussichtslosigkeit"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "BGE 140 III 12 als durch Art. 118 Abs. 2 Satz 2 ZPO (in Kraft seit 1. Januar 2025) überholt gekennzeichnet; übrige Einträge nicht erneut geprüft."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -132,9 +136,11 @@ Die Vorinstanz hatte argumentiert, es sei nicht Sache des Staates, die Kosten de
 
 #### [BGE 140 III 12](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html) (16.1.2014) — Regeste
 
-**Kernaussage**: In einem Verfahren der vorsorglichen Beweisführung zwecks Abklärung der Prozessaussichten besteht kein Anspruch auf unentgeltliche Rechtspflege (E. 3.3 und 3.4).
+**Überholt seit 1. Januar 2025**: Nach Art. 118 Abs. 2 Satz 2 ZPO kann die unentgeltliche Rechtspflege auch für die vorsorgliche Beweisführung gewährt werden (→ [Art. 118 ZPO](/kommentar/zpo/art-118/)).
 
-In [E. 3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.4) begründet das Bundesgericht dies systematisch: Art. 119 ZPO regelt Gesuch und Verfahren nur für Verfahren, mit denen Klageansprüche rechtshängig gemacht werden. Für gesonderte Beweiserhebungen ohne Gefahr des Rechtsverlusts nach Art. 158 Abs. 1 lit. b ZPO ist die Gewährung ausgeschlossen; der gegenteiligen Lehre (BRÖNNIMANN, FELLMANN) folgt das Gericht ausdrücklich nicht. Dieselbe Erwägung enthält die Anforderung, dem entscheidenden Gericht das tatsächliche und rechtliche Fundament der Klage vollständig darzulegen, soweit dies nach dem Stand des Verfahrens möglich und zumutbar ist.
+**Kernaussage (altes Recht)**: In einem Verfahren der vorsorglichen Beweisführung zwecks Abklärung der Prozessaussichten besteht kein Anspruch auf unentgeltliche Rechtspflege (E. 3.3 und 3.4).
+
+In [E. 3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.4) verweist das Bundesgericht dafür auch auf die Systematik: Art. 119 ZPO regle Gesuch und Verfahren nur für Verfahren, mit denen Klageansprüche rechtshängig gemacht werden. Für gesonderte Beweiserhebungen ohne Gefahr des Rechtsverlusts nach Art. 158 Abs. 1 lit. b ZPO war die Gewährung nach altem Recht ausgeschlossen; der gegenteiligen Lehre (BRÖNNIMANN, FELLMANN) folgt das Gericht ausdrücklich nicht. Dieselbe Erwägung enthält die Anforderung, dem entscheidenden Gericht das tatsächliche und rechtliche Fundament der Klage vollständig darzulegen, soweit dies nach dem Stand des Verfahrens möglich und zumutbar ist.
 
 #### [BGE 142 III 131](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-131_2016.html) (9.2.2016) — Regeste
 

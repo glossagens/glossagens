@@ -2,10 +2,14 @@
 title: "Art. 117 ZPO — Anspruch (unentgeltliche Rechtspflege)"
 weight: 117
 date: 2026-08-28
-lastmod: 2026-12-02
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 117 ZPO: Anspruch auf unentgeltliche Rechtspflege — Mittellosigkeit, Nichtaussichtslosigkeit, Notgroschen, Mitwirkungsobliegenheit, Subsidiarität gegenüber dem Prozesskostenvorschuss."
 tags: ["ZPO", "Unentgeltliche Rechtspflege", "Mittellosigkeit", "Aussichtslosigkeit", "Zugang zum Gericht", "Allgemeine Bestimmungen"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "N 29 an die seit 1. Januar 2025 geltende Fassung von Art. 118 Abs. 2 Satz 2 ZPO angepasst: BGE 140 III 12 als überholte Rechtslage gekennzeichnet, Verweis auf Art. 118 ZPO. Wortlaut von Art. 118 über Fedlex, BGE 140 III 12 im Volltext geprüft; übrige Randnoten nicht erneut geprüft."
   - date: 2026-12-02
     by: "Antigravity"
     model: "Antigravity"
@@ -140,7 +144,7 @@ revisions:
 
 **28** **Subsidiarität gegenüber dem Prozesskostenvorschuss** Der Anspruch auf unentgeltliche Rechtspflege ist gegenüber dem materiell-rechtlichen Anspruch auf Bevorschussung der Prozesskosten subsidiär ([BGE 143 III 617, E. 7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-617_2017.html#consideration_7.); [BGE 142 III 36, E. 2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-36_2016.html#consideration_2.3)). Wer nicht darlegt, dass ein Gesuch um Prozesskostenvorschuss beim vorschusspflichtigen Ehegatten erfolglos geblieben wäre, dringt mit dem Armenrechtsgesuch nicht durch ([BGE 143 III 617, E. 7](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-617_2017.html#consideration_7.)). Der Bevorschussungsanspruch ist im materiellen Zivilrecht begründet und vor dem zuständigen Sachgericht im kantonalen Verfahren geltend zu machen; im bundesgerichtlichen Verfahren ist ein entsprechendes Gesuch unzulässig (a.a.O.).
 
-**29** **Vorsorgliche Beweisführung** In einem Verfahren der vorsorglichen Beweisführung zwecks Abklärung der Prozessaussichten besteht kein Anspruch auf unentgeltliche Rechtspflege ([BGE 140 III 12](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html), Regeste). Für gesonderte Beweiserhebungen ohne Gefahr des Rechtsverlusts, wie sie Art. 158 Abs. 1 lit. b ZPO zur Verfügung stellt, ist die Gewährung ausgeschlossen; das Bundesgericht ist der gegenteiligen Lehre (BRÖNNIMANN; FELLMANN) ausdrücklich nicht gefolgt ([E. 3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.4)). Der Grund liegt in der Systematik: Art. 119 ZPO regelt Gesuch und Verfahren nur für Verfahren, mit denen Klageansprüche rechtshängig gemacht werden (a.a.O.).
+**29** **Vorsorgliche Beweisführung** Seit dem 1. Januar 2025 kann die unentgeltliche Rechtspflege «auch für die vorsorgliche Beweisführung gewährt werden» (Art. 118 Abs. 2 Satz 2 ZPO; → [Art. 118 ZPO](/kommentar/zpo/art-118/)). Nach Art. 407f ZPO gilt dies auch für Verfahren, die damals bereits rechtshängig waren. Überholt ist damit die frühere Rechtsprechung, wonach in einem Verfahren der vorsorglichen Beweisführung zwecks Abklärung der Prozessaussichten kein Anspruch bestand ([BGE 140 III 12](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html), Regeste). Für gesonderte Beweiserhebungen ohne Gefahr des Rechtsverlusts, wie sie Art. 158 Abs. 1 lit. b ZPO zur Verfügung stellt, war die Gewährung nach altem Recht ausgeschlossen; das Bundesgericht war der gegenteiligen Lehre (BRÖNNIMANN; FELLMANN) ausdrücklich nicht gefolgt ([E. 3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.4)). Es verwies dafür auch auf die Systematik: Art. 119 ZPO regle Gesuch und Verfahren nur für Verfahren, mit denen Klageansprüche rechtshängig gemacht werden (a.a.O.).
 
 **30** **Auflagen: Abtretungserklärung** Es ist zulässig, die Gewährung der unentgeltlichen Rechtspflege von der Abtretung eines allfälligen Prozessgewinns bis zur Höhe der auf den Gesuchsteller entfallenden Gerichtskosten und der Kosten der anwaltlichen Vertretung abhängig zu machen ([BGE 142 III 131](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-142-III-131_2016.html), Regeste).
 

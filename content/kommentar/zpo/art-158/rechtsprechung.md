@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 158 ZPO"
 weight: 99
 date: "2026-06-28"
-lastmod: "2026-10-14"
+lastmod: 2026-12-31
 description: "Übersicht der Rechtsprechung zu Art. 158 ZPO – Vorsorgliche Beweisführung: Leitentscheide des Bundesgerichts und kantonale Judikatur"
 tags: ["Rechtsprechung", "ZPO", "vorsorgliche Beweisführung", "Beweissicherung", "Prozessaussichten", "Kasuistik"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "BGE 140 III 12 und BGE 141 I 241 als durch Art. 118 Abs. 2 Satz 2 ZPO (in Kraft seit 1. Januar 2025) überholt gekennzeichnet; Datum von BGE 140 III 12 berichtigt (16. Januar 2014); übrige Einträge nicht erneut geprüft."
   - date: 2026-10-14
     by: "Antigravity Agent"
     model: "gemini-3.8-flash"
@@ -68,10 +72,12 @@ Die folgende Übersicht dokumentiert die massgebenden Leitentscheide des Bundesg
 *Sachverhalt:* Die Gesuchsgegnerin widersetzte sich einem Gesuch um vorsorgliche Begutachtung fundamental und beantragte die vollumfängliche Abweisung. Das Gericht hiess das Beweisgesuch gut.  
 *Kernaussage:* Beantragt die Gesuchsgegnerin die Abweisung des Gesuchs um vorsorgliche Beweisführung und unterliegt sie mit diesem prozessualen Antrag, liegt ein echtes Unterliegen vor: Die Gesuchsgegnerin hat die Gerichts- und Parteikosten zu tragen, die auf den Streit über die Zulässigkeit der Beweisführung entfallen.
 
-### Ausschluss der unentgeltlichen Rechtspflege zur Abklärung der Prozesschancen
-**[BGE 140 III 12 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.3)** (14.11.2013) & **[BGE 141 I 241 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_3)** (22.09.2015)  
-*Sachverhalt:* Eine bedürftige Partei beantragte für das Verfahren der vorsorglichen Beweisführung zur Klärung der Prozessaussichten die unentgeltliche Rechtspflege und Verbeiständung.  
-*Kernaussage:* Im Verfahren der vorsorglichen Beweisführung zwecks Abklärung der Prozessaussichten (Art. 158 Abs. 1 lit. b Alt. 2 ZPO) besteht kein Anspruch auf unentgeltliche Rechtspflege. Art. 29 Abs. 3 BV und Art. 117 ZPO dienen der gerichtlichen Durchsetzung materieller Rechte, nicht der kostenlosen Risikoabklärung im Vorfeld. Dies verletzt weder Art. 6 Ziff. 1 EMRK noch die Rechtsweggarantie von Art. 29a BV.
+### Unentgeltliche Rechtspflege zur Abklärung der Prozesschancen (altes Recht)
+**Überholt seit 1. Januar 2025:** Nach Art. 118 Abs. 2 Satz 2 ZPO kann die unentgeltliche Rechtspflege auch für die vorsorgliche Beweisführung gewährt werden (→ [Art. 118 ZPO](/kommentar/zpo/art-118/)).
+
+**[BGE 140 III 12 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.3)** (16.01.2014) & **[BGE 141 I 241 E. 3 und 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_3)** (22.09.2015)  
+*Sachverhalt:* In BGE 140 III 12 ersuchte eine Partei für die vorsorgliche Beweisführung um unentgeltliche Rechtspflege; in BGE 141 I 241 wurde die bereits bewilligte unentgeltliche Rechtspflege für die Zukunft entzogen.  
+*Kernaussage (altes Recht):* Im Verfahren der vorsorglichen Beweisführung zwecks Abklärung der Prozessaussichten (Art. 158 Abs. 1 lit. b Alt. 2 ZPO) besteht kein Anspruch auf unentgeltliche Rechtspflege. Weil nicht über materielle Rechte oder Pflichten entschieden wird, droht kein Rechtsverlust. Weder aus Art. 6 Ziff. 1 EMRK noch aus Art. 29a BV lässt sich ein kostenloser Zugang zu diesem Verfahren ableiten.
 
 ---
 

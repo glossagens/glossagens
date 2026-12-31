@@ -2,10 +2,14 @@
 title: "Art. 158 ZPO — Vorsorgliche Beweisführung"
 weight: 158
 date: "2026-06-28"
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 158 ZPO – Vorsorgliche Beweisführung: Beweissicherung, Abklärung der Prozessaussichten, Abgrenzung zur unzulässigen Ausforschung und zu materiellen Auskunftsrechten, Kasuistik und kantonale Praxis."
 tags: ["ZPO", "Beweisrecht", "vorsorgliche Beweisführung", "Beweissicherung", "Prozessaussichten", "Kasuistik"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    model: "claude-opus-5-6"
+    note: "Unentgeltliche Rechtspflege (Abschnitt G.3, Leitsatz, Praxishinweis 4) an Art. 118 Abs. 2 Satz 2 ZPO angepasst, in Kraft seit 1. Januar 2025: BGE 140 III 12 und BGE 141 I 241 als überholte Rechtslage gekennzeichnet; Aussage zum Entzug nach Art. 120 ZPO berichtigt. Normtexte über Fedlex, beide Entscheide im Volltext geprüft; übriger Text nicht erneut geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -204,7 +208,7 @@ Der Gesuchsgegner ist zwingend anzuhören (Art. 158 Abs. 2 i.V.m. Art. 253 ZPO; 
 
 ---
 
-### G. Kostenverteilung und Ausschluss der unentgeltlichen Rechtspflege
+### G. Kostenverteilung und unentgeltliche Rechtspflege
 
 #### 1. Grundsatz der Vorleistung im eigenständigen Verfahren
 In einem eigenständigen vorprozessualen Beweisverfahren gilt das herkömmliche Prinzip des Obsiegens und Unterliegens (Art. 106 ZPO) nicht in direkter Weise: Ein Gesuchsteller, dessen Gesuch um vorsorgliche Begutachtung gutgeheissen wird, «obsiegt» nicht im materiellen Sinn; er erlangt lediglich eine Beweiserhebung zu seinen Gunsten.
@@ -218,13 +222,15 @@ Eine grundlegende Ausnahme statuiert **BGE 140 III 30**:
 Verhält sich der Gesuchsgegner nicht bloss passiv oder stellt sachdienliche Ergänzungsfragen, sondern beantragt er die **vollständige Abweisung des Gesuchs** und dringt damit nicht durch, liegt hinsichtlich dieses prozessualen Antrags ein echtes Unterliegen vor.  
 Der Gesuchsgegner hat in diesem Fall die Gerichtskosten, die auf den Streit über die Zulässigkeit der Beweisführung entfallen, zu tragen und der gesuchstellenden Partei für den entsprechenden Mehraufwand eine Parteientschädigung zu entrichten ([BGE 140 III 30 E. 3.2, E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-30_2014.html#consideration_3)).
 
-#### 3. Ausschluss der unentgeltlichen Rechtspflege (Art. 117 ZPO)
-Das Bundesgericht hat in zwei Grundsatzentscheiden entschieden, dass in einem Verfahren um vorsorgliche Beweisführung **zwecks Abklärung der Prozessaussichten (Art. 158 Abs. 1 lit. b Alt. 2 ZPO) kein Anspruch auf unentgeltliche Rechtspflege besteht** ([BGE 140 III 12 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.3); [BGE 141 I 241 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_3)):
-- **Dogmatische Begründung**: Art. 29 Abs. 3 BV und Art. 117 ZPO bezwecken, mittellosen Personen die gerichtliche Durchsetzung materieller Rechte zu ermöglichen. Im Verfahren nach Art. 158 Abs. 1 lit. b Alt. 2 ZPO steht jedoch kein materielles Recht zur Beurteilung, sondern ein blosser Erkenntnisgewinn zur Vermeidung von Prozessrisiken. Der Staat ist verfassungsrechtlich nicht verpflichtet, mittellosen Klägern ein behördliches Risikomanagement kostenlos zur Verfügung zu stellen.
-- **Konventionskonformität**: Dieser Ausschluss verletzt weder Art. 6 Ziff. 1 EMRK noch die Rechtsweggarantie von Art. 29a BV ([BGE 141 I 241 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_4)). Mittellosen Parteien bleibt es unbenommen, direkt die Hauptklage (unter Einholung des Gutachtens im ordentlichen Prozess) mit unentgeltlicher Rechtspflege einzureichen.
-- **Entzug nach Art. 120 ZPO**: Wurde die unentgeltliche Rechtspflege in Unkenntnis dieser Praxis erstinstanzlich bewilligt, ist sie für das Gutachtenverfahren von Amtes wegen zu widerrufen ([BGE 141 I 241 E. 3.4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_3)).
+#### 3. Unentgeltliche Rechtspflege (Art. 118 Abs. 2 ZPO)
+Seit dem 1. Januar 2025 kann die unentgeltliche Rechtspflege auch für die vorsorgliche Beweisführung gewährt werden (Art. 118 Abs. 2 Satz 2 ZPO; → [Art. 118 ZPO](/kommentar/zpo/art-118/)). Das gilt nach Art. 407f ZPO auch für Verfahren, die damals bereits rechtshängig waren. Die Voraussetzungen richten sich nach [Art. 117 ZPO](/kommentar/zpo/art-117/).
 
-> **Leitsatz.** Im eigenständigen Verfahren um vorsorgliche Beweisführung trägt der Gesuchsteller die Kosten nach Art. 107 Abs. 1 lit. f ZPO vorab; beantragt die Gegenpartei jedoch grundlos die Abweisung des Gesuchs, wird sie für diesen Mehraufwand kosten- und entschädigungspflichtig. Für vorsorgliche Beweisführungen zwecks Prozesschancenabklärung ist die unentgeltliche Rechtspflege ausgeschlossen.
+Überholt ist damit die frühere Rechtsprechung. Danach bestand in einem Verfahren um vorsorgliche Beweisführung zwecks Abklärung der Prozessaussichten (Art. 158 Abs. 1 lit. b Alt. 2 ZPO) kein Anspruch auf unentgeltliche Rechtspflege ([BGE 140 III 12 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.3); [BGE 141 I 241 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_3)). Für das alte Recht galt:
+- **Begründung**: Die unentgeltliche Rechtspflege soll verhindern, dass eine mittellose Person eines Rechts verlustig geht. Im Verfahren nach Art. 158 Abs. 1 lit. b Alt. 2 ZPO wird aber nicht über materielle Rechte oder Pflichten entschieden, weshalb kein Rechtsverlust drohe.
+- **Verfassung und EMRK**: Weder aus Art. 6 Ziff. 1 EMRK noch aus Art. 29a und Art. 8 Abs. 2 BV liess sich ein kostenloser Zugang zu diesem Verfahren ableiten ([BGE 141 I 241 E. 4](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_4)).
+- **Entzug nach Art. 120 ZPO**: Eine dennoch bewilligte unentgeltliche Rechtspflege konnte für die Zukunft entzogen werden ([BGE 141 I 241 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_3)).
+
+> **Leitsatz.** Im eigenständigen Verfahren um vorsorgliche Beweisführung trägt der Gesuchsteller die Kosten nach Art. 107 Abs. 1 lit. f ZPO vorab; beantragt die Gegenpartei jedoch grundlos die Abweisung des Gesuchs, wird sie für diesen Mehraufwand kosten- und entschädigungspflichtig. Seit dem 1. Januar 2025 kann die unentgeltliche Rechtspflege auch für die vorsorgliche Beweisführung gewährt werden (Art. 118 Abs. 2 Satz 2 ZPO).
 
 ---
 
@@ -252,7 +258,7 @@ Wird ein Gesuch um vorsorgliche Beweisführung erstinstanzlich abgewiesen, liegt
 1. Den materiellrechtlichen Hauptanspruch im Gesuch klar benennen und die anspruchsbegründenden Tatsachen schlüssig substanziieren. Eine pauschale Behauptung von Beweisbedürfnissen ohne konkreten Anspruchsbezug führt zur Abweisung ([BGE 140 III 16 E. 2.2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-16_2014.html#consideration_2.2.2)).
 2. Vor Einreichung des Gesuchs aktenmässig prüfen, ob bereits beweistaugliche Gutachten aus anderen Verfahren (z.B. IV-Stelle, SUVA, Strafuntersuchung) vorliegen. Liegt ein solches Behördengutachten vor, ist die vorsorgliche Begutachtung zur Vermeidung von Zweitgutachten ausgeschlossen ([BGE 140 III 24 E. 3.3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-24_2014.html#consideration_3.3.1)).
 3. Keine Urkundeneditionen zur Ausforschung verlangen. Wer Rechnungslegung oder Informationserteilung anstrebt, muss die Stufenklage (Art. 85 ZPO) im ordentlichen Prozess erheben; Art. 158 ZPO darf nicht für materielle Informationsansprüche zweckentfremdet werden ([BGE 141 III 564 E. 4.2.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-141-III-564_2015.html#consideration_4.2.2); [BGE 143 III 113 E. 4.4.2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-113_2017.html#consideration_4.4.2)).
-4. Liquidität für den Kostenvorschuss sicherstellen: Für die vorsorgliche Beweisführung zur Klärung von Prozesschancen gibt es keine unentgeltliche Rechtspflege ([BGE 140 III 12 E. 3.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-12_2014.html#consideration_3.3); [BGE 141 I 241 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-141-I-241_2015.html#consideration_3)).
+4. Kosten und unentgeltliche Rechtspflege klären: Der Kostenvorschuss ist einzuplanen. Bei Mittellosigkeit ist ein Gesuch um unentgeltliche Rechtspflege zu prüfen; seit dem 1. Januar 2025 kann sie auch für die vorsorgliche Beweisführung gewährt werden (Art. 118 Abs. 2 Satz 2 ZPO). Ältere Entscheide, die dies ausschliessen, sind überholt.
 5. Dem Gericht im Gesuch bereits einen präzise formulierten, auf reine Tatsachenfragen beschränkten Fragenkatalog für den Sachverständigen unterbreiten ([BGE 140 III 16 E. 2.2.3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-140-III-16_2014.html#consideration_2.2.3)).
 
 **Für die Gegenpartei:**
@@ -276,7 +282,8 @@ Wird ein Gesuch um vorsorgliche Beweisführung erstinstanzlich abgewiesen, liegt
 - [Art. 85 ZPO](../art-085/) — Unbezifferte Forderungsklage und Stufenklage (Verhältnis zum Auskunftsverbot)
 - [Art. 106 ZPO](../art-106/) — Grundsatz der Kostenverteilung nach Ausgang des Verfahrens
 - [Art. 107 ZPO](../art-107/) — Ermessensweise Kostenverteilung (lit. f: eigenständige Beweisabnahme; lit. c: Familienrecht)
-- [Art. 117 ZPO](../art-117/) — Unentgeltliche Rechtspflege (Ausschluss bei Prozessaussichten-Klärung)
+- [Art. 117 ZPO](../art-117/) — Voraussetzungen der unentgeltlichen Rechtspflege
+- [Art. 118 ZPO](../art-118/) — Umfang der unentgeltlichen Rechtspflege, auch für die vorsorgliche Beweisführung (Abs. 2 Satz 2)
 - [Art. 150 ZPO](../art-150/) — Gegenstand des Beweises (Tatsachen statt Rechtsfragen)
 - [Art. 156 ZPO](../art-156/) — Wahrung schutzwürdiger Interessen und Fabrikationsgeheimnisse
 - [Art. 160 ZPO](../art-160/) — Mitwirkungspflicht Dritter und Edition von Urkunden
