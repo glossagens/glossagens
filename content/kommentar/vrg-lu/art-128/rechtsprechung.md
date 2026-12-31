@@ -2,9 +2,13 @@
 title: "Rechtsprechung zu § 128 VRG LU"
 weight: 99
 date: 2026-05-31
-lastmod: 2026-05-31
+lastmod: 2026-12-31
 description: "Leitentscheide zu § 128 des Gesetzes über die Verwaltungsrechtspflege des Kantons Luzern"
 tags: ["Rechtsprechung", "VRG LU", "Zwischenentscheid", "Luzern"]
+revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
 ---
 
 ## Übersicht
@@ -83,7 +87,7 @@ Die folgende Übersicht stellt die zentrale Rechtsprechung des Verwaltungsgerich
 **Instanz:** Verwaltungsgericht des Kantons Luzern
 **Kurzregeste:** Eine Baueinstellung ist eine vorsorgliche Massnahme im Sinne von § 45 VRG und damit ein selbständig anfechtbarer Zwischenentscheid nach § 128 Abs. 3 lit. e VRG.
 
-**Leitsatz und Bedeutung:** Die Baueinstellung greift unmittelbar in die Verfügungsbefugnis des Grundeigentümers ein und ist von erheblicher praktischer Bedeutung im Baurecht. Das Verwaltungsgericht квалиfiziert sie als vorsorgliche Verfügung nach § 45 VRG, die gemäss § 128 Abs. 3 lit. e stets selbständig anfechtbar ist. Damit wird sichergestellt, dass baurechtliche Vorsorgemassnahmen ohne Verzögerung gerichtlich überprüft werden können.
+**Leitsatz und Bedeutung:** Die Baueinstellung greift unmittelbar in die Verfügungsbefugnis des Grundeigentümers ein und ist von erheblicher praktischer Bedeutung im Baurecht. Das Verwaltungsgericht qualifiziert sie als vorsorgliche Verfügung nach § 45 VRG, die gemäss § 128 Abs. 3 lit. e stets selbständig anfechtbar ist. Damit wird sichergestellt, dass baurechtliche Vorsorgemassnahmen ohne Verzögerung gerichtlich überprüft werden können.
 
 ---
 

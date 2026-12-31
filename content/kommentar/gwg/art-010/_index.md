@@ -8,6 +8,9 @@ tags: ["GwG", "Vermögenssperre", "Meldepflicht", "MROS", "Kontosperre", "Strafp
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
+  - date: 2026-12-31
+    by: "Claude Code"
     note: "Nach einer Stichprobe einzelne falsche oder ungenaue Entscheidreferate an den Volltexten korrigiert oder entfernt. Der übrige Text und die übrigen Belege wurden nicht geprüft."
   - date: 2026-10-16
     by: "Glossagens Agent"
@@ -104,7 +107,7 @@ Auslöser ist vielmehr der formelle Zugang der Mitteilung der MROS gemäss Art. 
 In [BGE 143 III 653](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-143-III-653_2017.html) rügte der Kunde, die Bank habe seinen Transferauftrag über EUR 3 Mio. bereits während der internen Abklärungen vor der Meldung und vor der MROS-Übermittlung verzögert und dadurch eine Konventionalstrafe von EUR 250'000 verursacht.
 
 > **Wörtliche Erwägung aus BGE 143 III 653 E. 4.5.2:**  
-> «Lorsqu'il fait valoir que l'inexécution immédiate de son ordre et le blocage préventif de ses avoirs durant un mois ne reposent sur aucune base légale, dès lors qu'un blocage ne peut intervenir qu'après une communication au MROS, il se méprend sur le sens des art. 9 et 10 LBA-2010 en lien avec la clarification que l'art. 6 al. 2 let. a LBA-2010 impose à la banque et le nécessaire sursis à l'exécution de l'ordre de transfert qui en résulte. Or, il n'a ni质疑 ni prouvé la mauvaise foi de la banque, que ce soit au moment d'effectuer la dénonciation au MROS [...] ou lors de la procédure de clarification préalable.»
+> «Lorsqu'il fait valoir que l'inexécution immédiate de son ordre et le blocage préventif de ses avoirs durant un mois ne reposent sur aucune base légale, dès lors qu'un blocage ne peut intervenir qu'après une communication au MROS, il se méprend sur le sens des art. 9 et 10 LBA-2010 en lien avec la clarification que l'art. 6 al. 2 let. a LBA-2010 impose à la banque et le nécessaire sursis à l'exécution de l'ordre de transfert qui en résulte. Or, il n'a ni allégué ni prouvé la mauvaise foi de la banque, que ce soit au moment d'effectuer la dénonciation au MROS [...] ou lors de la procédure de clarification préalable.»
 
 Das Bundesgericht stellte klar: Zwar greift Art. 10 Abs. 1 GwG erst mit der MROS-Mitteilung, doch verlangt die vorgängige Abklärungspflicht nach Art. 6 GwG notwendigerweise einen faktischen Aufschub der Transaktionsausführung (*sursis à l'exécution*), der die Bank nicht haftbar macht, solange sie in gutem Glauben handelt.
 

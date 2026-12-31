@@ -8,6 +8,9 @@ tags: ["OR", "GmbH-Recht", "Gesellschaftsrecht", "Kapitalgesellschaft", "Trennun
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
+  - date: 2026-12-31
+    by: "Claude Code"
     note: "Nach einer Stichprobe einzelne falsche oder ungenaue Entscheidreferate an den Volltexten korrigiert oder entfernt. Der übrige Text und die übrigen Belege wurden nicht geprüft."
   - date: 2026-11-04
     by: "Antigravity Agent"
@@ -188,7 +191,7 @@ Der Haftungsausschluss schützt den Gesellschafter nur vor der automatischen Zur
 > Nach dem Konkurs einer GmbH forderte die Ausgleichskasse vom geschäftsführenden Gesellschafter Schadenersatz für unbezahlt gebliebene Arbeitnehmer- und Arbeitgeberbeiträge zur AHV/IV/EO. Der Gesellschafter berief sich auf Art. 772 Abs. 1 Satz 3 OR und machte geltend, für Verbindlichkeiten der GmbH hafte ausschliesslich das Gesellschaftsvermögen.  
 > Das Versicherungsgericht wies den Einwand ab: Die subsidiäre Organhaftung nach Art. 52 AHVG stellt eine spezialgesetzliche Kausalhaftung des öffentlichen Rechts dar ([BGE 129 V 11 E. 3.1](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_007_BGE-129-V-11_2003.html#consideration_3.1)), die der gesellschaftsrechtlichen Haftungsbeschränkung von Art. 772 Abs. 1 Satz 3 OR uneingeschränkt vorgeht.
 
-> **Leitsatz.** Das Trennungsprin図 von Art. 772 Abs. 1 Satz 3 OR schützt Gesellschafter strikt vor Gesellschaftsverbindlichkeiten, verwehrt ihnen aber spiegelbildlich, Gesellschaftsschäden als eigene Reflexschäden einzuklagen oder über Gesellschaftsaktiven privat zu verfügen. Es weicht allein vor spezialgesetzlichen Organhaftungsansprüchen wie Art. 52 AHVG.
+> **Leitsatz.** Das Trennungsprinzip von Art. 772 Abs. 1 Satz 3 OR schützt Gesellschafter strikt vor Gesellschaftsverbindlichkeiten, verwehrt ihnen aber spiegelbildlich, Gesellschaftsschäden als eigene Reflexschäden einzuklagen oder über Gesellschaftsaktiven privat zu verfügen. Es weicht allein vor spezialgesetzlichen Organhaftungsansprüchen wie Art. 52 AHVG.
 
 ---
 

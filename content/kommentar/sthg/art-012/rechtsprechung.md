@@ -2,10 +2,13 @@
 title: "Rechtsprechung zu Art. 12 StHG"
 weight: 99
 date: 2026-10-23
-lastmod: 2026-12-21
+lastmod: 2026-12-31
 description: "Rechtsprechungsübersicht zu Art. 12 StHG (SR 642.14) — Grundstückgewinnsteuer, Ersatzbeschaffung von selbstgenutztem Wohneigentum, absolute Methode, Begriff der dauernden Selbstnutzung, wirtschaftliche Handänderung, monistisches vs. dualistisches System."
 tags: ["Rechtsprechung", "StHG", "Grundstückgewinnsteuer", "Ersatzbeschaffung", "absolute Methode", "wirtschaftliche Handänderung", "Monismus", "Dualismus", "Anlagekosten"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-12-21
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -82,7 +85,7 @@ revisions:
 
 - **Entscheid**: [ZH SRK GR.2015.20](https://entscheidsuche.ch/docs/ZH_Steuerrekurs/ZH_SRK_001_GR-2015-20_2015-10-28.pdf) vom 28. Oktober 2015
 - **Thema**: Nachträgliches Dahinfallen des Steueraufschubs bei Nutzungsänderung des Ersatzobjekts
-- **Abstract**: Ein Steuerpflichtiger erwarb eine Ersatzliegenschaft und beanspruchte den Steueraufschub nach Art. 12 Abs. 3 lit. e StHG. Nach kurzer Zeit verlegte er seinen Wohnsitz und nutzte die Ersatzliegenschaft fortan als Ferienhaus bzw. Zweitwohnsitz. Das Zürcher Steuerrekursgericht entschied, dass der Steueraufschub rückwirkend entfällt, wenn die Ersatzliegenschaft innerhalb der пятиjährigen Frist ihrem Zweck als dauernd selbstgenutzter Hauptwohnsitz entfremdet wird.
+- **Abstract**: Ein Steuerpflichtiger erwarb eine Ersatzliegenschaft und beanspruchte den Steueraufschub nach Art. 12 Abs. 3 lit. e StHG. Nach kurzer Zeit verlegte er seinen Wohnsitz und nutzte die Ersatzliegenschaft fortan als Ferienhaus bzw. Zweitwohnsitz. Das Zürcher Steuerrekursgericht entschied, dass der Steueraufschub rückwirkend entfällt, wenn die Ersatzliegenschaft innerhalb der fünfjährigen Frist ihrem Zweck als dauernd selbstgenutzter Hauptwohnsitz entfremdet wird.
 - **Einschlägig für**: Art. 12 Abs. 3 lit. e StHG — Verwirkung des Aufschubs bei Nutzungsänderung
 
 ### SG VWEK I/1-2015/118 vom 20. Oktober 2015 — Häusliches Arbeitszimmer schadet der Selbstnutzung nicht

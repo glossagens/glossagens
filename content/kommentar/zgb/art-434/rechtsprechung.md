@@ -2,10 +2,13 @@
 title: "Rechtsprechung zu Art. 434 ZGB"
 weight: 99
 date: 2026-10-25
-lastmod: 2026-10-25
+lastmod: 2026-12-31
 description: "Rechtsprechungsübersicht zu Art. 434 ZGB: medizinische Massnahmen bei psychischer Störung ohne Zustimmung. BGer-Leitentscheide zum Begriff der Anordnung, zur Formvorschrift, zu den drei Tatbestandsmerkmalen und zur Verhältnismässigkeit der Zwangsbehandlung; kantonale Praxis und EGMR-Bezug."
 tags: ["Rechtsprechung", "Erwachsenenschutz", "Zwangsmedikation", "Behandlung ohne Zustimmung", "fürsorgerische Unterbringung"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-10-25
     by: "Hermes Agent"
     model: "glm-5.2"
@@ -68,7 +71,7 @@ revisions:
 - **E. 5.3.2 (Lebensgefahr):** «Nach Art. 434 Abs. 1 ZGB kann der Chefarzt oder die Chefärztin für eine Person, die bezüglich ihrer Behandlungsbedürftigkeit urteilsunfähig ist, im Rahmen eines Behandlungsplans medizinische Massnahmen anordnen, wenn der betroffenen Person ohne Behandlung ein ernsthafter gesundheitlicher Schaden droht [...]. Die von der Beschwerdeführerin geltend gemachte Bedingung (drohende und akute Lebensgefahr) findet keine Grundlage im Gesetz.» Lebensgefahr rechtfertigt Art. 435 ZGB, nicht Art. 434 ZGB.
 - **E. 5.4.1 (Erforderlichkeit zeitlich):** Anordnung präzisiert auf maximal zwölf Wochen ab Beginn oder bis BMI 13 kg/m2.
 - **E. 5.6.1.2 (Fixierung):** Ununterbrochene Fixierung über zwölf Wochen nicht vorgesehen; nur temporäre Fixierung bei Bedarf (Sondeneinlage, -belassen).
-- **E. 5.6.2 (Art. 3 EMRK):** Bei Urteilsunfähigen hat der Staat die Pflicht zum Schutz — auch vor sich selbst;有别 zu Urteilsfähigen (Hungerstreik im Strafvollzug, BGE 136 IV 97). Patientenverfügung (Art. 433 Abs. 3 Satz 2 ZGB) vorbehalten.
+- **E. 5.6.2 (Art. 3 EMRK):** Bei Urteilsunfähigen hat der Staat die Pflicht zum Schutz — auch vor sich selbst, anders als bei Urteilsfähigen (Hungerstreik im Strafvollzug, BGE 136 IV 97). Patientenverfügung (Art. 433 Abs. 3 Satz 2 ZGB) vorbehalten.
 - **Disposition:** Abweisung.
 - **URL:** [opencaselaw](https://mcp.opencaselaw.ch/entscheid/bger_5A_1021_2021)
 

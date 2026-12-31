@@ -2,10 +2,13 @@
 title: "Art. 266a — Kündigungsfristen bei unbefristeten Mietverhältnissen"
 weight: 266
 date: 2026-05-23
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 266a OR – Kündigungsfristen und Termine bei unbefristeten Mietverhältnissen"
 tags: ["OR", "Mietrecht", "Kündigung", "Mietvertrag", "Kündigungsfrist", "Kündigungstermin", "Mietrechtsschutz"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -49,7 +52,7 @@ Die gesetzlichen Fristen und Termine ergeben sich aus den Art. 266c–266l OR (j
 
 Parteivereinbarungen können **längere** Fristen oder **andere** Termine vorsehen — dies ist der Regelfall in Mietverträgen. Weder der Vermieter noch der Mieter können einseitig die Fristen verkürzen; eine einseitige Verkürzung wäre nichtig als Verletzung des zwingenden Mietrechtsschutzes.
 
-Wurde die Frist im Mietvertrag延长 (z.B. 4 statt 3 Monate), gilt diese für beide Vertragsteile. Eine einseitige Verlängerung zu Lasten des Mieters verstösst gegen Art. 261 OR und ist nichtig; eine einseitige Verkürzung zu Gunsten des Mieters ist zulässig, aber nicht zwingend.
+Wurde die Frist im Mietvertrag verlängert (z.B. 4 statt 3 Monate), gilt diese für beide Vertragsteile. Eine einseitige Verlängerung zu Lasten des Mieters verstösst gegen Art. 261 OR und ist nichtig; eine einseitige Verkürzung zu Gunsten des Mieters ist zulässig, aber nicht zwingend.
 
 #### 4. Kündigung wegen Umbau- oder Renovationsarbeiten
 

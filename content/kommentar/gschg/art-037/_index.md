@@ -2,10 +2,13 @@
 title: "Art. 37 — Eingriffe in oberirdische Gewässer"
 weight: 37
 date: 2026-06-07
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 37 GSchG — Verbauungsverbot, Korrekturvorbehalt, Gewässerraumgestaltung und ökologische Anforderungen"
 tags: ["GSchG", "Gewässerschutz", "Verbauung", "Revitalisierung", "Gewässerraum", "Hochwasserschutz"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -41,7 +44,7 @@ Absatz 1 enthält ein **qualifiziertes Verbauungsverbot**: Oberirdische Gewässe
 
 Lit. a lässt Verbauungen zu, wenn der **Hochwasserschutz es erfordert**. Massgeblich ist Art. 3 Abs. 1–3 WaG, der die Grundsätze des Hochwasserschutzes definiert. Erforderlich ist ein **qualifiziertes Schutzbedürfnis**: Die Verbauung muss notwendig sein, um Leib und Leben oder erhebliche Sachwerte vor Hochwasser zu schützen. Eine blosse Vermögensschutzfunktion genügt nicht.
 
-Die Verbauung muss zudem **verhältnismässig** sein: Wenn ein natürlicher Hochwasserrückhalt oder eine unbebaute Gefahrenzone同等 Schutz bietet, ist die Verbauung nicht erforderlich. Das Bundesgericht betont regelmässig, dass der Hochwasserschutz nicht zur Maximierung der baulichen Nutzung von Gewässern missbraucht werden darf.
+Die Verbauung muss zudem **verhältnismässig** sein: Wenn ein natürlicher Hochwasserrückhalt oder eine unbebaute Gefahrenzone gleichwertigen Schutz bietet, ist die Verbauung nicht erforderlich. Das Bundesgericht betont regelmässig, dass der Hochwasserschutz nicht zur Maximierung der baulichen Nutzung von Gewässern missbraucht werden darf.
 
 #### 3. Schiffbarmachung und Wasserkraftnutzung (lit. b)
 

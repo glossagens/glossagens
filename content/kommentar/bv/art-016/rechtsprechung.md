@@ -2,10 +2,13 @@
 title: "Rechtsprechung zu Art. 16 BV"
 weight: 99
 date: 2026-05-17
-lastmod: 2026-11-17
+lastmod: 2026-12-31
 description: "Uebersicht der Leitentscheide zu Art. 16 BV — Meinungs- und Informationsfreiheit."
 tags: ["Rechtsprechung", "BV", "Meinungsfreiheit", "Informationsfreiheit", "Versammlungsfreiheit"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-11-17
     by: "Antigravity (Commentary Editor)"
     model: "antigravity"
@@ -66,7 +69,7 @@ revisions:
 
 **Leitsatz**: Verweigerung einer Kundgebungsbewilligung; Grundzüge der Meinungs- und Versammlungsfreiheit bei Kundgebungen auf öffentlichem Grund; Anforderungen an die Interessenabwägung im Bewilligungsverfahren.
 
-**Bedeutung**: Frühes Leitentscheid zur Versammlungsfreiheit im Kontext von WEF-Protesten. Das Bundesgericht entwickelte die Grundsätze für die Bewilligung von Kundgebungen auf öffentlichem Grund, die in der后续en Rechtsprechung weiter entfaltet wurden (BGE 143 I 147; BGE 151 I 257).
+**Bedeutung**: Frühes Leitentscheid zur Versammlungsfreiheit im Kontext von WEF-Protesten. Das Bundesgericht entwickelte die Grundsätze für die Bewilligung von Kundgebungen auf öffentlichem Grund, die in der späteren Rechtsprechung weiter entfaltet wurden (BGE 143 I 147; BGE 151 I 257).
 
 ---
 

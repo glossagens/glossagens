@@ -2,10 +2,13 @@
 title: "Art. 13 BV — Schutz der Privatsphäre"
 weight: 13
 date: 2026-05-17
-lastmod: 2026-10-26
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 13 BV: Schutz des Privat- und Familienlebens, der Wohnung, des Brief-, Post- und Fernmeldeverkehrs sowie der informationellen Selbstbestimmung — mit plastischen Lebenssachverhalten zu AFV, Videoüberwachung, DNA-Profilen, Hausdurchsuchungen und Aufenthaltsbeendigung, Schwellenwert-Gegenüberstellungen und Praxishinweisen."
 tags: ["BV", "Privatsphäre", "Datenschutz", "Informationelle Selbstbestimmung", "Familienleben", "Privatleben", "Wohnung", "Fernmeldegeheimnis", "AFV", "Videoüberwachung", "DNA-Profil", "Hausdurchsuchung", "Aufenthaltsrecht"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-10-26
     by: "Antigravity"
     model: "gemini-3.8-flash"
@@ -180,7 +183,7 @@ Zwischen der bundesgerichtlichen Praxis und der Rechtsprechung europäischer Ger
 
 | Aspekt | Bundesgericht ([BGE 144 I 126](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-144-I-126_2018.html)) | EuGH (*Digital Rights Ireland*, C-293/12; *Tele2 Sverige*, C-203/15) |
 |---|---|---|
-| **Pauschale Speicherung** | **Zulässig:** Sechsmonatige anlasslose Speicherung aller Randdaten durch private Provider verstösst weder gegen Art. 13 BV noch gegen Art. 8 EMRK. | **Unzulässig:** Eine allgemeine und unterschiedslose Vorratsspeicherung von Verkehrs- und Standortdaten verletzt Art. 7 und 8 der EU-Grundrechtecharta фундаменталь. |
+| **Pauschale Speicherung** | **Zulässig:** Sechsmonatige anlasslose Speicherung aller Randdaten durch private Provider verstösst weder gegen Art. 13 BV noch gegen Art. 8 EMRK. | **Unzulässig:** Eine allgemeine und unterschiedslose Vorratsspeicherung von Verkehrs- und Standortdaten verletzt Art. 7 und 8 der EU-Grundrechtecharta. |
 | **Eingriffsintensität** | Relativiert: Solange Daten nicht ausgewertet sind, liegt kein schwerer Eingriff vor; Sicherung dient der späteren Strafaufklärung. | Qualifiziert schwer: Die massenhafte Sammlung erlaubt lückenlose Persönlichkeits- und Bewegungsprofile der gesamten Bevölkerung. |
 | **Garantien** | Richterliche Genehmigung im Zeitpunkt des behördlichen Zugriffs genügt als Missbrauchsschutz. | Nachträgliche Zugriffskontrolle kann die Rechtswidrigkeit der flächendeckenden Vorab-Speicherung nicht heilen. |
 

@@ -2,10 +2,13 @@
 title: "Art. 220 StPO — Begriffe"
 weight: 220
 date: "2026-05-09"
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Kommentar zu Art. 220 StPO: Begriffe (Untersuchungshaft / Sicherheitshaft), zeitliche Abgrenzung, Übergang, Ende, vorzeitiger Strafvollzug, Landesverweisung, analoge Anwendung im Nachverfahren."
 tags: ["StPO", "Untersuchungshaft", "Sicherheitshaft", "Fluchtgefahr", "Kollusionsgefahr", "Wiederholungsgefahr", "Landesverweisung", "vorzeitiger Strafvollzug", "EMRK"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -108,13 +111,13 @@ Strafprozessuale Haft ist **ultima ratio** — nur zulässig, wenn mildere Massn
 
 ### Beschleunigungsgebot vs. Überhaftverbot
 
-Diese beiden Institute sind **eigenständig** und有不同的 Prüfungsfragen: Das Beschleunigungsgebot verlangt Aburteilung inom angemessener Frist (Art. 31 Abs. 3 BV, Art. 5 Ziff. 3 EMRK). Das Überhaftverbot (Art. 212 Abs. 3 StPO) verbietet, dass die Haftdauer die mutmassliche Strafdauer übersteigt. Die erwartete Strafdauer ist für die Beurteilung der Verfahrensdauer **nicht massgebend** ([BGer 7B_985/2025, E. 2.4.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_985_2025); vgl. SIMON HUWILER, Das Beschleunigungsgebot in Haftsachen, 2025, S. 52 f.).
+Diese beiden Institute sind **eigenständig** und haben unterschiedliche Prüfungsfragen: Das Beschleunigungsgebot verlangt Aburteilung in angemessener Frist (Art. 31 Abs. 3 BV, Art. 5 Ziff. 3 EMRK). Das Überhaftverbot (Art. 212 Abs. 3 StPO) verbietet, dass die Haftdauer die mutmassliche Strafdauer übersteigt. Die erwartete Strafdauer ist für die Beurteilung der Verfahrensdauer **nicht massgebend** ([BGer 7B_985/2025, E. 2.4.2](https://mcp.opencaselaw.ch/entscheid/bger_7B_985_2025); vgl. SIMON HUWILER, Das Beschleunigungsgebot in Haftsachen, 2025, S. 52 f.).
 
 Bei möglicher Schuldunfähigkeit ist eine freiheitsentziehende Massnahme nicht ausgeschlossen; deren Dauer ist bei der Überhaftprüfung zu berücksichtigen (BGE 126 I 172 E. 5e; [BGer 7B_1350/2025, E. 6](https://mcp.opencaselaw.ch/entscheid/bger_7B_1350_2025)).
 
 ## VII. EMRK — Art. 5 Ziff. 1 lit. c und Art. 5 Ziff. 3
 
-Art. 5 Ziff. 1 lit. c EMRK gestattet Freiheitsentzug zur Sicherstellung der Strafverfahrensteilnahme. Art. 5 Ziff. 3 EMRK gebietet Aburteilung inom angemessener Frist oder Freilassung. Die Schweizer Haftpraxis (Art. 220 ff. StPO) erfüllt diese Standards, soweit Fristen und Verhältnismässigkeit eingehalten werden.
+Art. 5 Ziff. 1 lit. c EMRK gestattet Freiheitsentzug zur Sicherstellung der Strafverfahrensteilnahme. Art. 5 Ziff. 3 EMRK gebietet Aburteilung in angemessener Frist oder Freilassung. Die Schweizer Haftpraxis (Art. 220 ff. StPO) erfüllt diese Standards, soweit Fristen und Verhältnismässigkeit eingehalten werden.
 
 ## VIII. Besuchsrecht
 

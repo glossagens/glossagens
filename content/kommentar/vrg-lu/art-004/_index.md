@@ -2,10 +2,13 @@
 title: "§ 4 — Begriff des Entscheides"
 weight: 4
 date: 2026-05-31
-lastmod: 2026-10-15
+lastmod: 2026-12-31
 description: "Kommentierung von § 4 VRG LU — Definition des Entschieds als zentrale Anknüpfungsnorm des luzernischen Verwaltungsrechtspflegegesetzes"
 tags: ["VRG LU", "Entscheid", "Verfügung", "Verwaltungsrechtspflege", "Luzern"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-10-15
     by: "Claude Code"
     model: "claude-opus-5-5"
@@ -165,7 +168,7 @@ Die meisten kantonalen Verwaltungsrechtspflegegesetze kennen eine dem § 4 VRG e
 - **Uri (Art. 3 VRPV/UR):** Ebenfalls instanzabschliessendes Merkmal.
 - **Bern (Art. 21 VPO/BE):** Definiert «Verfügung» analog zu Art. 5 VwVG.
 
-Die Luzerner Norm ist bewusst weiter gefasst als die zürcherische, da sie nicht das Merkmal der Instanzabschliesslichkeit содержит. Dies entspricht einem bewussten rechtsvergleichenden Befund: Im Luzerner Recht kann auch eine nicht instanzabschliessende Anordnung (z.B. eine Zwischenverfügung) ein § 4-Entscheid sein, weil § 4 Abs. 2 Zwischenentscheide ausdrücklich einbezieht.
+Die Luzerner Norm ist bewusst weiter gefasst als die zürcherische, da sie nicht das Merkmal der Instanzabschliesslichkeit enthält. Dies entspricht einem bewussten rechtsvergleichenden Befund: Im Luzerner Recht kann auch eine nicht instanzabschliessende Anordnung (z.B. eine Zwischenverfügung) ein § 4-Entscheid sein, weil § 4 Abs. 2 Zwischenentscheide ausdrücklich einbezieht.
 
 ---
 

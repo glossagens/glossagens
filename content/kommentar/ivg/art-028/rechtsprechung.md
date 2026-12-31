@@ -2,10 +2,13 @@
 title: "Rechtsprechung zu Art. 28 IVG"
 weight: 99
 date: 2026-06-07
-lastmod: 2026-12-18
+lastmod: 2026-12-31
 description: "Übersicht der Entscheide zu Art. 28 IVG — Rentenanspruch bei Invalidität"
 tags: ["Rechtsprechung", "IVG", "Rentenanspruch", "Invalidität"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-12-18
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -77,7 +80,7 @@ revisions:
 
 ### BGE 143 V 409, E. 3
 - **Thema**: Depressive Störungen und Rentenanspruch
-- **Kernaussage**: Depressive Störungen leicht- bis mittelgradiger Natur begründen nur ausnahmsweise eine rentenwürdige Invalidität; Eingliederungsmassnahmen sind优先 zu prüfen.
+- **Kernaussage**: Depressive Störungen leicht- bis mittelgradiger Natur begründen nur ausnahmsweise eine rentenwürdige Invalidität; Eingliederungsmassnahmen sind vorrangig zu prüfen.
 - **Zitate**: ~9'143
 
 ### BGE 110 V 273, E. 3

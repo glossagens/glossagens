@@ -2,10 +2,13 @@
 title: "Art. 434 ZGB — Behandlung ohne Zustimmung"
 weight: 434
 date: 2026-10-25
-lastmod: 2026-10-25
+lastmod: 2026-12-31
 description: "Praxiskommentar zu Art. 434 ZGB: medizinische Massnahmen bei psychischer Störung ohne Zustimmung der betroffenen Person. Die drei Tatbestandsmerkmale (ernsthafter gesundheitlicher Schaden oder Gefährdung Dritter; Urteilsunfähigkeit bezüglich Behandlungsbedürftigkeit; Subsidiarität) mit BGer-Rechtsprechung zur Formvorschrift, zum Begriff der Zwangsbehandlung, zur Abgrenzung Eigengefährdung vs. akute Lebensgefahr (Art. 435) und zur Verhältnismässigkeit der Zwangsernährung bei Anorexia nervosa."
 tags: ["Erwachsenenschutz", "fürsorgerische Unterbringung", "Zwangsmedikation", "Behandlung ohne Zustimmung", "psychische Störung", "Urteilsunfähigkeit", "Verhältnismässigkeit", "Subsidiarität", "Behandlungsplan"]
 revisions:
+  - date: 2026-12-31
+    by: "Claude Code"
+    note: "Versehentlich eingestreute Wörter in fremder Schrift durch den deutschen bzw. französischen Ausdruck ersetzt. Inhalt und Belege nicht geprüft."
   - date: 2026-10-25
     by: "Hermes Agent"
     model: "glm-5.2"
@@ -72,7 +75,7 @@ In [BGer 5A_886/2022](https://mcp.opencaselaw.ch/entscheid/bger_5A_886_2022) (Re
 
 #### Lebensgefahr: Art. 434 vs. Art. 435
 
-Die Abgrenzung zu Art. 435 ZGB (medizinische Massnahmen bei langdauernder Urteilsunfähigkeit) ist практиisch bedeutsam. Art. 434 verlangt einen ernsthaften gesundheitlichen Schaden; eine **akute Lebensgefahr** rechtfertigt die **Notbehandlung** nach Art. 435 ZGB, die weniger Voraussetzungen unterliegt. In [BGer 5A_1021/2021](https://mcp.opencaselaw.ch/entscheid/bger_5A_1021_2021) E. 5.3.2 hatte die Beschwerdeführerin (Anorexia nervosa, BMI 10.4 kg/m2) eingewandt, eine Zwangsernährung sei erst bei akuter Lebensgefahr zulässig, nicht aber auf Grundlage von Art. 434 ZGB. Das Bundesgericht wies dies zurück: *Nach Art. 434 Abs. 1 ZGB kann der Chefarzt oder die Chefärztin für eine Person, die bezüglich ihrer Behandlungsbedürftigkeit urteilsunfähig ist, im Rahmen eines Behandlungsplans medizinische Massnahmen anordnen, wenn der betroffenen Person ohne Behandlung ein ernsthafter gesundheitlicher Schaden droht und keine angemessene Massnahme zur Verfügung steht, die weniger einschneidend ist. Die von der Beschwerdeführerin geltend gemachte Bedingung (drohende und akute Lebensgefahr) findet keine Grundlage im Gesetz* (E. 5.3.2). Lebensgefahr ist nicht Voraussetzung von Art. 434 ZGB; sie rechtfertigt Art. 435 ZGB.
+Die Abgrenzung zu Art. 435 ZGB (medizinische Massnahmen bei langdauernder Urteilsunfähigkeit) ist praktisch bedeutsam. Art. 434 verlangt einen ernsthaften gesundheitlichen Schaden; eine **akute Lebensgefahr** rechtfertigt die **Notbehandlung** nach Art. 435 ZGB, die weniger Voraussetzungen unterliegt. In [BGer 5A_1021/2021](https://mcp.opencaselaw.ch/entscheid/bger_5A_1021_2021) E. 5.3.2 hatte die Beschwerdeführerin (Anorexia nervosa, BMI 10.4 kg/m2) eingewandt, eine Zwangsernährung sei erst bei akuter Lebensgefahr zulässig, nicht aber auf Grundlage von Art. 434 ZGB. Das Bundesgericht wies dies zurück: *Nach Art. 434 Abs. 1 ZGB kann der Chefarzt oder die Chefärztin für eine Person, die bezüglich ihrer Behandlungsbedürftigkeit urteilsunfähig ist, im Rahmen eines Behandlungsplans medizinische Massnahmen anordnen, wenn der betroffenen Person ohne Behandlung ein ernsthafter gesundheitlicher Schaden droht und keine angemessene Massnahme zur Verfügung steht, die weniger einschneidend ist. Die von der Beschwerdeführerin geltend gemachte Bedingung (drohende und akute Lebensgefahr) findet keine Grundlage im Gesetz* (E. 5.3.2). Lebensgefahr ist nicht Voraussetzung von Art. 434 ZGB; sie rechtfertigt Art. 435 ZGB.
 
 ### C. Urteilsunfähigkeit bezüglich Behandlungsbedürftigkeit (Ziff. 2) {#ziff-2}
 
