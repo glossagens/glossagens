@@ -8,7 +8,7 @@ tags: ["StPO", "Anklageprinzip", "Immutabilität", "Beweiswürdigung", "Bindung 
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Kommentar und Rechtsprechungsübersicht neu geschrieben, weil die frühere Fassung Entscheide vielfach falsch wiedergab (u. a. Sachverhalt, Ergebnis oder Gericht bei BGE 143 IV 63, BGE 150 IV 447, BGer 6B_458/2024, OGer ZH SB250064 und GG250029). Nicht tragende Entscheide (u. a. BGE 150 IV 447) und die nicht eingesehene Literatur entfernt. Belegprotokoll mit 39 Einträgen, unabhängig gegengeprüft; 7 Warnungen (Verfahrensausgang, Rechtskraft der zwei Zürcher Urteile)."
   - date: 2026-10-15
     by: "Claude Code"

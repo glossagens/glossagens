@@ -8,11 +8,11 @@ tags: ["StGB", "Sexualstrafrecht", "Kindesschutz", "Sexuelle Integrität", "Schu
 revisions:
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Gesamtprüfung an den Volltexten. Berichtigt: Konkurrenz zu Art. 196 StGB (war verkehrt), Neuerungen vom 1.7.2024, Begriff der sexuellen Handlung, Einbeziehen samt Vorsatz, Abs. 2, Konkurrenz zu Nötigungstatbeständen, Art. 53 StGB. Aufgehobenes Urteil SO STBER.2020.54 entfernt."
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Darstellung von BGer 7B_316/2026 vom 7. August 2026 am Volltext berichtigt (Urteilsdatum, Link, Inhalt). Praxisfrage 1: Die dem Urteil zugeschriebene Regel zu suggerierten Aussagen steht darin nicht; Überleitung in Praxisfrage 2 angepasst. Nur diese Stellen geprüft, nicht der übrige Kommentar."
   - date: 2026-12-31
     by: "Antigravity (Commentary Editor)"

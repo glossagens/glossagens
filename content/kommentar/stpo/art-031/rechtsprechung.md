@@ -8,7 +8,7 @@ tags: ["Rechtsprechung", "StPO", "Gerichtsstand"]
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Neu angelegt zum Kommentar. Entscheide im Volltext über entscheidsuche.ch und relevancy.bger.ch gelesen, Belegstellen mit belege.py geprüft."
 ---
 

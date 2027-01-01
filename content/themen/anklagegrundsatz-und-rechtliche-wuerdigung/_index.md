@@ -21,7 +21,7 @@ stichworte: ["Anklagegrundsatz", "Anklageprinzip", "Akkusationsprinzip", "Immuta
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-opus-5-6"
     note: "Erstfassung. Normtexte per wortlaut-Shortcode. Alle verlinkten Entscheide als Volltext von relevancy.bger.ch geladen, die zitierten Erwägungen gelesen, Erwägungsnummern, Anker und wörtliche Zitate gegen den Volltext abgeglichen (pruefen.py; Belegprotokoll mit 63 Einträgen, unabhängig gegengeprüft; 3 Warnungen zum protokollierten Verfahrensausgang). Literatur nur, soweit in BGE 149 IV 42 und BGer 7B_286/2022 angeführt; nicht selbst eingesehen. Rechtsprechung des EGMR nicht geprüft."
 ---
 

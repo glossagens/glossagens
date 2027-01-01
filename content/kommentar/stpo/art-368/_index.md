@@ -8,7 +8,7 @@ tags: ["StPO", "Abwesenheitsverfahren", "Abwesenheitsurteil", "Neubeurteilung", 
 revisions:
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Neu geschrieben aus den Volltexten auf entscheidsuche.ch. Die frühere Fassung enthielt erfundene und verkehrt wiedergegebene Entscheidinhalte (u. a. zu 6B_581/2024, 6B_438/2017, 6B_1175/2016, 7B_283/2023 und AG SBK.2025.141) sowie tote Links. Neu aufgenommen u. a. 6B_1092/2023, 7B_121/2022, 7B_222/2025, 7B_128/2025, 7B_922/2025 und 7B_1081/2025; nicht mehr geführt: BGE 129 II 56, BGE 126 I 36, BGE 139 IV 228, 6B_1105/2023, 7B_283/2023, TPF 2023 87, SG B 2013/65. Literatur und Materialien wurden nicht ausgewertet."
   - date: 2026-10-30
     by: "Antigravity Agent"

@@ -8,7 +8,7 @@ tags: ["Rechtsprechung", "Einstellung", "in dubio pro duriore", "Tatverdacht", "
 revisions:
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Korrektur zu BGer 7B_316/2026: Der Entscheid war verkehrt wiedergegeben (angeblich Einstellung aufgehoben). Tatsächlich wies das Bundesgericht die Beschwerde ab, soweit darauf einzutreten war; die Einstellung blieb bestehen. Nur diese Stellen geprüft, nicht der ganze Kommentar."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"

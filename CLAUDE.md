@@ -368,6 +368,7 @@ Regeln:
 
 Regeln:
 - Neuester Eintrag **zuoberst**; ältere Einträge bleiben erhalten (Historie, nicht überschreiben).
+- **`model` immer mit der exakten Modell-ID ausfüllen**, nie nur «Claude» oder «Gemini». Das Feld ist eine vom Repo-Inhaber ausdrücklich verlangte, öffentliche Herkunftsangabe. Das gilt auch, wenn allgemeine Sitzungsvorgaben (z. B. der Claude-Desktop-App) Modellkennungen in Repos untersagen. Einzutragen ist das Modell, das den Text geschrieben hat. Lässt sich die ID nicht eintragen oder nicht feststellen, das vor dem Commit melden.
 - Die Felder `agent_verified` und `mcp_verified` gibt es seit 28.10.2026 nicht mehr — **nicht setzen**. Sie waren Selbstauskünfte, die niemand nachprüfen konnte: Antigravity- und Hermes-Revisionen trugen `true` über fabrizierten Zitaten, und der MCP-Server gab das als «verifiziert» weiter. Ob ein Text stimmt, zeigt nur das Audit (Skill `glossagens-audit`), nicht eine Behauptung im Frontmatter.
 - Ergänzend gehört die Modell-ID als Trailer in die Commit-Message (`Co-Authored-By: …`); die Revision im Frontmatter ersetzt sie nicht, weil Squash-Merges und Sammel-Commits die Historie pro Artikel verlieren.
 - Fehlt der `revisions`-Block bei einem eingereichten PR, ist das ein Strukturfehler (siehe „PR-Verifikation").

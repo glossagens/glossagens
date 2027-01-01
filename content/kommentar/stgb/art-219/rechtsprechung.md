@@ -8,11 +8,11 @@ tags: ["Rechtsprechung", "StGB", "Fürsorgepflicht", "Erziehungspflicht", "Kinde
 revisions:
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Gesamtprüfung: BGE 120 IV 265 (Teilnahme an Mord), BGE 137 IV 144 (nicht auffindbar), BGer 6B_1052/2021 und 6B_745/2019 (behandeln weder Art. 219 noch Art. 187 StGB) sowie BGer 6B_432/2020 (betrifft Art. 187 StGB) entfernt; ihnen waren Aussagen zu Art. 219 StGB zugeschrieben. Übrige Einträge an den Volltexten berichtigt, BGE-Links auf relevancy.bger.ch."
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Darstellung von BGer 7B_316/2026 vom 7. August 2026 am Volltext berichtigt (Urteilsdatum, Link, Inhalt). Das Bundesgericht hat die Einstellung geschützt, nicht verboten. Nur diese Stellen geprüft, nicht der übrige Kommentar."
   - date: 2026-09-01
     by: "Antigravity"

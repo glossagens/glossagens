@@ -8,11 +8,11 @@ tags: ["Rechtsprechung", "StGB", "Sexualstrafrecht", "Kindesschutz", "Sexuelle I
 revisions:
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Gesamtprüfung: BGE 98 IV 97 (Notzucht nach früherem Art. 187), BGer 6B_1265/2019 (derselbe Fall wie BGE 146 IV 153; erfundene Angaben zu Heimen) und das vom Bundesgericht aufgehobene Urteil SO STBER.2020.54 entfernt. Freiburger Urteil zu Art. 196 StGB berichtigt (war verkehrt), weitere Einträge an den Volltexten neu gefasst, BGE 125 IV 58 ergänzt."
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Darstellung von BGer 7B_316/2026 vom 7. August 2026 am Volltext berichtigt (Urteilsdatum, Link, Inhalt). Die frühere Kernaussage zu suggerierten Aussagen gab nur eine Überlegung der Vorinstanz verzerrt wieder. Nur diese Stellen geprüft, nicht der übrige Kommentar."
   - date: 2026-12-31
     by: "Antigravity (Commentary Editor)"

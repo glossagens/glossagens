@@ -8,11 +8,11 @@ tags: ["StGB", "Fürsorgepflicht", "Erziehungspflicht", "Kindeswohlgefährdung",
 revisions:
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Gesamtprüfung an den Volltexten. Berichtigt: Sachverhalte zu BGE 126 IV 136 und BGE 149 IV 240 (Rz. 6, 12), Ausnahme bei einem einzelnen schweren Akt (Rz. 5), ZGB-Verweis (Rz. 7), Sanktion bei Fahrlässigkeit seit 1.7.2023 (Rz. 9), Konkurrenz zu Art. 188 StGB (Rz. 11), Literaturangaben. BGE-Links auf relevancy.bger.ch."
   - date: 2027-01-01
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Darstellung von BGer 7B_316/2026 vom 7. August 2026 am Volltext berichtigt (Urteilsdatum, Link, Inhalt). Rz. 16: Der Entscheid verbietet die Einstellung nicht, sondern schützt sie. Nur diese Stellen geprüft, nicht der übrige Kommentar."
   - date: 2026-08-31
     by: "Claude Code"

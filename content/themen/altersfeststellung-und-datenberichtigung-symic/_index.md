@@ -20,7 +20,7 @@ stichworte: ["SYMIC", "Altersschätzung", "Geburtsdatum", "Minderjährigkeit"]
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Erstfassung. Entscheide über entscheidsuche im Volltext gelesen, Normtexte über Fedlex. Die Weisung des SEM ist nur so wiedergegeben, wie der zitierte Entscheid sie anführt. Gegenprüfung durch einen unabhängigen Agenten, Befunde eingearbeitet (Belegprotokoll mit 56 Einträgen; 3 Warnungen: ein Träger ist als Vorinstanz ausgewiesen, zu BGE 144 II 56 und BVGE 2018 VI/3 ist kein Verfahrensausgang protokolliert)."
 ---
 

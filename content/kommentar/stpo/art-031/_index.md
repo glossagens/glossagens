@@ -8,7 +8,7 @@ tags: ["StPO", "Gerichtsstand", "Tatort", "Erfolgsort", "Dauerdelikt", "Verfolgu
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Neuer Kommentar (Nr. 27 der Vorschlagsliste). Entscheide im Volltext über entscheidsuche.ch und relevancy.bger.ch gelesen, Belegstellen mit belege.py gegen die Volltexte geprüft; Botschaft BBl 2006 1085 (S. 1141 f.) eingesehen. Lehrmeinungen sind nur so weit wiedergegeben, als die Entscheide sie anführen; die Werke selbst wurden nicht eingesehen."
 ---
 

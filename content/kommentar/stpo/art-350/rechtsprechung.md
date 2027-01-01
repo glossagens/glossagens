@@ -8,7 +8,7 @@ tags: ["Rechtsprechung", "StPO", "Anklageprinzip", "Immutabilität", "Beweiswür
 revisions:
   - date: 2026-12-31
     by: "Claude Code"
-    model: "Claude"
+    model: "claude-sonnet-5-6"
     note: "Übersicht neu geschrieben und auf die im Kommentar zitierten Entscheide beschränkt; unabhängig gegengeprüft."
 ---
 
