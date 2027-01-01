@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 319 StPO"
 weight: 99
 date: "2026-07-03"
-lastmod: 2026-12-09
+lastmod: 2027-01-01
 description: "Umfassende Rechtsprechungsübersicht zu Art. 319 StPO: Leitentscheide des Bundesgerichts und kantonale Rechtsprechung zu in dubio pro duriore, Aussage gegen Aussage, Tatverdacht, Rechtfertigungsgründen, Verjährung, Opportunität, ne bis in idem und Opferschutz."
 tags: ["Rechtsprechung", "Einstellung", "in dubio pro duriore", "Tatverdacht", "Teileinstellung", "ne bis in idem", "Opferschutz", "Rechtsmittel"]
 revisions:
+  - date: 2027-01-01
+    by: "Claude Code"
+    model: "Claude"
+    note: "Korrektur zu BGer 7B_316/2026: Der Entscheid war verkehrt wiedergegeben (angeblich Einstellung aufgehoben). Tatsächlich wies das Bundesgericht die Beschwerde ab, soweit darauf einzutreten war; die Einstellung blieb bestehen. Nur diese Stellen geprüft, nicht der ganze Kommentar."
   - date: 2026-12-09
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -110,12 +114,12 @@ revisions:
 - **Kernaussage**: Verhandlungsdruck im zivilrechtlichen Trennungskontext erfüllt den Tatbestand von Art. 181 StGB nicht (lit. b). Vor Bundesgericht muss die Privatklägerschaft ihre Zivilansprüche je Tatvorwurf separat substanziieren.
 - **Einschlägig für**: Abs. 1 lit. a und b; Beschwerdelegitimation nach Art. 81 BGG
 
-### [BGer 7B_316/2026 vom 7. August 2026](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_007_7B-316-2026_2026-08-07.html)
+### [BGer 7B_316/2026 vom 7. August 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-08-2026-7B_316-2026&lang=de&type=show_document)
 - **Gericht**: Bundesgericht, II. strafrechtliche Abteilung
-- **Thema**: Sexuelle Handlungen mit Kindern (Art. 187 StGB), Aufhebung der Einstellung wegen unvollständiger Beweiswürdigung
-- **Sachverhalt**: Die Staatsanwaltschaft stellte ein Verfahren wegen sexueller Übergriffe auf Minderjährige bei Aussage gegen Aussage ein.
-- **Kernaussage**: Die Einstellung verletzt *in dubio pro duriore*, wenn widersprüchliche Aussagen der Beteiligten einer vertieften Würdigung durch den Sachrichter bedürfen und die Glaubhaftigkeit im Vorverfahren nicht abschliessend verneint werden konnte.
-- **Einschlägig für**: Abs. 1 lit. a; Art. 187 StGB
+- **Thema**: Einstellung bei Vorwürfen von Gewalt und sexuellen Handlungen gegenüber einem Kind, Begründungsanforderungen
+- **Sachverhalt**: Die Staatsanwaltschaft stellte das Verfahren gegen den Vater wegen einfacher Körperverletzung, wiederholter Tätlichkeiten, sexueller Handlungen mit Kindern und Verletzung der Fürsorge- oder Erziehungspflicht ein; die kantonale Beschwerdeinstanz bestätigte dies.
+- **Kernaussage**: Beschwerde abgewiesen, soweit darauf einzutreten war. Der Beschwerdeführer legte nicht dar, weshalb die Vorinstanz willkürlich angenommen haben soll, die Beweise genügten nicht für eine Anklage (E. 3.4).
+- **Einschlägig für**: Abs. 1 lit. a; Art. 187 und 219 StGB
 
 ### [BGer 7B_495/2026 vom 23. November 2026](https://mcp.opencaselaw.ch/entscheid/bger_7B_495_2026)
 - **Gericht**: Bundesgericht, II. strafrechtliche Abteilung
