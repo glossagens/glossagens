@@ -193,6 +193,9 @@ kvv:
 lwg:
   standard: [landwirtschaft]
 
+mschg:
+  standard: [wettbewerb_immaterial]
+
 mwstg:
   standard: [steuern.mwst]
 
