@@ -1,7 +1,7 @@
 ---
 title: "Datenschutzrecht der Schweiz"
 date: 2026-10-27
-lastmod: 2026-12-23
+lastmod: 2027-01-01
 description: "Systematik des schweizerischen Datenschutzrechts: Verfassungsrechtliche Grundlagen (Art. 13 Abs. 2 BV), das totalrevidierte DSG, Bearbeitungsgrundsätze, Abgrenzung von Privaten und Bundesorganen, Rechte der betroffenen Personen, Aufsicht durch den EDÖB und strafrechtliche Sanktionen."
 tags: ["Datenschutz", "DSG", "Datenschutzgesetz", "Privatsphäre", "informationelle Selbstbestimmung", "EDÖB", "Auskunftsrecht", "Personendaten", "Profiling"]
 typ: grundlage
@@ -21,9 +21,15 @@ normen:
   - { gesetz: dsg, art: art-031 }
   - { gesetz: dsg, art: art-034 }
   - { gesetz: dsg, art: art-041 }
+  - { gesetz: dsg, art: art-049 }
+  - { gesetz: dsg, art: art-052 }
   - { gesetz: dsg, art: art-070 }
 stichworte: ["Datenschutz", "Datenschutzgesetz", "DSG", "informationelle Selbstbestimmung", "Personendaten", "Bearbeitungsgrundsätze", "Auskunftsrecht", "EDÖB", "Rechtfertigungsgrund", "Datensicherheit", "Profiling", "DSGVO"]
 revisions:
+  - date: 2027-01-01
+    by: "Antigravity (Theme Editor)"
+    model: "inherit"
+    note: "Einarbeitung von BVGer A-9433/2025 vom 9. Dezember 2026 (kein Verfügungsanspruch und keine Parteistellung der anzeigenden Person bei Nichteröffnung einer EDÖB-Untersuchung nach Art. 49 und Art. 52 Abs. 2 DSG; Verweis auf den zivilrechtlichen Weg) in den Abschnitten #aufsicht-edoeb, #praxishinweise-betroffene und #leitentscheide sowie Aufnahme von art-049 und art-052 in normen. Volltext als PDF über entscheidsuche.ch verifiziert (HTTP 200); Art. 49 und Art. 52 DSG über Fedlex geprüft. Kein hugo-Build ausgeführt."
   - date: 2026-12-23
     by: "Antigravity (Theme Editor)"
     model: "inherit"
@@ -241,7 +247,9 @@ Der **Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB)** wac
 - Er verfügt über weitreichende Auskunfts- und Editionsrechte gegenüber Verantwortlichen (Art. 50 DSG).
 - Bei festgestellten Verletzungen kann der EDÖB neu **verbindliche Verfügungen** erlassen (Art. 51 DSG): Er kann anordnen, dass eine Bearbeitung ganz oder teilweise angepasst, unterbrochen oder abgebrochen wird oder dass Personendaten gelöscht werden.
 
-Gegen Verfügungen des EDÖB steht die Beschwerde an das Bundesverwaltungsgericht und anschliessend an das Bundesgericht offen. 
+Gegen Verfügungen des EDÖB steht die Beschwerde an das Bundesverwaltungsgericht und anschliessend an das Bundesgericht offen.
+
+Die anzeigende betroffene Person hat jedoch **keine Parteistellung** und **keinen Anspruch auf Erlass einer Verfügung** über die Nichteröffnung einer Untersuchung. Dies stellte das Bundesverwaltungsgericht in [BVGer A-9433/2025 vom 9. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-9433-2025_2026-12-09.pdf) klar (Dispositiv Ziff. 1; Nichteintreten auf das subsidiäre Feststellungsbegehren, E. 1.4.2). Eine betroffene Person hatte den EDÖB wegen der Form der Auskunftserteilung (Art. 25 DSG) durch eine Bank angezeigt und bemängelte nach elektronischer Übermittlung, die Unterlagen seien unstrukturiert und unvollständig; der EDÖB verzichtete per E-Mail auf eine Untersuchung und lehnte den Erlass einer Verfügung ab. Das Gericht hielt fest, dass formlose Vorabklärungen vor einer Untersuchung nach Art. 49 Abs. 1 DSG informelles Verwaltungshandeln darstellen: «Demnach wird weder die Eröffnung noch die Nichteröffnung einer Untersuchung verfügt» (E. 3.2.1; beiläufig erwähnt es die Lehrmeinung, wonach ein Verzicht als Realakt nach Art. 25a VwVG aufgefasst werden kann). Die Mitteilungspflicht nach Art. 49 Abs. 4 DSG gilt sinngemäss auch bei Nichteröffnung, verlangt aber weder eine bestimmte Form noch eine Begründung: «Diese Informationen können allgemein gehalten werden und es besteht keine Begründungspflicht» (E. 3.2.2). «Diese Informationsrechte sind nicht mit der Parteistellung gleichzusetzen, die der betroffenen Person nach Art. 52 Abs. 2 DSG gerade nicht zukommt» (E. 3.2.2). Auch eine separate Verfügung über die fehlende Parteistellung ist nicht geschuldet, weil das VwVG im Stadium der formlosen Vorabklärungen nicht anwendbar ist (E. 3.3); für die Durchsetzung ihrer Ansprüche gegenüber privaten Verantwortlichen bleibt die betroffene Person auf den zivilrechtlichen Klageweg verwiesen (E. 3.2.3 f.).
 
 *Wichtig*: Im Gegensatz zu europäischen Aufsichtsbehörden unter der DSGVO hat der EDÖB **keine Kompetenz zur Verhängung von administrativen Bussen**.
 
@@ -271,7 +279,7 @@ Ein besonderes Merkmal des schweizerischen Rechts ist das strafrechtliche Sankti
 - **Formlose Auskunftsbegehren**: Ein Auskunftsbegehren bedarf keiner besonderen Begründung und ist kostenlos. Es genügt ein schriftliches oder elektronisches Gesuch unter Beilage einer Identitätskopie.
 - **Auskunft zur Vorbereitung von Ansprüchen**: Das Auskunftsrecht darf zulässigerweise genutzt werden, um Tatsachen für arbeitsrechtliche, versicherungsrechtliche oder haftpflichtrechtliche Streitigkeiten zu beschaffen. Erst wenn das Gesuch rein schikanös oder mutwillig ist, greift der Einwand des Rechtsmissbrauchs.
 - **Keine mittelbare Auskunft für Gesellschaften**: Geschäftsführer oder Alleingesellschafter einer AG oder GmbH können über ihr persönliches Auskunftsrecht keine Informationen über den Geschäftsbetrieb der Gesellschaft oder kontrollierte Arbeitnehmende erzwingen (BGer 4A_4/2026 E. 4.3). Hierfür bleiben gesellschafts-, vertrags- oder zivilprozessrechtliche Einsichtsrechte massgebend.
-- **Anzeige an den EDÖB**: Bei systematischen Missständen oder verweigerter Zusammenarbeit durch Datenbearbeiter kann jede Person den EDÖB informieren, damit dieser eine aufsichtsrechtliche Untersuchung einleitet.
+- **Anzeige an den EDÖB**: Bei systematischen Missständen oder verweigerter Zusammenarbeit durch Datenbearbeiter kann jede Person den EDÖB informieren, damit dieser eine aufsichtsrechtliche Untersuchung einleitet. Anzeigeerstatter haben jedoch keine Parteistellung und keinen Anspruch auf eine anfechtbare Verfügung über die Nichteröffnung einer Untersuchung oder über ihre fehlende Parteistellung; der EDÖB informiert formlos ohne Begründungspflicht (Art. 49 Abs. 4, Art. 52 Abs. 2 DSG; BVGer A-9433/2025 E. 3.2.1 f., E. 3.3). Wer eine unvollständige oder verweigerte Auskunft eines privaten Verantwortlichen durchsetzen will, muss den zivilrechtlichen Klageweg beschreiten (BVGer A-9433/2025 E. 3.2.3 f.).
 
 ---
 
@@ -291,6 +299,7 @@ Ein besonderes Merkmal des schweizerischen Rechts ist das strafrechtliche Sankti
 | [BGE 138 III 425](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_005_BGE-138-III-425_2012.html#consideration_4.1) | Bonitätsdaten, Wirtschaftsauskunftei | Bearbeitung und Weitergabe von Bonitätsdaten durch Auskunfteien bedürfen eines überwiegenden Interesses und unterliegen strengen Aktualitäts- und Relevanzanforderungen. |
 | [BGE 148 II 349](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-148-II-349_2022.html#consideration_4.1) | Informationspflicht, Amtshilfe | Tragweite der behördlichen Informationspflicht bei der Beschaffung und Weitergabe von Personendaten Dritter im internationalen Steueramtshilfeverfahren. |
 | [BGer 4A_4/2026 vom 17. November 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.11.2026_4A_4/2026) | Art. 5 lit. a/b, Art. 25, Art. 70 DSG, Auskunftsrecht GmbH und Geschäftsführer | Art. 70 DSG gilt auch für am 1. September 2023 in erster Instanz hängige Zivilklagen (Wegfall der Aktivlegitimation juristischer Personen). Daten über die Gesellschaft und deren Arbeiter sind auch bei einer Einpersonengesellschaft keine Personendaten des Geschäftsführers. |
+| [BVGer A-9433/2025 vom 9. Dezember 2026](https://www.entscheidsuche.ch/docs/CH_BVGer/CH_BVGE_001_A-9433-2025_2026-12-09.pdf) | Art. 49, Art. 52 Abs. 2 DSG, Anzeige beim EDÖB, Rechtsverweigerung | Keine Parteistellung und kein Verfügungsanspruch der anzeigenden Person bei Nichteröffnung einer EDÖB-Untersuchung; formlose Information ohne Begründungspflicht genügt (Art. 49 Abs. 4 DSG). Durchsetzung gegenüber Privaten auf dem Zivilweg. |
 
 ---
 

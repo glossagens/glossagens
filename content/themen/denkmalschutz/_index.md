@@ -1,7 +1,7 @@
 ---
 title: "Denkmalschutz in der Schweiz: Kompetenzordnung, Schutzinstrumente, Eigentumsgarantie und ISOS"
 date: 2026-11-09
-lastmod: 2026-12-25
+lastmod: 2027-01-01
 description: "Systematische Darstellung des schweizerischen Denkmalschutzrechts: Föderalismus und kantonale Kernkompetenz (Art. 78 Abs. 1 BV), Granada-Übereinkommen, Inventarisierung und formelle Unterschutzstellung, Eigentumsbeschränkung und materielle Enteignung (Art. 26 BV), wirtschaftliche Zumutbarkeit, das Bundesinventar der schützenswerten Ortsbilder (ISOS) bei Bundesaufgaben (Art. 2, 6 NHG), Verbandsbeschwerde sowie Zielkonflikte mit innerer Verdichtung und Energiewende (Art. 18a RPG)."
 tags: ["Denkmalschutz", "Denkmalpflege", "Ortsbildschutz", "ISOS", "Heimatschutz", "Eigentumsgarantie", "Bundesaufgabe", "NHG", "RPG"]
 typ: institution
@@ -21,6 +21,10 @@ normen:
   - { gesetz: rpg, art: art-024 }
 stichworte: ["Denkmalschutz", "Denkmalpflege", "Baudenkmäler", "ISOS", "Heimatschutz", "Granada-Übereinkommen", "wirtschaftliche Zumutbarkeit", "materielle Enteignung", "Schutzzonen", "Bundesaufgabe", "EKD", "ENHK"]
 revisions:
+  - date: 2027-01-01
+    by: "Antigravity"
+    model: "inherit"
+    note: "Aktuelles kantonales Praxisbeispiel ergänzt: Aargau, BKSREC 25.99 vom 21.12.2026 (altes Hauptgebäude Kantonsspital Baden). Volltext-PDF von entscheidsuche.ch (AG_VB_002_BKSREC-25-99_2026-12-21.pdf) geladen; Erwägungen, Dispositiv und wörtliche Zitate direkt geprüft (Link HTTP 200, Abgleich mit opencaselaw.ch ebenfalls HTTP 200)."
   - date: 2026-12-25
     by: "Claude Code"
     model: "claude-sonnet-5-6"
@@ -140,6 +144,8 @@ In [BGE 118 Ia 384 E. 3a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-1
 | **Einzelverfügung (Eintrag ins Denkmalverzeichnis)** | Art. 17 Abs. 2 RPG, kantonales Denkmalschutzrecht | Objektbezogene Schutzverfügung oder öffentlich-rechtlicher Schutzvertrag. Ermöglicht den gezielten Schutz einzelner Bauteile und erstreckt sich namentlich auch auf das Innere einer Baute. |
 
 Dass eine Liegenschaft in der kommunalen Zonenplanung keiner Schutzzone zugewiesen wurde, schliesst ihre spätere Unterschutzstellung durch Einzelverfügung keineswegs aus ([BGE 118 Ia 384 E. 3a](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_002_BGE-118-IA-384_1992-11-18.html#consideration_3.)).
+
+Die formelle Unterschutzstellung setzt allerdings voraus, dass die historisch bedeutsame Substanz im Wesentlichen noch vorhanden ist. Exemplarisch zeigt dies ein erstinstanzlicher kantonaler Praxisentscheid zum ehemaligen Hauptgebäude des Kantonsspitals Baden (KSB): Das Aargauer Departement Bildung, Kultur und Sport (BKS) wies das Gesuch des Aargauer Heimatschutzes um kantonale Unterschutzstellung nach § 27 Abs. 1 des Aargauer Kulturgesetzes (KG, SAR 495.200) ab, weil Bettentrakt und Sockelbau des 1978 bezogenen Baus beim Augenschein bereits weitgehend ausgeräumt, die ursprünglichen Innenräume weitgehend verloren und Fassadenelemente teilweise demontiert waren ([BKS AG, BKSREC 25.99 vom 21.12.2026](https://www.entscheidsuche.ch/docs/AG_Gerichte/AG_VB_002_BKSREC-25-99_2026-12-21.pdf) E. 6.1.5, 6.1.7). Eine Entkernung beseitige zwar «nicht ohne Weiteres den Zeugniswert von Volumen, Fassade und Primärstruktur», doch gelte: «Gehen wichtige Teile der ursprünglichen Substanz verloren, verliert die Baute ihre Denkmaleigenschaft» (BKSREC 25.99 E. 6.1.5, unter Verweis auf die Leitsätze der EKD). Damit waren weder die Anforderungen an ein Schutzobjekt (§ 24 Abs. 1 lit. a KG) noch jene der kantonalen Bedeutung (§ 27 Abs. 1 lit. b KG; E. 6.2) erfüllt; selbst eventualiter überwog das öffentliche Interesse an einer funktionierenden, wirtschaftlichen Gesundheitsversorgung und der Weiterentwicklung des Spitalareals, zumal der Schutzantrag erst rund zehn Jahre nach dem Projektwettbewerb für den Neubau gestellt worden war (E. 6.3.3.2, 6.3.4).
 
 ### Schutzwirkungen: Substanzerhalt, Abbruchverbot und Umgebungsschutz {#schutzwirkungen}
 
@@ -275,6 +281,7 @@ Auf Verordnungsebene verabschiedete der Bundesrat eine Revision der Verordnung �
 
 - **Qualifizierte Begründung der Schutzwürdigkeit**: Die Schutzwürdigkeit muss anhand nachvollziehbarer bauhistorischer, typologischer und ortsbaulicher Kriterien dargelegt werden. Rein subjektive ästhetische Wertungen genügen vor Gericht nicht ([BGE 126 I 219](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_001_BGE-126-I-219_2000-06-28.html)).
 - **Bundesaufgabe identifizieren**: Um die Verbandsbeschwerde nach Art. 12 NHG erfolgreich zu führen, muss präzise dargelegt werden, welche bundesrechtliche Norm (z. B. Ausnahmebewilligung nach Art. 24 RPG, Art. 18a Abs. 3 RPG oder Gewässerschutzrecht) den Charakter als Bundesaufgabe begründet ([BGE 152 II 298](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-152-II-298_2026.html); [BGE 147 II 351](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_004_BGE-147-II-351_2021.html)).
+- **Schutzantrag rechtzeitig stellen**: Wird eine Unterschutzstellung erst nach weitgehender Entkernung oder nach langjährig fortgeschrittener Standortplanung beantragt, kann der Substanzverlust die Denkmaleigenschaft entfallen lassen und die Interessenabwägung zulasten des Erhalts verschieben ([BKS AG, BKSREC 25.99](https://www.entscheidsuche.ch/docs/AG_Gerichte/AG_VB_002_BKSREC-25-99_2026-12-21.pdf) E. 6.1.5, 6.3.3.2).
 
 ## Leitentscheide {#leitentscheide}
 
