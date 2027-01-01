@@ -238,7 +238,9 @@ def serialisiere(k):
 
 
 def text_ohne_sup(k):
-    return "".join(c if isinstance(c, str) else ("" if c.tag == "sup" else text_ohne_sup(c))
+    # <br> trennt Wörter: ohne Leerzeichen klebten sie in der Überschrift zusammen.
+    return "".join(c if isinstance(c, str) else
+                   ("" if c.tag == "sup" else " " if c.tag == "br" else text_ohne_sup(c))
                    for c in k.kinder)
 
 
@@ -263,13 +265,17 @@ def extrahiere(doc, aid):
         raise Fehler(f"{aid}: {len(treffer)} Treffer im Fedlex-HTML")
     art = treffer[0]
     kopf = next(art.finde(lambda k: k.tag == "h6"))
-    anker = next(kopf.finde(lambda k: k.tag == "a" and k.attrs.get("href") == f"#{aid}"))
+    # Steht eine Fussnote in der Überschrift, teilt Fedlex den Link: Nummer und
+    # Sachüberschrift liegen dann in verschiedenen <a> mit demselben Ziel.
+    anker = list(kopf.finde(lambda k: k.tag == "a" and k.attrs.get("href") == f"#{aid}"))
+    if not anker:
+        raise Fehler(f"{aid}: Überschrift ohne Link im Fedlex-HTML")
     # <b>Art. 305</b><sup>bis</sup> bzw. <b>Art. 336</b><i>c</i>: Was direkt
     # auf <b> folgt und kein Text ist, gehört zur Nummer; der Rest ist die
     # Sachüberschrift (fehlt, wenn der Randtitel eine Ebene höher steht).
     nummer, titel, in_nummer = "", "", True
-    for c in anker.kinder:
-        if isinstance(c, Knoten) and c.tag == "b":
+    for c in [c for teil in anker for c in teil.kinder]:
+        if in_nummer and isinstance(c, Knoten) and c.tag == "b":
             nummer += serialisiere(c)
         elif in_nummer and isinstance(c, Knoten) and c.tag in ("sup", "i") and nummer:
             nummer += f"<{c.tag}>{html.escape(sauber(c.text()))}</{c.tag}>" if sauber(c.text()) else ""
@@ -277,7 +283,7 @@ def extrahiere(doc, aid):
             continue
         else:
             in_nummer = False
-            titel += c if isinstance(c, str) else text_ohne_sup(c)
+            titel += c if isinstance(c, str) else " " if c.tag == "br" else text_ohne_sup(c)
     kopf_fn = "".join(serialisiere(c) for c in kopf.kinder
                       if isinstance(c, Knoten) and c.tag == "sup")
     body = next(art.finde(lambda k: "collapseable" in k.attrs.get("class", "").split()))
