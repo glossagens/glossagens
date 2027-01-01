@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 219 StGB"
 weight: 99
 date: 2026-05-16
-lastmod: 2026-09-01
+lastmod: 2027-01-01
 description: "Übersicht der Rechtsprechung zu Art. 219 StGB — Verletzung der Fürsorge- oder Erziehungspflicht: Garantenstellung, fahrlässige Pflichtverletzung, unechte Konkurrenz, Handlungseinheit und Verfahrenseinstellung."
 tags: ["Rechtsprechung", "StGB", "Fürsorgepflicht", "Erziehungspflicht", "Kindeswohlgefährdung", "Garantenstellung", "Besonderer Teil"]
 revisions:
+  - date: 2027-01-01
+    by: "Claude Code"
+    model: "Claude"
+    note: "Darstellung von BGer 7B_316/2026 vom 7. August 2026 am Volltext berichtigt (Urteilsdatum, Link, Inhalt). Das Bundesgericht hat die Einstellung geschützt, nicht verboten. Nur diese Stellen geprüft, nicht der übrige Kommentar."
   - date: 2026-09-01
     by: "Antigravity"
     model: "gemini-3.7-flash"
@@ -55,10 +59,11 @@ revisions:
 
 ## II. Weitere Bundesgerichtsentscheide
 
-### [BGer 7B_316/2026 vom 17. Juli 2026 / 1. September 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.07.2026_7B_316/2026)
-- **Thema**: Einstellung des Verfahrens (Art. 319 StPO) bei Vorwürfen nach Art. 219 und Art. 187 StGB
-- **Kernaussage**: Stehen bei Vorwürfen von Vernachlässigung oder Übergriffen gegensätzliche Aussagen von Eltern und Minderjährigen im Raum, verbietet der Grundsatz «in dubio pro duriore» eine Verfahrenseinstellung durch die Staatsanwaltschaft, wenn nicht feststeht, dass die Vorwürfe unbegründet sind.
-- **Einschlägig für**: Abs. 1 i.V.m. Art. 319 StPO (Beweiswürdigung im Ermittlungsverfahren)
+### [BGer 7B_316/2026 vom 7. August 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-08-2026-7B_316-2026&lang=de&type=show_document)
+- **Thema**: Einstellung des Verfahrens (Art. 319 StPO) bei Vorwürfen unter anderem nach Art. 187 und Art. 219 StGB
+- **Sachverhalt**: Die Staatsanwaltschaft stellte das Verfahren gegen einen Vater wegen einfacher Körperverletzung, wiederholter Tätlichkeiten, sexueller Handlungen mit Kindern und Verletzung der Fürsorge- oder Erziehungspflicht ein; die kantonale Beschwerdeinstanz bestätigte die Einstellung.
+- **Kernaussage**: Das Bundesgericht wies die Beschwerde des Kindes ab, soweit es darauf eintrat; die Einstellung blieb bestehen. Dass sich die Vorinstanz nicht ausdrücklich zu Art. 219 StGB geäussert hatte, verletzte das rechtliche Gehör nicht, weil sie eine auf Gewalt beruhende Erziehungsmethode verneint und damit implizit auch Indizien für diesen Tatbestand verneint hatte (E. 2.3, 3.4).
+- **Einschlägig für**: Abs. 1 i.V.m. Art. 319 StPO
 
 ---
 

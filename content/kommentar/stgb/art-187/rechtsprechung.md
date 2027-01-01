@@ -2,10 +2,14 @@
 title: "Rechtsprechung zu Art. 187 StGB"
 weight: 99
 date: 2026-09-01
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 description: "Übersicht der Leitentscheide und kantonalen Rechtsprechung zu Art. 187 StGB (Sexuelle Handlungen mit Kindern)."
 tags: ["Rechtsprechung", "StGB", "Sexualstrafrecht", "Kindesschutz", "Sexuelle Integrität"]
 revisions:
+  - date: 2027-01-01
+    by: "Claude Code"
+    model: "Claude"
+    note: "Darstellung von BGer 7B_316/2026 vom 7. August 2026 am Volltext berichtigt (Urteilsdatum, Link, Inhalt). Die frühere Kernaussage zu suggerierten Aussagen gab nur eine Überlegung der Vorinstanz verzerrt wieder. Nur diese Stellen geprüft, nicht der übrige Kommentar."
   - date: 2026-12-31
     by: "Antigravity (Commentary Editor)"
     model: "inherit"
@@ -69,9 +73,10 @@ revisions:
 
 ---
 
-### [BGer 7B_316/2026 vom 14. Juli 2026 / 1. September 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=14.07.2026_7B_316/2026)
+### [BGer 7B_316/2026 vom 7. August 2026](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-08-2026-7B_316-2026&lang=de&type=show_document)
 - **Thema**: Beweiswürdigung bei Aussagen von Kindern und Verfahrenseinstellung («in dubio pro duriore»)
-- **Kernaussage**: Stehen Vorwürfe wegen Art. 187 Abs. 1 und Art. 219 Abs. 1 StGB im Raum, darf eine Strafuntersuchung gestützt auf Art. 319 Abs. 1 lit. a StPO eingestellt werden, wenn konkrete Anhaltspunkte dafür vorliegen, dass die kindlichen Zeugenaussagen durch Suggestion oder Beeinflussung im familiären Umfeld entstanden sind und keine Verurteilungswahrscheinlichkeit besteht.
+- **Sachverhalt**: Die Staatsanwaltschaft stellte das Verfahren gegen einen Vater unter anderem wegen sexueller Handlungen mit Kindern ein; die kantonale Beschwerdeinstanz bestätigte die Einstellung.
+- **Kernaussage**: Bei Aussage gegen Aussage ohne Möglichkeit, deren Glaubhaftigkeit zu gewichten, ist in der Regel anzuklagen; eine Einstellung kann dennoch gerechtfertigt sein, etwa bei widersprüchlichen Aussagen des Opfers oder wenn eine Verurteilung aus anderen Gründen von vornherein unwahrscheinlich erscheint (E. 3.2.3). Die Vorinstanz hatte auf Widersprüche in den Aussagen des Kindes und der Mutter und auf eine mögliche, auch unbeabsichtigte Beeinflussung durch die Mutter abgestellt. Das Bundesgericht wies die Beschwerde ab, soweit es darauf eintrat, weil sich der Beschwerdeführer damit nicht genügend auseinandergesetzt und keine Willkür dargetan hatte (E. 3.4).
 - **Einschlägig für**: Verfahrensrechtliche Durchsetzung von Art. 187 StGB
 
 ---

@@ -2,10 +2,14 @@
 title: "Art. 219 — Verletzung der Fürsorge- oder Erziehungspflicht"
 weight: 219
 date: 2026-05-16
-lastmod: "2026-08-31"
+lastmod: "2027-01-01"
 description: "Kommentar zu Art. 219 StGB: Verletzung der Fürsorge- oder Erziehungspflicht — Garantenstellung, Gefährdung der Entwicklung Minderjähriger, unechte Konkurrenz, Handlungseinheit und Verjährung."
 tags: ["StGB", "Fürsorgepflicht", "Erziehungspflicht", "Kindeswohlgefährdung", "Garantenstellung", "Vernachlässigung", "minderjährige Person"]
 revisions:
+  - date: 2027-01-01
+    by: "Claude Code"
+    model: "Claude"
+    note: "Darstellung von BGer 7B_316/2026 vom 7. August 2026 am Volltext berichtigt (Urteilsdatum, Link, Inhalt). Rz. 16: Der Entscheid verbietet die Einstellung nicht, sondern schützt sie. Nur diese Stellen geprüft, nicht der übrige Kommentar."
   - date: 2026-08-31
     by: "Claude Code"
     model: "glm-5.1"
@@ -106,7 +110,7 @@ Als Garanten kommen namentlich in Betracht: die Eltern (natürliche und Adoptive
 
 ## VII. Verfahrensrecht: Beweiswürdigung und In dubio pro duriore
 
-**16** Stehen im Ermittlungsverfahren gegensätzliche Aussagen der Beteiligten im Raum (z.B. Vorwurf der Vernachlässigung oder Misshandlung gegenüber Bestreitung der Erziehungsberechtigten), verbietet der Grundsatz **«in dubio pro duriore»** ([Art. 319 StPO](../../stpo/art-319/)) eine vorzeitige Verfahrenseinstellung durch die Staatsanwaltschaft ([BGer 7B_316/2026 vom 17. Juli 2026 / 1. September 2026](http://relevancy.bger.ch/cgi-bin/JumpCGI?id=17.07.2026_7B_316/2026)). Wenn die Glaubhaftigkeit von Kinderaussagen nicht von vornherein erschüttert ist, gebietet das Legalitätsprinzip die Erhebung der Anklage zur Beurteilung durch das Sachgericht.
+**16** Stützt sich der Vorwurf im Wesentlichen auf die Aussagen des Opfers, denen jene der beschuldigten Person gegenüberstehen, und lässt sich nicht beurteilen, welche glaubhafter sind, verlangt der Grundsatz **«in dubio pro duriore»** ([Art. 319 StPO](../../stpo/art-319/)) in der Regel die Anklage. Eine Einstellung kann dennoch gerechtfertigt sein, etwa bei widersprüchlichen Aussagen des Opfers oder wenn eine Verurteilung aus anderen Gründen von vornherein unwahrscheinlich erscheint ([BGer 7B_316/2026 vom 7. August 2026 E. 3.2.3](http://relevancy.bger.ch/php/aza/http/index.php?highlight_docid=aza%3A%2F%2F07-08-2026-7B_316-2026&lang=de&type=show_document)). In diesem Urteil schützte das Bundesgericht eine Einstellung, die auch den Vorwurf der Verletzung der Fürsorge- oder Erziehungspflicht erfasste: Die Vorinstanz hatte eine auf Gewalt beruhende Erziehungsmethode verneint und damit implizit auch Indizien für Art. 219 Abs. 1 StGB (E. 2.3 und 3.4).
 
 ---
 
