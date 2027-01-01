@@ -3,9 +3,13 @@ title: "Rechtsprechung zu Art. 219 StGB"
 weight: 99
 date: 2026-05-16
 lastmod: 2027-01-01
-description: "Übersicht der Rechtsprechung zu Art. 219 StGB — Verletzung der Fürsorge- oder Erziehungspflicht: Garantenstellung, fahrlässige Pflichtverletzung, unechte Konkurrenz, Handlungseinheit und Verfahrenseinstellung."
+description: "Übersicht der Rechtsprechung zu Art. 219 StGB — Verletzung der Fürsorge- oder Erziehungspflicht: Garantenstellung, Entwicklungsgefährdung, Konkurrenzen, Handlungseinheit und Verfahrenseinstellung."
 tags: ["Rechtsprechung", "StGB", "Fürsorgepflicht", "Erziehungspflicht", "Kindeswohlgefährdung", "Garantenstellung", "Besonderer Teil"]
 revisions:
+  - date: 2027-01-01
+    by: "Claude Code"
+    model: "Claude"
+    note: "Gesamtprüfung: BGE 120 IV 265 (Teilnahme an Mord), BGE 137 IV 144 (nicht auffindbar), BGer 6B_1052/2021 und 6B_745/2019 (behandeln weder Art. 219 noch Art. 187 StGB) sowie BGer 6B_432/2020 (betrifft Art. 187 StGB) entfernt; ihnen waren Aussagen zu Art. 219 StGB zugeschrieben. Übrige Einträge an den Volltexten berichtigt, BGE-Links auf relevancy.bger.ch."
   - date: 2027-01-01
     by: "Claude Code"
     model: "Claude"
@@ -22,38 +26,25 @@ revisions:
 
 ## I. Leitentscheide (BGE)
 
-### [BGE 149 IV 240](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-149-IV-240_2023.html) E. 2.2, 3
-- **Thema**: Wiederholte Misshandlung, tatbestandliche Handlungseinheit und Verjährung
-- **Kernaussage**: Art. 219 StGB setzt in der Regel voraus, dass der Täter wiederholt handelt oder seine Fürsorge- oder Erziehungspflicht nachhaltig verletzt, sodass die körperliche oder psychische Entwicklung gefährdet wird. Die Misshandlungen bilden eine tatbestandliche Handlungseinheit nach Art. 98 lit. b StGB; die Verjährung beginnt erst mit der letzten Handlung.
-- **Einschlägig für**: Abs. 1 (Handlungseinheit und Verjährung)
+### [BGE 149 IV 240 E. 2.2, 2.3, 3](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F149-IV-240%3Ade&lang=de&type=show_document)
+- **Thema**: Wiederholte Misshandlung, Entwicklungsgefährdung, Handlungseinheit und Verjährung
+- **Kernaussage**: Art. 219 StGB setzt in der Regel voraus, dass wiederholt gehandelt oder die Pflicht nachhaltig verletzt wird; ein einziger schwerer Akt ist als Grundlage nicht ausgeschlossen. Die Misshandlungen bilden eine tatbestandliche Handlungseinheit; die Verjährung beginnt mit der letzten Handlung (Art. 98 lit. b StGB).
+- **Einschlägig für**: Abs. 1
 
 ---
 
-### [BGE 125 IV 64](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-125-IV-64_1999-02-02.html) E. 1
-- **Thema**: Schulverantwortliche bei sexuellem Missbrauch: fahrlässige Pflichtverletzung
-- **Kernaussage**: Die Schulleitung macht sich der fahrlässigen Verletzung der Fürsorge- oder Erziehungspflicht (Abs. 2) schuldig, wenn sie bei Kenntnis von Übergriffen unter Schülern keine Schutzmassnahmen zur Abwendung von Wiederholungsgefahren trifft.
-- **Einschlägig für**: Abs. 2 (Fahrlässigkeit und institutionelle Garantenstellung)
+### [BGE 126 IV 136 E. 1](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F126-IV-136%3Ade&lang=de&type=show_document)
+- **Thema**: Konkurrenz zu Sexualdelikten
+- **Kernaussage**: Art. 219 StGB wird von Art. 189 bzw. Art. 190 StGB konsumiert (unechte Konkurrenz); auch Art. 188 StGB geht als speziellere Norm vor.
+- **Einschlägig für**: Abs. 1 (Konkurrenzen)
 
 ---
 
-### [BGE 126 IV 136](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-126-IV-136_2000-04-10.html) E. 1
-- **Thema**: Unechte Konkurrenz und Konsumtion durch Sexualdelikte
-- **Kernaussage**: Erfüllt ein Verhalten sowohl Art. 219 StGB als auch Art. 189 oder Art. 190 StGB, wird Art. 219 StGB durch das schwerere Sexualdelikt als unechte Konkurrenz konsumiert. Art. 219 StGB ist ein konkretes Gefährdungsdelikt.
-- **Einschlägig für**: Abs. 1 i.V.m. Art. 187 ff. StGB (Konkurrenzen)
-
----
-
-### [BGE 120 IV 265 E. 2](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-120-IV-265_1994-11-23.html)
-- **Thema**: Grenzen elterlicher Züchtigung
-- **Kernaussage**: Körperliche Gewalt und entwürdigende Züchtigungsmassnahmen fallen nicht unter ein vermeintliches elterliches Züchtigungsrecht, sondern erfüllen den Tatbestand von Art. 219 StGB bzw. Art. 123/126 StGB.
-- **Einschlägig für**: Abs. 1 (Körperliche Misshandlung)
-
----
-
-### [BGE 137 IV 144 E. 3](https://entscheidsuche.ch/docs/CH_BGE/CH_BGE_006_BGE-137-IV-144_2011.html)
-- **Thema**: Garantenpflicht bei behördlich angeordneten Kindesschutzmassnahmen
-- **Kernaussage**: Die Pflicht zur Fürsorge trifft nicht nur die leiblichen Eltern, sondern jede Person und Behörde, welcher die Obhut oder die Betreuung eines Minderjährigen rechtlich oder tatsächlich anvertraut wurde.
-- **Einschlägig für**: Abs. 1 (Garantenstellung)
+### [BGE 125 IV 64 E. 1 und 2](http://relevancy.bger.ch/php/clir/http/index.php?highlight_docid=atf%3A%2F%2F125-IV-64%3Ade&lang=de&type=show_document)
+- **Thema**: Garantenstellung und fahrlässige Pflichtverletzung einer Schulverantwortlichen
+- **Sachverhalt**: Die Verantwortliche einer Schule wusste von sexuellen Übergriffen eines Schülers und seiner Kameraden auf eine Schülerin und ergriff keine genügenden Massnahmen; in der Folge wurde eine weitere Schülerin Opfer.
+- **Kernaussage**: Wer in dieser Stellung bei voraussehbarer Wiederholungsgefahr nicht einschreitet, macht sich der fahrlässigen Verletzung der Fürsorge- oder Erziehungspflicht schuldig (E. 1b–1d). Die Garantenstellung kann auf Gesetz, behördlicher Verfügung, Vertrag oder einer tatsächlichen Lage beruhen (E. 1a). Die Strafzumessungserwägungen (E. 2) betreffen das frühere Sanktionenrecht.
+- **Einschlägig für**: Abs. 1 (Garantenstellung), Abs. 2
 
 ---
 
@@ -67,31 +58,10 @@ revisions:
 
 ---
 
-### [BGer 6B_432/2020 vom 25. August 2020 E. 2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-432-2020_2020-08-25.html)
-- **Thema**: Fortgesetzte seelische Erniedrigung und psychische Entwicklungsgefährdung
-- **Kernaussage**: Das Zufügen massiver psychischer Demütigungen, Isolation und permanenter Beschimpfung eines Kindes über einen längeren Zeitraum erfüllt den Tatbestand der konkreten Gefährdung der seelischen Entwicklung nach Art. 219 Abs. 1 StGB.
-- **Einschlägig für**: Abs. 1 (Seelische Entwicklung)
-
----
-
-### [BGer 6B_1052/2021 vom 18. November 2021 E. 3](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-1052-2021_2021-11-18.html)
-- **Thema**: Verwahrlosung der Wohnverhältnisse und hygienische Vernachlässigung
-- **Kernaussage**: Ein fortgesetztes Belassen von Kleinkindern in schwer verwahrlosten, unhygienischen Wohnverhältnissen bei ungenügender Ernährung gefährdet deren körperliche Gesundheit und begründet eine Verurteilung nach Art. 219 StGB.
-- **Einschlägig für**: Abs. 1 (Vernachlässigung durch Unterlassen)
-
----
-
-### [BGer 6B_745/2019 vom 19. September 2019 E. 2](https://entscheidsuche.ch/docs/CH_BGer/CH_BGer_006_6B-745-2019_2019-09-19.html)
-- **Thema**: Abgrenzung zwischen einmaliger Tätlichkeit und fortgesetzter Pflichtverletzung
-- **Kernaussage**: Eine isolierte, einmalige Tätlichkeit ohne gravierende Folgen begründet noch keine Verletzung der Fürsorgepflicht nach Art. 219 StGB, sondern ist ausschliesslich nach Art. 126 StGB zu beurteilen.
-- **Einschlägig für**: Abs. 1 (Abgrenzung zu Art. 126 StGB)
-
----
-
 ## III. Kantonale Entscheide
 
-### [Obergericht Luzern, 21 09 113 vom 22. April 2010](https://entscheidsuche.ch/docs/LU_Gerichte/LU_OG_001_21-09-113_2010-04-22.html)
+### [Obergericht Luzern, 21 09 113 vom 22. April 2010](https://entscheidsuche.ch/docs/LU_Gerichte/LU_OG_001_21-09-113_2010-04-22.html) (rechtskräftig, LGVE 2010 I Nr. 43)
 - **Kanton**: Luzern
-- **Thema**: Besuchsrechtsverhinderung nicht unter Art. 219 StGB
-- **Kernaussage**: Die blosse Weigerung oder Behinderung des Kontakts zum anderen Elternteil durch den obhutsberechtigten Elternteil erfüllt den Tatbestand von Art. 219 StGB nicht; derartige Konflikte sind zivilrechtlich über Art. 273/274 ZGB zu regeln.
-- **Einschlägig für**: Negative Abgrenzung (Besuchsrecht)
+- **Thema**: Besuchsrechtsverhinderung
+- **Kernaussage**: Wer als Inhaberin oder Inhaber der elterlichen Sorge die Ausübung des Besuchsrechts des anderen Elternteils verhindert, macht sich nicht nach Art. 219 StGB strafbar. Die zivilrechtliche Pflicht aus Art. 274 Abs. 1 ZGB ist dafür zu unbestimmt; Zuwiderhandlungen gegen eine behördliche oder gerichtliche Regelung können nach Androhung über Art. 292 StGB geahndet werden.
+- **Einschlägig für**: Abgrenzung
