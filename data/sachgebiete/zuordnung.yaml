@@ -127,6 +127,9 @@ dsg:
 elg:
   standard: [el]
 
+elv:
+  standard: [el]
+
 emrk:
   standard: [grundrechte]
 
@@ -296,6 +299,9 @@ stpo:
     - { von: 319, bis: 323, sachgebiete: [strafprozess.erledigung] }
     - { von: 352, bis: 357, sachgebiete: [strafprozess.strafbefehl] }
 
+stromvg:
+  standard: [verkehr_energie]
+
 stue:
   standard: [auslaenderrecht]
 
@@ -314,6 +320,11 @@ uvg:
     - { von: 18, bis: 27, sachgebiete: [uv.rente_ie] }
   artikel:
     art-006: [uv.unfallbegriff, uv.kausalitaet]
+
+uvv:
+  standard: [uv]
+  artikel:
+    art-036: [uv.rente_ie]
 
 uwg:
   standard: [wettbewerb_immaterial]
