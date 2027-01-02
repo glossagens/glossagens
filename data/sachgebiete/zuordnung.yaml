@@ -319,6 +319,9 @@ svg:
   bereiche:
     - { von: 90, bis: 103, sachgebiete: [strafrecht.svg] }
 
+svkg:
+  standard: [wettbewerb_immaterial]
+
 usg:
   standard: [umwelt]
 
@@ -346,6 +349,9 @@ vrg-lu:
 
 vrg-zh:
   standard: [verwaltungsverfahren]
+
+vstg:
+  standard: [steuern.vst_stempel]
 
 vstrr:
   standard: [strafrecht]
