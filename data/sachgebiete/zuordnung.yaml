@@ -88,6 +88,9 @@ bgoe:
 boeb:
   standard: [beschaffung]
 
+bpg:
+  standard: [personalrecht]
+
 bv:
   standard: [staatsorganisation]
   bereiche:
@@ -212,6 +215,9 @@ bueg:
 
 ohg:
   standard: [strafprozess, verwaltungsrecht]
+
+parlg:
+  standard: [staatsorganisation.behoerden]
 
 or:
   standard: [schuldrecht]
