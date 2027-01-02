@@ -121,6 +121,9 @@ dbg:
   bereiche:
     - { von: 174, bis: 195, sachgebiete: [steuern.steuerstrafrecht] }
 
+dnapg:
+  standard: [strafprozess.zwangsmassnahmen]
+
 dsg:
   standard: [personenrecht, grundrechte]
 
@@ -199,6 +202,9 @@ kvv:
 lwg:
   standard: [landwirtschaft]
 
+medbg:
+  standard: [gesundheit]
+
 mschg:
   standard: [wettbewerb_immaterial]
 
@@ -262,6 +268,9 @@ schkg:
     - { von: 271, bis: 281, sachgebiete: [schkg.arrest] }
     - { von: 285, bis: 292, sachgebiete: [schkg.klagen] }
     - { von: 293, bis: 336, sachgebiete: [schkg.konkurs] }
+
+stahig:
+  standard: [amtshilfe_steuer]
 
 stg:
   standard: [steuern.vst_stempel]
